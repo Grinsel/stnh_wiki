@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Import Policy - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/economic_policy.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Import Policy</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>economic_policy</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=economic_policy">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=economic_policy</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 3</li>
+<li><strong>File:</strong> <code>00_policies.txt</code></li>
+<li><strong>Name key:</strong> <code>policy_economic_policy</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>This policy dictates the goods and services the empire is most in need, and that will be imported at great expense from foreign sources via starports. Changing the import policy will change the output of starports across the empire.</p>
+
+<p>(Text from localisation key <code>policy_economic_policy_desc</code>; the interactive page looks up <code>economic_policy_desc</code> and shows no description for this entry.)</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li>Country flag <em>"economic_policy_unlocked"</em> is set</li>
+<li>Has researched <strong>Planetary Economic Forum</strong></li>
+<li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li>
+<li>Is not an Assimilator</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: Civilian Economy</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>economic_policy_civilian</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>The needs of the populace must become before the business of war. Economic might, not military prowess, is what our empire will be founded on.</p>
+
+<h4>Modifiers of Civilian Economy</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+15% Consumer Goods from Jobs</li>
+  <li>-25% Alloys from Jobs</li></ul></li>
+</ul>
+
+<h4>AI weight of Civilian Economy</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Option 2: Mixed Economy</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>economic_policy_balanced</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>To commit ourselves fully to either war or peace is to restrict ourselves to a narrow view. We must be ready for whatever the future may hold. No bonuses or penalties to resource production.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Mixed Economy</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x10)</strong> if Has Valid Ai Personality: AND Is AI-controlled AND Is a Galactic Community member</li>
+</ul>
+
+<h3>Option 3: Militarized Economy</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>economic_policy_military</code></li>
+<li><strong>Policy flags:</strong> <code>economic_policy_military</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>To neglect our defense is to neglect our survival. Trinkets and baubles are scarce comfort when the enemy is battering down the gates.</p>
+
+<h4>Modifiers of Militarized Economy</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>-25% Consumer Goods from Jobs</li>
+  <li>+15% Alloys from Jobs</li></ul></li>
+</ul>
+
+<h4>AI weight of Militarized Economy</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>Blocked</strong> if Is not Authoritarian</li>
+</ul>
+
+<h2>Mentioned in this entry (1)</h2>
+
+<p>Other wiki entries whose IDs appear in this entry's conditions, effects or weights:</p>
+
+<h3>Technologies (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/tech/tech_society_12457.html">Planetary Economic Forum</a> (<code>tech_society_12457</code>) - in: potential</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

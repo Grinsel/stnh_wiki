@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_hero_leader1.18 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader1.18.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_hero_leader1.18</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_leader1.18</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader1.html">Events &gt; STH_hero_leader1</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader1&amp;selectedEvent=STH_hero_leader1.18">https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader1&amp;selectedEvent=STH_hero_leader1.18</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_leader1</code> (faction: generic, category: misc, 16 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_hero_leader_events1.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"hirogen_hunters"</em> is set</li>
+<li><strong>Any Owned Pop Species:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li></ul></li>
+<li>Target "hirogenSpecies" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 1</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"idrin1_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HirogenSpecies</li>
+    <li>Name: Idrin</li>
+    <li>Gender: Male</li>
+    <li>+35 Set Age</li>
+    <li>+3 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Renowned Athlete</li>
+      <li>Trait: Adaptable</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"idrin1"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"idrin1_spawned"</em></li>
+  <li><em>Log: "Irin 1 Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 205</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"donik_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HirogenSpecies</li>
+    <li>Name: Donik</li>
+    <li>Gender: Male</li>
+    <li>+23 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Renowned Athlete</li>
+      <li>Trait: Eager</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"donik"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"donik_spawned"</em></li>
+  <li><em>Log: "Donik Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 210</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"idrin2_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HirogenSpecies</li>
+    <li>Name: Idrin</li>
+    <li>Gender: Male</li>
+    <li>+21 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Invader</li>
+      <li>Trait: Eager</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"idrin2"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"idrin2_spawned"</em></li>
+  <li><em>Log: "Irin 2 Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 215</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"karr_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HirogenSpecies</li>
+    <li>Name: Karr</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Invader</li>
+      <li>Trait: Eager</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"karr"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"karr_spawned"</em></li>
+  <li><em>Log: "Karr Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 220</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"turanj_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HirogenSpecies</li>
+    <li>Name: Turanj</li>
+    <li>Gender: Male</li>
+    <li>+21 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Aggressive</li>
+      <li>Trait: Engineer</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"turanj"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"turanj_spawned"</em></li>
+  <li><em>Log: "Turanj Spawned"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 55 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader1.18.html"><code>STH_hero_leader1.18</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>donik</code>, <code>donik_spawned</code>, <code>idrin1</code>, <code>idrin1_spawned</code>, <code>idrin2</code>, <code>idrin2_spawned</code>, <code>karr</code>, <code>karr_spawned</code>, <code>turanj</code>, <code>turanj_spawned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

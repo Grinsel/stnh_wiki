@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>War Councils of the Ministry - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.410.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>War Councils of the Ministry</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_voth_distant_origin.410</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.html">Events &gt; sth_voth_distant_origin</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.410">https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.410</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_voth_distant_origin</code> (faction: generic, category: misc, 41 events)</li>
+<li><strong>Title:</strong> War Councils of the Ministry (text key <code>sth_voth_distant_origin.410.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_voth_origin</code> (<a href="https://www.stnewhorizons.org/pictures/voth_origin.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_voth_distant_origin_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Ministry has begun modelling Earth's defenses, its political alliances, and the wider consequences of Voth action. Every scenario points to the same conclusion: if the cradle is to be reclaimed, preparation must begin long before the first ultimatum is spoken aloud.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Voth Distant Origin Country: <strong>yes</strong></li>
+<li>Country flag <em>"sth_voth_path_reclamation"</em> is set</li>
+<li>Country flag <em>"sth_voth_reclamation_arc_started"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_cradle_reclaimed"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_sacred_armada_preparations"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_cradle_occupation_doctrine"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_reclamation_intelligence_preparations"</em> is set</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Expand the Sacred Armada.</li>
+<li>Prepare occupation doctrine.</li>
+<li>Exploit the uncertainty.</li>
+</ol>
+
+<h2>Option 1 of 3: Expand the Sacred Armada.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.410.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove country flag <em>"sth_voth_cradle_occupation_doctrine"</em></li>
+<li>Remove country flag <em>"sth_voth_reclamation_intelligence_preparations"</em></li>
+<li>Remove modifier <strong>"Cradle Occupation Doctrine"</strong></li>
+<li>Remove modifier <strong>"Reclamation Intelligence Preparations"</strong></li>
+<li>Set country flag <em>"sth_voth_sacred_armada_preparations"</em></li>
+<li>Remove modifier <strong>"Sacred Armada Preparations"</strong></li>
+<li>Apply modifier <strong>"Sacred Armada Preparations"</strong> for 7200 days</li>
+<li>Set variable <em>"sth_voth_reclamation_pressure"</em> = 1</li>
+<li>Gain Alloys +300, Unity +50</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.420.html">sth_voth_distant_origin.420</a> after 240 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.420.html">The Claim to the Cradle</a> (<code>sth_voth_distant_origin.420</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_sacred_armada_preparations</code></p>
+
+<h2>Option 2 of 3: Prepare occupation doctrine.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.410.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove country flag <em>"sth_voth_sacred_armada_preparations"</em></li>
+<li>Remove country flag <em>"sth_voth_reclamation_intelligence_preparations"</em></li>
+<li>Remove modifier <strong>"Sacred Armada Preparations"</strong></li>
+<li>Remove modifier <strong>"Reclamation Intelligence Preparations"</strong></li>
+<li>Set country flag <em>"sth_voth_cradle_occupation_doctrine"</em></li>
+<li>Remove modifier <strong>"Cradle Occupation Doctrine"</strong></li>
+<li>Apply modifier <strong>"Cradle Occupation Doctrine"</strong> for 7200 days</li>
+<li>Set variable <em>"sth_voth_reclamation_pressure"</em> = 1</li>
+<li>Gain Unity +100</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.420.html">sth_voth_distant_origin.420</a> after 240 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.420.html">The Claim to the Cradle</a> (<code>sth_voth_distant_origin.420</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_cradle_occupation_doctrine</code></p>
+
+<h2>Option 3 of 3: Exploit the uncertainty.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.410.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove country flag <em>"sth_voth_sacred_armada_preparations"</em></li>
+<li>Remove country flag <em>"sth_voth_cradle_occupation_doctrine"</em></li>
+<li>Remove modifier <strong>"Sacred Armada Preparations"</strong></li>
+<li>Remove modifier <strong>"Cradle Occupation Doctrine"</strong></li>
+<li>Set country flag <em>"sth_voth_reclamation_intelligence_preparations"</em></li>
+<li>Remove modifier <strong>"Reclamation Intelligence Preparations"</strong></li>
+<li>Apply modifier <strong>"Reclamation Intelligence Preparations"</strong> for 7200 days</li>
+<li>Gain Influence +75, Unity +50</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.420.html">sth_voth_distant_origin.420</a> after 240 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.420.html">The Claim to the Cradle</a> (<code>sth_voth_distant_origin.420</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_reclamation_intelligence_preparations</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.400.html">sth_voth_distant_origin.400.name</a> (<code>sth_voth_distant_origin.400</code>) - via option 1 "Prepare a sacred mandate.", option 2 "Frame the claim as custodianship.", option 3 "Build the case before the fleet moves."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.420.html">The Claim to the Cradle</a> (<code>sth_voth_distant_origin.420</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.400.html">sth_voth_distant_origin.400.name</a> (<code>sth_voth_distant_origin.400</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.400.html">sth_voth_distant_origin.400.name</a> (<code>sth_voth_distant_origin.400</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.410.html">War Councils of the Ministry</a> (<code>sth_voth_distant_origin.410</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.420.html">The Claim to the Cradle</a> (<code>sth_voth_distant_origin.420</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.421.html">The Voth Claim Earth</a> (<code>sth_voth_distant_origin.421</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.422.html">The Cradle Claim Broadcast</a> (<code>sth_voth_distant_origin.422</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.430.html">The Ultimatum Prepared</a> (<code>sth_voth_distant_origin.430</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.500.html">The Ultimatum to the Cradle</a> (<code>sth_voth_distant_origin.500</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_voth_cradle_occupation_doctrine</code>, <code>sth_voth_reclamation_intelligence_preparations</code>, <code>sth_voth_sacred_armada_preparations</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

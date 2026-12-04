@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Dominion will not support us - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.513.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Dominion will not support us</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_cardassian_story.513</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-cardassian-story.html">Events &gt; STH_cardassian_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_story&amp;selectedEvent=STH_cardassian_story.513">https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_story&amp;selectedEvent=STH_cardassian_story.513</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_cardassian_story</code> (faction: cardassian, category: story, 21 events)</li>
+<li><strong>Title:</strong> The Dominion will not support us (text key <code>STH_cardassian_story.513.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_cardassiaDominion1</code> (<a href="https://www.stnewhorizons.org/pictures/cardassiaDominion1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_cardassian_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetLeaderName] our cowardly Dominion partners have refused our request to crush [cardassian_dom_enemy.GetName] leaving us to deal with our enemies on our own.</p>
+
+<p>Many are now questioning what [Root.capital_scope.GetName] gains from our alliance from these strangers from the Gamma Quadrant.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+<li><strong>Any Agreement:</strong><ul>
+  <li>Agreement Preset: Dominion Member World</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_enemy"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"cardassian_dom_enemy"</em></li>
+  <li>Remove country flag <em>"cardassian_enemy"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>This is frustrating.</li>
+<li>The Dominion will know our fury.</li>
+<li>Accept the decision.</li>
+</ol>
+
+<h2>Option 1 of 3: This is frustrating.</h2>
+
+<p>Button text key: <code>STH_cardassian_story.513.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Unity Reward: <strong>yes</strong></li>
+<li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "the dominion"</li>
+</ul>
+
+<h2>Option 2 of 3: The Dominion will know our fury.</h2>
+
+<p>Button text key: <code>STH_cardassian_story.513.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Fixed Unity Reward: <strong>yes</strong></li>
+<li>Apply opinion modifier <em>"opinion_cardassians_disdain"</em> towards Target "the dominion"</li>
+</ul>
+
+<h2>Option 3 of 3: Accept the decision.</h2>
+
+<p>Button text key: <code>STH_cardassian_story.513.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_small_boost"</em> towards Target "cardassian union"</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.511.html">Request from the Cardassian Union</a> (<code>STH_cardassian_story.511</code>) - via option 2 "No, we decide our own battles."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 19.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.html"><code>STH_dominion_story.323</code></a></li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.html">Passage through the wormhole granted</a> (<code>STH_dominion_story.305</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.html">A Time to Stand</a> (<code>STH_dominion_story.306</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.html">Tal Shiar Report</a> (<code>STH_dominion_story.230</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.244.html">Jem'Hadar Ambushed Defeated</a> (<code>STH_dominion_story.244</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.224.html">Contact from the Cardassian Union</a> (<code>STH_dominion_story.224</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.225.html">Contact from The Dominion</a> (<code>STH_dominion_story.225</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.502.html">[Root.Capital.GetName] Will Rise Again</a> (<code>STH_cardassian_story.502</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.510.html">The time for revenge</a> (<code>STH_cardassian_story.510</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.511.html">Request from the Cardassian Union</a> (<code>STH_cardassian_story.511</code>)</li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.513.html">The Dominion will not support us</a> (<code>STH_cardassian_story.513</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

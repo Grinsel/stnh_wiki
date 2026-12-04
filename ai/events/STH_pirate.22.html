@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Raiders Detected approaching [raiding_target_planet.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_pirate.22.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Raiders Detected approaching [raiding_target_planet.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_pirate.22</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-pirate.html">Events &gt; STH_pirate</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_pirate&amp;selectedEvent=STH_pirate.22">https://www.stnewhorizons.org/events.html?namespace=STH_pirate&amp;selectedEvent=STH_pirate.22</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_pirate</code> (faction: generic, category: misc, 17 events)</li>
+<li><strong>Title:</strong> Raiders Detected approaching [raiding_target_planet.GetName] (text key <code>STH_pirate.22.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_pirate_events.txt</code></li>
+</ul>
+
+<h2>Description (9 variants)</h2>
+
+<p>The event text has 9 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 9</h2>
+
+<p>We come to seize your profits, so hand over your Latinum and we may just leave your world able to continue trading!</p>
+
+<h2>Description variant 2 of 9</h2>
+
+<p>Greetings [Root.GetName] you face the mighty Orion Syndicate, we offer you two choices, hand over the wealth of this system or we shall take them by force.</p>
+
+<h2>Description variant 3 of 9</h2>
+
+<p>Thisss is the Gorn, we offer you a simple choice handover your wealthhh or we shall take it for ourselvesss. Our hatchlingsss are eager for you to reject our offer.</p>
+
+<h2>Description variant 4 of 9</h2>
+
+<p>You have the honour of being marked out as worthy prey for one of our hunting parties, you have the chance to handover the wealth of this system or let the hunt begin.</p>
+
+<h2>Description variant 5 of 9</h2>
+
+<p>You are the unlucky target of [raiding_leader.GetName] and we come for what is ours by conquest! So handover your treasures or be prepared for us to take them by force.</p>
+
+<h2>Description variant 6 of 9</h2>
+
+<p>This is [raiding_leader.GetName], we come here to take your treasures, you can give them to us, or we take them from you!</p>
+
+<h2>Description variant 7 of 9</h2>
+
+<p>The Kazon have always been free to take what we want, and we want your wealth and technology... so hand it over to us or face the consequences.</p>
+
+<h2>Description variant 8 of 9</h2>
+
+<p>You are being raided by the Pirate Lord [raiding_leader.GetName], surrender your resources or we shall take them by force.</p>
+
+<h2>Description variant 9 of 9</h2>
+
+<p>You are being raided by the Pirate Lord [raiding_leader.GetName], surrender your resources or we shall take them by force.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"raiding_country_overlord"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"raiding_overlord"</em></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+    <li>Remember this as target <em>"raiding_leader"</em></li></ul></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not the capital</li>
+    <li>Is a colony</li></ul></li>
+  <li>Remember this as target <em>"raiding_target_planet"</em></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Raiding Target Planet</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>What do you want from us?</li>
+<li>Battle Stations.</li>
+<li>You win, take what you want.</li>
+</ol>
+
+<h2>Option 1 of 3: What do you want from us?</h2>
+
+<p>Button text key: <code>STH_pirate.22.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> We come to raid your planet, you can surrender it peacefully or we can take it by force.</li>
+</ul>
+
+<h2>Option 2 of 3: Battle Stations.</h2>
+
+<p>Button text key: <code>STH_pirate.22.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.25.html">STH_pirate.25</a> after 7 days (random delay up to 2 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "raiding overlord":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.24.html">STH_pirate.24</a> after 3 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>More likely (x10)</strong> if<ul>
+  <li>Is Significant Country: OR Is Top Tier Country:</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_pirate.24.html">Raid Target willing to fight</a> (<code>STH_pirate.24</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_pirate.25.html">System under raiding attack</a> (<code>STH_pirate.25</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: You win, take what you want.</h2>
+
+<p>Button text key: <code>STH_pirate.22.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Latinum: Amount: more than 199</li>
+<li>Has Minerals: Amount: more than 4999</li>
+<li>Has Luxuries: Amount: more than 149</li>
+<li>Has Alloys: Amount: more than 5499</li>
+<li>Has Food: Amount: more than 5999</li>
+<li>Has Dilithium: Amount: more than 299</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum -200, Minerals -5000, Luxuries -150, Alloys -5500, Food -6000, Dilithium -300</li>
+<li><strong>Add Casus Belli:</strong><ul>
+  <li>Type: Cb Pirate Raid Revenge</li>
+  <li>Who: Event Target:Raiding Overlord</li>
+  <li><code>days = 360</code></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Raiding Target Planet</li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Remove planet flag <em>"raiding_target_planet"</em></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "raiding overlord":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.23.html">STH_pirate.23</a> after 3 days</li>
+    <li>Remove country flag <em>"raiding_country_overlord"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_pirate.23.html">Raid Target Surrenders</a> (<code>STH_pirate.23</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_pirate.21.html">Our raiders grow restless</a> (<code>STH_pirate.21</code>) - via option 3 "Plunder [raiding_country_target_1.GetName].", option 4 "Raid [raiding_country_target_2.GetName].", option 5 "Pirate [raiding_country_target_3.GetName].", option 6 "Loot [raiding_country_target_4.GetName]."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_pirate.23.html">Raid Target Surrenders</a> (<code>STH_pirate.23</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_pirate.24.html">Raid Target willing to fight</a> (<code>STH_pirate.24</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_pirate.25.html">System under raiding attack</a> (<code>STH_pirate.25</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.20.html"><code>STH_pirate.20</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.20.html"><code>STH_pirate.20</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.21.html">Our raiders grow restless</a> (<code>STH_pirate.21</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.22.html">Raiders Detected approaching [raiding_target_planet.GetName]</a> (<code>STH_pirate.22</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.23.html">Raid Target Surrenders</a> (<code>STH_pirate.23</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.24.html">Raid Target willing to fight</a> (<code>STH_pirate.24</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.25.html">System under raiding attack</a> (<code>STH_pirate.25</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

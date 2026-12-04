@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_kobali_mechanics.1 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_kobali_mechanics.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_kobali_mechanics.1</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_kobali_mechanics.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-kobali-mechanics.html">Events &gt; STH_kobali_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_kobali_mechanics&amp;selectedEvent=STH_kobali_mechanics.1">https://www.stnewhorizons.org/events.html?namespace=STH_kobali_mechanics&amp;selectedEvent=STH_kobali_mechanics.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_kobali_mechanics</code> (faction: generic, category: misc, 2 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_kobali_mechanics.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"kobali_republic"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>For every owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a colony</li>
+    <li><strong>Any Owned Pop Job:</strong><ul>
+      <li>Has Job Type: Healthcare</li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li><strong>Not:</strong> Species class is <strong>Necroid</strong></li></ul></li></ul></li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Necroid</strong></li></ul></li>
+    <li><strong>The species:</strong><ul>
+      <li>Remember this as target <em>"kobaliTemp"</em></li></ul></li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li><strong>Random Owned Pop Group:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>Not:</strong> Species class is <strong>Necroid</strong></li></ul></li>
+        <li><strong>The species:</strong><ul>
+          <li>Remember this as target <em>"oldSpecies"</em></li></ul></li>
+        <li>Change Species: Event Target:KobaliTemp</li>
+        <li>Kobali Convert Message: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>0:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 50</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Has researched <strong>Necrotic Tissue Revitalisation</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_yearly_pulse_country</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

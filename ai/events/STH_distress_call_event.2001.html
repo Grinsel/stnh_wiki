@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Distress Call - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Distress Call</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_distress_call_event.2001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.html">Events &gt; STH_distress_call_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&amp;selectedEvent=STH_distress_call_event.2001">https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&amp;selectedEvent=STH_distress_call_event.2001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_distress_call_event</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Distress Call (text key <code>STH_distress_call_event.2001.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanScoutShip</code> (<a href="https://www.stnewhorizons.org/pictures/romulanScoutShip.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_distress_call_event.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Stabilising the micro-wormhole with a polarised verteron beam, the interference has been reduced to the point that two way communications are possible.</p>
+
+<p>The distress call itself contains very little information beyond a request for confirmation of the location of the wormhole exit point, and that the vessel on the other side is stranded in the Delta Quadrant.</p>
+
+<p>Suspicions on the [Root.GetFleetName] run high with few believing a wormhole of this size could be capable of bridging the 70,000 or so light years to the Delta Quadrant. [Root.Owner.GetCaptainTitle] [Root.GetLeaderName] ponders whether to respond to the vessel, or dismiss the claims as an elaborate hoax by a more local power.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Attempt to make contact.</li>
+<li>Passively study the signal source.</li>
+</ol>
+
+<h2>Option 1 of 2: Attempt to make contact.</h2>
+
+<p>Button text key: <code>STH_distress_call_event.2001.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Set country flag <em>"eyeOfTheNeedle_Voyager"</em></li></ul></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Set country flag <em>"eyeOfTheNeedle_Equinox"</em></li></ul></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Set country flag <em>"eyeOfTheNeedle_ValJean"</em></li></ul></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Set country flag <em>"eyeOfTheNeedle_Vetar"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>75:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 25</code></li>
+        <li>The leader exists</li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has Base Skill: at least 2</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 25</code></li>
+        <li>The leader exists</li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has Base Skill: at least 3</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 25</code></li>
+        <li>The leader exists</li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has Base Skill: at least 4</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 25</code></li>
+        <li>The leader exists</li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has Base Skill: at least 5</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2010.html">STH_distress_call_event.2010</a> after 3 days</li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2005.html">STH_distress_call_event.2005</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2005.html">Distress Call</a> (<code>STH_distress_call_event.2005</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2010.html">Distress Call</a> (<code>STH_distress_call_event.2010</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>eyeOfTheNeedle_Equinox</code>, <code>eyeOfTheNeedle_ValJean</code>, <code>eyeOfTheNeedle_Vetar</code>, <code>eyeOfTheNeedle_Voyager</code></p>
+
+<h2>Option 2 of 2: Passively study the signal source.</h2>
+
+<p>Button text key: <code>STH_distress_call_event.2001.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2003.html">STH_distress_call_event.2003</a> after 7 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2003.html">Distress Call</a> (<code>STH_distress_call_event.2003</code>)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2003.html">Distress Call</a> (<code>STH_distress_call_event.2003</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2005.html">Distress Call</a> (<code>STH_distress_call_event.2005</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2010.html">Distress Call</a> (<code>STH_distress_call_event.2010</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2001.html">Distress Call</a> (<code>STH_distress_call_event.2001</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2001.html">Distress Call</a> (<code>STH_distress_call_event.2001</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2003.html">Distress Call</a> (<code>STH_distress_call_event.2003</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2005.html">Distress Call</a> (<code>STH_distress_call_event.2005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2010.html">Distress Call</a> (<code>STH_distress_call_event.2010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2011.html">Distress Call</a> (<code>STH_distress_call_event.2011</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2012.html">Distress Call</a> (<code>STH_distress_call_event.2012</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2013.html">Distress Call</a> (<code>STH_distress_call_event.2013</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2015.html">Distress Call</a> (<code>STH_distress_call_event.2015</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2020.html">Distress Call</a> (<code>STH_distress_call_event.2020</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2025.html">Distress Call</a> (<code>STH_distress_call_event.2025</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2030.html">Eye of the Needle</a> (<code>STH_distress_call_event.2030</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2040.html">Eye of the Needle</a> (<code>STH_distress_call_event.2040</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2035.html">Eye of the Needle</a> (<code>STH_distress_call_event.2035</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>eyeOfTheNeedle_Equinox</code>, <code>eyeOfTheNeedle_ValJean</code>, <code>eyeOfTheNeedle_Vetar</code>, <code>eyeOfTheNeedle_Voyager</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

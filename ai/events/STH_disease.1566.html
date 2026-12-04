@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Send in a Medical Team - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_disease.1566.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Send in a Medical Team</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_disease.1566</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-disease.html">Events &gt; STH_disease</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_disease&amp;selectedEvent=STH_disease.1566">https://www.stnewhorizons.org/events.html?namespace=STH_disease&amp;selectedEvent=STH_disease.1566</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_disease</code> (faction: generic, category: misc, 46 events)</li>
+<li><strong>Title:</strong> Send in a Medical Team (text key <code>STH_disease.1566.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_medicalShip</code> (<a href="https://www.stnewhorizons.org/pictures/olympic_class.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_disease_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetName] Medical has begun preparations to send in a medical team to treat the recent outbreaks that have been plaguing our colonies.</p>
+
+<p>This situation can only be tackled by a team lead by either a Nurse or a Doctor and would burn up valuable resources that could be used for tackling the disease conventionally, but a successful mission could bring us closer to finally curing this plague.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>The source exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Remember this as target <em>"plagueLocation"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: PlagueLocation</li></ul></li>
+    <li>Remember this as target <em>"plagueLocation"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Send in a Doctor.</li>
+<li>Send in a Nurse.</li>
+<li>No available medical leader.</li>
+<li>Not enough resources.</li>
+<li>Medical Team already Engaged.</li>
+<li>Leave to local authorities</li>
+</ol>
+
+<h2>Option 1 of 6: Send in a Doctor.</h2>
+
+<p>Button text key: <code>STH_disease.1566.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Cordrazine: Amount: more than 149</li>
+<li>Has Influence: Amount: more than 49</li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader Class: Scientist</li>
+  <li>Is Medical Leader: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has Special Project: [diseasePop.GetPlagueName] outbreak on [diseasePop.Planet.GetName]</li>
+  <li>Has Special Project: [diseasePop.GetPlagueName] epidemic on [diseasePop.Planet.GetName]</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Cordrazine -150</li>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: [diseasePop.GetPlagueName] outbreak on [diseasePop.Planet.GetName]</li>
+  <li>Owner: This</li>
+  <li>Location: Event Target:PlagueLocation</li></ul></li>
+<li>Set country flag <em>"disease_approach_send_aid_cooldown"</em> (60 days)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>disease_approach_send_aid_cooldown</code></p>
+
+<h2>Option 2 of 6: Send in a Nurse.</h2>
+
+<p>Button text key: <code>STH_disease.1566.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Cordrazine: Amount: more than 99</li>
+<li>Has Influence: Amount: more than 24</li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader Class: Scientist</li>
+  <li>Has trait <strong>Nurse</strong></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has Special Project: [diseasePop.GetPlagueName] outbreak on [diseasePop.Planet.GetName]</li>
+  <li>Has Special Project: [diseasePop.GetPlagueName] epidemic on [diseasePop.Planet.GetName]</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Cordrazine -100</li>
+<li>Tiny Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: [diseasePop.GetPlagueName] epidemic on [diseasePop.Planet.GetName]</li>
+  <li>Owner: This</li>
+  <li>Location: Event Target:PlagueLocation</li></ul></li>
+<li>Set country flag <em>"disease_approach_send_aid_cooldown"</em> (50 days)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>disease_approach_send_aid_cooldown</code></p>
+
+<h2>Option 3 of 6: No available medical leader.</h2>
+
+<p>Button text key: <code>STH_disease.1566.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader Class: Scientist</li>
+    <li>Is Medical Leader: <strong>yes</strong></li></ul></li>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader Class: Scientist</li>
+    <li>Has trait <strong>Nurse</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: [This.GetPlagueName] Outbreak on [Target.GetName]</li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>The source exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The source</li></ul></li></ul></li></ul></li>
+  <li>Set Situation Approach: Leave to local authorities</li></ul></li>
+</ul>
+
+<h2>Option 4 of 6: Not enough resources.</h2>
+
+<p>Button text key: <code>STH_disease.1566.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has Cordrazine: Amount: more than 149</li>
+  <li>Has Influence: Amount: more than 49</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: [This.GetPlagueName] Outbreak on [Target.GetName]</li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>The source exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The source</li></ul></li></ul></li></ul></li>
+  <li>Set Situation Approach: Leave to local authorities</li></ul></li>
+</ul>
+
+<h2>Option 5 of 6: Medical Team already Engaged.</h2>
+
+<p>Button text key: <code>STH_disease.1566.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Special Project: [diseasePop.GetPlagueName] outbreak on [diseasePop.Planet.GetName]</li>
+<li>Has Special Project: [diseasePop.GetPlagueName] epidemic on [diseasePop.Planet.GetName]</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: [This.GetPlagueName] Outbreak on [Target.GetName]</li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>The source exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The source</li></ul></li></ul></li></ul></li>
+  <li>Set Situation Approach: Leave to local authorities</li></ul></li>
+</ul>
+
+<h2>Option 6 of 6: Leave to local authorities</h2>
+
+<p>Button text key: <code>disease_approach_do_nothing</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: [This.GetPlagueName] Outbreak on [Target.GetName]</li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>The source exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The source</li></ul></li></ul></li></ul></li>
+  <li>Set Situation Approach: Leave to local authorities</li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>disease_approach_send_aid_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

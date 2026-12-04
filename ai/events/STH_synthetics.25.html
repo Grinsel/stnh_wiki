@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>La Sirena victorious - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.25.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>La Sirena victorious</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.25</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.25">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.25</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> La Sirena victorious (text key <code>STH_synthetics.25.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starshipExplosion</code> (<a href="https://www.stnewhorizons.org/pictures/starshipExplosion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>With the battle over and the Zhat Vash in retreat, the crew reflect on the seriousness of the mission, if the mysterious secretive arm of the Tal Shiar are involved then the stakes must be high. All evidence of Soji Asha's location point to the Borg Reclamation Site located within Romulan space near the planet Terix. [synthetics_hugh.GetName][synthetics_sevenofnine.GetName] offer their services to help complete the mission claiming that the Zhat Vash have been operating secretive missions on the Borg Artifact, which has been putting the lives of the ex-Borg and scientists their at risk.</p>
+
+<p>The next stop on the adventure is clear.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Country flag <em>"fenris_zhatvash_agents"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "fenris zhatvash agents":</strong><ul>
+  <li>Destroy country: yes</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>We must negotiate access to the Terix system.</li>
+<li>Hugh to the rescue!</li>
+</ol>
+
+<h2>Option 1 of 2: We must negotiate access to the Terix system.</h2>
+
+<p>Button text key: <code>STH_synthetics.25.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"freecloudBattle_1"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.26.html">STH_synthetics.26</a> after 3 days</li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"synthetics_sevenofnine"</em> is set</li></ul></li>
+    <li>Exile leader as: synthetics_fenris_exile</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"fenris_zhatvash_agents"</em> is set</li></ul></li>
+    <li>Destroy country: yes</li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Fleet flag <em>"freecloudBattle_fenris"</em> is set</li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li>
+    <li>Delete Fleet: THIS</li>
+    <li><strong>The owner:</strong><ul>
+      <li>Set variable <em>"la_sirena_crew"</em> = 1</li>
+      <li><strong>Add Event Chain Counter:</strong><ul>
+        <li>Event Chain: Picard 1 Chain</li>
+        <li>Counter: Crew Recruited</li>
+        <li><code>amount = 1</code></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.26.html"><code>STH_synthetics.26</code></a></li>
+</ul>
+
+<h2>Option 2 of 2: Hugh to the rescue!</h2>
+
+<p>Button text key: <code>STH_synthetics.25.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"freecloudBattle_2"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.26.html">STH_synthetics.26</a> after 3 days</li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"synthetics_hugh"</em> is set</li></ul></li>
+    <li>Exile leader as: synthetics_fenris_exile</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"fenris_zhatvash_agents"</em> is set</li></ul></li>
+    <li>Destroy country: yes</li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Fleet flag <em>"freecloudBattle_fenris"</em> is set</li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li>
+    <li>Delete Fleet: THIS</li>
+    <li><strong>The owner:</strong><ul>
+      <li>Set variable <em>"la_sirena_crew"</em> = 1</li>
+      <li><strong>Add Event Chain Counter:</strong><ul>
+        <li>Event Chain: Picard 1 Chain</li>
+        <li>Counter: Crew Recruited</li>
+        <li><code>amount = 1</code></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.26.html"><code>STH_synthetics.26</code></a></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_fleet_destroyed_perp</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.26.html"><code>STH_synthetics.26</code></a> - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.25.html">La Sirena victorious</a> (<code>STH_synthetics.25</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.25.html">La Sirena victorious</a> (<code>STH_synthetics.25</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.26.html"><code>STH_synthetics.26</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.28.html">The Impossible Box</a> (<code>STH_synthetics.28</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.29.html">Incoming Transmission</a> (<code>STH_synthetics.29</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.30.html">The Impossible Box</a> (<code>STH_synthetics.30</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.31.html">The Impossible Box</a> (<code>STH_synthetics.31</code>)</li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>picard_1_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>crew_recruited</code> (goal 5)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_LaSirena</code></li>
+<li><strong>Source file:</strong> <code>STH_picard_1_event_chains.txt</code></li>
+<li><strong>Other events referring to it (8):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.3.html">A mysterious contact</a> (<code>STH_synthetics.3</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.6.html">Dahj Asha Recruited</a> (<code>STH_synthetics.6</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.20.html">[admonition_scientist_exile_2.GetName] recruited</a> (<code>STH_synthetics.20</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.32.html">Soji Asha Recruited</a> (<code>STH_synthetics.32</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.35.html">Broken Pieces</a> (<code>STH_synthetics.35</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.41.html">Zhat Vash: Day of Annihilation</a> (<code>STH_synthetics.41</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.56.html">Day of Annihilation</a> (<code>STH_synthetics.56</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">The End is the Beginning</a> (<code>STH_synthetics.103</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

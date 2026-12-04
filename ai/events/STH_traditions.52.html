@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Every Man Has His Price - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_traditions.52.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Every Man Has His Price</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_traditions.52</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-traditions.html">Events &gt; STH_traditions</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_traditions&amp;selectedEvent=STH_traditions.52">https://www.stnewhorizons.org/events.html?namespace=STH_traditions&amp;selectedEvent=STH_traditions.52</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_traditions</code> (faction: generic, category: misc, 22 events)</li>
+<li><strong>Title:</strong> Every Man Has His Price (text key <code>STH_traditions.52.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ferengi_ship</code> (<a href="https://www.stnewhorizons.org/pictures/ferengi_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tradition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Now down to business, a bribe is only as successful as the amount of Latinum willing to be gambled.</p>
+
+<p>Should we gamble high or low in our attempt to obtain this intel.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"ferengi_alliance"</em> is set</li>
+<li>Has Active Tradition: Every Man Has His Price OR Has adopted tradition <strong>Every Man Has His Price</strong></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Prepare a small bribe.</li>
+<li>Prepare a medium bribe.</li>
+<li>Prepare a large bribe.</li>
+<li>There is no profit in this venture.</li>
+</ol>
+
+<h2>Option 1 of 4: Prepare a small bribe.</h2>
+
+<p>Button text key: <code>STH_traditions.52.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Latinum: Amount: more than 50</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum -50</li>
+<li>Set country flag <em>"bribe_country_low"</em> (30 days)</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_traditions.53.html">STH_traditions.53</a> after 2 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_traditions.53.html"><code>STH_traditions.53</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>bribe_country_low</code></p>
+
+<h2>Option 2 of 4: Prepare a medium bribe.</h2>
+
+<p>Button text key: <code>STH_traditions.52.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Latinum: Amount: more than 100</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Latinum Cost: <strong>yes</strong></li>
+<li>Set country flag <em>"bribe_country_med"</em> (30 days)</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_traditions.53.html">STH_traditions.53</a> after 2 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_traditions.53.html"><code>STH_traditions.53</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>bribe_country_med</code></p>
+
+<h2>Option 3 of 4: Prepare a large bribe.</h2>
+
+<p>Button text key: <code>STH_traditions.52.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Latinum: Amount: more than 150</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum -150</li>
+<li>Set country flag <em>"bribe_country_high"</em> (30 days)</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_traditions.53.html">STH_traditions.53</a> after 2 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_traditions.53.html"><code>STH_traditions.53</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>bribe_country_high</code></p>
+
+<h2>Option 4 of 4: There is no profit in this venture.</h2>
+
+<p>Button text key: <code>STH_traditions.52.d</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_traditions.51.html">Every Man Has His Price</a> (<code>STH_traditions.51</code>) - via option 1 "Send them to [bribe_country_1.GetName].", option 2 "Send them to [bribe_country_2.GetName].", option 3 "Send them to [bribe_country_3.GetName]."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_traditions.53.html"><code>STH_traditions.53</code></a> - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_traditions.50.html">Every Man Has His Price</a> (<code>STH_traditions.50</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_traditions.50.html">Every Man Has His Price</a> (<code>STH_traditions.50</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_traditions.51.html">Every Man Has His Price</a> (<code>STH_traditions.51</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_traditions.52.html">Every Man Has His Price</a> (<code>STH_traditions.52</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_traditions.53.html"><code>STH_traditions.53</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_traditions.54.html">Bribe Successful</a> (<code>STH_traditions.54</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_traditions.55.html">Bribe Failed</a> (<code>STH_traditions.55</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>bribe_country_high</code>, <code>bribe_country_low</code>, <code>bribe_country_med</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

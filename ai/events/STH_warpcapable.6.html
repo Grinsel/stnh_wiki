@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Pre-Warp Cultures - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.6.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Pre-Warp Cultures</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_warpcapable.6</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-warpcapable.html">Events &gt; STH_warpcapable</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&amp;selectedEvent=STH_warpcapable.6">https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&amp;selectedEvent=STH_warpcapable.6</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_warpcapable</code> (faction: generic, category: war, 49 events)</li>
+<li><strong>Title:</strong> Pre-Warp Cultures (text key <code>STH_warpcapable.6.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_medieval_alien_civilization</code> (<a href="https://www.stnewhorizons.org/pictures/medieval_alien_civilization.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_warp_capable_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>This civilisation has not yet left their homeworld and developed faster than light capabilities, and whilst their potential is limitless right now they need to progress on their own journey towards leaving their own planet and beyond if they are to ever influence the wider galaxy.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"warpcapable_age"</em> is set</li>
+    <li>Country type is <strong>Warp Capable</strong></li>
+    <li>Country type is <strong>Agency</strong></li>
+    <li>Country type is <strong>Great House</strong></li>
+    <li>Country type is <strong>Science Ship</strong></li>
+    <li>Country type is <strong>Shipyard</strong></li>
+    <li>Country type is <strong>Future Agency</strong></li>
+    <li>Country type is <strong>Neutral Zone</strong></li>
+    <li>Country type is <strong>Demilitarized Zone</strong></li>
+    <li>Country flag <em>"starfleet_utopia_planetia_country"</em> is set</li>
+    <li>Country flag <em>"terran_utopia_shipyards_country"</em> is set</li>
+    <li>Country flag <em>"klingon_science_country"</em> is set</li>
+    <li>Country flag <em>"romulan_science_country"</em> is set</li>
+    <li>Country flag <em>"dominion_science_country"</em> is set</li>
+    <li>Country flag <em>"starfleet_naval_museum_country"</em> is set</li>
+    <li>Country flag <em>"terran_naval_museum_country"</em> is set</li>
+    <li>Country flag <em>"praetorian_naval_museum_country"</em> is set</li>
+    <li>Country flag <em>"klingon_war_museum_country"</em> is set</li>
+    <li>Country flag <em>"undine_vanguard"</em> is set</li>
+    <li>Country flag <em>"the_borg_collective"</em> is set</li>
+    <li>Country flag <em>"trill_symbiosis_commission"</em> is set</li>
+    <li>Country flag <em>"andine_illuminatus"</em> is set</li>
+    <li>Country flag <em>"q_continuum"</em> is set</li>
+    <li>Country flag <em>"andromeda_vanguard_attack_country"</em> is set</li>
+    <li>Country flag <em>"andromeda_invaders"</em> is set</li>
+    <li>Is Mercenary: <strong>yes</strong></li>
+    <li>Country type is <strong>Enclave</strong></li></ul></li></ul></li>
+<li><strong>THIS:</strong><ul>
+  <li>Is Infester: OR Is not an Assimilator</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"warp_cap_contact_empire"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_first_contact.1002.html"><code>STH_first_contact.1002</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_first_contact.1002.html"><code>STH_first_contact.1002</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_first_contact.1002.html"><code>STH_first_contact.1002</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.6.html">Pre-Warp Cultures</a> (<code>STH_warpcapable.6</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

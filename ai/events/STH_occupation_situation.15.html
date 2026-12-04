@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Report from Bajor - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.15.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Report from Bajor</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_occupation_situation.15</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.html">Events &gt; STH_occupation_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.15">https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.15</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_occupation_situation</code> (faction: dominion, category: misc, 95 events)</li>
+<li><strong>Title:</strong> Report from Bajor (text key <code>STH_occupation_situation.15.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>cardassian_station_room</code> (<a href="https://www.stnewhorizons.org/pictures/cardassian_station_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_occupation_situation_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Greetings [Root.GetLeaderTitle] [Root.GetLeaderName], I bring you the latest progress report from our operations on Bajor and I am pleased to say that all is going well, production targets are being met and the locals are providing little resistance. Bajor continues to be a rich source of resource for Cardassia.</p>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Greetings [Root.GetLeaderTitle] [Root.GetLeaderName], I bring you the latest progress report from our operations on Bajor and we continue to see a rich production of minerals and food from our mining operations across the planet, with our production targets being consistently met. Our contacts within the Obsidian Order have started to report signs of malconent from the locals, but they remain unfocused and mostly just noise.</p>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Time for another report [Root.GetLeaderTitle] [Root.GetLeaderName], whilst operations continue with typical Cardassian efficiency the ungrateful locals continue to cause some... minor concerns, nothing that our local troops cannot handle, but it has hampered some of our production targets.</p>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>I have little time for this [Root.GetLeaderTitle] [Root.GetLeaderName], but as requested the local insurgents continue to make a nuisance of themselves, nothing that we cannot handle, but had I been given the funding required I would have quite easily dispatched these Bajoran pesks. The complete pacification of the native population maybe our most effective solution...</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+<li>Is player-controlled</li>
+<li><strong>Not:</strong> Country flag <em>"situation_bajoran_occupation_prefect_no"</em> is set</li>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+  <li>Remember this as target <em>"bajor_target"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has trait <strong>Cardassian Prefect</strong></li></ul></li>
+  <li>Remember this as target <em>"bajoran_occupation_prefect"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Collect Resource Shipment.</li>
+<li>Change Prefect.</li>
+<li>Close Report.</li>
+</ol>
+
+<h2>Option 1 of 3: Collect Resource Shipment.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.15.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.17.html">STH_occupation_situation.17</a></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.17.html">Harvest Resources</a> (<code>STH_occupation_situation.17</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Change Prefect.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.15.g</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.16.html">STH_occupation_situation.16</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.16.html">A New Bajoran Prefect</a> (<code>STH_occupation_situation.16</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Close Report.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.15.h</code></p>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_five_year_pulse_country</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.17.html">Harvest Resources</a> (<code>STH_occupation_situation.17</code>) - via option 2 "Back."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.16.html">A New Bajoran Prefect</a> (<code>STH_occupation_situation.16</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.17.html">Harvest Resources</a> (<code>STH_occupation_situation.17</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.15.html">Report from Bajor</a> (<code>STH_occupation_situation.15</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.15.html">Report from Bajor</a> (<code>STH_occupation_situation.15</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.16.html">A New Bajoran Prefect</a> (<code>STH_occupation_situation.16</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.17.html">Harvest Resources</a> (<code>STH_occupation_situation.17</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.18.html">Resource Collection</a> (<code>STH_occupation_situation.18</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.19.html">Resource Collection</a> (<code>STH_occupation_situation.19</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.20.html">STH_occupation_situation.20.name</a> (<code>STH_occupation_situation.20</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.21.html">STH_occupation_situation.21.name</a> (<code>STH_occupation_situation.21</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

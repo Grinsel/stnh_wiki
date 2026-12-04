@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Klingon High Council - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1510.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Klingon High Council</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics.1510</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.html">Events &gt; STH_klingon_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1510">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1510</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics</code> (faction: klingon, category: misc, 58 events)</li>
+<li><strong>Title:</strong> Klingon High Council (text key <code>STH_klingon_mechanics.1510.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Feuds between the Empire and the Great Houses rob all involved of a chance for glory and honour, we should look to end the discord between the High Council and one of our Great Houses.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has valid civic: <strong>Great Houses</strong></li>
+<li>Has Active Tradition: Great House Traditions Finished</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Great House</strong></li>
+    <li><strong>Opinion Level:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Level: fewer than neutral</li></ul></li></ul></li>
+  <li>Remember this as target <em>"angry_house_01"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Great House</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Target "angry house 01" exists AND Is the same as Target "angry house 01"</li></ul></li>
+    <li><strong>Opinion Level:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Level: fewer than neutral</li></ul></li></ul></li>
+  <li>Remember this as target <em>"angry_house_02"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Great House</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Target "angry house 01" exists AND Is the same as Target "angry house 01"</li>
+      <li>Target "angry house 02" exists AND Is the same as Target "angry house 02"</li></ul></li>
+    <li><strong>Opinion Level:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Level: fewer than neutral</li></ul></li></ul></li>
+  <li>Remember this as target <em>"angry_house_03"</em></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Mend the relationship with [angry_house_01.GetName].</li>
+<li>Mend the relationship with [angry_house_02.GetName].</li>
+<li>Mend the relationship with [angry_house_03.GetName].</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 4: Mend the relationship with [angry_house_01.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1510.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Unity: Amount: at least 1000</li>
+<li>Has Influence: Amount: at least 500</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "angry house 01" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -1000, Influence -500</li>
+<li>Set country flag <em>"tr_great_houses_finish_cooldown"</em> (3600 days)</li>
+<li><strong>Target "angry house 01":</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a small dishonour</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a small dishonour</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a medium dishonour</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a medium dishonour</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a large dishonour</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a large dishonour</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Empire Sided against Us</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Empire Sided against Us</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Large insult to our honour</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Large insult to our honour</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Empire led us to defeat</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Empire led us to defeat</li></ul></li></ul></li>
+  <li>Add Large House Loyalty: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>tr_great_houses_finish_cooldown</code></p>
+
+<h2>Option 2 of 4: Mend the relationship with [angry_house_02.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1510.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Unity: Amount: at least 1000</li>
+<li>Has Influence: Amount: at least 500</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "angry house 02" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -1000, Influence -500</li>
+<li>Set country flag <em>"tr_great_houses_finish_cooldown"</em> (3600 days)</li>
+<li><strong>Target "angry house 02":</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a small dishonour</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a small dishonour</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a medium dishonour</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a medium dishonour</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a large dishonour</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a large dishonour</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Empire Sided against Us</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Empire Sided against Us</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Large insult to our honour</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Large insult to our honour</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Empire led us to defeat</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Empire led us to defeat</li></ul></li></ul></li>
+  <li>Add Large House Loyalty: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>tr_great_houses_finish_cooldown</code></p>
+
+<h2>Option 3 of 4: Mend the relationship with [angry_house_03.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1510.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Unity: Amount: at least 1000</li>
+<li>Has Influence: Amount: at least 500</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "angry house 03" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -1000, Influence -500</li>
+<li>Set country flag <em>"tr_great_houses_finish_cooldown"</em> (3600 days)</li>
+<li><strong>Target "angry house 03":</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a small dishonour</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a small dishonour</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a medium dishonour</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a medium dishonour</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a large dishonour</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Suffered a large dishonour</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Empire Sided against Us</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Empire Sided against Us</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Large insult to our honour</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Large insult to our honour</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Empire led us to defeat</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Empire led us to defeat</li></ul></li></ul></li>
+  <li>Add Large House Loyalty: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>tr_great_houses_finish_cooldown</code></p>
+
+<h2>Option 4 of 4: Back.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1504.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">STH_klingon_mechanics.1010</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>) - via option 7 "Repair relationship with House."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1600</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1510.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1510</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>tr_great_houses_finish_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

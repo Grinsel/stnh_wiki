@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Unusual Asteroid Detected - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gamma.130.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Unusual Asteroid Detected</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gamma.130</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gamma.html">Events &gt; STH_gamma</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.130">https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.130</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gamma</code> (faction: generic, category: misc, 73 events)</li>
+<li><strong>Title:</strong> Unusual Asteroid Detected (text key <code>STH_gamma.130.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_Augments2</code> (<a href="https://www.stnewhorizons.org/pictures/augments2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_gamma_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"gamma_missions_recalled"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>25:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Set country flag <em>"asteroid_abandoned_mine"</em> (30 days)</li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Set country flag <em>"asteroid_abandoned_facility"</em> (30 days)</li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Set country flag <em>"asteroid_abandoned_colony_good"</em> (30 days)</li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Set country flag <em>"asteroid_abandoned_colony_bad"</em> (30 days)</li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Set country flag <em>"asteroid_abandoned_angry"</em> (30 days)</li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Set country flag <em>"asteroid_abandoned_smugglers"</em> (30 days)</li></ul></li></ul></li></ul></li>
+<li>Remember this as target <em>"gamma_ship_name"</em></li>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"gamma_leader_name"</em></li></ul></li>
+<li><strong>The fleet:</strong><ul>
+  <li>Remember this as target <em>"gamma_fleet_name"</em></li></ul></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>Gather the resources.</li>
+<li>Investigate the facility.</li>
+<li>Accept the invitation.</li>
+<li>Accept the invitation.</li>
+<li>We will leave you alone.</li>
+<li>Red Alert.</li>
+<li>Ignore and continue the mission.</li>
+</ol>
+
+<h2>Option 1 of 7: Gather the resources.</h2>
+
+<p>Button text key: <code>STH_gamma.130.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"asteroid_abandoned_mine"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+150 Add Experience</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>20:</strong><ul>
+      <li>Large Fixed Deuterium Reward: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Small Plus Fixed Alloys Reward: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Medium Fixed Topaline Reward: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Large Fixed Duranium Reward: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Large Fixed Dilithium Reward: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Medium Fixed Deuterium Reward: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Tiny Plus Fixed Alloys Reward: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Small Fixed Topaline Reward: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Medium Fixed Duranium Reward: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Medium Fixed Dilithium Reward: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_1"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 2: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_2"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 3: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 7: Investigate the facility.</h2>
+
+<p>Button text key: <code>STH_gamma.130.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"asteroid_abandoned_facility"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>80:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.131.html">STH_gamma.131</a> after 3 days</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.132.html">STH_gamma.132</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.131.html">Asteroid Facility</a> (<code>STH_gamma.131</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.132.html">Asteroid Facility</a> (<code>STH_gamma.132</code>)</li>
+</ul>
+
+<h2>Option 3 of 7: Accept the invitation.</h2>
+
+<p>Button text key: <code>STH_gamma.130.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"asteroid_abandoned_colony_good"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+150 Add Experience</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.133.html">STH_gamma.133</a> after 3 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.133.html">Asteroid Colony</a> (<code>STH_gamma.133</code>)</li>
+</ul>
+
+<h2>Option 4 of 7: Accept the invitation.</h2>
+
+<p>Button text key: <code>STH_gamma.130.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"asteroid_abandoned_colony_bad"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+400 Add Experience</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>80:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.134.html">STH_gamma.134</a> after 3 days</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.132.html">STH_gamma.132</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.132.html">Asteroid Facility</a> (<code>STH_gamma.132</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.134.html">Asteroid Colony</a> (<code>STH_gamma.134</code>)</li>
+</ul>
+
+<h2>Option 5 of 7: We will leave you alone.</h2>
+
+<p>Button text key: <code>STH_gamma.130.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"asteroid_abandoned_angry"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+50 Add Experience</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.134.html">STH_gamma.134</a> after 3 days</li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.135.html">STH_gamma.135</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.134.html">Asteroid Colony</a> (<code>STH_gamma.134</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.135.html">Asteroid Colony</a> (<code>STH_gamma.135</code>)</li>
+</ul>
+
+<h2>Option 6 of 7: Red Alert.</h2>
+
+<p>Button text key: <code>STH_gamma.130.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"asteroid_abandoned_smugglers"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>The fleet:</strong><ul>
+          <li>Num Ships: at least 4</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.136.html">STH_gamma.136</a> after 3 days</li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.137.html">STH_gamma.137</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.136.html">Fleet Under Attack</a> (<code>STH_gamma.136</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.137.html">Fleet Under Attack</a> (<code>STH_gamma.137</code>)</li>
+</ul>
+
+<h2>Option 7 of 7: Ignore and continue the mission.</h2>
+
+<p>Button text key: <code>STH_gamma.130.g</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_1"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 2: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_2"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 3: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_3"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">STH_gamma.400</a> after 360 days (random delay up to 30 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>)</li>
+</ul>
+
+<h2>Triggered By (9)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.101.html"><code>STH_gamma.101</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.102.html"><code>STH_gamma.102</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.103.html"><code>STH_gamma.103</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.201.html"><code>STH_gamma.201</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.202.html"><code>STH_gamma.202</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.203.html"><code>STH_gamma.203</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.301.html"><code>STH_gamma.301</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.302.html"><code>STH_gamma.302</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.303.html"><code>STH_gamma.303</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (8)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.131.html">Asteroid Facility</a> (<code>STH_gamma.131</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.132.html">Asteroid Facility</a> (<code>STH_gamma.132</code>) - from option 2, option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.133.html">Asteroid Colony</a> (<code>STH_gamma.133</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.134.html">Asteroid Colony</a> (<code>STH_gamma.134</code>) - from option 4, option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.135.html">Asteroid Colony</a> (<code>STH_gamma.135</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.136.html">Fleet Under Attack</a> (<code>STH_gamma.136</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.137.html">Fleet Under Attack</a> (<code>STH_gamma.137</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>) - from option 7</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 66 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.102.html"><code>STH_gamma.102</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.130.html">Unusual Asteroid Detected</a> (<code>STH_gamma.130</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>asteroid_abandoned_angry</code>, <code>asteroid_abandoned_colony_bad</code>, <code>asteroid_abandoned_colony_good</code>, <code>asteroid_abandoned_facility</code>, <code>asteroid_abandoned_mine</code>, <code>asteroid_abandoned_smugglers</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

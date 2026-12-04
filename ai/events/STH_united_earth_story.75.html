@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Expanse - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.75.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Expanse</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_united_earth_story.75</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.html">Events &gt; STH_united_earth_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&amp;selectedEvent=STH_united_earth_story.75">https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&amp;selectedEvent=STH_united_earth_story.75</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_united_earth_story</code> (faction: federation, category: story, 97 events)</li>
+<li><strong>Title:</strong> The Expanse (text key <code>STH_united_earth_story.75.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_expanseHatchery2</code> (<a href="https://www.stnewhorizons.org/pictures/expanseHatchery2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_united_earth_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>After several days the medical team is able to create a synthetic compound which neutralises the effects of the Insectoid pheromones, and restores the Captain to [xindi_probe_leader.GetHerHis] normal self.</p>
+
+<p>The Insectoid eggs begin to hatch, and Captain [xindi_probe_leader.GetName] is forced to decide how to proceed - leaving the infants on the surface or 'adopting' them aboard the ship.</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Leave the infants alone.</li>
+<li>Adopt the infants.</li>
+<li>Leave a buoy to signal the Insectoids.</li>
+</ol>
+
+<h2>Option 1 of 3: Leave the infants alone.</h2>
+
+<p>Button text key: <code>STH_united_earth_story.75.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"expanseDegraPersuaded"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.49.html">STH_united_earth_story.49</a> after 30 days (random delay up to 5 days)</li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.50.html">STH_united_earth_story.50</a> after 90 days (random delay up to 15 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.49.html">The Expanse</a> (<code>STH_united_earth_story.49</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.50.html">The Expanse</a> (<code>STH_united_earth_story.50</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Adopt the infants.</h2>
+
+<p>Button text key: <code>STH_united_earth_story.75.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"expanseHatcheryAdopted"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"expanseDegraPersuaded"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.49.html">STH_united_earth_story.49</a> after 30 days (random delay up to 5 days)</li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.50.html">STH_united_earth_story.50</a> after 90 days (random delay up to 15 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.49.html">The Expanse</a> (<code>STH_united_earth_story.49</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.50.html">The Expanse</a> (<code>STH_united_earth_story.50</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>expanseHatcheryAdopted</code></p>
+
+<h2>Option 3 of 3: Leave a buoy to signal the Insectoids.</h2>
+
+<p>Button text key: <code>STH_united_earth_story.75.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"expanseHatcheryNotified"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"expanseDegraPersuaded"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.49.html">STH_united_earth_story.49</a> after 30 days (random delay up to 5 days)</li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.50.html">STH_united_earth_story.50</a> after 90 days (random delay up to 15 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.49.html">The Expanse</a> (<code>STH_united_earth_story.49</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.50.html">The Expanse</a> (<code>STH_united_earth_story.50</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>expanseHatcheryNotified</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.73.html">The Expanse</a> (<code>STH_united_earth_story.73</code>) - via option 2 "Research a cure."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.49.html">The Expanse</a> (<code>STH_united_earth_story.49</code>) - from option 1, option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.50.html">The Expanse</a> (<code>STH_united_earth_story.50</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 43 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.html"><code>STH_united_earth_story.10</code></a>; this event is at depth 15.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.html"><code>STH_united_earth_story.10</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.14.html">Alien Probe</a> (<code>STH_united_earth_story.14</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.15.html">The Expanse</a> (<code>STH_united_earth_story.15</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.16.html">The Expanse</a> (<code>STH_united_earth_story.16</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.17.html">The Expanse</a> (<code>STH_united_earth_story.17</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.30.html">The Expanse</a> (<code>STH_united_earth_story.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.31.html">The Expanse</a> (<code>STH_united_earth_story.31</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.32.html">The Expanse</a> (<code>STH_united_earth_story.32</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.35.html">The Expanse</a> (<code>STH_united_earth_story.35</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.36.html">The Expanse</a> (<code>STH_united_earth_story.36</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.39.html">The Expanse</a> (<code>STH_united_earth_story.39</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.40.html">The Expanse</a> (<code>STH_united_earth_story.40</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.43.html">The Expanse</a> (<code>STH_united_earth_story.43</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.44.html">The Expanse</a> (<code>STH_united_earth_story.44</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.50.html">The Expanse</a> (<code>STH_united_earth_story.50</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.75.html">The Expanse</a> (<code>STH_united_earth_story.75</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>expanseHatcheryAdopted</code>, <code>expanseHatcheryNotified</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A Solid Cog - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3050.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A Solid Cog</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_flavour.3050</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.html">Events &gt; STH_dominion_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.3050">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.3050</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_flavour</code> (faction: dominion, category: misc, 120 events)</li>
+<li><strong>Title:</strong> A Solid Cog (text key <code>STH_dominion_flavour.3050.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_empireDominion</code> (<a href="https://www.stnewhorizons.org/pictures/dominion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Projections, charts, and figures - the lecture of the Vorta goes on and on, but we do not need their information. We can feel the disturbance and ripples in the Great Link that indicates something is not well. Beyond the figures, we know deep down that there is something fundamentally wrong in the [From.GetName] government.</p>
+
+<p>We do not know if it is sheer incompetence, inefficiency, or graft, but it is clear that actions must be taken. The Great Link has decided - we will appoint a Provincial Governor that we can trust to oversee the [From.GetName] and return them to the fold as functioning cogs in our great Dominion.</p>
+
+<p>Assigning a Provincial Governor to a Dominion member will remove the selected leader from your roster. For as long as it is assigned, the Dominion member will get a significant buff, dependant on the kind of leader you will assign. Only Vorta or Jem'Hadar leaders may be used as Provincial Governors.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Changeling Empire: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li>
+    <li><strong>The species:</strong><ul>
+      <li>Species class is <strong>Gene-Engineered</strong></li></ul></li></ul></li>
+  <li>Remember this as target <em>"JemHadarAdmiral"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Military Leader: <strong>yes</strong></li>
+    <li><strong>The species:</strong><ul>
+      <li>Species class is <strong>Gene-Engineered</strong></li></ul></li></ul></li>
+  <li>Remember this as target <em>"JemHadarGeneral"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader Class: Official</li>
+    <li><strong>The species:</strong><ul>
+      <li>Species class is <strong>Gene-Engineered</strong></li></ul></li></ul></li>
+  <li>Remember this as target <em>"VortaGovernor"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader Class: Scientist</li>
+    <li><strong>The species:</strong><ul>
+      <li>Species class is <strong>Gene-Engineered</strong></li></ul></li></ul></li>
+  <li>Remember this as target <em>"VortaScientist"</em></li></ul></li>
+</ul>
+
+<h2>Options (11)</h2>
+
+<ol>
+<li>Send Admiral [JemHadarAdmiral.GetName] to the [From.GetName].</li>
+<li>Requires a Jem'Hadar Admiral.</li>
+<li>Send General [JemHadarGeneral.GetName] to the [From.GetName].</li>
+<li>Requires a Jem'Hadar General.</li>
+<li>Send Governor [VortaGovernor.GetName] to the [From.GetName].</li>
+<li>Requires a Vorta Governor.</li>
+<li>Send Scientist [VortaScientist.GetName] to the [From.GetName].</li>
+<li>Requires a Vorta Scientist.</li>
+<li>Retrieve Provincial Governor from the [from.GetName].</li>
+<li>Revise List.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 11: Send Admiral [JemHadarAdmiral.GetName] to the [From.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3050.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>You can assign a Jem'Hadar Admiral as a Provincial Governor to the [From.GetName]. Only one leader of each type may be assigned to this empire at any given time. The Admiral will gain the Naval Attache buff. Provincial Governor - Naval Attache Ship Damage: +10% Shield Health: +10% Ship Health: +10%</em> (key <code>STH_dominion_flavour.3050.a.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>You can assign a Jem'Hadar Admiral as a Provincial Governor to the [From.GetName]. Only one leader of each type may be assigned to this empire at any given time. The Admiral will gain the Naval Attache buff. Provincial Governor - Naval Attache Ship Damage: +10% Shield Health: +10% Ship Health: +10%</li>
+<li>The source exists</li>
+<li>Target "JemHadarAdmiral" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"JemHadarAdmiral"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "JemHadarAdmiral" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "JemHadarAdmiral":</strong><ul>
+    <li>Set leader flag <em>"JemHadarAdmiral"</em></li>
+    <li>Exile leader as: JemHadarAdmiral</li></ul></li>
+  <li><strong>The source:</strong><ul>
+    <li><strong>Pick a random owned fleet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>The leader exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The leader:</strong><ul>
+          <li>Unassign leader</li></ul></li></ul></li>
+      <li>Remember this as target <em>"MemberStateFleet"</em></li></ul></li>
+    <li><strong>Target "MemberStateFleet":</strong><ul>
+      <li>Set Leader: JemHadarAdmiral</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is AI-controlled</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Apply modifier <strong>"Naval Attache Provincial Governor"</strong> for -1 days</li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li>Apply modifier <strong>"Naval Attache Provincial Governor"</strong> for -1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>JemHadarAdmiral</code></p>
+
+<h2>Option 2 of 11: Requires a Jem'Hadar Admiral.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3050.a2</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>You can assign a Jem'Hadar Admiral as a Provincial Governor to the [From.GetName]. Only one leader of each type may be assigned to this empire at any given time. The Admiral will gain the Naval Attache buff. Provincial Governor - Naval Attache Ship Damage: +10% Shield Health: +10% Ship Health: +10%</li>
+<li>The source exists</li>
+<li>Target "JemHadarAdmiral" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"JemHadarAdmiral"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Target "JemHadarAdmiral" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"JemHadarAdmiral"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 11: Send General [JemHadarGeneral.GetName] to the [From.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3050.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>You can assign a Jem'Hadar General as a Provincial Governor to the [From.GetName]. Only one leader of each type may be assigned to this empire at any given time. The General will gain the Military Attache buff. Provincial Governor - Military Attache Army Damage: +33% Army Health: +33%</em> (key <code>STH_dominion_flavour.3050.b.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>You can assign a Jem'Hadar General as a Provincial Governor to the [From.GetName]. Only one leader of each type may be assigned to this empire at any given time. The General will gain the Military Attache buff. Provincial Governor - Military Attache Army Damage: +33% Army Health: +33%</li>
+<li>The source exists</li>
+<li>Target "JemHadarGeneral" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"JemHadarGeneral"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "JemHadarGeneral" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>Clone a leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li><strong>Target:</strong> event_target:JemHadarGeneral</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set leader flag <em>"JemHadarGeneral"</em></li>
+        <li><strong>Target "JemHadarGeneral":</strong><ul>
+          <li><strong>Kill leader:</strong><ul>
+            <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is AI-controlled</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Apply modifier <strong>"Army Attache Provincial Governor"</strong> for -1 days</li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li>Apply modifier <strong>"Army Attache Provincial Governor"</strong> for -1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>JemHadarGeneral</code></p>
+
+<h2>Option 4 of 11: Requires a Jem'Hadar General.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3050.b2</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>You can assign a Jem'Hadar General as a Provincial Governor to the [From.GetName]. Only one leader of each type may be assigned to this empire at any given time. The General will gain the Military Attache buff. Provincial Governor - Military Attache Army Damage: +33% Army Health: +33%</li>
+<li>The source exists</li>
+<li>Target "JemHadarGeneral" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"JemHadarGeneral"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Target "JemHadarGeneral" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"JemHadarGeneral"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 11: Send Governor [VortaGovernor.GetName] to the [From.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3050.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>You can assign a Vorta Governor as a Provincial Governor to the [From.GetName]. Only one leader of each type may be assigned to this empire at any given time. The Governor will gain the Chief Administrator buff. Provincial Governor - Chief Administrator Minerals: +15% Energy: +15%</em> (key <code>STH_dominion_flavour.3050.c.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>You can assign a Vorta Governor as a Provincial Governor to the [From.GetName]. Only one leader of each type may be assigned to this empire at any given time. The Governor will gain the Chief Administrator buff. Provincial Governor - Chief Administrator Minerals: +15% Energy: +15%</li>
+<li>The source exists</li>
+<li>Target "VortaGovernor" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"VortaGovernor"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "VortaGovernor" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>Clone a leader:</strong><ul>
+      <li>Class: Official</li>
+      <li><strong>Target:</strong> event_target:VortaGovernor</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set leader flag <em>"VortaGovernor"</em></li>
+        <li><strong>Target "VortaGovernor":</strong><ul>
+          <li><strong>Kill leader:</strong><ul>
+            <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is AI-controlled</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Apply modifier <strong>"Chief Executive Officer Provincial Governor"</strong> for -1 days</li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li>Apply modifier <strong>"Chief Administrator Provincial Governor"</strong> for -1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>VortaGovernor</code></p>
+
+<h2>Option 6 of 11: Requires a Vorta Governor.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3050.c2</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>You can assign a Vorta Governor as a Provincial Governor to the [From.GetName]. Only one leader of each type may be assigned to this empire at any given time. The Governor will gain the Chief Administrator buff. Provincial Governor - Chief Administrator Minerals: +15% Energy: +15%</li>
+<li>The source exists</li>
+<li>Target "VortaGovernor" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"VortaGovernor"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Target "VortaGovernor" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"VortaGovernor"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 7 of 11: Send Scientist [VortaScientist.GetName] to the [From.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3050.d</code></p>
+
+<p><strong>Tooltip:</strong> <em>You can assign a Vorta Scientist as a Provincial Governor to the [From.GetName]. Only one leader of each type may be assigned to this empire at any given time. The Scientist will gain the Proctor buff. Provincial Governor - Proctor Global Research: +15%</em> (key <code>STH_dominion_flavour.3050.d.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>You can assign a Vorta Scientist as a Provincial Governor to the [From.GetName]. Only one leader of each type may be assigned to this empire at any given time. The Scientist will gain the Proctor buff. Provincial Governor - Proctor Global Research: +15%</li>
+<li>The source exists</li>
+<li>Target "VortaScientist" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"VortaScientist"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "VortaScientist" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>Clone a leader:</strong><ul>
+      <li>Class: Scientist</li>
+      <li><strong>Target:</strong> event_target:VortaScientist</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set leader flag <em>"VortaScientist"</em></li>
+        <li><strong>Target "VortaScientist":</strong><ul>
+          <li><strong>Kill leader:</strong><ul>
+            <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is AI-controlled</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Apply modifier <strong>"Proctor Provincial Governor"</strong> for -1 days</li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li>Apply modifier <strong>"Proctor Provincial Governor"</strong> for -1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>VortaScientist</code></p>
+
+<h2>Option 8 of 11: Requires a Vorta Scientist.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3050.d2</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>You can assign a Vorta Scientist as a Provincial Governor to the [From.GetName]. Only one leader of each type may be assigned to this empire at any given time. The Scientist will gain the Proctor buff. Provincial Governor - Proctor Global Research: +15%</li>
+<li>The source exists</li>
+<li>Target "VortaScientist" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"VortaScientist"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Target "VortaScientist" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"VortaScientist"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 9 of 11: Retrieve Provincial Governor from the [from.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3050.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>The source exists</li>
+<li><strong>The source:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"JemHadarAdmiral"</em> is set OR Leader flag <em>"JemHadarGeneral"</em> is set OR Leader flag <em>"VortaGovernor"</em> is set OR Leader flag <em>"VortaScientist"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3051.html">STH_dominion_flavour.3051</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3051.html">Solid Workings</a> (<code>STH_dominion_flavour.3051</code>)</li>
+</ul>
+
+<h2>Option 10 of 11: Revise List.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3050.y</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3050.html">STH_dominion_flavour.3050</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3050.html">A Solid Cog</a> (<code>STH_dominion_flavour.3050</code>)</li>
+</ul>
+
+<h2>Option 11 of 11: Back.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3050.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">STH_dominion_flavour.3001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>)</li>
+</ul>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>) - via option 6 "Leader Expeditions to [from.GetName]."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3050.html">A Solid Cog</a> (<code>STH_dominion_flavour.3050</code>) - via option 10 "Revise List."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3051.html">Solid Workings</a> (<code>STH_dominion_flavour.3051</code>) - via option 5 "Back."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>) - from option 11</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3050.html">A Solid Cog</a> (<code>STH_dominion_flavour.3050</code>) - from option 10</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3051.html">Solid Workings</a> (<code>STH_dominion_flavour.3051</code>) - from option 9</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 14.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.550.html"><code>STH_onaction.550</code></a></li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.html">The Great Link</a> (<code>STH_dominion_flavour.1001</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3000.html">On the Subject of Solids</a> (<code>STH_dominion_flavour.3000</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3050.html">A Solid Cog</a> (<code>STH_dominion_flavour.3050</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>JemHadarAdmiral</code>, <code>JemHadarGeneral</code>, <code>VortaGovernor</code>, <code>VortaScientist</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

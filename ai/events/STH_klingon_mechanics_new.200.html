@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_klingon_mechanics_new.200 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.200.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_klingon_mechanics_new.200</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics_new.200</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.html">Events &gt; STH_klingon_mechanics_new</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.200">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.200</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics_new</code> (faction: klingon, category: misc, 54 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics2.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has valid civic: <strong>Great Houses</strong></li>
+<li><strong>FROM:</strong><ul>
+  <li>Leader Class: Scientist OR Leader Class: Commander OR Leader Class: Official OR Leader Class: Legendary Leader</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_selected"</em> is set</li>
+    <li>Leader flag <em>"gowronLeader"</em> is set</li>
+    <li>Has trait <strong>House of M'rek</strong></li>
+    <li>Has trait <strong>House of Duras</strong></li>
+    <li>Has trait <strong>House of Mogh</strong></li>
+    <li>Has trait <strong>House of Martok</strong></li>
+    <li>Has trait <strong>House of Antaak</strong></li>
+    <li>Has trait <strong>House of Konjah</strong></li>
+    <li>Has trait <strong>House of Kor</strong></li>
+    <li>Has trait <strong>House of Koloth</strong></li>
+    <li>Has trait <strong>House of Kang</strong></li>
+    <li>Has trait <strong>House of D'Ghor</strong></li>
+    <li>Has trait <strong>House of K'mpec</strong></li>
+    <li>Has trait <strong>House of Gorkon</strong></li>
+    <li>Has trait <strong>House of T'kuvma</strong></li>
+    <li>Has trait <strong>House of Noggra</strong></li>
+    <li>Has trait <strong>House of Palkar</strong></li>
+    <li>Has trait <strong>House of Targesh</strong></li>
+    <li>Has trait <strong>House of Vrag</strong></li>
+    <li>Has trait <strong>House of K'toh-maag</strong></li>
+    <li>Has trait <strong>House of Kruge</strong></li>
+    <li>Has trait <strong>House of Gowron</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1000</code></li>
+        <li>Leader flag <em>"leader_klingon_house_selected"</em> is set</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_mrek"</em></li>
+      <li>Gain trait: <strong>House of M'rek</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_duras"</em></li>
+      <li>Gain trait: <strong>House of Duras</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_mogh"</em></li>
+      <li>Gain trait: <strong>House of Mogh</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_martok"</em></li>
+      <li>Gain trait: <strong>House of Martok</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_antaak"</em></li>
+      <li>Gain trait: <strong>House of Antaak</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_mokai"</em></li>
+      <li>Gain trait: <strong>House of Mo'Kai</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_konjah"</em></li>
+      <li>Gain trait: <strong>House of Konjah</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_kor"</em></li>
+      <li>Gain trait: <strong>House of Kor</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_koloth"</em></li>
+      <li>Gain trait: <strong>House of Koloth</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_kang"</em></li>
+      <li>Gain trait: <strong>House of Kang</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_dgor"</em></li>
+      <li>Gain trait: <strong>House of D'Ghor</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_kmpec"</em></li>
+      <li>Gain trait: <strong>House of K'mpec</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_gorkon"</em></li>
+      <li>Gain trait: <strong>House of Gorkon</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_tkuvma"</em></li>
+      <li>Gain trait: <strong>House of T'kuvma</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_noggra"</em></li>
+      <li>Gain trait: <strong>House of Noggra</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_palkar"</em></li>
+      <li>Gain trait: <strong>House of Palkar</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_targesh"</em></li>
+      <li>Gain trait: <strong>House of Targesh</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_vrag"</em></li>
+      <li>Gain trait: <strong>House of Vrag</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_ktohmaag"</em></li>
+      <li>Gain trait: <strong>House of K'toh-maag</strong></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Set leader flag <em>"leader_klingon_house_kruge"</em></li>
+      <li>Gain trait: <strong>House of Kruge</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_leader_spawned</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>leader_klingon_house_antaak</code>, <code>leader_klingon_house_dgor</code>, <code>leader_klingon_house_duras</code>, <code>leader_klingon_house_gorkon</code>, <code>leader_klingon_house_kang</code>, <code>leader_klingon_house_kmpec</code>, <code>leader_klingon_house_koloth</code>, <code>leader_klingon_house_konjah</code>, <code>leader_klingon_house_kor</code>, <code>leader_klingon_house_kruge</code>, <code>leader_klingon_house_ktohmaag</code>, <code>leader_klingon_house_martok</code>, <code>leader_klingon_house_mogh</code>, <code>leader_klingon_house_mokai</code>, <code>leader_klingon_house_mrek</code>, <code>leader_klingon_house_noggra</code>, <code>leader_klingon_house_palkar</code>, <code>leader_klingon_house_targesh</code>, <code>leader_klingon_house_tkuvma</code>, <code>leader_klingon_house_vrag</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

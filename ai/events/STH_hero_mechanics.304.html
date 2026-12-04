@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>From now on, I'll make sure to give you special attention - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.304.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>From now on, I'll make sure to give you special attention</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mechanics.304</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.html">Events &gt; STH_hero_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.304">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.304</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mechanics</code> (faction: generic, category: misc, 60 events)</li>
+<li><strong>Title:</strong> From now on, I'll make sure to give you special attention (text key <code>STH_hero_mechanics.304.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>starfleetfuture_room</code> (<a href="https://www.stnewhorizons.org/pictures/starfleetfuture_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>While under fire the [FromFrom.GetName]'s command crew was incapacitated, Jack Ransom was the man to step up, take the Captain's Chair, and guide the [FromFrom.GetName] to victory!</p>
+
+<p>His actions under fire have earned him a recommendation and a leadership position within the fleet.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Having been sent on an away mission to deliver a sacred item to a fractious colony that went wrong, Jack Ransom repaid his Captain [From.GetName]'s faith in him by winning his trial by combat and delivering an impassioned speech calling out the Federation's ideals and in the process earning himself a promotion.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>no</strong></li>
+    <li>Years passed: at least 235</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>yes</strong></li>
+    <li>Years passed: at least 85</li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"jackransom"</em> is set</li></ul></li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"jackransom_spawned"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"sth_hero_leader_ransom_battle"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>FromFrom:</strong><ul>
+    <li><strong>The leader:</strong><ul>
+      <li>Remember this as target <em>"temp_leader"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"sth_hero_leader_ransom_level"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>From:</strong><ul>
+    <li>Remember this as target <em>"temp_leader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Promote the Officer.</li>
+<li>Remain in current role.</li>
+</ol>
+
+<h2>Option 1 of 2: Promote the Officer.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.302.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Tng Era: <strong>no</strong></li>
+  <li>Target "humanSpecies" exists</li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li><strong>Not:</strong> Country flag <em>"jackransom_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Jack Ransom</li>
+    <li>Gender: Male</li>
+    <li>+35 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:EarthLunaPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Cautious</li>
+      <li>Trait: Renowned Athlete</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"jackransom"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: Jack Ransom</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2341</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"jackransom_spawned"</em></li>
+  <li><em>Log: "Ransom Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Tng Era: <strong>yes</strong></li>
+  <li>Target "humanSpecies" exists</li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li><strong>Not:</strong> Country flag <em>"jackransom_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Jack Ransom</li>
+    <li>Gender: Male</li>
+    <li>+35 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:EarthLunaPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Cautious</li>
+      <li>Trait: Renowned Athlete</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"jackransom"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: Jack Ransom</li>
+      <li><strong>Change Leader Birthday2:</strong><ul>
+        <li>BIRTHDAY: 2341</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"jackransom_spawned"</em></li>
+  <li><em>Log: "Ransom Spawned"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>jackransom</code>, <code>jackransom_spawned</code></p>
+
+<h2>Option 2 of 2: Remain in current role.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.302.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"jackransom_spawned_rejected"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>jackransom_spawned_rejected</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.300.html"><code>STH_hero_mechanics.300</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.301.html"><code>STH_hero_mechanics.301</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.300.html"><code>STH_hero_mechanics.300</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.300.html"><code>STH_hero_mechanics.300</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.302.html">Michael Eddington</a> (<code>STH_hero_mechanics.302</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.303.html">Hey, batter, batter, batter, batter, batter</a> (<code>STH_hero_mechanics.303</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.304.html">From now on, I'll make sure to give you special attention</a> (<code>STH_hero_mechanics.304</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.305.html">I've dreamed of this for so long. Eject.</a> (<code>STH_hero_mechanics.305</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.306.html">Congratulations, you look like a scratching post</a> (<code>STH_hero_mechanics.306</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.307.html">Vulcan as a...</a> (<code>STH_hero_mechanics.307</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.301.html"><code>STH_hero_mechanics.301</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>jackransom</code>, <code>jackransom_spawned</code>, <code>jackransom_spawned_rejected</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

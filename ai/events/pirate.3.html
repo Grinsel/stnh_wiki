@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>pirate.3 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/pirate.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>pirate.3</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>pirate.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/pirate.html">Events &gt; pirate</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=pirate&amp;selectedEvent=pirate.3">https://www.stnewhorizons.org/events.html?namespace=pirate&amp;selectedEvent=pirate.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>pirate</code> (faction: generic, category: misc, 27 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>pirate_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The owner exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Is a normal country</li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is the homeworld</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"outer_system_mining_stations_constructed"</em> is set</li>
+    <li>Country flag <em>"birth_of_piracy"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"outer_system_mining_stations"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set variable <em>"outer_system_mining_stations"</em> = 1</li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Set variable <em>"outer_system_mining_stations"</em> = 1</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Set variable <em>"outer_system_mining_stations"</em> = [object Object]</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"outer_system_mining_stations_constructed"</em></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>owner = {
+    if = {
+        limit = {
+            NOT = {
+                check_variable = {
+                    which = outer_system_mining_stations
+                    value &gt; 0
+                }
+            }
+        }
+        set_variable = {
+            which = outer_system_mining_stations
+            value = 1
+        }
+    }
+    else = {
+        change_variable = {
+            which = outer_system_mining_stations
+            value = 1
+        }
+    }
+    if = {
+        limit = {
+            check_variable = {
+                which = outer_system_mining_stations
+                value &gt; 4
+            }
+        }
+        set_country_flag = outer_system_mining_stations_constructed
+    }
+}</code></pre>
+
+<h2>Flags set by this event</h2>
+
+<p><code>outer_system_mining_stations_constructed</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

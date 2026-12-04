@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The local branch office was helpful! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.725.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The local branch office was helpful!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relic_hunters.725</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.html">Events &gt; STH_relic_hunters</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.725">https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.725</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relic_hunters</code> (faction: generic, category: misc, 146 events)</li>
+<li><strong>Title:</strong> The local branch office was helpful! (text key <code>STH_relic_hunters.725.title</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:STH_relic_hunters_mark_country.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ferengicargocult</code> (<a href="https://www.stnewhorizons.org/pictures/ferengicargocult.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_relic_hunters_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (8 variants)</h2>
+
+<p>The event text has 8 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 8</h2>
+
+<p>[Root.GetTeamDescription] [Root.GetTeamShip] [Root.GetTeamSupplies]</p>
+
+<p>As card-carrying members of the Syndicate, the team has gained the full support of the local Syndicate branch office. The [STH_relic_hunters_mark_country.GetVaultName] containing the cultural heritage of the [STH_relic_hunters_mark_country.GetName] was immediately located, and the local Boss gave the team more powerful weapons, schematics of the building, and credentials for the outer layers of the defences.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "STH relic hunters orion syndicate country" exists</li>
+<li><strong>Target "STH relic hunters mark country.capital scope":</strong><ul>
+  <li>Corporate Branch Office: Event Target:STH Relic Hunters Orion Syndicate Country</li></ul></li>
+<li>Country flag <em>"STH_relic_hunters_team_specialists_orion"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 8</h2>
+
+<p>[Root.GetTeamDescription] [Root.GetTeamShip] [Root.GetTeamSupplies]</p>
+
+<p>After some negotiations and committing several crimes to establish trust, the team leader managed to gain an audience with the local Boss. They gave permission for the heist and directed the team to the [STH_relic_hunters_mark_country.GetVaultName] containing the cultural heritage of the [STH_relic_hunters_mark_country.GetName].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "STH relic hunters orion syndicate country" exists</li>
+<li><strong>Target "STH relic hunters mark country.capital scope":</strong><ul>
+  <li>Corporate Branch Office: Event Target:STH Relic Hunters Orion Syndicate Country</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"STH_relic_hunters_team_specialists_orion"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 8</h2>
+
+<p>[Root.GetTeamDescription] [Root.GetTeamShip] [Root.GetTeamSupplies]</p>
+
+<p>As full-blooded Ferengi, the wise decision is to pay (literally) respects to the Sub-Nagus, and in return gain the full support of the local Ferengi branch office. The [STH_relic_hunters_mark_country.GetVaultName] containing the cultural heritage of the [STH_relic_hunters_mark_country.GetName] was immediately located, and the local Sub-Nagus gave the team insights into local trading customs and laws, as well as several corrupt officals of interest who may be persuaded to part with some cultural treasures.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "STH relic hunters ferengi country" exists</li>
+<li><strong>Target "STH relic hunters mark country.capital scope":</strong><ul>
+  <li>Corporate Branch Office: Event Target:STH Relic Hunters Ferengi Country</li></ul></li>
+<li>Country flag <em>"STH_relic_hunters_team_specialists_ferengi"</em> is set</li>
+</ul>
+
+<h2>Description variant 4 of 8</h2>
+
+<p>[Root.GetTeamDescription] [Root.GetTeamShip] [Root.GetTeamSupplies]</p>
+
+<p>After some negotiations and paying several bribes to meet the correct people, the team leader managed to gain an audience with the local Sub-Nagus. They approved of the heist and directed the team to the [STH_relic_hunters_mark_country.GetVaultName] containing the cultural heritage of the [STH_relic_hunters_mark_country.GetName].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "STH relic hunters ferengi country" exists</li>
+<li><strong>Target "STH relic hunters mark country.capital scope":</strong><ul>
+  <li>Corporate Branch Office: Event Target:STH Relic Hunters Ferengi Country</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"STH_relic_hunters_team_specialists_ferengi"</em> is set</li>
+</ul>
+
+<h2>Description variant 5 of 8</h2>
+
+<p>[Root.GetTeamDescription] [Root.GetTeamShip] [Root.GetTeamSupplies]</p>
+
+<p>As full-blooded Yridians, the best decision is to inform the Head Broker of the heist, and in return gain the full support of the local Yridian branch office. The [STH_relic_hunters_mark_country.GetVaultName] containing the cultural heritage of the [STH_relic_hunters_mark_country.GetName] was immediately located, and the local Head Broker gave the team blackmail material on the facility guards, credentials for the inner layers of the defences, and concrete rumours of a secret inner vault inside of the original.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "STH relic hunters yridian country" exists</li>
+<li><strong>Target "STH relic hunters mark country.capital scope":</strong><ul>
+  <li>Corporate Branch Office: Event Target:STH Relic Hunters Yridian Country</li></ul></li>
+<li>Country flag <em>"STH_relic_hunters_team_specialists_yridian"</em> is set</li>
+</ul>
+
+<h2>Description variant 6 of 8</h2>
+
+<p>[Root.GetTeamDescription] [Root.GetTeamShip] [Root.GetTeamSupplies]</p>
+
+<p>After some negotiations and telling the local brokers some juicy rumors, the team leader managed to gain an audience with the local Head Broker. They gave permission for the heist and directed the team to the [STH_relic_hunters_mark_country.GetVaultName] containing the cultural heritage of the [STH_relic_hunters_mark_country.GetName].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "STH relic hunters yridian country" exists</li>
+<li><strong>Target "STH relic hunters mark country.capital scope":</strong><ul>
+  <li>Corporate Branch Office: Event Target:STH Relic Hunters Yridian Country</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"STH_relic_hunters_team_specialists_yridian"</em> is set</li>
+</ul>
+
+<h2>Description variant 7 of 8</h2>
+
+<p>[Root.GetTeamDescription] [Root.GetTeamShip] [Root.GetTeamSupplies]</p>
+
+<p>After some negotiations and selling off some cargo, the team leader managed to gain an audience with the local Head Trader. They directed the team to the main [STH_relic_hunters_mark_country.GetVaultName] containing the cultural heritage of the [STH_relic_hunters_mark_country.GetName].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "STH relic hunters karemman country" exists</li>
+<li><strong>Target "STH relic hunters mark country.capital scope":</strong><ul>
+  <li>Corporate Branch Office: Event Target:STH Relic Hunters Karemman Country</li></ul></li>
+</ul>
+
+<h2>Description variant 8 of 8</h2>
+
+<p>[Root.GetTeamDescription] [Root.GetTeamShip] [Root.GetTeamSupplies]</p>
+
+<p>After some negotiations and participating in some Tsunkatse matches, the team leader managed to gain an audience with the local Arena Controller. They directed the team to the main [STH_relic_hunters_mark_country.GetVaultName] containing the cultural heritage of the [STH_relic_hunters_mark_country.GetName].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "STH relic hunters norcadian country" exists</li>
+<li><strong>Target "STH relic hunters mark country.capital scope":</strong><ul>
+  <li>Corporate Branch Office: Event Target:STH Relic Hunters Norcadian Country</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Onwards!</li>
+</ol>
+
+<h2>Option 1 of 1: Onwards!</h2>
+
+<p>Button text key: <code>STH_relic_hunters.steal_event.onwards</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.734.html">STH_relic_hunters.734</a> after 7 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.734.html">Location Phase Successful!</a> (<code>STH_relic_hunters.734</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.720.html">They have landed on [STH_relic_hunters_mark_country.Capital.GetName]...</a> (<code>STH_relic_hunters.720</code>) - via option 1 "Hopefully they will be willing to help the team..."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.734.html">Location Phase Successful!</a> (<code>STH_relic_hunters.734</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 62 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.html">Select an Empire</a> (<code>STH_relic_hunters.700</code>); this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.html">Select an Empire</a> (<code>STH_relic_hunters.700</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">Select a group of specialists</a> (<code>STH_relic_hunters.701</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">Select an Amount of Support</a> (<code>STH_relic_hunters.702</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.html">They have set course for the [STH_relic_hunters_mark_country.GetName]...</a> (<code>STH_relic_hunters.703</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.704.html">Success!</a> (<code>STH_relic_hunters.704</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.719.html">Insertion Phase Successful!</a> (<code>STH_relic_hunters.719</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.720.html">They have landed on [STH_relic_hunters_mark_country.Capital.GetName]...</a> (<code>STH_relic_hunters.720</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.725.html">The local branch office was helpful!</a> (<code>STH_relic_hunters.725</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The outer hull - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.83.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The outer hull</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.83</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.83">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.83</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> The outer hull (text key <code>STH_borg_story.83.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_deflector_attack</code> (<a href="https://www.stnewhorizons.org/pictures/deflector.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>As the Captain and his team make their way along the outside of the outer hull, the deflector dish comes into view. It appears the earlier assaults against the Borg has had some impact on delaying the Borg's efforts to build the beacon as much of the Deflector Dish's original structure remains intact. With the Captains experience they are able to suggest disconnecting the dish to ensure there is no risk to the ship. This approach would be riskier to the crew, but a direct shot could risk hitting the Dish, which could destroy much of the ship.</p>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>As the Captain and his team make their way along the outside of the outer hull, the deflector dish comes into view. Sitting back and allowing the Borg to come to the crew appears to have allowed the Borg to have made advanced progress in building the beacon, there is little left of the ships original component. Looking at the situation the option to disconnect the disk no longer appears to exist, the only option is a well placed shot, but should it miss hitting the dish at this range could cause a massive explosion or even destroy the ship.</p>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>As the Commander and his team make their way along the outside of the outer hull, the deflector dish comes into view. It appears the earlier assaults against the Borg has had some impact on delaying the Borg's efforts to build the beacon as much of the Deflector Dish's original structure remains intact. With the Commander experience they are able to suggest disconnecting the dish to ensure there is no risk to the ship. This approach would be riskier to the crew, but a direct shot could risk hitting the Dish, which could destroy much of the ship.</p>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>As the Commander and his team make their way along the outside of the outer hull, the deflector dish comes into view. Sitting back and allowing the Borg to come to the crew appears to have allowed the Borg to have made advanced progress in building the beacon, there is little left of the ships original component. Looking at the situation the option to disconnect the disk no longer appears to exist, the only option is a well placed shot, but should it miss hitting the dish at this range could cause a massive explosion or even destroy the ship.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Release the locking clamps.</li>
+<li>Attempt to fire on the dish.</li>
+</ol>
+
+<h2>Option 1 of 2: Release the locking clamps.</h2>
+
+<p>Button text key: <code>STH_borg_story.83.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"first_contact_captain"</em> is set OR Country flag <em>"first_contact_commander"</em> is set</li>
+<li>Country flag <em>"first_contact_borg_delayed"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>20:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li>Country flag <em>"first_contact_captain"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 100</code></li>
+        <li><strong>For any owned leader where:</strong><ul>
+          <li>Leader flag <em>"sth_first_contact_leader"</em> is set</li>
+          <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.87.html">STH_borg_story.87</a> after 1 days</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 20</code></li>
+        <li>Country flag <em>"first_contact_captain"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.87.html">STH_borg_story.87</a> after 1 days</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.88.html">STH_borg_story.88</a> after 1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.87.html">The Interplexing Beacon destroyed</a> (<code>STH_borg_story.87</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.88.html">Unable to destroy the beacon</a> (<code>STH_borg_story.88</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Attempt to fire on the dish.</h2>
+
+<p>Button text key: <code>STH_borg_story.83.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.85.html">STH_borg_story.85</a> after 1 days</li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.84.html">STH_borg_story.84</a> after 1 days</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.86.html">STH_borg_story.86</a> after 1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.84.html">The Interplexing Beacon destroyed</a> (<code>STH_borg_story.84</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.85.html">The Interplexing Beacon destroyed but ship takes damage</a> (<code>STH_borg_story.85</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.86.html">Starship destroyed</a> (<code>STH_borg_story.86</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.82.html">The Borg advance</a> (<code>STH_borg_story.82</code>) - via option 1 "Time for a space walk."</li>
+</ul>
+
+<h2>Triggers (5)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.84.html">The Interplexing Beacon destroyed</a> (<code>STH_borg_story.84</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.85.html">The Interplexing Beacon destroyed but ship takes damage</a> (<code>STH_borg_story.85</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.86.html">Starship destroyed</a> (<code>STH_borg_story.86</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.87.html">The Interplexing Beacon destroyed</a> (<code>STH_borg_story.87</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.88.html">Unable to destroy the beacon</a> (<code>STH_borg_story.88</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 43 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>); this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.73.html">They went back and assimilated Earth</a> (<code>STH_borg_story.73</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.112.html">Borg Invasion successful</a> (<code>STH_borg_story.112</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.107.html">First Contact Failed</a> (<code>STH_borg_story.107</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.102.html"><code>STH_borg_story.102</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.95.html">This far, no further!</a> (<code>STH_borg_story.95</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.91.html">Warp speed achieved</a> (<code>STH_borg_story.91</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.90.html">The flight of the Phoenix</a> (<code>STH_borg_story.90</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.89.html">The flight of the Phoenix</a> (<code>STH_borg_story.89</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.84.html">The Interplexing Beacon destroyed</a> (<code>STH_borg_story.84</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.83.html">The outer hull</a> (<code>STH_borg_story.83</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Bajoran Freedom - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.71.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Bajoran Freedom</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_occupation_situation.71</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.html">Events &gt; STH_occupation_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.71">https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.71</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_occupation_situation</code> (faction: dominion, category: misc, 95 events)</li>
+<li><strong>Title:</strong> Bajoran Freedom (text key <code>STH_occupation_situation.71.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>bajoran_room</code> (<a href="https://www.stnewhorizons.org/pictures/bajoran_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_occupation_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[This.GetName] Occupiers, the people of Bajor demand our freedom and the end to your wrongful occupation of our world, you have misunderstood the nature of the Bajoran people if you believe that we will continue to take this imprisonment of our world lying down!</p>
+
+<p>Free Bajor in the name of the Prophets!</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Cardassian Bajoran Occupation Active: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Rejected, you pathetic fools.</li>
+<li>Rejected, steal an Orb as punishment.</li>
+<li>Very well, freedom is yours.</li>
+</ol>
+
+<h2>Option 1 of 3: Rejected, you pathetic fools.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.71.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "bajoran republic":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_denied_to_leave_hegemony"</em> towards Target "cardassian union"</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.105.html">STH_occupation_situation.105</a> after 30 days</li></ul></li>
+<li>Apply modifier <strong>"Draining a World"</strong> for 3600 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Relation:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.73.html">STH_occupation_situation.73</a> after 7 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.73.html">Bajoran Freedom Rejected</a> (<code>STH_occupation_situation.73</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.105.html">The Occupation must end</a> (<code>STH_occupation_situation.105</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Rejected, steal an Orb as punishment.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.71.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Relation:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.73.html">STH_occupation_situation.73</a> after 7 days</li></ul></li></ul></li>
+<li><strong>Target "bajoran republic":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "cardassian union"</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.105.html">STH_occupation_situation.105</a> after 30 days</li></ul></li>
+<li>Apply modifier <strong>"Draining a World"</strong> for 3600 days</li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>25:</strong><ul>
+    <li><strong>Target "bajoran republic":</strong><ul>
+      <li>Remove Relic: Orb of Contemplation</li></ul></li>
+    <li>Add Relic: Orb of Contemplation</li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Target "bajoran republic":</strong><ul>
+      <li>Remove Relic: Orb of Memory</li></ul></li>
+    <li>Add Relic: Orb of Memory</li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Target "bajoran republic":</strong><ul>
+      <li>Remove Relic: Orb of Wisdom</li></ul></li>
+    <li>Add Relic: Orb of Wisdom</li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Target "bajoran republic":</strong><ul>
+      <li>Remove Relic: Orb of Prophecy</li></ul></li>
+    <li>Add Relic: Orb of Prophecy</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.73.html">Bajoran Freedom Rejected</a> (<code>STH_occupation_situation.73</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.105.html">The Occupation must end</a> (<code>STH_occupation_situation.105</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Very well, freedom is yours.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.71.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Bajoran Occupation Canon Release Window: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Relation:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.72.html">STH_occupation_situation.72</a> after 7 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"bajoran_republic"</em> is set</li>
+    <li>Is a subject/vassal</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "bajoran republic":</strong><ul>
+    <li><strong>Set Subject Of:</strong><ul>
+      <li>Who: None</li></ul></li>
+    <li>Apply modifier <strong>"Liberation Fever"</strong> for 1000 days</li>
+    <li>Rename to <strong>"Bajoran Provisional Government"</strong></li>
+    <li>Set country flag <em>"bajoran_provisional_government"</em></li>
+    <li>Remove country flag <em>"bajoran_republic_resistance_movement"</em></li>
+    <li><strong>The capital planet:</strong><ul>
+      <li>Remove modifier <strong>"Bajoran Resistance Cells"</strong></li>
+      <li>Remove modifier <strong>"Heavily Armed Bajoran Resistance Cells"</strong></li>
+      <li>Remove modifier <strong>"Occupation"</strong></li>
+      <li>Remove modifier <strong>"Gallitep Labour Camp"</strong></li>
+      <li>Remove modifier <strong>"Labor Camps"</strong></li>
+      <li>+35 Add Planet Devastation</li>
+      <li>Add deposit: <strong>City Ruins</strong></li></ul></li>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Official</li>
+      <li>Name: Kalem Apren</li>
+      <li>Species: Event Target:BajoranSpecies</li>
+      <li>Gender: Male</li>
+      <li>+60 Set Age</li>
+      <li>+2 Skill</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Army Veteran</li>
+        <li>Trait: Agrarian Upbringing</li>
+        <li>Trait: Resistance Fighter</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set leader flag <em>"kalemapren"</em></li>
+        <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+        <li>Remember this as target <em>"bajoran_leader_temp"</em></li></ul></li></ul></li>
+    <li>Assign leader: Target "bajoran leader temp"</li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><em>Log: "Updated Bajoran Country updated"</em></li>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+    <li><strong>Create a new country:</strong><ul>
+      <li>Name: Bajoran Provisional Government</li>
+      <li>Type: Fail text</li>
+      <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+      <li><strong>Civics:</strong><ul>
+        <li>Civic: Words of the Prophets</li>
+        <li>Civic: D'jarra Caste System</li></ul></li>
+      <li>Authority: Oligarchic</li>
+      <li>Name List: Bajoran</li>
+      <li><strong>Ethos:</strong><ul>
+        <li>Ethic: Xenophile</li>
+        <li>Ethic: Fanatic Spiritualist</li></ul></li>
+      <li>Origin: Spiritual Origins</li>
+      <li>Species: Event Target:BajoranSpecies</li>
+      <li><strong>Flag:</strong><ul>
+        <li><strong>Icon:</strong><ul>
+          <li>Category: Trek</li>
+          <li>File: Bajor.Dds</li></ul></li>
+        <li><strong>Background:</strong><ul>
+          <li>Category: Backgrounds</li>
+          <li>File: Circle.Dds</li></ul></li>
+        <li><strong>Colors:</strong><ul>
+          <li>customcolor1454</li>
+          <li>customcolor1806</li>
+          <li>null</li>
+          <li>null</li></ul></li></ul></li>
+      <li>Ship Prefix: BV</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set Graphical Culture: Bajoran 01</li>
+        <li>Set country flag <em>"bajoran_republic"</em></li>
+        <li>Set country flag <em>"custom_start_screen"</em></li>
+        <li>Set country flag <em>"generic_ent"</em></li>
+        <li>Set country flag <em>"alpha_beta_empire"</em></li>
+        <li>Set country flag <em>"init_spawned"</em></li>
+        <li>Set country flag <em>"event_spawned"</em></li>
+        <li>Set country flag <em>"sth_medium_galaxy"</em></li>
+        <li>Set country flag <em>"botf_minor"</em></li>
+        <li>Remember this globally as target <em>"bajoran_republic"</em></li>
+        <li><strong>Create a new leader:</strong><ul>
+          <li>Class: Official</li>
+          <li>Name: Kalem Apren</li>
+          <li>Species: Event Target:BajoranSpecies</li>
+          <li>Gender: Male</li>
+          <li>+60 Set Age</li>
+          <li>+2 Skill</li>
+          <li><strong>Traits:</strong><ul>
+            <li>Trait: Army Veteran</li>
+            <li>Trait: Agrarian Upbringing</li>
+            <li>Trait: Resistance Fighter</li></ul></li>
+          <li><strong>Effect:</strong><ul>
+            <li>Set leader flag <em>"kalemapren"</em></li>
+            <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+            <li>Remember this as target <em>"bajoran_leader_temp"</em></li></ul></li></ul></li>
+        <li>Assign leader: Target "bajoran leader temp"</li></ul></li></ul></li>
+    <li>Transfer ownership to: Target "bajoran republic"</li>
+    <li>Remove modifier <strong>"Bajoran Resistance Cells"</strong></li>
+    <li>Remove modifier <strong>"Heavily Armed Bajoran Resistance Cells"</strong></li>
+    <li>Remove modifier <strong>"Occupation"</strong></li>
+    <li>Remove modifier <strong>"Gallitep Labour Camp"</strong></li>
+    <li>Remove modifier <strong>"Labor Camps"</strong></li>
+    <li>+35 Add Planet Devastation</li>
+    <li>Add deposit: <strong>City Ruins</strong></li>
+    <li>Apply modifier <strong>"Liberation Fever"</strong> for 1000 days</li>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li>starbase exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Starbase:</strong><ul>
+          <li>Transfer ownership to: Target "bajoran republic"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li>Sth Bajoran Occupation Release Cleanup: <strong>yes</strong></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>More likely (x10)</strong> if Global flag <em>"STH_canon_mode_on"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.72.html">Bajoran Freedom Granted</a> (<code>STH_occupation_situation.72</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>alpha_beta_empire</code>, <code>bajoran_provisional_government</code>, <code>bajoran_republic</code>, <code>botf_minor</code>, <code>custom_start_screen</code>, <code>event_spawned</code>, <code>generic_ent</code>, <code>init_spawned</code>, <code>kalemapren</code>, <code>sth_medium_galaxy</code>, <code>stnh_hero_leader</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.70.html">Bajoran Freedom</a> (<code>STH_occupation_situation.70</code>) - via option 1 "Demand Freedom."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.72.html">Bajoran Freedom Granted</a> (<code>STH_occupation_situation.72</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.73.html">Bajoran Freedom Rejected</a> (<code>STH_occupation_situation.73</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.105.html">The Occupation must end</a> (<code>STH_occupation_situation.105</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 29 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.html">Peace conference sabotaged</a> (<code>STH_occupation_situation.115</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.html">Peace conference sabotaged</a> (<code>STH_occupation_situation.115</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.html">Bajoran Freedom</a> (<code>STH_occupation_situation.106</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.105.html">The Occupation must end</a> (<code>STH_occupation_situation.105</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.71.html">Bajoran Freedom</a> (<code>STH_occupation_situation.71</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>alpha_beta_empire</code>, <code>bajoran_provisional_government</code>, <code>bajoran_republic</code>, <code>botf_minor</code>, <code>custom_start_screen</code>, <code>event_spawned</code>, <code>generic_ent</code>, <code>init_spawned</code>, <code>kalemapren</code>, <code>sth_medium_galaxy</code>, <code>stnh_hero_leader</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

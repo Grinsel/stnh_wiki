@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[pre_ftl_planet.GetName]: Implants Not Removed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/observation.1203.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[pre_ftl_planet.GetName]: Implants Not Removed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>observation.1203</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/observation.html">Events &gt; observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.1203">https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.1203</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>observation</code> (faction: generic, category: misc, 105 events)</li>
+<li><strong>Title:</strong> [pre_ftl_planet.GetName]: Implants Not Removed (text key <code>observation.1203.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROMFROMFROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_burning_settlement</code> (<a href="https://www.stnewhorizons.org/pictures/burning_settlement.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>observation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The last of our [pre_ftl_country.GetSpeciesName] test subjects on [pre_ftl_planet.GetName] have succumbed to the effects of their defective brain implants. Many went completely berserk, shrieking random code segments from the [Root.GetSpeciesName] programming language used in their implants while savagely attacking anyone or anything in their immediate vicinity.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>FROMFROMFROM:</strong><ul>
+  <li>Remember this as target <em>"pre_ftl_planet"</em></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Remember this as target <em>"pre_ftl_country"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>How could this have happened?</li>
+</ol>
+
+<h2>Option 1 of 1: How could this have happened?</h2>
+
+<p>Button text key: <code>observation.1203.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "pre ftl planet":</strong><ul>
+  <li><strong>Repeat while:</strong><ul>
+    <li><code>count = 2</code></li>
+    <li><strong>Weighted Random Owned Pop Group:</strong><ul>
+      <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.1204.html">observation.1204</a> after 900 days (random delay up to 1800 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.1204.html"><code>observation.1204</code></a></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.1204.html"><code>observation.1204</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/observation.1200.html"><code>observation.1200</code></a>; this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/observation.1200.html"><code>observation.1200</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.1201.html">[pre_ftl_planet.GetName]: Implant Malfunctions</a> (<code>observation.1201</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/observation.1204.html"><code>observation.1204</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/observation.1205.html">[pre_ftl_planet.GetName]: Implants Embraced</a> (<code>observation.1205</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/observation.1203.html">[pre_ftl_planet.GetName]: Implants Not Removed</a> (<code>observation.1203</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

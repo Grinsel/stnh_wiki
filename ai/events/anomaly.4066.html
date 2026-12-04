@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Special Project Completed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4066.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Special Project Completed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4066</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4066">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4066</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Special Project Completed (text key <code>PROJECT_COMPLETE</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROMFROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_mining_station</code> (<a href="https://www.stnewhorizons.org/pictures/mining_station.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:Owner:</strong><ul>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Technology</li>
+    <li><strong>Gouge Mining:</strong><ul>
+      <li>We managed to stop the excavator before it broke down. Sadly it is close to our own designs, and we can't really learn anything new from it. Thankfully the depths it carved out into the rock will make it easier to find valuable minerals.</li></ul></li>
+    <li><strong>Fail text:</strong><ul>
+      <li>We managed to stop the excavator before it broke down. It's a remarkable piece of machinery, with a smooth surface covered in diamonds. At first glance the whole drill seems like one solid piece, but it's simply so well put together that you cannot notice the grooves and joints. Our engineers will be able to reverse engineer some of this technology.</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Excellent.</li>
+<li>Excellent.</li>
+<li>OK</li>
+</ol>
+
+<h2>Option 1 of 3: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has researched <strong>Gouge Mining</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Tech Option: Gouge Mining</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Add Tech Progress:</strong><ul>
+      <li>Tech: Gouge Mining</li>
+      <li>+0.5 Progress</li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Add Research Option: Gouge Mining</li>
+    <li><strong>Add Tech Progress:</strong><ul>
+      <li>Tech: Gouge Mining</li>
+      <li>+0.25 Progress</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has researched <strong>Gouge Mining</strong></li>
+  <li><strong>Not:</strong> Has researched <strong>Gouge Mining</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Tech Option: Gouge Mining</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Add Tech Progress:</strong><ul>
+      <li>Tech: Gouge Mining</li>
+      <li>+0.4 Progress</li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Add Research Option: Gouge Mining</li>
+    <li><strong>Add Tech Progress:</strong><ul>
+      <li>Tech: Gouge Mining</li>
+      <li>+0.2 Progress</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: OK</h2>
+
+<p>Button text key: <code>OK</code></p>
+
+<p><strong>Tooltip:</strong> <em>Adds resources to [From.From.From.GetName]: +3</em> (key <code>anomaly.4066.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has researched <strong>Gouge Mining</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li>Add deposit: <strong>Ancient Mine</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

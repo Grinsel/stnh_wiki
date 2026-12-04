@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_hero_leader2.14 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader2.14.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_hero_leader2.14</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_leader2.14</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader2.html">Events &gt; STH_hero_leader2</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader2&amp;selectedEvent=STH_hero_leader2.14">https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader2&amp;selectedEvent=STH_hero_leader2.14</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_leader2</code> (faction: generic, category: misc, 4 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_hero_leader_events2.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"trill_republic"</em> is set</li>
+<li>Is Member World: <strong>no</strong></li>
+<li>Target "trillSpecies" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 45</li>
+  <li>Years passed: fewer than 89</li>
+  <li>Country flag <em>"trill_republic"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Lela Dax</li>
+    <li>Gender: Female</li>
+    <li>+80 Set Age</li>
+    <li>+5 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Righteous</li>
+      <li>Trait: Dax Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"leladax"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharLelaDax</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Years passed: 45</li>
+  <li>Years passed: fewer than 89</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"terran_empire"</em> is set</li>
+    <li>Country flag <em>"confederacy_of_earth"</em> is set</li></ul></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Lela Dax</li>
+    <li>Gender: Female</li>
+    <li>+80 Set Age</li>
+    <li>+5 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Righteous</li>
+      <li>Trait: Dax Symbiont</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"leladax"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharLelaDax</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 90</li>
+  <li>Years passed: fewer than 179</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"terran_empire"</em> is set</li>
+    <li>Country flag <em>"confederacy_of_earth"</em> is set</li></ul></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"dax"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Tobin Dax</li>
+    <li>Gender: Male</li>
+    <li>+34 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Engineer</li>
+      <li>Trait: Dax Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"tobindax"</em></li>
+      <li>Set leader flag <em>"stengineer"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Researcher</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 180</li>
+  <li>Years passed: fewer than 210</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"terran_empire"</em> is set</li>
+    <li>Country flag <em>"confederacy_of_earth"</em> is set</li></ul></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"dax"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Emony Dax</li>
+    <li>Gender: Female</li>
+    <li>+32 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Renowned Athlete</li>
+      <li>Trait: Dax Symbiont</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"emonydax"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 200</li>
+  <li>Country flag <em>"trill_republic"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Luz Odan</li>
+    <li>Gender: Male</li>
+    <li>+24 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Diplomat</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"trillOdan"</em></li>
+      <li>Set leader flag <em>"ambassador"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharOdan</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Years passed: 200</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"terran_empire"</em> is set</li>
+    <li>Country flag <em>"confederacy_of_earth"</em> is set</li></ul></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Luz Odan</li>
+    <li>Gender: Male</li>
+    <li>+24 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Diplomat</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"trillOdan"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharOdan</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 215</li>
+  <li>Country flag <em>"trill_republic"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: General</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Ranul Keru</li>
+    <li>Gender: Male</li>
+    <li>+25 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Defender</li>
+      <li>Trait: Security Officer</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"ranulkeru"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Years passed: 215</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"terran_empire"</em> is set</li>
+    <li>Country flag <em>"confederacy_of_earth"</em> is set</li></ul></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: General</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Ranul Keru</li>
+    <li>Gender: Male</li>
+    <li>+25 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Defender</li>
+      <li>Trait: Security Officer</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"ranulkeru"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 222</li>
+  <li>Country flag <em>"trill_republic"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Brexen Ijoula</li>
+    <li>Gender: Female</li>
+    <li>+21 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Engineer</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"brexenijoula"</em></li>
+      <li>Set leader flag <em>"stengineer"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Years passed: 222</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"terran_empire"</em> is set</li>
+    <li>Country flag <em>"confederacy_of_earth"</em> is set</li></ul></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Brexen Ijoula</li>
+    <li>Gender: Female</li>
+    <li>+21 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Engineer</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"brexenijoula"</em></li>
+      <li>Set leader flag <em>"stengineer"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 45</li>
+  <li>Country flag <em>"trill_republic"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Darzen Odan</li>
+    <li>Gender: Female</li>
+    <li>+21 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>yes</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Odan Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"darzenodan"</em></li>
+      <li>Set leader flag <em>"odan"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Years passed: 45</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"terran_empire"</em> is set</li>
+    <li>Country flag <em>"confederacy_of_earth"</em> is set</li></ul></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Darzen Odan</li>
+    <li>Gender: Female</li>
+    <li>+21 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>yes</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Odan Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"darzenodan"</em></li>
+      <li>Set leader flag <em>"odan"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 50</li>
+  <li>Country flag <em>"trill_republic"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Karsha Tal</li>
+    <li>Gender: Female</li>
+    <li>+19 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>yes</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Joined Trill</li>
+      <li>Trait: Tal Symbiont</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"kashatal"</em></li>
+      <li>Set leader flag <em>"tal"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Years passed: 50</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"terran_empire"</em> is set</li>
+    <li>Country flag <em>"confederacy_of_earth"</em> is set</li></ul></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Karsha Tal</li>
+    <li>Gender: Female</li>
+    <li>+19 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>yes</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Joined Trill</li>
+      <li>Trait: Tal Symbiont</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"kashatal"</em></li>
+      <li>Set leader flag <em>"tal"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 80</li>
+  <li>Country flag <em>"trill_republic"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Nilani Kahn</li>
+    <li>Gender: Female</li>
+    <li>+32 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>yes</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Joined Trill</li>
+      <li>Trait: Kahn Symbiont</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"kashatal"</em></li>
+      <li>Set leader flag <em>"kahn"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Years passed: 80</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"terran_empire"</em> is set</li>
+    <li>Country flag <em>"confederacy_of_earth"</em> is set</li></ul></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "trillSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Nilani Kahn</li>
+    <li>Gender: Female</li>
+    <li>+32 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>yes</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Joined Trill</li>
+      <li>Trait: Kahn Symbiont</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"nilanikahn"</em></li>
+      <li>Set leader flag <em>"kahn"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 55 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader2.14.html"><code>STH_hero_leader2.14</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ambassador</code>, <code>brexenijoula</code>, <code>darzenodan</code>, <code>dax</code>, <code>emonydax</code>, <code>kahn</code>, <code>kashatal</code>, <code>leladax</code>, <code>nilanikahn</code>, <code>odan</code>, <code>ranulkeru</code>, <code>stengineer</code>, <code>tal</code>, <code>tobindax</code>, <code>trillOdan</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

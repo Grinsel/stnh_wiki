@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_klingon_houses.3028.name - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3028.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_klingon_houses.3028.name</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_houses.3028</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.html">Events &gt; STH_klingon_houses</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.3028">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.3028</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_houses</code> (faction: klingon, category: misc, 88 events)</li>
+<li><strong>Title:</strong> STH_klingon_houses.3028.name (as shown in the wiki's event list; text key <code>STH_klingon_houses.3028.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingon_warrior_fight</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_warrior_fight.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_houses.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Following a fierce battle between the champions from both houses, the winner is announced as [great_house_accuser.GetName] emerges victorious from the fight. Their leader suffering life-changing wounds, but the clear victor.</p>
+
+<p>With the win, this matter should be considered closed.</p>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Following a fierce battle between the champions from both houses, the winner is announced as [great_house_accuser.GetName] emerges victorious from the fight. However this victory has come at a high cost with the death of the House champion.</p>
+
+<p>As this was ritual combat any injury or death is to be embraced as the warriors have earnt their place in Sto-Vo-Kor, the Empire considers this matter finished.</p>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Following a fierce battle between the champions from both houses, the winner is announced as [great_house_accuser.GetName] emerges victorious from the fight. Both champions emerge bloody and full of the glory of battle. [great_house_accuser.GetName] champion walks away from the battle as the victor for both their personal honour and that of their house.</p>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Following a fierce battle between the champions from both houses, the winner is announced as [great_house_accuser.GetName] his opponent lying dead on the floor, felled by a swing of a mighty Bat'leth. There can be no finer death for a Klingon warrior than one in combat.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>33:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li><strong>Target "great house accuser.ruler":</strong><ul>
+        <li>Has Total Skill: more than 3</li></ul></li></ul></li>
+    <li>Set country flag <em>"STH_klingon_houses.3028_ok"</em> (5 days)</li></ul></li>
+  <li><strong>30:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><strong>Target "great house accuser.ruler":</strong><ul>
+        <li>Has Total Skill: more than 2</li></ul></li></ul></li>
+    <li>Set country flag <em>"STH_klingon_houses.3028_wounded"</em> (5 days)</li></ul></li>
+  <li><strong>3:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 4</code></li>
+      <li><strong>Target "great house accuser.ruler":</strong><ul>
+        <li>+1 Has Total Skill</li></ul></li></ul></li>
+    <li>Set country flag <em>"STH_klingon_houses.3028_killed"</em> (5 days)</li></ul></li>
+  <li><strong>33:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 5</code></li>
+      <li><strong>Target "great house accuser.ruler":</strong><ul>
+        <li>+1 Has Total Skill</li></ul></li></ul></li>
+    <li>Set country flag <em>"STH_klingon_houses.3028_slew"</em> (5 days)</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>The matter is resolved.</li>
+<li>A fine warrior gave their life today.</li>
+<li>This matter is closed.</li>
+<li>A warriors death.</li>
+</ol>
+
+<h2>Option 1 of 4: The matter is resolved.</h2>
+
+<p>Button text key: <code>STH_klingon_houses.3021.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"STH_klingon_houses.3021_ok"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"great_house_accuser"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li>+500 Add Experience</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: A fine warrior gave their life today.</h2>
+
+<p>Button text key: <code>STH_klingon_houses.3021.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"STH_klingon_houses.3021_wounded"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"great_house_accuser"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li>Gain trait: <strong>Maimed</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: This matter is closed.</h2>
+
+<p>Button text key: <code>STH_klingon_houses.3021.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"STH_klingon_houses.3021_killed"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"great_house_accuser"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_killed_leader_dishonourable_combat"</em> towards Target "great house defender"</li>
+  <li><strong>Set Relation Flag:</strong><ul>
+    <li>Who: Event Target:Great House Defender</li>
+    <li>Flag: HouseFeud</li></ul></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"great_house_defender"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li>+600 Add Experience</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: A warriors death.</h2>
+
+<p>Button text key: <code>STH_klingon_houses.3021.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"STH_klingon_houses.3021_slew"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"great_house_defender"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_killed_leader_dishonourable_combat"</em> towards Target "great house accuser"</li>
+  <li><strong>Set Relation Flag:</strong><ul>
+    <li>Who: Event Target:Great House Accuser</li>
+    <li>Flag: HouseFeud</li></ul></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"great_house_accuser"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li>+700 Add Experience</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3027.html">Klingon House Politics</a> (<code>STH_klingon_houses.3027</code>) - via option 2 "This matter should be solved in battle."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 46 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3025.html">Klingon House Politics</a> (<code>STH_klingon_houses.3025</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3000.html"><code>STH_klingon_houses.3000</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3027.html">Klingon House Politics</a> (<code>STH_klingon_houses.3027</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3028.html">STH_klingon_houses.3028.name</a> (<code>STH_klingon_houses.3028</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>STH_klingon_houses.3028_killed</code>, <code>STH_klingon_houses.3028_ok</code>, <code>STH_klingon_houses.3028_slew</code>, <code>STH_klingon_houses.3028_wounded</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

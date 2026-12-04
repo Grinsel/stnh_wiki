@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Starbase destroyed! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_control.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Starbase destroyed!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_control.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-control.html">Events &gt; STH_control</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_control&amp;selectedEvent=STH_control.10">https://www.stnewhorizons.org/events.html?namespace=STH_control&amp;selectedEvent=STH_control.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_control</code> (faction: generic, category: misc, 22 events)</li>
+<li><strong>Title:</strong> Starbase destroyed! (text key <code>STH_control.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_sabotaged_ship</code> (<a href="https://www.stnewhorizons.org/pictures/sabotaged_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_control_ai_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have received a distress call from from one of our Starbases before it was lost with all hands.</p>
+
+<p>The last message received suggested they were experiencing severe computer malfunctions before we lost all contact.</p>
+
+<p>At the moment we are unsure what could have caused this, but we must investigate further.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"ai_starbase_sabotaged"</em></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The controller:</strong><ul>
+      <li>Is the same as The root scope</li></ul></li>
+    <li>Is not the capital</li></ul></li>
+  <li>Remember this as target <em>"ai_starbase_destroyed"</em></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Ai Attacked Starbase</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Starbase:</strong><ul>
+      <li><strong>The fleet:</strong><ul>
+        <li>Destroy Fleet: This</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Create Ambient Object:</strong><ul>
+  <li>Type: Alien Probe Debris</li>
+  <li>Location: Event Target:Ai Starbase Destroyed</li>
+  <li><strong>Entity Offset:</strong><ul>
+    <li><code>min = 10</code></li>
+    <li><code>max = 20</code></li></ul></li>
+  <li><strong>Entity Offset Height:</strong><ul>
+    <li><code>min = 10</code></li>
+    <li><code>max = 15</code></li></ul></li></ul></li>
+<li><strong>Last Created Ambient Object:</strong><ul>
+  <li>Set Ambient Object Flag: AiStationDebris</li>
+  <li>Remember this globally as target <em>"aiStationDebris"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Send a team.</li>
+</ol>
+
+<h2>Option 1 of 1: Send a team.</h2>
+
+<p>Button text key: <code>STH_control.10.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Starbase over [space_port_hijacked_planet.GetName] has been hijacked by the Contingency and destroyed.</em> (key <code>spaceport_hijacked</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate lost Starbase</li>
+  <li>Owner: Root</li>
+  <li>Location: Event Target:AiStationDebris</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_control.4.html"><code>STH_control.4</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_control.4.html"><code>STH_control.4</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_control.4.html"><code>STH_control.4</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_control.10.html">Starbase destroyed!</a> (<code>STH_control.10</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_control.11.html">Hostile ships detected and not responding to hails</a> (<code>STH_control.11</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_control.13.html">Explosion detected!</a> (<code>STH_control.13</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ai_starbase_sabotaged</code>, <code>aiStationDebris</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

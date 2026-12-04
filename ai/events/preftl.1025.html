@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>preftl.1025 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl.1025.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>preftl.1025</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl.1025</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl.html">Events &gt; preftl</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.1025">https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.1025</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl</code> (faction: generic, category: misc, 111 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_situation_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a primitive civilization</li>
+<li><strong>The source:</strong><ul>
+  <li>Country flag <em>"pre_ftl_robot_uprising"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set Species Graphical Culture: <strong>yes</strong></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Every Owned Army:</strong><ul>
+    <li>Remove Army: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Create a new species:</strong><ul>
+  <li>Name:</li>
+  <li>Class: Machine</li>
+  <li>Portrait:</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Machine</li>
+    <li>Trait: Random Traits</li></ul></li>
+  <li>Immortal: <strong>yes</strong></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>1:</strong><ul>
+    <li>Create Terminator Country: <strong>yes</strong></li></ul></li>
+  <li><strong>30:</strong><ul>
+    <li>Create Assimilator Country: <strong>yes</strong></li></ul></li>
+  <li><strong>100:</strong><ul>
+    <li>Create Machine Country: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Target "current uprising":</strong><ul>
+  <li>Set Graphical Culture: Root</li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Establish Communications No Message: Root</li></ul></li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li>Remember this as target <em>"pre_ftl_planet"</em></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>space_owner exists</li>
+      <li><strong>Space Owner:</strong><ul>
+        <li>Country type is <strong>Fail text</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Space Owner:</strong><ul>
+        <li>Establish Communications No Message: Event Target:Current Uprising</li>
+        <li>Remember this as target <em>"system_owner"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>observation_outpost_owner exists</li>
+    <li><strong>Observation Outpost Owner:</strong><ul>
+      <li>Is the same as Target "system owner"</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Target "system owner":</strong><ul>
+      <li><em><strong>Behind the scenes:</strong></em><ul>
+        <li><strong>The previous scope:</strong><ul>
+          <li><strong>Observation Outpost:</strong><ul>
+            <li>Dismantle: <strong>yes</strong></li></ul></li></ul></li>
+        <li>Gain 60 intel on Target "current uprising"</li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl.1110.html">preftl.1110</a></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl.1115.html">preftl.1115</a> after 5 days</li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Target "system owner":</strong><ul>
+      <li><strong>Create Message:</strong><ul>
+        <li>Type: A pre-FTL civilization in the $SYSTEM|Y$ system has achieved spaceflight and now claim the system as their own.</li>
+        <li>Localization: A pre-FTL civilization in the $SYSTEM|Y$ system has achieved spaceflight and now claim the system as their own.</li>
+        <li><code>days = 30</code></li>
+        <li><strong>Target:</strong> fromfrom.solar_system</li>
+        <li><strong>Variable:</strong><ul>
+          <li>Type: Name</li>
+          <li>Localization: System</li>
+          <li>Scope: Fromfrom.Solar System</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Planet class is <strong>Class M-H (Torrid)</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set Carrier Flag: Tasty Desert</li></ul></li>
+  <li>Transfer ownership to: Target "current uprising"</li>
+  <li>Set Capital: <strong>yes</strong></li>
+  <li><strong>Repeat while:</strong><ul>
+    <li><code>count = 18</code></li>
+    <li><strong>Create Pop Group:</strong><ul>
+      <li>Species: Last Created Species</li></ul></li></ul></li>
+  <li>Remove All Districts: <strong>yes</strong></li>
+  <li>Remove All Buildings: <strong>yes</strong></li>
+  <li>Generate Start Buildings And Districts: <strong>yes</strong></li>
+  <li>Apply modifier <strong>"Stellar Culture Shock"</strong> for 10 years</li>
+  <li><strong>Repeat while:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Count Owned Pop Amount:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>Not:</strong> Is the same species as The owner</li></ul></li>
+        <li>Count: more than 10</li></ul></li></ul></li>
+    <li><strong>Random Owned Pop Group:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>Not:</strong> Is the same species as The owner</li></ul></li>
+      <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Random Controlled Ship:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Ship size is <strong>Primitive Space Station</strong></li></ul></li>
+      <li><strong>The fleet:</strong><ul>
+        <li>Destroy Fleet: THIS</li></ul></li></ul></li>
+    <li>Epic Fixed Unity Reward: <strong>yes</strong></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Has valid civic: <strong>Determined Exterminator</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li><strong>The species:</strong><ul>
+            <li>Is Archetype: Biological</li></ul></li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Small Fixed Food Reward: <strong>yes</strong></li>
+        <li><strong>The previous scope:</strong><ul>
+          <li><strong>Add District And Planet Size If Needed Effect:</strong><ul>
+            <li>District: Agricultural District</li></ul></li></ul></li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li><strong>The species:</strong><ul>
+            <li>Is Archetype: LITHOID</li></ul></li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Small Fixed Minerals Reward: <strong>yes</strong></li>
+        <li><strong>The previous scope:</strong><ul>
+          <li><strong>Add District And Planet Size If Needed Effect:</strong><ul>
+            <li>District: Industrial District</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>starbase exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "current uprising"</li>
+        <li><strong>If the following is true:</strong><ul>
+          <li>Has Starbase Size: Outpost</li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Set starbase size: <strong>Starbase (Level I)</strong></li>
+          <li><strong>Set starbase module:</strong><ul>
+            <li>+1 Slot</li>
+            <li>Module: Shipyard</li></ul></li>
+          <li><strong>Set starbase module:</strong><ul>
+            <li>+2 Slot</li>
+            <li>Module: Shipyard</li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>Not:</strong> Has Starbase Module: Shipyard</li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>Set starbase module:</strong><ul>
+            <li>+1 Slot</li>
+            <li>Module: Shipyard</li></ul></li>
+          <li><strong>Set starbase module:</strong><ul>
+            <li>+2 Slot</li>
+            <li>Module: Shipyard</li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li><strong>Create Starbase:</strong><ul>
+        <li>Size: Starbase (Level I)</li>
+        <li>Module: Shipyard</li>
+        <li>Module: Shipyard</li>
+        <li>Owner: Event Target:Current Uprising</li></ul></li></ul></li>
+    <li><strong>Every Fleet In System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Is the same as Target "current uprising"</li></ul></li>
+        <li>Is Mobile: <strong>yes</strong></li></ul></li>
+      <li>Set Mia: Mia Return Home</li></ul></li>
+    <li><strong>Add Claims:</strong><ul>
+      <li>Who: Event Target:System Owner</li>
+      <li>+1 Num Of Claims</li>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_colony_defenders_lose</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl.1110.html">Successful Robotic Uprising</a> (<code>preftl.1110</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl.1115.html">[event_target:current_uprising.GetName]</a> (<code>preftl.1115</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/preftl.1025.html"><code>preftl.1025</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/preftl.1025.html"><code>preftl.1025</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl.1110.html">Successful Robotic Uprising</a> (<code>preftl.1110</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl.1115.html">[event_target:current_uprising.GetName]</a> (<code>preftl.1115</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

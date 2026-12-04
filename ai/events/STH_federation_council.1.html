@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>United Federation of Planets Council Session - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_council.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>United Federation of Planets Council Session</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_council.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-council.html">Events &gt; STH_federation_council</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&amp;selectedEvent=STH_federation_council.1">https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&amp;selectedEvent=STH_federation_council.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_council</code> (faction: federation, category: misc, 38 events)</li>
+<li><strong>Title:</strong> United Federation of Planets Council Session (text key <code>STH_federation_council.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>event_target:council_member.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>federation_council_room</code></li>
+<li><strong>Source file:</strong> <code>STH_federation_council_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName], this is Federational council member [council_member.ruler.GetName] representing the interests of [council_member.GetName]. We have grave concerns that need to be addressed by the Federation Council and we demand an audience and we request an emergency session with yourself to discuss our issues.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "council member"</li>
+<li><strong>Target "council member":</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"fed_council_request"</em> is set</li>
+    <li>Country flag <em>"fed_council_request_angry"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Pleasant greeting [Root.GetRulerTitle] [Root.GetRulerName], I am Federational council member [council_member.ruler.GetName] representing the interests of [council_member.GetName]. It is always good to join a council session and discuss Federation policies.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "council member"</li>
+<li><strong>Target "council member":</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"fed_council_request"</em> is set</li>
+    <li>Country flag <em>"fed_council_request_happy"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Hello [Root.GetRulerTitle] [Root.GetRulerName], I am Federational council member [council_member.ruler.GetName] representing the interests of [council_member.GetName] the recent declaration of war against [ufp_war_country.GetName] has us extremely concerned. The Federation is supposed to idealise peace and harmony, which is why we have joined this grand union. This war has us worried about the future of the United Federation of Planets and what it impact it will have on our core principles.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "council member"</li>
+<li><strong>Target "council member":</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"fed_council_request"</em> is set</li>
+    <li>Country flag <em>"fed_council_request_war_bad"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>The source -&gt; The owner:</strong><ul>
+  <li>Country type is <strong>Ufp Member World</strong> OR Country flag <em>"united_federation_of_planets_member"</em> is set</li>
+  <li>Country flag <em>"fed_council_request"</em> is set</li></ul></li>
+<li><strong>The root scope:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"council_member"</em></li></ul></li>
+<li><em>Log: "STH_federation_council triggered for [root.GetName] with [council_member.GetName]"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is at war</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is at war with The root scope -&gt; The owner</li></ul></li>
+    <li>Remember this as target <em>"ufp_war_country"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>We wage this war to defend the ideals of the Federation.</li>
+<li>Give a passionate speach in favour of unity.</li>
+<li>We are seeking a swift end to the conflict.</li>
+<li>Dismiss the concerns as trivial.</li>
+<li>Offer to send a team to their homeworld.</li>
+<li>Bring Council Session to an end.</li>
+</ol>
+
+<h2>Option 1 of 6: We wage this war to defend the ideals of the Federation.</h2>
+
+<p>Button text key: <code>STH_federation_council.1.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Country flag <em>"fed_council_request_war_bad"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We will consider your words [Root.GetRulerName] and will let you know our thoughts.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.4.html">STH_federation_council.4</a> after 5 days</li></ul></li>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.5.html">STH_federation_council.5</a> after 5 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.4.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.4</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.5.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.5</code>)</li>
+</ul>
+
+<h2>Option 2 of 6: Give a passionate speach in favour of unity.</h2>
+
+<p>Button text key: <code>STH_federation_council.1.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Country flag <em>"fed_council_request_war_bad"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Influence</li>
+    <li>Value: at least 200</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We will consider your powerful words [Root.GetRulerName] and will let you know our thoughts. Thank you for taking the time to hold this emergency session.</li>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>80:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.4.html">STH_federation_council.4</a> after 5 days</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.5.html">STH_federation_council.5</a> after 5 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.4.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.4</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.5.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.5</code>)</li>
+</ul>
+
+<h2>Option 3 of 6: We are seeking a swift end to the conflict.</h2>
+
+<p>Button text key: <code>STH_federation_council.1.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Country flag <em>"fed_council_request_war_bad"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We understand and can only hope that you live up to these words spoken here today.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.8.html">STH_federation_council.8</a> after 400 days (random delay up to 60 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.8.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.8</code>)</li>
+</ul>
+
+<h2>Option 4 of 6: Dismiss the concerns as trivial.</h2>
+
+<p>Button text key: <code>STH_federation_council.1.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Country flag <em>"fed_council_request_war_bad"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We are deeply saddened that you take this view [Root.GetRulerTitle] [Root.GetRulerName] and so we must consider what is in our best interests.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.8.html">STH_federation_council.8</a> after 5 days</li></ul></li>
+    <li><strong>40:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.9.html">STH_federation_council.9</a> after 5 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.8.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.8</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.9.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.9</code>)</li>
+</ul>
+
+<h2>Option 5 of 6: Offer to send a team to their homeworld.</h2>
+
+<p>Button text key: <code>STH_federation_council.1.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Country flag <em>"fed_council_request_war_bad"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li>Is Hero: <strong>yes</strong></li>
+      <li>Has Total Skill: at least 4</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.8.html">STH_federation_council.8</a> after 360 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.8.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.8</code>)</li>
+</ul>
+
+<h2>Option 6 of 6: Bring Council Session to an end.</h2>
+
+<p>Button text key: <code>STH_federation_council.1.z</code></p>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.4.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.4</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.5.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.5</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.8.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.8</code>) - from option 3, option 4, option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.9.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.9</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.1.html">United Federation of Planets Council Session</a> (<code>STH_federation_council.1</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.1.html">United Federation of Planets Council Session</a> (<code>STH_federation_council.1</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.4.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.5.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.5</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.8.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.8</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.9.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.9</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.6.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.6</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.3.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.3</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.2.html"><code>STH_federation_council.2</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

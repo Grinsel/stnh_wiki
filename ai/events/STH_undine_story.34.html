@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ancient Relic Found - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.34.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ancient Relic Found</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.34</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.34">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.34</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Ancient Relic Found (text key <code>STH_undine_story.34.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undinePlanet1</code> (<a href="https://www.stnewhorizons.org/pictures/undine.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>One of our long lost ancient data nodes has been uncovered amongst the spawning points on the enemy homeworld. Clearly stolen from our homeworld when they fled, these data nodes contain the genetic key to spawn powerful new ships. This is truly a fantastic find.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Country flag <em>"undine_vanguard"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"masters_of_the_fluidic"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Stimulate Bio-Pod.</li>
+</ol>
+
+<h2>Option 1 of 1: Stimulate Bio-Pod.</h2>
+
+<p>Button text key: <code>STH_undine_story.35.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Add Relic: Undine Bio-Data Packet</li>
+<li>End event chain: <em>"master_of_the_fluidic_chain"</em></li>
+<li>Add Research Option: Home among the Solid</li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>master_of_the_fluidic_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>mastery_objects_gained</code> (goal 4)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineThreat</code></li>
+<li><strong>Source file:</strong> <code>STH_undine_event_chains.txt</code></li>
+<li><strong>Other events referring to it (10):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2.html">Parasitic Lifeforms detected</a> (<code>STH_undine_story.2</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3.html"><code>STH_undine_story.3</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.4.html">Lifeforms eradicated</a> (<code>STH_undine_story.4</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.24.html">Victory</a> (<code>STH_undine_story.24</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.30.html">No information found</a> (<code>STH_undine_story.30</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.31.html">Under Attack!</a> (<code>STH_undine_story.31</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.33.html">No trace of the Andine found</a> (<code>STH_undine_story.33</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.50.html">Fluidic Rift Detected</a> (<code>STH_undine_story.50</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.87.html">Victory</a> (<code>STH_undine_story.87</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3001.html">Fluidic Rift Detected</a> (<code>STH_undine_story.3001</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>masters_of_the_fluidic</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

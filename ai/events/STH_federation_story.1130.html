@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Soul of Alar - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1130.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Soul of Alar</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.1130</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1130">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1130</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Soul of Alar (text key <code>STH_federation_story.1130.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_skorrJihad6</code> (<a href="https://www.stnewhorizons.org/pictures/skorrJihad6.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The tower appears to contain a single entrance at its base and no windows. TChar leads the way inside, into the relative warmth of a chamber lit only by the reflections on the ice outside.</p>
+
+<p>A single sealed door is found, with a control panel on the wall beside it.</p>
+
+<p>The door will not open on its own.</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Use Sord's engineering expertise to open the door.</li>
+<li>Use Em/3/Green's lockpicking expertise to open the door.</li>
+<li>Use [skorr_jihad_leader.GetName] to open the door.</li>
+</ol>
+
+<h2>Option 1 of 3: Use Sord's engineering expertise to open the door.</h2>
+
+<p>Button text key: <code>STH_federation_story.1130.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"skorr_jihad_companion_1_dead"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1131.html">STH_federation_story.1131</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1131.html">Soul of Alar</a> (<code>STH_federation_story.1131</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Use Em/3/Green's lockpicking expertise to open the door.</h2>
+
+<p>Button text key: <code>STH_federation_story.1130.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"skorr_jihad_companion_4_dead"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1132.html">STH_federation_story.1132</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1132.html">Soul of Alar</a> (<code>STH_federation_story.1132</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Use [skorr_jihad_leader.GetName] to open the door.</h2>
+
+<p>Button text key: <code>STH_federation_story.1130.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Set variable <em>"skorr_jihad_leader_health"</em> = [object Object]</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li>Set variable <em>"skorr_jihad_leader_health"</em> = [object Object]</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.25</code></li>
+        <li><strong>Target "skorr jihad leader":</strong><ul>
+          <li>+3 Has Total Skill</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li><strong>Target "skorr jihad leader":</strong><ul>
+          <li>+4 Has Total Skill</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>Target "skorr jihad leader":</strong><ul>
+          <li>+5 Has Total Skill</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1133.html">STH_federation_story.1133</a></li></ul></li>
+    <li><strong>50:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Set variable <em>"skorr_jihad_leader_health"</em> = [object Object]</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li>Set variable <em>"skorr_jihad_leader_health"</em> = [object Object]</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.25</code></li>
+        <li><strong>Target "skorr jihad leader":</strong><ul>
+          <li>+1 Has Total Skill</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1134.html">STH_federation_story.1134</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>hidden_effect = {
+    random_list = {
+        50 = {
+            modifier = {
+                factor = 1.5
+                check_variable = {
+                    which = skorr_jihad_leader_health
+                    value &gt; 50
+                }
+            }
+            modifier = {
+                factor = 2
+                check_variable = {
+                    which = skorr_jihad_leader_health
+                    value &gt; 100
+                }
+            }
+            modifier = {
+                factor = 1.25
+                event_target:skorr_jihad_leader = {
+                    has_total_skill = 3
+                }
+            }
+            modifier = {
+                factor = 1.5
+                event_target:skorr_jihad_leader = {
+                    has_total_skill = 4
+                }
+            }
+            modifier = {
+                factor = 2
+                event_target:skorr_jihad_leader = {
+                    has_total_skill = 5
+                }
+            }
+            country_event = {
+                id = STH_federation_story.1133
+            }
+        }
+        50 = {
+            modifier = {
+                factor = 1.5
+                check_variable = {
+                    which = skorr_jihad_leader_health
+                    value &lt; 75
+                }
+            }
+            modifier = {
+                factor = 2
+                check_variable = {
+                    which = skorr_jihad_leader_health
+                    value &lt; 50
+                }
+            }
+            modifier = {
+                factor = 1.25
+                event_target:skorr_jihad_leader = {
+                    has_total_skill = 1
+                }
+            }
+            country_event = {
+                id = STH_federation_story.1134
+            }
+        }
+    }
+}</code></pre>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1133.html">Soul of Alar</a> (<code>STH_federation_story.1133</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1134.html">Soul of Alar</a> (<code>STH_federation_story.1134</code>)</li>
+</ul>
+
+<h2>Triggered By (7)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1123.html">Soul of Alar</a> (<code>STH_federation_story.1123</code>) - via option 1 "The Soul must be inside."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1124.html">Soul of Alar</a> (<code>STH_federation_story.1124</code>) - via option 1 "The Soul must be inside."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1125.html">Soul of Alar</a> (<code>STH_federation_story.1125</code>) - via option 1 "The Soul must be inside."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1126.html">Soul of Alar</a> (<code>STH_federation_story.1126</code>) - via option 1 "The Soul must be inside."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1127.html">Soul of Alar</a> (<code>STH_federation_story.1127</code>) - via option 1 "The Soul must be inside."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1128.html">Soul of Alar</a> (<code>STH_federation_story.1128</code>) - via option 1 "The Soul must be inside."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1129.html">Soul of Alar</a> (<code>STH_federation_story.1129</code>) - via option 1 "The Soul must be inside."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1131.html">Soul of Alar</a> (<code>STH_federation_story.1131</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1132.html">Soul of Alar</a> (<code>STH_federation_story.1132</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1133.html">Soul of Alar</a> (<code>STH_federation_story.1133</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1134.html">Soul of Alar</a> (<code>STH_federation_story.1134</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 47 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.html">Soul of Alar</a> (<code>STH_federation_story.1100</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.html">Soul of Alar</a> (<code>STH_federation_story.1100</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1101.html">Soul of Alar</a> (<code>STH_federation_story.1101</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1144.html">TChar's Jihad</a> (<code>STH_federation_story.1144</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1134.html">Soul of Alar</a> (<code>STH_federation_story.1134</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1130.html">Soul of Alar</a> (<code>STH_federation_story.1130</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

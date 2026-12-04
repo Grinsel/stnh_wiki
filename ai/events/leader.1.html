@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Promising Officer - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/leader.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Promising Officer</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>leader.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/leader.html">Events &gt; leader</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=leader&amp;selectedEvent=leader.1">https://www.stnewhorizons.org/events.html?namespace=leader&amp;selectedEvent=leader.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>leader</code> (faction: generic, category: misc, 20 events)</li>
+<li><strong>Title:</strong> Promising Officer (text key <code>leader.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_federation_fleet</code> (<a href="https://www.stnewhorizons.org/pictures/federation_fleet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>leader_events_1.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>[officer.GetName] was elevated to [GetLeaderStatusAdjCap] status following observations of their heightened responses during the [ship.GetName]'s recent engagement in the [system.GetName] system.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has Organic Drone Species: <strong>yes</strong></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>[officer.GetName] has been moved up the chain of command as a result of its successful handling of increased processing load during the [ship.GetName]'s battle in the [system.GetName] system.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a Machine Empire</li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Captain [officer.GetName], the commanding officer of the [ship.GetName], served with distinction during the recent engagement that took place in the [system.GetName] system. The Admiralty on [Root.Capital.GetName], recognizing the qualities of a promising flag officer, has decided to promote the Captain to the rank of full commander.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Does not have a drone authority</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a normal country</li>
+<li>Is not an Assimilator</li>
+<li><strong>Count Owned Leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+  <li>Count: fewer than 3</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>FROMFROM:</strong><ul>
+  <li><strong>The star system:</strong><ul>
+    <li>Remember this as target <em>"system"</em></li></ul></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The fleet:</strong><ul>
+      <li>Is the same as FROMFROM</li></ul></li></ul></li>
+  <li>Remember this as target <em>"ship"</em></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>25:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Species: Owner Species</li>
+      <li>Name:</li>
+      <li>+2 Skill</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Gale-Speed</li>
+        <li>Trait: Aggressive</li>
+        <li>Trait: Eager 2</li></ul></li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li>Remember this as target <em>"officer"</em></li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Species: Owner Species</li>
+      <li>Name:</li>
+      <li>+2 Skill</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Aggressive</li>
+        <li>Trait: Engineer</li></ul></li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li>Remember this as target <em>"officer"</em></li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Species: Owner Species</li>
+      <li>Name:</li>
+      <li>+2 Skill</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Fleet Logistician</li>
+        <li>Trait: Cautious</li></ul></li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li>Remember this as target <em>"officer"</em></li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Species: Owner Species</li>
+      <li>Name:</li>
+      <li>+2 Skill</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Scout</li>
+        <li>Trait: Trickster</li></ul></li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li>Remember this as target <em>"officer"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Good.</li>
+</ol>
+
+<h2>Option 1 of 1: Good.</h2>
+
+<p>Button text key: <code>GOOD</code></p>
+
+<p><strong>Tooltip:</strong> <em>A new Commander joins our ranks.</em> (key <code>new_admiral</code>)</p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Galactic Politics - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_policy.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Galactic Politics</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_policy.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-policy.html">Events &gt; STH_policy</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_policy&amp;selectedEvent=STH_policy.10">https://www.stnewhorizons.org/events.html?namespace=STH_policy&amp;selectedEvent=STH_policy.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_policy</code> (faction: generic, category: misc, 61 events)</li>
+<li><strong>Title:</strong> Galactic Politics (text key <code>STH_policy.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>conference_room</code> (<a href="https://www.stnewhorizons.org/pictures/conference_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_policy_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>The [Root.GetName] has always played a pivotal role on the galactic stage and when we speak with a powerful voice, other lesser empires must listen or face the consequences.</p>
+
+<p>Through the Galactic Forum we may reach out to our neighbours and make them listen to our views.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Pacifist OR Is Xenophile</li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Our role on the galactic stage has always been to promote unity and freedom and ensure the whole galaxy experiences the peace and freedoms that we experience within [Root.GetName].</p>
+
+<p>Through the Galactic Forums the empires of the Milky Way come together to negotiate and attempt to shape the galaxy with words and not torpedoes.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Authoritarian OR Is Xenophobe OR Is Militarist</li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Our place in the galaxy has always been important, and every decision we should take must prove profitable for us.</p>
+
+<p>Our investment in the Galactic Forum will provide us with a seat at the galactic table where we can ensure that events work out in the best interest of the [Root.GetName].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Materialist</li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Our ascension to a place of Galactic power has put us in a strong position to relay the word of our Gods and help others to see the way forward.</p>
+
+<p>The Galactic Forum will allow us to influence and preach our position to the wider community.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Spiritualist</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"galactic_diplomacy_engaged"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the ruler</li></ul></li>
+  <li>Remember this as target <em>"galactic_envoy_leader"</em></li></ul></li>
+<li>Set country flag <em>"galactic_diplomacy_engaged"</em></li>
+</ul>
+
+<h2>Options (13)</h2>
+
+<ol>
+<li>Condemn a War.</li>
+<li>Improve Relations.</li>
+<li>End a Rivalry.</li>
+<li>Negotiate a Ceasefire.</li>
+<li>Request War Support.</li>
+<li>Establish a Truce.</li>
+<li>Fleet Maneuvers.</li>
+<li>Establish a Neutral Zone.</li>
+<li>Renew a Neutral Zone.</li>
+<li>Re-Negotiate a Neutral Zone.</li>
+<li>Repeal the Treaty of Algeron.</li>
+<li>Return to Previous Menu.</li>
+<li>Goodbye.</li>
+</ol>
+
+<h2>Option 1 of 13: Condemn a War.</h2>
+
+<p>Button text key: <code>STH_policy.10.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Has communications with Root</li>
+  <li>Is AI-controlled</li>
+  <li>Is the war leader</li>
+  <li><strong>Not:</strong> Is the same as Root</li>
+  <li>Is a normal country</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.20.html">STH_policy.20</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.20.html">Condemn a War</a> (<code>STH_policy.20</code>)</li>
+</ul>
+
+<h2>Option 2 of 13: Improve Relations.</h2>
+
+<p>Button text key: <code>STH_policy.10.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Expanded Policies</strong></li>
+<li><strong>Not:</strong> Country flag <em>"policy_peace_cooldown"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.25.html">STH_policy.25</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.25.html">Improve Relations</a> (<code>STH_policy.25</code>)</li>
+</ul>
+
+<h2>Option 3 of 13: End a Rivalry.</h2>
+
+<p>Button text key: <code>STH_policy.10.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Expanded Policies</strong></li>
+<li><strong>Not:</strong> Country flag <em>"policy_peace_cooldown"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.33.html">STH_policy.33</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.33.html">Rivals</a> (<code>STH_policy.33</code>)</li>
+</ul>
+
+<h2>Option 4 of 13: Negotiate a Ceasefire.</h2>
+
+<p>Button text key: <code>STH_policy.10.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Expanded Policies</strong></li>
+<li><strong>Not:</strong> Country flag <em>"policy_peace_cooldown"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.40.html">STH_policy.40</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.40.html">Peacekeeping</a> (<code>STH_policy.40</code>)</li>
+</ul>
+
+<h2>Option 5 of 13: Request War Support.</h2>
+
+<p>Button text key: <code>STH_policy.10.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Political Parties</strong></li>
+<li>Is at war</li>
+<li><strong>Not:</strong> Country flag <em>"policy_war_cooldown"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.50.html">STH_policy.50</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.50.html">War Support</a> (<code>STH_policy.50</code>)</li>
+</ul>
+
+<h2>Option 6 of 13: Establish a Truce.</h2>
+
+<p>Button text key: <code>STH_policy.10.i</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Force of Will Traditions</strong></li>
+<li><strong>Not:</strong> Country flag <em>"policy_truce_cooldown"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.60.html">STH_policy.60</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.60.html">Establish a Truce</a> (<code>STH_policy.60</code>)</li>
+</ul>
+
+<h2>Option 7 of 13: Fleet Maneuvers.</h2>
+
+<p>Button text key: <code>STH_policy.10.h</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Politicking</strong></li>
+<li>Years passed: more than 20</li>
+<li>Country type is <strong>Fail text</strong></li>
+<li>Is at peace</li>
+<li>Is independent</li>
+<li>Fleet power: more than 8000</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"fleet_exercise"</em> is set</li>
+  <li>Has <strong>Gestalt Consciousness</strong> ethic</li></ul></li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+<li><strong>For any system within borders where:</strong><ul>
+  <li><strong>Any Country Neighbor To System:</strong><ul>
+    <li>Has communications with The root scope</li>
+    <li>Country type is <strong>Fail text</strong></li>
+    <li>Is independent</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"exercise_neighbor"</em> is set</li>
+      <li>Is at war with The root scope</li>
+      <li>Is the same as The root scope</li>
+      <li>Is the same species as The root scope</li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Is Protective To: Prev</li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Is Friendly To: Prev</li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Is Loyal To: Prev</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1000.html">diplomatic.1000</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.1000.html">Fleet Maneuvers</a> (<code>diplomatic.1000</code>)</li>
+</ul>
+
+<h2>Option 8 of 13: Establish a Neutral Zone.</h2>
+
+<p>Button text key: <code>theFederation.90.i</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>For any neighboring country where:</strong><ul>
+  <li>Is a normal country</li>
+  <li>Num Starbases: more than 8</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Opinion:</strong><ul>
+      <li>Who: Root</li>
+      <li>Value: more than -50</li></ul></li></ul></li>
+  <li><strong>Not:</strong> Is at war with The root scope</li>
+  <li><strong>Any one of:</strong><ul>
+    <li>Is independent</li>
+    <li><strong>All of:</strong><ul>
+      <li>Is a subject/vassal</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>The overlord:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Is not an Assimilator</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"neutralZoneFor:@Root"</em> is set</li>
+      <li>Country flag <em>"neutralZoneFor:@Prev"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.150.html">theFederation.150</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.150.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.150</code>)</li>
+</ul>
+
+<h2>Option 9 of 13: Renew a Neutral Zone.</h2>
+
+<p>Button text key: <code>theFederation.90.j</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"neutralZoneFor:@Root"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"neutralZoneFor:@Root"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.170.html">theFederation.170</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.170.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.170</code>)</li>
+</ul>
+
+<h2>Option 10 of 13: Re-Negotiate a Neutral Zone.</h2>
+
+<p>Button text key: <code>theFederation.90.q</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"neutralZoneFor:@Root"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"dmZoneFor:@Root"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"tngNeutralZoneFor:@Root"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"neutralZoneFor:@Root"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"dmZoneFor:@Root"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"tngNeutralZoneFor:@Root"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.190.html">theFederation.190</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.190.html">Re-negotiate a Neutral Zone</a> (<code>theFederation.190</code>)</li>
+</ul>
+
+<h2>Option 11 of 13: Repeal the Treaty of Algeron.</h2>
+
+<p>Button text key: <code>STH_policy.10.j</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"federation_tomed_algeron_cloak_banned"</em> is set</li>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+  <li>Has communications with The root scope</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Country flag <em>"federation_tomed_algeron_cloak_banned"</em> is set</li>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+  <li>Has communications with The root scope</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.66.html">STH_policy.66</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.66.html">Repeal the Treaty of Algeron</a> (<code>STH_policy.66</code>)</li>
+</ul>
+
+<h2>Option 12 of 13: Return to Previous Menu.</h2>
+
+<p>Button text key: <code>STH_federation_council.102.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Country flag <em>"theFederation_came_from_90"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">theFederation.90</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>)</li>
+</ul>
+
+<h2>Option 13 of 13: Goodbye.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1000.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"galactic_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (5)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>) - via option 8 "Galactic Politics."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.20.html">Condemn a War</a> (<code>STH_policy.20</code>) - via option 6 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.66.html">Repeal the Treaty of Algeron</a> (<code>STH_policy.66</code>) - via option 2 "Maintain the treaty."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>) - via option 2 "Galactic Politics Menu."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>) - via option 11 "Contact our Embassies."</li>
+</ul>
+
+<h2>Triggers (12)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.1000.html">Fleet Maneuvers</a> (<code>diplomatic.1000</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.20.html">Condemn a War</a> (<code>STH_policy.20</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.25.html">Improve Relations</a> (<code>STH_policy.25</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.33.html">Rivals</a> (<code>STH_policy.33</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.40.html">Peacekeeping</a> (<code>STH_policy.40</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.50.html">War Support</a> (<code>STH_policy.50</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.60.html">Establish a Truce</a> (<code>STH_policy.60</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.66.html">Repeal the Treaty of Algeron</a> (<code>STH_policy.66</code>) - from option 11</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>) - from option 12</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.150.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.150</code>) - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.170.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.170</code>) - from option 9</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.190.html">Re-negotiate a Neutral Zone</a> (<code>theFederation.190</code>) - from option 10</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 9.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.10.html">Galactic Politics</a> (<code>STH_policy.10</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>galactic_diplomacy_engaged</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

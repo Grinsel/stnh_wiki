@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Relocate Station to Wormhole - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/megastructures/STH_relocate_ds9.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Relocate Station to Wormhole</h1>
+
+<ul>
+<li><strong>Type:</strong> Megastructure</li>
+<li><strong>ID:</strong> <code>STH_relocate_ds9</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures &gt; STNH megastructures</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_relocate_ds9">https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_relocate_ds9</a></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Deploy a Deep Space Station at the mouth of the Wormhole to lay claim to it.</p>
+
+<h2>Stats</h2>
+
+<ul>
+<li><strong>Origin:</strong> STNH (shown on the wiki page by default)</li>
+<li><strong>Build Time:</strong> 90 days</li>
+<li><strong>Entity:</strong> <code>federation_nor_starbase_nor_core_section_1_entity</code></li>
+<li><strong>Construction entity:</strong> <code>federation_nor_starbase_nor_core_section_1_entity</code></li>
+<li><strong>Upgrade From:</strong> none in the data</li>
+<li><strong>Portrait:</strong> <code>GFX_megastructure_construction_background</code></li>
+<li><strong>File:</strong> <code>STH_deep_space_stations.txt</code></li>
+</ul>
+
+<h2>Prerequisites</h2>
+
+<p>No technology prerequisites in the data.</p>
+
+<h2>Resources (cost, upkeep, production)</h2>
+
+<ul>
+<li>Category: Megastructures</li>
+<li><strong>Cost:</strong><ul>
+  <li>+175 Duranium Plates</li>
+  <li>+6000 Alloys</li>
+  <li>+150 Magnesite</li>
+  <li>+250 Trained Officers</li>
+  <li>+75 Kemocite</li>
+  <li>+50 Unity</li></ul></li>
+</ul>
+
+<h2>Potential (when it appears as an option)</h2>
+
+<ul>
+<li>Global flag <em>"bajoran_wormhole_discovered"</em> is set</li>
+<li>Has researched <strong>Large Scale Space Manufacturing</strong></li>
+<li><strong>Not all of these:</strong><ul>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"deep_space_nine"</em> is set</li></ul></li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor OR Has Carrier Flag: Bajor</li></ul></li>
+  <li><strong>For any subject where:</strong><ul>
+    <li><strong>For any owned planet where:</strong><ul>
+      <li>Has Carrier Flag: Planet Bajor OR Has Carrier Flag: Bajor</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Possible (conditions to build)</h2>
+
+<ul>
+<li>starbase exists</li>
+<li><strong>Any System Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Bajor OR Has Carrier Flag: Bajor</li></ul></li>
+</ul>
+
+<h2>On Build Complete (what happens when finished)</h2>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"deep_space_station_nine_owner"</em></li>
+  <li>Set country flag <em>"deep_space_nine_enabled"</em></li></ul></li>
+<li><strong>The source's source -&gt; The planet:</strong><ul>
+  <li>Remember this as target <em>"deep_space_station_nine_location"</em></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: Deep Space Nine</li>
+  <li><strong>Settings:</strong><ul>
+    <li>Spawn Debris: <strong>yes</strong></li>
+    <li>Uses Naval Capacity: <strong>yes</strong></li>
+    <li>Can Upgrade: <strong>no</strong></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: Target "deep space station nine owner"</li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name: Deep Space Nine</li>
+      <li>Random Existing Design: Nor-Class Station</li>
+      <li>Graphical Culture: From.Owner</li>
+      <li>Prefix: <strong>yes</strong></li>
+      <li><strong>Effect:</strong><ul>
+        <li>+0.005 Set Disable At Health</li>
+        <li>Set ship flag <em>"deep_space_nine"</em></li></ul></li></ul></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:deep_space_station_nine_location.star</li>
+      <li>+260 Angle</li>
+      <li>-150 Distance</li></ul></li>
+    <li>Set fleet flag <em>"deep_space_nine_fleet"</em></li></ul></li></ul></li>
+<li>Remove Megastructure: Fromfrom</li>
+<li><strong>The star system:</strong><ul>
+  <li><strong>Starbase:</strong><ul>
+    <li><strong>The fleet:</strong><ul>
+      <li>Destroy Fleet: This</li></ul></li></ul></li>
+  <li><strong>Create Starbase:</strong><ul>
+    <li>Size: Starbase (Level I)</li>
+    <li>Owner: Root.Owner</li>
+    <li>Module: Shipyard</li>
+    <li>Module: Trading Hub</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Remember this as target <em>"bajoran_station"</em></li>
+      <li><strong>The fleet:</strong><ul>
+        <li>Rename to <strong>"Bajoran Outpost"</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Every Megastructure:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Megastructure Type: Terok Nor</li></ul></li>
+    <li>Remove Megastructure: This</li></ul></li></ul></li>
+</ul>
+
+<h2>3D Model</h2>
+
+<p>The wiki page has a 3D model viewer for this megastructure, with these faction variants:</p>
+
+<ul>
+<li><code>generic</code></li>
+</ul>
+
+<h2>Flags set</h2>
+
+<p>Flags that this megastructure's scripts set (useful to find events that check them):</p>
+
+<ul>
+<li><code>deep_space_nine</code></li>
+<li><code>deep_space_nine_enabled</code></li>
+<li><code>deep_space_nine_fleet</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Gateway Reactivated - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/apoc.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Gateway Reactivated</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>apoc.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/apoc.html">Events &gt; apoc</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=apoc&amp;selectedEvent=apoc.10">https://www.stnewhorizons.org/events.html?namespace=apoc&amp;selectedEvent=apoc.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>apoc</code> (faction: generic, category: misc, 3 events)</li>
+<li><strong>Title:</strong> Gateway Reactivated (text key <code>apoc.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_drifting_gateway</code> (<a href="https://www.stnewhorizons.org/pictures/drifting_gateway.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>apocalypse_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Our scientists have successfully restored power to the ancient Gateway in the [gateway_system.GetName] system! Despite its age, the device has formed a stable subspace conduit that is fully traversable.</p>
+
+<p>The probes we sent through have confirmed that our activation of this Gateway has restored power to a second, identical device. For now, these two linked Gateways are the only ones that are accessible to us, but more inert devices can likely be found elsewhere. In the future, we may even be able to construct entirely new Gateways in systems of our choosing!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Active gateways: 2</li>
+<li><strong>Not:</strong> Country flag <em>"did_not_repair_gateway"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Our scientists have successfully restored power to the ancient Gateway in the [gateway_system.GetName] system! Despite its age, the device has formed a stable subspace conduit that is fully traversable.</p>
+
+<p>The probes we have sent through confirm that this Gateway has achieved a strong link to the rest of the network. Our ships can now travel through it to other active Gateways, as long as their owners aren't hostile or have closed their borders to us.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Active gateways: more than 2</li>
+<li><strong>Not:</strong> Country flag <em>"did_not_repair_gateway"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>The abandoned Gateway in the [gateway_system.GetName] system has suddenly been reactivated! Power must have been remotely restored to it somehow, possibly from another Gateway. It has formed a stable subspace conduit that appears traversable.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"did_not_repair_gateway"</em> is set</li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>The abandoned Gateway in the [gateway_system.GetName] system has suddenly been reactivated! Power must have been remotely restored to it somehow, possibly from another Gateway. It has formed a stable subspace conduit that appears traversable.</p>
+
+<p>Unfortunately, the Gateway does not allow us access. The subspace field surrounding the device pushes our ships away whenever they approach. Before we can make use of it, we will have to research some way of activating the Gateway from our side so that it allows our ships to pass.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"did_not_repair_gateway"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"gateway_reactivated"</em> is set</li>
+  <li>Country flag <em>"gateway_built"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"gateway_system"</em></li></ul></li>
+<li>Set country flag <em>"gateway_reactivated"</em></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Excellent.</li>
+<li>Interesting.</li>
+<li>Something might come through at any time!</li>
+</ol>
+
+<h2>Option 1 of 3: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"did_not_repair_gateway"</em> is set</li>
+</ul>
+
+<h2>Option 2 of 3: Interesting.</h2>
+
+<p>Button text key: <code>INTERESTING</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"did_not_repair_gateway"</em> is set</li>
+</ul>
+
+<h2>Option 3 of 3: Something might come through at any time!</h2>
+
+<p>Button text key: <code>apoc.10.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"did_not_repair_gateway"</em> is set</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"did_not_repair_gateway"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove country flag <em>"did_not_repair_gateway"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>gateway_reactivated</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

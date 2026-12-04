@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Cheron Trap - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_war_story.122.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Cheron Trap</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_war_story.122</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-war-story.html">Events &gt; STH_war_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_war_story&amp;selectedEvent=STH_war_story.122">https://www.stnewhorizons.org/events.html?namespace=STH_war_story&amp;selectedEvent=STH_war_story.122</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_war_story</code> (faction: generic, category: story, 88 events)</li>
+<li><strong>Title:</strong> The Cheron Trap (text key <code>STH_war_story.122.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_talShiar</code> (<a href="https://www.stnewhorizons.org/pictures/talShiar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_war_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Cheron will not merely be a staging point. It will be a snare. Visible fleet movements will draw Federation eyes, while reserve forces wait just beyond the obvious concentration. If Starfleet lunges for a quick victory, it may instead find itself caught inside a Romulan design.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+<li>Country flag <em>"cheron_romulan_trap"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"cheron_romulan_trap_active"</em></li>
+<li>Set global flag <em>"battle_of_cheron_started"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "united federation of planets" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "united federation of planets":</strong><ul>
+    <li>Remove country flag <em>"romulan_cheron_fleet_1_defeated"</em></li>
+    <li>Remove country flag <em>"romulan_cheron_fleet_2_defeated"</em></li>
+    <li>Remove country flag <em>"romulan_cheron_fleet_3_defeated"</em></li>
+    <li>Remove country flag <em>"romulan_cheron_reserve_defeated"</em></li>
+    <li>Remove country flag <em>"cheron_trap_sprung"</em></li>
+    <li>Remove country flag <em>"cheron_feint_confirmed"</em></li>
+    <li>Remove country flag <em>"cheron_peace_pressure_applied"</em></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is AI-controlled</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Every Owned Ship:</strong><ul>
+        <li>Remove ship flag <em>"ufp_cheron_task_force"</em></li></ul></li>
+      <li><strong>For every owned fleet:</strong><ul>
+        <li>Remove fleet flag <em>"ufp_cheron_task_force"</em></li></ul></li>
+      <li><strong>Pick a random owned fleet:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Ship class is <strong>Military Ship</strong></li>
+          <li>Num Ships: more than 0</li></ul></li>
+        <li><strong>Set Location:</strong><ul>
+          <li><strong>Target:</strong> event_target:planet_cheron</li>
+          <li>+75 Distance</li>
+          <li>Angle:</li></ul></li>
+        <li>Set fleet flag <em>"ufp_cheron_task_force"</em></li>
+        <li>Set Fleet Stance: Aggressive</li>
+        <li>+500 Set Aggro Range</li>
+        <li>Set Aggro Range Measure From: Self</li>
+        <li><strong>Pick a random owned ship:</strong><ul>
+          <li>Set ship flag <em>"ufp_cheron_task_force"</em></li></ul></li></ul></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li><strong>For any owned fleet where:</strong><ul>
+        <li>Fleet flag <em>"ufp_cheron_task_force"</em> is set</li>
+        <li>Num Ships: more than 0</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Pick a random owned fleet:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Fleet flag <em>"ufp_cheron_task_force"</em> is set</li>
+          <li>Num Ships: more than 0</li></ul></li>
+        <li><strong>Set Location:</strong><ul>
+          <li><strong>Target:</strong> event_target:planet_cheron</li>
+          <li>+75 Distance</li>
+          <li>Angle:</li></ul></li>
+        <li>Set Fleet Stance: Aggressive</li>
+        <li>+500 Set Aggro Range</li>
+        <li>Set Aggro Range Measure From: Self</li>
+        <li><strong>Pick a random owned ship:</strong><ul>
+          <li>Set ship flag <em>"ufp_cheron_task_force"</em></li></ul></li></ul></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li><em>Log: "CHERON DEBUG: skipped UFP fleet teleport - player has not committed a Cheron task force"</em></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.136.html">STH_war_story.136</a> after 15 days</li></ul></li></ul></li>
+<li><strong>For every owned fleet:</strong><ul>
+  <li>Remove fleet flag <em>"romulan_cheron_fleet_1"</em></li>
+  <li>Remove fleet flag <em>"romulan_cheron_fleet_2"</em></li>
+  <li>Remove fleet flag <em>"romulan_cheron_fleet_3"</em></li>
+  <li>Remove fleet flag <em>"romulan_cheron_reserve"</em></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:planet_cheron</li>
+    <li>+75 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Set fleet flag <em>"romulan_cheron_fleet_1"</em></li>
+  <li>Set Fleet Stance: Aggressive</li>
+  <li>+500 Set Aggro Range</li>
+  <li>Set Aggro Range Measure From: Self</li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li><strong>Not:</strong> Fleet flag <em>"romulan_cheron_fleet_1"</em> is set</li></ul></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:planet_cheron</li>
+    <li>+75 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Set fleet flag <em>"romulan_cheron_fleet_2"</em></li>
+  <li>Set Fleet Stance: Aggressive</li>
+  <li>+500 Set Aggro Range</li>
+  <li>Set Aggro Range Measure From: Self</li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li><strong>Not:</strong> Fleet flag <em>"romulan_cheron_fleet_1"</em> is set</li>
+    <li><strong>Not:</strong> Fleet flag <em>"romulan_cheron_fleet_2"</em> is set</li></ul></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:planet_cheron</li>
+    <li>+75 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Set fleet flag <em>"romulan_cheron_fleet_3"</em></li>
+  <li>Set Fleet Stance: Aggressive</li>
+  <li>+500 Set Aggro Range</li>
+  <li>Set Aggro Range Measure From: Self</li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li><strong>Not:</strong> Fleet flag <em>"romulan_cheron_fleet_1"</em> is set</li>
+    <li><strong>Not:</strong> Fleet flag <em>"romulan_cheron_fleet_2"</em> is set</li>
+    <li><strong>Not:</strong> Fleet flag <em>"romulan_cheron_fleet_3"</em> is set</li></ul></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:planet_cheron</li>
+    <li>+75 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Set fleet flag <em>"romulan_cheron_reserve"</em></li>
+  <li>Set Fleet Stance: Aggressive</li>
+  <li>+500 Set Aggro Range</li>
+  <li>Set Aggro Range Measure From: Self</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Spring the Trap.</li>
+</ol>
+
+<h2>Option 1 of 1: Spring the Trap.</h2>
+
+<p>Button text key: <code>STH_war_story.122.a</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.124.html"><code>STH_war_story.124</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.136.html"><code>STH_war_story.136</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 34 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.41.html">Failed to Defend our Planet</a> (<code>STH_war_story.41</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.41.html">Failed to Defend our Planet</a> (<code>STH_war_story.41</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.43.html">Weak Federation</a> (<code>STH_war_story.43</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.44.html">Romulans Declare War</a> (<code>STH_war_story.44</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.119.html"><code>STH_war_story.119</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.124.html"><code>STH_war_story.124</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.122.html">The Cheron Trap</a> (<code>STH_war_story.122</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>battle_of_cheron_started</code>, <code>cheron_romulan_trap_active</code>, <code>romulan_cheron_fleet_1</code>, <code>romulan_cheron_fleet_2</code>, <code>romulan_cheron_fleet_3</code>, <code>romulan_cheron_reserve</code>, <code>ufp_cheron_task_force</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

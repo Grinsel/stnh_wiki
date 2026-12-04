@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Teachings of Settlers - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4135.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Teachings of Settlers</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4135</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4135">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4135</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Teachings of Settlers (text key <code>anomaly.4135.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_archaeological_dig</code> (<a href="https://www.stnewhorizons.org/pictures/archaeological_dig.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>On [From.GetName] the crew of the [Root.GetName] have found something extraordinary. The planet's dunes have hid several ruins, belonging to an interstellar civilization of settlers. The settlements have long been destroyed by the ravages of time.</p>
+
+<p>Science Officer [Root.GetLeaderName] is quick to discover a stored cache of valuables and documents. The collection of texts must have been most revered by the settlers, as they were stored amongst other valuables.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/story.5.html">story.5</a> after 30 days</li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"masters_writings_politics_found"</em></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the capital world</li></ul></li>
+    <li>Remember this as target <em>"HomePlanet"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Send it to our homeworld for research.</li>
+<li>Sell it to a private collector.</li>
+</ol>
+
+<h2>Option 1 of 2: Send it to our homeworld for research.</h2>
+
+<p>Button text key: <code>RESEARCHIT</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "HomePlanet":</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Translating Settlers' Texts</li>
+    <li>Owner: Root</li>
+    <li>Location: This</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Sell it to a private collector.</h2>
+
+<p>Button text key: <code>anomaly.4135.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li><code>value = 12</code></li>
+    <li><code>min = 150</code></li>
+    <li><code>max = 2000</code></li></ul></li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Minerals</li>
+    <li><code>value = 12</code></li>
+    <li><code>min = 150</code></li>
+    <li><code>max = 2000</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 79 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4135.html">Teachings of Settlers</a> (<code>anomaly.4135</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>masters_writings_politics_found</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

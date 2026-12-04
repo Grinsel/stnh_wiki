@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Tech falls into enemy hands - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_resolute.16.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Tech falls into enemy hands</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_resolute.16</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-resolute.html">Events &gt; STH_resolute</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_resolute&amp;selectedEvent=STH_resolute.16">https://www.stnewhorizons.org/events.html?namespace=STH_resolute&amp;selectedEvent=STH_resolute.16</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_resolute</code> (faction: generic, category: misc, 17 events)</li>
+<li><strong>Title:</strong> Tech falls into enemy hands (text key <code>STH_resolute.16.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_centaur_class_damaged</code> (<a href="https://www.stnewhorizons.org/pictures/centaur_class_damaged.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_resolute_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our failure to secure our missing scientist has resulted in an unexpected bonus for [resolute_theat_country.GetName] who were able to capture the scientist and their research, which will no doubt prove extremely beneficial to their own warp propulsion efforts and provide them with a significant advantage. As for our scientist, we can assume that they are now missing in action and lost to us forever.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This could be a mistake.</li>
+</ol>
+
+<h2>Option 1 of 1: This could be a mistake.</h2>
+
+<p>Button text key: <code>STH_resolute.16.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "resolute science leader exiled":</strong><ul>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Target "resolute theat country":</strong><ul>
+  <li>Set global flag <em>"sth_super_dilithium"</em></li>
+  <li>Set country flag <em>"sth_super_dilithium"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Has active modifier <strong>Super-Dilithium Drive Integration</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Apply modifier <strong>"Super-Dilithium Drive Integration"</strong> for -1 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_super_dilithium</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_super_dilithium</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

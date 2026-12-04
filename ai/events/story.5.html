@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Contact Report: Remnants - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/story.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Contact Report: Remnants</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>story.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/story.html">Events &gt; story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.5">https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>story</code> (faction: generic, category: story, 28 events)</li>
+<li><strong>Title:</strong> Contact Report: Remnants (text key <code>story.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_news_room</code> (<a href="https://www.stnewhorizons.org/pictures/news_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>story_events.txt</code></li>
+</ul>
+
+<h2>Description (5 variants)</h2>
+
+<p>The event text has 5 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 5</h2>
+
+<p>The [Root.GetName] is abuzz with news of the alien remnants that were recently studied.</p>
+
+<p>These remains are considered definitive proof of intelligent, purposeful alien activity at some point in the past - we may still be alone now, but we are at least not the first to be so.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"StoryFirst"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 5</h2>
+
+<p>We have confirmed the first material traces of intelligent alien life on a foreign world.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Gestalt Consciousness</strong> ethic</li>
+</ul>
+
+<h2>Description variant 3 of 5</h2>
+
+<p>The administration on [Root.Capital.GetName] received the report on the alien remnants with some apprehension.</p>
+
+<p>The remains in question are now widely considered to be definitive proof of unknown forces once having been active in the galaxy, though some prominent [Root.GetSpeciesAdj] thinkers reject this in favor of identifying the traces as "freak geological formations" or "results of curious natural phenomena."</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophobe</strong> ethic</li>
+</ul>
+
+<h2>Description variant 4 of 5</h2>
+
+<p>[Root.GetSpeciesAdj] xenologists are practically falling over themselves to publish their takes on the recent findings of alien life.</p>
+
+<p>This fevered storm in the scientific community has had some negative, yet temporary, impact on pursuits in other fields.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophile</strong> ethic OR Has <strong>Xenophile</strong> ethic</li>
+</ul>
+
+<h2>Description variant 5 of 5</h2>
+
+<p>"Intelligent life taunts with pointed absence" reads a popular newsnet post on [Root.Capital.GetName]. The people of the [Root.GetName] are apparently finding some humor in the fact that lower forms of alien life are now a matter of public record, but potential equals from other stars continue to elude us.</p>
+
+<p>The report on the traces of alien life that were recently found seemingly only add an ironic twist to the situation.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"Story1"</em> is set OR Country flag <em>"Story2"</em> is set OR Country flag <em>"Story3"</em> is set OR Country flag <em>"Story4"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Normal Events: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"Story5"</em> is set</li>
+  <li>Country flag <em>"Story6"</em> is set</li>
+  <li>Country flag <em>"Story7"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"StoryFirst"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"StoryFirst"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"first_alien_life"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"first_alien_life"</em></li></ul></li>
+<li>Set country flag <em>"Story5"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Remarkable.</li>
+</ol>
+
+<h2>Option 1 of 1: Remarkable.</h2>
+
+<p>Button text key: <code>REMARKABLE</code></p>
+
+<h2>Triggered By (61)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.5.html">Pirate Treasure</a> (<code>anomaly.5</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.25.html">Derelict Shipyard</a> (<code>anomaly.25</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.30.html">Junkyard</a> (<code>anomaly.30</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.35.html">Crashed Scout Craft</a> (<code>anomaly.35</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.40.html">Automated Mining Base</a> (<code>anomaly.40</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.65.html">Crashed Ore Freighter</a> (<code>anomaly.65</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.95.html">Important to Someone Else</a> (<code>anomaly.95</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.115.html">Cell Cells</a> (<code>anomaly.115</code>) - via option 1 "Fascinating."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.120.html">Eddic, Monolithic</a> (<code>anomaly.120</code>) - via option 1 "Image them for the archives.", option 2 "They are... beautiful."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.135.html">Abandoned Amusement Park</a> (<code>anomaly.135</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.195.html">Misty Shores</a> (<code>anomaly.195</code>) - via option 1 "Fascinating."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.200.html">Geothermal</a> (<code>anomaly.200</code>) - via option 1 "Excellent."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.235.html">Lightshow</a> (<code>anomaly.235</code>) - via option 1 "Interesting.", option 2 "We could use that technology."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.250.html">A Whiff of Something</a> (<code>anomaly.250</code>) - via option 1 "Malodorous."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.255.html">Apocalypse Past</a> (<code>anomaly.255</code>) - via option 1 "Then dissuaded we shall be.", option 2 "Find those weapons."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.260.html">Mineral Factorial</a> (<code>anomaly.260</code>) - via option 1 "Most excellent."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.265.html">Alien Drag Racing</a> (<code>anomaly.265</code>) - via option 1 "Vroom."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.270.html">Fender Bender</a> (<code>anomaly.270</code>) - via option 1 "How odd."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.275.html">Abandoned Thrusting</a> (<code>anomaly.275</code>) - via option 1 "Make it so.", option 2 "Leave the alien devilry be."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.295.html">Up is Down</a> (<code>anomaly.295</code>) - via option 1 "A disturbing thought."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.305.html">Abandoned Cargo Pod</a> (<code>anomaly.305</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.310.html">Social Experiment</a> (<code>anomaly.310</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.315.html">Aerostat Colonies</a> (<code>anomaly.315</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.320.html">Debris Field</a> (<code>anomaly.320</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.325.html">Crushed Cruiser</a> (<code>anomaly.325</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.625.html">Mummified Pilot</a> (<code>anomaly.625</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.630.html">Ancient Life Pod</a> (<code>anomaly.630</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.635.html">Alien Writing</a> (<code>anomaly.635</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.650.html">Solar Sailer</a> (<code>anomaly.650</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.655.html">Glancing Hit</a> (<code>anomaly.655</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.660.html">Towed Asteroid</a> (<code>anomaly.660</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.670.html">Nuclear Devastation</a> (<code>anomaly.670</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.685.html">Runaway Greenhouse Effect</a> (<code>anomaly.685</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.690.html">Ammonia Biosphere</a> (<code>anomaly.690</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.705.html">Ancient Survey Marker</a> (<code>anomaly.705</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.2530.html">Signs of Battle</a> (<code>anomaly.2530</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.2540.html">Alien Mural</a> (<code>anomaly.2540</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.2550.html">Automated Shipyard</a> (<code>anomaly.2550</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.3005.html">Gilded Cage</a> (<code>anomaly.3005</code>) - via option 1 "OK"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.3010.html">Crystal Codex</a> (<code>anomaly.3010</code>) - via option 2 "Very well."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.3015.html">Alien Barracks</a> (<code>anomaly.3015</code>) - via option 1 "Acknowledged."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.3025.html">Ancient Automata</a> (<code>anomaly.3025</code>) - via option 1 "Very interesting."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.3030.html">Hard Shoulder</a> (<code>anomaly.3030</code>) - via option 1 "No one will miss it, surely.", option 2 "We don't know whence it came or where it is going. Dismantle it."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.3050.html">Grinding Lattice</a> (<code>anomaly.3050</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.3060.html">Head in the Sand</a> (<code>anomaly.3060</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.3080.html">Toy Factory</a> (<code>anomaly.3080</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4000.html">Life Finds a Way</a> (<code>anomaly.4000</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4010.html">Lost in Space</a> (<code>anomaly.4010</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4015.html">The Final Rest</a> (<code>anomaly.4015</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4020.html">Leviathan Down</a> (<code>anomaly.4020</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4030.html">The Servants of Sand</a> (<code>anomaly.4030</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4065.html">Mining Your Own Business</a> (<code>anomaly.4065</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4080.html">Abandoned Sensor Array</a> (<code>anomaly.4080</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4085.html">Adrift</a> (<code>anomaly.4085</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4105.html">The Fumes Lie Thick</a> (<code>anomaly.4105</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4135.html">Teachings of Settlers</a> (<code>anomaly.4135</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4140.html">Teachings of Explorers</a> (<code>anomaly.4140</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4150.html">Teachings of Traders</a> (<code>anomaly.4150</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4157.html">Cryopod Warrior</a> (<code>anomaly.4157</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly_failure.4012.html">Critical Failure</a> (<code>anomaly_failure.4012</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 79 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>); this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>first_alien_life</code>, <code>Story5</code>, <code>StoryFirst</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

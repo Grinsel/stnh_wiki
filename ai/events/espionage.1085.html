@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Implicated in a Plot - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/espionage.1085.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Implicated in a Plot</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>espionage.1085</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/espionage.html">Events &gt; espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1085">https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1085</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>espionage</code> (faction: generic, category: misc, 33 events)</li>
+<li><strong>Title:</strong> Implicated in a Plot (text key <code>espionage.1085.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_decryption</code> (<a href="https://www.stnewhorizons.org/pictures/decryption.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_espionage_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>We have been implicated in a plot against the [from.GetName]. So vague is the allegation that we cannot definitively state whether or not they are on to something.</p>
+
+<p>Our own spies protest that the allegation is baseless, claiming this is likely either a defensive, counter-espionage response from one of our targets - or else a smear campaign being conducted by some third party. Whatever the reason or cause, the [from.GetName] have taken offense.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"first_spynetwork"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Amazingly, we have been implicated in some vaguely-defined plot against the [from.GetName]. It's a ridiculous allegation, given our complete lack of foreign espionage activity so far - but then, the [from.GetAdj] would have no way of knowing how truly ridiculous the allegation is.</p>
+
+<p>It would seem that parties unknown are attempting to frame us for their own misdemeanors - or perhaps simply to sow some diplomatic chaos. Whatever the reason or cause, the [from.GetName] have taken offense.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"insidious_plot_samecountry"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Curious.</li>
+<li>Unfortunate.</li>
+</ol>
+
+<h2>Option 1 of 2: Curious.</h2>
+
+<p>Button text key: <code>CURIOUS</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li><strong>The source:</strong><ul>
+      <li>Has Federation: <strong>yes</strong></li></ul></li>
+    <li><strong>The federation:</strong><ul>
+      <li>Is the same as The source -&gt; The federation</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Unfortunate.</h2>
+
+<p>Button text key: <code>UNFORTUNATE</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Federation: <strong>yes</strong></li>
+<li><strong>The source:</strong><ul>
+  <li>Has Federation: <strong>yes</strong></li></ul></li>
+<li><strong>The federation:</strong><ul>
+  <li>Is the same as The source -&gt; The federation</li></ul></li>
+</ul>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1081.html">Insidious Plot Uncovered</a> (<code>espionage.1081</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1082.html">Suspect Plot Uncovered</a> (<code>espionage.1082</code>) - via option 1 "This potential outrage cannot be tolerated."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3012.html">Smear Campaign Detected</a> (<code>operation.3012</code>) - via option 1 "Play along. We'll keep this deception to ourselves."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.3012.html">Smear Campaign Detected</a> (<code>operation.3012</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1085.html">Implicated in a Plot</a> (<code>espionage.1085</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

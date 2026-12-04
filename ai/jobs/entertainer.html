@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Entertainer - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/jobs/entertainer.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Entertainer</h1>
+
+<ul>
+<li><strong>Type:</strong> Job</li>
+<li><strong>ID:</strong> <code>entertainer</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/jobs/groups/specialist.html">Jobs &gt; specialist</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=entertainer">https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=entertainer</a></li>
+</ul>
+
+<h2>Info</h2>
+
+<ul>
+<li><strong>Category:</strong> <code>specialist</code></li>
+<li><strong>Capped by Modifier:</strong> No</li>
+<li><strong>Icon:</strong> <code>job_entertainer</code></li>
+<li><strong>File:</strong> <code>STH_specialist_jobs.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>An entertainer is someone who provides entertainment in many different forms, from comedy to acting to dance.</p>
+
+<h2>Resources</h2>
+
+<p>What this job produces and consumes:</p>
+
+<ul>
+<li>Category: Entertainer Jobs</li>
+<li><strong>Upkeep:</strong><ul>
+  <li>+1 Supplies</li></ul></li>
+<li><strong>Produces:</strong><ul>
+  <li>+2 Unity</li>
+  <li>+1 Trade</li></ul></li>
+</ul>
+
+<h2>Resource links</h2>
+
+<p>How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):</p>
+
+<ul>
+<li><strong>Produces:</strong> <a href="https://www.stnewhorizons.org/ai/resources/trade.html">Trade</a> (<code>trade</code>) +1, <a href="https://www.stnewhorizons.org/ai/resources/unity.html">Unity</a> (<code>unity</code>) +2</li>
+<li><strong>Upkeep:</strong> <a href="https://www.stnewhorizons.org/ai/resources/consumer_goods.html">Supplies</a> (<code>consumer_goods</code>) -1</li>
+</ul>
+
+<h2>Modifiers</h2>
+
+<ul>
+<li><strong>Triggered Planet Modifier:</strong><ul>
+  <li><strong>Potential:</strong><ul>
+    <li><em>Always</em></li></ul></li>
+  <li>+800 Amenities</li>
+  <li>Mult: Value:Scripted Modifier Mult</li>
+  <li><code>MODIFIER = true</code></li>
+  <li><code>pop_job_amenities_mult = true</code></li></ul></li>
+<li><strong>Triggered Country Modifier:</strong><ul>
+  <li><strong>Potential:</strong><ul>
+    <li>Has Unique Entertainer Tsunkate: OR Has Unique Entertainer Duelist:</li></ul></li>
+  <li>+0.55 Naval Capacity</li></ul></li>
+</ul>
+
+<h2>Possible (pre-triggers)</h2>
+
+<p>Basic conditions a pop must meet to take this job (<code>possible_pre_triggers</code>):</p>
+
+<ul>
+<li>Has an owner</li>
+<li>Is not being purged</li>
+<li>Is not being assimilated</li>
+<li>Is sapient</li>
+</ul>
+
+<h2>Possible</h2>
+
+<p>Further conditions for a pop to work this job (<code>possible</code>):</p>
+
+<ul>
+<li>Entertainer Job Check Trigger: <strong>yes</strong></li>
+</ul>
+
+<h2>Weight</h2>
+
+<p>How strongly pops are drawn to this job (<code>weight</code>):</p>
+
+<ul>
+<li>Base priority: 15</li>
+<li>Mult: Value:Job Weights Modifier</li>
+<li><code>JOB = true</code></li>
+<li><code>entertainer = true</code></li>
+<li><code>RESOURCE = true</code></li>
+<li><code>unity = true</code></li>
+<li><code>FACTOR = true</code></li>
+<li><code>0.25 = true</code></li>
+<li>Mult: Value:Scripted Modifier Job Weight Mult</li>
+<li><code>MODIFIER = true</code></li>
+<li><code>pop_job_amenities_mult = true</code></li>
+<li><strong>Less likely (x0.2)</strong> if<ul>
+  <li>Has Citizenship Rights: <strong>no</strong></li>
+  <li><strong>Not:</strong> Has trait <strong>Mechanical</strong></li></ul></li>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li>Has trait <strong>Domestic Protocols</strong></li>
+  <li>Is Non Sapient Robot: OR Sth Is Shackled Synthetic:</li></ul></li>
+<li><strong>Less likely (x0.1)</strong> if Is Domestic Servant:</li>
+<li><strong>+500 priority</strong></li>
+</ul>
+
+<h2>Provided by (19)</h2>
+
+<p>Buildings, districts and deposits whose modifiers add this job (<code>job_entertainer_add</code>):</p>
+
+<h3>Buildings (19)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_ferengi_holosuite.html">Holo Suite Megacomplex</a> (<code>building_ferengi_holosuite</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_ferengi_holosuite.html">Holo Suite Megacomplex</a> (<code>building_ferengi_holosuite</code>): +300 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_holodeck_1.html">Entertainment Centre</a> (<code>building_holodeck_1</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_holodeck_1_combat.html">Combat Arena</a> (<code>building_holodeck_1_combat</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_holodeck_1_tsunkate.html">Tsunkatse Arena</a> (<code>building_holodeck_1_tsunkate</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_holodeck_2.html">Holo-Theatre</a> (<code>building_holodeck_2</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_holodeck_2_combat.html">Gladiatorial Pit</a> (<code>building_holodeck_2_combat</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_holodeck_2_tsunkate.html">Tsunkatse Colosseum</a> (<code>building_holodeck_2_tsunkate</code>): +300 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_holodeck_3.html">Holographic Centre</a> (<code>building_holodeck_3</code>): +300 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_holodeck_3_combat.html">The Colosseum</a> (<code>building_holodeck_3_combat</code>): +300 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_holodeck_3_tsunkate.html">Tsunkatse Primus</a> (<code>building_holodeck_3_tsunkate</code>): +400 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_holodeck_4.html">Holosuite Entertainment Centre</a> (<code>building_holodeck_4</code>): +400 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_holodeck_4_combat.html">The Blood Dome</a> (<code>building_holodeck_4_combat</code>): +400 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_holodeck_4_tsunkate.html">Grand Games Complex</a> (<code>building_holodeck_4_tsunkate</code>): +500 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_link_capital_2.html">The Great Link</a> (<code>building_link_capital_2</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_resort_capital_2.html">Resort Centre</a> (<code>building_resort_capital_2</code>): +400 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_resort_capital_3.html">Resort Nexus</a> (<code>building_resort_capital_3</code>): +400 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_resort_capital_4.html">Galactic Leisure Hub</a> (<code>building_resort_capital_4</code>): +400 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_resort_capital_5.html">The Omni-Resort</a> (<code>building_resort_capital_5</code>): +300 (planet modifier)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/jobs/index.html">Jobs index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

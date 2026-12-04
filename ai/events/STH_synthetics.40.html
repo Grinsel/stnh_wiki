@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Et in Arcadia Ego - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.40.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Et in Arcadia Ego</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.40</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.40">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.40</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> Et in Arcadia Ego (text key <code>STH_synthetics.40.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Location scope:</strong> <code>event_target:coppelius_planet</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_coppeliusBattle</code> (<a href="https://www.stnewhorizons.org/pictures/coppeliusBattle.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>[la_sirena_crew_leader.GetName], a new portal is opening but there are no vessels merging from it, but we can pick up small traces of debris, it looks like whoever picked up our call for backup was ambushed by the Zhat Vash forces. It looks like we are on our own.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"la_sirena_outcome_worst"</em> is set</li>
+<li>Country flag <em>"la_sirena_crew_backup"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Our backup has arrived in the form of a small number of ships from our fleet, it appears command heard our call for assistance and has dispatched ships to aid the Coppelius Council and us in the upcoming battle. Let us hope it is enough.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"la_sirena_outcome_bad"</em> is set</li>
+<li>Country flag <em>"la_sirena_crew_backup"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Our backup has arrived in the form of a good number of ships from our fleet, it appears command heard our call for assistance and has dispatched ships to aid the Coppelius Council and us in the upcoming battle.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"la_sirena_outcome_good"</em> is set</li>
+<li>Country flag <em>"la_sirena_crew_backup"</em> is set</li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Our backup has arrived in the form of a strong contingent of ships from our fleet, it appears command heard our call for assistance and has dispatched ships to aid the Coppelius Council and us in the upcoming battle.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"la_sirena_outcome_best"</em> is set</li>
+<li>Country flag <em>"la_sirena_crew_backup"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_outcome_worst"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.46.html">STH_synthetics.46</a> after 4 days</li></ul></li>
+    <li><strong>70:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.47.html">STH_synthetics.47</a> after 4 days</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_outcome_bad"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Num Ships: at least 2</li>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Nor-Class Station</strong></li>
+        <li>Fleet flag <em>"deep_space_09"</em> is set</li></ul></li></ul></li>
+    <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.46.html">STH_synthetics.46</a> after 4 days</li></ul></li>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.47.html">STH_synthetics.47</a> after 4 days</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_outcome_good"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Num Ships: at least 5</li>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Nor-Class Station</strong></li>
+        <li>Fleet flag <em>"deep_space_09"</em> is set</li></ul></li></ul></li>
+    <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Num Ships: at least 1</li>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Nor-Class Station</strong></li>
+        <li>Fleet flag <em>"deep_space_09"</em> is set</li></ul></li></ul></li>
+    <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Num Ships: at least 1</li>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Nor-Class Station</strong></li>
+        <li>Fleet flag <em>"deep_space_09"</em> is set</li></ul></li></ul></li>
+    <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Num Ships: at least 1</li>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Nor-Class Station</strong></li>
+        <li>Fleet flag <em>"deep_space_09"</em> is set</li></ul></li></ul></li>
+    <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>80:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.46.html">STH_synthetics.46</a> after 4 days</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.47.html">STH_synthetics.47</a> after 4 days</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_outcome_best"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Num Ships: at least 5</li>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Nor-Class Station</strong></li>
+        <li>Fleet flag <em>"deep_space_09"</em> is set</li></ul></li></ul></li>
+    <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Num Ships: at least 1</li>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Nor-Class Station</strong></li>
+        <li>Fleet flag <em>"deep_space_09"</em> is set</li></ul></li></ul></li>
+    <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Num Ships: at least 1</li>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Nor-Class Station</strong></li>
+        <li>Fleet flag <em>"deep_space_09"</em> is set</li></ul></li></ul></li>
+    <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Num Ships: at least 1</li>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Nor-Class Station</strong></li>
+        <li>Fleet flag <em>"deep_space_09"</em> is set</li></ul></li></ul></li>
+    <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>95:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.46.html">STH_synthetics.46</a> after 4 days</li></ul></li>
+    <li><strong>5:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.47.html">STH_synthetics.47</a> after 4 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "romulan star empire":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.41.html">STH_synthetics.41</a> after 3 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.41.html">Zhat Vash: Day of Annihilation</a> (<code>STH_synthetics.41</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.37.html">Et in Arcadia Ego</a> (<code>STH_synthetics.37</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.39.html">Et in Arcadia Ego</a> (<code>STH_synthetics.39</code>) - via option 3 "We will not turn away from you.", option 4 "Once the Zhat Vash are handled, we will return to your threats.", option 5 "We will not turn away from you.", option 6 "Once the Zhat Vash are handled, we will return to address those threats."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.41.html">Zhat Vash: Day of Annihilation</a> (<code>STH_synthetics.41</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.46.html">Fenris Rangers to the rescue</a> (<code>STH_synthetics.46</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.47.html">[synthetics_fenris_exile.GetName] has arrived to help</a> (<code>STH_synthetics.47</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>); this event is at depth 12.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.136.html">Romulan star goes Supernova</a> (<code>STH_admonition.136</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.122.html">Romulan Sun Supernova</a> (<code>STH_admonition.122</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.124</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.125.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.125</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.126.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.126</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.1.html"><code>STH_synthetics.1</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.3.html">A mysterious contact</a> (<code>STH_synthetics.3</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.34.html">Broken Pieces</a> (<code>STH_synthetics.34</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.35.html">Broken Pieces</a> (<code>STH_synthetics.35</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.36.html">Broken Pieces</a> (<code>STH_synthetics.36</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.37.html">Et in Arcadia Ego</a> (<code>STH_synthetics.37</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.40.html">Et in Arcadia Ego</a> (<code>STH_synthetics.40</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

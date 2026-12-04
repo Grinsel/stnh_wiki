@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fleet Mothballing Operations - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5030.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fleet Mothballing Operations</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_naval_museum.5030</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.html">Events &gt; STH_naval_museum</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&amp;selectedEvent=STH_naval_museum.5030">https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&amp;selectedEvent=STH_naval_museum.5030</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_naval_museum</code> (faction: generic, category: misc, 115 events)</li>
+<li><strong>Title:</strong> Fleet Mothballing Operations (text key <code>STH_naval_museum.5030.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_museum_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_museum_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_naval_museum_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>All noble vessels must come to an end, and whilst a ship cannot make the glorious to Sto-Vo-Kor, it can still serve a purpose whilst mothballed.</p>
+
+<p>Mothballing a fleet allows you to power down and put the vessel into storage within drydock, ready to be activated at a later date or converted into a war museum ship. Mothballed fleets cannot be used until they are reactivated, but have significantly lower upkeep compared with active ships.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"naval_museum_diplomacy_engaged"</em></li>
+<li><strong>FROM:</strong><ul>
+  <li>Remember this as target <em>"naval_museum_country"</em></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Remember this as target <em>"naval_museum_administrator"</em></li></ul></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Fleet Idle: <strong>yes</strong></li>
+    <li>Ship class is <strong>Military Ship</strong> OR Ship class is <strong>Science Ship</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Fleet flag <em>"fleet_has_been_mothballed"</em> is set</li>
+      <li>Fleet flag <em>"fleet_mothballing_in_progress"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"kdf_mothball_fleet_potential_1"</em></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Fleet Idle: <strong>yes</strong></li>
+    <li>Ship class is <strong>Military Ship</strong> OR Ship class is <strong>Science Ship</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Fleet flag <em>"fleet_has_been_mothballed"</em> is set</li>
+      <li>Fleet flag <em>"fleet_mothballing_in_progress"</em> is set</li>
+      <li>Target "kdf mothball fleet potential 1" exists AND Is the same as Target "kdf mothball fleet potential 1"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"kdf_mothball_fleet_potential_2"</em></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Fleet Idle: <strong>yes</strong></li>
+    <li>Ship class is <strong>Military Ship</strong> OR Ship class is <strong>Science Ship</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Fleet flag <em>"fleet_has_been_mothballed"</em> is set</li>
+      <li>Fleet flag <em>"fleet_mothballing_in_progress"</em> is set</li>
+      <li>Target "kdf mothball fleet potential 1" exists AND Is the same as Target "kdf mothball fleet potential 1"</li>
+      <li>Target "kdf mothball fleet potential 2" exists AND Is the same as Target "kdf mothball fleet potential 2"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"kdf_mothball_fleet_potential_3"</em></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Fleet Idle: <strong>yes</strong></li>
+    <li>Ship class is <strong>Military Ship</strong> OR Ship class is <strong>Science Ship</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Fleet flag <em>"fleet_has_been_mothballed"</em> is set</li>
+      <li>Fleet flag <em>"fleet_mothballing_in_progress"</em> is set</li>
+      <li>Target "kdf mothball fleet potential 1" exists AND Is the same as Target "kdf mothball fleet potential 1"</li>
+      <li>Target "kdf mothball fleet potential 2" exists AND Is the same as Target "kdf mothball fleet potential 2"</li>
+      <li>Target "kdf mothball fleet potential 3" exists AND Is the same as Target "kdf mothball fleet potential 3"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"kdf_mothball_fleet_potential_4"</em></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Fleet Idle: <strong>yes</strong></li>
+    <li>Ship class is <strong>Military Ship</strong> OR Ship class is <strong>Science Ship</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Fleet flag <em>"fleet_has_been_mothballed"</em> is set</li>
+      <li>Fleet flag <em>"fleet_mothballing_in_progress"</em> is set</li>
+      <li>Target "kdf mothball fleet potential 1" exists AND Is the same as Target "kdf mothball fleet potential 1"</li>
+      <li>Target "kdf mothball fleet potential 2" exists AND Is the same as Target "kdf mothball fleet potential 2"</li>
+      <li>Target "kdf mothball fleet potential 3" exists AND Is the same as Target "kdf mothball fleet potential 3"</li>
+      <li>Target "kdf mothball fleet potential 4" exists AND Is the same as Target "kdf mothball fleet potential 4"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"kdf_mothball_fleet_potential_5"</em></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Fleet Idle: <strong>yes</strong></li>
+    <li>Ship class is <strong>Military Ship</strong> OR Ship class is <strong>Science Ship</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Fleet flag <em>"fleet_has_been_mothballed"</em> is set</li>
+      <li>Fleet flag <em>"fleet_mothballing_in_progress"</em> is set</li>
+      <li>Target "kdf mothball fleet potential 1" exists AND Is the same as Target "kdf mothball fleet potential 1"</li>
+      <li>Target "kdf mothball fleet potential 2" exists AND Is the same as Target "kdf mothball fleet potential 2"</li>
+      <li>Target "kdf mothball fleet potential 3" exists AND Is the same as Target "kdf mothball fleet potential 3"</li>
+      <li>Target "kdf mothball fleet potential 4" exists AND Is the same as Target "kdf mothball fleet potential 4"</li>
+      <li>Target "kdf mothball fleet potential 5" exists AND Is the same as Target "kdf mothball fleet potential 5"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"kdf_mothball_fleet_potential_6"</em></li></ul></li>
+</ul>
+
+<h2>Options (8)</h2>
+
+<ol>
+<li>Mothball [kdf_mothball_fleet_potential_1.GetName].</li>
+<li>Mothball [kdf_mothball_fleet_potential_2.GetName].</li>
+<li>Mothball [kdf_mothball_fleet_potential_3.GetName].</li>
+<li>Mothball [kdf_mothball_fleet_potential_4.GetName].</li>
+<li>Mothball [kdf_mothball_fleet_potential_5.GetName].</li>
+<li>Mothball [kdf_mothball_fleet_potential_6.GetName].</li>
+<li>Revise list.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 8: Mothball [kdf_mothball_fleet_potential_1.GetName].</h2>
+
+<p>Button text key: <code>STH_naval_museum.5030.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "kdf mothball fleet potential 1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"fleet_mothball_cooldown"</em> (360 days)</li>
+<li><strong>Target "kdf mothball fleet potential 1":</strong><ul>
+  <li>Set fleet flag <em>"fleet_mothballing_in_progress"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5031.html">STH_naval_museum.5031</a></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Unassign leader</li></ul></li>
+  <li>Rename to <strong>"Fleet Due For Mothballing"</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5031.html">Fleet Ready for Mothballing</a> (<code>STH_naval_museum.5031</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fleet_mothball_cooldown</code>, <code>fleet_mothballing_in_progress</code></p>
+
+<h2>Option 2 of 8: Mothball [kdf_mothball_fleet_potential_2.GetName].</h2>
+
+<p>Button text key: <code>STH_naval_museum.5030.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "kdf mothball fleet potential 2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"fleet_mothball_cooldown"</em> (360 days)</li>
+<li><strong>Target "kdf mothball fleet potential 2":</strong><ul>
+  <li>Set fleet flag <em>"fleet_mothballing_in_progress"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5031.html">STH_naval_museum.5031</a></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Unassign leader</li></ul></li>
+  <li>Rename to <strong>"Fleet Due For Mothballing"</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5031.html">Fleet Ready for Mothballing</a> (<code>STH_naval_museum.5031</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fleet_mothball_cooldown</code>, <code>fleet_mothballing_in_progress</code></p>
+
+<h2>Option 3 of 8: Mothball [kdf_mothball_fleet_potential_3.GetName].</h2>
+
+<p>Button text key: <code>STH_naval_museum.5030.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "kdf mothball fleet potential 3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"fleet_mothball_cooldown"</em> (360 days)</li>
+<li><strong>Target "kdf mothball fleet potential 3":</strong><ul>
+  <li>Set fleet flag <em>"fleet_mothballing_in_progress"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5031.html">STH_naval_museum.5031</a></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Unassign leader</li></ul></li>
+  <li>Rename to <strong>"Fleet Due For Mothballing"</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5031.html">Fleet Ready for Mothballing</a> (<code>STH_naval_museum.5031</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fleet_mothball_cooldown</code>, <code>fleet_mothballing_in_progress</code></p>
+
+<h2>Option 4 of 8: Mothball [kdf_mothball_fleet_potential_4.GetName].</h2>
+
+<p>Button text key: <code>STH_naval_museum.5030.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "kdf mothball fleet potential 4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"fleet_mothball_cooldown"</em> (360 days)</li>
+<li><strong>Target "kdf mothball fleet potential 4":</strong><ul>
+  <li>Set fleet flag <em>"fleet_mothballing_in_progress"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5031.html">STH_naval_museum.5031</a></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Unassign leader</li></ul></li>
+  <li>Rename to <strong>"Fleet Due For Mothballing"</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5031.html">Fleet Ready for Mothballing</a> (<code>STH_naval_museum.5031</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fleet_mothball_cooldown</code>, <code>fleet_mothballing_in_progress</code></p>
+
+<h2>Option 5 of 8: Mothball [kdf_mothball_fleet_potential_5.GetName].</h2>
+
+<p>Button text key: <code>STH_naval_museum.5030.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "kdf mothball fleet potential 5" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"fleet_mothball_cooldown"</em> (360 days)</li>
+<li><strong>Target "kdf mothball fleet potential 5":</strong><ul>
+  <li>Set fleet flag <em>"fleet_mothballing_in_progress"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5031.html">STH_naval_museum.5031</a></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Unassign leader</li></ul></li>
+  <li>Rename to <strong>"Fleet Due For Mothballing"</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5031.html">Fleet Ready for Mothballing</a> (<code>STH_naval_museum.5031</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fleet_mothball_cooldown</code>, <code>fleet_mothballing_in_progress</code></p>
+
+<h2>Option 6 of 8: Mothball [kdf_mothball_fleet_potential_6.GetName].</h2>
+
+<p>Button text key: <code>STH_naval_museum.5030.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "kdf mothball fleet potential 6" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "kdf mothball fleet potential 6":</strong><ul>
+  <li>Set fleet flag <em>"fleet_mothballing_in_progress"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5031.html">STH_naval_museum.5031</a></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Unassign leader</li></ul></li>
+  <li>Rename to <strong>"Fleet Due For Mothballing"</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5031.html">Fleet Ready for Mothballing</a> (<code>STH_naval_museum.5031</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fleet_mothballing_in_progress</code></p>
+
+<h2>Option 7 of 8: Revise list.</h2>
+
+<p>Button text key: <code>STH_borg_story.200.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5030.html">STH_naval_museum.5030</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5030.html">Fleet Mothballing Operations</a> (<code>STH_naval_museum.5030</code>)</li>
+</ul>
+
+<h2>Option 8 of 8: Back.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1001.y</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.html">STH_naval_museum.4001</a></li>
+  <li>Remove country flag <em>"naval_museum_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.html">wo' noH 'angweD</a> (<code>STH_naval_museum.4001</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.html">wo' noH 'angweD</a> (<code>STH_naval_museum.4001</code>) - via option 5 "Mothball a Fleet."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5030.html">Fleet Mothballing Operations</a> (<code>STH_naval_museum.5030</code>) - via option 7 "Revise list."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.html">wo' noH 'angweD</a> (<code>STH_naval_museum.4001</code>) - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5030.html">Fleet Mothballing Operations</a> (<code>STH_naval_museum.5030</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5031.html">Fleet Ready for Mothballing</a> (<code>STH_naval_museum.5031</code>) - from option 1, option 2, option 3, option 4, option 5, option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 11.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1100</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.html">wo' noH 'angweD</a> (<code>STH_naval_museum.4001</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.5030.html">Fleet Mothballing Operations</a> (<code>STH_naval_museum.5030</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fleet_mothball_cooldown</code>, <code>fleet_mothballing_in_progress</code>, <code>naval_museum_diplomacy_engaged</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

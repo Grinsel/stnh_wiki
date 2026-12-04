@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Missing Flight Recorder - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_lembatta.326.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Missing Flight Recorder</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_lembatta.326</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.html">Events &gt; STH_lembatta</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&amp;selectedEvent=STH_lembatta.326">https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&amp;selectedEvent=STH_lembatta.326</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_lembatta</code> (faction: generic, category: misc, 59 events)</li>
+<li><strong>Title:</strong> The Missing Flight Recorder (text key <code>STH_lembatta.326.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>target</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_lembatta_cluster</code> (<a href="https://www.stnewhorizons.org/pictures/Lembatta_Cluster.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_lembatta_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A fragmentary Acheron flight recorder is detected in a decaying orbit above Onferin. Its data core is intact, but the hull carries evidence of a frantic emergency landing that never reached the colony below. The Accord can preserve the wreck for a patient excavation or take only the navigational data now.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Recover the recorder for an archaeological team.</li>
+<li>Extract its navigation data and leave the wreck undisturbed.</li>
+</ol>
+
+<h2>Option 1 of 2: Recover the recorder for an archaeological team.</h2>
+
+<p>Button text key: <code>STH_lembatta.326.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"lembatta_acheron_flight_recorder_discovered"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Lembatta Onferin</li></ul></li>
+    <li>Create Archaeological Site: The Missing Flight Recorder</li></ul></li>
+  <li>Set country flag <em>"lembatta_acheron_flight_recorder_discovered"</em></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"lembatta_accord_patrol_leader"</em> is set</li></ul></li>
+    <li>+100 Add Experience</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>lembatta_acheron_flight_recorder_discovered</code></p>
+
+<h2>Option 2 of 2: Extract its navigation data and leave the wreck undisturbed.</h2>
+
+<p>Button text key: <code>STH_lembatta.326.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Small Scaling Research Reward:</strong><ul>
+    <li>Research Type: Physics Research</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"lembatta_accord_patrol_leader"</em> is set</li></ul></li>
+    <li>+75 Add Experience</li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>lembatta_acheron_flight_recorder_discovered</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

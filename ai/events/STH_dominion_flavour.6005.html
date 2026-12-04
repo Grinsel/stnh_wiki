@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_dominion_flavour.6005 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6005.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_dominion_flavour.6005</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_flavour.6005</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.html">Events &gt; STH_dominion_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.6005">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.6005</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_flavour</code> (faction: dominion, category: misc, 120 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_dominion_flavour_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random System Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Capital System: <strong>no</strong></li></ul></li>
+  <li>Remember this as target <em>"tribute_system"</em></li>
+  <li>Set star flag <em>"tribute_system"</em> (30 days)</li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>20:</strong><ul>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.html">STH_dominion_flavour.6002</a> after 2 days</li>
+      <li>Remember this as target <em>"dom_owner_target"</em></li>
+      <li>Set country flag <em>"dominion_member_tribute_energy"</em> (30 days)</li>
+      <li>Huge Fixed Energy Reward: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>20:</strong><ul>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.html">STH_dominion_flavour.6002</a> after 2 days</li>
+      <li>Remember this as target <em>"dom_owner_target"</em></li>
+      <li>Set country flag <em>"dominion_member_tribute_resources"</em> (30 days)</li>
+      <li>Gain Minerals +5000, Alloys +5000, Food +5000</li></ul></li>
+    <li><strong>Add Trust:</strong><ul>
+      <li><code>amount = 30</code></li>
+      <li>Who: Event Target:Dom Owner Target</li></ul></li></ul></li>
+  <li><strong>15:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li>Fleets: fewer than 2</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Fleets: more than 2</li></ul></li>
+    <li>Set country flag <em>"dominion_member_tribute_shipbuilder"</em> (30 days)</li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.html">STH_dominion_flavour.6002</a> after 2 days</li>
+      <li>Remember this as target <em>"dom_owner_target"</em></li>
+      <li>Set country flag <em>"dominion_member_tribute_ships"</em> (30 days)</li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6006.html">STH_dominion_flavour.6006</a> after 4 days</li></ul></li>
+    <li><strong>Add Trust:</strong><ul>
+      <li><code>amount = 5030</code></li>
+      <li>Who: Event Target:Dom Owner Target</li></ul></li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li>Num Starbases: at most 4</li></ul></li>
+    <li><strong>Pick a random system:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Star flag <em>"tribute_system"</em> is set</li></ul></li>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "the dominion"</li></ul></li></ul></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.html">STH_dominion_flavour.6002</a> after 2 days</li>
+      <li>Remember this as target <em>"dom_owner_target"</em></li>
+      <li>Set country flag <em>"dominion_member_tribute_system"</em> (30 days)</li></ul></li>
+    <li><strong>Add Trust:</strong><ul>
+      <li><code>amount = 70</code></li>
+      <li>Who: Event Target:Dom Owner Target</li></ul></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>30:</strong><ul>
+        <li><strong>Pick a random owned ship:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Is In Combat: <strong>no</strong></li></ul></li>
+          <li>Destroy Ship: This</li></ul></li>
+        <li><strong>Pick a random country:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+          <li>Set country flag <em>"dominion_member_tribute_punish_ship"</em> (30 days)</li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.html">STH_dominion_flavour.6002</a> after 2 days</li>
+          <li>Remember this as target <em>"dom_owner_target"</em></li>
+          <li>Set country flag <em>"dominion_member_tribute_punish"</em> (30 days)</li></ul></li></ul></li>
+      <li><strong>25:</strong><ul>
+        <li><strong>Pick a random owned planet:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Is not the capital</li></ul></li>
+          <li>+25 Add Planet Devastation</li></ul></li>
+        <li><strong>Pick a random country:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+          <li>Set country flag <em>"dominion_member_tribute_punish_planet"</em> (30 days)</li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.html">STH_dominion_flavour.6002</a> after 2 days</li>
+          <li>Remember this as target <em>"dom_owner_target"</em></li>
+          <li>Set country flag <em>"dominion_member_tribute_punish"</em> (30 days)</li></ul></li></ul></li>
+      <li><strong>30:</strong><ul>
+        <li><strong>Pick a random owned leader:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Is the ruler</li></ul></li>
+          <li><strong>Kill leader:</strong><ul>
+            <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+        <li><strong>Pick a random country:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+          <li>Set country flag <em>"dominion_member_tribute_punish_leader"</em> (30 days)</li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.html">STH_dominion_flavour.6002</a> after 2 days</li>
+          <li>Remember this as target <em>"dom_owner_target"</em></li>
+          <li>Set country flag <em>"dominion_member_tribute_punish"</em> (30 days)</li></ul></li></ul></li>
+      <li><strong>20:</strong><ul>
+        <li><strong>Pick a random country:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+          <li>Set country flag <em>"dominion_member_tribute_punish_nothing"</em> (30 days)</li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.html">STH_dominion_flavour.6002</a> after 2 days</li>
+          <li>Remember this as target <em>"dom_owner_target"</em></li>
+          <li>Set country flag <em>"dominion_member_tribute_punish"</em> (30 days)</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6001.html">A tribute to the Founders</a> (<code>STH_dominion_flavour.6001</code>) - via option 1 "AI choice."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.html">An offering from one of our Member Worlds</a> (<code>STH_dominion_flavour.6002</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6006.html">A tribute to the Founders</a> (<code>STH_dominion_flavour.6006</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6000.html"><code>STH_dominion_flavour.6000</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6000.html"><code>STH_dominion_flavour.6000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6001.html">A tribute to the Founders</a> (<code>STH_dominion_flavour.6001</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.html">An offering from one of our Member Worlds</a> (<code>STH_dominion_flavour.6002</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6005.html"><code>STH_dominion_flavour.6005</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6006.html">A tribute to the Founders</a> (<code>STH_dominion_flavour.6006</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6003.html">A tribute to the Founders</a> (<code>STH_dominion_flavour.6003</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6004.html">A tribute to the Founders</a> (<code>STH_dominion_flavour.6004</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>dominion_member_tribute_energy</code>, <code>dominion_member_tribute_punish</code>, <code>dominion_member_tribute_punish_leader</code>, <code>dominion_member_tribute_punish_nothing</code>, <code>dominion_member_tribute_punish_planet</code>, <code>dominion_member_tribute_punish_ship</code>, <code>dominion_member_tribute_resources</code>, <code>dominion_member_tribute_shipbuilder</code>, <code>dominion_member_tribute_ships</code>, <code>dominion_member_tribute_system</code>, <code>tribute_system</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

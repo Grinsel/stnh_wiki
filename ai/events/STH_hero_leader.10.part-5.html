@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_hero_leader.10 (part 5 of 6) - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_hero_leader.10 (part 5 of 6)</h1>
+
+<p>Continuation of <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.html">STH_hero_leader.10</a>. Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-2.html">2</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-3.html">3</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-4.html">4</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-5.html">5</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-6.html">6</a></p>
+
+<h2>Immediate Effects (continued)</h2>
+
+<ul>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Kyle Riker</li>
+    <li>Gender: Male</li>
+    <li>+27 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:EarthPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Architectural Interest</li>
+      <li>Trait: Decisive Action</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"rikerdad"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: Kyle Riker</li>
+      <li>Change Background Job: Senior Ambassador</li></ul></li></ul></li>
+  <li>Set country flag <em>"rikerdad_spawned"</em></li>
+  <li><em>Log: "Dad Riker Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: more than 180</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set OR Country flag <em>"interstellar_union"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"jellico_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Edward Jellico</li>
+    <li>Gender: Male</li>
+    <li>+27 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:EarthPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Armada Logistician</li>
+      <li>Trait: Decisive Action</li>
+      <li>Trait: Stubborn</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"edwardjellico"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharJellico</li>
+      <li>Change Background Job: Starfleet Captain</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2311</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"jellico_spawned"</em></li>
+  <li><em>Log: "Jellico Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 207</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"leahbrahms_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Leah Brahms</li>
+    <li>Gender: Female</li>
+    <li>+26 Set Age</li>
+    <li>+3 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Engineer</li>
+      <li>Trait: Expertise: Field Manipulation</li>
+      <li>Trait: Heroic Engineer</li>
+      <li>Trait: Expertise: Industry</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"leahbrahms"</em></li>
+      <li>Set leader flag <em>"stengineer"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: Leah Brahms</li></ul></li></ul></li>
+  <li>Set country flag <em>"leahbrahms_spawned"</em></li>
+  <li><em>Log: "brahms Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 211</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"barclay_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Reginald Barclay</li>
+    <li>Gender: Male</li>
+    <li>+32 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Meticulous</li>
+      <li>Trait: Expertise: Field Manipulation</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"barclay"</em></li>
+      <li>Set leader flag <em>"stengineer"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: Reg Barclay</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2330</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"barclay_spawned"</em></li>
+  <li><em>Log: "Barclay Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 99</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"galen_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Richard Galen</li>
+    <li>Gender: Male</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Archaeologist</li>
+      <li>Trait: Curator</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"galen"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"galen_spawned"</em></li>
+  <li><em>Log: "Galen Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 104</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"carolmarcus_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Carol Marcus</li>
+    <li>Gender: Female</li>
+    <li>+21 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Ethic: Pacifist</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Doctor</li>
+      <li>Trait: Expertise: Biology</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"carolmarcus"</em></li>
+      <li>Change Leader Portrait: Dr Carol Marcus</li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Medical Intern</li></ul></li></ul></li>
+  <li>Set country flag <em>"carolmarcus_spawned"</em></li>
+  <li><em>Log: "Marcus Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 78</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"garth_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Kevlar Garth</li>
+    <li>Gender: Male</li>
+    <li>+21 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:IzarPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Unyielding</li>
+      <li>Trait: Scout</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"garth"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2208</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"garth_spawned"</em></li>
+  <li><em>Log: "Garth Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 66</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"april_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.47.html">STH_hero_leader.47</a> after 5 days</li>
+  <li>Set country flag <em>"april"</em></li>
+  <li>Set country flag <em>"april_spawned"</em></li>
+  <li><em>Log: "Robert April Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 85</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"decker_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Matt Decker</li>
+    <li>Gender: Male</li>
+    <li>+21 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Cautious</li>
+      <li>Trait: Aggressive</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"decker"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Starfleet Commander</li>
+      <li>Change Leader Portrait: CharDecker</li></ul></li></ul></li>
+  <li>Set country flag <em>"decker_spawned"</em></li>
+  <li><em>Log: "Decker Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 159</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"demora_sulu_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Demora Sulu</li>
+    <li>+27 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Gender: Female</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Custom Description: Daughter of the legendary Hikaru Sulu, Demora served as helm officer on the Enterprise-B before making her own name amongst the stars.</li>
+    <li>Background Planet: Event Target:EarthPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Squadron Leader</li>
+      <li>Trait: Hero</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Background Job: Starfleet Pilot</li>
+      <li>Set leader flag <em>"demora_sulu"</em></li>
+      <li>Change Leader Portrait: CharDSulu</li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Set leader flag <em>"sthero"</em></li></ul></li></ul></li>
+  <li>Set country flag <em>"demora_sulu_spawned"</em></li>
+  <li><em>Log: "Demora Sulu Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 188</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"leyton_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: James Leyton</li>
+    <li>Gender: Male</li>
+    <li>+23 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Ethic: Fanatic Militarist</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Unyielding</li>
+      <li>Trait: Aggressive</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"leyton"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Starfleet Captain</li>
+      <li>Change Leader Portrait: CharLeyton</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2317</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"leyton_spawned"</em></li>
+  <li><em>Log: "Leyton Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 121</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"cartwright_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Lance Cartwright</li>
+    <li>Gender: Male</li>
+    <li>+55 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Ethic: Fanatic Militarist</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Trickster</li>
+      <li>Trait: Aggressive</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"cartwright"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: Cartwright</li></ul></li></ul></li>
+  <li>Set country flag <em>"cartwright_spawned"</em></li>
+  <li><em>Log: "Cartwright Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 120</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"styles_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Lawrence H. Styles</li>
+    <li>Gender: Male</li>
+    <li>+32 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Ethic: Fanatic Militarist</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: By the Book</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"lhstyles"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharStyles</li></ul></li></ul></li>
+  <li>Set country flag <em>"styles_spawned"</em></li>
+  <li><em>Log: "Styles Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 163</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"owenparis_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Owen Paris</li>
+    <li>Gender: Male</li>
+    <li>+26 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Scout</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"owenparis"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: Owen Paris</li></ul></li></ul></li>
+  <li>Set country flag <em>"owenparis_spawned"</em></li>
+  <li><em>Log: "Owen Paris Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 108</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"robertwesley_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Robert Wesley</li>
+    <li>Gender: Male</li>
+    <li>+46 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Retired Fleet Officer</li>
+      <li>Trait: Agrarian Upbringing</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"robertwesley"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"robertwesley_spawned"</em></li>
+  <li><em>Log: "Wesley Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 96</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"tristanadams_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Tristan Adams</li>
+    <li>Gender: Male</li>
+    <li>+36 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Iron Fist</li>
+      <li>Trait: Decisive Action</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"tristanadams"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"tristanadams_spawned"</em></li>
+  <li><em>Log: "Adams Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 205</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"kehleyr_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:KlingonSpecies</li>
+    <li>Name: K'Ehleyr</li>
+    <li>Gender: Female</li>
+    <li>+25 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Ethic: Militarist</li>
+    <li>Custom Description: K'Ehleyr, the daughter of a Human mother and a Klingon father, was an ambassador and special emissary of the Federation in the 2360s.</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Diplomat</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"kehleyr"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharKEhleyr</li>
+      <li>Change Background Job: Government Employee</li></ul></li></ul></li>
+  <li>Set country flag <em>"kehleyr_spawned"</em></li>
+  <li><em>Log: "KEhleyr Spawned"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Target "humanKlingonSpecies" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Random Pool Leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader flag <em>"kehleyr"</em> is set</li></ul></li>
+      <li>Change Species: Event Target:KlingonSpecies</li>
+      <li>Change Leader Portrait: CharKEhleyr</li></ul></li>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader flag <em>"kehleyr"</em> is set</li></ul></li>
+      <li>Change Species: Event Target:KlingonSpecies</li>
+      <li>Change Leader Portrait: CharKEhleyr</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 200</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"benjaminsisko_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Legendary Leader</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Benjamin Sisko</li>
+    <li>Gender: Male</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Ethic: Militarist</li>
+    <li>Custom Catch Phrase: I've brought back a little surprise for the Dominion.</li>
+    <li>Custom Description: An officer who was perhaps best-known for his seven-year assignment aboard starbase Deep Space 9 in the Bajor sector. After discovering the Bajoran wormhole, he became known to the Bajoran people as the Emissary of the Prophets and a military hero during the Dominion War.</li>
+    <li>Background Planet: Event Target:EarthPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Aggressive</li>
+      <li>Trait: Trickster</li>
+      <li>Trait: Elite Admiral</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"benjaminsisko"</em></li>
+      <li>Change Leader Portrait: Ben Sisko (Young)</li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Chief Engineer Officer</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2332</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"benjaminsisko_spawned"</em></li>
+  <li><em>Log: "Sisko Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 120</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"johnharriman_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Legendary Leader</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: John Harriman</li>
+    <li>Gender: Male</li>
+    <li>+25 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Cautious</li>
+      <li>Trait: Hero</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"johnharriman"</em></li>
+      <li>Set leader flag <em>"sthero"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: John Harriman</li></ul></li></ul></li>
+  <li>Set country flag <em>"johnharriman_spawned"</em></li>
+  <li><em>Log: "Harriman Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 165</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"garrett_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.25.html">STH_hero_leader.25</a></li>
+  <li>Set country flag <em>"garrett_spawned"</em></li>
+  <li><em>Log: "Garrett Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 208</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"elizabethshelby_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Elizabeth Shelby</li>
+    <li>Gender: Female</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Squadron Leader</li>
+      <li>Trait: Fleet Logistician</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Leader Portrait: Elizabeth Shelby</li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"elizabethshelby"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Starfleet Commander</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2336</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"elizabethshelby_spawned"</em></li>
+  <li><em>Log: "Shelby Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 195</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"nakamura_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Tujiro Nakamura</li>
+    <li>Gender: Male</li>
+    <li>+26 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Cautious</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"nakamura"</em></li>
+      <li>Set leader flag <em>"sthero"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharNakamura</li></ul></li></ul></li>
+  <li>Set country flag <em>"nakamura_spawned"</em></li>
+  <li><em>Log: "Nakamura Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 203</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"erikpressman_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Erik Pressman</li>
+    <li>Gender: Male</li>
+    <li>+32 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Aggressive</li>
+      <li>Trait: Glory Seeker</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"erik_pressman"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharPressman</li></ul></li></ul></li>
+  <li>Set country flag <em>"erikpressman_spawned"</em></li>
+  <li><em>Log: "Pressman Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 199</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"matthewdougherty_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Matthew Dougherty</li>
+    <li>Gender: Male</li>
+    <li>+28 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Army Veteran</li>
+      <li>Trait: Unifier</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"dougherty"</em></li>
+      <li>Set leader flag <em>"sthero"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharDougherty</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2306</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"matthewdougherty_spawned"</em></li>
+  <li><em>Log: "Dougherty Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 225</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"chrisRios_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Cristobal Rios</li>
+    <li>Gender: Male</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Custom Catch Phrase: No. I'm from Chile. I just... I work in outer space.</li>
+    <li>Custom Description: Rios was born in Chile on Earth. His mother taught at Starfleet Academy. When he was about eight years old, Rios snuck into a flight simulator there and scored higher than any cadet in history.</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Carefree</li>
+      <li>Trait: Aggressive</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"chrisRios"</em></li>
+      <li>Change Leader Portrait: Cris Rios</li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Starfleet Commander</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2355</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"chrisRios_spawned"</em></li>
+  <li><em>Log: "Rios Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 242</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"rutherford_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Samanthan Rutherford</li>
+    <li>Gender: Male</li>
+    <li>+28 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Engineer</li>
+      <li>Trait: Cybernetically Enhanced</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"rutherford"</em></li>
+      <li>Change Leader Portrait: Sam Rutherford</li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Starfleet Recruit</li></ul></li></ul></li>
+  <li>Set country flag <em>"rutherford_spawned"</em></li>
+  <li><em>Log: "Rutherford Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 227</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"anton_chekov_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Anton Chekov</li>
+    <li>Gender: Male</li>
+    <li>+33 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Unifier</li>
+      <li>Trait: Shipwright</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"anton_chekov"</em></li>
+      <li>Change Leader Portrait: CharAChekov</li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Ambassador</li></ul></li></ul></li>
+  <li>Set country flag <em>"anton_chekov_spawned"</em></li>
+  <li><em>Log: "Anton Chekov Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 233</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"doctor_ohk_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Tiff Ohk</li>
+    <li>Gender: Female</li>
+    <li>+27 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:TrillPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Medical Consultant</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"drOhk"</em></li>
+      <li>Change Leader Portrait: CharDrOhk</li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Medical Intern</li></ul></li></ul></li>
+  <li>Set country flag <em>"doctor_ohk_spawned"</em></li>
+  <li><em>Log: "Tiff Ohk Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 237</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"laforge"</em> is set</li></ul></li>
+  <li><strong>Not:</strong> Country flag <em>"sidney_la_forge_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Sidney La Forge</li>
+    <li>Gender: Female</li>
+    <li>+22 Set Age</li>
+    <li>+1 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Squadron Leader</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"sidneylaforge"</em></li>
+      <li>Change Leader Portrait: CharSLaForge</li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Starfleet Recruit</li></ul></li></ul></li>
+  <li>Set country flag <em>"sidney_la_forge_spawned"</em></li>
+  <li><em>Log: "Sidney La Forge Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 238</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"laforge"</em> is set</li></ul></li>
+  <li><strong>Not:</strong> Country flag <em>"alandra_la_forge_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Alandra La Forge</li>
+    <li>Gender: Female</li>
+    <li>+25 Set Age</li>
+    <li>+1 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Engineer</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"alandralaforge"</em></li>
+      <li>Change Leader Portrait: CharALaForge</li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Starfleet Recruit</li></ul></li></ul></li>
+  <li>Set country flag <em>"alandra_la_forge_spawned"</em></li>
+  <li><em>Log: "Alandra La Forge Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 244</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"jeanlucPicard"</em> is set</li></ul></li>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"drcrusher"</em> is set</li></ul></li>
+  <li><strong>Not:</strong> Country flag <em>"jack_crusher_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Jack Crusher</li>
+    <li>Gender: Male</li>
+    <li>+26 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Wizkid</li>
+      <li>Trait: Squadron Leader</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"jack_crusher"</em></li>
+      <li>Change Leader Portrait: CharJCrusher</li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Starfleet Recruit</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2381</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"jack_crusher_spawned"</em></li>
+  <li><em>Log: "Jack Crusher Spawned"</em></li></ul></li>
+</ul>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-2.html">2</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-3.html">3</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-4.html">4</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-5.html">5</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-6.html">6</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

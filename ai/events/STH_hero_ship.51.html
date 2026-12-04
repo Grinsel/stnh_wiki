@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The NX Project - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.51.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The NX Project</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_ship.51</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship.html">Events &gt; STH_hero_ship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&amp;selectedEvent=STH_hero_ship.51">https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&amp;selectedEvent=STH_hero_ship.51</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_ship</code> (faction: generic, category: misc, 25 events)</li>
+<li><strong>Title:</strong> The NX Project (text key <code>STH_hero_ship.51.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_nxBeta</code> (<a href="https://www.stnewhorizons.org/pictures/nxBeta.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_ship_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>It has been a long road. Two years after the successful test flight of the NX-Zeta [Root.Capital.GetName] is celebrating laying the keel for the very first Warp V vessel - Starfleet's first true flagship, the NX Light Cruiser Class, Enterprise.</p>
+
+<p>But while technology has progressed at a breakneck speed, realising the dreams of scientists such as Archer, Tasaki, and Cochrane, the Vulcans continue to warn Humanity that it is not ready for the perils that face them in deep space.</p>
+
+<p>Their political pressure can be felt throughout the industrial sector on Earth. The Project's resources are quickly dwindling, and many employees of the Warp Five Complex have been reassigned to different projects.</p>
+
+<p>While the Enterprise hull floats proudly in Space Dock, in truth it is but an empty shell. Analysts and military strategists are forced to admit they cannot estimate when this ambitious project will be completed. The success of the project is vital: the Enterprise is more than a testbed for the latest experimental propulsion and weapon technologies, but a symbol of the hopes and dreams of Humanity.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Earth's mighty ship of war, the World Razer, named for the warship Lord Soong used to conquer the Northern Hemisphere, lies 95% complete in the space dock. Human kinds dream so close to completion but held back by political pressure and a shortage of funds after the resources pirated from the Kzinti raids run dry.</p>
+
+<p>Henry Archer makes one final push to give the World Razer the final push it needs to fly and bring terror to the galaxy.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"builtNX"</em> is set</li>
+  <li>Country flag <em>"xindi_crisis_started"</em> is set</li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"nx_01"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Accelerate the project.</li>
+<li>Accelerate the project.</li>
+<li>Accelerate the project.</li>
+<li>Continue at current pace.</li>
+</ol>
+
+<h2>Option 1 of 4: Accelerate the project.</h2>
+
+<p>Button text key: <code>STH_hero_ship.51.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Alloys: Amount: at least 100</li>
+<li>Has Unity: Amount: at least 50</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Country flag <em>"united_earth"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Alloys Cost: <strong>yes</strong></li>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: A New Enterprise</li>
+  <li>Owner: Root</li>
+  <li>Location: Root.Capital Scope</li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: Accelerate the project.</h2>
+
+<p>Button text key: <code>STH_hero_ship.51.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Alloys: Amount: at least 100</li>
+<li>Has Unity: Amount: at least 50</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Country flag <em>"confederacy_of_earth"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Alloys Cost: <strong>yes</strong></li>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The World Razer</li>
+  <li>Owner: Root</li>
+  <li>Location: Root.Capital Scope</li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: Accelerate the project.</h2>
+
+<p>Button text key: <code>STH_hero_ship.51.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Alloys: Amount: at least 100</li>
+<li>Has Unity: Amount: at least 50</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Alloys Cost: <strong>yes</strong></li>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Starfleet Design Principles</li>
+  <li>+0.05 Progress</li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: Enterprise</li>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: The root scope -&gt; The owner</li>
+    <li>Set fleet flag <em>"flag_ship"</em></li>
+    <li>Set fleet flag <em>"flag_ship_nx"</em></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name: Enterprise</li>
+      <li>Design: NX-01</li>
+      <li>Graphical Culture: In Federation</li>
+      <li>Prefix: <strong>yes</strong></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set ship flag <em>"hero_ship"</em></li>
+        <li>Set ship flag <em>"nx_01"</em></li>
+        <li>Set ship flag <em>"preset_reg"</em></li>
+        <li>Apply modifier <strong>"Hero Vessel"</strong></li>
+        <li>Remember this as target <em>"nx_01"</em></li>
+        <li>Rename to <strong>"Enterprise NX-01"</strong></li>
+        <li><strong>The fleet:</strong><ul>
+          <li>Rename to <strong>"Enterprise NX-01"</strong></li></ul></li>
+        <li><strong>The root scope -&gt; The owner:</strong><ul>
+          <li>Set variable <em>"shipLetterTemp"</em> = 0</li>
+          <li>Set variable <em>"shipRegistryTemp"</em> = 0</li>
+          <li>Set country flag <em>"builtNX"</em></li></ul></li></ul></li></ul></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> root.capital_scope</li>
+      <li>+50 Distance</li>
+      <li>Angle:</li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.200.html">STH_hero_ship.200</a> after 2 days</li>
+<li>Remove country flag <em>"drydock_fed_hero_ship_nx"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.200.html">Getting from there to here</a> (<code>STH_hero_ship.200</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>builtNX</code>, <code>flag_ship</code>, <code>flag_ship_nx</code>, <code>hero_ship</code>, <code>nx_01</code>, <code>preset_reg</code></p>
+
+<h2>Option 4 of 4: Continue at current pace.</h2>
+
+<p>Button text key: <code>STH_hero_ship.51.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Country flag <em>"united_earth"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.52.html">STH_hero_ship.52</a> after 1080 days (random delay up to 90 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.52.html">The NX Project</a> (<code>STH_hero_ship.52</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.50.html">The NX Project</a> (<code>STH_hero_ship.50</code>) - via option 1 "Proceed with the NX Project."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.52.html">The NX Project</a> (<code>STH_hero_ship.52</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.200.html">Getting from there to here</a> (<code>STH_hero_ship.200</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.49.html"><code>STH_hero_ship.49</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.49.html"><code>STH_hero_ship.49</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.50.html">The NX Project</a> (<code>STH_hero_ship.50</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.51.html">The NX Project</a> (<code>STH_hero_ship.51</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.200.html">Getting from there to here</a> (<code>STH_hero_ship.200</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.52.html">The NX Project</a> (<code>STH_hero_ship.52</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.201.html"><code>STH_hero_ship.201</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.202.html"><code>STH_hero_ship.202</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>builtNX</code>, <code>flag_ship</code>, <code>flag_ship_nx</code>, <code>hero_ship</code>, <code>nx_01</code>, <code>preset_reg</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

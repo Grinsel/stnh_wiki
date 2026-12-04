@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Security Officer - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/jobs/enforcer.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Security Officer</h1>
+
+<ul>
+<li><strong>Type:</strong> Job</li>
+<li><strong>ID:</strong> <code>enforcer</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/jobs/groups/specialist.html">Jobs &gt; specialist</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=enforcer">https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=enforcer</a></li>
+</ul>
+
+<h2>Info</h2>
+
+<ul>
+<li><strong>Category:</strong> <code>specialist</code></li>
+<li><strong>Capped by Modifier:</strong> No</li>
+<li><strong>Icon:</strong> <code>job_enforcer</code></li>
+<li><strong>File:</strong> <code>STH_specialist_jobs.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Police Officers are employed by the government to enforce the law.</p>
+
+<h2>Resources</h2>
+
+<p>What this job produces and consumes:</p>
+
+<ul>
+<li>Category: Enforcer Jobs</li>
+<li><strong>Upkeep:</strong><ul>
+  <li><strong>Trigger:</strong><ul>
+    <li>Has active modifier <strong>Anti-Crime Campaign</strong></li></ul></li>
+  <li>+2 Energy Credits</li></ul></li>
+<li><strong>Produces:</strong><ul>
+  <li>+2 Unity</li></ul></li>
+</ul>
+
+<h2>Resource links</h2>
+
+<p>How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):</p>
+
+<ul>
+<li><strong>Produces:</strong> <a href="https://www.stnewhorizons.org/ai/resources/unity.html">Unity</a> (<code>unity</code>) +2</li>
+<li><strong>Upkeep:</strong> <a href="https://www.stnewhorizons.org/ai/resources/energy.html">Energy Credits</a> (<code>energy</code>) -2</li>
+</ul>
+
+<h2>Modifiers</h2>
+
+<ul>
+<li><strong>Planet Modifier:</strong><ul>
+  <li>-15 Crime</li>
+  <li>+5 Stability</li></ul></li>
+<li><strong>Triggered Planet Modifier:</strong><ul>
+  <li><strong>Potential:</strong><ul>
+    <li>The owner exists</li>
+    <li><strong>The owner:</strong><ul>
+      <li>Job Is Romulan: OR Job Is Cardassian:</li></ul></li></ul></li>
+  <li><strong>Modifier:</strong><ul>
+    <li>-5 Crime</li></ul></li></ul></li>
+</ul>
+
+<h2>Possible (pre-triggers)</h2>
+
+<p>Basic conditions a pop must meet to take this job (<code>possible_pre_triggers</code>):</p>
+
+<ul>
+<li>Has an owner</li>
+<li>Is not being purged</li>
+<li>Is not being assimilated</li>
+<li>Is sapient</li>
+</ul>
+
+<h2>Possible</h2>
+
+<p>Further conditions for a pop to work this job (<code>possible</code>):</p>
+
+<ul>
+<li>Battle Thrall Job Check Trigger: <strong>yes</strong></li>
+</ul>
+
+<h2>Weight</h2>
+
+<p>How strongly pops are drawn to this job (<code>weight</code>):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li>Mult: Value:Scripted Modifier Job Weight Mult</li>
+<li><code>MODIFIER = true</code></li>
+<li><code>pop_job_crime_mult = true</code></li>
+<li><strong>Less likely (x0.2)</strong> if Has Citizenship Rights:</li>
+<li><strong>Less likely (x0.1)</strong> if Can Take Servant Job:</li>
+<li><strong>More likely (x50)</strong> if<ul>
+  <li>The planet exists</li>
+  <li><strong>The planet:</strong><ul>
+    <li>Crime: more than 20</li></ul></li></ul></li>
+<li><strong>More likely (x5)</strong> if<ul>
+  <li>The planet exists</li>
+  <li><strong>The planet:</strong><ul>
+    <li>Crime: more than 50</li></ul></li></ul></li>
+<li><strong>Less likely (x0.8)</strong> if<ul>
+  <li>Is enslaved</li>
+  <li><strong>Has Slavery Type:</strong><ul>
+    <li>Type: Indentured Servitude</li></ul></li></ul></li>
+</ul>
+
+<h2>Provided by (18)</h2>
+
+<p>Buildings, districts and deposits whose modifiers add this job (<code>job_enforcer_add</code>):</p>
+
+<h3>Buildings (18)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_capital_confederacy_4.html">Presidential Complex</a> (<code>building_capital_confederacy_4</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_capital_confederacy_5.html">Presidential Mega-Complex</a> (<code>building_capital_confederacy_5</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_capital_terran_4.html">Imperial Complex</a> (<code>building_capital_terran_4</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_capital_terran_5.html">Imperial Mega-Complex</a> (<code>building_capital_terran_5</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_fe_stronghold.html">Aegis Complex</a> (<code>building_fe_stronghold</code>): +500 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_labor_camp_1.html">Labour Camp</a> (<code>building_labor_camp_1</code>): +200 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_2.html">Rura Penthe Penal HQ</a> (<code>building_penal_capital_rure_2</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_3.html">Rura Penthe Penal Complex</a> (<code>building_penal_capital_rure_3</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_4.html">Rura Penthe Penal Citadel</a> (<code>building_penal_capital_rure_4</code>): +300 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_police_1.html">Policing System</a> (<code>building_police_1</code>): +200 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_police_2.html">Rehabilitation and Re-Education Centre</a> (<code>building_police_2</code>): +300 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_police_3.html">Psychotectic Rehabilitation Centre</a> (<code>building_police_3</code>): +400 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_police_4.html">Psionic Crime Detection Centre</a> (<code>building_police_4</code>): +500 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_secret_1_cardassian.html">Obsidian Order HQ</a> (<code>building_secret_1_cardassian</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_secret_1_starfleet.html">Starfleet Intelligence HQ</a> (<code>building_secret_1_starfleet</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_secret_2_cardassian.html">Renovated Obsidian Order HQ</a> (<code>building_secret_2_cardassian</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_secret_2_starfleet.html">Advanced Starfleet Intelligence HQ</a> (<code>building_secret_2_starfleet</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_secret_3_cardassian.html">Enhanced Obsidian Order HQ</a> (<code>building_secret_3_cardassian</code>): +300 (planet modifier)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/jobs/index.html">Jobs index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fluidic Breach Created - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.5000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fluidic Breach Created</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.5000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.5000">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.5000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Fluidic Breach Created (text key <code>STH_undine_story.5000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineCells</code> (<a href="https://www.stnewhorizons.org/pictures/undineCells.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our Bio-Chemists have successfully created a new breach in the fluidic barrior, we now need a target destination in which we can spawn a linking rift into. Allowing us to travel between our domain and the domain of the unclean.</p>
+
+<p>Our scouts have picked out the following systems that we could breach into...</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Years passed: at least 220</li>
+<li>Country flag <em>"undine_vanguard"</em> is set</li>
+<li>Is at war</li>
+<li><strong>From:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Megastructure flag <em>"rift_event_spawn"</em> is set</li></ul></li>
+  <li>Is Megastructure Type: Fluidic Rift Generator OR Is Megastructure Type: Fluidic Rift Gateway</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is at war with Target "undine vanguard"</li></ul></li>
+  <li>Remember this as target <em>"rift_destination_country_1"</em></li>
+  <li>Add Seen Bypass Type: Fluidic Rift</li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is not the capital</li></ul></li></ul></li>
+    <li>Remember this as target <em>"rift_destination_planet_1"</em></li>
+    <li>Set star flag <em>"rift_destination_system_1"</em> (5 days)</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is at war with Target "undine vanguard"</li></ul></li>
+  <li>Remember this as target <em>"rift_destination_country_1"</em></li>
+  <li>Add Seen Bypass Type: Fluidic Rift</li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is not the capital</li></ul></li>
+      <li><strong>Not:</strong> Is the same as Target "rift destination planet 1"</li></ul></li>
+    <li>Remember this as target <em>"rift_destination_planet_2"</em></li>
+    <li>Set star flag <em>"rift_destination_system_2"</em> (5 days)</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is hostile to Target "undine vanguard"</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as Target "rift destination country 1"</li>
+      <li>Is the same as Target "rift destination country 2"</li></ul></li></ul></li>
+  <li>Add Seen Bypass Type: Fluidic Rift</li>
+  <li>Remember this as target <em>"rift_destination_country_3"</em></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Capital System: <strong>no</strong></li>
+      <li>The owner exists</li>
+      <li><strong>The owner:</strong><ul>
+        <li>Has Established Contact: Event Target:Undine Vanguard</li></ul></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same as Target "rift destination planet 1"</li>
+        <li>Is the same as Target "rift destination planet 2"</li></ul></li></ul></li>
+    <li>Remember this as target <em>"rift_destination_planet_3"</em></li>
+    <li>Set star flag <em>"rift_destination_system_3"</em> (5 days)</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is hostile to Target "undine vanguard"</li>
+    <li>The owner exists</li>
+    <li><strong>The owner:</strong><ul>
+      <li>Has Established Contact: Event Target:Undine Vanguard</li></ul></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as Target "rift destination country 1"</li>
+      <li>Is the same as Target "rift destination country 2"</li>
+      <li>Is the same as Target "rift destination country 3"</li></ul></li></ul></li>
+  <li>Add Seen Bypass Type: Fluidic Rift</li>
+  <li>Remember this as target <em>"rift_destination_country_4"</em></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Capital System: <strong>no</strong></li></ul></li>
+    <li>Remember this as target <em>"rift_destination_planet_4"</em></li>
+    <li>Set star flag <em>"rift_destination_system_4"</em> (5 days)</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as Target "rift destination country 1"</li>
+      <li>Is the same as Target "rift destination country 2"</li>
+      <li>Is the same as Target "rift destination country 3"</li>
+      <li>Is the same as Target "rift destination country 4"</li></ul></li></ul></li>
+  <li>Add Seen Bypass Type: Fluidic Rift</li>
+  <li>Remember this as target <em>"rift_destination_country_5"</em></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Capital System: <strong>no</strong></li></ul></li>
+    <li>Remember this as target <em>"rift_destination_planet_5"</em></li>
+    <li>Set star flag <em>"rift_destination_system_5"</em> (5 days)</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>System [rift_destination_system_1.GetName] belonging to [rift_destination_country_1.GetName].</li>
+<li>System [rift_destination_system_2.GetName] belonging to [rift_destination_country_2.GetName].</li>
+<li>System [rift_destination_system_2.GetName] belonging to [rift_destination_country_2.GetName].</li>
+<li>System [rift_destination_system_3.GetName] belonging to [rift_destination_country_3.GetName].</li>
+<li>System [rift_destination_system_4.GetName] belonging to [rift_destination_country_4.GetName].</li>
+<li>Revised List.</li>
+<li>Cancel Rift Creation.</li>
+</ol>
+
+<h2>Option 1 of 7: System [rift_destination_system_1.GetName] belonging to [rift_destination_country_1.GetName].</h2>
+
+<p>Button text key: <code>STH_undine_story.5000.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "rift destination planet 1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"rift_destination_system_1"</em> is set</li></ul></li>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Fluidic Rift</li>
+    <li>Type: Fluidic Rift Gateway</li>
+    <li>Random Pos: <strong>yes</strong></li>
+    <li>+360 Orbit Angle</li>
+    <li><strong>Init Effect:</strong><ul>
+      <li>Set Megastructure Flag: Fluidic Rift</li>
+      <li><em>@prev = true</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fluidic_rift</code></p>
+
+<h2>Option 2 of 7: System [rift_destination_system_2.GetName] belonging to [rift_destination_country_2.GetName].</h2>
+
+<p>Button text key: <code>STH_undine_story.5000.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "rift destination planet 2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"rift_destination_system_2"</em> is set</li></ul></li>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Fluidic Rift</li>
+    <li>Type: Fluidic Rift Gateway</li>
+    <li>Random Pos: <strong>yes</strong></li>
+    <li>+360 Orbit Angle</li>
+    <li><strong>Init Effect:</strong><ul>
+      <li>Set Megastructure Flag: Fluidic Rift</li>
+      <li><em>@prev = true</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fluidic_rift</code></p>
+
+<h2>Option 3 of 7: System [rift_destination_system_2.GetName] belonging to [rift_destination_country_2.GetName].</h2>
+
+<p>Button text key: <code>STH_undine_story.5000.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "rift destination planet 3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"rift_destination_system_3"</em> is set</li></ul></li>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Fluidic Rift</li>
+    <li>Type: Fluidic Rift Gateway</li>
+    <li>Random Pos: <strong>yes</strong></li>
+    <li>+360 Orbit Angle</li>
+    <li><strong>Init Effect:</strong><ul>
+      <li>Set Megastructure Flag: Fluidic Rift</li>
+      <li><em>@prev = true</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fluidic_rift</code></p>
+
+<h2>Option 4 of 7: System [rift_destination_system_3.GetName] belonging to [rift_destination_country_3.GetName].</h2>
+
+<p>Button text key: <code>STH_undine_story.5000.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "rift destination planet 4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"rift_destination_system_4"</em> is set</li></ul></li>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Fluidic Rift</li>
+    <li>Type: Fluidic Rift Gateway</li>
+    <li>Random Pos: <strong>yes</strong></li>
+    <li>+360 Orbit Angle</li>
+    <li><strong>Init Effect:</strong><ul>
+      <li>Set Megastructure Flag: Fluidic Rift</li>
+      <li><em>@prev = true</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fluidic_rift</code></p>
+
+<h2>Option 5 of 7: System [rift_destination_system_4.GetName] belonging to [rift_destination_country_4.GetName].</h2>
+
+<p>Button text key: <code>STH_undine_story.5000.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "rift destination planet 5" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"rift_destination_system_5"</em> is set</li></ul></li>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Fluidic Rift</li>
+    <li>Type: Fluidic Rift Gateway</li>
+    <li>Random Pos: <strong>yes</strong></li>
+    <li>+360 Orbit Angle</li>
+    <li><strong>Init Effect:</strong><ul>
+      <li>Set Megastructure Flag: Fluidic Rift</li>
+      <li><em>@prev = true</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fluidic_rift</code></p>
+
+<h2>Option 6 of 7: Revised List.</h2>
+
+<p>Button text key: <code>STH_undine_story.5000.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.5000.html">STH_undine_story.5000</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.5000.html">Fluidic Breach Created</a> (<code>STH_undine_story.5000</code>)</li>
+</ul>
+
+<h2>Option 7 of 7: Cancel Rift Creation.</h2>
+
+<p>Button text key: <code>STH_undine_story.5000.g</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_megastructure_built</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.5000.html">Fluidic Breach Created</a> (<code>STH_undine_story.5000</code>) - via option 6 "Revised List."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.5000.html">Fluidic Breach Created</a> (<code>STH_undine_story.5000</code>) - from option 6</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fluidic_rift</code>, <code>rift_destination_system_1</code>, <code>rift_destination_system_2</code>, <code>rift_destination_system_3</code>, <code>rift_destination_system_4</code>, <code>rift_destination_system_5</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

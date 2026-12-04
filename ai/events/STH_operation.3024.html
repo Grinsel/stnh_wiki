@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Branch Office Removed! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_operation.3024.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Branch Office Removed!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_operation.3024</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-operation.html">Events &gt; STH_operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_operation&amp;selectedEvent=STH_operation.3024">https://www.stnewhorizons.org/events.html?namespace=STH_operation&amp;selectedEvent=STH_operation.3024</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_operation</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Branch Office Removed! (text key <code>STH_operation.3024.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:corp_planet_target</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_operation_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The [from.GetName] has shut down our corporate offices on [corp_planet_target.GetName]. Without a binding commercial treaty, our activities have few legal protections in the [from.GetAdj] territories, leaving us with little recourse to prevent the expulsion of our employees.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is not a Criminal Syndicate</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The [from.GetName] have conducted a surprise raid on our branch office on [corp_planet_target.GetName], arresting many of our local mob bosses and scattering the rest of the network. Our influence on the [corp_planet_target.GetPlanetMoon] has been broken.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a Criminal Syndicate</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+<li>Target "corp planet target" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Any Spynetwork:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li>Is the same as The root scope</li></ul></li>
+            <li><strong>Target:</strong><ul>
+              <li>Is the same as The source</li></ul></li></ul></li></ul></li>
+        <li>Country flag <em>"recently_received_espionage_asset"</em> is set</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 3</code></li>
+      <li><strong>Relative Encryption Decryption:</strong><ul>
+        <li><strong>Target:</strong> from</li>
+        <li>Value: more than 0.8</li></ul></li>
+      <li><strong>Relative Encryption Decryption:</strong><ul>
+        <li><strong>Target:</strong> from</li>
+        <li>Value: fewer than 1.6</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li><strong>Relative Encryption Decryption:</strong><ul>
+        <li><strong>Target:</strong> from</li>
+        <li>Value: at least 1.6</li></ul></li></ul></li>
+    <li>Set country flag <em>"espionage_caught_spies"</em> (20 days)</li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Any Spynetwork:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as The source</li></ul></li>
+        <li>Is Spynetwork Level: more than 5</li></ul></li>
+      <li><strong>Not:</strong> Country flag <em>"recently_received_espionage_asset"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">espionage.1040</a> after 15 days</li></ul></li></ul></li>
+  <li><strong>9:</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Terrible news...</li>
+</ol>
+
+<h2>Option 1 of 1: Terrible news...</h2>
+
+<p>Button text key: <code>TERRIBLE</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.3023.html">Remove Criminal Organsation</a> (<code>STH_operation.3023</code>) - via option 1 "Excellent.", option 2 "Buy their cooperation.", option 3 "Leave it to Operative.", option 4 "Leave it to Operative."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.3024.html">Branch Office Removed!</a> (<code>STH_operation.3024</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>espionage_caught_spies</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

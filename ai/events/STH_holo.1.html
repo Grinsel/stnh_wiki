@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Holographic Breakthrough - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_holo.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Holographic Breakthrough</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_holo.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-holo.html">Events &gt; STH_holo</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_holo&amp;selectedEvent=STH_holo.1">https://www.stnewhorizons.org/events.html?namespace=STH_holo&amp;selectedEvent=STH_holo.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_holo</code> (faction: generic, category: misc, 19 events)</li>
+<li><strong>Title:</strong> Holographic Breakthrough (text key <code>STH_holo.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_holodeck3</code> (<a href="https://www.stnewhorizons.org/pictures/holodeck3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_holo_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The combined skill of some of our best scientists and engineers have made an outstanding breakthrough in Holographic Technology. For years we have been able to bend photons to our will to project static images and messages across the stars, but for the first time we have been able to create a stable holo-matrix capable of running a program off the back of a database.</p>
+
+<p>The ability to create a holographic workforce is now within our grasp and with each breakthrough in holo-technology we should be able to extend the capabilities of these holograms and extend the roles they play in society.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Uses Holographic Technology: <strong>yes</strong></li>
+<li>Has Active Tradition: Tr Holographic Adopt OR Has adopted tradition <strong>Tr Holographic Adopt</strong></li>
+<li><strong>Not:</strong> Country flag <em>"hologram_path_started"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Ensure Hologram Species Exist: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Continue the research.</li>
+</ol>
+
+<h2>Option 1 of 1: Continue the research.</h2>
+
+<p>Button text key: <code>STH_holo.1.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Holomatrix Research</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li>Set country flag <em>"hologram_path_started"</em></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Basic Holographic Design</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li><strong>The capital planet:</strong><ul>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:HolographicSpecies</li></ul></li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Hologram</strong></li></ul></li>
+    <li><strong>Set Citizenship Type:</strong><ul>
+      <li>Empire: Root</li>
+      <li>Type: Residence</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li>
+    <li><strong>Set Military Service Type:</strong><ul>
+      <li>Empire: Root</li>
+      <li>Type: Soldiers Only</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>hologram_path_started</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_tradition_picked</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>hologram_path_started</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

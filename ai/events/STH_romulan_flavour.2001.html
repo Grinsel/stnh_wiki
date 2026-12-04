@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Garidian expansion - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Garidian expansion</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_romulan_flavour.2001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-romulan-flavour.html">Events &gt; STH_romulan_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&amp;selectedEvent=STH_romulan_flavour.2001">https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&amp;selectedEvent=STH_romulan_flavour.2001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_romulan_flavour</code> (faction: romulan, category: misc, 37 events)</li>
+<li><strong>Title:</strong> The Garidian expansion (text key <code>STH_romulan_flavour.2001.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>romulan_room</code> (<a href="https://www.stnewhorizons.org/pictures/romulan_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_romulan_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle], I am [garidian_republic.GetRulerName] and as a representative of your loyal partner, the Garidian Republic, I am asking for your aid and expertice to make it possible for the Garidian people rise to the stars and expand our presense to other star systems. As the mighty Romulan Star Empire has done before us.</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Allow the Garidians to expand.</li>
+<li>Ask again in two years.</li>
+<li>Deny the Garidian expansion.</li>
+</ol>
+
+<h2>Option 1 of 3: Allow the Garidians to expand.</h2>
+
+<p>Button text key: <code>STH_romulan_flavour.2001.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 400</li>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 3500</li>
+  <li>Resource: Trained Officers</li>
+  <li>Value: at least 300</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -400, Energy Credits -3500, Trained Officers -300</li>
+<li>Set country flag <em>"garidian_republic_expansion_allowed"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2002.html">STH_romulan_flavour.2002</a> after 1 days</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 85</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2002.html"><code>STH_romulan_flavour.2002</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>garidian_republic_expansion_allowed</code></p>
+
+<h2>Option 2 of 3: Ask again in two years.</h2>
+
+<p>Button text key: <code>STH_romulan_flavour.2001.b</code></p>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h2>Option 3 of 3: Deny the Garidian expansion.</h2>
+
+<p>Button text key: <code>STH_romulan_flavour.2001.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"garidian_republic"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_garidian_expansion_not_allowed"</em> towards The root scope</li></ul></li>
+<li>Set country flag <em>"garidian_republic_expansion_denied"</em></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>garidian_republic_expansion_denied</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2000.html"><code>STH_romulan_flavour.2000</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2002.html"><code>STH_romulan_flavour.2002</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2000.html"><code>STH_romulan_flavour.2000</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2000.html"><code>STH_romulan_flavour.2000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2001.html">The Garidian expansion</a> (<code>STH_romulan_flavour.2001</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2002.html"><code>STH_romulan_flavour.2002</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>garidian_republic_expansion_allowed</code>, <code>garidian_republic_expansion_denied</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

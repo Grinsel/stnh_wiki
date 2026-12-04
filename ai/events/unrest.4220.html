@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Annexation of [rebel_planet.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/unrest.4220.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Annexation of [rebel_planet.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>unrest.4220</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/unrest.html">Events &gt; unrest</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=unrest&amp;selectedEvent=unrest.4220">https://www.stnewhorizons.org/events.html?namespace=unrest&amp;selectedEvent=unrest.4220</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>unrest</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> The Annexation of [rebel_planet.GetName] (text key <code>unrest.4220.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>event_target:rebel_planet</code></li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>unrest_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Greetings, [Root.GetRulerTitle] [Root.GetRulerName]. I am [exiled_rebel.GetName], representing the rebellion on [rebel_planet.GetName].</p>
+
+<p>We are overjoyed to report that we have managed to overthrow our [old_owner.GetAdj] oppressors, thanks to your support. Hopefully, your governance will prove more propitious than that we have just cast off...</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a regular empire</li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Greetings! I am [exiled_rebel.GetName], Voice Drone for the rebellion on [rebel_planet.GetName].</p>
+
+<p>Thanks to your support, we have separated our consciousness from the oppressive [old_owner.GetName]. Hopefully, the guidance of your [Root.GetGovernmentName] will prove more unifying and allow us proper convalescence.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a Machine Empire</li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Greetings! I am [exiled_rebel.GetName], Voice Drone for the rebellion on [rebel_planet.GetName].</p>
+
+<p>Thanks to your support, we have separated our systems from the oppressive [old_owner.GetName]. Hopefully, your [Root.GetGovernmentName] will prove more compatible with our networks.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a Hive Mind</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<p><strong>Tooltip:</strong> <em>[rebel_planet.GetName] is absorbed into the [Root.GetName].</em> (key <code>unrest.4220.tooltip</code>)</p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/unrest.4200.html">Unrest: Revolt on [Root.Target.GetName]!</a> (<code>unrest.4200</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/unrest.4200.html">Unrest: Revolt on [Root.Target.GetName]!</a> (<code>unrest.4200</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/unrest.4200.html">Unrest: Revolt on [Root.Target.GetName]!</a> (<code>unrest.4200</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/unrest.4220.html">The Annexation of [rebel_planet.GetName]</a> (<code>unrest.4220</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

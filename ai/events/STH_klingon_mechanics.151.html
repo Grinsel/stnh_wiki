@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_klingon_mechanics.151 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.151.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_klingon_mechanics.151</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics.151</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.html">Events &gt; STH_klingon_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.151">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.151</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics</code> (faction: klingon, category: misc, 58 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The owner exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Has valid civic: <strong>Great Houses</strong></li></ul></li>
+<li>Is Great House Country: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Get Kdf Gh Country:</strong><ul>
+  <li><strong>Target:</strong> house_country</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"new_great_house"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"new_great_house"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "house country":</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>Any Owned Megastructure:</strong><ul>
+        <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li></ul></li></ul></li></ul></li>
+  <li><strong>The root scope -&gt; The owner:</strong><ul>
+    <li><strong>For any system within borders where:</strong><ul>
+      <li>Star flag <em>"great_houseOwner:@Root"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is House Mrek: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.101.html">STH_klingon_houses.101</a></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is House Mogh: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.102.html">STH_klingon_houses.102</a></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is House Duras: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.103.html">STH_klingon_houses.103</a></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is House Martok: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.104.html">STH_klingon_houses.104</a></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is House Antaak: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.105.html">STH_klingon_houses.105</a></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is House Kor: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.106.html">STH_klingon_houses.106</a></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is House Konjah: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.107.html">STH_klingon_houses.107</a></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is House Mokai: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.108.html">STH_klingon_houses.108</a></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is House Gowron: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.109.html">STH_klingon_houses.109</a></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is House Kang: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.110.html">STH_klingon_houses.110</a></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is House Koloth: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.111.html">STH_klingon_houses.111</a></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (11)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.101.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.101</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.102.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.102</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.103.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.103</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.104.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.104</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.105.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.105</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.106.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.106</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.107.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.107</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.108.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.108</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.109.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.109</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.110.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.110</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.111.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.111</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 12 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.151.html"><code>STH_klingon_mechanics.151</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.151.html"><code>STH_klingon_mechanics.151</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.101.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.101</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.102.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.102</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.103.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.103</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.104.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.104</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.105.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.105</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.106.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.106</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.107.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.107</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.108.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.108</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.109.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.109</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.110.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.110</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.111.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.111</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Smear Campaign Detected - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.3012.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Smear Campaign Detected</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.3012</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.3012">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.3012</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Smear Campaign Detected (text key <code>operation.3012.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [smear_campaign_target.GetName] appear to have enemies in the [from.GetName]. We scrutinized a recent communication from an 'anonymous' source, whose intent was to expose an elaborate [smear_campaign_target.GetAdj] scheme against us - only it is, in fact, a complete fabrication. Our Encryption protocols have proven resilient, and reveal a [from.GetAdj] plot beneath.</p>
+
+<p>We now face a choice: expose what little we know about this deception to the [smear_campaign_target.GetName], or else keep quiet about our ability to cope with hostile espionage. Even if we do mask the true extent of our abilities, we may still draw this shady enemy out - but only if we act upon the information they've supplied as though it were genuine.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "smear campaign instigator" exists</li>
+<li>Target "smear campaign target" exists</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Play along. We'll keep this deception to ourselves.</li>
+<li>Inform the [smear_campaign_target.GetName].</li>
+</ol>
+
+<h2>Option 1 of 2: Play along. We'll keep this deception to ourselves.</h2>
+
+<p>Button text key: <code>operation.3010.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 15</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -15</li>
+<li><strong>The root scope:</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_smear_campaign_deceived"</em> towards Target "smear campaign target"</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Federation: <strong>yes</strong></li>
+  <li><strong>Target "insidious plot country":</strong><ul>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li><strong>The federation:</strong><ul>
+      <li>Is the same as The root scope -&gt; The federation</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The federation:</strong><ul>
+    <li>-30 Add Cohesion</li></ul></li></ul></li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 6</code></li>
+  <li><code>min = 100</code></li>
+  <li><code>max = 500</code></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"smear_campaign_deceived"</em></li>
+  <li><em>@event_target = true</em></li>
+  <li><code>smear_campaign_instigator = true</code></li>
+  <li><strong>Target "smear campaign target":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1085.html">espionage.1085</a> after 1 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1085.html">Implicated in a Plot</a> (<code>espionage.1085</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Inform the [smear_campaign_target.GetName].</h2>
+
+<p>Button text key: <code>operation.3010.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>The [smear_campaign_target.GetName] may choose to reward us with political Favors.</em> (key <code>operation.3010.favortooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The root scope:</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_smear_campaign_caught"</em> towards Target "smear campaign instigator"</li></ul></li>
+<li><strong>Target "smear campaign target":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.3020.html">operation.3020</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3020.html">Smear Campaign Exposed</a> (<code>operation.3020</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>) - via option 1 "Excellent."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1085.html">Implicated in a Plot</a> (<code>espionage.1085</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3020.html">Smear Campaign Exposed</a> (<code>operation.3020</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>); this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.3012.html">Smear Campaign Detected</a> (<code>operation.3012</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

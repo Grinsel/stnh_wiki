@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Captain and Borg Queen Dead - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.99.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Captain and Borg Queen Dead</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.99</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.99">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.99</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> Captain and Borg Queen Dead (text key <code>STH_borg_story.99.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgBattle5</code> (<a href="https://www.stnewhorizons.org/pictures/borgBattle5.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Captain and Borg Queen Dead</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>A noble sacrifice.</li>
+</ol>
+
+<h2>Option 1 of 1: A noble sacrifice.</h2>
+
+<p>Button text key: <code>STH_borg_story.99.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Add Relic: Skull of Borg Queen</li>
+<li>Set country flag <em>"first_contact_ship_victory_2"</em></li>
+<li>Set country flag <em>"first_contact_queen_dead"</em></li>
+<li>Set country flag <em>"first_contact_leader_dead"</em></li>
+<li>Set country flag <em>"first_contact_ship_lives"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.102.html">STH_borg_story.102</a></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Ruler: <strong>yes</strong></li>
+    <li>Show Notification: <strong>yes</strong></li>
+    <li>Heir: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"sth_first_contact_leader"</em> is set</li></ul></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.102.html"><code>STH_borg_story.102</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>first_contact_leader_dead</code>, <code>first_contact_queen_dead</code>, <code>first_contact_ship_lives</code>, <code>first_contact_ship_victory_2</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.97.html"><code>STH_borg_story.97</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.102.html"><code>STH_borg_story.102</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 43 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.73.html">They went back and assimilated Earth</a> (<code>STH_borg_story.73</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.112.html">Borg Invasion successful</a> (<code>STH_borg_story.112</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.107.html">First Contact Failed</a> (<code>STH_borg_story.107</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.102.html"><code>STH_borg_story.102</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.99.html">Captain and Borg Queen Dead</a> (<code>STH_borg_story.99</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>first_contact_leader_dead</code>, <code>first_contact_queen_dead</code>, <code>first_contact_ship_lives</code>, <code>first_contact_ship_victory_2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

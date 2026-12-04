@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Borg Spatial Mapping - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Borg Spatial Mapping</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg.html">Events &gt; STH_borg</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.5">https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg</code> (faction: borg, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Borg Spatial Mapping (text key <code>STH_borg.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starMap</code> (<a href="https://www.stnewhorizons.org/pictures/starMap.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_mechanics_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Mapping complete. [This.capital_scope.GetName] astrometric nodes are now tracking all known star formations in prime galactic cluster. Ready for survey operations.</p>
+
+<p>Visual display update possible.</p>
+
+<p>This event provides Borg players with the option to convert the map naming scheme to a more lore-friendly one. Recommended only for experienced users in single player campaigns.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"the_borg_collective"</em> is set</li>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Is player-controlled</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Is player-controlled</li>
+    <li><strong>Not:</strong> Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+  <li><strong>Any System:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Star flag <em>"borg_coordinates_set"</em> is set</li>
+      <li>Star flag <em>"fluidic_space"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Keep normal display. (Recommended)</li>
+<li>We are the Borg. Names are irrelevant. Proceed.</li>
+</ol>
+
+<h2>Option 1 of 2: Keep normal display. (Recommended)</h2>
+
+<p>Button text key: <code>STH_borg.5.no</code></p>
+
+<p><strong>Tooltip:</strong> <em>Choosing this option will keep the current galaxy map display. Recommended for new players.</em> (key <code>STH_borg.5.no.tooltip</code>)</p>
+
+<h2>Option 2 of 2: We are the Borg. Names are irrelevant. Proceed.</h2>
+
+<p>Button text key: <code>STH_borg.5.yes</code></p>
+
+<p><strong>Tooltip:</strong> <em>Choosing this option will rename every solar system in the galaxy with Borg coordinates. This cannot be undone! Recommended only for experienced players.</em> (key <code>STH_borg.5.yes.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Star flag <em>"borg_homeworld"</em> is set</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Star flag <em>"fluidic_space"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Rename to <strong>"Fluidic Space"</strong></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li><strong>Set Localization Number Flags:</strong><ul>
+        <li>Scope: Star</li>
+        <li>Var Name: Unimatrix Code</li>
+        <li>Loc Prefix: Unimatrix</li></ul></li>
+      <li><strong>Set Localization Number Flags:</strong><ul>
+        <li>Scope: Star</li>
+        <li>Var Name: Grid Code</li>
+        <li>Loc Prefix: Grid</li></ul></li>
+      <li><strong>Rename:</strong><ul>
+        <li>Key: [This.UnimatrixThouDigit][This.UnimatrixHundDigit][This.UnimatrixTensDigit][This.UnimatrixOnesDigit].[This.GridHundDigit][This.GridTensDigit][This.GridOnesDigit]</li>
+        <li>Variable String: [This.UnimatrixThouDigit]</li>
+        <li>Variable String: [This.UnimatrixHundDigit]</li>
+        <li>Variable String: [This.UnimatrixTensDigit]</li>
+        <li>Variable String: [This.UnimatrixOnesDigit]</li>
+        <li>Variable String: [This.GridHundDigit]</li>
+        <li>Variable String: [This.GridTensDigit]</li>
+        <li>Variable String: [This.GridOnesDigit]</li></ul></li></ul></li></ul></li>
+  <li>Set global flag <em>"borg_galaxy_map"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>borg_galaxy_map</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_monthly_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>borg_galaxy_map</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

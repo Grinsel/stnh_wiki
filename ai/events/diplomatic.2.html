@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[From.From.Owner.GetAdj] Commander Insults Us - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/diplomatic.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[From.From.Owner.GetAdj] Commander Insults Us</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>diplomatic.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/diplomatic.html">Events &gt; diplomatic</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=diplomatic&amp;selectedEvent=diplomatic.2">https://www.stnewhorizons.org/events.html?namespace=diplomatic&amp;selectedEvent=diplomatic.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>diplomatic</code> (faction: generic, category: diplomacy, 34 events)</li>
+<li><strong>Title:</strong> [From.From.Owner.GetAdj] Commander Insults Us (text key <code>diplomatic.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:broadcasted_insult_fleet</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_unknown_ships</code> (<a href="https://www.stnewhorizons.org/pictures/unknown_ships.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>diplomatic_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [From.From.Owner.GetSpeciesNamePlural] are well known to have few good things to say about alien lifeforms in general. Those who do diplomacy in the [From.From.Owner.GetName] cannot afford a short temper, as they can rarely expect anything beyond a bare minimum of respect, if that. However, while traversing [Root.GetAdj] space, communications usually stay within formal protocols.</p>
+
+<p>Not so earlier today, when [broadcasted_insult_leader.GetName] decided to unleash an utterly vitriolic message on our unsuspecting public while commandeering a fleet through the [From.From.GetStarName] system. The commander appears to have picked up radio signals from one of our colonies and set off on a long rant about our culture and evolutionary origins. Millions have heard the message, as clearly intended. The outrage is palpable.</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>[From.From.Owner.GetName] must immediately fire this bigot!</li>
+<li>[broadcasted_insult_leader.GetName] must be brought to us and put to death!</li>
+<li>These are just words. We can't afford to be petty.</li>
+</ol>
+
+<h2>Option 1 of 3: [From.From.Owner.GetName] must immediately fire this bigot!</h2>
+
+<p>Button text key: <code>diplomatic.2.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has <strong>Fanatic Militarist</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/diplomatic.3.html">diplomatic.3</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.3.html">Commander Insults the [From.GetSpeciesNamePlural]</a> (<code>diplomatic.3</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: [broadcasted_insult_leader.GetName] must be brought to us and put to death!</h2>
+
+<p>Button text key: <code>diplomatic.2.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has <strong>Fanatic Pacifist</strong> ethic</li>
+<li>Has <strong>Militarist</strong> ethic OR Has <strong>Fanatic Militarist</strong> ethic OR Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/diplomatic.4.html">diplomatic.4</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.4.html">Commander Insults the [From.GetSpeciesNamePlural]</a> (<code>diplomatic.4</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: These are just words. We can't afford to be petty.</h2>
+
+<p>Button text key: <code>diplomatic.2.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.1.html"><code>diplomatic.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.3.html">Commander Insults the [From.GetSpeciesNamePlural]</a> (<code>diplomatic.3</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.4.html">Commander Insults the [From.GetSpeciesNamePlural]</a> (<code>diplomatic.4</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1.html"><code>diplomatic.1</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1.html"><code>diplomatic.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.2.html">[From.From.Owner.GetAdj] Commander Insults Us</a> (<code>diplomatic.2</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.3.html">Commander Insults the [From.GetSpeciesNamePlural]</a> (<code>diplomatic.3</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.4.html">Commander Insults the [From.GetSpeciesNamePlural]</a> (<code>diplomatic.4</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.5.html">[From.GetName] Retires Commander</a> (<code>diplomatic.5</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.7.html">[From.GetName] Defends Commander</a> (<code>diplomatic.7</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.6.html">[From.GetName] Extradites Commander</a> (<code>diplomatic.6</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Borg Cube detected in the Terix System - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.50.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Borg Cube detected in the Terix System</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.50</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.50">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.50</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Borg Cube detected in the Terix System (text key <code>STH_admonition.50.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgTMPEra</code> (<a href="https://www.stnewhorizons.org/pictures/borgTMPEra.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName]! We have detected a Borg Cube entering the Terix System via a transwarp conduit, the Cube is not responding to any hails nor has it attempted to contact our station within the system. Preliminary scans suggest that the vessel is heavily damaged, with its power grid severely damaged and life support failing. There is no obvious cause of the damage, we must send a fleet to intercept immediately.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"romulan_borg_artifact"</em> is set</li>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+<li>Global flag <em>"STH_canon_mode_on"</em> is set OR Country flag <em>"romulan_zhat_vash_active"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: more than 225</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Years passed: more than 80</li></ul></li></ul></li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li><strong>The planet:</strong><ul>
+    <li>Has Carrier Flag: Planet Terix</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"romulan_borg_artifact"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.34.html">STH_hero_leader.34</a> after 10 days</li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Terix</li></ul></li></ul></li>
+  <li>Remember this as target <em>"planet_terix"</em></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Disconnected Borg</li>
+  <li>Type: Faction</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Borg.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: 00 Solid.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>green</li>
+      <li>green</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Set country flag <em>"disconnected_borg_country"</em></li>
+  <li>Set country flag <em>"jump_disabled_country"</em></li>
+  <li>Establish Communications No Message: Root.Owner</li>
+  <li>Remember this globally as target <em>"disconnected_borg_country"</em></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>yes</strong></li>
+      <li>Is Boss: <strong>no</strong></li></ul></li>
+    <li>Name: Unknown Cube</li>
+    <li><strong>Effect:</strong><ul>
+      <li>+0 Set Aggro Range</li>
+      <li>Set Fleet Stance: Aggressive</li>
+      <li>Set Aggro Range Measure From: Self</li>
+      <li>Transfer ownership to: PREV</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Unknown Cube</li>
+        <li>Design: Borg Cube</li>
+        <li>Graphical Culture: Borg 01</li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:planet_terix</li>
+        <li>+200 Distance</li>
+        <li>+100 Angle</li></ul></li>
+      <li>Set Event Locked: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"romulan_borg_artifact_fleet"</em></li>
+  <li>Remember this globally as target <em>"romulan_borg_artifact_ship"</em></li></ul></li>
+<li><strong>The newly created ship:</strong><ul>
+  <li>Set ship flag <em>"romulan_borg_artifact_ship"</em></li>
+  <li>+99 Reduce Hp Percent</li>
+  <li>Remember this globally as target <em>"romulan_borg_artifact_ship"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Prepare our defences.</li>
+</ol>
+
+<h2>Option 1 of 1: Prepare our defences.</h2>
+
+<p>Button text key: <code>STH_admonition.50.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.51.html">STH_admonition.51</a> after 2 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship flag <em>"romulan_borg_artifact_ship"</em> is set</li></ul></li>
+    <li>+99 Reduce Hp Percent</li>
+    <li><strong>The fleet:</strong><ul>
+      <li>Set Event Locked: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li>
+    <li>Location: Event Target:Romulan Borg Artifact Ship</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li>Set Ambient Object Flag: Romulan Borg Artifact Debris Field</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li>
+    <li>Location: Event Target:Romulan Borg Artifact Ship</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li>Set Ambient Object Flag: Romulan Borg Artifact Debris Field</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li>
+    <li>Location: Event Target:Romulan Borg Artifact Ship</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li>Set Ambient Object Flag: Romulan Borg Artifact Debris Field</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li>
+    <li>Location: Event Target:Romulan Borg Artifact Ship</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li>Set Ambient Object Flag: Romulan Borg Artifact Debris Field</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li>
+    <li>Location: Event Target:Romulan Borg Artifact Ship</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li>Remember this globally as target <em>"romulan_borg_artifact_debris_field"</em></li>
+    <li>Set Ambient Object Flag: Romulan Borg Artifact Debris Field Master</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.51.html">Borg Cube found heavily damaged</a> (<code>STH_admonition.51</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>romulan_borg_artifact_debris_field</code>, <code>romulan_borg_artifact_debris_field_master</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_five_year_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.51.html">Borg Cube found heavily damaged</a> (<code>STH_admonition.51</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.34.html">Synthetic expert recruited from the Daystrom Institute</a> (<code>STH_hero_leader.34</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.50.html">Borg Cube detected in the Terix System</a> (<code>STH_admonition.50</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.50.html">Borg Cube detected in the Terix System</a> (<code>STH_admonition.50</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.51.html">Borg Cube found heavily damaged</a> (<code>STH_admonition.51</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.34.html">Synthetic expert recruited from the Daystrom Institute</a> (<code>STH_hero_leader.34</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.52.html">We now control the Borg Artifact</a> (<code>STH_admonition.52</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.53.html">The Borg Reclamation Project</a> (<code>STH_admonition.53</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.54.html">Borg Cube claimed by Romulus</a> (<code>STH_admonition.54</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.55.html">Borg Artifact destroyed</a> (<code>STH_admonition.55</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.101.html">The Borg Reclamation Project</a> (<code>STH_agency.101</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.110.html"><code>STH_agency.110</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.112.html">The Borg Reclamation Project</a> (<code>STH_agency.112</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.111.html">The Borg Reclamation Project</a> (<code>STH_agency.111</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.114.html">The Borg Reclamation Project</a> (<code>STH_agency.114</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.115.html">The Borg Reclamation Project</a> (<code>STH_agency.115</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.116.html">The Borg Reclamation Project</a> (<code>STH_agency.116</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.107.html">The Borg Reclamation Project</a> (<code>STH_agency.107</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.63.html">Ferengi Pirates destroyed</a> (<code>STH_admonition.63</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.62.html"><code>STH_admonition.62</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.64.html">Ferengi Pirates destroyed</a> (<code>STH_admonition.64</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.104.html">The Borg Reclamation Project</a> (<code>STH_agency.104</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.105.html"><code>STH_agency.105</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>disconnected_borg_country</code>, <code>jump_disabled_country</code>, <code>romulan_borg_artifact</code>, <code>romulan_borg_artifact_debris_field</code>, <code>romulan_borg_artifact_debris_field_master</code>, <code>romulan_borg_artifact_fleet</code>, <code>romulan_borg_artifact_ship</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

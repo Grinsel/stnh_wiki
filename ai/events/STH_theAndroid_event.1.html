@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Android - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Android</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_theAndroid_event.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-theandroid-event.html">Events &gt; STH_theAndroid_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_theAndroid_event&amp;selectedEvent=STH_theAndroid_event.1">https://www.stnewhorizons.org/events.html?namespace=STH_theAndroid_event&amp;selectedEvent=STH_theAndroid_event.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_theAndroid_event</code> (faction: generic, category: anomaly, 11 events)</li>
+<li><strong>Title:</strong> The Android (text key <code>STH_theAndroid_event.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_theAndroid2</code> (<a href="https://www.stnewhorizons.org/pictures/theAndroid2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_theAndroid.txt</code></li>
+</ul>
+
+<h2>Description (5 variants)</h2>
+
+<p>The event text has 5 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 5</h2>
+
+<p>It appears that [From.GetName] at one point hosted a Human population before being eradicated. Time has worn the buildings, but one structure appears fully preserved.</p>
+
+<p>On investigation the away team is surprised to discover a Humanoid machine - an android - partially disassembled on a raised table within the structure.</p>
+
+<p>Scans reveal that it may be possible to re-assemble the android.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li></ul></li>
+<li><strong>Not:</strong> Global flag <em>"android_planet_backup"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 5</h2>
+
+<p>As the away team beams down and surveys the damage done to the colony, it is clear that the devastation is extensive, with most of the infrastructure and colonists destroyed or killed, the Crystalline Entity has caused a massive impact. However, one structure appears fully preserved.</p>
+
+<p>On investigation the away team is surprised to discover a Humanoid machine - an android - partially disassembled on a raised table within the structure.</p>
+
+<p>Scans reveal that it may be possible to re-assemble the android.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Global flag <em>"the_android_trigger_01"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 5</h2>
+
+<p>It appears that [From.GetName] at one point hosted a Human population before being eradicated. Time has worn the buildings, but one structure appears fully preserved.</p>
+
+<p>On investigation the away team is surprised to discover a Humanoid machine - an android - partially disassembled on a raised table within the structure.</p>
+
+<p>Scans reveal that it may be possible to re-assemble the android.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li>
+  <li>Has communications with The root scope -&gt; The owner</li></ul></li>
+<li><strong>Not:</strong> Global flag <em>"android_planet_backup"</em> is set</li>
+</ul>
+
+<h2>Description variant 4 of 5</h2>
+
+<p>It appears that [From.GetName] at one point hosted a population of unknown aliens before being eradicated. Time has worn the buildings, but one structure appears fully preserved.</p>
+
+<p>On investigation the away team is surprised to discover a bipedal machine - an android - partially disassembled on a raised table within the structure.</p>
+
+<p>Scans reveal that it may be possible to re-assemble the android.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li>
+    <li>Has communications with The root scope -&gt; The owner</li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 5 of 5</h2>
+
+<p>It appears that there is a crashed ship on the surface of [From.GetName] on closer inspection it appears to have fled from another planet and crash landed some time ago. Inside the ship the team uncover a hidden lab.</p>
+
+<p>On investigation the away team is surprised to discover a Humanoid machine - an android - partially disassembled on a raised table within the structure.</p>
+
+<p>Scans reveal that it may be possible to re-assemble the android.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Global flag <em>"android_planet_backup"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"STH_theAndroid_started"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"STH_theAndroid_started"</em></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Create a new species:</strong><ul>
+    <li>Name: Android</li>
+    <li>Class: Android</li>
+    <li>Portrait: Data 01</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Android</li>
+      <li>Trait: Custom-Made</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set species flag <em>"cybernetic_species"</em></li>
+      <li>Set species flag <em>"android_species"</em></li></ul></li></ul></li>
+  <li>Set country flag <em>"STH_theAndroid_started"</em></li>
+  <li><strong>Last Created Species:</strong><ul>
+    <li>Remember this as target <em>"androidSpecies"</em></li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10000</code></li>
+        <li>Country flag <em>"nooniensoong_preference_data"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li>Country flag <em>"nooniensoong_preference_lore"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li>Country flag <em>"nooniensoong_preference_b4"</em> is set</li></ul></li>
+      <li>Set country flag <em>"androidData"</em></li>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Scientist</li>
+        <li>Species: Event Target:AndroidSpecies</li>
+        <li>Name: Data</li>
+        <li>+2 Skill</li>
+        <li>+1 Set Age</li>
+        <li>Custom Catch Phrase: I aspire, sir. To be better than I am.</li>
+        <li>Custom Description: Data was a Soong-type android, the first and only such being to ever enter Starfleet. Data was created in the 2330s on the planet Omicron Theta by Dr. Noonian Soong.</li>
+        <li><strong>Traits:</strong><ul>
+          <li>Trait: Miracle Worker</li>
+          <li>Trait: Spark of Genius</li>
+          <li>Trait: Observant</li></ul></li>
+        <li><strong>Effect:</strong><ul>
+          <li>Change Leader Portrait: CharData</li>
+          <li><strong>If the following is true:</strong><ul>
+            <li>Is Tng Era: <strong>no</strong></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li><strong>Change Leader Birthday:</strong><ul>
+              <li>BIRTHDAY: 2338</li></ul></li></ul></li>
+          <li><strong>If the following is true:</strong><ul>
+            <li>Is Tng Era: <strong>yes</strong></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li><strong>Change Leader Birthday2:</strong><ul>
+              <li>BIRTHDAY: 2338</li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>The newly created leader:</strong><ul>
+        <li>Set Gender: Male</li>
+        <li>Set leader flag <em>"androidData"</em></li>
+        <li>Set leader flag <em>"stengineer"</em></li>
+        <li>Remember this as target <em>"androidLeader"</em></li>
+        <li>Exile leader as: androidData</li></ul></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li>Country flag <em>"nooniensoong_preference_data"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10000</code></li>
+        <li>Country flag <em>"nooniensoong_preference_lore"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li>Country flag <em>"nooniensoong_preference_b4"</em> is set</li></ul></li>
+      <li>Set country flag <em>"androidLore"</em></li>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Official</li>
+        <li>Species: Event Target:AndroidSpecies</li>
+        <li>Name: Lore</li>
+        <li>+2 Skill</li>
+        <li>+1 Set Age</li>
+        <li>Custom Description: Lore was the first known 'working' Soong-type android, created in the 2330s on the planet Omicron Theta by Dr. Noonian Soong.</li>
+        <li><strong>Traits:</strong><ul>
+          <li>Trait: Spark of Genius</li>
+          <li>Trait: Fortifier</li></ul></li>
+        <li><strong>Effect:</strong><ul>
+          <li><strong>If the following is true:</strong><ul>
+            <li>Is Tng Era: <strong>no</strong></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li><strong>Change Leader Birthday:</strong><ul>
+              <li>BIRTHDAY: 2337</li></ul></li></ul></li>
+          <li><strong>If the following is true:</strong><ul>
+            <li>Is Tng Era: <strong>yes</strong></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li><strong>Change Leader Birthday2:</strong><ul>
+              <li>BIRTHDAY: 2337</li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>The newly created leader:</strong><ul>
+        <li>Set Gender: Male</li>
+        <li>Set leader flag <em>"androidLore"</em></li>
+        <li>Remember this as target <em>"androidLeader"</em></li>
+        <li>Exile leader as: androidLore</li></ul></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Set country flag <em>"androidB4"</em></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li>Country flag <em>"nooniensoong_preference_data"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li>Country flag <em>"nooniensoong_preference_lore"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10000</code></li>
+        <li>Country flag <em>"nooniensoong_preference_b4"</em> is set</li></ul></li>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Commander</li>
+        <li>Species: Event Target:AndroidSpecies</li>
+        <li>Name: B4</li>
+        <li>+1 Skill</li>
+        <li>+1 Set Age</li>
+        <li>Custom Description: B4 was the first prototype Soong-type android, created in the 2330s on the planet Omicron Theta by Dr. Noonian Soong.</li>
+        <li><strong>Traits:</strong><ul>
+          <li>Trait: Arrested Development</li>
+          <li>Trait: Defender</li></ul></li>
+        <li><strong>Effect:</strong><ul>
+          <li><strong>If the following is true:</strong><ul>
+            <li>Is Tng Era: <strong>no</strong></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li><strong>Change Leader Birthday:</strong><ul>
+              <li>BIRTHDAY: 2335</li></ul></li></ul></li>
+          <li><strong>If the following is true:</strong><ul>
+            <li>Is Tng Era: <strong>yes</strong></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li><strong>Change Leader Birthday2:</strong><ul>
+              <li>BIRTHDAY: 2335</li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>The newly created leader:</strong><ul>
+        <li>Set Gender: Male</li>
+        <li>Set leader flag <em>"androidB4"</em></li>
+        <li>Remember this as target <em>"androidLeader"</em></li>
+        <li>Exile leader as: androidB4</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Activate the Android.</li>
+<li>Disassemble the Android.</li>
+<li>Passively study the Android.</li>
+</ol>
+
+<h2>Option 1 of 3: Activate the Android.</h2>
+
+<p>Button text key: <code>STH_theAndroid_event.1.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"STH_theAndroid_started"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.10.html">STH_theAndroid_event.10</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.10.html">The Android</a> (<code>STH_theAndroid_event.10</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_theAndroid_started</code></p>
+
+<h2>Option 2 of 3: Disassemble the Android.</h2>
+
+<p>Button text key: <code>STH_theAndroid_event.1.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"STH_theAndroid_started"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>90:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.20.html">STH_theAndroid_event.20</a> after 2 days</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.21.html">STH_theAndroid_event.21</a> after 2 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.20.html">The Android</a> (<code>STH_theAndroid_event.20</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.21.html">The Android</a> (<code>STH_theAndroid_event.21</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_theAndroid_started</code></p>
+
+<h2>Option 3 of 3: Passively study the Android.</h2>
+
+<p>Button text key: <code>STH_theAndroid_event.1.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"STH_theAndroid_started"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.30.html">STH_theAndroid_event.30</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.30.html">The Android</a> (<code>STH_theAndroid_event.30</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_theAndroid_started</code></p>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fix.3.html"><code>STH_fix.3</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fix.81.html"><code>STH_fix.81</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.1001.html"><code>STH_theAndroid_event.1001</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.10.html">The Android</a> (<code>STH_theAndroid_event.10</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.20.html">The Android</a> (<code>STH_theAndroid_event.20</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.21.html">The Android</a> (<code>STH_theAndroid_event.21</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.30.html">The Android</a> (<code>STH_theAndroid_event.30</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 11 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.3.html"><code>STH_fix.3</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.3.html"><code>STH_fix.3</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.1.html">The Android</a> (<code>STH_theAndroid_event.1</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.10.html">The Android</a> (<code>STH_theAndroid_event.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.20.html">The Android</a> (<code>STH_theAndroid_event.20</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.21.html">The Android</a> (<code>STH_theAndroid_event.21</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.30.html">The Android</a> (<code>STH_theAndroid_event.30</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.11.html">The Android</a> (<code>STH_theAndroid_event.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.31.html">The Android</a> (<code>STH_theAndroid_event.31</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.32.html">The Android</a> (<code>STH_theAndroid_event.32</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.81.html"><code>STH_fix.81</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.1001.html"><code>STH_theAndroid_event.1001</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>android_species</code>, <code>androidB4</code>, <code>androidData</code>, <code>androidLore</code>, <code>cybernetic_species</code>, <code>stengineer</code>, <code>STH_theAndroid_started</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

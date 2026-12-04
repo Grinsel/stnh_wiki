@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Spin The Wheel! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Spin The Wheel!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_ferengi_flavour.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-flavour.html">Events &gt; STH_ferengi_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_flavour&amp;selectedEvent=STH_ferengi_flavour.5">https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_flavour&amp;selectedEvent=STH_ferengi_flavour.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_ferengi_flavour</code> (faction: ferengi, category: misc, 13 events)</li>
+<li><strong>Title:</strong> Spin The Wheel! (text key <code>STH_ferengi_flavour.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ferengiDaboWheel</code> (<a href="https://www.stnewhorizons.org/pictures/ferengiDaboWheel.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_ferengi_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerName] watches the Dabo wheel as it spins, each layer rotating separately and the colours mixing together. Three Dabo girls surround the [Root.GetRulerTitle], dancing and flirting, though [ruler.GetName]'s attention is solely on the wheel.</p>
+
+<p>The first spinner comes in and locks into place.</p>
+
+<p>'Yes!' [ruler.GetName] exclaims.</p>
+
+<p>The second spinner slows and clicks to a halt...</p>
+
+<p>'YES!'</p>
+
+<p>Finally, the last spinner slams down into place...</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Dabo! That's enough for one night.</li>
+<li>Dabo! Another spin?</li>
+</ol>
+
+<h2>Option 1 of 2: Dabo! That's enough for one night.</h2>
+
+<p>Button text key: <code>STH_ferengi_flavour.5.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence +15, Energy Credits +300</li>
+</ul>
+
+<h2>Option 2 of 2: Dabo! Another spin?</h2>
+
+<p>Button text key: <code>STH_ferengi_flavour.5.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Energy Credits</li>
+  <li>Amount: more than 99</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence +15, Energy Credits +300</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.11.html">STH_ferengi_flavour.11</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.11.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.11</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.1.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.1</code>) - via option 3 "Veridian Vortex!", option 4 "Black Hole!"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.11.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.11</code>) - via option 3 "Veridian Vortex!", option 4 "Black Hole!"</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.11.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.11</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 11 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.1.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.1</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.1.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.10.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.10</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.2.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.3.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.4.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.5.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.5</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.6.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.6</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.7.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.7</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.8.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.8</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.9.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.9</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.11.html">Spin The Wheel!</a> (<code>STH_ferengi_flavour.11</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

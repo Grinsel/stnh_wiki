@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Rebel Attack - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_redemption.50.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Rebel Attack</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_redemption.50</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-redemption.html">Events &gt; STH_redemption</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.50">https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.50</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_redemption</code> (faction: klingon, category: misc, 74 events)</li>
+<li><strong>Title:</strong> Rebel Attack (text key <code>STH_redemption.50.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingon_ship</code> (<a href="https://www.stnewhorizons.org/pictures/klingon.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_redemption_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>As Gowron dons the ceremonial robe of the High Chancellor, his forces make their move to arrest members of the House of Duras who had not previously fled Qo'noS a fleet of rebel sympathisers decloak and begin to open fire in an attempt to cover the escape of Duras' forces.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Global flag <em>"redemption_event_gowron"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>As Duras dons the ceremonial robe of the High Chancellor, his forces make their move to arrest members of Gowrons team who had not previously fled Qo'noS a fleet of rebel sympathisers decloak and begin to open fire in an attempt to cover the escape of Gowron and his commanders.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Global flag <em>"redemption_event_duras"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"redemption_event_attack_1"</em></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Qunos</li></ul></li>
+  <li>Remember this as target <em>"klingon_homeworld_location"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Red Alert.</li>
+<li>Red Alert.</li>
+</ol>
+
+<h2>Option 1 of 2: Red Alert.</h2>
+
+<p>Button text key: <code>STH_redemption.50.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Global flag <em>"redemption_event_gowron"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Duras Sympathisers</li>
+  <li>Type: Pirate</li>
+  <li>Species: Event Target:KlingonSpecies</li>
+  <li>Name List: Klingon</li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek Houses</li>
+      <li>File: Ho Duras.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: Circle.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>customcolor2001</li>
+      <li>customcolor2001</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set country flag <em>"sth_event_country"</em></li>
+    <li><strong>Copy Techs From:</strong><ul>
+      <li><strong>Target:</strong> event_target:klingon_empire</li></ul></li>
+    <li>Set country flag <em>"duras_sympathisers_country"</em></li>
+    <li>Establish Communications No Message: Event Target:Klingon Empire</li>
+    <li>Establish Communications No Message: Event Target:United Federation Of Planets</li>
+    <li><strong>Set Faction Hostility:</strong><ul>
+      <li>Become hostile towards yes</li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"duras_sympathisers_country"</em> is set</li></ul></li>
+  <li>+0.000005 Create Fleet From Naval Cap</li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Set fleet flag <em>"duras_sympathisers_country_fleet"</em></li>
+    <li>Set Location: Event Target:Klingon Homeworld Location</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>duras_sympathisers_country</code>, <code>duras_sympathisers_country_fleet</code>, <code>sth_event_country</code></p>
+
+<h2>Option 2 of 2: Red Alert.</h2>
+
+<p>Button text key: <code>STH_redemption.50.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Global flag <em>"redemption_event_duras"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Gowron Sympathisers</li>
+  <li>Type: Pirate</li>
+  <li>Species: Event Target:KlingonSpecies</li>
+  <li>Name List: Klingon</li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek Houses</li>
+      <li>File: Ho Gowron.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: Circle.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>customcolor2001</li>
+      <li>customcolor2001</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set country flag <em>"sth_event_country"</em></li>
+    <li><strong>Copy Techs From:</strong><ul>
+      <li><strong>Target:</strong> event_target:klingon_empire</li></ul></li>
+    <li>Set country flag <em>"gowron_sympathisers_country"</em></li>
+    <li>Establish Communications No Message: Event Target:Klingon Empire</li>
+    <li>Establish Communications No Message: Event Target:United Federation Of Planets</li>
+    <li><strong>Set Faction Hostility:</strong><ul>
+      <li>Become hostile towards yes</li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"gowron_sympathisers_country"</em> is set</li></ul></li>
+  <li>+0.000005 Create Fleet From Naval Cap</li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Set fleet flag <em>"gowron_sympathisers_country_fleet"</em></li>
+    <li>Set Location: Event Target:Klingon Homeworld Location</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>gowron_sympathisers_country</code>, <code>gowron_sympathisers_country_fleet</code>, <code>sth_event_country</code></p>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.47.html">The New Chancellor</a> (<code>STH_redemption.47</code>) - via option 2 "Send the invites."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.48.html">Message from the Klingon Empire</a> (<code>STH_redemption.48</code>) - via option 2 "We have served our part."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.49.html"><code>STH_redemption.49</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.47.html">The New Chancellor</a> (<code>STH_redemption.47</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.47.html">The New Chancellor</a> (<code>STH_redemption.47</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.48.html">Message from the Klingon Empire</a> (<code>STH_redemption.48</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.50.html">Rebel Attack</a> (<code>STH_redemption.50</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.49.html"><code>STH_redemption.49</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>duras_sympathisers_country</code>, <code>duras_sympathisers_country_fleet</code>, <code>gowron_sympathisers_country</code>, <code>gowron_sympathisers_country_fleet</code>, <code>redemption_event_attack_1</code>, <code>sth_event_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

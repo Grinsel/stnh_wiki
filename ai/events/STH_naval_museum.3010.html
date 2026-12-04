@@ -1,0 +1,1010 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Starfleet Historical Society - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Starfleet Historical Society</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_naval_museum.3010</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.html">Events &gt; STH_naval_museum</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&amp;selectedEvent=STH_naval_museum.3010">https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&amp;selectedEvent=STH_naval_museum.3010</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_naval_museum</code> (faction: generic, category: misc, 115 events)</li>
+<li><strong>Title:</strong> Starfleet Historical Society (text key <code>STH_naval_museum.3010.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>starfleet_museum_room</code> (<a href="https://www.stnewhorizons.org/pictures/starfleet_museum_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_naval_museum_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Federation Scouts a fast nimble ships designed to operate at the fringes of Starfleet territory. Once these ship designs have served their time they can be retired.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"naval_museum_diplomacy_engaged"</em></li>
+<li><strong>FROM:</strong><ul>
+  <li>Remember this as target <em>"starfleet_naval_museum_country"</em></li></ul></li>
+</ul>
+
+<h2>Options (16)</h2>
+
+<ol>
+<li>Recommission Frontier-Class.</li>
+<li>Retire Frontier-Class.</li>
+<li>Recommission Malachowski-Class.</li>
+<li>Retire Malachowski-Class.</li>
+<li>Recommission Daedalus-Class.</li>
+<li>Retire Daedalus-Class.</li>
+<li>Recommission Oberth-Class.</li>
+<li>Retire Oberth-Class.</li>
+<li>Recommission Akyazi-Class.</li>
+<li>Retire Akyazi-Class.</li>
+<li>Recommission Freedom-Class.</li>
+<li>Retire Freedom-Class.</li>
+<li>Recommission Olympic-Class.</li>
+<li>Retire Olympic-Class.</li>
+<li>Back.</li>
+<li>Goodbye.</li>
+</ol>
+
+<h2>Option 1 of 16: Recommission Frontier-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.3010.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_scout_freedom"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_freedom_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_scout_freedom
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_freedom_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Multi-Mission Cruiser Advanced Prototype</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_scout_freedom"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">STH_naval_museum.3010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>)</li>
+</ul>
+
+<h2>Option 2 of 16: Retire Frontier-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.3010.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_scout_freedom"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Multi-Mission Cruiser Advanced Prototype</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_scout_freedom"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">STH_naval_museum.3010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_scout_freedom</code></p>
+
+<h2>Option 3 of 16: Recommission Malachowski-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.3010.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_scout_malachowski"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_malachowski_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_scout_malachowski
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_malachowski_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Multi-Mission Cruiser Advanced Prototype</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_scout_malachowski"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">STH_naval_museum.3010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>)</li>
+</ul>
+
+<h2>Option 4 of 16: Retire Malachowski-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.3010.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_scout_malachowski"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Multi-Mission Cruiser Advanced Prototype</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_scout_malachowski"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">STH_naval_museum.3010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_scout_malachowski</code></p>
+
+<h2>Option 5 of 16: Recommission Daedalus-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.3010.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_scout_daedalus"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_daedalus_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_scout_daedalus
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_daedalus_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Civilian Ships Retooling</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_scout_daedalus"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">STH_naval_museum.3010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>)</li>
+</ul>
+
+<h2>Option 6 of 16: Retire Daedalus-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.3010.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_scout_daedalus"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Civilian Ships Retooling</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_scout_daedalus"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">STH_naval_museum.3010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_scout_daedalus</code></p>
+
+<h2>Option 7 of 16: Recommission Oberth-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.3010.g</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_scout_oberth"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_oberth_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_scout_oberth
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_oberth_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Civilian Industries</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_scout_oberth"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">STH_naval_museum.3010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>)</li>
+</ul>
+
+<h2>Option 8 of 16: Retire Oberth-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.3010.h</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_scout_oberth"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Civilian Industries</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_scout_oberth"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">STH_naval_museum.3010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_scout_oberth</code></p>
+
+<h2>Option 9 of 16: Recommission Akyazi-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.3010.m</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_scout_akyazi"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_akyazi_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_scout_akyazi
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_akyazi_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Border Patrol Scout</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_scout_akyazi"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">STH_naval_museum.3010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>)</li>
+</ul>
+
+<h2>Option 10 of 16: Retire Akyazi-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.3010.n</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_scout_akyazi"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Border Patrol Scout</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_scout_akyazi"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">STH_naval_museum.3010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_scout_akyazi</code></p>
+
+<h2>Option 11 of 16: Recommission Freedom-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.3010.k</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_scout_freedom_tng"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_freedom_tng_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_scout_freedom_tng
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_freedom_tng_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>The Galaxy Project</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_scout_freedom_tng"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">STH_naval_museum.3010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>)</li>
+</ul>
+
+<h2>Option 12 of 16: Retire Freedom-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.3010.l</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_scout_freedom_tng"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>The Galaxy Project</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_scout_freedom_tng"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">STH_naval_museum.3010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_scout_freedom_tng</code></p>
+
+<h2>Option 13 of 16: Recommission Olympic-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.3010.i</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_scout_olympic"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_olympic_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_scout_olympic
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_olympic_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Streamlined Hull Design</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_scout_olympic"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">STH_naval_museum.3010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>)</li>
+</ul>
+
+<h2>Option 14 of 16: Retire Olympic-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.3010.j</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_scout_olympic"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Streamlined Hull Design</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_scout_olympic"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">STH_naval_museum.3010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_scout_olympic</code></p>
+
+<h2>Option 15 of 16: Back.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1004.y</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">STH_naval_museum.1000</a></li>
+  <li>Remove country flag <em>"naval_museum_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">Naval Museum</a> (<code>STH_naval_museum.1000</code>)</li>
+</ul>
+
+<h2>Option 16 of 16: Goodbye.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1004.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"naval_museum_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">Naval Museum</a> (<code>STH_naval_museum.1000</code>) - via option 3 "Show Scouts."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>) - via option 1 "Recommission Frontier-Class.", option 2 "Retire Frontier-Class.", option 3 "Recommission Malachowski-Class.", option 4 "Retire Malachowski-Class.", option 5 "Recommission Daedalus-Class.", option 6 "Retire Daedalus-Class.", option 7 "Recommission Oberth-Class.", option 8 "Retire Oberth-Class.", option 9 "Recommission Akyazi-Class.", option 10 "Retire Akyazi-Class.", option 11 "Recommission Freedom-Class.", option 12 "Retire Freedom-Class.", option 13 "Recommission Olympic-Class.", option 14 "Retire Olympic-Class."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">Naval Museum</a> (<code>STH_naval_museum.1000</code>) - from option 15</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9, option 10, option 11, option 12, option 13, option 14</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">Naval Museum</a> (<code>STH_naval_museum.1000</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.html">Starfleet Historical Society</a> (<code>STH_naval_museum.3010</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>drydock_fed_scout_akyazi</code>, <code>drydock_fed_scout_daedalus</code>, <code>drydock_fed_scout_freedom</code>, <code>drydock_fed_scout_freedom_tng</code>, <code>drydock_fed_scout_malachowski</code>, <code>drydock_fed_scout_oberth</code>, <code>drydock_fed_scout_olympic</code>, <code>naval_museum_diplomacy_engaged</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

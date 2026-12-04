@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Crew Member Wounded - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3023.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Crew Member Wounded</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3023</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3023">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3023</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Crew Member Wounded (text key <code>STH_galactic_features.3023.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_amargosa_observatory4</code> (<a href="https://www.stnewhorizons.org/pictures/amargosa_observatory4.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Doctor is apparently prepared to defend his research with fierce determination and equipped with a deadly hand phaser, he is able to injure [amargosa_ship_leader.GetName]. As the Security Chief rushes to aid his Captain, Soran escapes to a hidden Bird-of-Prey.</p>
+
+<p>The Captain has the presence of mind to direct his officer to scan some of the remaining torpedoes and they recover some limited knowledge of a space entity named the Nexus and these Trilithium Torpedoes that lay scattered about.</p>
+
+<p>With the shockwave from the exploding sun fast approaching the away team beam away from the station.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"drsoran"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"drsoran"</em></li>
+  <li>Exile leader as: drsoran_amargosa</li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"amargosa_ship_leader"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"amargosa_ship_leader"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Warp Speed Now!</li>
+</ol>
+
+<h2>Option 1 of 1: Warp Speed Now!</h2>
+
+<p>Button text key: <code>STH_galactic_features.3023.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li>Set country flag <em>"generations_2"</em></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"amargosa_ship_leader"</em> is set</li></ul></li>
+  <li>-100 Add Experience</li>
+  <li>Gain trait: <strong>Maimed</strong></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"amargosa_fleet"</em> is set</li></ul></li>
+  <li>Set Event Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>generations_2</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3021.html">Time is the fire in which we burn</a> (<code>STH_galactic_features.3021</code>) - via option 1 "Attempt to Stop him."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3020.html">Observatory Under Attack</a> (<code>STH_galactic_features.3020</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3020.html">Observatory Under Attack</a> (<code>STH_galactic_features.3020</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3021.html">Time is the fire in which we burn</a> (<code>STH_galactic_features.3021</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3022.html">The Doctor Escapes</a> (<code>STH_galactic_features.3022</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3023.html">Crew Member Wounded</a> (<code>STH_galactic_features.3023</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3024.html">[amargosa_ship_leader.GetName] Killed</a> (<code>STH_galactic_features.3024</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3025.html">Star Explodes</a> (<code>STH_galactic_features.3025</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3026.html">An Appointment with Eternity</a> (<code>STH_galactic_features.3026</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>generations_2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

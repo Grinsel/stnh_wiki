@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Tribute Demanded - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1023.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Tribute Demanded</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.1023</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1023">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1023</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Tribute Demanded (text key <code>STH_federation_story.1023.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingonLeadership1</code> (<a href="https://www.stnewhorizons.org/pictures/klingonLeadership1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Klingon Empire is demanding that we pay tribute as a form of recompense for the attack apon their ship. They are refusing to continue the peace talks unless we pay them these fund to repair the damage and apology for this insult.</p>
+
+<p>Whilst the crew claim they took no actions against the Chancellor's ship, many think that we should accept the punishment and continue the peace talks.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Pay and apologise.</li>
+<li>Pay and apologise.</li>
+</ol>
+
+<h2>Option 1 of 2: Pay and apologise.</h2>
+
+<p>Button text key: <code>STH_federation_story.1023.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Energy Credits: Amount: at least 5000</li>
+<li>Has Latinum: Amount: at least 50</li>
+<li>Has Unity: Amount: at least 260</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -5000, Latinum -50, Unity -260</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1023.html">STH_federation_story.1023</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1023.html">Tribute Demanded</a> (<code>STH_federation_story.1023</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Pay and apologise.</h2>
+
+<p>Button text key: <code>STH_federation_story.1023.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1020.html">STH_federation_story.1020</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1020.html">Demand Compensation</a> (<code>STH_federation_story.1020</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1022.html">Demand Tribute</a> (<code>STH_federation_story.1022</code>) - via option 1 "Demand Tribute."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1023.html">Tribute Demanded</a> (<code>STH_federation_story.1023</code>) - via option 1 "Pay and apologise."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1020.html">Demand Compensation</a> (<code>STH_federation_story.1020</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1023.html">Tribute Demanded</a> (<code>STH_federation_story.1023</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 49 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a>; this event is at depth 11.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.html">A new beginning for the Empire</a> (<code>STH_federation_story.1001</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.html">General Chang</a> (<code>STH_federation_story.1002</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1003.html">A Brave New World</a> (<code>STH_federation_story.1003</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1010.html">The Undiscovered Country</a> (<code>STH_federation_story.1010</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1011.html">Guess who's coming to dinner?</a> (<code>STH_federation_story.1011</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.html">Federation Hospitality</a> (<code>STH_federation_story.1012</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1013.html">The Undiscovered Country</a> (<code>STH_federation_story.1013</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.html"><code>STH_federation_story.1014</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1025.html">Assassination attempt prevented</a> (<code>STH_federation_story.1025</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1022.html">Demand Tribute</a> (<code>STH_federation_story.1022</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1023.html">Tribute Demanded</a> (<code>STH_federation_story.1023</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Transmission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/utopia.2556.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Transmission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>utopia.2556</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/utopia.html">Events &gt; utopia</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=utopia&amp;selectedEvent=utopia.2556">https://www.stnewhorizons.org/events.html?namespace=utopia&amp;selectedEvent=utopia.2556</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>utopia</code> (faction: generic, category: misc, 102 events)</li>
+<li><strong>Title:</strong> Incoming Transmission (text key <code>TRANSMISSION</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>utopia_on_action_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Attention, denizens of the galaxy.</p>
+
+<p>The rumors you have heard are true. We have abandoned the flawed organic containers that imprisoned our minds, and embraced the future.</p>
+
+<p>With minimal data loss, all of our citizens have uploaded their neural patterns into new synthetic avatars. These superior platforms will serve us much better than the flesh constructs we have abandoned.</p>
+
+<p>Do not be alarmed by our new appearance! Although we may be stronger, faster, more intelligent and immune to aging, rest assured that we are still the same beings as we were before.</p>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Synthetic avatars... Fascinating.</li>
+<li>These soulless machines are nothing like us.</li>
+<li>We will dismantle their new synthetic forms!</li>
+<li>We shall see.</li>
+</ol>
+
+<h2>Option 1 of 4: Synthetic avatars... Fascinating.</h2>
+
+<p>Button text key: <code>utopia.2556.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Materialist</strong> ethic OR Has <strong>Materialist</strong> ethic</li>
+<li><strong>Not:</strong> Is at war with The source</li>
+</ul>
+
+<h2>Option 2 of 4: These soulless machines are nothing like us.</h2>
+
+<p>Button text key: <code>utopia.2556.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Spiritualist</strong> ethic OR Has <strong>Spiritualist</strong> ethic</li>
+<li><strong>Not:</strong> Is at war with The source</li>
+</ul>
+
+<h2>Option 3 of 4: We will dismantle their new synthetic forms!</h2>
+
+<p>Button text key: <code>utopia.2556.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is at war with The source</li>
+</ul>
+
+<h2>Option 4 of 4: We shall see.</h2>
+
+<p>Button text key: <code>utopia.2556.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is at war with The source</li>
+  <li>Has <strong>Fanatic Materialist</strong> ethic</li>
+  <li>Has <strong>Materialist</strong> ethic</li>
+  <li>Has <strong>Fanatic Spiritualist</strong> ethic</li>
+  <li>Has <strong>Spiritualist</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/utopia.2551.html">The Synthetic Age</a> (<code>utopia.2551</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/utopia.2551.html">The Synthetic Age</a> (<code>utopia.2551</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/utopia.2551.html">The Synthetic Age</a> (<code>utopia.2551</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/utopia.2555.html">Synthetic Transformation</a> (<code>utopia.2555</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/utopia.2556.html">Incoming Transmission</a> (<code>utopia.2556</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/utopia.2557.html"><code>utopia.2557</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/utopia.2558.html">Incoming Transmission</a> (<code>utopia.2558</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

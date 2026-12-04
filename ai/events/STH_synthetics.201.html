@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Machine Invasions Begins - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.201.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Machine Invasions Begins</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.201</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.201">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.201</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> Machine Invasions Begins (text key <code>STH_synthetics.201.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_synthAttack</code> (<a href="https://www.stnewhorizons.org/pictures/synth_attack.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Reports are coming in across multiple systems that portals are opening up in the skies above many different worlds and through those portals come a race of sentient machines with the intent to wipe out all organic life in the galaxy.</p>
+
+<p>Now is the time of major and minor powers to come together and defend against this threat.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Coppola Planet</li></ul></li>
+  <li>Remember this globally as target <em>"coppola_planet"</em></li></ul></li>
+<li>Set global flag <em>"fallen_empire_synth_invasion_2"</em></li>
+<li><strong>Create a new species:</strong><ul>
+  <li>Class: Machine</li>
+  <li>Portrait: Synth Ai</li>
+  <li>Homeworld: Event Target:Coppola Planet</li>
+  <li>Namelist: AI</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Quick Learners</li>
+    <li>Trait: Strong</li>
+    <li>Trait: Intelligent</li>
+    <li>Trait: Cybernetic</li></ul></li></ul></li>
+<li><strong>Last Created Species:</strong><ul>
+  <li>Remember this globally as target <em>"awakened_synthetics"</em></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: The Admonition Machines</li>
+  <li>Type: Fail text</li>
+  <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li>Species: Event Target:Awakened Synthetics</li>
+  <li>Flag:</li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set Graphical Culture: Fallen Machine Empire 01</li>
+    <li>Set country flag <em>"awakened_synthetics"</em></li>
+    <li>Set country flag <em>"alpha_beta_empire"</em></li>
+    <li>Set country flag <em>"first_contact_event"</em></li>
+    <li>Set country flag <em>"is_stnh_fallen_empire"</em></li>
+    <li>Remember this as target <em>"awakened_synthetics"</em></li>
+    <li>Set country flag <em>"sth_event_country"</em></li>
+    <li>Stnh Make Awakened Giant: <strong>yes</strong></li>
+    <li>Add Global Ship Design: NAME Omega</li>
+    <li>Add Global Ship Design: Alpha</li>
+    <li>Add Global Ship Design: Beta</li>
+    <li>Add Global Ship Design: Gamma</li>
+    <li>Add Global Ship Design: NAME Sigma</li>
+    <li>Add Global Ship Design: NAME FE Starbase</li></ul></li>
+  <li>Origin: Elder Race</li>
+  <li>Authority: Machine Intelligence</li>
+  <li><strong>Civics:</strong><ul>
+    <li>Civic: Reactivated Custodian Matrix</li>
+    <li>Civic: Fallen Machine Intelligence</li></ul></li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Ancient Machine Consciousness</li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Remember this as target <em>"awakened_synthetics"</em></li>
+  <li><strong>Every Playable Country:</strong><ul>
+    <li>Establish Communications No Message: Event Target:Awakened Synthetics</li></ul></li>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li></ul></li>
+  <li>Gain Engineering Research +10000, Physics Research +10000, Society Research +10000, Influence +10000</li>
+  <li>Set Fallen Starting Resources: <strong>yes</strong></li>
+  <li>Apply modifier <strong>"Forgotten Glory"</strong></li>
+  <li><strong>Add Casus Belli:</strong><ul>
+    <li>Type: Cb Purification</li>
+    <li>Who: Event Target:Synthetic Revolution Country</li>
+    <li><code>days = -1</code></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Coppola Planet</li></ul></li>
+  <li>Transfer ownership to: Target "awakened synthetics"</li>
+  <li>Set Capital: <strong>yes</strong></li>
+  <li><strong>Generate Starting Pops:</strong><ul>
+    <li>+4000 Pops Species 1</li>
+    <li>Pops Ethic 1: Egalitarian</li></ul></li>
+  <li>Generate Fallen Empire Start Buildings: <strong>yes</strong></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Admonition AI Invasion Fleet</li>
+      <li><strong>Settings:</strong><ul>
+        <li>Spawn Debris: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>The newly created fleet:</strong><ul>
+      <li>Transfer ownership to: Target "awakened synthetics"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Alpha</li>
+        <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Beta</li>
+        <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Beta</li>
+        <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Beta</li>
+        <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Gamma</li>
+        <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+      <li>Set Location: Event Target:Coppola Planet</li>
+      <li><strong>Queue Actions:</strong><ul>
+        <li><strong>Find Closest Planet:</strong><ul>
+          <li><strong>Found Planet:</strong><ul>
+            <li>Move To: THIS</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"android_homeworld"</em> is set</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>starbase exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Starbase:</strong><ul>
+      <li><strong>The fleet:</strong><ul>
+        <li>Destroy Fleet: This</li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Create Starbase:</strong><ul>
+      <li>Size: Starbase (Level IV)</li>
+      <li>Owner: Event Target:Awakened Synthetics</li></ul></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not the capital</li></ul></li>
+  <li>Set Carrier Flag: Fallen Empire Synth Spawn</li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Admonition AI Invasion Fleet</li>
+      <li><strong>Settings:</strong><ul>
+        <li>Ai Ignore Strength: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>The newly created fleet:</strong><ul>
+      <li>Transfer ownership to: Target "awakened synthetics"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Alpha</li>
+        <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Beta</li>
+        <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Beta</li>
+        <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Gamma</li>
+        <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+      <li><strong>Queue Actions:</strong><ul>
+        <li><strong>Find Closest Planet:</strong><ul>
+          <li><strong>Found Planet:</strong><ul>
+            <li>Move To: THIS</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is owned by Target "klingon empire"</li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Admonition AI Invasion Fleet</li>
+    <li><strong>Settings:</strong><ul>
+      <li>Ai Ignore Strength: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Transfer ownership to: Target "awakened synthetics"</li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Alpha</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Beta</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Beta</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Gamma</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Queue Actions:</strong><ul>
+      <li><strong>Find Closest Planet:</strong><ul>
+        <li><strong>Found Planet:</strong><ul>
+          <li>Move To: THIS</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is owned by Target "the dominion"</li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Admonition AI Invasion Fleet</li>
+    <li><strong>Settings:</strong><ul>
+      <li>Ai Ignore Strength: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Transfer ownership to: Target "awakened synthetics"</li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Alpha</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Beta</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Beta</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Gamma</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Queue Actions:</strong><ul>
+      <li><strong>Find Closest Planet:</strong><ul>
+        <li><strong>Found Planet:</strong><ul>
+          <li>Move To: THIS</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is owned by Target "vidiian sodality"</li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Admonition AI Invasion Fleet</li>
+    <li><strong>Settings:</strong><ul>
+      <li>Ai Ignore Strength: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Transfer ownership to: Target "awakened synthetics"</li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Alpha</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Beta</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Beta</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Gamma</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Queue Actions:</strong><ul>
+      <li><strong>Find Closest Planet:</strong><ul>
+        <li><strong>Found Planet:</strong><ul>
+          <li>Move To: THIS</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is owned by Target "romulan star empire"</li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Admonition AI Invasion Fleet</li>
+    <li><strong>Settings:</strong><ul>
+      <li>Ai Ignore Strength: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Transfer ownership to: Target "awakened synthetics"</li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Alpha</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Beta</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Beta</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Gamma</li>
+      <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+    <li><strong>Queue Actions:</strong><ul>
+      <li><strong>Find Closest Planet:</strong><ul>
+        <li><strong>Found Planet:</strong><ul>
+          <li>Move To: THIS</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Repeat while:</strong><ul>
+  <li><code>count = 2</code></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Is owned by Target "romulan star empire"</li>
+        <li>Is owned by Target "united federation of planets"</li>
+        <li>Is owned by Target "klingon empire"</li></ul></li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Admonition AI Invasion Fleet</li>
+      <li><strong>Settings:</strong><ul>
+        <li>Ai Ignore Strength: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>The newly created fleet:</strong><ul>
+      <li>Transfer ownership to: Target "awakened synthetics"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Alpha</li>
+        <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Beta</li>
+        <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Gamma</li>
+        <li>Graphical Culture: Fallen Machine Empire 01</li></ul></li>
+      <li><strong>Queue Actions:</strong><ul>
+        <li><strong>Find Closest Planet:</strong><ul>
+          <li><strong>Found Planet:</strong><ul>
+            <li>Move To: THIS</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"coppelius_attack_defended"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>coppelius_attack_defended</code></p>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.200.html">Machine Invasions Begins</a> (<code>STH_synthetics.200</code>) - via option 1 "Understood."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.210.html">Coppelius Colony Destroyed</a> (<code>STH_synthetics.210</code>) - via option 1 "Prepare for the attack."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.212.html">Coppelius Colony Destroyed</a> (<code>STH_synthetics.212</code>) - via option 1 "Well done."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 41 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/theFederation.117.html">Time to join the Federation</a> (<code>theFederation.117</code>); this event is at depth 9.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/theFederation.117.html">Time to join the Federation</a> (<code>theFederation.117</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/theFederation.119.html">[From.GetName] Rejects the [Root.GetName]</a> (<code>theFederation.119</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1170.html">Time to join the Federation</a> (<code>theFederation.1170</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1171.html">[From.GetName] Joins the [Root.GetName]</a> (<code>theFederation.1171</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_observation.600.html">Federation Membership</a> (<code>STH_observation.600</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1010.html">The United Federation of Planets</a> (<code>theFederation.1010</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.55.html">The revolution ends</a> (<code>STH_synthetics.55</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">The End is the Beginning</a> (<code>STH_synthetics.103</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.200.html">Machine Invasions Begins</a> (<code>STH_synthetics.200</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.201.html">Machine Invasions Begins</a> (<code>STH_synthetics.201</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>alpha_beta_empire</code>, <code>awakened_synthetics</code>, <code>coppelius_attack_defended</code>, <code>fallen_empire_synth_invasion_2</code>, <code>first_contact_event</code>, <code>is_stnh_fallen_empire</code>, <code>sth_event_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Contact lost with remote relay station - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.108.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Contact lost with remote relay station</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.108</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.108">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.108</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> Contact lost with remote relay station (text key <code>STH_galactic_war.108.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_battle_binary_1</code> (<a href="https://www.stnewhorizons.org/pictures/battle_of_the_binary_1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>One of our long range relay stations in the Eagle-12 system has stopped reporting in. The relay is orbitting a binary star system with some extreme conditions as the two stars clash and form new worlds. The Starfleet Corp of Engineers believe the station has probably suffered a technical malfunction and are requesting a ship be sent to bring the station back online.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"binary_stars_federation"</em></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Light Of Kahless</li></ul></li>
+  <li>Remember this as target <em>"light_of_kahless_destination"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+  <li><strong>Set Timed Leader Flag:</strong><ul>
+    <li>Flag: Battle Binary Leader 1</li>
+    <li><code>days = 5</code></li></ul></li>
+  <li>Remember this as target <em>"battle_binary_leader_1"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Leader flag <em>"battle_binary_leader_1"</em> is set</li></ul></li>
+  <li><strong>Set Timed Leader Flag:</strong><ul>
+    <li>Flag: Battle Binary Leader 2</li>
+    <li><code>days = 5</code></li></ul></li>
+  <li>Remember this as target <em>"battle_binary_leader_2"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Leader flag <em>"battle_binary_leader_1"</em> is set</li>
+      <li>Leader flag <em>"battle_binary_leader_2"</em> is set</li></ul></li></ul></li>
+  <li><strong>Set Timed Leader Flag:</strong><ul>
+    <li>Flag: Battle Binary Leader 3</li>
+    <li><code>days = 5</code></li></ul></li>
+  <li>Remember this as target <em>"battle_binary_leader_3"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li>
+    <li>Has Total Skill: more than 3</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Leader flag <em>"battle_binary_leader_1"</em> is set</li>
+      <li>Leader flag <em>"battle_binary_leader_2"</em> is set</li>
+      <li>Leader flag <em>"battle_binary_leader_3"</em> is set</li></ul></li></ul></li>
+  <li><strong>Set Timed Leader Flag:</strong><ul>
+    <li>Flag: Battle Binary Leader 4</li>
+    <li><code>days = 5</code></li></ul></li>
+  <li>Remember this as target <em>"battle_binary_leader_4"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li>
+    <li>Has Total Skill: fewer than 2</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Leader flag <em>"battle_binary_leader_1"</em> is set</li>
+      <li>Leader flag <em>"battle_binary_leader_2"</em> is set</li>
+      <li>Leader flag <em>"battle_binary_leader_3"</em> is set</li>
+      <li>Leader flag <em>"battle_binary_leader_4"</em> is set</li></ul></li></ul></li>
+  <li><strong>Set Timed Leader Flag:</strong><ul>
+    <li>Flag: Battle Binary Leader 5</li>
+    <li><code>days = 5</code></li></ul></li>
+  <li>Remember this as target <em>"battle_binary_leader_5"</em></li></ul></li>
+</ul>
+
+<h2>Options (11)</h2>
+
+<ol>
+<li>Dispatch [battle_binary_leader_1.GetName].</li>
+<li>Dispatch [battle_binary_leader_2.GetName].</li>
+<li>Dispatch [battle_binary_leader_3.GetName].</li>
+<li>Dispatch [battle_binary_leader_4.GetName].</li>
+<li>Dispatch [battle_binary_leader_5.GetName].</li>
+<li>Dispatch [battle_binary_leader_1.GetName].</li>
+<li>Dispatch [battle_binary_leader_2.GetName].</li>
+<li>Dispatch [battle_binary_leader_3.GetName].</li>
+<li>Dispatch [battle_binary_leader_4.GetName].</li>
+<li>Dispatch [battle_binary_leader_5.GetName].</li>
+<li>Dispatch Leader.</li>
+</ol>
+
+<h2>Option 1 of 11: Dispatch [battle_binary_leader_1.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_war.108.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "battle binary leader 1" exists</li>
+<li><strong>Any System:</strong><ul>
+  <li>Star flag <em>"binary_stars"</em> is set</li>
+  <li>Has Access Fleet: Root</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"battle_binary_leader_1"</em> is set</li></ul></li>
+  <li>Set leader flag <em>"battle_binary_leader_selected"</em></li>
+  <li>Remember this globally as target <em>"battle_binary_leader_selected"</em></li>
+  <li>Gain trait: <strong>Repair Mission</strong></li>
+  <li>Gain trait: <strong>Committed</strong></li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate missing relay station</li>
+  <li>Location: Event Target:Light Of Kahless Destination</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>battle_binary_leader_selected</code></p>
+
+<h2>Option 2 of 11: Dispatch [battle_binary_leader_2.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_war.108.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Target "battle binary leader 2" exists</li>
+<li><strong>Any System:</strong><ul>
+  <li>Star flag <em>"binary_stars"</em> is set</li>
+  <li>Has Access Fleet: Root</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"battle_binary_leader_2"</em> is set</li></ul></li>
+  <li>Set leader flag <em>"battle_binary_leader_selected"</em></li>
+  <li>Remember this globally as target <em>"battle_binary_leader_selected"</em></li>
+  <li>Gain trait: <strong>Repair Mission</strong></li>
+  <li>Gain trait: <strong>Committed</strong></li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate missing relay station</li>
+  <li>Location: Event Target:Light Of Kahless Destination</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>battle_binary_leader_selected</code></p>
+
+<h2>Option 3 of 11: Dispatch [battle_binary_leader_3.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_war.108.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Target "battle binary leader 3" exists</li>
+<li><strong>Any System:</strong><ul>
+  <li>Star flag <em>"binary_stars"</em> is set</li>
+  <li>Has Access Fleet: Root</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"battle_binary_leader_3"</em> is set</li></ul></li>
+  <li>Set leader flag <em>"battle_binary_leader_selected"</em></li>
+  <li>Remember this globally as target <em>"battle_binary_leader_selected"</em></li>
+  <li>Gain trait: <strong>Repair Mission</strong></li>
+  <li>Gain trait: <strong>Committed</strong></li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate missing relay station</li>
+  <li>Location: Event Target:Light Of Kahless Destination</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>battle_binary_leader_selected</code></p>
+
+<h2>Option 4 of 11: Dispatch [battle_binary_leader_4.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_war.108.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Target "battle binary leader 4" exists</li>
+<li><strong>Any System:</strong><ul>
+  <li>Star flag <em>"binary_stars"</em> is set</li>
+  <li>Has Access Fleet: Root</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"battle_binary_leader_4"</em> is set</li></ul></li>
+  <li>Set leader flag <em>"battle_binary_leader_selected"</em></li>
+  <li>Remember this globally as target <em>"battle_binary_leader_selected"</em></li>
+  <li>Gain trait: <strong>Repair Mission</strong></li>
+  <li>Gain trait: <strong>Committed</strong></li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate missing relay station</li>
+  <li>Location: Event Target:Light Of Kahless Destination</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>battle_binary_leader_selected</code></p>
+
+<h2>Option 5 of 11: Dispatch [battle_binary_leader_5.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_war.108.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Target "battle binary leader 5" exists</li>
+<li><strong>Any System:</strong><ul>
+  <li>Star flag <em>"binary_stars"</em> is set</li>
+  <li>Has Access Fleet: Root</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"battle_binary_leader_5"</em> is set</li></ul></li>
+  <li>Set leader flag <em>"battle_binary_leader_selected"</em></li>
+  <li>Remember this globally as target <em>"battle_binary_leader_selected"</em></li>
+  <li>Gain trait: <strong>Repair Mission</strong></li>
+  <li>Gain trait: <strong>Committed</strong></li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate missing relay station</li>
+  <li>Location: Event Target:Light Of Kahless Destination</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>battle_binary_leader_selected</code></p>
+
+<h2>Option 6 of 11: Dispatch [battle_binary_leader_1.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_war.108.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Target "battle binary leader 1" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Any System:</strong><ul>
+    <li>Star flag <em>"binary_stars"</em> is set</li>
+    <li>Has Access Fleet: Root</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"battle_binary_leader_1"</em> is set</li></ul></li>
+  <li>Set leader flag <em>"battle_binary_leader_selected"</em></li>
+  <li>Remember this globally as target <em>"battle_binary_leader_selected"</em></li>
+  <li>Gain trait: <strong>Repair Mission</strong></li>
+  <li>Gain trait: <strong>Committed</strong></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.html">STH_galactic_war.109</a> after 20 days (random delay up to 5 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.html">Binary Stars</a> (<code>STH_galactic_war.109</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>battle_binary_leader_selected</code></p>
+
+<h2>Option 7 of 11: Dispatch [battle_binary_leader_2.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_war.108.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Target "battle binary leader 2" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Any System:</strong><ul>
+    <li>Star flag <em>"binary_stars"</em> is set</li>
+    <li>Has Access Fleet: Root</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"battle_binary_leader_2"</em> is set</li></ul></li>
+  <li>Set leader flag <em>"battle_binary_leader_selected"</em></li>
+  <li>Remember this globally as target <em>"battle_binary_leader_selected"</em></li>
+  <li>Gain trait: <strong>Repair Mission</strong></li>
+  <li>Gain trait: <strong>Committed</strong></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.html">STH_galactic_war.109</a> after 20 days (random delay up to 5 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.html">Binary Stars</a> (<code>STH_galactic_war.109</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>battle_binary_leader_selected</code></p>
+
+<h2>Option 8 of 11: Dispatch [battle_binary_leader_3.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_war.108.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Target "battle binary leader 3" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Any System:</strong><ul>
+    <li>Star flag <em>"binary_stars"</em> is set</li>
+    <li>Has Access Fleet: Root</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"battle_binary_leader_3"</em> is set</li></ul></li>
+  <li>Set leader flag <em>"battle_binary_leader_selected"</em></li>
+  <li>Remember this globally as target <em>"battle_binary_leader_selected"</em></li>
+  <li>Gain trait: <strong>Repair Mission</strong></li>
+  <li>Gain trait: <strong>Committed</strong></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.html">STH_galactic_war.109</a> after 20 days (random delay up to 5 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.html">Binary Stars</a> (<code>STH_galactic_war.109</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>battle_binary_leader_selected</code></p>
+
+<h2>Option 9 of 11: Dispatch [battle_binary_leader_4.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_war.108.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Target "battle binary leader 4" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Any System:</strong><ul>
+    <li>Star flag <em>"binary_stars"</em> is set</li>
+    <li>Has Access Fleet: Root</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"battle_binary_leader_4"</em> is set</li></ul></li>
+  <li>Set leader flag <em>"battle_binary_leader_selected"</em></li>
+  <li>Remember this globally as target <em>"battle_binary_leader_selected"</em></li>
+  <li>Gain trait: <strong>Repair Mission</strong></li>
+  <li>Gain trait: <strong>Committed</strong></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.html">STH_galactic_war.109</a> after 20 days (random delay up to 5 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.html">Binary Stars</a> (<code>STH_galactic_war.109</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>battle_binary_leader_selected</code></p>
+
+<h2>Option 10 of 11: Dispatch [battle_binary_leader_5.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_war.108.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Target "battle binary leader 5" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Any System:</strong><ul>
+    <li>Star flag <em>"binary_stars"</em> is set</li>
+    <li>Has Access Fleet: Root</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"battle_binary_leader_5"</em> is set</li></ul></li>
+  <li>Set leader flag <em>"battle_binary_leader_selected"</em></li>
+  <li>Remember this globally as target <em>"battle_binary_leader_selected"</em></li>
+  <li>Gain trait: <strong>Repair Mission</strong></li>
+  <li>Gain trait: <strong>Committed</strong></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.html">STH_galactic_war.109</a> after 20 days (random delay up to 5 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.html">Binary Stars</a> (<code>STH_galactic_war.109</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>battle_binary_leader_selected</code></p>
+
+<h2>Option 11 of 11: Dispatch Leader.</h2>
+
+<p>Button text key: <code>STH_galactic_war.108.ai</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+  <li>Set leader flag <em>"battle_binary_leader_selected"</em></li>
+  <li>Remember this globally as target <em>"battle_binary_leader_selected"</em></li>
+  <li>Gain trait: <strong>Repair Mission</strong></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.html">STH_galactic_war.109</a> after 20 days (random delay up to 5 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.html">Binary Stars</a> (<code>STH_galactic_war.109</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>battle_binary_leader_selected</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.html"><code>STH_galactic_war.102</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.107.html"><code>STH_galactic_war.107</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.html">Binary Stars</a> (<code>STH_galactic_war.109</code>) - from option 6, option 7, option 8, option 9, option 10, option 11</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 31 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.133.html"><code>STH_fix.133</code></a>; this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.133.html"><code>STH_fix.133</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.html">Ship of the Dead recovered</a> (<code>STH_galactic_war.131</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.html"><code>STH_galactic_war.102</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.108.html">Contact lost with remote relay station</a> (<code>STH_galactic_war.108</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>battle_binary_leader_1</code>, <code>battle_binary_leader_2</code>, <code>battle_binary_leader_3</code>, <code>battle_binary_leader_4</code>, <code>battle_binary_leader_5</code>, <code>battle_binary_leader_selected</code>, <code>binary_stars_federation</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Contact Report: Leviathan - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/story.8.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Contact Report: Leviathan</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>story.8</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/story.html">Events &gt; story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.8">https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.8</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>story</code> (faction: generic, category: story, 28 events)</li>
+<li><strong>Title:</strong> Contact Report: Leviathan (text key <code>story.8.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_unspeakable_horror</code> (<a href="https://www.stnewhorizons.org/pictures/unspeakable_horror.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>story_events.txt</code></li>
+</ul>
+
+<h2>Description (7 variants)</h2>
+
+<p>The event text has 7 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 7</h2>
+
+<p>News of the encounter with a deep-space construct of gargantuan proportion is spreading throughout the [Root.GetName]. While the entity does not appear to be of biological nature, its mere existence has inescapable ramifications for the possibilities of technology and mega-engineering.</p>
+
+<h2>Description variant 2 of 7</h2>
+
+<p>The discovery of a giant monstrosity living in the void has made the [Root.GetName] appear all the more insignificant in the grand scheme of things. The first creature our proud empire encounters might just be its last. The leviathan's image has spread across the empire, causing mass hysteria and pleas for action.</p>
+
+<p>Our fleet's report stated that the beast appears powerful enough to crush even the most capable armada, and recommends caution.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"StoryFirst"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 7</h2>
+
+<p>The discovery of a massive entity with unknown properties in the void has forced the [Root.GetName] to redefine all known parameters for the maximum surface area of any single construct with hostile capabilities. Survival rate projections should the [Root.GetName] come into conflict with the newly discovered entity are not promising.</p>
+
+<p>Scientific and military units recommend continued observation, and specification upgrades to our existing armada.</p>
+
+<h2>Description variant 4 of 7</h2>
+
+<p>The [Root.GetSpeciesAdj] populace is praying. The giant being encountered in the dark has caused many a denizen of the empire to fear for their sanity, or doubt their faith in the divine. Are these giants the guardians of all life and that which created it, or its enemy?</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Fanatic Spiritualist</strong> ethic OR Has <strong>Spiritualist</strong> ethic</li>
+</ul>
+
+<h2>Description variant 5 of 7</h2>
+
+<p>The [Root.GetName] has encountered something that is beyond sublime. Giant beings, their sheer existence a testament to the unfathomable wonders of the universe, that make most lifeforms appear like flickering lights next to burning stars.</p>
+
+<p>Despite the true nature of the leviathan being unknown, the people on [Root.Capital.GetName] are hopefully in awe of what has been found, and optimistic about what it may bring.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophile</strong> ethic OR Has <strong>Xenophile</strong> ethic</li>
+</ul>
+
+<h2>Description variant 6 of 7</h2>
+
+<p>We have now found beings far surpassing anything encountered in our empire's spacefaring history. Life capable of growing to an unprecedented scale, rivaling moons in size and mass.</p>
+
+<p>Nothing could have prepared us for this. This day will forever mark a turning point in the story of the [Root.GetName]. Let us hope we survive long enough to tell it.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has authority type <strong>Hive Mind</strong> OR Country flag <em>"Story7"</em> is set</li>
+</ul>
+
+<h2>Description variant 7 of 7</h2>
+
+<p>News of a giant being seen in the dark void of space is spreading across the empire like a plague. There is concern and optimistic wonder, but mostly brings an existential dread to the populace. Historical documents will record this day as one of tremendous importance.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Country flag <em>"Story1"</em> is set</li>
+  <li>Country flag <em>"Story2"</em> is set</li>
+  <li>Country flag <em>"Story3"</em> is set</li>
+  <li>Country flag <em>"Story4"</em> is set</li>
+  <li>Country flag <em>"Story5"</em> is set</li>
+  <li>Country flag <em>"Story6"</em> is set</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"Story8"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"Story8"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"StoryFirst"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"StoryFirst"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"first_alien_life"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"first_alien_life"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"first_contact_event"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"first_contact_event"</em></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Is this darkness all that exists?</li>
+<li>We are but motes of dust.</li>
+<li>It is awe-inspiring.</li>
+<li>Information received. Updating databanks.</li>
+</ol>
+
+<h2>Option 1 of 4: Is this darkness all that exists?</h2>
+
+<p>Button text key: <code>story.8.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"StoryFirst"</em> is set</li>
+</ul>
+
+<h2>Option 2 of 4: We are but motes of dust.</h2>
+
+<p>Button text key: <code>story.8.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"StoryFirst"</em> is set</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has <strong>Xenophile</strong> ethic</li>
+  <li>Has authority type <strong>Machine Intelligence</strong></li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: It is awe-inspiring.</h2>
+
+<p>Button text key: <code>story.8.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"StoryFirst"</em> is set</li>
+<li>Has <strong>Fanatic Xenophile</strong> ethic OR Has <strong>Xenophile</strong> ethic</li>
+</ul>
+
+<h2>Option 4 of 4: Information received. Updating databanks.</h2>
+
+<p>Button text key: <code>story.8.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"StoryFirst"</em> is set</li>
+<li>Has authority type <strong>Machine Intelligence</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>first_alien_life</code>, <code>first_contact_event</code>, <code>Story8</code>, <code>StoryFirst</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

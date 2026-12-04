@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Contact established with [FromFromFrom.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Contact established with [FromFromFrom.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg.html">Events &gt; STH_borg</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.1">https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg</code> (faction: borg, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Contact established with [FromFromFrom.GetName] (text key <code>STH_borg.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_leaderAssimilation1</code> (<a href="https://www.stnewhorizons.org/pictures/leaderAssimilation1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_mechanics_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [FromFromFrom.Species.GetBorgSpecies] vessel has been captured in [From.GetBorgCoordinates].</p>
+
+<p>[FromFromFrom.Species.GetBorgSpecies] leader designated [FromFrom.GetName] possesses useful knowledge and experience. Assimilate.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is an Assimilator empire</li>
+<li>FromFrom exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Has trait <strong>Shapeshifter</strong> OR Has trait <strong>Shapeshifter</strong></li>
+    <li>Is owned by Target "the dominion"</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "the dominion":</strong><ul>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>None of these:</strong><ul>
+          <li>Has trait <strong>Shapeshifter</strong></li>
+          <li>Has trait <strong>Shapeshifter</strong></li></ul></li></ul></li>
+      <li>Set leader flag <em>"borg_counterpart"</em></li>
+      <li><em>@OWNER = true</em></li>
+      <li>Unassign leader</li>
+      <li>Gain trait: <strong>Assimilated</strong></li>
+      <li>Gain trait: <strong>Species Counterpart</strong></li>
+      <li>Transfer ownership to: Target "borgCollective"</li>
+      <li>Remember this as target <em>"last_assimilated_leader"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Set leader flag <em>"borg_counterpart"</em></li>
+    <li><em>@OWNER = true</em></li>
+    <li>Unassign leader</li>
+    <li>Gain trait: <strong>Assimilated</strong></li>
+    <li>Gain trait: <strong>Species Counterpart</strong></li>
+    <li>Transfer ownership to: Target "borgCollective"</li>
+    <li>Remember this as target <em>"last_assimilated_leader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Welcome, Locutus.</li>
+<li>[FromFrom.GetHeSheCap] will make an excellent drone.</li>
+</ol>
+
+<h2>Option 1 of 2: Welcome, Locutus.</h2>
+
+<p>Button text key: <code>STH_borg.6300.locutus</code></p>
+
+<p><strong>Tooltip:</strong> <em>This leader will replace our current envoy as the new Locutus, enabling special operations against the [FromFromFrom.GetName].</em> (key <code>STH_borg.6300.locutus.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain 15 intel on The source (3rd level)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random spy network:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as FromFromFrom</li></ul></li></ul></li>
+    <li><strong>Create espionage asset:</strong><ul>
+      <li>Type: Locutus' Expertise</li></ul></li></ul></li>
+  <li><strong>Clone a leader:</strong><ul>
+    <li><strong>Target:</strong> fromfrom</li>
+    <li>Class: Envoy</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set leader flag <em>"locutus"</em></li>
+      <li><em>@ROOT = true</em></li>
+      <li><code>FROMFROMFROM = true</code></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li><strong>The root scope -&gt; The source (3rd level):</strong><ul>
+      <li>Remember this as target <em>"locutus_origin"</em></li></ul></li>
+    <li><strong>Rename:</strong><ul>
+      <li>Key: Locutus of Borg ([event_target:locutus_origin.GetName])</li>
+      <li>Variable String: [Event Target:Locutus Origin.GetName]</li></ul></li>
+    <li>Remember this as target <em>"new_locutus"</em></li></ul></li>
+  <li><strong>Pick a random envoy:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Is the same as Target "new locutus"</li>
+      <li><strong>Any one of:</strong><ul>
+        <li>Leader flag <em>"current_locutus"</em> is set</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>For any envoy where:</strong><ul>
+              <li>Leader flag <em>"current_locutus"</em> is set</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>The source's source:</strong><ul>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>Target "new locutus":</strong><ul>
+    <li>Set leader flag <em>"current_locutus"</em></li>
+    <li>+0 Set Cooldown</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>current_locutus</code>, <code>locutus</code></p>
+
+<h2>Option 2 of 2: [FromFrom.GetHeSheCap] will make an excellent drone.</h2>
+
+<p>Button text key: <code>STH_borg.6300.kill</code></p>
+
+<p><strong>Tooltip:</strong> <em>This leader will be lost. [FromFrom.GetHisHerCap] identity will be absorbed into the wider Collective as a generic drone.</em> (key <code>STH_borg.6300.kill.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Fixed Influence Reward: <strong>yes</strong></li>
+<li>Gain 60 intel on The source (3rd level)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>borg_counterpart</code>, <code>current_locutus</code>, <code>locutus</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

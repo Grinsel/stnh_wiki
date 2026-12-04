@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Scandalous Insult - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/envoy_events.100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Scandalous Insult</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>envoy_events.100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/envoy-events.html">Events &gt; envoy_events</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.100">https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>envoy_events</code> (faction: generic, category: misc, 21 events)</li>
+<li><strong>Title:</strong> Scandalous Insult (text key <code>envoy_events.100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_assembly_fight</code> (<a href="https://www.stnewhorizons.org/pictures/assembly_fight.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>envoy_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>We have caught a delegate from the [scandalous_insult_country.GetName] in a rare blunder, letting slip their empire's true feelings about us to another, anonymous party. More than the usual political mud-slinging: these amount to an outright insult, as it appears we are the subjects of fierce ridicule amongst [scandalous_insult_country.GetAdj] society.</p>
+
+<p>Whether or not we pay any mind to this baseless slander: diplomacy and pride would demand that we stand our ground.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Unfriendly: <strong>yes</strong></li>
+  <li>Is Xenophobe</li></ul></li>
+<li><strong>Target "scandalous insult country":</strong><ul>
+  <li>Is not a Gestalt Consciousness</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>A delegate from the [scandalous_insult_country.GetName] has let slip their gestalt's true feelings about us, apparently when in conference with other, anonymous parties. Given how petty it must be for a combined consciousness to even contemplate so-called 'political mud-slinging', these strike us as an absurd and potent insult.</p>
+
+<p>Whether or not we pay any mind to this baseless slander: diplomacy and pride would demand that we stand our ground against this bizarre [scandalous_insult_country.GetAdj] behavior.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Unfriendly: <strong>yes</strong></li>
+  <li>Is Xenophobe</li></ul></li>
+<li><strong>Target "scandalous insult country":</strong><ul>
+  <li>Is a Gestalt Consciousness</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>A delegate from the [scandalous_insult_country.GetName] has dared to let slip their pitiful empire's true feelings about us, apparently while in conference with other, anonymous parties.</p>
+
+<p>This absurd insult seeks to belittle us, and whether or not we pay any mind to this baseless slander: pride demands that we not stand for it.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Unfriendly: OR Is Xenophobe</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a normal country</li>
+<li><strong>Any one of:</strong><ul>
+  <li>Target "scandalous insult country" exists</li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Target "scandalous insult country" exists</li>
+    <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li></ul></li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li>Target "scandalous insult country" exists</li>
+  <li><strong>For any playable country where:</strong><ul>
+    <li><strong>Not:</strong> Is the same as The root scope</li>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>All of:</strong><ul>
+        <li>Is a Galactic Community member</li>
+        <li><strong>ROOT:</strong><ul>
+          <li>Is a Galactic Community member</li></ul></li>
+        <li><strong>For any envoy where:</strong><ul>
+          <li><strong>Has Envoy Task:</strong><ul>
+            <li>Task: Galactic Community</li></ul></li></ul></li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li>Has Federation: <strong>yes</strong></li>
+        <li><strong>The federation:</strong><ul>
+          <li>Is the same as The root scope -&gt; The federation</li></ul></li>
+        <li><strong>For any envoy where:</strong><ul>
+          <li><strong>Has Envoy Task:</strong><ul>
+            <li>Task: In Federation</li></ul></li></ul></li></ul></li>
+      <li>Is Improving Relations With: Root</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Target "scandalous insult country" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Playable Country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Is the same as The root scope</li>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>All of:</strong><ul>
+          <li>Is a Galactic Community member</li>
+          <li><strong>ROOT:</strong><ul>
+            <li>Is a Galactic Community member</li></ul></li>
+          <li><strong>For any envoy where:</strong><ul>
+            <li><strong>Has Envoy Task:</strong><ul>
+              <li>Task: Galactic Community</li></ul></li></ul></li></ul></li>
+        <li><strong>All of:</strong><ul>
+          <li>Has Federation: <strong>yes</strong></li>
+          <li><strong>The federation:</strong><ul>
+            <li>Is the same as The root scope -&gt; The federation</li></ul></li>
+          <li><strong>For any envoy where:</strong><ul>
+            <li><strong>Has Envoy Task:</strong><ul>
+              <li>Task: In Federation</li></ul></li></ul></li></ul></li>
+        <li>Is Improving Relations With: Root</li></ul></li></ul></li>
+    <li>Remember this as target <em>"scandalous_insult_country"</em></li></ul></li></ul></li>
+<li><strong>Target "scandalous insult country":</strong><ul>
+  <li>Remember this as target <em>"offended_party"</em></li></ul></li>
+<li>Set country flag <em>"recent_envoy_event"</em> (2160 days)</li>
+<li><strong>Set Espionage Diplo Incident Success Flag:</strong><ul>
+  <li>FLAG: Insulting Envoy</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>This is an outrage!</li>
+<li>We are above such antics. Ignore them.</li>
+</ol>
+
+<h2>Option 1 of 2: This is an outrage!</h2>
+
+<p>Button text key: <code>envoy_events.100.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply opinion modifier <em>"opinion_smear_campaign_insulted"</em> towards Target "scandalous insult country"</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "scandalous insult country":</strong><ul>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li><strong>The federation:</strong><ul>
+      <li>Is the same as The root scope -&gt; The federation</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The federation:</strong><ul>
+    <li>-10 Add Cohesion</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "scandalous insult country":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/envoy_events.101.html">envoy_events.101</a> after 1 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.101.html">Scandalous Insult</a> (<code>envoy_events.101</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: We are above such antics. Ignore them.</h2>
+
+<p>Button text: We are above such antics. Ignore them. (key <code>envoy_events.100.b</code>)</p>
+
+<p>This button text is used if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Unfriendly: <strong>yes</strong></li>
+  <li>Is Spiritualist</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Xenophile OR Is Pacifist OR Is Spiritualist OR Is a Gestalt Consciousness</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -10</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>) - via option 1 "Excellent."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.101.html">Scandalous Insult</a> (<code>envoy_events.101</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>); this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.100.html">Scandalous Insult</a> (<code>envoy_events.100</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_envoy_event</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Report on Lost Colony - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1153.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Report on Lost Colony</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_operation.1153</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-operation.html">Events &gt; STH_borg_operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_operation&amp;selectedEvent=STH_borg_operation.1153">https://www.stnewhorizons.org/events.html?namespace=STH_borg_operation&amp;selectedEvent=STH_borg_operation.1153</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_operation</code> (faction: borg, category: misc, 13 events)</li>
+<li><strong>Title:</strong> Report on Lost Colony (text key <code>STH_borg_operation.1153.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borg_scoop</code> (<a href="https://www.stnewhorizons.org/pictures/borg_scoop.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_operation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>An analysis of unique magnetic resonance traces left around the site of the colony has confirmed our worst fears: The settlement was destroyed by the Borg. How they managed to extract the entire colony so quickly has not yet been determined, but the outcome speaks for itself. We have clearly caught the Collective's attention.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"discovered_borg_harvest_operation"</em></li>
+<li><strong>Add Intel Report:</strong><ul>
+  <li>Category: Military</li>
+  <li>+2 Level</li>
+  <li>Who: Event Target:BorgCollective</li>
+  <li><code>days = 1800</code></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>We must be ready to defend ourselves in the future.</li>
+</ol>
+
+<h2>Option 1 of 1: We must be ready to defend ourselves in the future.</h2>
+
+<p>Button text key: <code>STH_borg_operation.1153.a</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>discovered_borg_harvest_operation</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

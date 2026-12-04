@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>preftl.2002 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl.2002.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>preftl.2002</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl.2002</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl.html">Events &gt; preftl</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.2002">https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.2002</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl</code> (faction: generic, category: misc, 111 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_situation_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has Situation Flag: Situation Event Progress 35 Happened</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set Situation Flag: Situation Event Progress 35 Happened</li>
+<li><strong>Depending on:</strong><ul>
+  <li>Trigger: Current Situation Approach</li>
+  <li><strong>Watch and Learn:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>50:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 2</code></li>
+          <li><strong>Target -&gt; The owner:</strong><ul>
+            <li>Is Spiritualist</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl.2006.html">preftl.2006</a></li></ul></li>
+      <li><strong>50:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 2</code></li>
+          <li><strong>Target -&gt; The owner:</strong><ul>
+            <li>Is Militarist</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl.2007.html">preftl.2007</a></li></ul></li></ul></li></ul></li>
+  <li><strong>Provide Aid:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>50:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl.2008.html">preftl.2008</a></li></ul></li>
+      <li><strong>50:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl.2009.html">preftl.2009</a></li></ul></li></ul></li></ul></li>
+  <li><strong>Promote the Disease:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>70:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl.2010.html">preftl.2010</a></li></ul></li>
+      <li><strong>30:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl.2011.html">preftl.2011</a></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

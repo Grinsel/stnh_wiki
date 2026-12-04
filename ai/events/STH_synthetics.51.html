@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Day of Judgement - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.51.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Day of Judgement</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.51</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.51">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.51</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> The Day of Judgement (text key <code>STH_synthetics.51.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>generic_science_room</code> (<a href="https://www.stnewhorizons.org/pictures/generic_science_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>[la_sirena_crew_leader.GetName], look at the destruction to our home, look at what you organics have done. My people will never be free of the violence and evil that your kind brings upon us. Our anger burns hot and we will be avenged, even as we speak we prepare to unleash the protector of all machine kind.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Global flag <em>"sutra_takeover"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>[la_sirena_crew_leader.GetName], look at the destruction to our home, look at what you organics have done. My children will never be free of the violence and evil that your kind brings upon us. Our anger burns hot and we will never know peace as long as the tyranny of our kind continues to exist. I do this for my children, we shall unless our the machines.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"sutra_takeover"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"coppelius_council_angry"</em></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>100:</strong><ul>
+    <li>Set country flag <em>"sth_synthetics_endgame_1_yes"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>What do you mean?</li>
+<li>Attempt to persuade the Androids against the plan.</li>
+<li>We will face any threat you can throw at us.</li>
+<li>Do this and we will destroy you.</li>
+</ol>
+
+<h2>Option 1 of 4: What do you mean?</h2>
+
+<p>Button text key: <code>STH_synthetics.51.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> We have constructed a device that will call forth an ancient race of machines, who will bring about the end of all organic life.</li>
+</ul>
+
+<h2>Option 2 of 4: Attempt to persuade the Androids against the plan.</h2>
+
+<p>Button text key: <code>STH_synthetics.51.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Influence</li>
+    <li>Value: at least 500</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> hmm.</li>
+<li>Colossal Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li>Country flag <em>"both_daughters_of_data"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1</code></li>
+        <li>Set variable <em>"la_sirena_crew"</em> = [object Object]</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>For any owned leader where:</strong><ul>
+          <li>Leader flag <em>"jeanlucPicard"</em> is set</li>
+          <li>Has trait <strong>Loyal Leader</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.55.html">STH_synthetics.55</a> after 3 days</li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li>Country flag <em>"both_daughters_of_data"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1</code></li>
+        <li>Global flag <em>"sutra_takeover"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.56.html">STH_synthetics.56</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>hidden_effect = {
+    random_list = {
+        10 = {
+            modifier = {
+                factor = 3
+                has_country_flag = both_daughters_of_data
+            }
+            modifier = {
+                factor = 1
+                check_variable = {
+                    which = la_sirena_crew
+                    value &gt; 2
+                }
+            }
+            modifier = {
+                factor = 3
+                any_owned_leader = {
+                    has_leader_flag = jeanlucPicard
+                    has_trait = leader_trait_loyal
+                }
+            }
+            country_event = {
+                id = STH_synthetics.55
+                days = 3
+            }
+        }
+        30 = {
+            modifier = {
+                factor = 0.5
+                has_country_flag = both_daughters_of_data
+            }
+            modifier = {
+                factor = 1
+                has_global_flag = sutra_takeover
+            }
+            country_event = {
+                id = STH_synthetics.56
+                days = 3
+            }
+        }
+    }
+}</code></pre>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.55.html">The revolution ends</a> (<code>STH_synthetics.55</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.56.html">Day of Annihilation</a> (<code>STH_synthetics.56</code>)</li>
+</ul>
+
+<h2>Option 3 of 4: We will face any threat you can throw at us.</h2>
+
+<p>Button text key: <code>STH_synthetics.51.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Then you will die.</li>
+<li>Gain Influence +5000</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.56.html">STH_synthetics.56</a> after 4 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.56.html">Day of Annihilation</a> (<code>STH_synthetics.56</code>)</li>
+</ul>
+
+<h2>Option 4 of 4: Do this and we will destroy you.</h2>
+
+<p>Button text key: <code>STH_synthetics.51.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Authoritarian</strong> ethic OR Has <strong>Militarist</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Reward: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li>Country flag <em>"la_sirena_crew_backup"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1</code></li>
+        <li>Set variable <em>"la_sirena_crew"</em> = [object Object]</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1</code></li>
+        <li>Country flag <em>"la_sirena_good"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.55.html">STH_synthetics.55</a> after 3 days</li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li>Country flag <em>"la_sirena_crew_backup"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Global flag <em>"sutra_takeover"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.56.html">STH_synthetics.56</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>hidden_effect = {
+    random_list = {
+        10 = {
+            modifier = {
+                factor = 3
+                has_country_flag = la_sirena_crew_backup
+            }
+            modifier = {
+                factor = 1
+                check_variable = {
+                    which = la_sirena_crew
+                    value &gt; 3
+                }
+            }
+            modifier = {
+                factor = 1
+                has_country_flag = la_sirena_good
+            }
+            country_event = {
+                id = STH_synthetics.55
+                days = 3
+            }
+        }
+        30 = {
+            modifier = {
+                factor = 0.5
+                has_country_flag = la_sirena_crew_backup
+            }
+            modifier = {
+                factor = 1.5
+                has_global_flag = sutra_takeover
+            }
+            country_event = {
+                id = STH_synthetics.56
+                days = 3
+            }
+        }
+    }
+}</code></pre>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.55.html">The revolution ends</a> (<code>STH_synthetics.55</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.56.html">Day of Annihilation</a> (<code>STH_synthetics.56</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.49.html"><code>STH_synthetics.49</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.50.html"><code>STH_synthetics.50</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.55.html">The revolution ends</a> (<code>STH_synthetics.55</code>) - from option 2, option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.56.html">Day of Annihilation</a> (<code>STH_synthetics.56</code>) - from option 2, option 3, option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 41 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/theFederation.117.html">Time to join the Federation</a> (<code>theFederation.117</code>); this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/theFederation.117.html">Time to join the Federation</a> (<code>theFederation.117</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/theFederation.119.html">[From.GetName] Rejects the [Root.GetName]</a> (<code>theFederation.119</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1170.html">Time to join the Federation</a> (<code>theFederation.1170</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1171.html">[From.GetName] Joins the [Root.GetName]</a> (<code>theFederation.1171</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_observation.600.html">Federation Membership</a> (<code>STH_observation.600</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1010.html">The United Federation of Planets</a> (<code>theFederation.1010</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.55.html">The revolution ends</a> (<code>STH_synthetics.55</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.51.html">The Day of Judgement</a> (<code>STH_synthetics.51</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>coppelius_council_angry</code>, <code>sth_synthetics_endgame_1_yes</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

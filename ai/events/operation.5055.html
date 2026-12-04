@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Confidence Wavers - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.5055.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Confidence Wavers</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.5055</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5055">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5055</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Confidence Wavers (text key <code>operation.5055.name.regular</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from.target</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_spymaster</code> (<a href="https://www.stnewhorizons.org/pictures/spymaster.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>A group of auxiliary operatives in the [target_country.GetName] has begun shying away from their assigned tasks, citing a lack of confidence in their overall purpose. Spymaster [operation.leader.GetName] would typically handle such matters without bringing them to our attention, but even without them knowing any details: these operatives seem unusually well-informed about Operation [from.GetName], and perhaps the spy network as a whole.</p>
+
+<p>Given that these auxiliaries are kept isolated from our more active and better-informed agents, [operation.leader.GetName] suspects the operatives are being fed information from an outside source. [operation.leader.GetHeSheCap] also concede[operation.leader.GetSXX] that they may simply be highly perceptive individuals.</p>
+
+<p>Given these doubts - and the threats posed to Operation [from.GetName] by each scenario - $role_spymaster$ [operation.leader.GetName] requests a directive on how to proceed.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is not a Gestalt Consciousness</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>A group of auxiliary operatives in the [target_country.GetName] has begun lagging in their assigned tasks, displaying behavior which could be interpreted as doubt. We would typically handle such matters directly through Spymaster [operation.leader.GetName], but this group acts as though it can perceive the wider machinations of Operation [from.GetName], and perhaps the spy network as a whole.</p>
+
+<p>Given that these auxiliaries are kept isolated from our more active agents, we suspect they are being fed information from an outside source. It is, however, also possible that their proximity to independent agents may simply have endowed these operatives with the kind of insight we may one day find useful.</p>
+
+<p>Given these doubts - and the threats posed to Operation [from.GetName] by each scenario - $role_spymaster$ [operation.leader.GetName] requests a directive on how to proceed.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a Gestalt Consciousness</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has active modifier <strong>Lost Auxiliary Operatives</strong></li>
+    <li>Has active modifier <strong>Insightful Auxiliary Operatives</strong></li>
+    <li>Has active modifier <strong>Auxiliary Operatives Knew Too Much</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"recent_op_confidence_wavers"</em> (1000 days)</li>
+<li><strong>The source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>yes</strong></li>
+  <li><strong>Spynetwork:</strong><ul>
+    <li>Remember this as target <em>"operation"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Targeted Espionage Operation: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Target -&gt; The owner:</strong><ul>
+      <li>Remember this as target <em>"target_country"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Target:</strong><ul>
+      <li>Remember this as target <em>"target_country"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>The risks are too great; cut them loose.</li>
+<li>Let us see where these 'insights' may lead.</li>
+</ol>
+
+<h2>Option 1 of 2: The risks are too great; cut them loose.</h2>
+
+<p>Button text key: <code>operation.5055.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 600</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li><code>value = -6</code></li>
+  <li><code>min = -300</code></li>
+  <li><code>max = -600</code></li></ul></li>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li>Apply modifier <strong>"Lost Auxiliary Operatives"</strong> for 360 days</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Let us see where these 'insights' may lead.</h2>
+
+<p>Button text key: <code>operation.5055.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><strong>The source:</strong><ul>
+        <li>Has Espionage Asset Matching Operation Theme: <strong>yes</strong></li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.5056.html">operation.5056</a> after 5 days</li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><strong>Has Opposing Ethics:</strong><ul>
+        <li>COUNTRY1: Root</li>
+        <li>COUNTRY2: Event Target:Target Country</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 5</code></li>
+      <li><strong>Target "target country":</strong><ul>
+        <li>Has Hostile Espionage Operation Ethics: <strong>yes</strong></li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.5057.html">operation.5057</a> after 5 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5056.html">Unwavering Insight</a> (<code>operation.5056</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5057.html">Panicked Operatives</a> (<code>operation.5057</code>)</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5056.html">Unwavering Insight</a> (<code>operation.5056</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5057.html">Panicked Operatives</a> (<code>operation.5057</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.5055.html">Confidence Wavers</a> (<code>operation.5055</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.5055.html">Confidence Wavers</a> (<code>operation.5055</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.5056.html">Unwavering Insight</a> (<code>operation.5056</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.5057.html">Panicked Operatives</a> (<code>operation.5057</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_op_confidence_wavers</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

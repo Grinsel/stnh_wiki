@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Ultimatum Prepared - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.430.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Ultimatum Prepared</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_voth_distant_origin.430</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.html">Events &gt; sth_voth_distant_origin</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.430">https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.430</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_voth_distant_origin</code> (faction: generic, category: misc, 41 events)</li>
+<li><strong>Title:</strong> The Ultimatum Prepared (text key <code>sth_voth_distant_origin.430.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_voth_city_ship_2</code> (<a href="https://www.stnewhorizons.org/pictures/voth_city_ship_2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_voth_distant_origin_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The doctrine is set. The fleets are measured. The political responses of Earth and its guardians have been weighed. The Ministry has not yet issued its final demand, but the machinery behind that demand now stands ready. The next step will be an ultimatum.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Voth Distant Origin Country: <strong>yes</strong></li>
+<li>Country flag <em>"sth_voth_path_reclamation"</em> is set</li>
+<li>Country flag <em>"sth_voth_reclamation_arc_started"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_cradle_reclaimed"</em> is set</li>
+<li>Country flag <em>"sth_voth_sent_cradle_custodianship_notice"</em> is set OR Country flag <em>"sth_voth_reclamation_prepares_in_silence"</em> is set OR Country flag <em>"sth_voth_public_cradle_claim"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_reclamation_ultimatum_ready"</em> is set</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Then let the ultimatum wait only on our word.</li>
+</ol>
+
+<h2>Option 1 of 1: Then let the ultimatum wait only on our word.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.430.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Find Voth Distant Origin Earth Effect: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Voth Distant Origin Voth Owns Earth: OR Voth Distant Origin Voth Controls Earth:</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Resolve Voth Already Holds Cradle Effect: <strong>yes</strong></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Set country flag <em>"sth_voth_reclamation_ultimatum_ready"</em></li>
+  <li>Remove modifier <strong>"Reclamation Ultimatum Ready"</strong></li>
+  <li>Apply modifier <strong>"Reclamation Ultimatum Ready"</strong> for -1 days</li>
+  <li>Gain Unity +150, Influence +75</li>
+  <li><em>Log: "VOTH DISTANT ORIGIN: Reclamation ultimatum ready"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.500.html">sth_voth_distant_origin.500</a> after 720 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.500.html">The Ultimatum to the Cradle</a> (<code>sth_voth_distant_origin.500</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_reclamation_ultimatum_ready</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.420.html">The Claim to the Cradle</a> (<code>sth_voth_distant_origin.420</code>) - via option 1 "Send a formal notice of ancestral custodianship.", option 2 "Say nothing. Continue preparations.", option 3 "Broadcast the truth to the quadrant."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.500.html">The Ultimatum to the Cradle</a> (<code>sth_voth_distant_origin.500</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.400.html">sth_voth_distant_origin.400.name</a> (<code>sth_voth_distant_origin.400</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.400.html">sth_voth_distant_origin.400.name</a> (<code>sth_voth_distant_origin.400</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.410.html">War Councils of the Ministry</a> (<code>sth_voth_distant_origin.410</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.420.html">The Claim to the Cradle</a> (<code>sth_voth_distant_origin.420</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.421.html">The Voth Claim Earth</a> (<code>sth_voth_distant_origin.421</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.422.html">The Cradle Claim Broadcast</a> (<code>sth_voth_distant_origin.422</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.430.html">The Ultimatum Prepared</a> (<code>sth_voth_distant_origin.430</code>) &lt;- <strong>this event</strong></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.500.html">The Ultimatum to the Cradle</a> (<code>sth_voth_distant_origin.500</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_voth_reclamation_ultimatum_ready</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Transmission from [delta_quadrant_hostile_1.GetSpeciesName]. - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_caretaker.16.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Transmission from [delta_quadrant_hostile_1.GetSpeciesName].</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_caretaker.16</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.html">Events &gt; STH_caretaker</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.16">https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.16</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_caretaker</code> (faction: generic, category: misc, 137 events)</li>
+<li><strong>Title:</strong> Incoming Transmission from [delta_quadrant_hostile_1.GetSpeciesName]. (text key <code>STH_caretaker.16.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_caretaker_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Greetings [voyaging_ship_leader.GetName] we are the [delta_quadrant_hostile_1.GetSpeciesName] and we have long had ambitions to secure the Array in this system for ourselves. We have been outcast from our society and apologise for the earlier misunderstanding.</p>
+
+<p>This technology will give us the power to rise up and undo the wrongs brought upon us. We overheard your message and know that you want to return home. Do so with our blessing and leave the Array in our safe hands. Think of your crew Captain.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"saved_delta_alien"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Greetings [voyaging_ship_leader.GetName] we are the [delta_quadrant_hostile_1.GetSpeciesName] we see and admire your impressive vessel, your technology is most impressive, we have long had ambitions to secure the Array in this system for ourselves, having been outcast from our society to fend for ourselves. This technology will give us the power to rise up and undo the wrongs brought upon us. We overheard your message and know that you want to return home. Do so with our blessing and leave the Array in our safe hands, think of your crew wise Captain.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"delta_alien_dead"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"delta_hostile"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"delta_hostile_species"</em></li></ul></li>
+<li><strong>Target "delta quadrant hostile 1":</strong><ul>
+  <li>Remember this as target <em>"delta_quadrant_hostile_1_attackers"</em></li>
+  <li>Establish Communications No Message: Root</li></ul></li>
+</ul>
+
+<h2>Options (8)</h2>
+
+<ol>
+<li>This technology is not safe in your hands. Destroy the Caretaker Array!</li>
+<li>This technology is not safe in your hands. Destroy the Caretaker Array!</li>
+<li>This technology is not safe in your hands. Destroy the Caretaker Array!</li>
+<li>This technology is not safe in your hands. Destroy the Caretaker Array!</li>
+<li>We must go home; the Array is yours.</li>
+<li>We must go home; the Array is yours.</li>
+<li>We must go home; the Array is yours.</li>
+<li>We must go home; the Array is yours.</li>
+</ol>
+
+<h2>Option 1 of 8: This technology is not safe in your hands. Destroy the Caretaker Array!</h2>
+
+<p>Button text key: <code>STH_caretaker.16.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"VOY_Health_good"</em> is set</li>
+<li>Country flag <em>"saved_delta_alien"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You have made an enemy today.</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.17.html">STH_caretaker.17</a> after 10 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.17.html"><code>STH_caretaker.17</code></a></li>
+</ul>
+
+<h2>Option 2 of 8: This technology is not safe in your hands. Destroy the Caretaker Array!</h2>
+
+<p>Button text key: <code>STH_caretaker.16.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"VOY_Health_good"</em> is set</li>
+<li>Country flag <em>"delta_alien_dead"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Then die like your alien friend.</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.20.html">STH_caretaker.20</a> after 10 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.20.html"><code>STH_caretaker.20</code></a></li>
+</ul>
+
+<h2>Option 3 of 8: This technology is not safe in your hands. Destroy the Caretaker Array!</h2>
+
+<p>Button text key: <code>STH_caretaker.16.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"VOY_Health_bad"</em> is set</li>
+<li>Country flag <em>"saved_delta_alien"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You are in no shape to defy us.</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.21.html">STH_caretaker.21</a> after 10 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.21.html"><code>STH_caretaker.21</code></a></li>
+</ul>
+
+<h2>Option 4 of 8: This technology is not safe in your hands. Destroy the Caretaker Array!</h2>
+
+<p>Button text key: <code>STH_caretaker.16.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"VOY_Health_bad"</em> is set</li>
+<li>Country flag <em>"delta_alien_dead"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You will regret this decision.</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.22.html">STH_caretaker.22</a> after 10 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.22.html"><code>STH_caretaker.22</code></a></li>
+</ul>
+
+<h2>Option 5 of 8: We must go home; the Array is yours.</h2>
+
+<p>Button text key: <code>STH_caretaker.16.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"saved_delta_alien"</em> is set</li>
+<li>Country flag <em>"VOY_Health_good"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You have made a wise decision, go in peace.</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.23.html">STH_caretaker.23</a> after 10 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.23.html"><code>STH_caretaker.23</code></a></li>
+</ul>
+
+<h2>Option 6 of 8: We must go home; the Array is yours.</h2>
+
+<p>Button text key: <code>STH_caretaker.16.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"saved_delta_alien"</em> is set</li>
+<li>Country flag <em>"VOY_Health_bad"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You have made the right choice.</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.24.html">STH_caretaker.24</a> after 10 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.24.html"><code>STH_caretaker.24</code></a></li>
+</ul>
+
+<h2>Option 7 of 8: We must go home; the Array is yours.</h2>
+
+<p>Button text key: <code>STH_caretaker.16.g</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"delta_alien_dead"</em> is set</li>
+<li>Country flag <em>"VOY_Health_good"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> A wise move, you now leave here at once.</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.25.html">STH_caretaker.25</a> after 10 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.25.html"><code>STH_caretaker.25</code></a></li>
+</ul>
+
+<h2>Option 8 of 8: We must go home; the Array is yours.</h2>
+
+<p>Button text key: <code>STH_caretaker.16.h</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"delta_alien_dead"</em> is set</li>
+<li>Country flag <em>"VOY_Health_bad"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You would never have stood a chance against our might.</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.26.html">STH_caretaker.26</a> after 10 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.26.html"><code>STH_caretaker.26</code></a></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.15.html"><code>STH_caretaker.15</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (8)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.17.html"><code>STH_caretaker.17</code></a> - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.20.html"><code>STH_caretaker.20</code></a> - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.21.html"><code>STH_caretaker.21</code></a> - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.22.html"><code>STH_caretaker.22</code></a> - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.23.html"><code>STH_caretaker.23</code></a> - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.24.html"><code>STH_caretaker.24</code></a> - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.25.html"><code>STH_caretaker.25</code></a> - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.26.html"><code>STH_caretaker.26</code></a> - from option 8</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 151 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.11.html">Aunt Adah's Farm</a> (<code>STH_caretaker.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.13.html">An intervention</a> (<code>STH_caretaker.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.14.html">A debt that can never be repaid</a> (<code>STH_caretaker.14</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.15.html"><code>STH_caretaker.15</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.16.html">Incoming Transmission from [delta_quadrant_hostile_1.GetSpeciesName].</a> (<code>STH_caretaker.16</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

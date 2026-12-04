@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>preftl_espionage.2 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl_espionage.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>preftl_espionage.2</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl_espionage.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl-espionage.html">Events &gt; preftl_espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&amp;selectedEvent=preftl_espionage.2">https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&amp;selectedEvent=preftl_espionage.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl_espionage</code> (faction: generic, category: misc, 21 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_espionage_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Active Preftl Spynetwork: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>80:</strong></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li>Is a normal country</li>
+      <li>Is an Assimilator empire</li>
+      <li>Has policy: <em>"interference_subtle"</em> OR Has policy: <em>"interference_not_allowed"</em> OR Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1000.html">preftl_espionage.1000</a> after 1 days (random delay up to 20 days)</li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li>Is not a normal country</li>
+      <li>Is an Assimilator empire</li>
+      <li>Has policy: <em>"interference_subtle"</em> OR Has policy: <em>"interference_not_allowed"</em> OR Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1100.html">preftl_espionage.1100</a> after 1 days (random delay up to 20 days)</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1000.html"><code>preftl_espionage.1000</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1100.html"><code>preftl_espionage.1100</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.2.html"><code>preftl_espionage.2</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.2.html"><code>preftl_espionage.2</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1000.html"><code>preftl_espionage.1000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1100.html"><code>preftl_espionage.1100</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1001.html">[rogue_agent_planet.GetName]: Rogue Agent</a> (<code>preftl_espionage.1001</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1110.html">[prelude_to_war_planet.GetName]: Growing Tensions</a> (<code>preftl_espionage.1110</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1002.html">[rogue_agent_planet.GetName]: Incoming Transmission</a> (<code>preftl_espionage.1002</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1003.html">Incoming Transmission</a> (<code>preftl_espionage.1003</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1005.html">[rogue_agent_planet.GetName]: Operatives Hunted</a> (<code>preftl_espionage.1005</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1006.html">[rogue_agent_planet.GetName]: Media Witch Hunt</a> (<code>preftl_espionage.1006</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1007.html">[rogue_agent_planet.GetName]: Mass Arrests</a> (<code>preftl_espionage.1007</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1010.html">[rogue_agent_planet.GetName]: Rogue Agent Sighted</a> (<code>preftl_espionage.1010</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1021.html">[rogue_agent_planet.GetName]: Agent Lost</a> (<code>preftl_espionage.1021</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1023.html">[rogue_agent_planet.GetName]: Rogue Agent Eliminated</a> (<code>preftl_espionage.1023</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

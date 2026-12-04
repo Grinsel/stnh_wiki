@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Inbound Message from the Klingon Ambassador - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_redemption.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Inbound Message from the Klingon Ambassador</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_redemption.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-redemption.html">Events &gt; STH_redemption</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.5">https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_redemption</code> (faction: klingon, category: misc, 74 events)</li>
+<li><strong>Title:</strong> Inbound Message from the Klingon Ambassador (text key <code>STH_redemption.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_redemption_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings I am K'Ehleyr, Federation Ambassador to the Klingon Empire, I've been approached by my counterpart from the Empire to ask for our attendance at an important meeting, it appears the Chancellor of the Empire is in dire health and has asked for one of our finest to act as the Arbiter of Succession in the upcoming ceremony. This act will go a long way in cementing our relationship with the Empire and ensuring that the best possible outcome is reached for future Federation-Klingon relations.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"kehleyr"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:KlingonSpecies</li>
+    <li>Name: K'Ehleyr</li>
+    <li>Gender: Female</li>
+    <li>+23 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Ethic: Militarist</li>
+    <li>Custom Description: K'Ehleyr, the daughter of a Human mother and a Klingon father, was an ambassador and special emissary of the Federation in the 2360s.</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Diplomat</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"kehleyr"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharKEhleyr</li>
+      <li>Change Background Job: Government Employee</li>
+      <li>Remember this globally as target <em>"kehleyr"</em></li></ul></li></ul></li>
+  <li>Set country flag <em>"kehleyr_spawned"</em></li>
+  <li><em>Log: "kehleyr Spawned"</em></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"kehleyr"</em> is set</li></ul></li>
+    <li>Remember this globally as target <em>"kehleyr"</em></li></ul></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not the capital</li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Conference Location</li></ul></li>
+  <li>Remember this as target <em>"conference_location"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li>Remember this as target <em>"klingon_leader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>What role does the Arbiter play?</li>
+<li>Proceed.</li>
+</ol>
+
+<h2>Option 1 of 2: What role does the Arbiter play?</h2>
+
+<p>Button text key: <code>STH_redemption.5.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Chancellor [klingon_leader.GetName] requires our help to oversee the Rite of Succession, a process which selects the next Chancellor of the Empire, a role which I am told he feels he can trust no one within the Empire.</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.6.html">STH_redemption.6</a> after 3 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.6.html">Rite of Succession</a> (<code>STH_redemption.6</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Proceed.</h2>
+
+<p>Button text key: <code>STH_redemption.5.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.6.html">STH_redemption.6</a> after 3 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.6.html">Rite of Succession</a> (<code>STH_redemption.6</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.4.html">High Council Meeting</a> (<code>STH_redemption.4</code>) - via option 2 "Qapla'."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.6.html">Rite of Succession</a> (<code>STH_redemption.6</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.1.html"><code>STH_redemption.1</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.2.html">Message from the Tal Shiar</a> (<code>STH_redemption.2</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.3.html">A meeting with Sela</a> (<code>STH_redemption.3</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.4.html">High Council Meeting</a> (<code>STH_redemption.4</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.5.html">Inbound Message from the Klingon Ambassador</a> (<code>STH_redemption.5</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>kehleyr</code>, <code>kehleyr_spawned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

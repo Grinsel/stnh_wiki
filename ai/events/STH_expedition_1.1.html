@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_expedition_1.1 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_expedition_1.1</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition_1.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition-1.html">Events &gt; STH_expedition_1</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition_1&amp;selectedEvent=STH_expedition_1.1">https://www.stnewhorizons.org/events.html?namespace=STH_expedition_1&amp;selectedEvent=STH_expedition_1.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition_1</code> (faction: generic, category: misc, 27 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events_1.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"sth_expedition_recalled"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>30:</strong><ul>
+    <li><em>Log: "STH_expedition - planet survey Y1"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.8.html">STH_expedition_1.8</a></li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li><em>Log: "STH_expedition - attack Y1"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.21.html">STH_expedition_1.21</a></li></ul></li>
+  <li><strong>20:</strong><ul>
+    <li><em>Log: "STH_expedition - ancient civ Y1"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.11.html">STH_expedition_1.11</a></li></ul></li>
+  <li><strong>30:</strong><ul>
+    <li><em>Log: "STH_expedition - SOS Y1"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.25.html">STH_expedition_1.25</a></li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li>Country flag <em>"fight_or_flight_event"</em> is set</li></ul></li>
+    <li><em>Log: "STH_expedition - fight or flight 1"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.500.html">STH_expedition.500</a></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (5)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition.500.html">Three Year Mission 1: A derelict ship discovered</a> (<code>STH_expedition.500</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.8.html">Three Year Mission 1: Planet Survey</a> (<code>STH_expedition_1.8</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.11.html">Three Year Mission 1: Ancient Civilisation</a> (<code>STH_expedition_1.11</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.21.html">Three Year Mission 1: Under Attack</a> (<code>STH_expedition_1.21</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.25.html">Three Year Mission 1: Distress Call</a> (<code>STH_expedition_1.25</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 87 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.html"><code>STH_expedition_1.1</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.html"><code>STH_expedition_1.1</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.500.html">Three Year Mission 1: A derelict ship discovered</a> (<code>STH_expedition.500</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.11.html">Three Year Mission 1: Ancient Civilisation</a> (<code>STH_expedition_1.11</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.21.html">Three Year Mission 1: Under Attack</a> (<code>STH_expedition_1.21</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.25.html">Three Year Mission 1: Distress Call</a> (<code>STH_expedition_1.25</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.8.html">Three Year Mission 1: Planet Survey</a> (<code>STH_expedition_1.8</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.503.html">The faith of the crew</a> (<code>STH_expedition.503</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.12.html">Three Year Mission 1: Ancient Civilisation - Research found</a> (<code>STH_expedition_1.12</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.13.html">Three Year Mission 1: Ancient Civilisation - Weapons!</a> (<code>STH_expedition_1.13</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.14.html">Three Year Mission 1: Ancient Civilisation - Nothing</a> (<code>STH_expedition_1.14</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.1002.html">Ship Destroyed, escape pods found!</a> (<code>STH_expedition_1.1002</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.22.html">Three Year Mission 1: Victory</a> (<code>STH_expedition_1.22</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.23.html">Three Year Mission 1: Defeat</a> (<code>STH_expedition_1.23</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.26.html">Three Year Mission 1: Distress Call</a> (<code>STH_expedition_1.26</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.27.html">Three Year Mission 1: Distress Call</a> (<code>STH_expedition_1.27</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.10.html">Three Year Mission 1: Planet Survey</a> (<code>STH_expedition_1.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.9.html">Three Year Mission 1: Planet Survey</a> (<code>STH_expedition_1.9</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.504.html"><code>STH_expedition.504</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.505.html">An alien ship is hailing us</a> (<code>STH_expedition.505</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.507.html">An alien ship is closing fast</a> (<code>STH_expedition.507</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.510.html">An alien ship is closing fast</a> (<code>STH_expedition.510</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.506.html">The aliens power down weapons</a> (<code>STH_expedition.506</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.508.html">The new ship opens fire on our attackers</a> (<code>STH_expedition.508</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.509.html">The new ship withdraws from battle</a> (<code>STH_expedition.509</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.511.html">Our ship is taking heavy damage</a> (<code>STH_expedition.511</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.512.html">Minimal damage done to the alien ship</a> (<code>STH_expedition.512</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.513.html">Big explosion on the hostile alien vessel</a> (<code>STH_expedition.513</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.6.html"><code>STH_expedition_1.6</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.7.html"><code>STH_expedition_1.7</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.501.html">Three Year Mission 2: A derelict ship discovered</a> (<code>STH_expedition.501</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.502.html">Three Year Mission 3: A derelict ship discovered</a> (<code>STH_expedition.502</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.15.html">Three Year Mission 1: Primitive Culture Found</a> (<code>STH_expedition_1.15</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.24.html">Three Year Mission 1: A Mission from Home</a> (<code>STH_expedition_1.24</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.28.html">Three Year Mission 1: Trader Found</a> (<code>STH_expedition_1.28</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.30.html"><code>STH_expedition_2.30</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.31.html"><code>STH_expedition_2.31</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.32.html"><code>STH_expedition_2.32</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.60.html"><code>STH_expedition_3.60</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.61.html"><code>STH_expedition_3.61</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.62.html"><code>STH_expedition_3.62</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.16.html">Three Year Mission 1: Primitive Culture Found</a> (<code>STH_expedition_1.16</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.17.html">Three Year Mission 1: Primitive Culture - Disaster!</a> (<code>STH_expedition_1.17</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.33.html">Three Year Mission 2: Planet Survey</a> (<code>STH_expedition_2.33</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.36.html">Three Year Mission 2: Ancient Fleet</a> (<code>STH_expedition_2.36</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.46.html">Three Year Mission 2: Ship Under Attack</a> (<code>STH_expedition_2.46</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.50.html">Three Year Mission 2: Rescue mission</a> (<code>STH_expedition_2.50</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.40.html">Three Year Mission 2: Primitive Culture Found</a> (<code>STH_expedition_2.40</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.49.html">Three Year Mission 2: Mission from Lead Scientists</a> (<code>STH_expedition_2.49</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.63.html">Three Year Mission 3: Planet Survey</a> (<code>STH_expedition_3.63</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.67.html">Three Year Mission 3: Mysterious Starbase</a> (<code>STH_expedition_3.67</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.77.html">Three Year Mission 3: Ship Under Attack</a> (<code>STH_expedition_3.77</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.81.html">Three Year Mission 3: Distress Call</a> (<code>STH_expedition_3.81</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.71.html">Three Year Mission 3: Primitive Culture Found</a> (<code>STH_expedition_3.71</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.80.html">Three Year Mission 3: Mission from Our Lead Scientists</a> (<code>STH_expedition_3.80</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.18.html">Three Year Mission 1: Primitive Culture Saved</a> (<code>STH_expedition_1.18</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.19.html">Three Year Mission 1: Unable to save primitive culture</a> (<code>STH_expedition_1.19</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.20.html">Three Year Mission 1: Crew lost</a> (<code>STH_expedition_1.20</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.34.html">Three Year Mission 2: Planet Survey</a> (<code>STH_expedition_2.34</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.35.html">Three Year Mission 2: Planet Survey</a> (<code>STH_expedition_2.35</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.37.html">Three Year Mission 2: Ancient Fleet</a> (<code>STH_expedition_2.37</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.38.html">Three Year Mission 2: Ancient Fleet</a> (<code>STH_expedition_2.38</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.39.html">Three Year Mission 1: Ancient Civilisation - Nothing</a> (<code>STH_expedition_2.39</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.1002.html">Ship Destroyed, escape pods found!</a> (<code>STH_expedition_2.1002</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.47.html">Three Year Mission 2: Victory</a> (<code>STH_expedition_2.47</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.48.html">Three Year Mission 2: Defeat</a> (<code>STH_expedition_2.48</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.51.html">Three Year Mission 2: Freighter saved</a> (<code>STH_expedition_2.51</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.52.html">Three Year Mission 2: Freighter destroyed</a> (<code>STH_expedition_2.52</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.41.html">Three Year Mission 2: Primitive Culture</a> (<code>STH_expedition_2.41</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.42.html">Three Year Mission 2: Primitive Culture - Disaster!</a> (<code>STH_expedition_2.42</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.65.html">Three Year Mission 3: Strange New Worlds</a> (<code>STH_expedition_3.65</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.66.html">Three Year Mission 3: Strange New Worlds</a> (<code>STH_expedition_3.66</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.68.html">Three Year Mission 3: Mysterious Starbase</a> (<code>STH_expedition_3.68</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.69.html">Three Year Mission 3: Ancient Starbase</a> (<code>STH_expedition_3.69</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.70.html">Three Year Mission 3: No data found</a> (<code>STH_expedition_3.70</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.1002.html">Ship Destroyed, escape pods found!</a> (<code>STH_expedition_3.1002</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.78.html">Three Year Mission 3: Victory</a> (<code>STH_expedition_3.78</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.79.html">Three Year Mission 3: Defeat</a> (<code>STH_expedition_3.79</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.82.html">Three Year Mission 3: Freighter saved</a> (<code>STH_expedition_3.82</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.83.html">Three Year Mission 3: Distress Call</a> (<code>STH_expedition_3.83</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.72.html">Three Year Mission 3: Primitive Culture Found</a> (<code>STH_expedition_3.72</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.73.html">Three Year Mission 3: Primitive Culture - Disaster!</a> (<code>STH_expedition_3.73</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.43.html">Three Year Mission 2: Primitive Culture Saved</a> (<code>STH_expedition_2.43</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.44.html">Three Year Mission 2: Unable to Save Primitives</a> (<code>STH_expedition_2.44</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.45.html">Three Year Mission 2: Crew lost</a> (<code>STH_expedition_2.45</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.74.html">Three Year Mission 3: Primitive Culture Saved</a> (<code>STH_expedition_3.74</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.75.html">Three Year Mission 3: Unable to save primitive culture</a> (<code>STH_expedition_3.75</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_3.76.html">Three Year Mission 3: Crew lost</a> (<code>STH_expedition_3.76</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

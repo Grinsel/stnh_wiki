@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[Root.Owner.GetSubMantleUpper] Aliens - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/colony.53.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[Root.Owner.GetSubMantleUpper] Aliens</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>colony.53</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/colony.html">Events &gt; colony</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=colony&amp;selectedEvent=colony.53">https://www.stnewhorizons.org/events.html?namespace=colony&amp;selectedEvent=colony.53</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>colony</code> (faction: generic, category: colony, 16 events)</li>
+<li><strong>Title:</strong> [Root.Owner.GetSubMantleUpper] Aliens (text key <code>colony.53.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>no_video_feed_room</code> (<a href="https://www.stnewhorizons.org/pictures/no_video_feed_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>colony_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Is this thing on? Can you see us, surfacers? We understand you hail from the Great Nothing that lies upwards, beyond the stone. It was assumed nothing living could exist there, but evidently this is not so. What are your intentions?</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Tell us about yourselves.</li>
+<li>We would like to coexist in peace.</li>
+<li>Submit or be destroyed.</li>
+</ol>
+
+<h2>Option 1 of 3: Tell us about yourselves.</h2>
+
+<p>Button text key: <code>colony.53.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Our empire stretches across every pocket of the known world. Only the Great Nothing lies beyond our reach. We have many fine cities, supported by lichen farms and the fish we catch in large rivers flowing through our tunnels. This has been our way for thousands of years. Our diggers heard the faint echoes of your cities through the stone, and we decided to investigate.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 3: We would like to coexist in peace.</h2>
+
+<p>Button text key: <code>colony.53.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>The underground areas will give us more room for expansion!</em> (key <code>underground_expansion_tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Then so we shall, surfacer! Let us share this world together in the spirit of peace. We would be most interested in trading with your people. I believe we have much to offer one another. We shall return to our cities and make the arrangements.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>FROM:</strong><ul>
+    <li>Set Carrier Flag: Seismic Disturbance Friendly</li></ul></li></ul></li>
+<li><strong>FROM:</strong><ul>
+  <li>Apply modifier <strong>"Subterranean Civilization"</strong> for -1 days</li>
+  <li>Add deposit: <strong>Subterranean Contact Zone</strong></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Submit or be destroyed.</h2>
+
+<p>Button text key: <code>colony.53.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Ha! It is you who will submit to us! We could have lived side by side in peace, but now our armies will claim the Great Nothing and annex it to our empire. It has always been our destiny to rule all of creation.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>FROM:</strong><ul>
+    <li><strong>Carrier Event:</strong><ul>
+      <li>Id: Colony.54</li>
+      <li><code>days = 35</code></li>
+      <li>+40</li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

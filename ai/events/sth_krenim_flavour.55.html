@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Great Time-Ship - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.55.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Great Time-Ship</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_krenim_flavour.55</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-krenim-flavour.html">Events &gt; sth_krenim_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&amp;selectedEvent=sth_krenim_flavour.55">https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&amp;selectedEvent=sth_krenim_flavour.55</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_krenim_flavour</code> (faction: generic, category: misc, 23 events)</li>
+<li><strong>Title:</strong> The Great Time-Ship (text key <code>sth_krenim_flavour.55.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_krenim_timeship</code> (<a href="https://www.stnewhorizons.org/pictures/krenim_timeship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_krenim_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Finally the moment that Annorax has been waiting for has arrived, a lifetime of waiting to restore the Krenim Imperium to its once glorious state has arrived. All the components are in place, the time ship is ready to begin its journey. Once researched and constructed at a temporal shipyards, the massive Time-Ship will be a once in a generation vessel capable of bringing the Krenim Imperium back to where it belongs.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"krenim_imperium"</em> is set</li>
+<li>Has adopted tradition <strong>Time Traditions Finished</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"completed_krenim_timeship_finished"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Our time is now.</li>
+</ol>
+
+<h2>Option 1 of 1: Our time is now.</h2>
+
+<p>Button text key: <code>sth_krenim_flavour.55.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Add Research Option: Annoraxian Timeship designs</li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Name: Annorax</li>
+  <li>Gender: Male</li>
+  <li>+60 Set Age</li>
+  <li>+5 Skill</li>
+  <li>Species: Event Target:KrenimSpecies</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Fleet Logistician</li>
+    <li>Trait: Unyielding</li>
+    <li>Trait: Not of our time</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Change Leader Portrait: CharAnnorax</li>
+    <li>Set leader flag <em>"annorax"</em></li>
+    <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>annorax</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_tradition_picked</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>annorax</code>, <code>completed_krenim_timeship_finished</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Children of the Distant Origin - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.330.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Children of the Distant Origin</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_voth_distant_origin.330</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.html">Events &gt; sth_voth_distant_origin</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.330">https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.330</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_voth_distant_origin</code> (faction: generic, category: misc, 41 events)</li>
+<li><strong>Title:</strong> Children of the Distant Origin (text key <code>sth_voth_distant_origin.330.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_voth_origin</code> (<a href="https://www.stnewhorizons.org/pictures/voth_origin.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_voth_distant_origin_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The accord has done more than open laboratories and archives. It has changed how the Voth speak of themselves. The truth of the Distant Origin is no longer merely an answer to an old mystery, but the foundation of a broader civilisational renewal.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Voth Distant Origin Country: <strong>yes</strong></li>
+<li>Country flag <em>"sth_voth_path_remembrance"</em> is set</li>
+<li>Country flag <em>"sth_voth_distant_origin_accord_approved"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_children_of_the_distant_origin"</em> is set</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Let remembrance become renewal.</li>
+</ol>
+
+<h2>Option 1 of 1: Let remembrance become renewal.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.330.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_voth_children_of_the_distant_origin"</em></li>
+<li>Remove modifier <strong>"Children of the Distant Origin"</strong></li>
+<li>Apply modifier <strong>"Children of the Distant Origin"</strong> for -1 days</li>
+<li>Gain Society Research +300, Physics Research +150, Unity +150</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_children_of_the_distant_origin</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.321.html">The Distant Origin Accord</a> (<code>sth_voth_distant_origin.321</code>) - via option 1 "Approve a joint scientific accord."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.300.html">The Great Remembering</a> (<code>sth_voth_distant_origin.300</code>); this event is at depth 5.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.300.html">The Great Remembering</a> (<code>sth_voth_distant_origin.300</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.310.html">The Distant Origin Institute</a> (<code>sth_voth_distant_origin.310</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.319.html"><code>sth_voth_distant_origin.319</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.320.html">Envoys to the Cradle</a> (<code>sth_voth_distant_origin.320</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.321.html">The Distant Origin Accord</a> (<code>sth_voth_distant_origin.321</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.330.html">Children of the Distant Origin</a> (<code>sth_voth_distant_origin.330</code>) &lt;- <strong>this event</strong></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.331.html">A Measured Exchange</a> (<code>sth_voth_distant_origin.331</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.332.html">sth_voth_distant_origin.332.name</a> (<code>sth_voth_distant_origin.332</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_voth_children_of_the_distant_origin</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

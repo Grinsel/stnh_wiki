@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_technology.1 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_technology.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_technology.1</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_technology.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-technology.html">Events &gt; STH_technology</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.1">https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_technology</code> (faction: generic, category: misc, 97 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_technology_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Playable Borg Country: <strong>no</strong></li>
+<li>Is a normal country</li>
+<li>Last Increased Tech: The Divergent Path OR Last Increased Tech: Next-Level Destroyer Prototype OR Last Increased Tech: Galactic Sponsorship Programme</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Does not have a drone authority</li>
+  <li>Last Increased Tech: The Divergent Path</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1009.html">STH_technology.1009</a></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: Next-Level Destroyer Prototype</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1100.html">STH_technology.1100</a></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: Galactic Sponsorship Programme</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1405.html">STH_technology.1405</a></li></ul></li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1009.html">Xeno-relations Technology Breakthrough</a> (<code>STH_technology.1009</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1100.html">Destroyer Prototype</a> (<code>STH_technology.1100</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1405.html">Galactic Sponsorship</a> (<code>STH_technology.1405</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1.html"><code>STH_technology.1</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1.html"><code>STH_technology.1</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1009.html">Xeno-relations Technology Breakthrough</a> (<code>STH_technology.1009</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1100.html">Destroyer Prototype</a> (<code>STH_technology.1100</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1405.html">Galactic Sponsorship</a> (<code>STH_technology.1405</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

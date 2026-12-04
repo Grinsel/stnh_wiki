@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[root.GetSabotagedStarbaseTitle] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[root.GetSabotagedStarbaseTitle]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_operation.2005</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-operation.html">Events &gt; STH_operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_operation&amp;selectedEvent=STH_operation.2005">https://www.stnewhorizons.org/events.html?namespace=STH_operation&amp;selectedEvent=STH_operation.2005</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_operation</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> [root.GetSabotagedStarbaseTitle] (text key <code>operation.2005.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:sabotaged_starbase_system</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_base_destroyed</code> (<a href="https://www.stnewhorizons.org/pictures/base_destroyed.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_operation_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>We have successfully sabotaged a military support structure aboard the [sabotaged_starbase.GetName] facility. Our operatives report minor casualties amongst those working nearby at the time their device activated.</p>
+
+<p>This blow we've dealt to combat logistics within the [sabotaged_starbase_owner.GetName] will not go unnoticed by them.</p>
+
+<p>We must now consider the deniability of our own actions. Any future operations in [sabotaged_starbase_owner.GetAdj] space will require us to maintain as much cover as we can - that is, assuming we wish to prioritize such discretion...</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source -&gt; Target -&gt; The owner:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Country flag <em>"anchorage_sabotaged"</em> is set</li>
+    <li>Country flag <em>"gun_battery_sabotaged"</em> is set</li>
+    <li>Country flag <em>"hangar_bay_sabotaged"</em> is set</li>
+    <li>Country flag <em>"missile_battery_sabotaged"</em> is set</li>
+    <li>Country flag <em>"deep_space_black_site_sabotaged"</em> is set</li>
+    <li>Country flag <em>"disruption_field_sabotaged"</em> is set</li>
+    <li>Country flag <em>"fleet_academy_sabotaged"</em> is set</li>
+    <li>Country flag <em>"naval_logistics_office_sabotaged"</em> is set</li>
+    <li>Country flag <em>"listening_post_sabotaged"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>We have struck a blow to commercial interests in and around the [sabotaged_starbase_system.GetName] system. Trading vessels are already clogging up the shipping lanes as local space traffic controllers scramble to draw up new holding patterns.</p>
+
+<p>We must now consider the deniability of our own actions. Any future operations in [sabotaged_starbase_owner.GetAdj] space will require us to maintain as much cover as we can - that is, assuming we wish to prioritize such discretion...</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source -&gt; Target -&gt; The owner:</strong><ul>
+  <li>Country flag <em>"trading_hub_sabotaged"</em> is set OR Country flag <em>"offworld_trading_company_sabotaged"</em> is set OR Country flag <em>"resource_silo_sabotaged"</em> is set OR Country flag <em>"trader_proxy_office_sabotaged"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>We have struck a a successful blow to civic infrastructure in the [sabotaged_starbase_system.GetName] system. The ensuing chaos should serve our goals well.</p>
+
+<p>We must now consider the deniability of our own actions. Any future operations in [sabotaged_starbase_owner.GetAdj] space will require us to maintain as much cover as we can - that is, assuming we wish to prioritize such discretion...</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source -&gt; Target -&gt; The owner:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Country flag <em>"art_college_sabotaged"</em> is set</li>
+    <li>Country flag <em>"black_hole_observatory_sabotaged"</em> is set</li>
+    <li>Country flag <em>"hydroponics_bay_sabotaged"</em> is set</li>
+    <li>Country flag <em>"missile_battery_sabotaged"</em> is set</li>
+    <li>Country flag <em>"crew_quarters_sabotaged"</em> is set</li>
+    <li>Country flag <em>"nebula_refinery_sabotaged"</em> is set</li>
+    <li>Country flag <em>"solar_panel_network_sabotaged"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+<li>Target "sabotaged starbase" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Count Starbase Modules:</strong><ul>
+      <li>Type: Shipyard</li>
+      <li>Count: at least 1</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Espionage Sabotage Starbase Module: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Has Nonshipyard Starbase Buildings: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Espionage Sabotage Starbase Building: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Has Espionage Asset Sabotage: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li><strong>The source:</strong><ul>
+          <li>Has Espionage Asset Technology: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li><strong>Count Starbase Modules:</strong><ul>
+            <li>Type: Shipyard</li>
+            <li>Count: fewer than 2</li></ul></li></ul></li></ul></li>
+      <li>Set country flag <em>"sabotage_starbase_collateral"</em></li>
+      <li><em>@from = true</em></li>
+      <li><code>target.owner = true</code></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li><strong>The source:</strong><ul>
+          <li>Has Espionage Asset Military: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Set country flag <em>"sabotage_starbase_defence"</em></li>
+      <li><em>@from = true</em></li>
+      <li><code>target.owner = true</code></li></ul></li>
+    <li><strong>4:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The root scope:</strong><ul>
+          <li><strong>Relative Encryption Decryption:</strong><ul>
+            <li><strong>Target:</strong> from.target.owner</li>
+            <li>Value: fewer than 0.6</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Disband as cleanly as possible.</li>
+<li>Disband as cleanly as possible.</li>
+<li>Discretion is for the meek. Wreck this starbase.</li>
+<li>Strike at the Light Defense Satellite as well.</li>
+</ol>
+
+<h2>Option 1 of 4: Disband as cleanly as possible.</h2>
+
+<p>Button text key: <code>operation.2005.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source -&gt; Target -&gt; The owner:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has Hostile Espionage Operation Ethics: <strong>yes</strong></li>
+    <li>Has Closed Borders: Root</li>
+    <li>Is at war with The root scope</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li>-30 Add Spy Network Level</li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: Disband as cleanly as possible.</h2>
+
+<p>Button text key: <code>operation.2005.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source -&gt; Target -&gt; The owner:</strong><ul>
+  <li>Has Hostile Espionage Operation Ethics: OR Has Closed Borders: Root OR Is at war with The root scope</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li>-45 Add Spy Network Level</li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: Discretion is for the meek. Wreck this starbase.</h2>
+
+<p>Button text key: <code>operation.2005.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"sabotage_starbase_collateral"</em> is set</li>
+<li><em>@from = true</em></li>
+<li><code>target.owner = true</code></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"sabotage_starbase_collateral"</em></li>
+  <li><em>@from = true</em></li>
+  <li><code>target.owner = true</code></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Destroy Espionage Asset Technology: <strong>yes</strong></li>
+  <li><strong>Target:</strong><ul>
+    <li><strong>Remove Random Starbase Module:</strong><ul>
+      <li>Type: Shipyard</li>
+      <li><code>count = 1</code></li></ul></li></ul></li>
+  <li><strong>Spynetwork:</strong><ul>
+    <li>-45 Add Spy Network Level</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: Strike at the Light Defense Satellite as well.</h2>
+
+<p>Button text key: <code>operation.2005.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li><strong>Count Controlled Ship:</strong><ul>
+      <li>Count: more than 0</li>
+      <li><strong>Where:</strong><ul>
+        <li>The owner exists</li>
+        <li>Ship size is <strong>Light Defense Satellite</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Kemocite</li>
+  <li>Value: at least 2</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"sabotage_starbase_defence"</em> is set</li>
+<li><em>@from = true</em></li>
+<li><code>target.owner = true</code></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source -&gt; Target:</strong><ul>
+    <li><strong>The fleet:</strong><ul>
+      <li><strong>Pick a random owned ship:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Ship size is <strong>Light Defense Satellite</strong></li></ul></li>
+        <li>Destroy Ship: This</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>The root scope:</strong><ul>
+  <li>Gain Kemocite -2</li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Destroy Espionage Asset Military: <strong>yes</strong></li>
+  <li><strong>Spynetwork:</strong><ul>
+    <li>-45 Add Spy Network Level</li></ul></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Not:</strong> Country flag <em>"STH_operation_complete_sabotage_starbase"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Set variable <em>"tinker_tailor_soldier_blorg_achievement_count"</em> = 1</li>
+      <li>Set country flag <em>"STH_operation_complete_sabotage_starbase"</em></li></ul></li></ul></li>
+  <li><strong>The source -&gt; Target -&gt; The owner:</strong><ul>
+    <li>Set country flag <em>"sabotaged_starbase_alert"</em> (1440 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">STH_operation.2010</a></li></ul></li></ul></li>
+<li>Destroy Espionage Operation: From</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2016.html">Anti-Cloak Equipment Sabotaged at [target.GetName]</a> (<code>STH_operation.2016</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2575.html">[target_country.GetAdj] Operations Disrupted</a> (<code>STH_operation.2575</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.3024.html">Branch Office Removed!</a> (<code>STH_operation.3024</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/espionage.2.html"><code>espionage.2</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/operation.5000.html">Contact Lost</a> (<code>operation.5000</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/operation.5016.html">Multi-Phasic Force Fields</a> (<code>operation.5016</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2014.html">[fromfrom.GetName] Starbase Cloak Detection Sabotaged</a> (<code>STH_operation.2014</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2574.html"><code>STH_operation.2574</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2576.html">Operations Disrupted</a> (<code>STH_operation.2576</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.3023.html">Remove Criminal Organsation</a> (<code>STH_operation.3023</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/espionage.1000.html"><code>espionage.1000</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/espionage.1030.html">Hiding in Vivid Sight</a> (<code>espionage.1030</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/espionage.1050.html">Finders Keepers</a> (<code>espionage.1050</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/espionage.1060.html">Stray Communiqué</a> (<code>espionage.1060</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/operation.5001.html">Contact Re-Established</a> (<code>operation.5001</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/operation.5002.html">Contact Confirmed Lost</a> (<code>operation.5002</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/operation.5015.html">Multi-Phasic Force Fields</a> (<code>operation.5015</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.3022.html"><code>STH_operation.3022</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/espionage.1001.html">An Operative Resurfaces</a> (<code>espionage.1001</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.3025.html">Operation Canceled</a> (<code>STH_operation.3025</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/espionage.1005.html">An Insistent Former Operative</a> (<code>espionage.1005</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/espionage.1020.html"><code>espionage.1020</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/espionage.1025.html"><code>espionage.1025</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/espionage.1010.html"><code>espionage.1010</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/espionage.1015.html"><code>espionage.1015</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/espionage.1017.html">The Phantom Operative</a> (<code>espionage.1017</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/espionage.1021.html">Disavowed Operative Returned</a> (<code>espionage.1021</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/espionage.1022.html">It's a Ploy!</a> (<code>espionage.1022</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/espionage.1011.html">Disavowal Holds</a> (<code>espionage.1011</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/espionage.1012.html">Burned Bridges</a> (<code>espionage.1012</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/espionage.1013.html">Burned Bridges</a> (<code>espionage.1013</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/espionage.1016.html">Final Disavowal</a> (<code>espionage.1016</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sabotage_starbase_collateral</code>, <code>sabotage_starbase_defence</code>, <code>sabotaged_starbase_alert</code>, <code>STH_operation_complete_sabotage_starbase</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

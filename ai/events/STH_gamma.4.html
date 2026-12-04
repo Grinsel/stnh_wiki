@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Expedition to the Gamma Quadrant - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Expedition to the Gamma Quadrant</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gamma.4</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gamma.html">Events &gt; STH_gamma</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.4">https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.4</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gamma</code> (faction: generic, category: misc, 73 events)</li>
+<li><strong>Title:</strong> Expedition to the Gamma Quadrant (text key <code>STH_gamma.4.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_bajoranWormhole_2</code> (<a href="https://www.stnewhorizons.org/pictures/bajoranWormhole2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_gamma_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[gamma_mission_leader.GetName] has arrived in the Bajor System onboard the [gamma_ship_name.GetName] of the [gamma_fleet_name.GetName], final preparations have been made at the nearest Starbase and the crew are prepared to embark on the expedition.</p>
+
+<p>The course and destination are now available to select.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"gamma_missions_recalled"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"gamma_ship_name"</em></li>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"gamma_mission_leader"</em></li></ul></li>
+<li><strong>The fleet:</strong><ul>
+  <li>Remember this as target <em>"gamma_fleet_name"</em></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Set course for the Denkiri Arm.</li>
+<li>Head for the Obatta Cluster.</li>
+<li>Travel beyond the Chamra Vortex.</li>
+<li>Abandon the mission.</li>
+</ol>
+
+<h2>Option 1 of 4: Set course for the Denkiri Arm.</h2>
+
+<p>Button text key: <code>STH_gamma.4.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Expedition to the Denkiri Arm.</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Huge Fixed Influence Reward: <strong>yes</strong></li></ul></li>
+<li>Set ship flag <em>"gamma_mission_ship_1"</em></li>
+<li>Remember this as target <em>"gamma_mission_ship_1"</em></li>
+<li><strong>The fleet:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Gain trait: <strong>On an Expedition</strong></li>
+    <li>Set leader flag <em>"gamma_mission_leader_1"</em></li>
+    <li>Remember this as target <em>"gamma_mission_leader_1"</em></li></ul></li>
+  <li>Set Event Locked: <strong>yes</strong></li>
+  <li>Set fleet flag <em>"gamma_mission_fleet_1"</em></li>
+  <li>Remember this as target <em>"gamma_mission_fleet_1"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"gamma_1_ongoing"</em></li>
+    <li><strong>Start Situation:</strong><ul>
+      <li>Type: Expedition to the Denkiri Arm.</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>gamma_1_ongoing</code>, <code>gamma_mission_fleet_1</code>, <code>gamma_mission_leader_1</code>, <code>gamma_mission_ship_1</code></p>
+
+<h2>Option 2 of 4: Head for the Obatta Cluster.</h2>
+
+<p>Button text key: <code>STH_gamma.4.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Expedition to the Obatta Cluster.</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Huge Fixed Influence Reward: <strong>yes</strong></li></ul></li>
+<li>Set ship flag <em>"gamma_mission_ship_2"</em></li>
+<li>Remember this as target <em>"gamma_mission_ship_2"</em></li>
+<li><strong>The fleet:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Gain trait: <strong>On an Expedition</strong></li>
+    <li>Set leader flag <em>"gamma_mission_leader_2"</em></li>
+    <li>Remember this as target <em>"gamma_mission_leader_2"</em></li></ul></li>
+  <li>Set Event Locked: <strong>yes</strong></li>
+  <li>Set fleet flag <em>"gamma_mission_fleet_2"</em></li>
+  <li>Remember this as target <em>"gamma_mission_fleet_2"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"gamma_2_ongoing"</em></li>
+    <li><strong>Start Situation:</strong><ul>
+      <li>Type: Expedition to the Obatta Cluster.</li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.102.html">STH_gamma.102</a> after 102 days (random delay up to 30 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.102.html"><code>STH_gamma.102</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>gamma_2_ongoing</code>, <code>gamma_mission_fleet_2</code>, <code>gamma_mission_leader_2</code>, <code>gamma_mission_ship_2</code></p>
+
+<h2>Option 3 of 4: Travel beyond the Chamra Vortex.</h2>
+
+<p>Button text key: <code>STH_gamma.4.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Expedition to the Chamra Vortex.</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Huge Fixed Influence Reward: <strong>yes</strong></li></ul></li>
+<li>Set ship flag <em>"gamma_mission_ship_3"</em></li>
+<li>Remember this as target <em>"gamma_mission_ship_3"</em></li>
+<li><strong>The fleet:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Gain trait: <strong>On an Expedition</strong></li>
+    <li>Set leader flag <em>"gamma_mission_leader_3"</em></li>
+    <li>Remember this as target <em>"gamma_mission_leader_3"</em></li></ul></li>
+  <li>Set Event Locked: <strong>yes</strong></li>
+  <li>Set fleet flag <em>"gamma_mission_fleet_3"</em></li>
+  <li>Remember this as target <em>"gamma_mission_fleet_3"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"gamma_3_ongoing"</em></li>
+    <li><strong>Start Situation:</strong><ul>
+      <li>Type: Expedition to the Chamra Vortex.</li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.103.html">STH_gamma.103</a> after 102 days (random delay up to 30 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.103.html"><code>STH_gamma.103</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>gamma_3_ongoing</code>, <code>gamma_mission_fleet_3</code>, <code>gamma_mission_leader_3</code>, <code>gamma_mission_ship_3</code></p>
+
+<h2>Option 4 of 4: Abandon the mission.</h2>
+
+<p>Button text key: <code>STH_gamma.4.d</code></p>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.102.html"><code>STH_gamma.102</code></a> - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.103.html"><code>STH_gamma.103</code></a> - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 66 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.102.html"><code>STH_gamma.102</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.103.html"><code>STH_gamma.103</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.110.html">Gamma Quadrant... Intresting Planet on sensors</a> (<code>STH_gamma.110</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.120.html">The Quickening</a> (<code>STH_gamma.120</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.130.html">Unusual Asteroid Detected</a> (<code>STH_gamma.130</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.140.html"><code>STH_gamma.140</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.150.html">Fleet Under Attack</a> (<code>STH_gamma.150</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.111.html">Primitive Culture Found</a> (<code>STH_gamma.111</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.116.html">New Culture Discovered</a> (<code>STH_gamma.116</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.117.html">A lifeless planet found</a> (<code>STH_gamma.117</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.118.html">MIneral rich planet found</a> (<code>STH_gamma.118</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.121.html">The Quickening</a> (<code>STH_gamma.121</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.131.html">Asteroid Facility</a> (<code>STH_gamma.131</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.132.html">Asteroid Facility</a> (<code>STH_gamma.132</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.133.html">Asteroid Colony</a> (<code>STH_gamma.133</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.134.html">Asteroid Colony</a> (<code>STH_gamma.134</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.135.html">Asteroid Colony</a> (<code>STH_gamma.135</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.136.html">Fleet Under Attack</a> (<code>STH_gamma.136</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.137.html">Fleet Under Attack</a> (<code>STH_gamma.137</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.141.html">A new nebula discovered</a> (<code>STH_gamma.141</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.142.html">A new nebula discovered</a> (<code>STH_gamma.142</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.143.html">Ambush at the Nebula</a> (<code>STH_gamma.143</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.151.html">Fleet Victory</a> (<code>STH_gamma.151</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.152.html">Fleet Defeated</a> (<code>STH_gamma.152</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.112.html">Mission Successful</a> (<code>STH_gamma.112</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.113.html">Away team captured!</a> (<code>STH_gamma.113</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.201.html"><code>STH_gamma.201</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.203.html"><code>STH_gamma.203</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.401.html">Fleet has returned home</a> (<code>STH_gamma.401</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.122.html">The Quickening</a> (<code>STH_gamma.122</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.114.html">Away team rescued</a> (<code>STH_gamma.114</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.115.html">Mission a disaster</a> (<code>STH_gamma.115</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.210.html">Karemma Traders</a> (<code>STH_gamma.210</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.220.html">SOS Call Recieved</a> (<code>STH_gamma.220</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.230.html">Communications from the Tosk</a> (<code>STH_gamma.230</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.123.html"><code>STH_gamma.123</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.221.html"><code>STH_gamma.221</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.231.html">Inbound Communications</a> (<code>STH_gamma.231</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.124.html">Unable to find a cure for the Quickening</a> (<code>STH_gamma.124</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.129.html">The Quickening, a cure found</a> (<code>STH_gamma.129</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.222.html">SOS Call Recieved</a> (<code>STH_gamma.222</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.223.html">SOS Call Recieved</a> (<code>STH_gamma.223</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.224.html">SOS Call Recieved</a> (<code>STH_gamma.224</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.232.html">Fleet under Attack</a> (<code>STH_gamma.232</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.125.html">Interference detected on Teplan</a> (<code>STH_gamma.125</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.225.html">Fleet Victorious</a> (<code>STH_gamma.225</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.226.html">Fleet Defeated</a> (<code>STH_gamma.226</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.233.html">Ship defence complete</a> (<code>STH_gamma.233</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.234.html">Ship's defences breached</a> (<code>STH_gamma.234</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.126.html">Incoming Transmission from the Dominion</a> (<code>STH_gamma.126</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.235.html">Freedom for the Tosk</a> (<code>STH_gamma.235</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.127.html">Response to our message</a> (<code>STH_gamma.127</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.101.html"><code>STH_gamma.101</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.202.html"><code>STH_gamma.202</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.301.html"><code>STH_gamma.301</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.302.html"><code>STH_gamma.302</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.303.html"><code>STH_gamma.303</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.144.html">Fleet Victory</a> (<code>STH_gamma.144</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.314.html">Children of Time</a> (<code>STH_gamma.314</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.310.html">Children of Time</a> (<code>STH_gamma.310</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.313.html">Children of Time</a> (<code>STH_gamma.313</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.311.html">Children of Time</a> (<code>STH_gamma.311</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.312.html">Children of Time</a> (<code>STH_gamma.312</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.315.html">Children of Time</a> (<code>STH_gamma.315</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>gamma_1_ongoing</code>, <code>gamma_2_ongoing</code>, <code>gamma_3_ongoing</code>, <code>gamma_mission_fleet_1</code>, <code>gamma_mission_fleet_2</code>, <code>gamma_mission_fleet_3</code>, <code>gamma_mission_leader_1</code>, <code>gamma_mission_leader_2</code>, <code>gamma_mission_leader_3</code>, <code>gamma_mission_ship_1</code>, <code>gamma_mission_ship_2</code>, <code>gamma_mission_ship_3</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

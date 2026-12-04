@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Federation Council Session - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Federation Council Session</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_council.102</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-council.html">Events &gt; STH_federation_council</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&amp;selectedEvent=STH_federation_council.102">https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&amp;selectedEvent=STH_federation_council.102</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_council</code> (faction: federation, category: misc, 38 events)</li>
+<li><strong>Title:</strong> Federation Council Session (text key <code>STH_federation_council.102.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>federation_council_room</code></li>
+<li><strong>Source file:</strong> <code>STH_federation_council_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Greetings President [root.GetRulerName], the United Federation of Planets extra-ordinary session of the council is now in session. There are a number of topics on the table for discussion today.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"federation_council_country_cooldown"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Greetings President [root.GetRulerName], the Federation Council is still reconvening following the previous session, please allow us more time before calling the next unplanned session.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"federation_council_country_cooldown"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"federation_council_country_in_session"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"federation_council_country_in_session"</em> (10 days)</li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_01"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"member_world_manage_01"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_02"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"member_world_manage_02"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_03"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"member_world_manage_03"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_04"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"member_world_manage_04"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_05"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"member_world_manage_05"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"selected_member_world"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"selected_member_world"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_seen_already"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"member_world_seen_already"</em></li></ul></li>
+</ul>
+
+<h2>Options (13)</h2>
+
+<ol>
+<li>Why am I unable to make a decision today.</li>
+<li>Manage Member Worlds.</li>
+<li>Recall all Ships from active operations.</li>
+<li>Remove Member Worlds from our Alliances.</li>
+<li>Reclaim systems from Member Worlds.</li>
+<li>Request War Support.</li>
+<li>Change the Federation Flag.</li>
+<li>Galactic Politics.</li>
+<li>Remove all Members Fleets.</li>
+<li>Share all Tech with Member Worlds.</li>
+<li>Coalition Outreach.</li>
+<li>Return to Previous Menu.</li>
+<li>Bring Council Session to an end.</li>
+</ol>
+
+<h2>Option 1 of 13: Why am I unable to make a decision today.</h2>
+
+<p>Button text key: <code>STH_federation_council.102.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"federation_council_country_cooldown"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Please wait 60 days from the last major decision made before setting up a new Council session.</li>
+<li>Custom Gui: Enclave Curator Option</li>
+</ul>
+
+<h2>Option 2 of 13: Manage Member Worlds.</h2>
+
+<p>Button text key: <code>theFederation.90.n</code></p>
+
+<p><strong>Tooltip:</strong> <em>Manage several aspects of the Member Worlds setup, including Starbase level, funds and fleets.</em> (key <code>theFederation.90.n.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Has Active Tradition: Multicultural Collaboration</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1200.html">theFederation.1200</a></li></ul></li>
+<li>Set country flag <em>"federation_council_country_cooldown"</em> (60 days)</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 40</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1200.html">Manage Member World</a> (<code>theFederation.1200</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federation_council_country_cooldown</code></p>
+
+<h2>Option 3 of 13: Recall all Ships from active operations.</h2>
+
+<p>Button text key: <code>theFederation.90.l</code></p>
+
+<p><strong>Tooltip:</strong> <em>Recall any ship currently current on expedition, or locked in a planned activity.</em> (key <code>theFederation.90.l.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>Country Has Situation:</strong><ul>
+    <li>SITUATION: Expedition: To Boldly Go</li></ul></li>
+  <li><strong>Country Has Situation:</strong><ul>
+    <li>SITUATION: Expedition: To Boldly Go</li></ul></li>
+  <li><strong>Country Has Situation:</strong><ul>
+    <li>SITUATION: Expedition: To Boldly Go</li></ul></li>
+  <li><strong>Country Has Situation:</strong><ul>
+    <li>SITUATION: Flagship Expedition: To Boldly Go</li></ul></li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>For any owned fleet where:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_fleet_1"</em> is set OR Fleet flag <em>"gamma_mission_fleet_2"</em> is set OR Fleet flag <em>"gamma_mission_fleet_3"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_ship"</em> is set OR Ship flag <em>"sth_expedition_hero_ship"</em> is set OR Ship flag <em>"sth_expedition_flagship"</em> is set OR Ship flag <em>"sth_expedition_ship2"</em> is set OR Ship flag <em>"sth_expedition_ship3"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Every Controlled Fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li>Fleet flag <em>"gamma_mission_fleet_1"</em> is set</li>
+      <li>Fleet flag <em>"gamma_mission_fleet_2"</em> is set</li>
+      <li>Fleet flag <em>"gamma_mission_fleet_3"</em> is set</li>
+      <li>Fleet flag <em>"sth_expedition_flagship"</em> is set</li>
+      <li>Fleet flag <em>"sth_expedition_ship"</em> is set</li>
+      <li>Fleet flag <em>"sth_expedition_hero_ship"</em> is set</li>
+      <li>Fleet flag <em>"party_ship"</em> is set</li>
+      <li><strong>For any owned ship where:</strong><ul>
+        <li>Ship flag <em>"sth_expedition_ship"</em> is set OR Ship flag <em>"sth_expedition_hero_ship"</em> is set OR Ship flag <em>"sth_expedition_flagship"</em> is set OR Ship flag <em>"sth_expedition_ship2"</em> is set OR Ship flag <em>"sth_expedition_ship3"</em> is set</li></ul></li></ul></li></ul></li>
+  <li>Set Event Locked: <strong>no</strong></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Lose trait: <strong>On an Expedition</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_fleet_1"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove fleet flag <em>"gamma_mission_fleet_1"</em></li>
+    <li><strong>The leader:</strong><ul>
+      <li>Remove leader flag <em>"gamma_mission_leader_1"</em></li>
+      <li>Lose trait: <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_fleet_2"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove fleet flag <em>"gamma_mission_fleet_2"</em></li>
+    <li><strong>The leader:</strong><ul>
+      <li>Remove leader flag <em>"gamma_mission_leader_2"</em></li>
+      <li>Lose trait: <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_fleet_3"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove fleet flag <em>"gamma_mission_fleet_3"</em></li>
+    <li><strong>The leader:</strong><ul>
+      <li>Remove leader flag <em>"gamma_mission_leader_3"</em></li>
+      <li>Lose trait: <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Fleet flag <em>"sth_expedition_ship"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove fleet flag <em>"sth_expedition_ship"</em></li>
+    <li><strong>The leader:</strong><ul>
+      <li>Lose trait: <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Fleet flag <em>"sth_expedition_ship2"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove fleet flag <em>"sth_expedition_ship2"</em></li>
+    <li><strong>The leader:</strong><ul>
+      <li>Lose trait: <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Fleet flag <em>"sth_expedition_ship3"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove fleet flag <em>"sth_expedition_ship3"</em></li>
+    <li><strong>The leader:</strong><ul>
+      <li>Lose trait: <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"gamma_missions_recalled"</em> (600 days)</li>
+    <li>Set country flag <em>"sth_expedition_recalled"</em> (400 days)</li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li>Remove country flag <em>"STH_expedition_hero1_year_1"</em></li>
+      <li>Remove country flag <em>"STH_expedition_hero1_year_2"</em></li>
+      <li>Remove country flag <em>"STH_expedition_hero1_year_3"</em></li>
+      <li>Remove country flag <em>"sth_expedition_hero_1_ongoing"</em></li>
+      <li>Remove country flag <em>"STH_expedition1_year_1"</em></li>
+      <li>Remove country flag <em>"STH_expedition1_year_2"</em></li>
+      <li>Remove country flag <em>"STH_expedition1_year_3"</em></li>
+      <li>Remove country flag <em>"STH_expedition2_year_1"</em></li>
+      <li>Remove country flag <em>"STH_expedition2_year_2"</em></li>
+      <li>Remove country flag <em>"STH_expedition2_year_3"</em></li>
+      <li>Remove country flag <em>"STH_expedition3_year_1"</em></li>
+      <li>Remove country flag <em>"STH_expedition3_year_2"</em></li>
+      <li>Remove country flag <em>"STH_expedition3_year_3"</em></li>
+      <li>Remove country flag <em>"STH_expedition_flag_year_1"</em></li>
+      <li>Remove country flag <em>"STH_expedition_flag_year_2"</em></li>
+      <li>Remove country flag <em>"STH_expedition_flag_year_3"</em></li>
+      <li>Remove country flag <em>"STH_expedition_hero_leader_1_dead"</em></li>
+      <li>Remove country flag <em>"STH_expedition_hero_leader_2_dead"</em></li>
+      <li>Remove country flag <em>"STH_expedition_hero_leader_3_dead"</em></li>
+      <li>Remove country flag <em>"sth_expedition_leader_1_dead"</em></li>
+      <li>Remove country flag <em>"sth_expedition_leader_2_dead"</em></li>
+      <li>Remove country flag <em>"sth_expedition_leader_3_dead"</em></li>
+      <li>Remove country flag <em>"sth_expedition_1_ongoing"</em></li>
+      <li>Remove country flag <em>"sth_expedition_2_ongoing"</em></li>
+      <li>Remove country flag <em>"sth_expedition_3_ongoing"</em></li></ul></li>
+    <li><strong>Random Situation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li>
+      <li>Abort Situation: This</li></ul></li>
+    <li><strong>Random Situation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li>
+      <li>Abort Situation: This</li></ul></li>
+    <li><strong>Random Situation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li>
+      <li>Abort Situation: This</li></ul></li>
+    <li><strong>Random Situation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Situation Type: Flagship Expedition: To Boldly Go</li></ul></li>
+      <li>Abort Situation: This</li></ul></li></ul></li></ul></li>
+<li><strong>Every Owned Ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_ship"</em> is set OR Ship flag <em>"sth_expedition_hero_ship"</em> is set OR Ship flag <em>"sth_expedition_flagship"</em> is set OR Ship flag <em>"sth_expedition_ship2"</em> is set OR Ship flag <em>"sth_expedition_ship3"</em> is set</li></ul></li>
+  <li>Remove ship flag <em>"sth_expedition_ship"</em></li>
+  <li>Remove ship flag <em>"sth_expedition_hero_ship"</em></li>
+  <li>Remove ship flag <em>"sth_expedition_flagship"</em></li>
+  <li>Remove ship flag <em>"sth_expedition_ship2"</em></li>
+  <li>Remove ship flag <em>"sth_expedition_ship3"</em></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Lose trait: <strong>On an Expedition</strong></li></ul></li></ul></li>
+<li>Set country flag <em>"federation_council_country_cooldown"</em> (60 days)</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federation_council_country_cooldown</code>, <code>gamma_missions_recalled</code>, <code>sth_expedition_recalled</code></p>
+
+<h2>Option 4 of 13: Remove Member Worlds from our Alliances.</h2>
+
+<p>Button text key: <code>theFederation.90.k</code></p>
+
+<p><strong>Tooltip:</strong> <em>All Member Worlds will be removed from our pre-existing Alliances if they are part of it.</em> (key <code>theFederation.90.k.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>For any federation ally where:</strong><ul>
+  <li>Has Overlord: Event Target:United Federation Of Planets</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.550.html">STH_onaction.550</a></li></ul></li>
+<li>Set country flag <em>"federation_council_country_cooldown"</em> (60 days)</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_onaction.550.html"><code>STH_onaction.550</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federation_council_country_cooldown</code></p>
+
+<h2>Option 5 of 13: Reclaim systems from Member Worlds.</h2>
+
+<p>Button text key: <code>theFederation.90.m</code></p>
+
+<p><strong>Tooltip:</strong> <em>Take ownership of any system owned by the UFP member worlds, except their homesystem.</em> (key <code>theFederation.90.m.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Every Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Ufp Member World: <strong>yes</strong></li></ul></li>
+  <li><strong>Every System Within Border:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Is the same as The previous scope -&gt; The capital planet -&gt; The star system</li>
+      <li>starbase exists</li></ul></li>
+    <li><strong>Starbase:</strong><ul>
+      <li>Transfer ownership to: The root scope</li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is not the capital</li>
+        <li>Is a colony</li></ul></li>
+      <li>Transfer ownership to: The root scope</li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">STH_federation_council.102</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+</ul>
+
+<h2>Option 6 of 13: Request War Support.</h2>
+
+<p>Button text key: <code>STH_federation_council.102.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Is at war</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Ufp Member World: <strong>yes</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 100</code></li>
+      <li>Has <strong>Fanatic Militarist</strong> ethic</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 70</code></li>
+      <li>Has <strong>Militarist</strong> ethic</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 69</code></li>
+      <li>Has <strong>Fanatic Authoritarian</strong> ethic</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 50</code></li>
+      <li>Has <strong>Authoritarian</strong> ethic</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 150</code></li>
+      <li>Num Ships: more than 10</li></ul></li></ul></li>
+  <li>Set country flag <em>"ufp_war_member"</em> (3 days)</li>
+  <li>Remember this as target <em>"ufp_war_member"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Ufp Member World: <strong>yes</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 100</code></li>
+      <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 70</code></li>
+      <li>Has <strong>Pacifist</strong> ethic</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 200</code></li>
+      <li>Num Ships: more than 10</li></ul></li></ul></li>
+  <li>Set country flag <em>"ufp_peace_member"</em> (3 days)</li>
+  <li>Remember this as target <em>"ufp_peace_member"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Target "ufp war member" exists</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.110.html">STH_federation_council.110</a> after 1 days</li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Target "ufp peace member" exists</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.111.html">STH_federation_council.111</a> after 1 days</li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">STH_federation_council.102</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.110.html">Federation Council Session</a> (<code>STH_federation_council.110</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.111.html">Federation Council Session</a> (<code>STH_federation_council.111</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ufp_peace_member</code>, <code>ufp_war_member</code></p>
+
+<h2>Option 7 of 13: Change the Federation Flag.</h2>
+
+<p>Button text key: <code>theFederation.90.o</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.180.html">theFederation.180</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.180.html">Update the Federation Flag</a> (<code>theFederation.180</code>)</li>
+</ul>
+
+<h2>Option 8 of 13: Galactic Politics.</h2>
+
+<p>Button text key: <code>theFederation.90.p</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.10.html">STH_policy.10</a></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.10.html">Galactic Politics</a> (<code>STH_policy.10</code>)</li>
+</ul>
+
+<h2>Option 9 of 13: Remove all Members Fleets.</h2>
+
+<p>Button text key: <code>STH_federation_council.102.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> All of our UFP members will disband their fleets in favour of being protected by Starfleet.</li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Ufp Member World</strong></li>
+    <li>Is a subject/vassal</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong> OR Ship class is <strong>Science Ship</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>The leader exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Unassign leader</li></ul></li></ul></li>
+    <li>Delete Fleet: This</li></ul></li>
+  <li>Apply modifier <strong>"Protected by Starfleet"</strong> for -1 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h2>Option 10 of 13: Share all Tech with Member Worlds.</h2>
+
+<p>Button text key: <code>STH_federation_council.102.f</code></p>
+
+<p><strong>Tooltip:</strong> <em>Warning: This is a resource intensive activity and can only be done every 90 days.</em> (key <code>STH_federation_council.102.f.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"recently_shared_all_tech"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.400.html">STH_federation_council.400</a></li>
+<li>Set country flag <em>"recently_shared_all_tech"</em> (90 days)</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">STH_federation_council.102</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.400.html"><code>STH_federation_council.400</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>recently_shared_all_tech</code></p>
+
+<h2>Option 11 of 13: Coalition Outreach.</h2>
+
+<p>Button text key: <code>STH_policy.999.coalition_outreach</code></p>
+
+<p><strong>Tooltip:</strong> <em>Review known Coalition members and attempt to draw one away from their current bloc.</em> (key <code>STH_policy.999.coalition_outreach.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is a normal country</li>
+  <li>Is not an Assimilator</li>
+  <li>Is independent</li>
+  <li>Has communications with The root scope</li>
+  <li>Has Federation: <strong>yes</strong></li>
+  <li>Is not federation leader</li>
+  <li>Is at peace</li>
+  <li><strong>Not:</strong> Is the same as The root scope</li>
+  <li><strong>Not:</strong> Is In Federation With: Root</li>
+  <li><strong>Not:</strong> Country flag <em>"coalition_outreach_recent_offer:@Root"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Politicking</strong></li>
+<li>Is not an Assimilator</li>
+<li>Is independent</li>
+<li>Is at peace</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.110.html">STH_policy.110</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.110.html">Coalition Realignment</a> (<code>STH_policy.110</code>)</li>
+</ul>
+
+<h2>Option 12 of 13: Return to Previous Menu.</h2>
+
+<p>Button text key: <code>STH_federation_council.102.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Country flag <em>"theFederation_came_from_90"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">theFederation.90</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>)</li>
+</ul>
+
+<h2>Option 13 of 13: Bring Council Session to an end.</h2>
+
+<p>Button text key: <code>STH_federation_council.1.z</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"federation_council_country_in_session"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (13)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.101.html"><code>STH_federation_council.101</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>) - via option 5 "Reclaim systems from Member Worlds.", option 6 "Request War Support.", option 10 "Share all Tech with Member Worlds."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>) - via option 4 "Federation Council Menu."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>) - via option 10 "Address the Federation Council directly."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.180.html">Update the Federation Flag</a> (<code>theFederation.180</code>) - via option 8 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1200.html">Manage Member World</a> (<code>theFederation.1200</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">Manage Member World</a> (<code>theFederation.1201</code>) - via option 12 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1205.html">Upgrade Fleet Potential</a> (<code>theFederation.1205</code>) - via option 6 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1206.html">Upgrade Fleet Potential</a> (<code>theFederation.1206</code>) - via option 6 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1208.html">Share Technology</a> (<code>theFederation.1208</code>) - via option 2 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1210.html">Transfer Starbase</a> (<code>theFederation.1210</code>) - via option 2 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1212.html">Rid Member World of Crime</a> (<code>theFederation.1212</code>) - via option 3 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1220.html">Fund Building Development</a> (<code>theFederation.1220</code>) - via option 11 "Back."</li>
+</ul>
+
+<h2>Triggers (10)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>) - from option 5, option 6, option 10</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.110.html">Federation Council Session</a> (<code>STH_federation_council.110</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.111.html">Federation Council Session</a> (<code>STH_federation_council.111</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.400.html"><code>STH_federation_council.400</code></a> - from option 10</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_onaction.550.html"><code>STH_onaction.550</code></a> - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.10.html">Galactic Politics</a> (<code>STH_policy.10</code>) - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.110.html">Coalition Realignment</a> (<code>STH_policy.110</code>) - from option 11</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>) - from option 12</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.180.html">Update the Federation Flag</a> (<code>theFederation.180</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1200.html">Manage Member World</a> (<code>theFederation.1200</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 9.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>federation_council_country_cooldown</code>, <code>federation_council_country_in_session</code>, <code>gamma_missions_recalled</code>, <code>recently_shared_all_tech</code>, <code>sth_expedition_recalled</code>, <code>ufp_peace_member</code>, <code>ufp_war_member</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

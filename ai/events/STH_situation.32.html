@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ship has been Sabotaged - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_situation.32.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ship has been Sabotaged</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_situation.32</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-situation.html">Events &gt; STH_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_situation&amp;selectedEvent=STH_situation.32">https://www.stnewhorizons.org/events.html?namespace=STH_situation&amp;selectedEvent=STH_situation.32</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_situation</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Ship has been Sabotaged (text key <code>STH_situation.32.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_exploding_ship</code> (<a href="https://www.stnewhorizons.org/pictures/exploding_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_situation_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>We have received reports that [target_ship.GetName] has suffered a massive explosion whilst on patrol, the ship had recently picked up a trading party from the Gamma Quadrant, who appears to have vanished in the accident.</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>We have gotten word that [target_ship.GetName] has suffered serious engine damage whilst on duty, the ship had recently taken onboard a new engineering team to test a number of improvements to the Warp Drive.</p>
+
+<p>Strangely Starfleet security can find no trace of the team or any record of them leaving their previous location.</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>We have received an alarming report from one of our monitoring stations, the [target_ship.GetName] appears to have suffered a warp core malfunction whilst in transit, resulting in the loss of most of the crew.</p>
+
+<p>The ship was only recently under repair and refit passing its checks with flying colours.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Nor-Class Station</strong></li>
+        <li>Ship size is <strong>Deep Space Station</strong></li></ul></li></ul></li>
+    <li><strong>Weights:</strong><ul>
+      <li><code>base = 1</code></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1000</code></li>
+        <li>Ship flag <em>"recent_travel_to_gamma_quad"</em> is set</li></ul></li></ul></li>
+    <li>Remember this as target <em>"target_ship"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>How could this have happened?</li>
+<li>How could this have happened?</li>
+<li>How could this have happened?</li>
+</ol>
+
+<h2>Option 1 of 3: How could this have happened?</h2>
+
+<p>Button text key: <code>STH_situation.32.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Situation Flag: STH Situation.31 A</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Target "target ship":</strong><ul>
+    <li>+0.75 Reduce Hp Percent</li></ul></li></ul></li>
+<li>+10 Add Situation Progress</li>
+</ul>
+
+<h2>Option 2 of 3: How could this have happened?</h2>
+
+<p>Button text key: <code>STH_situation.32.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Situation Flag: STH Situation.31 B</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Target "target ship":</strong><ul>
+    <li>Apply modifier <strong>"Disabled Systems"</strong> for 180 days</li></ul></li></ul></li>
+<li>+5 Add Situation Progress</li>
+</ul>
+
+<h2>Option 3 of 3: How could this have happened?</h2>
+
+<p>Button text key: <code>STH_situation.32.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Situation Flag: STH Situation.31 C</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Target "target ship":</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>The leader exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Unassign leader</li></ul></li></ul></li>
+    <li>Destroy Ship: This</li></ul></li></ul></li>
+<li>+20 Add Situation Progress</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

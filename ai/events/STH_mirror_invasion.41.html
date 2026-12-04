@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Broken Mirror - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.41.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Broken Mirror</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_mirror_invasion.41</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirror-invasion.html">Events &gt; STH_mirror_invasion</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&amp;selectedEvent=STH_mirror_invasion.41">https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&amp;selectedEvent=STH_mirror_invasion.41</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_mirror_invasion</code> (faction: mirror, category: misc, 44 events)</li>
+<li><strong>Title:</strong> Broken Mirror (text key <code>STH_mirror_invasion.41.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>tholian_room</code></li>
+<li><strong>Source file:</strong> <code>STH_mirror_invasion_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>[Root.GetRulerTitle] [Root.Leader.GetName]... My name is [From.GetName] and we represent the Tholian Assembly from the Other Side, a cruel dimension that we have been imprisoned within.</p>
+
+<p>To get straight to the point I am in command of a Tholian battle fleet.</p>
+
+<p>We have shifted an entire lattice node into this universe, our staging post to reunite the lattice and exterminate all threats to it.</p>
+
+<p>If you attempt to stop us your death will be swift.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"tholian_vanguard_leader_met"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Well [Root.GetRulerTitle], the time has passed. The lattice calls for your extermination.</p>
+
+<p>We have shifted an entire world into this universe, our first step to reuniting the lattice.</p>
+
+<p>Any efforts to stop us will be met with death.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"tholian_vanguard_leader_met"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "mirror tholian" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "mirror tholian":</strong><ul>
+    <li>Set country flag <em>"mirror_universe_invasion_force"</em></li>
+    <li><strong>Add Casus Belli:</strong><ul>
+      <li>Type: Cb Total Conquest</li>
+      <li>Who: Root</li>
+      <li><code>days = 10000</code></li></ul></li>
+    <li><strong>Declare War:</strong><ul>
+      <li><strong>Target:</strong> root</li>
+      <li>Name: Mirror Universe Invasion</li>
+      <li>Attacker War Goal: Wg Total Conquest</li></ul></li></ul></li>
+  <li><strong>Add Casus Belli:</strong><ul>
+    <li>Type: Cb Universe Defence</li>
+    <li>Who: Event Target:Mirror Tholian</li>
+    <li><code>days = 10000</code></li></ul></li>
+  <li><strong>Set War Goal:</strong><ul>
+    <li>Type: Wg Universe Defence</li>
+    <li><strong>Target:</strong> root</li>
+    <li>Enemy: Event Target:Mirror Tholian</li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Target "tholian vanguard":</strong><ul>
+    <li>Set country flag <em>"mirror_universe_invasion_force"</em></li>
+    <li><strong>Add Casus Belli:</strong><ul>
+      <li>Type: Cb Total Conquest</li>
+      <li>Who: Root</li>
+      <li><code>days = 10000</code></li></ul></li>
+    <li><strong>Declare War:</strong><ul>
+      <li><strong>Target:</strong> root</li>
+      <li>Name: Mirror Universe Invasion</li>
+      <li>Attacker War Goal: Wg Total Conquest</li></ul></li></ul></li>
+  <li><strong>Add Casus Belli:</strong><ul>
+    <li>Type: Cb Universe Defence</li>
+    <li>Who: Event Target:Tholian Vanguard</li>
+    <li><code>days = 10000</code></li></ul></li>
+  <li><strong>Set War Goal:</strong><ul>
+    <li>Type: Wg Universe Defence</li>
+    <li><strong>Target:</strong> root</li>
+    <li>Enemy: Event Target:Tholian Vanguard</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Why have you come here?</li>
+<li>Surely we can negotiate?</li>
+<li>It's war then.</li>
+<li>Let us discuss terms of surrender.</li>
+</ol>
+
+<h2>Option 1 of 4: Why have you come here?</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.41.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Why? To take your worlds and break your ships of course. Surrender now, and perhaps some of you may serve us as subjects of the Alliance. Fight and you will die gloriously.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 4: Surely we can negotiate?</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.41.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I will gladly negotiate your surrender.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 4: It's war then.</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.41.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I expected no less. I shall very much enjoy your execution. Rest assured it will be screened to those few of your citizens who will survive our onslaught.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has communications with The root scope</li>
+      <li>Is a normal country</li>
+      <li>Has Normal Events: <strong>yes</strong></li>
+      <li><strong>None of these:</strong><ul>
+        <li>The overlord exists</li>
+        <li>Is the same as The root scope</li>
+        <li>Is the same as Target "tholian vanguard"</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.42.html">STH_mirror_invasion.42</a> after 7 days (random delay up to 3 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.42.html">Broken Mirror</a> (<code>STH_mirror_invasion.42</code>)</li>
+</ul>
+
+<h2>Option 4 of 4: Let us discuss terms of surrender.</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.41.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"tholian_assembly"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You surprise me [Root.GetRulerTitle]. Perhaps you might serve the Alliance yet. The terms are unconditional. Accept that and you may live.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mirror tholian":</strong><ul>
+    <li>Transfer ownership to: Target "tholian assembly"</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.40.html">Broken Mirror</a> (<code>STH_mirror_invasion.40</code>) - via option 1 "On screen."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.42.html">Broken Mirror</a> (<code>STH_mirror_invasion.42</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 13.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1000.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.1000</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.1</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.0.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.0</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.40.html">Broken Mirror</a> (<code>STH_mirror_invasion.40</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.41.html">Broken Mirror</a> (<code>STH_mirror_invasion.41</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>mirror_universe_invasion_force</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

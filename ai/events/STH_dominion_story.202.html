@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Review Incursion Policy - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.202.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Review Incursion Policy</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.202</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.202">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.202</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> Review Incursion Policy (text key <code>STH_dominion_story.202.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_dominion_ship</code> (<a href="https://www.stnewhorizons.org/pictures/dominion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>It is time to review our policy on the continued incursions into the Gamma Quadrant, we can target the vessels using the Idran anomaly or we can invest in other efforts, the decision is yours wise Founder.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"the_dominion"</em> is set</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Continue the tactic.</li>
+<li>Cancel the policy.</li>
+</ol>
+
+<h2>Option 1 of 2: Continue the tactic.</h2>
+
+<p>Button text key: <code>STH_dominion_story.202.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Global flag <em>"sth_gamma_quadrant_1"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove global flag <em>"sth_gamma_quadrant_1"</em></li>
+</ul>
+
+<h2>Option 2 of 2: Cancel the policy.</h2>
+
+<p>Button text key: <code>STH_dominion_story.202.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"sth_gamma_quadrant_1"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set global flag <em>"sth_gamma_quadrant_1"</em></li>
+<li>Remove country flag <em>"wormhole_target_set"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_gamma_quadrant_1</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.201.html">Incursion into the Gamma Quadrant</a> (<code>STH_dominion_story.201</code>) - via option 1 "Target the vessels.", option 3 "They pose no threat to the Dominion."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.html"><code>STH_dominion_story.200</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.html"><code>STH_dominion_story.200</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.201.html">Incursion into the Gamma Quadrant</a> (<code>STH_dominion_story.201</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.202.html">Review Incursion Policy</a> (<code>STH_dominion_story.202</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_gamma_quadrant_1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>action.24 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/action.24.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>action.24</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>action.24</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/action.html">Events &gt; action</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.24">https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.24</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>action</code> (faction: generic, category: misc, 78 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>on_action_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class M-H (Torrid)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"desert_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"desert_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class M (Tropical)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"tropical_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"tropical_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class M (Arid)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"arid_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"arid_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"continental_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"continental_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class O (Pelagic)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"ocean_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"ocean_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class L (Marginal)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"tundra_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"tundra_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class M-P (Polar)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"arctic_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"arctic_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class M (Alpine)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"alpine_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"alpine_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class M (Savanna)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"savannah_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"savannah_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class G (Primal)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"pc_g_class_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"pc_g_class_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>The Great Link</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"pc_thegreatlink_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"pc_thegreatlink_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class F (Geocrystalline)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"pc_f_class_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"pc_f_class_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class Y (Demon)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"pc_y_class_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"pc_y_class_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class X (Chthonian)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"pc_x_class_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"pc_x_class_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class E (Geoplastic)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"pc_class_e_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"pc_class_e_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class N (Cold Reducing)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"pc_class_n_titan_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"pc_class_n_titan_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class Z (Mechanical)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"pc_machine_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"pc_machine_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Cybrex</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"pc_cybrex_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"pc_cybrex_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class J (Gas Giant)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"gas_giant_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"gas_giant_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class I (Ice Giant)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"pc_i_class_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"pc_i_class_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class S (Gas Supergiant)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"pc_s_class_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"pc_s_class_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class U (Gas Ultragiant)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"pc_u_class_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"pc_u_class_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class D (Asteroid)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"asteroid_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"asteroid_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class A (Geoactive)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"molten_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"molten_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class D (Geomorteus)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"barren_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"barren_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class C (Geoinactive)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"barren_cold_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"barren_cold_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class Z (Irradiated)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"nuked_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"nuked_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class N (Hot Reducing)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"toxic_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"toxic_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class D (Dwarf Planet)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"frozen_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"frozen_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Shielded Planet</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"shielded_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"shielded_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>AI planet</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"ai_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"ai_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Infested planet</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"infested_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"infested_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class UF (Fluidic Giant)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"fluidic_gas_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"fluidic_gas_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class BIO (Bio-World)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"bio_world_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"bio_world_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Proto Bio-Mass</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"proto_bio_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"proto_bio_surveyed"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Planet class is <strong>Class M (Gaia)</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"gaia_surveyed"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"gaia_surveyed"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ai_surveyed</code>, <code>alpine_surveyed</code>, <code>arctic_surveyed</code>, <code>arid_surveyed</code>, <code>asteroid_surveyed</code>, <code>barren_cold_surveyed</code>, <code>barren_surveyed</code>, <code>bio_world_surveyed</code>, <code>continental_surveyed</code>, <code>desert_surveyed</code>, <code>fluidic_gas_surveyed</code>, <code>frozen_surveyed</code>, <code>gaia_surveyed</code>, <code>gas_giant_surveyed</code>, <code>infested_surveyed</code>, <code>molten_surveyed</code>, <code>nuked_surveyed</code>, <code>ocean_surveyed</code>, <code>pc_class_e_surveyed</code>, <code>pc_class_n_titan_surveyed</code>, <code>pc_cybrex_surveyed</code>, <code>pc_f_class_surveyed</code>, <code>pc_g_class_surveyed</code>, <code>pc_i_class_surveyed</code>, <code>pc_machine_surveyed</code>, <code>pc_s_class_surveyed</code>, <code>pc_thegreatlink_surveyed</code>, <code>pc_u_class_surveyed</code>, <code>pc_x_class_surveyed</code>, <code>pc_y_class_surveyed</code>, <code>proto_bio_surveyed</code>, <code>savannah_surveyed</code>, <code>shielded_surveyed</code>, <code>toxic_surveyed</code>, <code>tropical_surveyed</code>, <code>tundra_surveyed</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

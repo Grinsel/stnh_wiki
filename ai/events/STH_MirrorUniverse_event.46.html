@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>New Leadership - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.46.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>New Leadership</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_event.46</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.html">Events &gt; STH_MirrorUniverse_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.46">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.46</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_event</code> (faction: mirror, category: misc, 98 events)</li>
+<li><strong>Title:</strong> New Leadership (text key <code>STH_MirrorUniverse_event.46.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_empire_fleet</code> (<a href="https://www.stnewhorizons.org/pictures/empire_fleet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetLeaderName] ordered the Defiant to target Imperial Starfleet Command and commanded that the Admiralty either submit to [Root.Leader.GetHerHis] rule or be destroyed. Naturally, they refused and ordered the planet's defence grid be turned against the Defiant.</p>
+
+<p>[Root.GetLeaderName] managed to evade Earth's defences and beamed down to the Imperial Palace to challenge [terran_empire.GetRulerTitle] [terran_empire.GetRulerName] for the throne. The [terran_empire.GetRulerTitle]'s personal guards tried to stop [Root.GetLeaderName], but [Root.Leader.GetSheHe] managed to defeat the guards and the [terran_empire.GetRulerTitle] as well, becoming the new ruler of the [terran_empire.GetName].</p>
+
+<p>The scientists studying the Defiant believe that it will take many years to fully understand its futuristic technology, and it is unlikely they can do anything in the meantime to rapidly develop any new weapons. However, it is only a matter of time before they do...</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Good times ahead!</li>
+</ol>
+
+<h2>Option 1 of 1: Good times ahead!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.46.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "terran empire":</strong><ul>
+    <li>Remove country flag <em>"alien_rebellion_crisis"</em></li>
+    <li>Set country flag <em>"alien_rebellion_crisis_completed"</em></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Ruler: <strong>yes</strong></li>
+      <li>Show Notification: <strong>no</strong></li>
+      <li>Heir: <strong>yes</strong></li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Ruler: <strong>yes</strong></li>
+      <li>Show Notification: <strong>no</strong></li>
+      <li>Heir: <strong>no</strong></li></ul></li>
+    <li>Assign leader: Target "defiant leader"</li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Country flag <em>"DefiantFlagshipHeroSuccess"</em> is set</li></ul></li>
+      <li>Is an Earth story empire OR Is Any Starfleet Empire:</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><em><strong>Behind the scenes:</strong></em><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.54.html">STH_MirrorUniverse_event.54</a></li></ul></li></ul></li>
+    <li><strong>Pick a random owned ship:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Ship flag <em>"USS_Defiant"</em> is set</li></ul></li>
+      <li><strong>The fleet:</strong><ul>
+        <li>Remember this as target <em>"defiantFleet"</em></li></ul></li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: USS Defiant</li>
+      <li><strong>Settings:</strong><ul>
+        <li>Can Upgrade: <strong>no</strong></li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Transfer ownership to: The root scope -&gt; The owner</li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: USS Defiant</li>
+          <li>Design: Constitution</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li>Set Location: Event Target:DefiantFleet</li>
+        <li><strong>The newly created ship:</strong><ul>
+          <li>Set ship flag <em>"hero_ship"</em></li>
+          <li>Set ship flag <em>"USS_Defiant"</em></li>
+          <li>Remember this globally as target <em>"USS_Defiant"</em></li></ul></li>
+        <li><strong>Target "defiantFleet":</strong><ul>
+          <li>Delete Fleet: This</li></ul></li>
+        <li>Set fleet flag <em>"TerranUSSDefiant"</em></li>
+        <li>Set fleet flag <em>"flag_ship"</em></li>
+        <li>Remember this globally as target <em>"USS_Defiant"</em></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>End event chain: <em>"capture_defiant_chain"</em></li>
+  <li>Remove country flag <em>"DefiantChainActive"</em></li>
+  <li>Set country flag <em>"drydock_fed_hero_ship_constitution"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.54.html">The Mirror Darkens</a> (<code>STH_MirrorUniverse_event.54</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>alien_rebellion_crisis_completed</code>, <code>drydock_fed_hero_ship_constitution</code>, <code>flag_ship</code>, <code>hero_ship</code>, <code>TerranUSSDefiant</code>, <code>USS_Defiant</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.54.html">The Mirror Darkens</a> (<code>STH_MirrorUniverse_event.54</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.38.html">Future Imperfect</a> (<code>STH_MirrorUniverse_event.38</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.38.html">Future Imperfect</a> (<code>STH_MirrorUniverse_event.38</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.39.html">Crush the Rebellion</a> (<code>STH_MirrorUniverse_event.39</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.43.html">Bright Future Ahead</a> (<code>STH_MirrorUniverse_event.43</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.54.html">The Mirror Darkens</a> (<code>STH_MirrorUniverse_event.54</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.40.html">Rebellion Crushed</a> (<code>STH_MirrorUniverse_event.40</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.46.html">New Leadership</a> (<code>STH_MirrorUniverse_event.46</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>capture_defiant_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_defiant_in_base2</code></li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_event_chains.txt</code></li>
+<li><strong>Other events referring to it (17):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.html">Last Hope</a> (<code>STH_MirrorUniverse_event.5</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.7</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.8.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.8</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.12.html">No Deal</a> (<code>STH_MirrorUniverse_event.12</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.13.html">Shattered</a> (<code>STH_MirrorUniverse_event.13</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.15.html">Shattered Hopes</a> (<code>STH_MirrorUniverse_event.15</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.16.html">Shattered Hopes</a> (<code>STH_MirrorUniverse_event.16</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.31.html">Alien Victory</a> (<code>STH_MirrorUniverse_event.31</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.33.html">Alien Victory</a> (<code>STH_MirrorUniverse_event.33</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.html">New Intelligence</a> (<code>STH_MirrorUniverse_event.35</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.36.html">Upgrade Denied</a> (<code>STH_MirrorUniverse_event.36</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.37.html">Rebel Resolve</a> (<code>STH_MirrorUniverse_event.37</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.40.html">Rebellion Crushed</a> (<code>STH_MirrorUniverse_event.40</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.43.html">Bright Future Ahead</a> (<code>STH_MirrorUniverse_event.43</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.44.html">Upgrade Denied</a> (<code>STH_MirrorUniverse_event.44</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.45.html">Failed Insurrection</a> (<code>STH_MirrorUniverse_event.45</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.47.html">Failed Future</a> (<code>STH_MirrorUniverse_event.47</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>alien_rebellion_crisis_completed</code>, <code>drydock_fed_hero_ship_constitution</code>, <code>flag_ship</code>, <code>hero_ship</code>, <code>TerranUSSDefiant</code>, <code>USS_Defiant</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

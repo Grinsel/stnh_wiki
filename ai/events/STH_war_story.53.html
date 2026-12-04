@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Battle of [planet_cheron.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_war_story.53.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Battle of [planet_cheron.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_war_story.53</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-war-story.html">Events &gt; STH_war_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_war_story&amp;selectedEvent=STH_war_story.53">https://www.stnewhorizons.org/events.html?namespace=STH_war_story&amp;selectedEvent=STH_war_story.53</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_war_story</code> (faction: generic, category: story, 88 events)</li>
+<li><strong>Title:</strong> Battle of [planet_cheron.GetName] (text key <code>STH_war_story.53.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_war_story_events.txt</code></li>
+</ul>
+
+<h2>Description (6 variants)</h2>
+
+<p>The event text has 6 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 6</h2>
+
+<p>The operational picture around [planet_cheron.GetName] has been refined by Aenar-assisted pattern analysis supplied through the Andorian delegation. Starfleet cannot wholly account for the confidence of the projections, but the resulting attack windows and staging estimates are too coherent to ignore. If the Romulans truly mean to launch their next great blow from [planet_cheron.GetName], then we may now reach them before they are ready.</p>
+
+<h2>Description variant 2 of 6</h2>
+
+<p>The Andorian review has hardened Starfleet's confidence. By comparing frontier reports, sensor gaps, and convoy timing, their officers believe the Romulans are using [planet_cheron.GetName] as a more substantial staging point than previously thought. Their findings do not demand reckless action, but they do argue that the Federation now has a clearer target than at any point since the war began.</p>
+
+<h2>Description variant 3 of 6</h2>
+
+<p>The Council has authorised a rapid strike on [planet_cheron.GetName]. Starfleet believes the Romulans are concentrating forces there in preparation for a major offensive, and that only bold action now can break their momentum before it reaches [Root.capital_scope.GetName].</p>
+
+<p>If we move quickly, victory at [planet_cheron.GetName] may shift the whole war.</p>
+
+<h2>Description variant 4 of 6</h2>
+
+<p>After days of analysis and debate, Starfleet Intelligence is confident enough to recommend a measured offensive against [planet_cheron.GetName]. The Romulans appear to be using the world as a staging ground, and a controlled but decisive strike could deny them the initiative without overextending our fleet.</p>
+
+<p>A victory at [planet_cheron.GetName] could reshape the conflict.</p>
+
+<h2>Description variant 5 of 6</h2>
+
+<p>With fleet trains assembled and the frontier reinforced, the Federation is finally ready to move against [planet_cheron.GetName]. If Romulan logistics and staging operations there are as extensive as our officers believe, then a patient and well-supported strike may do more than win a battle: it may force the Star Empire to reconsider the war itself.</p>
+
+<p>A victory at [planet_cheron.GetName] could be decisive.</p>
+
+<h2>Description variant 6 of 6</h2>
+
+<p>Sirs, as the War against the Romulan's rages on our intelligence services have 'uncovered' strong evidence that the Romulans are using the planet [planet_cheron.GetName] as a massive staging ground to launch a full-scale offensive against [Root.capital_scope.GetName] in a bid to end the war quickly and cripple any chance we may have of launching a counter-offensive.</p>
+
+<p>A victory at [planet_cheron.GetName] could go a long way in winning this war for either side.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is at war with Target "romulan star empire"</li>
+<li>Is player-controlled</li>
+<li><strong>Not:</strong> Global flag <em>"battle_of_cheron_started"</em> is set</li>
+<li><strong>Not:</strong> Global flag <em>"battle_of_cheron_finished"</em> is set</li>
+<li><strong>Not:</strong> Global flag <em>"battle_of_cheron_resolved"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Not:</strong> Leader Class: Scientist</li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 100</code></li>
+      <li>Is Military Leader: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Remember this as target <em>"ufp_security_expert"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Galaxy Planet:</strong><ul>
+    <li>Has Carrier Flag: Planet Cheron</li>
+    <li>Is owned by Target "romulan star empire" OR Is owned by Target "garidian republic"</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Planet Cheron</li></ul></li>
+    <li>Remember this globally as target <em>"planet_cheron"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not the capital</li>
+      <li>Is owned by Target "romulan star empire"</li></ul></li>
+    <li>Remember this globally as target <em>"planet_cheron"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Prepare an attack.</li>
+<li>It is too risky.</li>
+</ol>
+
+<h2>Option 1 of 2: Prepare an attack.</h2>
+
+<p>Button text key: <code>STH_war_story.53.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Battle of [planet_cheron.GetName]</li>
+  <li>Location: Event Target:Planet Cheron</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: It is too risky.</h2>
+
+<p>Button text key: <code>STH_war_story.53.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.128.html">STH_war_story.128</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.128.html">Cheron Held in Reserve</a> (<code>STH_war_story.128</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.112.html"><code>STH_war_story.112</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.128.html">Cheron Held in Reserve</a> (<code>STH_war_story.128</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 34 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.41.html">Failed to Defend our Planet</a> (<code>STH_war_story.41</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.41.html">Failed to Defend our Planet</a> (<code>STH_war_story.41</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.43.html">Weak Federation</a> (<code>STH_war_story.43</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.44.html">Romulans Declare War</a> (<code>STH_war_story.44</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.110.html">Federation War Council</a> (<code>STH_war_story.110</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.112.html"><code>STH_war_story.112</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.53.html">Battle of [planet_cheron.GetName]</a> (<code>STH_war_story.53</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

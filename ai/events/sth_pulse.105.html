@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_pulse.105 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_pulse.105.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_pulse.105</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_pulse.105</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-pulse.html">Events &gt; sth_pulse</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_pulse&amp;selectedEvent=sth_pulse.105">https://www.stnewhorizons.org/events.html?namespace=sth_pulse&amp;selectedEvent=sth_pulse.105</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_pulse</code> (faction: generic, category: misc, 37 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_pulse_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Minor Country: OR Is Medium Country: OR Has valid civic: <strong>Domestic Focus</strong></li>
+<li>Is independent</li>
+<li>Is not an Assimilator</li>
+<li>Is Undine Empire: <strong>no</strong></li>
+<li>Is AI-controlled</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country type is <strong>Extradimensional</strong></li>
+  <li>Country type is <strong>Extradimensional 2</strong></li>
+  <li>Country type is <strong>Extradimensional 3</strong></li>
+  <li>Country type is <strong>Portal Holder</strong></li>
+  <li>Country flag <em>"unbidden"</em> is set</li>
+  <li>Country flag <em>"andromeda_invaders"</em> is set</li>
+  <li>Country flag <em>"andromeda_vanguard_attack_country"</em> is set</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"recentDemotion"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has communications with The root scope</li>
+    <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.106.html">sth_pulse.106</a> after 2 days</li></ul></li>
+<li>Set Country Type: Fail text</li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has valid civic: <strong>Domestic Focus</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Force Remove Civic: Domestic Focus</li></ul></li>
+<li>Set country flag <em>"recentPromotion"</em> (720 days)</li>
+<li>+0.0005 Create Fleet From Naval Cap</li>
+<li>Gain Minerals +2000, Alloys +2000, Energy Credits +2000, Food +1000, Supplies +1000, Influence +100, Unity +250, Trained Officers +100, Dilithium +50</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_pulse.106.html">[From.GetName] Expansionism</a> (<code>sth_pulse.106</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.105.html"><code>sth_pulse.105</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.105.html"><code>sth_pulse.105</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.106.html">[From.GetName] Expansionism</a> (<code>sth_pulse.106</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recentPromotion</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

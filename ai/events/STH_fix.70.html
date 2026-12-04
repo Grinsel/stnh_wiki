@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_fix.70 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_fix.70.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_fix.70</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_fix.70</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-fix.html">Events &gt; STH_fix</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_fix&amp;selectedEvent=STH_fix.70">https://www.stnewhorizons.org/events.html?namespace=STH_fix&amp;selectedEvent=STH_fix.70</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_fix</code> (faction: generic, category: misc, 241 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_fixes.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Mizar</li></ul></li>
+  <li>Change Pc: Class M-P (Polar)</li>
+  <li>Apply modifier <strong>"Class M (Tundra)"</strong> for -1 days</li>
+  <li><strong>Create a new species:</strong><ul>
+    <li>Name: Mizarian</li>
+    <li>Class: MIZ</li>
+    <li>Portrait: Mizarian</li>
+    <li>Homeworld: THIS</li>
+    <li>Namelist: Mizarian</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Agrarian</li>
+      <li>Trait: Thrifty</li>
+      <li>Trait: Extreme Pacifism</li>
+      <li>Ideal Planet Class: Class M-P (Polar)</li></ul></li></ul></li>
+  <li><strong>Last Created Species:</strong><ul>
+    <li>Remember this globally as target <em>"mizarSpecies"</em></li></ul></li>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: The Mizar Peace Council</li>
+    <li><strong>Civics:</strong><ul>
+      <li>Civic: Opportunistic Traders</li>
+      <li>Civic: The Art of the Surrender</li></ul></li>
+    <li>Authority: Democratic</li>
+    <li>Species: Event Target:MizarSpecies</li>
+    <li>Origin: Galactic Explorers</li>
+    <li><strong>Ethos:</strong><ul>
+      <li>Ethic: Egalitarian</li>
+      <li>Ethic: Fanatic Pacifist</li></ul></li>
+    <li>Type: Warp Capable</li>
+    <li><strong>Flag:</strong><ul>
+      <li><strong>Icon:</strong><ul>
+        <li>Category: Trek</li>
+        <li>File: Mizar.Dds</li></ul></li>
+      <li><strong>Background:</strong><ul>
+        <li>Category: Backgrounds</li>
+        <li>File: Circle Tall.Dds</li></ul></li>
+      <li><strong>Colors:</strong><ul>
+        <li>customcolor1515</li>
+        <li>customcolor1693</li>
+        <li>null</li>
+        <li>null</li></ul></li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Graphical Culture: Industrial 01</li>
+      <li>Set country flag <em>"warpcapable_age"</em></li>
+      <li>Set country flag <em>"mizar_council_of_peace"</em></li>
+      <li>Set Pre Ftl Age: Warp-capable Age</li>
+      <li>Remember this globally as target <em>"mizar_council_of_peace"</em></li></ul></li></ul></li>
+  <li>Transfer ownership to: Target "mizar council of peace"</li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Space Station</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "mizar council of peace"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Space Station</li>
+        <li>Design: NAME Space Station</li></ul></li>
+      <li>Set Location: Previous</li></ul></li></ul></li>
+  <li><strong>Generate Starting Pops:</strong><ul>
+    <li>+5500 Pops Species 1</li>
+    <li>Pops Ethic 1: Pacifist</li></ul></li>
+  <li>Build: <strong>Regional Capitals</strong></li>
+  <li>Build: <strong>Basic Factories</strong></li>
+  <li>Rename to <strong>"Mizar III"</strong></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>mizar_council_of_peace</code>, <code>warpcapable_age</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

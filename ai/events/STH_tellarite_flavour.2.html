@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Debate - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Debate</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tellarite_flavour.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tellarite-flavour.html">Events &gt; STH_tellarite_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_flavour&amp;selectedEvent=STH_tellarite_flavour.2">https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_flavour&amp;selectedEvent=STH_tellarite_flavour.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tellarite_flavour</code> (faction: generic, category: misc, 7 events)</li>
+<li><strong>Title:</strong> The Debate (text key <code>STH_tellarite_flavour.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_tellariteCaptain</code> (<a href="https://www.stnewhorizons.org/pictures/tellariteCaptain.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tellarite_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A week has passed and the computer simulation has provided the result. The Science Officer holds a pad while addressing the bridge.</p>
+
+<p>'The programme shows both sides have valid arguments, but the majority of the data supports the Captain's position.'</p>
+
+<p>Proudly displaying the data, Captain [officer.GetName] silences [officer.GetHerHis] critics and sends the crew scurrying back to work.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"officer"</em></li>
+  <li>Set leader flag <em>"hadDebate"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>The Captain is always right.</li>
+</ol>
+
+<h2>Option 1 of 1: The Captain is always right.</h2>
+
+<p>Button text key: <code>STH_tellarite_flavour.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Gain trait: <strong>Stubborn</strong></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Small Fixed Influence Reward: <strong>yes</strong></li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Society Research</li>
+    <li><code>value = 12</code></li>
+    <li><code>min = 250</code></li>
+    <li><code>max = 100000</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.1.html">The Debate</a> (<code>STH_tellarite_flavour.1</code>) - via option 1 "This will settle it!"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.1.html">The Debate</a> (<code>STH_tellarite_flavour.1</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.1.html">The Debate</a> (<code>STH_tellarite_flavour.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.0.html"><code>STH_tellarite_flavour.0</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.2.html">The Debate</a> (<code>STH_tellarite_flavour.2</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.3.html">The Debate</a> (<code>STH_tellarite_flavour.3</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>hadDebate</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

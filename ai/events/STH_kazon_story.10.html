@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Kazon Freedom - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Kazon Freedom</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_kazon_story.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-kazon-story.html">Events &gt; STH_kazon_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_kazon_story&amp;selectedEvent=STH_kazon_story.10">https://www.stnewhorizons.org/events.html?namespace=STH_kazon_story&amp;selectedEvent=STH_kazon_story.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_kazon_story</code> (faction: kazon, category: story, 6 events)</li>
+<li><strong>Title:</strong> Kazon Freedom (text key <code>STH_kazon_story.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_kazonCruiser</code> (<a href="https://www.stnewhorizons.org/pictures/kazonCruiser.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_kazon_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Too long have the Kazon rotted away under the mastership of the Trabe, they steal what is ours and force us to work the jobs they are too weak to master.</p>
+
+<p>The great Sects have finally become united in a desire to see a free Kazon race, one which the galaxy should fear.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Years passed: at least 20</li>
+<li>Country flag <em>"kazon_sects"</em> is set</li>
+<li>Is a subject/vassal</li>
+<li><strong>The overlord:</strong><ul>
+  <li>Country flag <em>"trabe_alliance"</em> is set</li></ul></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"kazon_freedom_underway"</em> is set</li>
+  <li>Country flag <em>"kazon_freedom_rejected"</em> is set</li>
+  <li>Country flag <em>"kazon_freedom_cooldown"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The overlord:</strong><ul>
+  <li>Remember this as target <em>"trabe_alliance"</em></li></ul></li>
+<li><strong>Add Casus Belli:</strong><ul>
+  <li>Type: Cb Subject</li>
+  <li>Who: Event Target:Trabe Alliance</li>
+  <li><code>days = 3600</code></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Time for war.</li>
+<li>Now is not the time.</li>
+<li>We are not strong enough for freedom.</li>
+</ol>
+
+<h2>Option 1 of 3: Time for war.</h2>
+
+<p>Button text key: <code>STH_kazon_story.10.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"kazon_freedom_underway"</em></li>
+<li><strong>Declare War:</strong><ul>
+  <li><strong>Target:</strong> event_target:trabe_alliance</li>
+  <li>Name: Kazon War Of Independence</li>
+  <li>Attacker War Goal: Wg Independence</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"trabe_alliance"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_kazon_story.12.html">STH_kazon_story.12</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li><strong>Blocked</strong> if Is at war</li>
+<li><strong>More likely (x25)</strong> if<ul>
+  <li>Years passed: at least 150</li>
+  <li>Global flag <em>"galactic_war_YES"</em> is set</li></ul></li>
+<li><strong>More likely (x20)</strong> if<ul>
+  <li>Relative power: [{"who":"event_target:trabe_alliance"},{"category":"fleet"},{"value":{"&gt;":"equivalent"}}]</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_kazon_story.12.html">Kazon Freedom</a> (<code>STH_kazon_story.12</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kazon_freedom_underway</code></p>
+
+<h2>Option 2 of 3: Now is not the time.</h2>
+
+<p>Button text key: <code>STH_kazon_story.10.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.html">STH_kazon_story.10</a> after 3600 days</li>
+<li>Set country flag <em>"kazon_freedom_cooldown"</em> (3590 days)</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 95</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.html">Kazon Freedom</a> (<code>STH_kazon_story.10</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kazon_freedom_cooldown</code></p>
+
+<h2>Option 3 of 3: We are not strong enough for freedom.</h2>
+
+<p>Button text key: <code>STH_kazon_story.10.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"kazon_freedom_rejected"</em></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kazon_freedom_rejected</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.html">Kazon Freedom</a> (<code>STH_kazon_story.10</code>) - via option 2 "Now is not the time."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.html">Kazon Freedom</a> (<code>STH_kazon_story.10</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_kazon_story.12.html">Kazon Freedom</a> (<code>STH_kazon_story.12</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.html">Kazon Freedom</a> (<code>STH_kazon_story.10</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.html">Kazon Freedom</a> (<code>STH_kazon_story.10</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_kazon_story.12.html">Kazon Freedom</a> (<code>STH_kazon_story.12</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>kazon_freedom_cooldown</code>, <code>kazon_freedom_rejected</code>, <code>kazon_freedom_underway</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

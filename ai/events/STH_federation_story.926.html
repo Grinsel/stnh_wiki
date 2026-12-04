@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Genesis Planet - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.926.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Genesis Planet</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.926</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.926">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.926</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> The Genesis Planet (text key <code>STH_federation_story.926.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_genesis_planet</code> (<a href="https://www.stnewhorizons.org/pictures/genesis_planet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As the Reliant was destroyed its debris rained down on the lifeless planet below, causing the remains of Genesis to detonate in the planets upper atmosphere. The results are spectacular and as the explosions die down... where there was only lifelessness, the shoots of green growth could be seen all across the planet.</p>
+
+<p>The planet is rapidly transformed from a lifeless rock to a vibrant world full of life.</p>
+
+<p>Genesis works.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Wok Planet</li></ul></li>
+  <li>Change Pc: Class M (Gaia)</li>
+  <li>Rename to <strong>"Genesis Planet"</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This is a miracle.</li>
+</ol>
+
+<h2>Option 1 of 1: This is a miracle.</h2>
+
+<p>Button text key: <code>STH_federation_story.926.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>70:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10000</code></li>
+      <li>Global flag <em>"STH_canon_mode_on"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.929.html">STH_federation_story.929</a> after 7 days</li></ul></li>
+  <li><strong>30:</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has communications with The root scope</li>
+      <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.927.html">STH_federation_story.927</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.927.html">The Genesis Planet</a> (<code>STH_federation_story.927</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.929.html">Reliant Salvageable</a> (<code>STH_federation_story.929</code>)</li>
+</ul>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.924.html">Abandon Ship</a> (<code>STH_federation_story.924</code>) - via option 1 "The threat is over."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.925.html">Of all the souls [wrath_of_khan_2.GetName] was the most human</a> (<code>STH_federation_story.925</code>) - via option 1 "Their sacrifice is not in vain."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.928.html">Or the one</a> (<code>STH_federation_story.928</code>) - via option 1 "Well done."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.927.html">The Genesis Planet</a> (<code>STH_federation_story.927</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.929.html">Reliant Salvageable</a> (<code>STH_federation_story.929</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.923.html">I Have Been...And Always Shall Be... Your Friend.</a> (<code>STH_federation_story.923</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.923.html">I Have Been...And Always Shall Be... Your Friend.</a> (<code>STH_federation_story.923</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.924.html">Abandon Ship</a> (<code>STH_federation_story.924</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.925.html">Of all the souls [wrath_of_khan_2.GetName] was the most human</a> (<code>STH_federation_story.925</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.928.html">Or the one</a> (<code>STH_federation_story.928</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.926.html">The Genesis Planet</a> (<code>STH_federation_story.926</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.927.html">The Genesis Planet</a> (<code>STH_federation_story.927</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.929.html">Reliant Salvageable</a> (<code>STH_federation_story.929</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

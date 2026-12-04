@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_federation_story.1014 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_federation_story.1014</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.1014</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1014">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1014</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>65:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li>Global flag <em>"galactic_war_YES"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 5</code></li>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader flag <em>"jamesKirk"</em> is set</li>
+        <li>Has trait <strong>Leader is Escorting a Diplomat</strong></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 5</code></li>
+      <li>Country flag <em>"vi_tuc_reaction_good"</em> is set</li></ul></li>
+    <li>Set country flag <em>"chancellor_killed"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1015.html">STH_federation_story.1015</a></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+      <li>Set country flag <em>"chancellor_killed"</em></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1015.html">STH_federation_story.1015</a></li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 2</code></li>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader flag <em>"jamesKirk"</em> is set</li>
+        <li>Has trait <strong>Leader is Escorting a Diplomat</strong></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 5</code></li>
+      <li>Country flag <em>"vi_tuc_reaction_good"</em> is set</li></ul></li>
+    <li>Set country flag <em>"daughter_killed"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1015.html">STH_federation_story.1015</a></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+      <li>Set country flag <em>"daughter_killed"</em></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1015.html">STH_federation_story.1015</a></li></ul></li></ul></li>
+  <li><strong>5:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 5</code></li>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader flag <em>"jamesKirk"</em> is set</li>
+        <li>Has trait <strong>Leader is Escorting a Diplomat</strong></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 5</code></li>
+      <li>Country flag <em>"vi_tuc_reaction_bad"</em> is set</li></ul></li>
+    <li>Set country flag <em>"vi_murder_prevented"</em></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+      <li>Set country flag <em>"vi_murder_prevented"</em></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1025.html">STH_federation_story.1025</a></li></ul></li></ul></li>
+  <li><strong>5:</strong><ul>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+      <li>Set country flag <em>"vi_murder_prevented"</em></li>
+      <li><strong>Pick a random country:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1027.html">STH_federation_story.1027</a></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1013.html">The Undiscovered Country</a> (<code>STH_federation_story.1013</code>) - via option 1 "Negotiations start first thing in the morning."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1015.html">Klingon Ship attacked</a> (<code>STH_federation_story.1015</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1025.html">Assassination attempt prevented</a> (<code>STH_federation_story.1025</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1027.html">Asassination attempted foiled</a> (<code>STH_federation_story.1027</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 49 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a>; this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.html">A new beginning for the Empire</a> (<code>STH_federation_story.1001</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.html">General Chang</a> (<code>STH_federation_story.1002</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1003.html">A Brave New World</a> (<code>STH_federation_story.1003</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1010.html">The Undiscovered Country</a> (<code>STH_federation_story.1010</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1011.html">Guess who's coming to dinner?</a> (<code>STH_federation_story.1011</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.html">Federation Hospitality</a> (<code>STH_federation_story.1012</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1013.html">The Undiscovered Country</a> (<code>STH_federation_story.1013</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.html"><code>STH_federation_story.1014</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>chancellor_killed</code>, <code>daughter_killed</code>, <code>vi_murder_prevented</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

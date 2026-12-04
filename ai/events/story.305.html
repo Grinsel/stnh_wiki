@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Mining Drone Work Ethic - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/story.305.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Mining Drone Work Ethic</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>story.305</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/story.html">Events &gt; story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.305">https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.305</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>story</code> (faction: generic, category: story, 28 events)</li>
+<li><strong>Title:</strong> Mining Drone Work Ethic (text key <code>story.305.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_mining_station</code> (<a href="https://www.stnewhorizons.org/pictures/mining_station.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>story_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>The ancient mining drones are indeed primitive, but highly specialised. Mining Network Controller subroutines on [Root.Capital.GetName] indicate efficiencies could be improved by adopting several of their extraction techniques buried in the drone's memory cores; however, this could risk damaging the location data of a number of high-value mining targets nearby.</p>
+
+<p>Additionally, analysis has indicated that the drones are not completely passive. They emit signal pings, though extremely infrequently and at a wavelength hard to isolate from background noise. There is no indication of what these signals may be targeting.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is an Assimilator empire</li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>When not posturing with their mining lasers aimed at [Root.GetSpeciesAdj] ships, the drones appear steadfast and dumbly hard-working, hacking away at mineral-poor asteroids for want of something better to do.</p>
+
+<p>What is more interesting is that the drones are not completely silent, contrary to earlier assumptions. They emit signal pings, though extremely infrequently and at a wavelength hard to isolate from background noise. If there is anyone left to receive these pings may be a mystery for another time.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Pacifist</strong> ethic OR Has <strong>Fanatic Pacifist</strong> ethic</li>
+<li>Has Normal Events: <strong>yes</strong></li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>The drones are remarkably efficient at squeezing ever-diminishing returns from rocks [Root.GetSpeciesAdj] miners would have soon discarded, deemed exhausted of all worthwhile mineral content. Our top engineers are working on adapting the drones' methodology for use in the [Root.GetName]'s Mining Networks and Stations which should improve efficiency, effectively lessening energy expenditure.</p>
+
+<p>Of lesser import is the fact that the drones are not completely silent, contrary to previous assumptions. They emit signal pings, though extremely infrequently and at a wavelength hard to isolate from background noise. If there is anyone left to receive these pings may be a mystery for another time.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Materialist</strong> ethic OR Has <strong>Fanatic Materialist</strong> ethic</li>
+<li>Has Normal Events: <strong>yes</strong></li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>The drones and their tireless, endless work of extracting ever-diminishing resources from their local planetoids make for a somewhat dull, but nevertheless informative subject of study. In fact, Mining Networks on [Root.Capital.GetName] could stand to learn a thing or two about maximizing mineral extraction rates while conserving energy.</p>
+
+<p>Additionally, we have found that the drones are not completely silent. They emit signal pings, though extremely infrequently and at a wavelength hard to isolate from background noise. If there is anyone left to receive these pings may be a mystery for another time.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li>Has <strong>Materialist</strong> ethic</li>
+  <li>Has <strong>Fanatic Materialist</strong> ethic</li>
+  <li>Has <strong>Pacifist</strong> ethic</li>
+  <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li>
+<li>Has Normal Events: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Easy prey.</li>
+<li>Fascinating automata.</li>
+</ol>
+
+<h2>Option 1 of 2: Easy prey.</h2>
+
+<p>Button text key: <code>story.305.aa</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply modifier <strong>"Drone Destroyer"</strong> for -1 days</li>
+</ul>
+
+<h2>Option 2 of 2: Fascinating automata.</h2>
+
+<p>Button text key: <code>story.305.bb</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply modifier <strong>"Drone Mining Techniques"</strong> for -1 days</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

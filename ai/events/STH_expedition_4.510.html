@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ship Approaching - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.510.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ship Approaching</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition_4.510</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.html">Events &gt; STH_expedition_4</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.510">https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.510</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition_4</code> (faction: generic, category: misc, 96 events)</li>
+<li><strong>Title:</strong> Ship Approaching (text key <code>STH_expedition_4.510.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>starfleettng_room</code> (<a href="https://www.stnewhorizons.org/pictures/starfleettng_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Captains Log: Captain [sth_expedition_hero_Leader_1.GetName] reporting in from our expedition. Whilst exploring a previously unclaimed region of space we have been approached by a vessel from [expedition_4_tresspass_country.GetName], they have not stated their intentions, but their demeanor is clearly not friendly.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"sth_expedition_recalled"</em> is set</li>
+  <li>Country flag <em>"STH_expedition_4_510_cooldown"</em> is set</li></ul></li>
+<li>Years passed: more than 20</li>
+<li><strong>For any relation where:</strong><ul>
+  <li>Is independent</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country type is <strong>Agency</strong></li>
+    <li>Country type is <strong>Primitive</strong></li>
+    <li>Country type is <strong>Drone</strong></li>
+    <li>Country type is <strong>Crystal</strong></li></ul></li>
+  <li><strong>Opinion Level:</strong><ul>
+    <li>Who: Root</li>
+    <li>Level: at most neutral</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"sth_expedition_hero_Leader_1"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"sth_expedition_hero_Leader_1"</em></li>
+  <li>Remember this as target <em>"expo_leader"</em></li></ul></li>
+<li><strong>Random Relation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is independent</li>
+    <li>Is not an Assimilator</li>
+    <li>Is Undine Empire: <strong>no</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country type is <strong>Agency</strong></li>
+      <li>Country type is <strong>Primitive</strong></li>
+      <li>Country type is <strong>Drone</strong></li>
+      <li>Country type is <strong>Crystal</strong></li></ul></li>
+    <li><strong>Opinion Level:</strong><ul>
+      <li>Who: Root</li>
+      <li>Level: at most neutral</li></ul></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100000</code></li>
+      <li>Has Closed Borders: Root</li></ul></li></ul></li>
+  <li>Set country flag <em>"expedition_4_tresspass_country"</em> (25 days)</li>
+  <li>Remember this as target <em>"expedition_4_tresspass_country"</em></li></ul></li>
+<li>Set country flag <em>"STH_expedition_4_510_cooldown"</em> (90 days)</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Battle stations!</li>
+</ol>
+
+<h2>Option 1 of 1: Battle stations!</h2>
+
+<p>Button text key: <code>STH_expedition.510.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.511.html">STH_expedition_4.511</a> after 1 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>25:</strong><ul>
+      <li>Set country flag <em>"STH_expedition_4_511_a"</em> (5 days)</li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li>Set country flag <em>"STH_expedition_4_511_b"</em> (5 days)</li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li>Set country flag <em>"STH_expedition_4_511_c"</em> (5 days)</li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li>Set country flag <em>"STH_expedition_4_511_d"</em> (5 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.511.html">Inbound Communications</a> (<code>STH_expedition_4.511</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_expedition_4_511_a</code>, <code>STH_expedition_4_511_b</code>, <code>STH_expedition_4_511_c</code>, <code>STH_expedition_4_511_d</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.html"><code>STH_expedition_4.426</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.511.html">Inbound Communications</a> (<code>STH_expedition_4.511</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.html"><code>STH_expedition_4.426</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.html"><code>STH_expedition_4.426</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.510.html">Ship Approaching</a> (<code>STH_expedition_4.510</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>expedition_4_tresspass_country</code>, <code>STH_expedition_4_510_cooldown</code>, <code>STH_expedition_4_511_a</code>, <code>STH_expedition_4_511_b</code>, <code>STH_expedition_4_511_c</code>, <code>STH_expedition_4_511_d</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

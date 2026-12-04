@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Birth of the Galactic Market - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/action.97.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Birth of the Galactic Market</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>action.97</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/action.html">Events &gt; action</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.97">https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.97</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>action</code> (faction: generic, category: misc, 78 events)</li>
+<li><strong>Title:</strong> Birth of the Galactic Market (text key <code>action.97.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_financial_instruments</code> (<a href="https://www.stnewhorizons.org/pictures/financial_instruments.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>on_action_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>De facto galactic trade, unbound by the performance of international diplomacy, has existed since we first discovered that we are not alone in the universe. As new borders are discovered and old ones redrawn across the galaxy, galactic leaders agree that it is time to legitimize this commercial forum so that all may benefit.</p>
+
+<p>In the coming years, independent traders and government agencies will be looking to establish a quasi-centralized hub for galactic commerce. We would surely benefit were this hub to fall within [Root.GetAdj] space, so we can choose to promote one of our worlds for this purpose.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Xenophobe</li>
+  <li>Has authority type <strong>Corporate</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>It is a regrettable fact that we have consistently failed to quash the illicit trade with the xenos. Equally regrettable is that the economic benefits of a largely anonymous forum for trade decoupled from international relations cannot be denied.</p>
+
+<p>In the coming years, independent traders and government agencies will be looking to establish a quasi-centralized hub for galactic commerce. The economic gains from playing host to such a nexus might well outweigh the burden of harboring alien goods, so we can choose to promote one of our worlds for this purpose.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Xenophobe</li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>The customers, clients, and rubes of the galaxy at long last seem ready to accept a quasi-centralized platform for deregulated, mid-scale international commerce.</p>
+
+<p>We can promote one of our worlds to play host to this commercial hub, to maximize potential revenue.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has authority type <strong>Corporate</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"market_nomination_eligible"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Let commerce flow!</li>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 2: Let commerce flow!</h2>
+
+<p>Button text key: <code>action.96.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Unlocks Decision: Nominate for Galactic Market Hub</em> (key <code>enable_decision_market_nomination</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has authority type <strong>Corporate</strong></li>
+</ul>
+
+<h2>Option 2 of 2: Understood.</h2>
+
+<p>Button text key: <code>action.96.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Unlocks Decision: Nominate for Galactic Market Hub</em> (key <code>enable_decision_market_nomination</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has authority type <strong>Corporate</strong></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Tooltip info:</strong><ul>
+  <li><strong>Begin event chain:</strong><ul>
+    <li>Event Chain: Market Founding Chain</li>
+    <li><strong>Target:</strong> this</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/action.96.html">Birth of the Galactic Market</a> (<code>action.96</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/action.96.html">Birth of the Galactic Market</a> (<code>action.96</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/action.96.html">Birth of the Galactic Market</a> (<code>action.96</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/action.97.html">Birth of the Galactic Market</a> (<code>action.97</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/action.98.html"><code>action.98</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/action.99.html">Galactic Market: Established in [market_founder_planet.GetStarName]</a> (<code>action.99</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/action.104.html">Galactic Market: Established in [market_founder_planet.GetStarName]</a> (<code>action.104</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/action.101.html">Galactic Market: Established</a> (<code>action.101</code>)</li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>market_founding_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>GFX_evt_financial_instruments</code></li>
+<li><strong>Source file:</strong> <code>00_event_chains_3.txt</code></li>
+<li><strong>Other events referring to it (2):</strong> <a href="https://www.stnewhorizons.org/ai/events/action.96.html">Birth of the Galactic Market</a> (<code>action.96</code>), <a href="https://www.stnewhorizons.org/ai/events/action.98.html"><code>action.98</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>market_nomination_eligible</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

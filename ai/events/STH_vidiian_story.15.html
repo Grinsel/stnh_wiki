@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_vidiian_story.15 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.15.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_vidiian_story.15</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_vidiian_story.15</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-vidiian-story.html">Events &gt; STH_vidiian_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_vidiian_story&amp;selectedEvent=STH_vidiian_story.15">https://www.stnewhorizons.org/events.html?namespace=STH_vidiian_story&amp;selectedEvent=STH_vidiian_story.15</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_vidiian_story</code> (faction: vidiian, category: story, 12 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_vidiian_story_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remove country flag <em>"phageCureResearchInProgress"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Target "phageCureScientist" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Name:</li>
+    <li>Class: Scientist</li>
+    <li>Species: Owner Species</li>
+    <li>Event Leader: <strong>yes</strong></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"phageCureScientist"</em></li>
+    <li>Set leader flag <em>"phageCureScientist"</em></li>
+    <li>Recruitable: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>199:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.11.html">STH_vidiian_story.11</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Set variable <em>"phageCureAttempts"</em> = [object Object]</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Set variable <em>"phageCureAttempts"</em> = [object Object]</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Set variable <em>"phageCureAttempts"</em> = [object Object]</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Set variable <em>"phageCureAttempts"</em> = [object Object]</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Set variable <em>"phageCureAttempts"</em> = [object Object]</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Set variable <em>"phageCureAttempts"</em> = [object Object]</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Set variable <em>"phageCureAttempts"</em> = [object Object]</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Set variable <em>"phageCureAttempts"</em> = [object Object]</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Years passed: more than 50</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Years passed: more than 100</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Years passed: more than 150</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Years passed: more than 200</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.12.html">STH_vidiian_story.12</a></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>random_list = {
+    199 = {
+        country_event = {
+            id = STH_vidiian_story.11
+            days = 0
+            scopes = {
+                from = event_target:phageCureScientist
+            }
+        }
+    }
+    1 = {
+        modifier = {
+            factor = 2
+            check_variable = {
+                which = phageCureAttempts
+                value &gt; 0
+            }
+        }
+        modifier = {
+            factor = 2
+            check_variable = {
+                which = phageCureAttempts
+                value &gt; 1
+            }
+        }
+        modifier = {
+            factor = 2
+            check_variable = {
+                which = phageCureAttempts
+                value &gt; 5
+            }
+        }
+        modifier = {
+            factor = 2
+            check_variable = {
+                which = phageCureAttempts
+                value &gt; 10
+            }
+        }
+        modifier = {
+            factor = 2
+            check_variable = {
+                which = phageCureAttempts
+                value &gt; 15
+            }
+        }
+        modifier = {
+            factor = 2
+            check_variable = {
+                which = phageCureAttempts
+                value &gt; 20
+            }
+        }
+        modifier = {
+            factor = 2
+            check_variable = {
+                which = phageCureAttempts
+                value &gt; 25
+            }
+        }
+        modifier = {
+            factor = 2
+            check_variable = {
+                which = phageCureAttempts
+                value &gt; 30
+            }
+        }
+        modifier = {
+            factor = 2
+            years_passed &gt; 50
+        }
+        modifier = {
+            factor = 2
+            years_passed &gt; 100
+        }
+        modifier = {
+            factor = 2
+            years_passed &gt; 150
+        }
+        modifier = {
+            factor = 2
+            years_passed &gt; 200
+        }
+        country_event = {
+            id = STH_vidiian_story.12
+            days = 0
+            scopes = {
+                from = event_target:phageCureScientist
+            }
+        }
+    }
+}</code></pre>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.11.html">The Phage</a> (<code>STH_vidiian_story.11</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.12.html">The Phage</a> (<code>STH_vidiian_story.12</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 151 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>); this event is at depth 16.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.11.html">Aunt Adah's Farm</a> (<code>STH_caretaker.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.13.html">An intervention</a> (<code>STH_caretaker.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.14.html">A debt that can never be repaid</a> (<code>STH_caretaker.14</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.15.html"><code>STH_caretaker.15</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.16.html">Incoming Transmission from [delta_quadrant_hostile_1.GetSpeciesName].</a> (<code>STH_caretaker.16</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.21.html"><code>STH_caretaker.21</code></a></li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1000.html">Ship Destroyed</a> (<code>STH_caretaker.1000</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.102.html">Cold Fires - A New Array</a> (<code>STH_caretaker.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.101.html">Cold Fires - A New Array</a> (<code>STH_caretaker.101</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.100.html">Cold Fires</a> (<code>STH_caretaker.100</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.91.html">The Phage</a> (<code>STH_caretaker.91</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.4.html">The Phage</a> (<code>STH_vidiian_story.4</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.6.html">The Phage</a> (<code>STH_vidiian_story.6</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.12.html">The Phage</a> (<code>STH_vidiian_story.12</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.15.html"><code>STH_vidiian_story.15</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>phageCureScientist</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

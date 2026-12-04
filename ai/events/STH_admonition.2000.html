@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Reman Indepedance - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.2000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Reman Indepedance</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.2000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.2000">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.2000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Reman Indepedance (text key <code>STH_admonition.2000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_reman1</code> (<a href="https://www.stnewhorizons.org/pictures/reman1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>In the wake of the destruction of our homeworld and the break up of the Star Empire, we have been hit with a further act of betrayal, the Reman who have long been our slaves have taken this chance to break free and form their own empire!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is a colony</li></ul></li></ul></li></ul></li>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Star: <strong>no</strong></li>
+      <li>Is Asteroid: <strong>no</strong></li>
+      <li>Is Gas Giant: <strong>no</strong></li></ul></li>
+    <li>Change Pc: Class M-O (Temperate)</li>
+    <li><strong>Create a new country:</strong><ul>
+      <li>Name: Reman Free States</li>
+      <li>Ship Prefix: IRW</li>
+      <li>Type: Fail text</li>
+      <li>Auto Delete: <strong>no</strong></li>
+      <li>Name List: Reman</li>
+      <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+      <li>Species: Event Target:RemanSpecies</li>
+      <li><strong>Flag:</strong><ul>
+        <li><strong>Icon:</strong><ul>
+          <li>Category: Zoological</li>
+          <li>File: Flag Zoological 7.Dds</li></ul></li>
+        <li><strong>Background:</strong><ul>
+          <li>Category: Backgrounds</li>
+          <li>File: Circle.Dds</li></ul></li>
+        <li><strong>Colors:</strong><ul>
+          <li>black</li>
+          <li>green</li>
+          <li>null</li>
+          <li>null</li></ul></li></ul></li>
+      <li><strong>Ethos:</strong><ul>
+        <li>Ethic: Militarist</li></ul></li>
+      <li>Authority: Oligarchic</li>
+      <li>Origin: Militaristic</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set Graphical Culture: Reman 01</li>
+        <li>Set country flag <em>"reman_free_state"</em></li>
+        <li>Set country flag <em>"alpha_beta_empire"</em></li>
+        <li>Set country flag <em>"sth_event_country"</em></li>
+        <li>Set country flag <em>"major_Faction"</em></li>
+        <li>Set country flag <em>"botf_minor"</em></li>
+        <li>Remember this globally as target <em>"reman_free_state"</em></li>
+        <li><strong>Copy Techs From:</strong><ul>
+          <li><strong>Target:</strong> event_target:romulan_star_empire</li></ul></li>
+        <li>Apply modifier <strong>"A Free Romulan People"</strong> for 5000 days</li>
+        <li>Gain Unity +3000, Alloys +15000, Minerals +20000, Energy Credits +25000, Trained Officers +5000, Dilithium +10000, Food +20000, Supplies +17000, Influence +1000, Topaline +500, Trellium-D +1000, Duranium Plates +500, Deuterium +500</li></ul></li></ul></li>
+    <li>Transfer ownership to: Target "reman free state"</li>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Set starbase size: <strong>Starbase (Level IV)</strong></li>
+        <li><strong>Set starbase module:</strong><ul>
+          <li>+1 Slot</li>
+          <li>Module: Shipyard</li></ul></li>
+        <li><strong>Set starbase module:</strong><ul>
+          <li>+2 Slot</li>
+          <li>Module: Shipyard</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Those traitors!</li>
+<li>Become the Reman Republic.</li>
+</ol>
+
+<h2>Option 1 of 2: Those traitors!</h2>
+
+<p>Button text key: <code>STH_admonition.2000.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply opinion modifier <em>"opinion_broke_away_from"</em> towards Target "reman free state"</li>
+<li><strong>Target "reman free state":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_broke_away"</em> towards Target "romulan star empire"</li></ul></li>
+<li>Establish Communications No Message: Event Target:Romulan Star Empire</li>
+<li>Establish Communications No Message: Event Target:Romulan Free Republic</li>
+</ul>
+
+<h2>Option 2 of 2: Become the Reman Republic.</h2>
+
+<p>Button text key: <code>STH_admonition.2000.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "reman free state":</strong><ul>
+  <li>Set Player: Root</li></ul></li>
+<li>Apply opinion modifier <em>"opinion_broke_away_from"</em> towards Target "reman free state"</li>
+<li><strong>Target "reman free state":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_broke_away"</em> towards Target "romulan star empire"</li></ul></li>
+<li>Establish Communications No Message: Event Target:Romulan Star Empire</li>
+<li>Establish Communications No Message: Event Target:Romulan Free Republic</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.142.html">The Romulan Free State</a> (<code>STH_admonition.142</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.136.html">Romulan star goes Supernova</a> (<code>STH_admonition.136</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.137.html">Romulan star goes Supernova</a> (<code>STH_admonition.137</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.138.html">Romulan star goes Supernova</a> (<code>STH_admonition.138</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.139.html">The Romulan System Destroyed</a> (<code>STH_admonition.139</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.142.html">The Romulan Free State</a> (<code>STH_admonition.142</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.2000.html">Reman Indepedance</a> (<code>STH_admonition.2000</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>alpha_beta_empire</code>, <code>botf_minor</code>, <code>major_Faction</code>, <code>reman_free_state</code>, <code>sth_event_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

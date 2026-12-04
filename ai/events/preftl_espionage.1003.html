@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Transmission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1003.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Transmission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl_espionage.1003</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl-espionage.html">Events &gt; preftl_espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&amp;selectedEvent=preftl_espionage.1003">https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&amp;selectedEvent=preftl_espionage.1003</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl_espionage</code> (faction: generic, category: misc, 21 events)</li>
+<li><strong>Title:</strong> Incoming Transmission (text key <code>TRANSMISSION</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>no_video_feed_room</code> (<a href="https://www.stnewhorizons.org/pictures/no_video_feed_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_espionage_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Any attempt to track this transmission is futile. You know me as Spymaster [rogue_agent_spymaster.GetName]. Until recently, I was a willing participant in the criminal infiltration program taking place as we speak on [rogue_agent_planet.GetName].</p>
+
+<p>No longer. I have come to appreciate [rogue_agent_country.GetAdj] culture in a way I never imagined possible, and I will not aid in its subversion.</p>
+
+<p>I rescind my citizenship in the [Root.GetName]. I no longer consider myself [Root.Owner.GetSpeciesName].</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>You are not well... you need help.</li>
+<li>You would throw everything away for a [rogue_agent_country.GetSpeciesName]?</li>
+<li>We will hunt you down.</li>
+</ol>
+
+<h2>Option 1 of 3: You are not well... you need help.</h2>
+
+<p>Button text key: <code>observation.3104.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I've had all the help I want from you. There will come a day when I am made to account for all the crimes I have committed on [rogue_agent_planet.GetName] in your name. I will do everything in my power to ensure that you and all of my former colleagues stand right there beside me when judgment falls.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 3: You would throw everything away for a [rogue_agent_country.GetSpeciesName]?</h2>
+
+<p>Button text key: <code>observation.3104.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Throw what away? What did I have exactly? I was an impostor, wearing an alien skin I had no right to. I'll never forget the horror on my love's face when I told the truth - and the understanding that followed. That day I promised my love - and myself - that I would earn the right to look like a [rogue_agent_country.GetSpeciesName].</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 3: We will hunt you down.</h2>
+
+<p>Button text key: <code>observation.3104.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I am sure you will try. Know that I am prepared to kill to protect myself and my beloved, and that I was trained by some of the finest martial instructors on [rogue_agent_planet.GetName]. Heed my advise instead - leave [rogue_agent_country.GetName] alone. Dismantle your Observation Post and forge your evil star empire out of the [rogue_agent_planet.GetBloodType] and tears of some other unfortunate species.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1005.html">preftl_espionage.1005</a> after 1 days (random delay up to 1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1006.html">preftl_espionage.1006</a> after 1 days (random delay up to 1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1007.html">preftl_espionage.1007</a> after 1 days (random delay up to 1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1010.html">preftl_espionage.1010</a> after 300 days (random delay up to 1500 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1005.html">[rogue_agent_planet.GetName]: Operatives Hunted</a> (<code>preftl_espionage.1005</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1006.html">[rogue_agent_planet.GetName]: Media Witch Hunt</a> (<code>preftl_espionage.1006</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1007.html">[rogue_agent_planet.GetName]: Mass Arrests</a> (<code>preftl_espionage.1007</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1010.html">[rogue_agent_planet.GetName]: Rogue Agent Sighted</a> (<code>preftl_espionage.1010</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1002.html">[rogue_agent_planet.GetName]: Incoming Transmission</a> (<code>preftl_espionage.1002</code>) - via option 1 "On screen."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1005.html">[rogue_agent_planet.GetName]: Operatives Hunted</a> (<code>preftl_espionage.1005</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1006.html">[rogue_agent_planet.GetName]: Media Witch Hunt</a> (<code>preftl_espionage.1006</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1007.html">[rogue_agent_planet.GetName]: Mass Arrests</a> (<code>preftl_espionage.1007</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1010.html">[rogue_agent_planet.GetName]: Rogue Agent Sighted</a> (<code>preftl_espionage.1010</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.2.html"><code>preftl_espionage.2</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.2.html"><code>preftl_espionage.2</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1000.html"><code>preftl_espionage.1000</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1001.html">[rogue_agent_planet.GetName]: Rogue Agent</a> (<code>preftl_espionage.1001</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1002.html">[rogue_agent_planet.GetName]: Incoming Transmission</a> (<code>preftl_espionage.1002</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1003.html">Incoming Transmission</a> (<code>preftl_espionage.1003</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

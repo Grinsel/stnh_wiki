@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Refugees - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/refugees.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Refugees</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>refugees</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=refugees">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=refugees</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 3</li>
+<li><strong>File:</strong> <code>00_policies.txt</code></li>
+<li><strong>Name key:</strong> <code>policy_refugees</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We can decide whether we should accept or turn away refugees fleeing purges, displacement and persecution in other empires.</p>
+
+<p>(Text from localisation key <code>policy_refugees_desc</code>; the interactive page looks up <code>refugees_desc</code> and shows no description for this entry.)</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li>Is a normal country</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li>
+  <li>Has valid civic: <strong>Rogue Servitor</strong></li></ul></li>
+<li>Is not an Assimilator</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: No Refugees</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>refugees_not_allowed</code></li>
+<li><strong>Policy flags:</strong> <code>refugees_not_allowed</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>To open our borders to the dregs of other societies would only serve to undermine the state. Refugees will not arrive from other Empires</p>
+
+<p>No modifiers listed.</p>
+
+<h3>Option 2: Citizen Species Only</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>refugees_only_citizens</code></li>
+<li><strong>Policy flags:</strong> <code>refugees_only_citizens</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>We cannot allow compassion to overpower good sense. Only those who would be worthwhile additions to society should be brought into our borders. Refugees from species with Full Citizenship may arrive from other Empires</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Citizen Species Only</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li>
+</ul>
+
+<h4>AI weight of Citizen Species Only</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+</ul>
+
+<h3>Option 3: Refugees Welcome</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>refugees_allowed</code></li>
+<li><strong>Policy flags:</strong> <code>refugees_allowed</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Those fleeing death and persecution at the hands of tyrants will be welcome within our borders. Refugees may arrive from other Empires</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Refugees Welcome</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+    <li>Has valid civic: <strong>Rogue Servitor</strong></li>
+    <li><strong>All of:</strong><ul>
+      <li>Has Valid Ai Personality: <strong>yes</strong></li>
+      <li><strong>Not:</strong> Has Ai Personality Behaviour: Multispecies</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Mentioned in this entry (1)</h2>
+
+<p>Other wiki entries whose IDs appear in this entry's conditions, effects or weights:</p>
+
+<h3>Civics (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_machine_servitor.html">Rogue Servitor</a> (<code>civic_machine_servitor</code>) - in: policy options, potential</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

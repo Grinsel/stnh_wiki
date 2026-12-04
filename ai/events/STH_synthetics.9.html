@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_synthetics.9 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.9.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_synthetics.9</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.9</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.9">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.9</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"romulan_star_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_crew_ashaDahj_alive"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.10.html">STH_synthetics.10</a> after 5 days</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_crew_ashaDahj_dead"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.11.html">STH_synthetics.11</a> after 5 days</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.8.html">The La Sirena</a> (<code>STH_synthetics.8</code>) - via option 1 "Pay a bit extra to ensure we get the best.", option 2 "Pay the dealer the money.", option 3 "Obtain La Sirena.", option 4 "Pay the fee."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.10.html">Stardust City Rag</a> (<code>STH_synthetics.10</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.11.html">Stardust City Rag</a> (<code>STH_synthetics.11</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.5.html">Remembrance</a> (<code>STH_synthetics.5</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.5.html">Remembrance</a> (<code>STH_synthetics.5</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.6.html">Dahj Asha Recruited</a> (<code>STH_synthetics.6</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.7.html">Dahj Asha Dies!</a> (<code>STH_synthetics.7</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.8.html">The La Sirena</a> (<code>STH_synthetics.8</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.9.html"><code>STH_synthetics.9</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.10.html">Stardust City Rag</a> (<code>STH_synthetics.10</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.11.html">Stardust City Rag</a> (<code>STH_synthetics.11</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

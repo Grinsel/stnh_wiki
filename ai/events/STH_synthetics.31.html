@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Impossible Box - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.31.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Impossible Box</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.31</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.31">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.31</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> The Impossible Box (text key <code>STH_synthetics.31.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgArtifact</code> (<a href="https://www.stnewhorizons.org/pictures/borgArtifact.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Romulan's have approved our request under the terms of the Borg Reclamation Project, we are to travel directly to the Artifact and any deviation from this route will be met with force and treated as an act of hostility towards the Star Empire.</p>
+
+<p>We must hurry, our attempts to contact Doctor Soji Asha on the Cube have been unsuccessful and our scientific lead attached to the project has reported that she has not reported for duty in the last few days, which us very rare for her.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"romulan_star_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"romulan_star_empire"</em> is set</li></ul></li>
+  <li><strong>Set Closed Borders:</strong><ul>
+    <li>Who: Event Target:Synthetic Revolution Country</li>
+    <li>Status: <strong>no</strong></li>
+    <li>+360 Forced</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Set a course for the Borg Artifact.</li>
+</ol>
+
+<h2>Option 1 of 1: Set a course for the Borg Artifact.</h2>
+
+<p>Button text key: <code>STH_synthetics.31.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Head to the Borg Artifact</li>
+  <li>Location: Event Target:The Borg Artifact 2</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.29.html">Incoming Transmission</a> (<code>STH_synthetics.29</code>) - via option 2 "Offer Latinum.", option 3 "Offer Energy.", option 4 "Offer Dilithium.", option 5 "Let us in or we shall make you regret it."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.30.html">The Impossible Box</a> (<code>STH_synthetics.30</code>) - via option 1 "Accept the offer.", option 2 "Reluctantly accept."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.25.html">La Sirena victorious</a> (<code>STH_synthetics.25</code>); this event is at depth 4.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.25.html">La Sirena victorious</a> (<code>STH_synthetics.25</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.26.html"><code>STH_synthetics.26</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.28.html">The Impossible Box</a> (<code>STH_synthetics.28</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.29.html">Incoming Transmission</a> (<code>STH_synthetics.29</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.30.html">The Impossible Box</a> (<code>STH_synthetics.30</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.31.html">The Impossible Box</a> (<code>STH_synthetics.31</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

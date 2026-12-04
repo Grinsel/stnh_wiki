@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Time for jonathan Archer to decide what's next - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Time for jonathan Archer to decide what's next</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mechanics.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.html">Events &gt; STH_hero_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.10">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mechanics</code> (faction: generic, category: misc, 60 events)</li>
+<li><strong>Title:</strong> Time for jonathan Archer to decide what's next (text key <code>STH_hero_mechanics.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_nx01</code> (<a href="https://www.stnewhorizons.org/pictures/nx01.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>After years of serving United Earth, there are many calls for Jonathan Archer to help [Root.Owner.GetName] in a new manner. The world of politics awaits and many would love to see Starfleet's hero take a leading role in governing and helping decide the future.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Any Starfleet Empire: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"leader_retirement_cooldown"</em> is set</li>
+  <li>Country flag <em>"archer_retirement_decided"</em> is set</li></ul></li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader flag <em>"jonathanArcher"</em> is set</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has trait <strong>Career Leader</strong></li>
+    <li>Has trait <strong>Fleet Admiral</strong></li></ul></li>
+  <li>Leader Age: at least 70</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"jonathanArcher"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"jonathanArcher_retire"</em></li>
+  <li><strong>Set Timed Leader Flag:</strong><ul>
+    <li>Flag: Considering Retirement</li>
+    <li><code>days = 10</code></li></ul></li>
+  <li><strong>Set Timed Leader Flag:</strong><ul>
+    <li>Flag: Archer Considering Retirement</li>
+    <li><code>days = 10</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Archer's place is on the bridge.</li>
+<li>Promote Archer to Fleet Admiral.</li>
+<li>Become a Governor.</li>
+</ol>
+
+<h2>Option 1 of 3: Archer's place is on the bridge.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.10.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"leader_retirement_cooldown"</em> (1000 days)</li>
+<li>Set country flag <em>"archer_retirement_decided"</em></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"archer_considering_retirement"</em> is set</li></ul></li>
+  <li>+200 Add Experience</li>
+  <li>Gain trait: <strong>Career Leader</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>archer_retirement_decided</code>, <code>leader_retirement_cooldown</code></p>
+
+<h2>Option 2 of 3: Promote Archer to Fleet Admiral.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.10.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -150</li>
+<li>Set country flag <em>"leader_retirement_cooldown"</em> (1000 days)</li>
+<li>Set country flag <em>"archer_retirement_decided"</em></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"jonathanArcher"</em> is set</li></ul></li>
+  <li>+500 Add Experience</li>
+  <li>Gain trait: <strong>Fleet Admiral</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>archer_retirement_decided</code>, <code>leader_retirement_cooldown</code></p>
+
+<h2>Option 3 of 3: Become a Governor.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.10.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -150</li>
+<li>Set country flag <em>"leader_retirement_cooldown"</em> (1000 days)</li>
+<li>Set country flag <em>"archer_retirement_decided"</em></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"jonathanArcher"</em> is set</li></ul></li>
+  <li>Remove All Traits: <strong>yes</strong></li>
+  <li>Change Leader Class: Official</li>
+  <li>Gain trait: <strong>Retired Fleet Officer</strong></li>
+  <li>Gain trait: <strong>Retired Hero</strong></li>
+  <li>Gain trait: <strong>Righteous</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>archer_retirement_decided</code>, <code>leader_retirement_cooldown</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+<li><code>on_five_year_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>archer_considering_retirement</code>, <code>archer_retirement_decided</code>, <code>considering_retirement</code>, <code>leader_retirement_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

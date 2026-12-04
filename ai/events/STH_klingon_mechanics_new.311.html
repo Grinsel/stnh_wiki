@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A call for help - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.311.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A call for help</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics_new.311</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.html">Events &gt; STH_klingon_mechanics_new</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.311">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.311</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics_new</code> (faction: klingon, category: misc, 54 events)</li>
+<li><strong>Title:</strong> A call for help (text key <code>STH_klingon_mechanics_new.311.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingonShip</code> (<a href="https://www.stnewhorizons.org/pictures/klingonShip.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have been called upon to fullfil our defensive pledge towards [great_house_war_country.GetName] as they go to war.</p>
+
+<p>Should we fullfil our commitment we will join them in their defensive war.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Every War:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any War Participant:</strong><ul>
+      <li>Is the same as Target "great house war country"</li></ul></li>
+    <li><strong>Using War Goal:</strong><ul>
+      <li>Type: Wg House Feud</li>
+      <li>Owner: Defender</li></ul></li></ul></li>
+  <li>Remember this globally as target <em>"house_war"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Join the war.</li>
+<li>Break the pledge.</li>
+</ol>
+
+<h2>Option 1 of 2: Join the war.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.311.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Join War On Side:</strong><ul>
+  <li>War: Event Target:House War</li>
+  <li>Side: Defenders</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Break the pledge.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.311.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Target "great house war country":</strong><ul>
+  <li><strong>Remove Opinion Modifier:</strong><ul>
+    <li>Who: Event Target:Great House War Pledged Supporter</li>
+    <li>Modifier: Support Pledged</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_house_dishonourable_action"</em> towards Target "great house war pledged supporter"</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.312.html">STH_klingon_mechanics_new.312</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.312.html">Betrayed!</a> (<code>STH_klingon_mechanics_new.312</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.310.html">Call for assistance</a> (<code>STH_klingon_mechanics_new.310</code>) - via option 1 "Call for aid."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.312.html">Betrayed!</a> (<code>STH_klingon_mechanics_new.312</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.310.html">Call for assistance</a> (<code>STH_klingon_mechanics_new.310</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.310.html">Call for assistance</a> (<code>STH_klingon_mechanics_new.310</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.311.html">A call for help</a> (<code>STH_klingon_mechanics_new.311</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.312.html">Betrayed!</a> (<code>STH_klingon_mechanics_new.312</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Klingon House Politics - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3015.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Klingon House Politics</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_houses.3015</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.html">Events &gt; STH_klingon_houses</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.3015">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.3015</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_houses</code> (faction: klingon, category: misc, 88 events)</li>
+<li><strong>Title:</strong> Klingon House Politics (text key <code>STH_klingon_houses.3015.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_houses.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Honorable Chancellor [Root.GetRulerName], my House, the noble [great_house_defender.GetName] stands falsely accused of behaving with complete dishonour whilst attending a gathering hosted by [great_house_accuser.GetName]. They accuse one of our second sons of getting drunk and in an inebriated state causing a fire and significant property damage.</p>
+
+<p>This blatant falsehood cannot go un-answered.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Honorable Chancellor [Root.GetRulerName], my House, the noble [great_house_defender.GetName] stands falsely accused of behaving with complete dishonour whilst attending a gathering hosted by [great_house_accuser.GetName]. They accuse one of our cousins of insulting one of their children's honour.</p>
+
+<p>Whilst this Klingon is no beauty, they are not worthy of our contempt.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+<li><strong>Count Subject:</strong><ul>
+  <li>Count: at least 3</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>50:</strong><ul>
+    <li>Set country flag <em>"STH_klingon_houses.3015_fire"</em> (5 days)</li></ul></li>
+  <li><strong>59:</strong><ul>
+    <li>Set country flag <em>"STH_klingon_houses.3015_rude"</em> (5 days)</li></ul></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"great_house_defender"</em></li>
+  <li>Set country flag <em>"great_house_defender"</em> (5 days)</li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 5</code></li>
+      <li><strong>Opinion Level:</strong><ul>
+        <li>Who: Event Target:Great House Defender</li>
+        <li>Level: at most neutral</li></ul></li></ul></li></ul></li>
+  <li>Remember this as target <em>"great_house_accuser"</em></li>
+  <li>Set country flag <em>"great_house_accuser"</em> (5 days)</li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Real warriors settle such feuds with bloodwine.</li>
+<li>Force [great_house_accuser.GetName] to apologise.</li>
+<li>You will let this matter end now.</li>
+<li>This is not worthy of our time.</li>
+</ol>
+
+<h2>Option 1 of 4: Real warriors settle such feuds with bloodwine.</h2>
+
+<p>Button text key: <code>STH_klingon_houses.3015.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Unity: Amount: more than 250</li>
+<li>Has Supplies: Amount: more than 2500</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"great_house_flavour_cooldown"</em> (900 days)</li>
+<li>Gain Unity -250</li>
+<li>Gain Supplies -2500</li>
+<li>Apply opinion modifier <em>"opinion_drank_problems_away"</em> towards Target "great house accuser"</li>
+<li>Apply opinion modifier <em>"opinion_drank_problems_away"</em> towards Target "great house defender"</li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Country flag <em>"great_house_defender"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_drank_problems_away"</em> towards Target "great house accuser"</li>
+  <li>Apply opinion modifier <em>"opinion_drank_problems_away"</em> towards Target "klingon empire"</li>
+  <li><strong>Random Agreement:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as Target "klingon empire"</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li></ul></li>
+    <li>+25 Add Loyalty</li></ul></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Country flag <em>"great_house_accuser"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_drank_problems_away"</em> towards Target "great house defender"</li>
+  <li>Apply opinion modifier <em>"opinion_drank_problems_away"</em> towards Target "klingon empire"</li>
+  <li><strong>Random Agreement:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as Target "klingon empire"</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li></ul></li>
+    <li>+25 Add Loyalty</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_flavour_cooldown</code></p>
+
+<h2>Option 2 of 4: Force [great_house_accuser.GetName] to apologise.</h2>
+
+<p>Button text key: <code>STH_klingon_houses.3015.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"great_house_flavour_cooldown"</em> (900 days)</li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Country flag <em>"great_house_accuser"</em> is set</li></ul></li>
+  <li>Gain Unity -50, Alloys -70</li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>30:</strong></li>
+    <li><strong>70:</strong><ul>
+      <li>Apply opinion modifier <em>"opinion_house_forced_to_apologise"</em> towards Target "great house defender"</li></ul></li></ul></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Country flag <em>"great_house_defender"</em> is set</li></ul></li>
+  <li>Gain Unity +50, Alloys +70</li>
+  <li>Apply opinion modifier <em>"opinion_house_sided_with_us"</em> towards Target "klingon empire"</li>
+  <li><strong>Random Agreement:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as Target "klingon empire"</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li></ul></li>
+    <li>+10 Add Loyalty</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_flavour_cooldown</code></p>
+
+<h2>Option 3 of 4: You will let this matter end now.</h2>
+
+<p>Button text key: <code>STH_klingon_houses.3010.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"great_house_flavour_cooldown"</em> (900 days)</li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Country flag <em>"great_house_defender"</em> is set</li></ul></li>
+  <li>Gain Unity -50, Alloys -70</li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>30:</strong></li>
+    <li><strong>70:</strong><ul>
+      <li>Apply opinion modifier <em>"opinion_house_forced_to_apologise"</em> towards Target "great house accuser"</li></ul></li></ul></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Country flag <em>"great_house_accuser"</em> is set</li></ul></li>
+  <li>Gain Unity +50, Alloys +70</li>
+  <li>Apply opinion modifier <em>"opinion_house_sided_with_us"</em> towards Target "klingon empire"</li>
+  <li><strong>Random Agreement:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as Target "klingon empire"</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li></ul></li>
+    <li>+10 Add Loyalty</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_flavour_cooldown</code></p>
+
+<h2>Option 4 of 4: This is not worthy of our time.</h2>
+
+<p>Button text key: <code>STH_klingon_houses.3015.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"great_house_flavour_cooldown"</em> (900 days)</li>
+<li>Large Fixed Influence Reward: <strong>yes</strong></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Country flag <em>"great_house_defender"</em> is set</li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>20:</strong><ul>
+      <li>Apply opinion modifier <em>"opinion_medium_family_insult"</em> towards Target "great house accuser"</li></ul></li>
+    <li><strong>80:</strong><ul>
+      <li>Apply opinion modifier <em>"opinion_minor_family_insult"</em> towards Target "great house accuser"</li></ul></li></ul></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Country flag <em>"great_house_accuser"</em> is set</li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>20:</strong><ul>
+      <li>Apply opinion modifier <em>"opinion_medium_family_insult"</em> towards Target "great house defender"</li></ul></li>
+    <li><strong>80:</strong><ul>
+      <li>Apply opinion modifier <em>"opinion_minor_family_insult"</em> towards Target "great house defender"</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_flavour_cooldown</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3000.html"><code>STH_klingon_houses.3000</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 46 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3025.html">Klingon House Politics</a> (<code>STH_klingon_houses.3025</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3000.html"><code>STH_klingon_houses.3000</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3015.html">Klingon House Politics</a> (<code>STH_klingon_houses.3015</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>great_house_accuser</code>, <code>great_house_defender</code>, <code>great_house_flavour_cooldown</code>, <code>STH_klingon_houses.3015_fire</code>, <code>STH_klingon_houses.3015_rude</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Basic Agricultural Drone - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/jobs/hive_basic_agri_drone.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Basic Agricultural Drone</h1>
+
+<ul>
+<li><strong>Type:</strong> Job</li>
+<li><strong>ID:</strong> <code>hive_basic_agri_drone</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/jobs/groups/simple-drone.html">Jobs &gt; simple_drone</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=hive_basic_agri_drone">https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=hive_basic_agri_drone</a></li>
+</ul>
+
+<h2>Info</h2>
+
+<ul>
+<li><strong>Category:</strong> <code>simple_drone</code></li>
+<li><strong>Capped by Modifier:</strong> No</li>
+<li><strong>Icon:</strong> <code>job_peasant</code></li>
+<li><strong>File:</strong> <code>05_primitive_jobs.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Simple and unspecialized drones work the fields, their consciousness aware that food can be grown, but the task has yet to be optimized.</p>
+
+<h2>Resources</h2>
+
+<p>What this job produces and consumes:</p>
+
+<ul>
+<li>Category: Farming Jobs</li>
+<li><strong>Produces:</strong><ul>
+  <li>+2 Food</li></ul></li>
+</ul>
+
+<h2>Resource links</h2>
+
+<p>How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):</p>
+
+<ul>
+<li><strong>Produces:</strong> <a href="https://www.stnewhorizons.org/ai/resources/food.html">Food</a> (<code>food</code>) +2</li>
+</ul>
+
+<h2>Possible (pre-triggers)</h2>
+
+<p>Basic conditions a pop must meet to take this job (<code>possible_pre_triggers</code>):</p>
+
+<ul>
+<li>Has an owner</li>
+<li>Is not being purged</li>
+<li>Is not being assimilated</li>
+<li>Is sapient</li>
+</ul>
+
+<h2>Possible</h2>
+
+<p>Further conditions for a pop to work this job (<code>possible</code>):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a primitive civilization</li>
+  <li>Is a Hive Mind</li>
+  <li>Country flag <em>"bronze_age"</em> is set OR Country flag <em>"iron_age"</em> is set OR Country flag <em>"late_medieval_age"</em> is set OR Country flag <em>"renaissance_age"</em> is set OR Country flag <em>"steam_age"</em> is set</li></ul></li>
+<li>Is Lithoid: <strong>no</strong></li>
+</ul>
+
+<h2>Weight</h2>
+
+<p>How strongly pops are drawn to this job (<code>weight</code>):</p>
+
+<ul>
+<li>Base priority: 5</li>
+<li>Factor value:job_weights_modifier if JOB = true AND Hive Basic Agri Drone = true AND $RESOURCE$ $VALUE|0$ = true AND Minerals = true AND Is Lithoid:</li>
+<li>Factor value:job_weights_modifier if JOB = true AND Hive Basic Agri Drone = true AND $RESOURCE$ $VALUE|0$ = true AND Food = true AND Is Lithoid:</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/jobs/index.html">Jobs index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

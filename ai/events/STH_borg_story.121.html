@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Cube Confrontation - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.121.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Cube Confrontation</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.121</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.121">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.121</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> Cube Confrontation (text key <code>STH_borg_story.121.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_leaderAssimilation2</code> (<a href="https://www.stnewhorizons.org/pictures/leaderAssimilation2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [Root.GetName] reports that it has encountered a cuboid vessel belonging to the Borg Collective. It appears to have technology and battle capabilities well beyond what one of our ships can handle. The [Root.GetName] is retreating back to the fleet, but reports that members of its crew were abducted by the Borg during the encounter.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Remember this as target <em>"assimilated_leader_owner"</em></li>
+  <li>Set variable <em>"borg_adapted_perc"</em> = 50</li>
+  <li>Set country flag <em>"assimilation_cube_has_locutus"</em></li></ul></li>
+<li><strong>The fleet:</strong><ul>
+  <li>Set Event Locked: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>What could they want with our people?</li>
+</ol>
+
+<h2>Option 1 of 1: What could they want with our people?</h2>
+
+<p>Button text key: <code>STH_borg_story.121.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li><strong>The leader:</strong><ul>
+      <li>Set leader flag <em>"wolf359_locutus"</em></li>
+      <li>Set leader flag <em>"borg_counterpart"</em></li>
+      <li><em>@OWNER = true</em></li>
+      <li>Unassign leader</li>
+      <li>Gain trait: <strong>Assimilated</strong></li>
+      <li>Gain trait: <strong>Species Counterpart</strong></li>
+      <li>Rename to <strong>"Locutus Of Borg"</strong></li>
+      <li>Transfer ownership to: Target "assimilation cube country"</li>
+      <li>Remember this as target <em>"last_assimilated_leader"</em></li></ul></li>
+    <li>Set Event Locked: <strong>no</strong></li></ul></li>
+  <li><strong>Target "borgCollective":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.122.html">STH_borg_story.122</a> after 1 days</li></ul></li>
+  <li><strong>Target "borg target invasion":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6301.html">STH_borg.6301</a> after 1 days</li></ul></li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"the_borg_collective"</em> is set OR Is the same as Target "borg target invasion" OR Is Neighbor Of: Event Target:Borg Target Invasion</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.117.html">STH_borg_story.117</a> after 45 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.6301.html">Leader Assimilated</a> (<code>STH_borg.6301</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.117.html">Invasion Imminent</a> (<code>STH_borg_story.117</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.122.html">Locutus Acquired</a> (<code>STH_borg_story.122</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>borg_counterpart</code>, <code>wolf359_locutus</code></p>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.6301.html">Leader Assimilated</a> (<code>STH_borg.6301</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.117.html">Invasion Imminent</a> (<code>STH_borg_story.117</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.122.html">Locutus Acquired</a> (<code>STH_borg_story.122</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 24 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1022.html"><code>STH_borg.1022</code></a>; this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1022.html"><code>STH_borg.1022</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1023.html"><code>STH_borg.1023</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.50.html">Assimilation Target Identified</a> (<code>STH_borg_story.50</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.51.html"><code>STH_borg_story.51</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.52.html">Construct Assimilation Cube</a> (<code>STH_borg_story.52</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.56.html">Assimilation Cube Ready</a> (<code>STH_borg_story.56</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.117.html">Invasion Imminent</a> (<code>STH_borg_story.117</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.121.html">Cube Confrontation</a> (<code>STH_borg_story.121</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>assimilation_cube_has_locutus</code>, <code>borg_counterpart</code>, <code>wolf359_locutus</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Drifters and Settlers - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_nomads.7005.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Drifters and Settlers</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_nomads.7005</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-nomads.html">Events &gt; STH_nomads</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_nomads&amp;selectedEvent=STH_nomads.7005">https://www.stnewhorizons.org/events.html?namespace=STH_nomads&amp;selectedEvent=STH_nomads.7005</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_nomads</code> (faction: generic, category: misc, 2 events)</li>
+<li><strong>Title:</strong> Drifters and Settlers (text key <code>nomads.7005.title</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:migrating_planet</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_nomad_default</code> (<a href="https://www.stnewhorizons.org/pictures/nomad_default.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_nomads_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>[event_target:migrating_arkship.GetName] has lain in orbit of [event_target:migrating_planet.GetName] long enough for the novelty to cut both ways. A handful of passengers, restless between ports of call, ask to be set ashore for good; below, locals queue at the booking desk for any berth aboard, eager to taste the wonders the brochures promised.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has origin <strong>Forever Cruise</strong></li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Our bio-trophies and the population of [event_target:migrating_planet.GetName] have begun gentle overtures across our hulls' boundary. Some of theirs ask sanctuary aboard [event_target:migrating_arkship.GetName]; some of ours wish to taste open sky. Perhaps we would maximize organic well-being by allowing the migration.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Has origin <strong>Forever Cruise</strong></li>
+<li>Has valid civic: <strong>Rogue Servitor</strong></li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>[event_target:migrating_arkship.GetName] has lain in orbit of [event_target:migrating_planet.GetName] long enough for crews and locals to recognize their kinship. A handful from each side now ask to swap berths: settled cousins eager for the open void, drifters drawn to solid ground among family.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has origin <strong>Forever Cruise</strong></li>
+  <li>Has valid civic: <strong>Rogue Servitor</strong></li></ul></li>
+<li><strong>Target "migrating planet":</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is the same species as The root scope</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>[event_target:migrating_arkship.GetName] has lain in orbit of [event_target:migrating_planet.GetName] long enough for crews and locals to take measure of one another. A handful from each side now ask to swap berths: settled folk eager for the open void, drifters drawn to solid ground beneath their feet.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has origin <strong>Forever Cruise</strong></li>
+  <li>Has valid civic: <strong>Rogue Servitor</strong></li>
+  <li><strong>Target "migrating planet":</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same species as The root scope</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Encountered Other Species: <strong>yes</strong></li>
+<li>Country type is <strong>Fail text</strong></li>
+<li>Is not homicidal</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li>
+  <li>Has valid civic: <strong>Rogue Servitor</strong></li>
+  <li>Has origin <strong>Forever Cruise</strong></li></ul></li>
+<li><strong>For any owned fleet where:</strong><ul>
+  <li>Is Arkship Ship: <strong>yes</strong></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Any System Planet Colony:</strong><ul>
+      <li>Can Receive Nomad Migration: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"migration_information"</em></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Arkship Ship: <strong>yes</strong></li>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>Any System Planet Colony:</strong><ul>
+        <li>Can Receive Nomad Migration: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Arkship Ship: <strong>yes</strong></li></ul></li>
+    <li>Remember this as target <em>"migrating_arkship"</em></li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Random System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Can Receive Nomad Migration: <strong>yes</strong></li></ul></li>
+      <li>Remember this as target <em>"migrating_planet"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Let them sign on, and welcome our visitors aboard.</li>
+<li>Premission granted. This time...</li>
+<li>Sedentaries have no place in our fleets.</li>
+</ol>
+
+<h2>Option 1 of 3: Let them sign on, and welcome our visitors aboard.</h2>
+
+<p>Button text key: <code>nomads.7005.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Is not XenophobeIs not Xenophobe</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Set Policy:</strong><ul>
+  <li>Policy: Refugees</li>
+  <li>Option: Refugees Welcome</li></ul></li>
+<li>Arkship Migration Effect: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 2 of 3: Premission granted. This time...</h2>
+
+<p>Button text key: <code>nomads.7005.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Arkship Migration Effect: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 3 of 3: Sedentaries have no place in our fleets.</h2>
+
+<p>Button text key: <code>nomads.7005.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Is not XenophileIs not Xenophile</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Set Policy:</strong><ul>
+  <li>Policy: Refugees</li>
+  <li>Option: No Refugees</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/nomads.7000.html"><code>nomads.7000</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/arkship.725.html">Primary Logic Override Confirmed</a> (<code>arkship.725</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/arkship.725.html">Primary Logic Override Confirmed</a> (<code>arkship.725</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/arkship.1.html"><code>arkship.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/nomads.7000.html"><code>nomads.7000</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_nomads.7005.html">Drifters and Settlers</a> (<code>STH_nomads.7005</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>migration_information</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

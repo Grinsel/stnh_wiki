@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Lost Colony - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Lost Colony</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_terra_nova_event.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-terra-nova-event.html">Events &gt; STH_terra_nova_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_terra_nova_event&amp;selectedEvent=STH_terra_nova_event.10">https://www.stnewhorizons.org/events.html?namespace=STH_terra_nova_event&amp;selectedEvent=STH_terra_nova_event.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_terra_nova_event</code> (faction: generic, category: anomaly, 21 events)</li>
+<li><strong>Title:</strong> The Lost Colony (text key <code>STH_terra_nova_event.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_terra_nova_1</code> (<a href="https://www.stnewhorizons.org/pictures/terraNova1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_terraNova.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[From.GetName] was the location of one of the United Earth's first extra-solar colonies. Having received no communications from the planet in years, every effort should be made to determine the fate of the expedition.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Tng Era Scenario: <strong>no</strong></li>
+<li><strong>The source:</strong><ul>
+  <li>Has Carrier Flag: STH Terra Flag</li>
+  <li><strong>Not:</strong> Has Carrier Flag: STH Terra Flag Complete</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Is an Earth story empire</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The fleet:</strong><ul>
+  <li>Set Event Locked: <strong>yes</strong></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Set Carrier Flag: STH Terra Flag Complete</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Investigate further.</li>
+</ol>
+
+<h2>Option 1 of 1: Investigate further.</h2>
+
+<p>Button text key: <code>STH_terra_nova_event.10.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.1.html">STH_terra_nova_event.1</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.1.html">Terra Nova</a> (<code>STH_terra_nova_event.1</code>)</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_survey_planet</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.1.html">Terra Nova</a> (<code>STH_terra_nova_event.1</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 19 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.10.html">The Lost Colony</a> (<code>STH_terra_nova_event.10</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.10.html">The Lost Colony</a> (<code>STH_terra_nova_event.10</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.1.html">Terra Nova</a> (<code>STH_terra_nova_event.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.2.html">Terra Nova</a> (<code>STH_terra_nova_event.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.3.html">Terra Nova</a> (<code>STH_terra_nova_event.3</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.201.html">Terra Nova</a> (<code>STH_terra_nova_event.201</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.202.html">Terra Nova</a> (<code>STH_terra_nova_event.202</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.4.html">Terra Nova</a> (<code>STH_terra_nova_event.4</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.5.html">Terra Nova</a> (<code>STH_terra_nova_event.5</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.6.html">Terra Nova</a> (<code>STH_terra_nova_event.6</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.401.html">Terra Nova</a> (<code>STH_terra_nova_event.401</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.501.html">Terra Nova</a> (<code>STH_terra_nova_event.501</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.502.html">Terra Nova</a> (<code>STH_terra_nova_event.502</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.5031.html">Terra Nova</a> (<code>STH_terra_nova_event.5031</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.5032.html">Terra Nova</a> (<code>STH_terra_nova_event.5032</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.4001.html">Terra Nova</a> (<code>STH_terra_nova_event.4001</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.4002.html">Terra Nova</a> (<code>STH_terra_nova_event.4002</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.5021.html">Terra Nova</a> (<code>STH_terra_nova_event.5021</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.5022.html">Terra Nova</a> (<code>STH_terra_nova_event.5022</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.5023.html">Terra Nova</a> (<code>STH_terra_nova_event.5023</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

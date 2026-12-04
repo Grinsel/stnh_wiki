@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Serious Ketracel White Shortages - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6050.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Serious Ketracel White Shortages</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_flavour.6050</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.html">Events &gt; STH_dominion_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.6050">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.6050</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_flavour</code> (faction: dominion, category: misc, 120 events)</li>
+<li><strong>Title:</strong> Serious Ketracel White Shortages (text key <code>STH_dominion_flavour.6050.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ketracel_deficit</code> (<a href="https://www.stnewhorizons.org/pictures/ketracel_deficit.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Ketracel White shortages befalling The Dominon are becoming increasingly problematic. It is clear that we will have to take decisive action, otherwise the shortages will result in complete loss of control over our Jem'Hadar forces within a matter of months.</p>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>Halt Jem'Hadar Production.</li>
+<li>Shut down Combat Arenas.</li>
+<li>Overtax our Sodium supplies.</li>
+<li>Sacrifice our Assault Armies.</li>
+<li>Sacrifice our Jem'Hadar Shock Troops.</li>
+<li>Sacrifice our Jem'Hadar Shrouded Troops.</li>
+<li>We shall trust in the Founders.</li>
+</ol>
+
+<h2>Option 1 of 7: Halt Jem'Hadar Production.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.6050.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><em>Putting a five year freeze on the production of new Jem'Hadar soldiers should allow us to recuperate and rebuild our stocks of Ketracel White.</em></li>
+  <li>Set country flag <em>"jemhadar_build_freeze"</em> (1800 days)</li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>For every owned planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Active Building: Cloning Facility</li></ul></li>
+      <li><strong>The owner:</strong><ul>
+        <li>Small Fixed Ketracel White Reward: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>jemhadar_build_freeze</code></p>
+
+<h2>Option 2 of 7: Shut down Combat Arenas.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.6050.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Buildings: [object Object],[object Object],[object Object]</li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>owner = {
+    num_buildings = {
+        type = building_holodeck_1_jemhadar
+        disabled = no
+        value &gt; 0
+    }
+}</code></pre>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><em>Shutting down the combat arenas will prevent the Jem'Hadar burning through their supply of white as fast.</em></li>
+  <li>Medium Fixed Ketracel White Reward: <strong>yes</strong></li>
+  <li>Large Fixed Ketracel White Reward: <strong>yes</strong></li>
+  <li>Large Plus Fixed Ketracel White Reward: <strong>yes</strong></li>
+  <li>Huge Fixed Ketracel White Reward: <strong>yes</strong></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>For every owned planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Active Building: Jem'Hadar Training Arena OR Has Active Building: Jem'Hadar Gladiatorium OR Has Active Building: Dominion Proving Grounds OR Has Active Building: The Final Crucible</li></ul></li>
+      <li><strong>Repeat while:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Has Active Building: Jem'Hadar Training Arena OR Has Active Building: Jem'Hadar Gladiatorium OR Has Active Building: Dominion Proving Grounds OR Has Active Building: The Final Crucible</li></ul></li>
+        <li>Ruin Building: Jem'Hadar Training Arena</li>
+        <li>Ruin Building: Jem'Hadar Gladiatorium</li>
+        <li>Ruin Building: Dominion Proving Grounds</li>
+        <li>Ruin Building: The Final Crucible</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 7: Overtax our Sodium supplies.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.6050.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li>Has deposit <strong>Sodium Sediment</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has deposit <strong>Sodium Sediment</strong></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Massive Fixed Ketracel White Reward: <strong>yes</strong></li></ul></li>
+    <li>Remove deposit: <strong>Sodium Sediment</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h2>Option 4 of 7: Sacrifice our Assault Armies.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.6050.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Any Owned Army:</strong><ul>
+    <li>Army Type: Assault Army</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Every Owned Army:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Army Type: Assault Army</li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Massive Fixed Ketracel White Reward: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 7: Sacrifice our Jem'Hadar Shock Troops.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.6050.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Any Owned Army:</strong><ul>
+    <li>Army Type: Jem'Hadar Shock Troops</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Every Owned Army:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Army Type: Jem'Hadar Shock Troops</li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Colossal Fixed Ketracel White Reward: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 6 of 7: Sacrifice our Jem'Hadar Shrouded Troops.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.6050.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Any Owned Army:</strong><ul>
+    <li>Army Type: Jem'Hadar Shroud Troopers</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Every Owned Army:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Army Type: Jem'Hadar Shroud Troopers</li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Epic Fixed Ketracel White Reward: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 7 of 7: We shall trust in the Founders.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.6050.z</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>jemhadar_build_freeze</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

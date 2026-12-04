@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Offer to be Integrated - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.83.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Offer to be Integrated</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_warpcapable.83</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-warpcapable.html">Events &gt; STH_warpcapable</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&amp;selectedEvent=STH_warpcapable.83">https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&amp;selectedEvent=STH_warpcapable.83</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_warpcapable</code> (faction: generic, category: war, 49 events)</li>
+<li><strong>Title:</strong> Offer to be Integrated (text key <code>STH_warpcapable.83.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starMap</code> (<a href="https://www.stnewhorizons.org/pictures/starMap.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_warp_capable_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Representatives of [From.GetName] has approached us and now wishes to integrate our small nation into theirs; the choice is ours.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Begin Membership Journey.</li>
+<li>Reject Membership.</li>
+</ol>
+
+<h2>Option 1 of 2: Begin Membership Journey.</h2>
+
+<p>Button text key: <code>theFederation.113.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Log: "[This.GetName] Accepts [From.GetName]"</em></li>
+<li><strong>From:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.85.html">STH_warpcapable.85</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>More likely (x4.5)</strong> if<ul>
+  <li><strong>The source:</strong><ul>
+    <li>Is Xenophile</li></ul></li>
+  <li>Is Xenophile</li></ul></li>
+<li><strong>More likely (x4.5)</strong> if<ul>
+  <li><strong>The source:</strong><ul>
+    <li>Is Xenophile</li></ul></li>
+  <li>Is Egalitarian</li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if Is Xenophobe</li>
+<li><strong>Blocked</strong> if Country flag <em>"federation_founder"</em> is set</li>
+<li><strong>Less likely (x0.5)</strong> if Has Ai Personality: Federation Builders</li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li>Relative power: [{"who":"from"},{"category":"all"},{"value":"pathetic"}]</li></ul></li>
+<li>Factor 1 if<ul>
+  <li>Relative power: [{"who":"from"},{"category":"all"},{"value":"inferior"}]</li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li>Relative power: [{"who":"from"},{"category":"all"},{"value":"equivalent"}]</li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Relative power: [{"who":"from"},{"category":"all"},{"value":"superior"}]</li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Relative power: [{"who":"from"},{"category":"all"},{"value":"overwhelming"}]</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.85.html">Offer Accepted</a> (<code>STH_warpcapable.85</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Reject Membership.</h2>
+
+<p>Button text key: <code>theFederation.113.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Log: "[This.GetName] Rejects [From.GetName]"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"federation_membership_fail_cooldown"</em> (10 years)</li></ul></li>
+<li><strong>From:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.84.html">STH_warpcapable.84</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>Less likely (x0.5)</strong> if Is Xenophile</li>
+<li><strong>More likely (x1.5)</strong> if Is Xenophobe</li>
+<li><strong>More likely (x1.5)</strong> if<ul>
+  <li><strong>Opinion Level:</strong><ul>
+    <li>Who: From</li>
+    <li>Level: Terrible</li></ul></li></ul></li>
+<li><strong>More likely (x1.25)</strong> if<ul>
+  <li><strong>Opinion Level:</strong><ul>
+    <li>Who: From</li>
+    <li>Level: Poor</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.84.html">Offer Rejected</a> (<code>STH_warpcapable.84</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federation_membership_fail_cooldown</code></p>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.84.html">Offer Rejected</a> (<code>STH_warpcapable.84</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.85.html">Offer Accepted</a> (<code>STH_warpcapable.85</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.83.html">Offer to be Integrated</a> (<code>STH_warpcapable.83</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.83.html">Offer to be Integrated</a> (<code>STH_warpcapable.83</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.84.html">Offer Rejected</a> (<code>STH_warpcapable.84</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.85.html">Offer Accepted</a> (<code>STH_warpcapable.85</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>federation_membership_fail_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

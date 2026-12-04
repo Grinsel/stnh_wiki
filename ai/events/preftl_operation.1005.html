@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Welcome Wagon - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl_operation.1005.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Welcome Wagon</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl_operation.1005</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl-operation.html">Events &gt; preftl_operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl_operation&amp;selectedEvent=preftl_operation.1005">https://www.stnewhorizons.org/events.html?namespace=preftl_operation&amp;selectedEvent=preftl_operation.1005</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl_operation</code> (faction: generic, category: misc, 25 events)</li>
+<li><strong>Title:</strong> Welcome Wagon (text key <code>preftl_operation.1005.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from.target.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_two_sided_deal</code> (<a href="https://www.stnewhorizons.org/pictures/two_sided_deal.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_operations_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>After achieving complete dominion over the [infiltrated_country_species.GetAdj] political leadership, our infiltration cells paved the way for the arrival of a formal first contact unit.</p>
+
+<p>In a lavish ceremony held at the planetary capital, our diplomatic envoy graciously accepted a petition signed by every world leader on [infiltrated_country_planet.GetName]. The document calls for the immediate annexation of their [infiltrated_country_planet.GetPlanetHabitat] into the [root.GetName]. Jubilant citizens now crowd the streets, cheering their alien benefactors.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source -&gt; Target exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Infiltrate Government Annexation Effect: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<p><strong>Tooltip:</strong> <em>[infiltrated_country_planet.GetName] and its population join the [root.GetName].</em> (key <code>preftl_operation.1005.tt</code>)</p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>The source -&gt; Target exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source -&gt; Target:</strong><ul>
+    <li>Destroy country: yes</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

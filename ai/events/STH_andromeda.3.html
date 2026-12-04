@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Clues found - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_andromeda.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Clues found</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_andromeda.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.html">Events &gt; STH_andromeda</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.3">https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_andromeda</code> (faction: generic, category: misc, 56 events)</li>
+<li><strong>Title:</strong> Clues found (text key <code>STH_andromeda.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_marsAttack3</code> (<a href="https://www.stnewhorizons.org/pictures/marsAttack3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_andromedan_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our scientists have uncovered some interesting information about the culprits who attacked our planet a high spike in X-rays consistant with an object crossing the galactic barrier. They believe that they should be able to scan for these energy reading and provide us with an early warning of future attacks.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>An extra-galactic threat?</li>
+</ol>
+
+<h2>Option 1 of 1: An extra-galactic threat?</h2>
+
+<p>Button text key: <code>STH_andromeda.3.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"andromeda_pre_clue_01"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.5.html">STH_andromeda.5</a> after 60 days (random delay up to 30 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.5.html">[andromeda_pre_planet_3.GetName] under attack</a> (<code>STH_andromeda.5</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>andromeda_pre_clue_01</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.2.html">Attackers Flee</a> (<code>STH_andromeda.2</code>) - via option 1 "Study the attack."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.5.html">[andromeda_pre_planet_3.GetName] under attack</a> (<code>STH_andromeda.5</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.2.html">Attackers Flee</a> (<code>STH_andromeda.2</code>); this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.2.html">Attackers Flee</a> (<code>STH_andromeda.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.3.html">Clues found</a> (<code>STH_andromeda.3</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>andromeda_pre_clue_01</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

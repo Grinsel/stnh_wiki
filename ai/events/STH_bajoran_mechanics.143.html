@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Vedek Assembly - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.143.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Vedek Assembly</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_bajoran_mechanics.143</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-mechanics.html">Events &gt; STH_bajoran_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&amp;selectedEvent=STH_bajoran_mechanics.143">https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&amp;selectedEvent=STH_bajoran_mechanics.143</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_bajoran_mechanics</code> (faction: bajoran, category: misc, 36 events)</li>
+<li><strong>Title:</strong> Vedek Assembly (text key <code>STH_bajoran_mechanics.143.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_vedekAssembly</code> (<a href="https://www.stnewhorizons.org/pictures/vedekAssembly.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_mechanics_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Attempting to consult the Orb of Memory, [Root.GetRulerTitle] [Root.GetRulerName] spends hours in the Orb Chamber only to see nothing.</p>
+
+<p>News of the [Root.GetRulerTitle]'s failure to be judged worthy by the Prophets soon spreads.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>It is the Prophets' will.</li>
+</ol>
+
+<h2>Option 1 of 1: It is the Prophets' will.</h2>
+
+<p>Button text key: <code>STH_bajoran_mechanics.143.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply modifier <strong>"Failed Orb Experience"</strong> for 100 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Set variable <em>"bajoranPiety"</em> = [object Object]</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set variable <em>"bajoranPiety"</em> = -10</li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Apply modifier <strong>"Relic Activation Cooldown"</strong> for 100 days</li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>hidden_effect = {
+    if = {
+        limit = {
+            check_variable = {
+                which = bajoranPiety
+                value &gt; 9
+            }
+        }
+        change_variable = {
+            which = bajoranPiety
+            value = -10
+        }
+    }
+    hidden_effect = {
+        add_modifier = {
+            modifier = relic_activation_cooldown
+            days = 100
+        }
+    }
+}</code></pre>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

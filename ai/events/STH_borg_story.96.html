@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Queen - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.96.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Queen</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.96</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.96">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.96</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> The Queen (text key <code>STH_borg_story.96.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgQueen</code> (<a href="https://www.stnewhorizons.org/pictures/borgQueen.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The heart of the Borg Collective was hot and oppressive with water vapour hanging heavy in the air. As [sth_first_contact_leader.GetName] enters the domain of the Borg Queen a cloying voice calls out welcoming the Captain to watch humanities future's end as a nameless drone deactivates the self destruct routine as full control is handed over to the hive mind. The Queen offers the Captain the choice to join the Collective willingly or by force as a drone. But just then an idea flickers through the Captains mind as the plasma coolant conduit is just visible behind the Queen.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"sth_first_contact_leader"</em> is set</li>
+    <li>Has Total Skill: at least 4</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"sth_first_contact_leader_bonus"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"sth_first_contact_leader_no_bonus"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Fight the Queen.</li>
+<li>Attempt to trick the Queen.</li>
+</ol>
+
+<h2>Option 1 of 2: Fight the Queen.</h2>
+
+<p>Button text key: <code>STH_borg_story.96.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"first_contact_fight_queen"</em></li>
+<li>Set country flag <em>"first_contact_blow_up"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.97.html">STH_borg_story.97</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.97.html"><code>STH_borg_story.97</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>first_contact_blow_up</code>, <code>first_contact_fight_queen</code></p>
+
+<h2>Option 2 of 2: Attempt to trick the Queen.</h2>
+
+<p>Button text key: <code>STH_borg_story.96.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"first_contact_trick_queen"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>20:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 20</code></li>
+        <li><strong>For any owned leader where:</strong><ul>
+          <li>Leader flag <em>"sth_first_contact_leader"</em> is set</li>
+          <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.98.html">STH_borg_story.98</a></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.100.html">STH_borg_story.100</a></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.101.html">STH_borg_story.101</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.98.html">Her reign is over</a> (<code>STH_borg_story.98</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.100.html">Resistance is Futile</a> (<code>STH_borg_story.100</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.101.html">A noble sacrifice.</a> (<code>STH_borg_story.101</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>first_contact_trick_queen</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.95.html">This far, no further!</a> (<code>STH_borg_story.95</code>) - via option 2 "Confront the Queen."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.97.html"><code>STH_borg_story.97</code></a> - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.98.html">Her reign is over</a> (<code>STH_borg_story.98</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.100.html">Resistance is Futile</a> (<code>STH_borg_story.100</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.101.html">A noble sacrifice.</a> (<code>STH_borg_story.101</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 43 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.73.html">They went back and assimilated Earth</a> (<code>STH_borg_story.73</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.112.html">Borg Invasion successful</a> (<code>STH_borg_story.112</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.107.html">First Contact Failed</a> (<code>STH_borg_story.107</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.102.html"><code>STH_borg_story.102</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.100.html">Resistance is Futile</a> (<code>STH_borg_story.100</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.96.html">The Queen</a> (<code>STH_borg_story.96</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>first_contact_blow_up</code>, <code>first_contact_fight_queen</code>, <code>first_contact_trick_queen</code>, <code>sth_first_contact_leader_bonus</code>, <code>sth_first_contact_leader_no_bonus</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

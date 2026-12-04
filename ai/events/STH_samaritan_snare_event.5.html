@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Samaritan Snare - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Samaritan Snare</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_samaritan_snare_event.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-samaritan-snare-event.html">Events &gt; STH_samaritan_snare_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_samaritan_snare_event&amp;selectedEvent=STH_samaritan_snare_event.5">https://www.stnewhorizons.org/events.html?namespace=STH_samaritan_snare_event&amp;selectedEvent=STH_samaritan_snare_event.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_samaritan_snare_event</code> (faction: generic, category: anomaly, 12 events)</li>
+<li><strong>Title:</strong> Samaritan Snare (text key <code>STH_samaritan_snare_event.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_samaritanSnare1</code> (<a href="https://www.stnewhorizons.org/pictures/samaritanSnare1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_samaritanSnare.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Captain [leader.GetName] accuses the Pakled Captain of having stolen data from the [Root.Owner.GetName]. The alien laughs as he draws a disruptor pistol, vapourising a member of the repair team.</p>
+
+<p>Captain [leader.GetName] orders the [Root.GetName]'s transporter chief to beam the rest of the repair crew back aboard. As the team are successfully beamed back, a hastily configured dampening field set in place by the Pakled prevents the return of the Captain.</p>
+
+<p>The Pakled Captain transmits a warning to the [Root.GetName] - the Captain must complete the repairs to their vessel alone, or be killed.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"leader"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This is a disaster!</li>
+</ol>
+
+<h2>Option 1 of 1: This is a disaster!</h2>
+
+<p>Button text key: <code>STH_samaritan_snare_event.5.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.6.html">STH_samaritan_snare_event.6</a> after 25 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.6.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.6</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.2.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.2</code>) - via option 2 "Confront the Pakled."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.6.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.6</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 11 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.1.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.1</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.1.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.2.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.3.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.3</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.4.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.5.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.5</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.6.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.6</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.10.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.10</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.7.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.7</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.8.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.8</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.9.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.9</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.11.html">Samaritan Snare</a> (<code>STH_samaritan_snare_event.11</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[Root.GetSpeciesAdj] Captives - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.3094.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[Root.GetSpeciesAdj] Captives</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.3094</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3094">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3094</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> [Root.GetSpeciesAdj] Captives (text key <code>anomaly.3094.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>no_video_feed_room</code> (<a href="https://www.stnewhorizons.org/pictures/no_video_feed_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Oh thank you! Thank you, [Root.GetRulerTitle]. We're being held in some space station, but I have no idea where we are beyond that.</p>
+
+<p>I will increase the transmission burst now, it should let you triangulate the location of this prison from the emergency buoy...</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"captive_rescue"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any System:</strong><ul>
+    <li><strong>Distance:</strong><ul>
+      <li>Source: Event Target:Buoy</li>
+      <li>Use Bypasses: <strong>no</strong></li>
+      <li>+1 Min Jumps</li>
+      <li>+6 Max Jumps</li></ul></li>
+    <li><strong>None of these:</strong><ul>
+      <li>space_owner exists</li>
+      <li>Star flag <em>"hostile_system"</em> is set</li>
+      <li><strong>For any ship in system where:</strong><ul>
+        <li><em>Always</em></li></ul></li></ul></li>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Is Asteroid: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Distance:</strong><ul>
+        <li>Source: Event Target:Buoy</li>
+        <li>Use Bypasses: <strong>no</strong></li>
+        <li>+1 Min Jumps</li>
+        <li>+6 Max Jumps</li></ul></li>
+      <li><strong>None of these:</strong><ul>
+        <li>space_owner exists</li>
+        <li>Star flag <em>"hostile_system"</em> is set</li>
+        <li><strong>For any ship in system where:</strong><ul>
+          <li><em>Always</em></li></ul></li></ul></li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is Asteroid: <strong>yes</strong></li></ul></li></ul></li>
+    <li>Set star flag <em>"ransomeer_system"</em></li>
+    <li>Remember this as target <em>"the_ransomeer_system"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Distance:</strong><ul>
+        <li>Source: Event Target:Buoy</li>
+        <li>Use Bypasses: <strong>no</strong></li>
+        <li>+1 Min Jumps</li>
+        <li>+6 Max Jumps</li></ul></li>
+      <li>Is owned by ROOT</li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is Asteroid: <strong>yes</strong></li></ul></li></ul></li>
+    <li>Set star flag <em>"ransomeer_system"</em></li>
+    <li>Remember this as target <em>"the_ransomeer_system"</em></li></ul></li></ul></li>
+<li><strong>Target "the ransomeer system":</strong><ul>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Asteroid: <strong>yes</strong></li></ul></li>
+    <li>Remember this as target <em>"ransomeer_asteroid"</em></li></ul></li>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: NAME Ransomeers</li>
+    <li>Type: Faction</li>
+    <li>Name List: PRT1</li>
+    <li>Auto Delete: <strong>no</strong></li></ul></li>
+  <li><strong>The newly created country:</strong><ul>
+    <li>Remember this as target <em>"ransomeer"</em></li>
+    <li>Set country flag <em>"ransomeer_flag"</em></li>
+    <li>Establish Communications No Message: Root</li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: NAME Ransomeer Base</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Remember this as target <em>"ransomeer_base"</em></li>
+        <li>Transfer ownership to: The previous scope</li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: NAME Ingrates Inferno</li>
+          <li>Design: NAME Pirate Nest</li>
+          <li>Graphical Culture: Pirate 01</li></ul></li>
+        <li>Set Location: Event Target:Ransomeer Asteroid</li>
+        <li>Set fleet flag <em>"ransomeer_base_flag"</em></li></ul></li></ul></li>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Species: Root.Owner Species</li>
+      <li>Name:</li>
+      <li>+2 Skill</li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: NAME Ransomeers</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Transfer ownership to: PREV</li>
+        <li><strong>Create Ship Design:</strong><ul>
+          <li>Design: Yridian Destroyer</li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Last Created Design</li>
+          <li>Graphical Culture: Pirate 01</li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Last Created Design</li>
+          <li>Graphical Culture: Pirate 01</li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Last Created Design</li>
+          <li>Graphical Culture: Pirate 01</li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Last Created Design</li>
+          <li>Graphical Culture: Pirate 01</li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Last Created Design</li>
+          <li>Graphical Culture: Pirate 01</li></ul></li>
+        <li>Assign leader: last_created_leader</li>
+        <li>Set Location: Event Target:Ransomeer Asteroid</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Set Relation Flag:</strong><ul>
+  <li>Who: Event Target:Ransomeer</li>
+  <li>Flag: Ransomeer Relation</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Position recorded in the Situation Log.</li>
+</ol>
+
+<h2>Option 1 of 1: Position recorded in the Situation Log.</h2>
+
+<p>Button text key: <code>anomaly.3094.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Begin event chain:</strong><ul>
+  <li>Event Chain: Ransomeer Chain</li>
+  <li><strong>Target:</strong> root</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Create a point of interest:</strong><ul>
+    <li>Id: Ransomeer Poi</li>
+    <li>Name: Ransomeer Base</li>
+    <li>Desc: The Ransomeers have made a home out of an abandoned alien mining station.</li>
+    <li>Event Chain: Ransomeer Chain</li>
+    <li>Location: Event Target:Ransomeer Base</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.3092.html">[Root.GetSpeciesAdj] Captives</a> (<code>anomaly.3092</code>) - via option 3 "We will rescue you."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3091.html">The Ransomeers: SOS</a> (<code>anomaly.3091</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3091.html">The Ransomeers: SOS</a> (<code>anomaly.3091</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3092.html">[Root.GetSpeciesAdj] Captives</a> (<code>anomaly.3092</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3093.html">[Root.GetSpeciesAdj] Captives</a> (<code>anomaly.3093</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3094.html">[Root.GetSpeciesAdj] Captives</a> (<code>anomaly.3094</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>captive_rescue</code>, <code>ransomeer_base_flag</code>, <code>ransomeer_flag</code>, <code>ransomeer_system</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

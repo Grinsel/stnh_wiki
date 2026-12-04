@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_hero_leader_tng_mu.60 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng_mu.60.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_hero_leader_tng_mu.60</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_leader_tng_mu.60</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader-tng-mu.html">Events &gt; STH_hero_leader_tng_mu</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng_mu&amp;selectedEvent=STH_hero_leader_tng_mu.60">https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng_mu&amp;selectedEvent=STH_hero_leader_tng_mu.60</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_leader_tng_mu</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_tng_mu_scenario_hero_leader_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"orion_free_states"</em> is set</li>
+<li>Target "orionSpecies" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 30</li>
+  <li>Country flag <em>"orion_free_states"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "kobliadSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:KobliadSpecies</li>
+    <li>Name: Flith</li>
+    <li>Gender: Male</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Trickster</li>
+      <li>Trait: Syndicate Associate</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"syndicate_flith"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 42</li>
+  <li>Country flag <em>"orion_free_states"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "kobliadSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:KobliadSpecies</li>
+    <li>Name: Raimus</li>
+    <li>Gender: Male</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Corrupt</li>
+      <li>Trait: Syndicate Associate</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"syndicate_raimus"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 45</li>
+  <li>Country flag <em>"orion_free_states"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "orionSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:OrionSpecies</li>
+    <li>Name: B'Rt Tendi</li>
+    <li>Gender: Male</li>
+    <li>+24 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Crime Family</li>
+      <li>Trait: Syndicate Associate</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"brttendi"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li>
+      <li>Set leader flag <em>"crime_family_known"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 50</li>
+  <li>Country flag <em>"orion_free_states"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "orionSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:OrionSpecies</li>
+    <li>Name: Shona Tendi</li>
+    <li>Gender: Female</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Crime Family</li>
+      <li>Trait: Syndicate Associate</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"shonatendi"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li>
+      <li>Set leader flag <em>"crime_family_known"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 66</li>
+  <li>Country flag <em>"orion_free_states"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "orionSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:OrionSpecies</li>
+    <li>Name: D'Onni Tendi</li>
+    <li>Gender: Male</li>
+    <li>+18 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Corrupt</li>
+      <li>Trait: Syndicate Associate</li>
+      <li>Trait: Crime Family</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"syndicate_donni"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li>
+      <li>Set leader flag <em>"crime_family_known"</em></li>
+      <li>Change Leader Portrait: CharDonni</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 78</li>
+  <li>Country flag <em>"orion_free_states"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "orionSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:OrionSpecies</li>
+    <li>Name: Melani D'Ian</li>
+    <li>Gender: Female</li>
+    <li>+18 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Suspected Arms Dealer</li>
+      <li>Trait: Syndicate Associate</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"syndicate_dian"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 79</li>
+  <li>Country flag <em>"orion_free_states"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "orionSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:OrionSpecies</li>
+    <li>Name: D'Erika Tendi</li>
+    <li>Gender: Female</li>
+    <li>+18 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Trickster</li>
+      <li>Trait: Syndicate Associate</li>
+      <li>Trait: Crime Family</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"derikatendi"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng_mu.1.html"><code>STH_hero_leader_tng_mu.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 55 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a>; this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader3.11.html"><code>STH_hero_leader3.11</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.100.html"><code>STH_occupation_situation.100</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng_mu.50.html"><code>STH_hero_leader_tng_mu.50</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng_mu.1.html"><code>STH_hero_leader_tng_mu.1</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng_mu.60.html"><code>STH_hero_leader_tng_mu.60</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>brttendi</code>, <code>crime_family_known</code>, <code>derikatendi</code>, <code>shonatendi</code>, <code>syndicate_dian</code>, <code>syndicate_donni</code>, <code>syndicate_flith</code>, <code>syndicate_raimus</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

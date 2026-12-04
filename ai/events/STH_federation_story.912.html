@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming hail from the Enterprise - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.912.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming hail from the Enterprise</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.912</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.912">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.912</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Incoming hail from the Enterprise (text key <code>STH_federation_story.912.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings, I am Lt. Pavel Andreievich Chekov from the USS Enterprise, my appreciation for coming to our aid. My ship was engaged in battle with Khan when one of their experimental torpedoes detinated wretching the Enterprise through time and across space. I volunteered to remain onboard whilst my Captain got the crew to safety. It wasnt until after I realised that in the ship had been duplicated.</p>
+
+<p>You have stopped a very dangerous man from being set free on your galaxy... It does seem however that I am without a way home, I am Starfleet officer and pledge my service and this ship to your Starfleet. There is also the option to decomission the Enterprise and reverse engineer its hull frame.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: Pavel Andreievich Chekov</li>
+  <li>+19 Set Age</li>
+  <li>+3 Skill</li>
+  <li>Gender: Male</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Wizkid</li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Set leader flag <em>"pavel_chekov_alt"</em></li>
+  <li>Change Leader Portrait: CharChekov Alt</li>
+  <li>Remember this as target <em>"paval_chekov"</em></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>What happened to you and your ship?</li>
+<li>What will you do next?</li>
+<li>What if we reverse engineer the Enterprise?</li>
+<li>What if we keep this Enterprise?</li>
+<li>Reverse engineer the Enterprise.</li>
+<li>Keep the Enterprise.</li>
+</ol>
+
+<h2>Option 1 of 6: What happened to you and your ship?</h2>
+
+<p>Button text key: <code>STH_federation_story.912.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We were pulled across time and space by a substance we call Red Matter.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 6: What will you do next?</h2>
+
+<p>Button text key: <code>STH_federation_story.912.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I have no way to return home and I am a Starfleet officer, I pledge myself to continue my service.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 6: What if we reverse engineer the Enterprise?</h2>
+
+<p>Button text key: <code>STH_federation_story.912.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We would lose a powerful ship and future versions built would not have the same powerful weapons as the ship before us now. But we will be able to retrofit our existing Constitution Class to use this new space frame.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 4 of 6: What if we keep this Enterprise?</h2>
+
+<p>Button text key: <code>STH_federation_story.912.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We would gain a very powerful new ship into our fleet, but we would not be able to build more or replace it if lost.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 5 of 6: Reverse engineer the Enterprise.</h2>
+
+<p>Button text key: <code>STH_federation_story.912.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"kelvin_enterprise"</em> is set</li></ul></li>
+  <li>Delete Ship: This</li></ul></li>
+<li>Add Research Option: Alternate Universe Constitution Class</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Alternate Universe Constitution Class</li>
+  <li>+0.45 Progress</li></ul></li>
+</ul>
+
+<h2>Option 6 of 6: Keep the Enterprise.</h2>
+
+<p>Button text key: <code>STH_federation_story.912.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"captured_the_enterprise"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Create Kelvin Enterprise Fleet: <strong>yes</strong></li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Set fleet flag <em>"kelvin_enterprise_fleet"</em></li>
+    <li>Set Location: Event Target:Federation Augment Invasion</li>
+    <li>Transfer ownership to: Target "federation wok"</li>
+    <li>Transfer control to: Target "federation wok"</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kelvin_enterprise_fleet</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.910.html">USS Vengeance Defeated</a> (<code>STH_federation_story.910</code>) - via option 1 "Contact the Enterprise, time for answers."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.910.html">USS Vengeance Defeated</a> (<code>STH_federation_story.910</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.910.html">USS Vengeance Defeated</a> (<code>STH_federation_story.910</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.912.html">Incoming hail from the Enterprise</a> (<code>STH_federation_story.912</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>kelvin_enterprise_fleet</code>, <code>pavel_chekov_alt</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

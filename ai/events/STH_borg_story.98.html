@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Her reign is over - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.98.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Her reign is over</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.98</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.98">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.98</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> Her reign is over (text key <code>STH_borg_story.98.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgBattle5</code> (<a href="https://www.stnewhorizons.org/pictures/borgBattle5.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Diving for their phaser the Captain is able to get off a number of shots taking down a couple of unsuspecting Drones before they could adapt, using their knowledge of the ship the commanding officer is soon able to to position themselves close to the Warp Coolant conduit. A well aimed shot punctures the conduit spilling forth the deadly gas capable of destroying any organic flesh it touches. The Borg Queen summons her tentacles in a bit to escape, but the Captain is too quick and beats her to the second level of the Engineering Deck. A fierce fight erupts, but the Captain is fighting for more than just their own life and with a brutal kick sends the Borg Queen into the swirling cloud of deadly gas.</p>
+
+<p>With the Borg Queen dead the remaining drones collapse, as if an invisible string holding them up had been cut. Once the coolant had been cleared all that remained was the skull of the Borg Queen writhing on the floor, attempting to regain control of all she had lost and with a swift snap of her spine her reign was over.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Moving close to the Queen and offering their lives as a Drone the commanding officer is soon able to to position themselves close to the Warp Coolant conduit. With a cry of Resistance is Futile and a well aimed shot punctures the conduit spilling forth the deadly gas capable of destroying any organic flesh it touches. The Borg Queen summons her tentacles in a bit to escape, but the Captain is too quick and beats her to the second level of the Engineering Deck. A fierce fight erupts, but the Captain is fighting for more than just their own life and with a brutal kick sends the Borg Queen into the swirling cloud of deadly gas.</p>
+
+<p>With the Borg Queen dead the remaining drones collapse, as if an invisible string holding them up had been cut. Once the coolant had been cleared all that remained was the skull of the Borg Queen writhing on the floor, attempting to regain control of all she had lost and with a swift snap of her spine her reign was over.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>The Borg have been defeated.</li>
+</ol>
+
+<h2>Option 1 of 1: The Borg have been defeated.</h2>
+
+<p>Button text key: <code>STH_borg_story.98.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"first_contact_ship_victory_1"</em></li>
+<li>Set country flag <em>"first_contact_queen_dead"</em></li>
+<li>Set country flag <em>"first_contact_leader_lives"</em></li>
+<li>Set country flag <em>"first_contact_ship_lives"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.102.html">STH_borg_story.102</a> after 1 days</li>
+<li>Add Relic: Skull of Borg Queen</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Ruler: <strong>yes</strong></li>
+    <li>Show Notification: <strong>yes</strong></li>
+    <li>Heir: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"sth_first_contact_leader"</em> is set</li></ul></li>
+  <li>+1500 Add Experience</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.102.html"><code>STH_borg_story.102</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>first_contact_leader_lives</code>, <code>first_contact_queen_dead</code>, <code>first_contact_ship_lives</code>, <code>first_contact_ship_victory_1</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.96.html">The Queen</a> (<code>STH_borg_story.96</code>) - via option 2 "Attempt to trick the Queen."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.97.html"><code>STH_borg_story.97</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.102.html"><code>STH_borg_story.102</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 43 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.73.html">They went back and assimilated Earth</a> (<code>STH_borg_story.73</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.112.html">Borg Invasion successful</a> (<code>STH_borg_story.112</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.107.html">First Contact Failed</a> (<code>STH_borg_story.107</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.102.html"><code>STH_borg_story.102</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.98.html">Her reign is over</a> (<code>STH_borg_story.98</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>first_contact_leader_lives</code>, <code>first_contact_queen_dead</code>, <code>first_contact_ship_lives</code>, <code>first_contact_ship_victory_1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

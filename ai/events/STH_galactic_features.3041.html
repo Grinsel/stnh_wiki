@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Who am I to argue with history? - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3041.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Who am I to argue with history?</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3041</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3041">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3041</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Who am I to argue with history? (text key <code>STH_galactic_features.3041.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_nexus_hero</code> (<a href="https://www.stnewhorizons.org/pictures/nexus_hero.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Breaking free of the Nexus' grasp [veridian_ship_leader.GetName] finds themself in another person's experience, exploring further they find [leader_stuck_in_nexus.GetName], thought lost many years ago. Approaching the lost hero [veridian_ship_leader.GetName] attempts to convince the lost hero to return with them to face Soran and save the galaxy one last time.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the same as Target "veridian ship leader"</li></ul></li>
+  <li>+300 Add Experience</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Bring them with you.</li>
+<li>Leave them in peace.</li>
+</ol>
+
+<h2>Option 1 of 2: Bring them with you.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3041.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"generations_nexus_partner"</em></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the same as Target "veridian ship leader"</li></ul></li>
+  <li>+300 Add Experience</li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"veridian_fleet"</em> is set</li></ul></li>
+  <li>Set Leader: Event Target:Veridian Ship Leader</li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li><strong>Not:</strong> The leader exists</li></ul></li>
+  <li>Assign leader: Target "leader stuck in nexus"</li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the same as Target "leader stuck in nexus"</li></ul></li>
+  <li>Set leader flag <em>"old_hero_back_from_nexus"</em></li>
+  <li>+300 Add Experience</li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>85:</strong></li>
+    <li><strong>15:</strong><ul>
+      <li>Gain trait: <strong>Post-traumatic Stress</strong></li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3042.html">STH_galactic_features.3042</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3042.html">Sometimes it takes courage to try</a> (<code>STH_galactic_features.3042</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>generations_nexus_partner</code>, <code>old_hero_back_from_nexus</code></p>
+
+<h2>Option 2 of 2: Leave them in peace.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3041.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"generations_nexus_solo"</em></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the same as Target "veridian ship leader"</li></ul></li>
+  <li>+300 Add Experience</li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"veridian_fleet"</em> is set</li></ul></li>
+  <li>Set Leader: Event Target:Veridian Ship Leader</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3042.html">STH_galactic_features.3042</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3042.html">Sometimes it takes courage to try</a> (<code>STH_galactic_features.3042</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>generations_nexus_solo</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3040.html">You could stay forever...</a> (<code>STH_galactic_features.3040</code>) - via option 2 "Break free of its hold."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3042.html">Sometimes it takes courage to try</a> (<code>STH_galactic_features.3042</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3033.html">Duras Sisters Defeated</a> (<code>STH_galactic_features.3033</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3033.html">Duras Sisters Defeated</a> (<code>STH_galactic_features.3033</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.html">Time is the fire in which we burn</a> (<code>STH_galactic_features.3036</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3037.html">So many things unfinished in our lives</a> (<code>STH_galactic_features.3037</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3038.html">Time has no meaning there</a> (<code>STH_galactic_features.3038</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3039.html">Time has no meaning there</a> (<code>STH_galactic_features.3039</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3040.html">You could stay forever...</a> (<code>STH_galactic_features.3040</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3041.html">Who am I to argue with history?</a> (<code>STH_galactic_features.3041</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>generations_nexus_partner</code>, <code>generations_nexus_solo</code>, <code>old_hero_back_from_nexus</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

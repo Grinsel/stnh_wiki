@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Doomsday Machine - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Doomsday Machine</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.10">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Doomsday Machine (text key <code>STH_galactic_features.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROMFROMFROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_doomsday_2</code> (<a href="https://www.stnewhorizons.org/pictures/doomsday2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our fleet in the [doomsdayMachineSystem.GetName] system has encountered an alien vessel of enormous size. It appears to be constructed of solid neutronium and as such would be capable of sustaining enormous damage.</p>
+
+<p>It has failed to respond to hails, and appears to be entirely automated. A ring of tractor beams are being used to dismember the planet it orbits.</p>
+
+<p>If it cannot be stopped the death toll could be catastrophic!</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a normal country</li>
+<li><strong>FROM:</strong><ul>
+  <li>Country type is <strong>Doomsday Machine</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"encounteredDoomsday"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>What is that?!</li>
+</ol>
+
+<h2>Option 1 of 1: What is that?!</h2>
+
+<p>Button text key: <code>STH_galactic_features.10.a</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_first_contact</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>encounteredDoomsday</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

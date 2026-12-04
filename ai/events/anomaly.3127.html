@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ancient Manufactory - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.3127.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ancient Manufactory</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.3127</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3127">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3127</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Ancient Manufactory (text key <code>anomaly.3125.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>fromfromfrom</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_mining_station</code> (<a href="https://www.stnewhorizons.org/pictures/mining_station.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:Owner:</strong><ul>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Country Flag</li>
+    <li><strong>Opt2:</strong><ul>
+      <li>The engineering corps completed their mission, retrofitting the decrepit mining station with adapted [Root.Owner.GetSpeciesAdj] parts and control mechanisms. There remain some aspects of the station's original function that are not entirely clear to us. It appears the manufactory was originally intended to mine and refine something other than the production minerals we are interested in. This bears further investigation.</li></ul></li>
+    <li><strong>Opt3:</strong><ul>
+      <li>The engineering corps completed their mission, retrofitting the decrepit mining station with adapted [Root.Owner.GetSpeciesAdj] parts and control mechanisms. We have received reports of an unknown substance recovered from the manufactory's processing chambers - it is possible that the station once mined and refined something other than the minerals we concern ourselves with.</li></ul></li>
+    <li><strong>Fail text:</strong><ul>
+      <li>The engineering corps completed their mission, retrofitting the decrepit mining station with adapted [Root.Owner.GetSpeciesAdj] parts and control mechanisms. We have received reports of an unknown substance recovered from the manufactory's processing chambers - it is possible that the station once mined and refined something other than the minerals we concern ourselves with.</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Remember this as target <em>"shipowner"</em></li>
+  <li>Set country flag <em>"manufactory2"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>There is much we can learn.</li>
+<li>Interesting...</li>
+</ol>
+
+<h2>Option 1 of 2: There is much we can learn.</h2>
+
+<p>Button text key: <code>anomaly.3127.a.2</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has <strong>Materialist</strong> ethic OR Has <strong>Fanatic Materialist</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Pergium Refining</li></ul></li></ul></li>
+<li><strong>The source (3rd level):</strong><ul>
+  <li><strong>Create Mining Station:</strong><ul>
+    <li>Owner: Event Target:Shipowner</li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Clear Deposits: <strong>yes</strong></li>
+    <li>Add deposit: <strong>Pergium Deposits</strong></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove country flag <em>"opt2"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Interesting...</h2>
+
+<p>Button text key: <code>anomaly.3127.a.3</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Materialist</strong> ethic</li>
+    <li>Has <strong>Fanatic Materialist</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Pergium Refining</li></ul></li></ul></li>
+<li><strong>The source (3rd level):</strong><ul>
+  <li><strong>Create Mining Station:</strong><ul>
+    <li>Owner: Event Target:Shipowner</li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Clear Deposits: <strong>yes</strong></li>
+    <li>Add deposit: <strong>Pergium Deposits</strong></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove country flag <em>"opt3"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.3131.html"><code>anomaly.3131</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3131.html"><code>anomaly.3131</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3131.html"><code>anomaly.3131</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3127.html">Ancient Manufactory</a> (<code>anomaly.3127</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>manufactory2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

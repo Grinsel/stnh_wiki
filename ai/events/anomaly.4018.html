@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>anomaly.4018 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4018.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>anomaly.4018</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4018</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4018">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4018</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"me"</em></li>
+<li><strong>FROM:</strong><ul>
+  <li><strong>The star system:</strong><ul>
+    <li>Remember this as target <em>"anomaly_planet"</em></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Distance:</strong><ul>
+      <li>Source: Event Target:Anomaly Planet</li>
+      <li>Use Bypasses: <strong>no</strong></li>
+      <li>+1 Min Jumps</li>
+      <li>+8 Max Jumps</li></ul></li>
+    <li>Has an owner</li>
+    <li><strong>The owner:</strong><ul>
+      <li>Country type is <strong>Fail text</strong></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Country flag <em>"me"</em> is set</li>
+        <li>Has Established Contact: Root</li></ul></li></ul></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Set Relation Flag:</strong><ul>
+      <li>Who: Root</li>
+      <li>Flag: DefiledCorpseTrue</li></ul></li></ul></li></ul></li>
+<li>Remove country flag <em>"me"</em></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4015.html">The Final Rest</a> (<code>anomaly.4015</code>) - via option 2 "Open the coffin and study the corpse.", option 3 "Bring it to [Root.Owner.Capital.GetName] and display it in a museum."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 79 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4015.html">The Final Rest</a> (<code>anomaly.4015</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4018.html"><code>anomaly.4018</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>me</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

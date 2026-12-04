@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_hero_ship_design.400 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_ship_design.400.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_hero_ship_design.400</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_ship_design.400</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship-design.html">Events &gt; STH_hero_ship_design</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship_design&amp;selectedEvent=STH_hero_ship_design.400">https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship_design&amp;selectedEvent=STH_hero_ship_design.400</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_ship_design</code> (faction: generic, category: misc, 23 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_hero_ship_design.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The owner exists</li>
+<li><strong>Any one of:</strong><ul>
+  <li>Ship size is <strong>Exploratory Starship</strong></li>
+  <li>Ship size is <strong>Exploratory Starship I</strong></li>
+  <li>Ship size is <strong>Exploratory Starship II</strong></li>
+  <li>Ship size is <strong>Exploratory Starship III</strong></li>
+  <li>Ship size is <strong>Exploratory Starship IV</strong></li>
+  <li>Ship size is <strong>Exploratory Starship V</strong></li>
+  <li>Ship size is <strong>Exploratory Starship VI</strong></li>
+  <li>Ship size is <strong>Long-Range Prototype</strong></li>
+  <li>Ship size is <strong>Automated Starship</strong></li>
+  <li>Ship size is <strong>Military Explorer I</strong></li>
+  <li>Ship size is <strong>Military Explorer II</strong></li>
+  <li>Ship size is <strong>Military Explorer III</strong></li>
+  <li>Ship size is <strong>Stealth Explorer I</strong></li>
+  <li>Ship size is <strong>Stealth Explorer II</strong></li>
+  <li>Ship size is <strong>Stealth Explorer III</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The fleet:</strong><ul>
+  <li>Set Fleet Stance: Passive</li>
+  <li>Set fleet flag <em>"sth_exploratory_starship_passive_stance_set"</em></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_ship_built</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_exploratory_starship_passive_stance_set</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

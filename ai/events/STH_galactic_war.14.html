@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Federation-[cardassian_federation_border_war_neighbour.GetName] Peace Summit - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.14.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Federation-[cardassian_federation_border_war_neighbour.GetName] Peace Summit</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.14</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.14">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.14</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> Federation-[cardassian_federation_border_war_neighbour.GetName] Peace Summit (text key <code>STH_galactic_war.14.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationCouncil2</code> (<a href="https://www.stnewhorizons.org/pictures/federationCouncil2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As part of our drive for continued peace and in the spirit of further coperation our diplomatic corp has arrange a conference with [cardassian_federation_border_war_neighbour.GetName] on [cardassian_federation_border_war_bombing_planet.GetName] . Starfleet is requested to dispatch a ship and crew to help facilitate the conference.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a colony</li>
+    <li>Is not the capital</li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Cardassian Federation Border War Bombing Planet</li></ul></li>
+  <li>Remember this globally as target <em>"cardassian_federation_border_war_bombing_planet"</em></li></ul></li>
+<li><strong>Random Relation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"cardassian_union"</em> is set</li>
+      <li>Is independent</li>
+      <li>Is a normal country</li></ul></li></ul></li>
+  <li>Set country flag <em>"cardassian_federation_border_war_neighbour"</em></li>
+  <li>Remember this globally as target <em>"cardassian_federation_border_war_neighbour"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Proceed with the plans.</li>
+<li>Proceed with the plans.</li>
+<li>This is not in our interests.</li>
+</ol>
+
+<h2>Option 1 of 3: Proceed with the plans.</h2>
+
+<p>Button text key: <code>STH_galactic_war.14.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity +150, Influence +100</li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Federation-[cardassian_federation_border_war_neighbour.GetName] Peace Summit</li>
+  <li>Location: Event Target:Cardassian Federation Border War Bombing Planet</li></ul></li>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: Federation - Cardassian Border Tension.</li></ul></li>
+  <li>Set Situation Locked: <strong>yes</strong></li></ul></li>
+<li>Apply opinion modifier <em>"opinion_common_ground"</em> towards Target "cardassian federation border war neighbour"</li>
+<li><strong>Target "cardassian federation border war neighbour":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_common_ground"</em> towards Target "united federation of planets"</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h2>Option 2 of 3: Proceed with the plans.</h2>
+
+<p>Button text key: <code>STH_galactic_war.14.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity +150, Influence +100</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.17.html">STH_galactic_war.17</a> after 10 days (random delay up to 2 days)</li></ul></li>
+<li>Apply opinion modifier <em>"opinion_common_ground"</em> towards Target "cardassian federation border war neighbour"</li>
+<li><strong>Target "cardassian federation border war neighbour":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_common_ground"</em> towards Target "united federation of planets"</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.17.html">Embassy Bombing</a> (<code>STH_galactic_war.17</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: This is not in our interests.</h2>
+
+<p>Button text key: <code>STH_galactic_war.14.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -150, Influence -100</li>
+<li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "cardassian federation border war neighbour"</li>
+<li><strong>Target "cardassian federation border war neighbour":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_common_ground"</em> towards Target "united federation of planets"</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.15.html">STH_galactic_war.15</a> after 10 days (random delay up to 5 days)</li>
+    <li><strong>Random Situation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Situation Type: Federation - Cardassian Border Tension.</li></ul></li>
+      <li>Set Situation Locked: <strong>no</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.15.html">Sabotage Operation</a> (<code>STH_galactic_war.15</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.html"><code>STH_galactic_war.13</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.15.html">Sabotage Operation</a> (<code>STH_galactic_war.15</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.17.html">Embassy Bombing</a> (<code>STH_galactic_war.17</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.html"><code>STH_galactic_war.10</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.html"><code>STH_galactic_war.10</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.html">Federation War Conference</a> (<code>STH_galactic_war.12</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.html"><code>STH_galactic_war.13</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.14.html">Federation-[cardassian_federation_border_war_neighbour.GetName] Peace Summit</a> (<code>STH_galactic_war.14</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>cardassian_federation_border_war_neighbour</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

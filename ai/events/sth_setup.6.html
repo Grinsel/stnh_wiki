@@ -1,0 +1,1516 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Empires of the Alpha and Beta Quadrants - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_setup.6.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Empires of the Alpha and Beta Quadrants</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_setup.6</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-setup.html">Events &gt; sth_setup</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_setup&amp;selectedEvent=sth_setup.6">https://www.stnewhorizons.org/events.html?namespace=sth_setup&amp;selectedEvent=sth_setup.6</a></li>
+</ul>
+
+<p>This entry is split into 2 parts. Parts: <a href="https://www.stnewhorizons.org/ai/events/sth_setup.6.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/sth_setup.6.part-2.html">2</a></p>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_setup</code> (faction: generic, category: misc, 7 events)</li>
+<li><strong>Title:</strong> Empires of the Alpha and Beta Quadrants (text key <code>sth_setup.6.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>q_room</code> (<a href="https://www.stnewhorizons.org/pictures/q_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_start_setup.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Please select which empires from the Alpha and Beta Quadrants you would like to manually add to the playthrough. Remember that the Major powers are automatically included in each map.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li>Set country flag <em>"q_start_dummy"</em></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Q</li>
+    <li>Gender: Male</li>
+    <li>+55 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Leader Portrait: CharQ</li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"the_q"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (43)</h2>
+
+<ol>
+<li>Return to previous screen.</li>
+<li>Federation Founders.</li>
+<li>Acamarian Sovereignty.</li>
+<li>Anticans &amp; Selay.</li>
+<li>Antedians.</li>
+<li>Aurelians.</li>
+<li>Bajoran Republic.</li>
+<li>Betazoids.</li>
+<li>Breen Confederacy.</li>
+<li>Bynar Domains.</li>
+<li>Benzar and Bolias.</li>
+<li>Caitian Union.</li>
+<li>Cheronites.</li>
+<li>Chelarians (Chelons).</li>
+<li>Deltans.</li>
+<li>Flaxian Hegemony.</li>
+<li>Gorn.</li>
+<li>Husnock Ascendency.</li>
+<li>Kessok.</li>
+<li>Kzinti Empire.</li>
+<li>Holy Order of the Kinshaya.</li>
+<li>Kriosians and Valtese.</li>
+<li>Lissepians.</li>
+<li>Lurians.</li>
+<li>Lyran Star Empire.</li>
+<li>Hydran Kingdom</li>
+<li>Medusans.</li>
+<li>Morali States.</li>
+<li>Nausicaan.</li>
+<li>Orion Free States.</li>
+<li>Pakleds.</li>
+<li>Son'a Command.</li>
+<li>Saurians.</li>
+<li>Sheliak Corporate.</li>
+<li>Talarian Republic.</li>
+<li>The Children of Tama.</li>
+<li>Tholian Assembly.</li>
+<li>Tiburons.</li>
+<li>Tzenkethi Coalition.</li>
+<li>Valerian Freeholds.</li>
+<li>Xepolite Guilds.</li>
+<li>Yridians.</li>
+<li>Zakdorn Alliance.</li>
+</ol>
+
+<h2>Option 1 of 43: Return to previous screen.</h2>
+
+<p>Button text key: <code>sth_setup.1.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_setup.5.html">sth_setup.5</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.5.html">Manually add Majors</a> (<code>sth_setup.5</code>)</li>
+</ul>
+
+<h2>Option 2 of 43: Federation Founders.</h2>
+
+<p>Button text key: <code>sth_setup.6.fed</code></p>
+
+<p><strong>Tooltip:</strong> <em>Due to the mechanics involved the Federation Founders must be added together. Including - Andorians, Vulcans, Tellarites, Rigellians, Denobulans and Trill.</em> (key <code>sth_setup.6.fed.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"federation_founders_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Vulcan</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Many consider these to be the core races of the Alpha and Beta Quadrants, when you think of the UFP, you'll think of these species.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Andorian Empire: <strong>yes</strong></li>
+  <li>Create Vulcan High Command: <strong>yes</strong></li>
+  <li>Create Tellarian Technocracy: <strong>yes</strong></li>
+  <li>Create Denobulan Unity: <strong>yes</strong></li>
+  <li>Create Rigellian Consortium: <strong>yes</strong></li>
+  <li>Create Trill Republic: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"federation_founders_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federation_founders_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 3 of 43: Acamarian Sovereignty.</h2>
+
+<p>Button text key: <code>sth_setup.6.aca</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"acamarian_sovereignty_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Acamar</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Appearing as a sovereign empire in TNG's season 5.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Acamarian Sovereignty: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"acamarian_sovereignty_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>acamarian_sovereignty_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 4 of 43: Anticans &amp; Selay.</h2>
+
+<p>Button text key: <code>sth_setup.6.antsel</code></p>
+
+<p><strong>Tooltip:</strong> <em>Two waring species from the Beta Renner System with a history of eating each other!</em> (key <code>sth_setup.6.antsel.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"anticans_selay_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Draylax</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Two waring species from the Beta Renner System with a history of eating each other!</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Antican Packs: <strong>yes</strong></li>
+  <li>Create Selay Clutches: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"anticans_selay_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>anticans_selay_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 5 of 43: Antedians.</h2>
+
+<p>Button text key: <code>sth_setup.6.ant</code></p>
+
+<p><strong>Tooltip:</strong> <em>Antedians are fish-like in appearance, but of similar size as many other humanoids and capable of bipedal motion. Worf liked them, Lwaxana Troi thought they looked like dinner.</em> (key <code>sth_setup.6.ant.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"antedian_shoals_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Antican Homeworld</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Antedians are fish-like in appearance, but of similar size as many other humanoids and capable of bipedal motion. Worf liked them, Lwaxana Troi thought they looked like dinner.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Antedian Shoals: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"antedian_shoals_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>antedian_shoals_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 6 of 43: Aurelians.</h2>
+
+<p>Button text key: <code>sth_setup.6.aur</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Aurelians are an ornithoid species who have been associated with the Federation since at least the mid-23rd century. Most frequently seen in the various animated Trek series.</em> (key <code>sth_setup.6.aur.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"aurelian_parliaments_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Aurelia</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Aurelians are an ornithoid species who have been associated with the Federation since at least the mid-23rd century. Most frequently seen in the various animated Trek series.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Aurelian Parliaments: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"aurelian_parliaments_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>aurelian_parliaments_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 7 of 43: Bajoran Republic.</h2>
+
+<p>Button text key: <code>sth_setup.6.baj</code></p>
+
+<p><strong>Tooltip:</strong> <em>May the Prophets guide you my child.</em> (key <code>sth_setup.6.baj.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"bajoran_republic_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> May the Prophets guide you my child.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Bajoran Republic: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"bajoran_republic_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>bajoran_republic_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 8 of 43: Betazoids.</h2>
+
+<p>Button text key: <code>sth_setup.6.bet</code></p>
+
+<p><strong>Tooltip:</strong> <em>Well known species seen in TNG known for their telepathic skills and the Troi family.</em> (key <code>sth_setup.6.bet.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"betazoid_houses_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Betazed</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Well known species seen in TNG known for their telepathic skills and the Troi family.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Betazoid Houses: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"betazoid_houses_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>betazoid_houses_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 9 of 43: Breen Confederacy.</h2>
+
+<p>Button text key: <code>sth_setup.6.bre</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Breen are a reclusive, powerful, and warlike humanoid race native to the planet Breen in the Alpha Quadrant. Shrouded in mystery, the Breen are also one of the most underestimated races inhabiting that quadrant of space.</em> (key <code>sth_setup.6.bre.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"breen_confederacy_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Breen Prime</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Breen are a reclusive, powerful, and warlike humanoid race native to the planet Breen in the Alpha Quadrant. Shrouded in mystery, the Breen are also one of the most underestimated races inhabiting that quadrant of space.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Breen Confederacy: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"breen_confederacy_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>breen_confederacy_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 10 of 43: Bynar Domains.</h2>
+
+<p>Button text key: <code>sth_setup.6.byn</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"bynar_domains_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Dozaria2</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> 01001000 01100101 01101100 01101100 01101111 00100000 01100110 01110010 01101111 01101101 00100000 01010000 01000100 01000111.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Bynar Domains: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"bynar_domains_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>bynar_domains_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 11 of 43: Benzar and Bolias.</h2>
+
+<p>Button text key: <code>sth_setup.6.bb</code></p>
+
+<p><strong>Tooltip:</strong> <em>Everyone's favourite Blue skinned races.</em> (key <code>sth_setup.6.bb.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"benzarbolas_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Benzar</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Everyone's favourite Blue skinned races.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Benzarian Commonwealth: <strong>yes</strong></li>
+  <li>Create Bolian League: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"benzarbolas_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>benzarbolas_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 12 of 43: Caitian Union.</h2>
+
+<p>Button text key: <code>sth_setup.6.cat</code></p>
+
+<p><strong>Tooltip:</strong> <em>More than just cats in coats! First seen in TAS before cameoing in multiple films.</em> (key <code>sth_setup.6.cat.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"caitian_union_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Cait</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> More than just cats in coats! First seen in TAS before cameoing in multiple films.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Caitian Union: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"caitian_union_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>caitian_union_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 13 of 43: Cheronites.</h2>
+
+<p>Button text key: <code>sth_setup.6.che</code></p>
+
+<p><strong>Tooltip:</strong> <em>Black and White, or White and Black race appearing in TOS: Let That Be Your Last Battlefield.</em> (key <code>sth_setup.6.che.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"cheronite_nation_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Cheron</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Black and White, or White and Black race appearing in TOS: Let That Be Your Last Battlefield.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Cheronite Nation: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"cheronite_nation_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cheronite_nation_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 14 of 43: Chelarians (Chelons).</h2>
+
+<p>Button text key: <code>sth_setup.6.chel</code></p>
+
+<p><strong>Tooltip:</strong> <em>First appearing in TMP and confusingly named Rigellian, we've adapted this race based on appearances in Apocrypha.</em> (key <code>sth_setup.6.chel.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"chelarian_sovereignty_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Cheron Prime</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> First appearing in TMP and confusingly named Rigellian, we've adapted this race based on appearances in Apocrypha.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Chelarian Sovereignty: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"chelarian_sovereignty_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>chelarian_sovereignty_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 15 of 43: Deltans.</h2>
+
+<p>Button text key: <code>sth_setup.6.del</code></p>
+
+<p><strong>Tooltip:</strong> <em>Another race that debuted in TMP and most recently season 2 of ST:PIC, they are physically indistinguishable from Humans but are identified by their bald scalps.</em> (key <code>sth_setup.6.del.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"deltan_union_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Dhei</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Another race that debuted in TMP and most recently season 2 of ST:PIC, they are physically indistinguishable from Humans but are identified by their bald scalps.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Deltan Union: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"deltan_union_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>deltan_union_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 16 of 43: Flaxian Hegemony.</h2>
+
+<p>Button text key: <code>sth_setup.6.fla</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"flaxian_hegemony_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Flaxia</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Sth Setup.6.Fla.Response</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Flaxian Hegemony: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"flaxian_hegemony_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>flaxian_hegemony_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 17 of 43: Gorn.</h2>
+
+<p>Button text key: <code>sth_setup.6.gor</code></p>
+
+<p><strong>Tooltip:</strong> <em>Reptile species that first appeared in TOS and again throughout Trek history, most recently with terrifying new characteristics in SNW series 1.</em> (key <code>sth_setup.6.gor.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"gorn_empire_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Gornar</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Sth Setup.3.Gor.Tooltip</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Gorn Empire: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"gorn_empire_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>gorn_empire_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 18 of 43: Husnock Ascendency.</h2>
+
+<p>Button text key: <code>sth_setup.6.hus</code></p>
+
+<p><strong>Tooltip:</strong> <em>An aggressive and hostile race thought extinct, however anything is possible in STNH.</em> (key <code>sth_setup.6.hus.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"husnock_ascendency_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Hus</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> An aggressive and hostile race thought extinct, however anything is possible in STNH.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Husnock Ascendency: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"husnock_ascendency_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>husnock_ascendency_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 19 of 43: Kessok.</h2>
+
+<p>Button text key: <code>sth_setup.6.kes</code></p>
+
+<p><strong>Tooltip:</strong> <em>Appearing in arguably one of the best ST games, Bridge Commander, we couldnt wait to bring them into the mod.</em> (key <code>sth_setup.6.kes.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"kessok_heliolatry_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Kessok</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Appearing in arguably one of the best ST games, Bridge Commander, we couldnt wait to bring them into the mod.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Kessok Heliolatry: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"kessok_heliolatry_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kessok_heliolatry_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 20 of 43: Kzinti Empire.</h2>
+
+<p>Button text key: <code>sth_setup.6.kzi</code></p>
+
+<p><strong>Tooltip:</strong> <em>Aggressive Feline species that went to war with Earth on at least 4 occassions, they have only appeared in the animated shows.</em> (key <code>sth_setup.6.kzi.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"kzinti_empire_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Kzinti Planet</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Aggressive Feline species that went to war with Earth on at least 4 occassions, they have only appeared in the animated shows.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Kzinti Empire: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"kzinti_empire_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kzinti_empire_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 21 of 43: Holy Order of the Kinshaya.</h2>
+
+<p>Button text key: <code>sth_setup.6.kho</code></p>
+
+<p><strong>Tooltip:</strong> <em>Another novel only species of bat-like military theocrasists, why wouldnt we want them in the mod??</em> (key <code>sth_setup.6.kho.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"kinshayaHolyOrder_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Janalwa</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Another novel only species of bat-like military theocrasists, why wouldnt we want them in the mod??</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create KinshayaHolyOrder: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"kinshayaHolyOrder_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kinshayaHolyOrder_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 22 of 43: Kriosians and Valtese.</h2>
+
+<p>Button text key: <code>sth_setup.6.kri</code></p>
+
+<p><strong>Tooltip:</strong> <em>The vast Kriosian Empire was once ruled by two brothers, named Krios and Valt. Before a centuries-long war between the two worlds and subdivided the species into the Valtese and the Kriosians.</em> (key <code>sth_setup.6.kri.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"krios_dynasties_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Krios</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The vast Kriosian Empire was once ruled by two brothers, named Krios and Valt. Before a centuries-long war between the two worlds and subdivided the species into the Valtese and the Kriosians.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Krios Dynasties: <strong>yes</strong></li>
+  <li>Create Valtese Senate: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"krios_dynasties_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>krios_dynasties_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 23 of 43: Lissepians.</h2>
+
+<p>Button text key: <code>sth_setup.6.lis</code></p>
+
+<p><strong>Tooltip:</strong> <em>Appeared frequently in DS9 often getting in between the Cardassians and Maquis.</em> (key <code>sth_setup.6.lis.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"lissepian_parliaments_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Lissepia</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Appeared frequently in DS9 often getting in between the Cardassians and Maquis.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Lissepian Parliaments: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"lissepian_parliaments_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>lissepian_parliaments_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 24 of 43: Lurians.</h2>
+
+<p>Button text key: <code>sth_setup.6.lur</code></p>
+
+<p><strong>Tooltip:</strong> <em>Who mourns for Morn? Answer, us of course!</em> (key <code>sth_setup.6.lur.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"lurian_principality_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Luria</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Who mourns for Morn? Answer, us of course!</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Lurian Principality: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"lurian_principality_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>lurian_principality_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 25 of 43: Lyran Star Empire.</h2>
+
+<p>Button text key: <code>sth_setup.6.lyr</code></p>
+
+<p><strong>Tooltip:</strong> <em>Appearing in the game 'Starfleet Command' The Lyran Star Empire is the name of the official state of the Lyran species. Not much is known about it except that it is somewhat feudal.</em> (key <code>sth_setup.6.lyr.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"lyran_star_empire_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Lyra</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Appearing in the game 'Starfleet Command' The Lyran Star Empire is the name of the official state of the Lyran species. Not much is known about it except that it is somewhat feudal.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Lyran Star Empire: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"lyran_star_empire_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>lyran_star_empire_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 26 of 43: Hydran Kingdom</h2>
+
+<p>Button text key: <code>sth_setup.6.hydr</code></p>
+
+<p><strong>Tooltip:</strong> <em>Species that appeared in Star Trek Fleet Command as the enemy of the Lyrans.</em> (key <code>sth_setup.6.hydr.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"hydran_kingdom_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Hydra</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Species that appeared in Star Trek Fleet Command as the enemy of the Lyrans.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Hydran Kingdom: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"hydran_kingdom_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>hydran_kingdom_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 27 of 43: Medusans.</h2>
+
+<p>Button text key: <code>sth_setup.6.med</code></p>
+
+<p><strong>Tooltip:</strong> <em>Non corporeal race that appeared in early TOS and more recently in ST Prodigy with the young Medusan named Zero.</em> (key <code>sth_setup.6.med.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"medusan_corporium_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Medusa</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Non corporeal race that appeared in early TOS and more recently in ST Prodigy with the young Medusan named Zero.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Medusan Corporium: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"medusan_corporium_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>medusan_corporium_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 28 of 43: Morali States.</h2>
+
+<p>Button text key: <code>sth_setup.6.mor</code></p>
+
+<p><strong>Tooltip:</strong> <em>Exploited and potentially hunted by the Orions, this former power is rebuilding. Expanded by the mod after appearing in FASA.</em> (key <code>sth_setup.6.mor.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"morali_states_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Morales</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Exploited and potentially hunted by the Orions, this former power is rebuilding. Expanded by the mod after appearing in FASA.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Morali States: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"morali_states_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>morali_states_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 29 of 43: Nausicaan.</h2>
+
+<p>Button text key: <code>sth_setup.6.nau</code></p>
+
+<p><strong>Tooltip:</strong> <em>Strong, powerful and bad tempered species, within minimal government, who prefer working as pirates hunting in the Alpha Quadrant.</em> (key <code>sth_setup.6.nau.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"nausicaan_tribes_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Nausicaa</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Strong, powerful and bad tempered species, within minimal government, who prefer working as pirates hunting in the Alpha Quadrant.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Nausicaan Tribes: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"nausicaan_tribes_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>nausicaan_tribes_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 30 of 43: Orion Free States.</h2>
+
+<p>Button text key: <code>sth_setup.6.ori</code></p>
+
+<p><strong>Tooltip:</strong> <em>One of the older races in the quadrant, the Orions have known to be involved in the shader side of the galaxy.</em> (key <code>sth_setup.6.ori.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"orion_free_states_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Orion</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> One of the older races in the quadrant, the Orions have known to be involved in the shader side of the galaxy.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Orion Free States: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"orion_free_states_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>orion_free_states_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 31 of 43: Pakleds.</h2>
+
+<p>Button text key: <code>sth_setup.6.pak</code></p>
+
+<p><strong>Tooltip:</strong> <em>Make us strong!</em> (key <code>sth_setup.6.pak.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"pakled_big_clans_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Pakled</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Make us strong!</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Pakled Big Clans: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"pakled_big_clans_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>pakled_big_clans_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 32 of 43: Son'a Command.</h2>
+
+<p>Button text key: <code>sth_setup.6.so</code></p>
+
+<p><strong>Tooltip:</strong> <em>Playing a significant part in ST Insurrection as well as playing a vital part in the Dominion War.</em> (key <code>sth_setup.6.so.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"sona_command_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Sona Prime</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Playing a significant part in ST Insurrection as well as playing a vital part in the Dominion War.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Sona Command: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"sona_command_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_major_manually</code>, <code>sona_command_started</code></p>
+
+<h2>Option 33 of 43: Saurians.</h2>
+
+<p>Button text key: <code>sth_setup.6.sau</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Saurians are a reptilian humanoid species affiliated with the Federation.</em> (key <code>sth_setup.6.sau.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"saurian_league_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Sauria</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Saurians are a reptilian humanoid species affiliated with the Federation.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Saurian League: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"saurian_league_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>saurian_league_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 34 of 43: Sheliak Corporate.</h2>
+
+<p>Button text key: <code>sth_setup.6.she</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Sheliak Corporate is the official governing body of the Sheliak having been involved in a brief conflict with the United Federation of Planets. Eventually, the conflict was resolved with the signing of the Treaty of Armens.</em> (key <code>sth_setup.6.she.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"sheliak_corporate_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Shelia</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Sheliak Corporate is the official governing body of the Sheliak having been involved in a brief conflict with the United Federation of Planets. Eventually, the conflict was resolved with the signing of the Treaty of Armens.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Sheliak Corporate: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"sheliak_corporate_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_major_manually</code>, <code>sheliak_corporate_started</code></p>
+
+<h2>Option 35 of 43: Talarian Republic.</h2>
+
+<p>Button text key: <code>sth_setup.6.tal</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Talarian Republic is the sovereign nation of the Talarians. Its capital planet is the Talarian homeworld in the Alpha Quadrant.</em> (key <code>sth_setup.6.tal.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"talarian_republic_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Talar</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Talarian Republic is the sovereign nation of the Talarians. Its capital planet is the Talarian homeworld in the Alpha Quadrant.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Talarian Republic: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"talarian_republic_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_major_manually</code>, <code>talarian_republic_started</code></p>
+
+<h2>Option 36 of 43: The Children of Tama.</h2>
+
+<p>Button text key: <code>sth_setup.6.tam</code></p>
+
+<p><strong>Tooltip:</strong> <em>STNH and Dathon at El-Adrel.</em> (key <code>sth_setup.6.tam.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"tamarian_unity_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Sigma Tama Iv</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> STNH and Dathon at El-Adrel.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Tamarian Unity: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"tamarian_unity_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_major_manually</code>, <code>tamarian_unity_started</code></p>
+
+<h2>Option 37 of 43: Tholian Assembly.</h2>
+
+<p>Button text key: <code>sth_setup.6.tho</code></p>
+
+<p><strong>Tooltip:</strong> <em>Silicoid species that have appeared across ST history made famous for their webs, silk and love of the heat.</em> (key <code>sth_setup.6.tho.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"tholian_assembly_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Tholia Prime</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Silicoid species that have appeared across ST history made famous for their webs, silk and love of the heat.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Tholian Assembly: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"tholian_assembly_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_major_manually</code>, <code>tholian_assembly_started</code></p>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/sth_setup.6.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/sth_setup.6.part-2.html">2</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

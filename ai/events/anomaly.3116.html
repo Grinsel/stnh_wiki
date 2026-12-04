@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Of Fleets Commandeered - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.3116.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Of Fleets Commandeered</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.3116</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3116">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3116</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Of Fleets Commandeered (text key <code>anomaly.3116.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>fromfrom</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_federation_fleet</code> (<a href="https://www.stnewhorizons.org/pictures/federation_fleet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The ancient rag-tag armada has been partially resurrected, although the dispatched engineers cannot agree on exactly how this feat was accomplished.</p>
+
+<p>The vessels have been commissioned into the [Root.GetSpeciesAdj] fleets.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Add Event Chain Counter:</strong><ul>
+  <li>Event Chain: Wrecked Fleet Chain</li>
+  <li>Counter: Battlefield Investigated</li>
+  <li><code>amount = 1</code></li></ul></li>
+<li>Remember this as target <em>"owner_species"</em></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: NAME Main Forces</li>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: The root scope</li>
+    <li><strong>Create Ship Design:</strong><ul>
+      <li>Design: NAME Persistent</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Last Created Design</li></ul></li>
+    <li><strong>Create Ship Design:</strong><ul>
+      <li>Design: NAME Starfang</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Last Created Design</li></ul></li>
+    <li><strong>Create Ship Design:</strong><ul>
+      <li>Design: NAME Voidstalker</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Last Created Design</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Last Created Design</li></ul></li>
+    <li><strong>Create Ship Design:</strong><ul>
+      <li>Design: NAME Seeker</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Last Created Design</li></ul></li>
+    <li><strong>Create Ship Design:</strong><ul>
+      <li>Design: NAME Sword</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Last Created Design</li></ul></li>
+    <li>Set Location: Fromfrom</li>
+    <li>Set fleet flag <em>"wrecked_fleet"</em></li></ul></li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li>Destroy Ambient Object: This</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>OK</li>
+</ol>
+
+<h2>Option 1 of 1: OK</h2>
+
+<p>Button text key: <code>OK</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Ancient Alliance fleet is restored.</em> (key <code>anomaly.3116.a.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>End event chain: <em>"wrecked_fleet_chain"</em></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>wrecked_fleet</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

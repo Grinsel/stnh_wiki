@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Minefield - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.656.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Minefield</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_romulan_story.656</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-romulan-story.html">Events &gt; STH_romulan_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&amp;selectedEvent=STH_romulan_story.656">https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&amp;selectedEvent=STH_romulan_story.656</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_romulan_story</code> (faction: romulan, category: story, 33 events)</li>
+<li><strong>Title:</strong> Minefield (text key <code>STH_romulan_story.656.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulan_minefield</code> (<a href="https://www.stnewhorizons.org/pictures/romulan_minefield.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_romulan_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>As [minefield_leader.GetName] investigates the mine attached to the hull, it is clear the ship is in serious trouble, strange Romulan glyphs appear to be counting down at an increasingly fast rate. With most options exhausted all that remains is for [minefield_leader.GetName] to attempt to diffuse the mine or for the Captain to sacrifice themselves by detaching the hull plating and manually pushing the mine away.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>As [minefield_leader.GetName] investigates the mine attached to the hull, it is clear the ship is in serious trouble, strange alien glyphs appear to be counting down at an increasingly fast rate. With most options exhausted all that remains is for [minefield_leader.GetName] to attempt to diffuse the mine or for the Captain to sacrifice themselves by detaching the hull plating and manually pushing the mine away.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"minefield_leader"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"minefield_leader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Attempt to diffuse the mine.</li>
+<li>Detach the hull plating.</li>
+</ol>
+
+<h2>Option 1 of 2: Attempt to diffuse the mine.</h2>
+
+<p>Button text key: <code>STH_romulan_story.656.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>40:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has trait <strong>Engineer</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has Total Skill: more than 3</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.657.html">STH_romulan_story.657</a> after 3 days</li></ul></li>
+    <li><strong>35:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has trait <strong>Aggressive</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.658.html">STH_romulan_story.658</a> after 3 days</li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.659.html">STH_romulan_story.659</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.657.html">Mine diffused!</a> (<code>STH_romulan_story.657</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.658.html">Mine explodes!</a> (<code>STH_romulan_story.658</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.659.html">Mine explodes destroying the ship</a> (<code>STH_romulan_story.659</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Detach the hull plating.</h2>
+
+<p>Button text key: <code>STH_romulan_story.656.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The fleet:</strong><ul>
+  <li>Set Event Locked: <strong>no</strong></li></ul></li>
+<li>+0.05 Reduce Hp Percent</li>
+<li><strong>The leader:</strong><ul>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has Established Contact: Event Target:Romulan Star Empire</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "romulan star empire"</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.653.html">Minefield</a> (<code>STH_romulan_story.653</code>) - via option 1 "Send the Captain to the mine."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.657.html">Mine diffused!</a> (<code>STH_romulan_story.657</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.658.html">Mine explodes!</a> (<code>STH_romulan_story.658</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.659.html">Mine explodes destroying the ship</a> (<code>STH_romulan_story.659</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.650.html">External threats to the Empire</a> (<code>STH_romulan_story.650</code>); this event is at depth 4.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.650.html">External threats to the Empire</a> (<code>STH_romulan_story.650</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.651.html">Mysterious signal detected</a> (<code>STH_romulan_story.651</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.652.html">Minefield</a> (<code>STH_romulan_story.652</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.653.html">Minefield</a> (<code>STH_romulan_story.653</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.654.html">Enemy caught in minefield</a> (<code>STH_romulan_story.654</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.655.html">Enemy caught in minefield</a> (<code>STH_romulan_story.655</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.656.html">Minefield</a> (<code>STH_romulan_story.656</code>) &lt;- <strong>this event</strong></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.657.html">Mine diffused!</a> (<code>STH_romulan_story.657</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.658.html">Mine explodes!</a> (<code>STH_romulan_story.658</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.659.html">Mine explodes destroying the ship</a> (<code>STH_romulan_story.659</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

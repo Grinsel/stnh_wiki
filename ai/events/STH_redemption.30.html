@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Right of Vengance - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_redemption.30.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Right of Vengance</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_redemption.30</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-redemption.html">Events &gt; STH_redemption</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.30">https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.30</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_redemption</code> (faction: klingon, category: misc, 74 events)</li>
+<li><strong>Title:</strong> Right of Vengance (text key <code>STH_redemption.30.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_redemption_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Duras! I am here to claim the Right of Vengeance for your actions here today, you will die at my hands here today and pay for your crimes against K'Ehleyr and for the sins of your father against the House of Mogh.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"worfLeader"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"worfLeader"</em></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>What happened at Khitomer?</li>
+<li>Why did K'Ehleyr have to die?</li>
+<li>Today is a Good Day to Die Duras.</li>
+<li>Stand Down.</li>
+</ol>
+
+<h2>Option 1 of 4: What happened at Khitomer?</h2>
+
+<p>Button text key: <code>STH_redemption.30.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Since you will never be able to prove it, you may as well know that my father betrayed the Empire and you need me to prove that your father was not a traitor!</li>
+</ul>
+
+<h2>Option 2 of 4: Why did K'Ehleyr have to die?</h2>
+
+<p>Button text key: <code>STH_redemption.30.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> She was collateral damage and in my way, just like you and your Federation!</li>
+</ul>
+
+<h2>Option 3 of 4: Today is a Good Day to Die Duras.</h2>
+
+<p>Button text key: <code>STH_redemption.30.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li><strong>For any owned leader where:</strong><ul>
+          <li>Has Total Skill: at least 3</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li>Global flag <em>"STH_canon_mode_on"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.31.html">STH_redemption.31</a> after 2 days</li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li><strong>For any owned leader where:</strong><ul>
+          <li>Has Total Skill: at most 3</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.32.html">STH_redemption.32</a> after 2 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.31.html">Worf Emerges Victorious</a> (<code>STH_redemption.31</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.32.html">Duras Emerges Victorious</a> (<code>STH_redemption.32</code>)</li>
+</ul>
+
+<h2>Option 4 of 4: Stand Down.</h2>
+
+<p>Button text key: <code>STH_redemption.30.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.37.html">STH_redemption.37</a> after 2 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.37.html">Time to Decide</a> (<code>STH_redemption.37</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.29.html">Duras finds K'Ehleyr alone</a> (<code>STH_redemption.29</code>) - via option 1 "Ambassador K'Ehleyr has been murdered.", option 2 "Ambassador K'Ehleyr dies in the arms of Worf.", option 3 "Ambassador K'Ehleyr lies critically wounded.", option 4 "Ambassador K'Ehleyr lies unconscious."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.31.html">Worf Emerges Victorious</a> (<code>STH_redemption.31</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.32.html">Duras Emerges Victorious</a> (<code>STH_redemption.32</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.37.html">Time to Decide</a> (<code>STH_redemption.37</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 26 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.266.html"><code>STH_fix.266</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.266.html"><code>STH_fix.266</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.37.html">Time to Decide</a> (<code>STH_redemption.37</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.30.html">Right of Vengance</a> (<code>STH_redemption.30</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

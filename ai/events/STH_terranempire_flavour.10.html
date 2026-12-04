@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Assassination Attempt - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Assassination Attempt</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_terranempire_flavour.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-terranempire-flavour.html">Events &gt; STH_terranempire_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&amp;selectedEvent=STH_terranempire_flavour.10">https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&amp;selectedEvent=STH_terranempire_flavour.10</a></li>
+</ul>
+
+<p>This entry is split into 2 parts. Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.10.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.10.part-2.html">2</a></p>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_terranempire_flavour</code> (faction: mirror, category: misc, 30 events)</li>
+<li><strong>Title:</strong> Assassination Attempt (text key <code>STH_terranempire_flavour.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>STH_terranAssassination1</code> (<a href="https://www.stnewhorizons.org/pictures/terranAssassination1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_terranempire_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>For quite some time now, [terranAssassin.GetName], a high-ranking officer from the [Root.GetFleetName], has been aiming for the commanding officer position, currently occupied by [Root.Leader.GetName]. Now, with supporters rallied and weapons prepared, [terranAssassin.GetName] is finally making [terranAssassin.GetHerHis] move.</p>
+
+<p>If [terranAssassin.GetName] succeeds, [terranAssassin.GetSheHe] will kill [Root.Leader.GetName] and assume command over [Root.GetFleetName] as per Starfleet regulations. However, [terranAssassin.GetHerHis] opponent will not go down easily...</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"sth_terran_assassination_cooldown"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"sth_terran_assassination_cooldown"</em> (10 days)</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>25:</strong><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li><strong>Create a new leader:</strong><ul>
+              <li>Class: Commander</li>
+              <li>Species: Owner Species</li>
+              <li>Name:</li>
+              <li>+1 Skill</li></ul></li></ul></li></ul></li>
+        <li><strong>35:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li><strong>Create a new leader:</strong><ul>
+              <li>Class: Commander</li>
+              <li>Species: Owner Species</li>
+              <li>Name:</li>
+              <li>+2 Skill</li></ul></li></ul></li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li><strong>Create a new leader:</strong><ul>
+              <li>Class: Commander</li>
+              <li>Species: Owner Species</li>
+              <li>Name:</li>
+              <li>+3 Skill</li></ul></li></ul></li></ul></li>
+        <li><strong>10:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li><strong>Create a new leader:</strong><ul>
+              <li>Class: Commander</li>
+              <li>Species: Owner Species</li>
+              <li>Name:</li>
+              <li>+4 Skill</li></ul></li></ul></li></ul></li>
+        <li><strong>5:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li><strong>Create a new leader:</strong><ul>
+              <li>Class: Commander</li>
+              <li>Species: Owner Species</li>
+              <li>Name:</li>
+              <li>+5 Skill</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>75:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 199</li>
+        <li>Years passed: at most 204</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hasbenjaminsisko"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Benjamin Sisko</li>
+            <li>Gender: Male</li>
+            <li>+22 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Ruthless</li>
+              <li>Trait: Devious</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"benjaminsisko"</em></li>
+              <li>Change Leader Portrait: Ben Sisko (Mirror)</li></ul></li></ul></li>
+          <li>Set country flag <em>"hasbenjaminsisko"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 66</li>
+        <li>Years passed: at most 70</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hasbrettanderson"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Brett Anderson</li>
+            <li>Gender: Male</li>
+            <li>+21 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Ruthless</li>
+              <li>Trait: Aggressive</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"brettanderson"</em></li></ul></li></ul></li>
+          <li>Set country flag <em>"hasbrettanderson"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 66</li>
+        <li>Years passed: at most 70</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"haskatrinacornwell"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Katrina Cornwell</li>
+            <li>Gender: Female</li>
+            <li>+21 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Gale-Speed</li>
+              <li>Trait: Bloodthirsty</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"katrinacornwell"</em></li>
+              <li>Change Leader Portrait: Katrina Cornwell</li></ul></li></ul></li>
+          <li>Set country flag <em>"haskatrinacornwell"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 178</li>
+        <li>Years passed: at most 181</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"haswilliamross"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: William Ross</li>
+            <li>Gender: Male</li>
+            <li>+21 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Fleet Logistician</li>
+              <li>Trait: Fights Up Close</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"williamross"</em></li>
+              <li>Change Leader Portrait: William Ross</li></ul></li></ul></li>
+          <li>Set country flag <em>"haswilliamross"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 156</li>
+        <li>Years passed: at most 160</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hasnechayev"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Alynna Nechayev</li>
+            <li>Gender: Female</li>
+            <li>+21 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Fleet Logistician</li>
+              <li>Trait: Unyielding</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"nechayev"</em></li>
+              <li>Change Leader Portrait: Nechayev</li></ul></li></ul></li>
+          <li>Set country flag <em>"hasnechayev"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 202</li>
+        <li>Years passed: at most 207</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"haswillriker"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: William Riker</li>
+            <li>Gender: Male</li>
+            <li>+21 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Duplicitous</li>
+              <li>Trait: Ruthless</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"willriker"</em></li>
+              <li>Change Leader Portrait: Will Riker</li></ul></li></ul></li>
+          <li>Set country flag <em>"haswillriker"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 202</li>
+        <li>Years passed: at most 207</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"haslaforge"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Geordie La Forge</li>
+            <li>Gender: Male</li>
+            <li>+22 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Fleet Logistician</li>
+              <li>Trait: Miracle Worker</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"laforge"</em></li>
+              <li>Change Leader Portrait: Geordi LaForge (Visor)</li></ul></li></ul></li>
+          <li>Set country flag <em>"haslaforge"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 86</li>
+        <li>Years passed: at most 91</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hasscotty"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Montgomery Scott</li>
+            <li>Gender: Male</li>
+            <li>+20 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Fights Up Close</li>
+              <li>Trait: Taskmaster</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"scotty"</em></li></ul></li></ul></li>
+          <li>Set country flag <em>"hasscotty"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 197</li>
+        <li>Years passed: at most 201</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hasmilesobrien"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: 'Smiley' O'Brien</li>
+            <li>Gender: Male</li>
+            <li>+21 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Duplicitous</li>
+              <li>Trait: Ruthless</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"milesobrien"</em></li>
+              <li>Change Leader Portrait: Miles O'Brien (Mirror)</li></ul></li></ul></li>
+          <li>Set country flag <em>"hasmilesobrien"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 69</li>
+        <li>Years passed: at most 74</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hasphilippaGeorgiou"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Philippa Georgiou</li>
+            <li>Gender: Female</li>
+            <li>+22 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Duplicitous</li>
+              <li>Trait: Devious</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"fixPortrait"</em></li>
+              <li>Set leader flag <em>"philippaGeorgiou"</em></li>
+              <li>Change Leader Portrait: Philippa Georgiou</li></ul></li></ul></li>
+          <li>Set country flag <em>"hasphilippaGeorgiou"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 85</li>
+        <li>Years passed: at most 90</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"haschristopherPike"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Christopher Pike</li>
+            <li>Gender: Male</li>
+            <li>+22 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Ruthless</li>
+              <li>Trait: Legendary Admiral</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"fixPortrait"</em></li>
+              <li>Set leader flag <em>"christopherPike"</em></li>
+              <li>Change Leader Portrait: Christoper Pike</li></ul></li></ul></li>
+          <li>Set country flag <em>"haschristopherPike"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 100</li>
+        <li>Years passed: at most 105</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hasjamesKirk"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: James Kirk</li>
+            <li>Gender: Male</li>
+            <li>+22 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Bloodthirsty</li>
+              <li>Trait: Legendary Admiral</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"fixPortrait"</em></li>
+              <li>Set leader flag <em>"jamesKirk"</em></li>
+              <li>Change Leader Portrait: James T Kirk</li></ul></li></ul></li>
+          <li>Set country flag <em>"hasjamesKirk"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 172</li>
+        <li>Years passed: at most 177</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hasjeanlucPicard"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Jean-Luc Picard</li>
+            <li>Gender: Male</li>
+            <li>+22 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Fights Up Close</li>
+              <li>Trait: Legendary Admiral</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"fixPortrait"</em></li>
+              <li>Set leader flag <em>"jeanlucPicard"</em></li>
+              <li>Change Leader Portrait: Picard (Mirror)</li></ul></li></ul></li>
+          <li>Set country flag <em>"hasjeanlucPicard"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 195</li>
+        <li>Years passed: at most 200</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"haskathrynJaneway"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Kathryn Janeway</li>
+            <li>Gender: Female</li>
+            <li>+23 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Bloodthirsty</li>
+              <li>Trait: Devious</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"fixPortrait"</em></li>
+              <li>Set leader flag <em>"kathrynJaneway"</em></li>
+              <li>Change Leader Portrait: Kathryn Janeway (Mirror)</li></ul></li></ul></li>
+          <li>Set country flag <em>"haskathrynJaneway"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 85</li>
+        <li>Years passed: at most 90</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hasmirrorlorca"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Gabriel Lorca</li>
+            <li>Gender: Male</li>
+            <li>+20 Set Age</li>
+            <li>+3 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Parallel Survivor</li>
+              <li>Trait: Unyielding</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"mirrorlorca"</em></li>
+              <li>Change Leader Portrait: Gabriel Lorca</li></ul></li></ul></li>
+          <li>Set country flag <em>"hasmirrorlorca"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 102</li>
+        <li>Years passed: at most 107</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hassylviatilly"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Sylvia 'Killy'</li>
+            <li>Gender: Female</li>
+            <li>+20 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Bloodthirsty</li>
+              <li>Trait: Taskmaster</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"sylviatilly"</em></li>
+              <li>Change Leader Portrait: Sylvia Tilly</li></ul></li></ul></li>
+          <li>Set country flag <em>"hassylviatilly"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 75</li>
+        <li>Years passed: at most 79</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hasgarth"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Garth Of Izar</li>
+            <li>Gender: Male</li>
+            <li>+21 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Duplicitous</li>
+              <li>Trait: Fights Up Close</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"garth"</em></li></ul></li></ul></li>
+          <li>Set country flag <em>"hasgarth"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 58</li>
+        <li>Years passed: at least 62</li>
+        <li>Years passed: at most 66</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hasapril"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Robert April</li>
+            <li>Gender: Male</li>
+            <li>+21 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Taskmaster</li>
+              <li>Trait: Fights Up Close</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"april"</em></li>
+              <li>Change Leader Portrait: Robert April</li></ul></li></ul></li>
+          <li>Set country flag <em>"hasapril"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 81</li>
+        <li>Years passed: at most 85</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hasdecker"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Matt Decker</li>
+            <li>Gender: Male</li>
+            <li>+21 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Duplicitous</li>
+              <li>Trait: Devious</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"decker"</em></li>
+              <li>Change Leader Portrait: CharDecker</li></ul></li></ul></li>
+          <li>Set country flag <em>"hasdecker"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 186</li>
+        <li>Years passed: at most 190</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hasleyton"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: James Leyton</li>
+            <li>Gender: Male</li>
+            <li>+21 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Fights Up Close</li>
+              <li>Trait: Devious</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"leyton"</em></li>
+              <li>Change Leader Portrait: CharLeyton</li></ul></li></ul></li>
+          <li>Set country flag <em>"hasleyton"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 117</li>
+        <li>Years passed: at most 121</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hascartwright"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Lance Cartwright</li>
+            <li>Gender: Male</li>
+            <li>+21 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Devious</li>
+              <li>Trait: Aggressive</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"cartwright"</em></li>
+              <li>Change Leader Portrait: Cartwright</li></ul></li></ul></li>
+          <li>Set country flag <em>"hascartwright"</em></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 160</li>
+        <li>Years passed: at most 164</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hasowenparis"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Owen Paris</li>
+            <li>Gender: Male</li>
+            <li>+21 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Fights Up Close</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"owenparis"</em></li></ul></li></ul></li>
+          <li>Set country flag <em>"hasowenparis"</em></li></ul></li></ul></li>
+      <li><strong>Otherwise:</strong><ul>
+        <li><strong>Randomly choose one of:</strong><ul>
+          <li><strong>25:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>Create a new leader:</strong><ul>
+                <li>Class: Commander</li>
+                <li>Species: Owner Species</li>
+                <li>Name:</li>
+                <li>+1 Skill</li></ul></li></ul></li></ul></li>
+          <li><strong>35:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>Create a new leader:</strong><ul>
+                <li>Class: Commander</li>
+                <li>Species: Owner Species</li>
+                <li>Name:</li>
+                <li>+2 Skill</li></ul></li></ul></li></ul></li>
+          <li><strong>25:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>Create a new leader:</strong><ul>
+                <li>Class: Commander</li>
+                <li>Species: Owner Species</li>
+                <li>Name:</li>
+                <li>+3 Skill</li></ul></li></ul></li></ul></li>
+          <li><strong>10:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>Create a new leader:</strong><ul>
+                <li>Class: Commander</li>
+                <li>Species: Owner Species</li>
+                <li>Name:</li>
+                <li>+4 Skill</li></ul></li></ul></li></ul></li>
+          <li><strong>5:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>Create a new leader:</strong><ul>
+                <li>Class: Commander</li>
+                <li>Species: Owner Species</li>
+                <li>Name:</li>
+                <li>+5 Skill</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>25:</strong><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li><strong>Create a new leader:</strong><ul>
+              <li>Class: Commander</li>
+              <li>Species: Owner Species</li>
+              <li>Name:</li>
+              <li>+1 Skill</li></ul></li></ul></li></ul></li>
+        <li><strong>35:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li><strong>Create a new leader:</strong><ul>
+              <li>Class: Commander</li>
+              <li>Species: Owner Species</li>
+              <li>Name:</li>
+              <li>+2 Skill</li></ul></li></ul></li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li><strong>Create a new leader:</strong><ul>
+              <li>Class: Commander</li>
+              <li>Species: Owner Species</li>
+              <li>Name:</li>
+              <li>+3 Skill</li></ul></li></ul></li></ul></li>
+        <li><strong>10:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li><strong>Create a new leader:</strong><ul>
+              <li>Class: Commander</li>
+              <li>Species: Owner Species</li>
+              <li>Name:</li>
+              <li>+4 Skill</li></ul></li></ul></li></ul></li>
+        <li><strong>5:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li><strong>Create a new leader:</strong><ul>
+              <li>Class: Commander</li>
+              <li>Species: Owner Species</li>
+              <li>Name:</li>
+              <li>+5 Skill</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>75:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Years passed: at least 192</li>
+        <li>Years passed: at most 196</li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"haseddington"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Create a new leader:</strong><ul>
+            <li>Class: Commander</li>
+            <li>Species: Event Target:HumanSpecies</li>
+            <li>Name: Michael Eddington</li>
+            <li>Gender: Male</li>
+            <li>+21 Set Age</li>
+            <li>+2 Skill</li>
+            <li><strong>Traits:</strong><ul>
+              <li>Trait: Bloodthirsty</li>
+              <li>Trait: Glory Seeker</li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set leader flag <em>"assassination_priority"</em></li>
+              <li>Set leader flag <em>"eddington"</em></li></ul></li></ul></li>
+          <li>Set country flag <em>"haseddington"</em></li></ul></li></ul></li>
+      <li><strong>Otherwise:</strong><ul>
+        <li><strong>Randomly choose one of:</strong><ul>
+          <li><strong>25:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>Create a new leader:</strong><ul>
+                <li>Class: Commander</li>
+                <li>Species: Owner Species</li>
+                <li>Name:</li>
+                <li>+1 Skill</li></ul></li></ul></li></ul></li>
+          <li><strong>35:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>Create a new leader:</strong><ul>
+                <li>Class: Commander</li>
+                <li>Species: Owner Species</li>
+                <li>Name:</li>
+                <li>+2 Skill</li></ul></li></ul></li></ul></li>
+          <li><strong>25:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>Create a new leader:</strong><ul>
+                <li>Class: Commander</li>
+                <li>Species: Owner Species</li>
+                <li>Name:</li>
+                <li>+3 Skill</li></ul></li></ul></li></ul></li>
+          <li><strong>10:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>Create a new leader:</strong><ul>
+                <li>Class: Commander</li>
+                <li>Species: Owner Species</li>
+                <li>Name:</li>
+                <li>+4 Skill</li></ul></li></ul></li></ul></li>
+          <li><strong>5:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>Create a new leader:</strong><ul>
+                <li>Class: Commander</li>
+                <li>Species: Owner Species</li>
+                <li>Name:</li>
+                <li>+5 Skill</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Leader Class: Scientist</li></ul></li></ul></li>
+</ul>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.10.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.10.part-2.html">2</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

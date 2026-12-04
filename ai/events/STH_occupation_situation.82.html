@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Subspace Interferences - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Subspace Interferences</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_occupation_situation.82</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.html">Events &gt; STH_occupation_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.82">https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.82</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_occupation_situation</code> (faction: dominion, category: misc, 95 events)</li>
+<li><strong>Title:</strong> Subspace Interferences (text key <code>STH_occupation_situation.82.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_space_debris</code> (<a href="https://www.stnewhorizons.org/pictures/space_debris.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_occupation_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Upon arrival at [bajoran_starbase.GetName] the troop transport barely manages to evade the huge pylons and structural debris floating around Bajor's sun. Glowing bright from the massive explosion, they indicate the complete loss of the station.</p>
+
+<p>After relaying the disturbing news to central command on Cardassia Prime, a construction ship has been dispatched for immediate reconstruction of [bajoran_starbase.GetName].</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"bajoran_planet_location"</em></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>starbase exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Espionage Sabotage Starbase Module: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not the capital</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>starbase exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Espionage Sabotage Starbase Module: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not the capital</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>starbase exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li><strong>The fleet:</strong><ul>
+          <li>Destroy Fleet: This</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Let the resistance be.</li>
+<li>We must crush the resistance.</li>
+<li>Every Bajoran must suffer for this.</li>
+<li>Open peace talks with the ministers.</li>
+</ol>
+
+<h2>Option 1 of 4: Let the resistance be.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.82.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Every Fleet In System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Ship class is <strong>Starbase</strong></li></ul></li></ul></li>
+      <li>Remember this as target <em>"starbase_ds9"</em></li></ul></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Every Owned Ship:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>The fleet exists</li>
+        <li><strong>The fleet:</strong><ul>
+          <li>Is the same as Target "starbase ds9"</li></ul></li></ul></li>
+      <li>Rename to <strong>"Terok Nor"</strong></li></ul></li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Remove modifier <strong>"Jammed Subspace Communications"</strong></li>
+    <li>Apply modifier <strong>"Heavily Armed Bajoran Resistance Cells"</strong> for -1 days</li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.html">STH_occupation_situation.87</a> after 360 days (random delay up to 90 days)</li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.html">STH_occupation_situation.87</a> after 700 days (random delay up to 90 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 30</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.html"><code>STH_occupation_situation.87</code></a></li>
+</ul>
+
+<h2>Option 2 of 4: We must crush the resistance.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.82.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Every Fleet In System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Ship class is <strong>Starbase</strong></li></ul></li></ul></li>
+      <li>Remember this as target <em>"starbase_ds9"</em></li></ul></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Every Owned Ship:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>The fleet exists</li>
+        <li><strong>The fleet:</strong><ul>
+          <li>Is the same as Target "starbase ds9"</li></ul></li></ul></li>
+      <li>Rename to <strong>"Terok Nor"</strong></li></ul></li></ul></li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Remove modifier <strong>"Bajoran Resistance Cells"</strong></li>
+    <li>Remove modifier <strong>"Heavily Armed Bajoran Resistance Cells"</strong></li>
+    <li>Remove modifier <strong>"Jammed Subspace Communications"</strong></li>
+    <li>Apply modifier <strong>"Bajoran Resistance Cells"</strong> for 1500 days</li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"cardassian_union"</em> is set</li>
+        <li>Country flag <em>"bajoran_overlords"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.html">STH_occupation_situation.87</a> after 360 days (random delay up to 90 days)</li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.html">STH_occupation_situation.87</a> after 700 days (random delay up to 90 days)</li>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>95:</strong></li>
+        <li><strong>5:</strong><ul>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.html">STH_occupation_situation.130</a> after 360 days (random delay up to 100 days)</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li><strong>More likely (x100)</strong> if Global flag <em>"STH_canon_mode_on"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.html"><code>STH_occupation_situation.87</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.html">Bajoran population pacified</a> (<code>STH_occupation_situation.130</code>)</li>
+</ul>
+
+<h2>Option 3 of 4: Every Bajoran must suffer for this.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.82.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Fanatic Militarist</strong> ethic OR Has <strong>Fanatic Authoritarian</strong> ethic OR Has <strong>Authoritarian</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Every Fleet In System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Ship class is <strong>Starbase</strong></li></ul></li></ul></li>
+      <li>Remember this as target <em>"starbase_ds9"</em></li></ul></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Every Owned Ship:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>The fleet exists</li>
+        <li><strong>The fleet:</strong><ul>
+          <li>Is the same as Target "starbase ds9"</li></ul></li></ul></li>
+      <li>Rename to <strong>"Terok Nor"</strong></li></ul></li></ul></li>
+  <li><strong>Every Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Remove modifier <strong>"Bajoran Resistance Cells"</strong></li>
+    <li>Remove modifier <strong>"Heavily Armed Bajoran Resistance Cells"</strong></li>
+    <li>Remove modifier <strong>"Jammed Subspace Communications"</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Large Fixed Influence Reward: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h2>Option 4 of 4: Open peace talks with the ministers.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.82.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Influence: Amount: at least 350</li>
+<li>Has Energy Credits: Amount: at least 4500</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Influence -350, Energy Credits -4500</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The Bajoran Problem</li>
+  <li>Location: Event Target:Bajoran Planet Location</li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.80.html">Subspace Interferences</a> (<code>STH_occupation_situation.80</code>) - via option 2 "This is not worthy of attention."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.81.html">Bajoran Resistance</a> (<code>STH_occupation_situation.81</code>) - via option 1 "Investigate the station."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.html"><code>STH_occupation_situation.87</code></a> - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.html">Bajoran population pacified</a> (<code>STH_occupation_situation.130</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 29 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.html">Peace conference sabotaged</a> (<code>STH_occupation_situation.115</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.html">Peace conference sabotaged</a> (<code>STH_occupation_situation.115</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.html">Bajoran population pacified</a> (<code>STH_occupation_situation.130</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.html">Subspace Interferences</a> (<code>STH_occupation_situation.82</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

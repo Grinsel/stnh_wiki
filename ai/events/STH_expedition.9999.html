@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Star Cluster Expeditions - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition.9999.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Star Cluster Expeditions</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition.9999</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition.html">Events &gt; STH_expedition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition&amp;selectedEvent=STH_expedition.9999">https://www.stnewhorizons.org/events.html?namespace=STH_expedition&amp;selectedEvent=STH_expedition.9999</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition</code> (faction: generic, category: misc, 31 events)</li>
+<li><strong>Title:</strong> Star Cluster Expeditions (text key <code>STH_expedition.9999.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_StarCluster</code> (<a href="https://www.stnewhorizons.org/pictures/star_cluster.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The Lembatta Cluster is a stellar cluster located near the border between the United Federation of Planets and the Klingon Empire, consisted mainly of large, old red giants, giving the Cluster its distinctive red colour.</p>
+
+<p>The cluster emits high levels of radiation, which would normally make travel across the cluster impossible, however our science and expeditionary teams believe that we have sufficent technology levels to safely explore the cluster.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The Lembatta Cluster is a stellar cluster located near the border between the United Federation of Planets and the Klingon Empire, consisted mainly of large, old red giants, giving the Cluster its distinctive red colour.</p>
+
+<p>The cluster emits high levels of radiation, which our science teams inform us is currently too dangerous for our ships to travel through, recommending at least level 4 warp technology.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Star flag <em>"lembatta_cluster"</em> is set</li>
+      <li><strong>The root scope:</strong><ul>
+        <li><strong>Not:</strong> Country flag <em>"discovered_the_lembatta_cluster"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Star Flag</li>
+    <li><strong>Lembatta Cluster:</strong><ul>
+      <li><strong>The root scope:</strong><ul>
+        <li>Set country flag <em>"discovered_the_lembatta_cluster"</em></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Begin Lembatta Exploration.</li>
+<li>We will return to the Lembatta later.</li>
+<li>Now is not the time.</li>
+</ol>
+
+<h2>Option 1 of 3: Begin Lembatta Exploration.</h2>
+
+<p>Button text key: <code>STH_expedition.9999.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Lembatta Cluster Access: <strong>yes</strong></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Star flag <em>"lembatta_cluster"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Lembatta Cluster Gateway</li></ul></li>
+    <li>Remember this as target <em>"lembatta_cluster_gateway"</em></li></ul></li></ul></li>
+<li>Set country flag <em>"lembatta_expedition_project_offered"</em></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Lembatta Cluster Expedition</li>
+  <li>Location: Event Target:Lembatta Cluster Gateway</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>lembatta_expedition_project_offered</code></p>
+
+<h2>Option 2 of 3: We will return to the Lembatta later.</h2>
+
+<p>Button text key: <code>STH_expedition.9999.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Lembatta Cluster Access: <strong>no</strong></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Star flag <em>"lembatta_cluster"</em> is set</li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Now is not the time.</h2>
+
+<p>Button text key: <code>STH_expedition.9999.z</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_system_first_visited</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>discovered_the_lembatta_cluster</code>, <code>lembatta_expedition_project_offered</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

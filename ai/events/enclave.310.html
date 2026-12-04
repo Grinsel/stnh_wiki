@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[salvager_enclave_country.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/enclave.310.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[salvager_enclave_country.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>enclave.310</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/enclave.html">Events &gt; enclave</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.310">https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.310</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>enclave</code> (faction: generic, category: misc, 68 events)</li>
+<li><strong>Title:</strong> [salvager_enclave_country.GetName] (text key <code>enclave.305.name</code>)</li>
+<li><strong>Triggered only:</strong> No (can fire on its own when its trigger conditions are met)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:salvager_enclave_system</code></li>
+<li><strong>Based on event:</strong> <a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>) (inherits its definition)</li>
+<li><strong>Picture:</strong> <code>salvagers_room</code> (<a href="https://www.stnewhorizons.org/pictures/salvagers_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>overlord_enclaves_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Splendid! It would be our pleasure to take that off your hands.</p>
+
+<p>According to our scanners, you have the following fleets within range. You'll find our estimates attached; the choice is now yours!</p>
+
+<p>We can have our ships appraised and scrapped if we bring them to the Salvagers' starbase in the [salvager_enclave_system.GetName] system.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"has_scrappable_fleet"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"has_organic_scrappable_fleet"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Splendid! It would be our pleasure to... By the stars, what is that?! You call that a vessel? I mean, I can see how it... Wow, it's a mean-looking thing. Please, don't do anything hasty! We can take living 'ships' off your hands too, but I'm afraid we must charge a clean-up penalty.</p>
+
+<p>According to our scanners, you have the following fleets within range. You'll find our estimates attached; the choice is now yours!</p>
+
+<p>We can have our ships appraised and scrapped if we bring them to the Salvagers' starbase in the [salvager_enclave_system.GetName] system.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"has_organic_scrappable_fleet"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Of course! Our service is straightforward: bring a fleet in here to [salvager_enclave_system.GetName], and give us a hail. Once we verify ownership, we can provide you with a list of estimates. We'll then take possession, and your reclaimed materials will be with you in no time.</p>
+
+<p>Oh, also: no scrapping of others' merchandise! We do not want to suffer through the kind of conflict that can bring up - not again, at least...</p>
+
+<p>We can have our ships appraised and scrapped if we bring them to the Salvagers' starbase in the [salvager_enclave_system.GetName] system.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"has_scrappable_fleet"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "salvager enclave system":</strong><ul>
+    <li><strong>For any fleet in system where:</strong><ul>
+      <li>The owner exists</li>
+      <li>Fleet Can Be Scrapped: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"has_scrappable_fleet"</em></li>
+  <li><strong>Target "salvager enclave system":</strong><ul>
+    <li><strong>Ordered Fleet In System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Fleet Can Be Scrapped: <strong>yes</strong></li>
+        <li><strong>Not all of these:</strong><ul>
+          <li>Target "scrappable fleet 1" exists</li>
+          <li>Is the same as Target "scrappable fleet 1"</li></ul></li></ul></li>
+      <li>Order By: Trigger:Fleet Power</li>
+      <li>Inverse: <strong>yes</strong></li>
+      <li>+0 Position</li>
+      <li>Remember this as target <em>"scrappable_fleet_1"</em></li>
+      <li>Salvager Enclave Scrap Fleet Estimate: <strong>yes</strong></li></ul></li>
+    <li><strong>Ordered Fleet In System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Fleet Can Be Scrapped: <strong>yes</strong></li>
+        <li><strong>None of these:</strong><ul>
+          <li>Target "scrappable fleet 1" exists AND Is the same as Target "scrappable fleet 1"</li>
+          <li>Target "scrappable fleet 2" exists</li></ul></li></ul></li>
+      <li>Order By: Trigger:Fleet Power</li>
+      <li>Inverse: <strong>no</strong></li>
+      <li>+0 Position</li>
+      <li>Remember this as target <em>"scrappable_fleet_2"</em></li>
+      <li>Salvager Enclave Scrap Fleet Estimate: <strong>yes</strong></li></ul></li>
+    <li><strong>Random Fleet In System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Fleet Can Be Scrapped: <strong>yes</strong></li>
+        <li><strong>None of these:</strong><ul>
+          <li>Target "scrappable fleet 1" exists AND Is the same as Target "scrappable fleet 1"</li>
+          <li>Target "scrappable fleet 2" exists AND Is the same as Target "scrappable fleet 2"</li>
+          <li>Target "scrappable fleet 3" exists</li></ul></li></ul></li>
+      <li>Remember this as target <em>"scrappable_fleet_3"</em></li>
+      <li>Salvager Enclave Scrap Fleet Estimate: <strong>yes</strong></li></ul></li>
+    <li><strong>Random Fleet In System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Fleet Can Be Scrapped: <strong>yes</strong></li>
+        <li><strong>None of these:</strong><ul>
+          <li>Target "scrappable fleet 1" exists AND Is the same as Target "scrappable fleet 1"</li>
+          <li>Target "scrappable fleet 2" exists AND Is the same as Target "scrappable fleet 2"</li>
+          <li>Target "scrappable fleet 3" exists AND Is the same as Target "scrappable fleet 3"</li>
+          <li>Target "scrappable fleet 4" exists</li></ul></li></ul></li>
+      <li>Remember this as target <em>"scrappable_fleet_4"</em></li>
+      <li>Salvager Enclave Scrap Fleet Estimate: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Good to know. About your other services...</li>
+<li>Scrap the [scrappable_fleet_1.GetName].</li>
+<li>Scrap the [scrappable_fleet_2.GetName].</li>
+<li>Scrap the [scrappable_fleet_3.GetName].</li>
+<li>Scrap the [scrappable_fleet_4.GetName].</li>
+<li>Goodbye.</li>
+</ol>
+
+<h2>Option 1 of 6: Good to know. About your other services...</h2>
+
+<p>Button text key: <code>enclave.310.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">enclave.305</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>)</li>
+</ul>
+
+<h2>Option 2 of 6: Scrap the [scrappable_fleet_1.GetName].</h2>
+
+<p>Button text key: <code>enclave.310.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least -300</li>
+  <li><code>mult = -1</code></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "scrappable fleet 1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -300</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "scrappable fleet 1":</strong><ul>
+    <li>Fleet flag <em>"scrap_organic_fleet"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>$@ScrapOrganicCost|Y$ (cleaning fees)</em></li>
+  <li><em>We will receive:</em></li>
+  <li><strong>Tooltip info:</strong><ul>
+    <li><strong>Target "scrappable fleet 1":</strong><ul>
+      <li>Gain Alloys +1, Mult scrap_value</li>
+      <li>Gain Food +600</li></ul></li></ul></li>
+  <li><em>Opinion: +5</em></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Gain Energy Credits -200</li>
+    <li><strong>Target "salvager enclave country":</strong><ul>
+      <li><strong>Add Trust:</strong><ul>
+        <li>Who: Root</li>
+        <li><code>amount = 5</code></li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"salvager_enclave_scrapping_organic"</em> (1800 days)</li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Set country flag <em>"you_monster_achievement"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><em>We will receive:</em></li>
+  <li><strong>Tooltip info:</strong><ul>
+    <li><strong>Target "scrappable fleet 1":</strong><ul>
+      <li>Gain Alloys +1, Mult scrap_value</li></ul></li></ul></li>
+  <li><em>Opinion: +10</em></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Target "salvager enclave country":</strong><ul>
+      <li><strong>Add Trust:</strong><ul>
+        <li>Who: Root</li>
+        <li><code>amount = 10</code></li></ul></li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"salvager_enclave_recently_scrapped"</em> (1800 days)</li>
+  <li><strong>Set Saved Date:</strong><ul>
+    <li>Key: Salvager Scrap Timer</li>
+    <li>+1800 Days From Present</li>
+    <li>+1800 Expires</li></ul></li>
+  <li>Set variable <em>"scrap_value_due"</em> = event_target:scrappable_fleet_1.scrap_value</li>
+  <li><strong>Target "scrappable fleet 1":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.311.html">enclave.311</a></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.315.html">enclave.315</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.311.html"><code>enclave.311</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.315.html">[salvager_enclave_country.GetName]</a> (<code>enclave.315</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>salvager_enclave_recently_scrapped</code>, <code>salvager_enclave_scrapping_organic</code>, <code>you_monster_achievement</code></p>
+
+<h2>Option 3 of 6: Scrap the [scrappable_fleet_2.GetName].</h2>
+
+<p>Button text key: <code>enclave.310.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least -300</li>
+  <li><code>mult = -1</code></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "scrappable fleet 2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -300</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "scrappable fleet 2":</strong><ul>
+    <li>Fleet flag <em>"scrap_organic_fleet"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>$@ScrapOrganicCost|Y$ (cleaning fees)</em></li>
+  <li><em>We will receive:</em></li>
+  <li><strong>Tooltip info:</strong><ul>
+    <li><strong>Target "scrappable fleet 2":</strong><ul>
+      <li>Gain Alloys +1, Mult scrap_value</li>
+      <li>Gain Food +600</li></ul></li></ul></li>
+  <li><em>Opinion: +5</em></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Gain Energy Credits -200</li>
+    <li><strong>Target "salvager enclave country":</strong><ul>
+      <li><strong>Add Trust:</strong><ul>
+        <li>Who: Root</li>
+        <li><code>amount = 5</code></li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"salvager_enclave_scrapping_organic"</em> (1800 days)</li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Set country flag <em>"you_monster_achievement"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><em>We will receive:</em></li>
+  <li><strong>Tooltip info:</strong><ul>
+    <li><strong>Target "scrappable fleet 2":</strong><ul>
+      <li>Gain Alloys +1, Mult scrap_value</li></ul></li></ul></li>
+  <li><em>Opinion: +10</em></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Target "salvager enclave country":</strong><ul>
+      <li><strong>Add Trust:</strong><ul>
+        <li>Who: Root</li>
+        <li><code>amount = 10</code></li></ul></li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"salvager_enclave_recently_scrapped"</em> (1800 days)</li>
+  <li><strong>Set Saved Date:</strong><ul>
+    <li>Key: Salvager Scrap Timer</li>
+    <li>+1800 Days From Present</li>
+    <li>+1800 Expires</li></ul></li>
+  <li>Set variable <em>"scrap_value_due"</em> = event_target:scrappable_fleet_2.scrap_value</li>
+  <li><strong>Target "scrappable fleet 2":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.311.html">enclave.311</a></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.315.html">enclave.315</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.311.html"><code>enclave.311</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.315.html">[salvager_enclave_country.GetName]</a> (<code>enclave.315</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>salvager_enclave_recently_scrapped</code>, <code>salvager_enclave_scrapping_organic</code>, <code>you_monster_achievement</code></p>
+
+<h2>Option 4 of 6: Scrap the [scrappable_fleet_3.GetName].</h2>
+
+<p>Button text key: <code>enclave.310.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least -300</li>
+  <li><code>mult = -1</code></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "scrappable fleet 3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -300</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "scrappable fleet 3":</strong><ul>
+    <li>Fleet flag <em>"scrap_organic_fleet"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>$@ScrapOrganicCost|Y$ (cleaning fees)</em></li>
+  <li><em>We will receive:</em></li>
+  <li><strong>Tooltip info:</strong><ul>
+    <li><strong>Target "scrappable fleet 3":</strong><ul>
+      <li>Gain Alloys +1, Mult scrap_value</li>
+      <li>Gain Food +600</li></ul></li></ul></li>
+  <li><em>Opinion: +5</em></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Gain Energy Credits -200</li>
+    <li><strong>Target "salvager enclave country":</strong><ul>
+      <li><strong>Add Trust:</strong><ul>
+        <li>Who: Root</li>
+        <li><code>amount = 5</code></li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"salvager_enclave_scrapping_organic"</em> (1800 days)</li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Set country flag <em>"you_monster_achievement"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><em>We will receive:</em></li>
+  <li><strong>Tooltip info:</strong><ul>
+    <li><strong>Target "scrappable fleet 3":</strong><ul>
+      <li>Gain Alloys +1, Mult scrap_value</li></ul></li></ul></li>
+  <li><em>Opinion: +10</em></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Target "salvager enclave country":</strong><ul>
+      <li><strong>Add Trust:</strong><ul>
+        <li>Who: Root</li>
+        <li><code>amount = 10</code></li></ul></li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"salvager_enclave_recently_scrapped"</em> (1800 days)</li>
+  <li><strong>Set Saved Date:</strong><ul>
+    <li>Key: Salvager Scrap Timer</li>
+    <li>+1800 Days From Present</li>
+    <li>+1800 Expires</li></ul></li>
+  <li>Set variable <em>"scrap_value_due"</em> = event_target:scrappable_fleet_3.scrap_value</li>
+  <li><strong>Target "scrappable fleet 3":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.311.html">enclave.311</a></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.315.html">enclave.315</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.311.html"><code>enclave.311</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.315.html">[salvager_enclave_country.GetName]</a> (<code>enclave.315</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>salvager_enclave_recently_scrapped</code>, <code>salvager_enclave_scrapping_organic</code>, <code>you_monster_achievement</code></p>
+
+<h2>Option 5 of 6: Scrap the [scrappable_fleet_4.GetName].</h2>
+
+<p>Button text key: <code>enclave.310.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least -300</li>
+  <li><code>mult = -1</code></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "scrappable fleet 4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -300</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "scrappable fleet 4":</strong><ul>
+    <li>Fleet flag <em>"scrap_organic_fleet"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>$@ScrapOrganicCost|Y$ (cleaning fees)</em></li>
+  <li><em>We will receive:</em></li>
+  <li><strong>Tooltip info:</strong><ul>
+    <li><strong>Target "scrappable fleet 4":</strong><ul>
+      <li>Gain Alloys +1, Mult scrap_value</li>
+      <li>Gain Food +600</li></ul></li></ul></li>
+  <li><em>Opinion: +5</em></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Gain Energy Credits -200</li>
+    <li><strong>Target "salvager enclave country":</strong><ul>
+      <li><strong>Add Trust:</strong><ul>
+        <li>Who: Root</li>
+        <li><code>amount = 5</code></li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"salvager_enclave_scrapping_organic"</em> (1800 days)</li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Set country flag <em>"you_monster_achievement"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><em>We will receive:</em></li>
+  <li><strong>Tooltip info:</strong><ul>
+    <li><strong>Target "scrappable fleet 4":</strong><ul>
+      <li>Gain Alloys +1, Mult scrap_value</li></ul></li></ul></li>
+  <li><em>Opinion: +10</em></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Target "salvager enclave country":</strong><ul>
+      <li><strong>Add Trust:</strong><ul>
+        <li>Who: Root</li>
+        <li><code>amount = 10</code></li></ul></li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"salvager_enclave_recently_scrapped"</em> (1800 days)</li>
+  <li><strong>Set Saved Date:</strong><ul>
+    <li>Key: Salvager Scrap Timer</li>
+    <li>+1800 Days From Present</li>
+    <li>+1800 Expires</li></ul></li>
+  <li>Set variable <em>"scrap_value_due"</em> = event_target:scrappable_fleet_4.scrap_value</li>
+  <li><strong>Target "scrappable fleet 4":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.311.html">enclave.311</a></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.315.html">enclave.315</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.311.html"><code>enclave.311</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.315.html">[salvager_enclave_country.GetName]</a> (<code>enclave.315</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>salvager_enclave_recently_scrapped</code>, <code>salvager_enclave_scrapping_organic</code>, <code>you_monster_achievement</code></p>
+
+<h2>Option 6 of 6: Goodbye.</h2>
+
+<p>Button text key: <code>GOODBYE</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Remove country flag <em>"has_scrappable_fleet"</em></li>
+<li>Remove country flag <em>"has_organic_scrappable_fleet"</em></li>
+</ul>
+
+<h2>Triggered By (5)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>) - via option 1 "We'd like to scrap a fleet."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.315.html">[salvager_enclave_country.GetName]</a> (<code>enclave.315</code>) - via option 1 "We'd like to scrap a fleet."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.325.html">[salvager_enclave_country.GetName]</a> (<code>enclave.325</code>) - via option 1 "We'd like to scrap a fleet."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.341.html">[salvager_enclave_country.GetName]</a> (<code>enclave.341</code>) - via option 1 "We'd like to scrap a fleet."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.342.html">[salvager_enclave_country.GetName]</a> (<code>enclave.342</code>) - via option 1 "We'd like to scrap a fleet."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.311.html"><code>enclave.311</code></a> - from option 2, option 3, option 4, option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.315.html">[salvager_enclave_country.GetName]</a> (<code>enclave.315</code>) - from option 2, option 3, option 4, option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/enclave.300.html"><code>enclave.300</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/enclave.300.html"><code>enclave.300</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/enclave.310.html">[salvager_enclave_country.GetName]</a> (<code>enclave.310</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>has_scrappable_fleet</code>, <code>salvager_enclave_recently_scrapped</code>, <code>salvager_enclave_scrapping_organic</code>, <code>you_monster_achievement</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_voth_great_journey.25 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.25.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_voth_great_journey.25</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_voth_great_journey.25</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-voth-great-journey.html">Events &gt; sth_voth_great_journey</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_voth_great_journey&amp;selectedEvent=sth_voth_great_journey.25">https://www.stnewhorizons.org/events.html?namespace=sth_voth_great_journey&amp;selectedEvent=sth_voth_great_journey.25</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_voth_great_journey</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_voth_nomad_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Arkship Ship: <strong>yes</strong></li>
+<li>Is Disabled: <strong>yes</strong></li>
+<li>The owner exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Is Voth Great Journey Country: <strong>yes</strong></li></ul></li>
+<li>The fleet exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Is In Combat: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>Log: "VOTH DEBUG: clearing disabled state from repaired Voth Great Journey arkship"</em></li>
+  <li>+1000 Repair Amount</li>
+  <li>Set Disabled: <strong>no</strong></li>
+  <li>Set Disable At Health: <strong>no</strong></li>
+  <li>Remove ship flag <em>"disabled_by_default_empire_event"</em></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.25.html">sth_voth_great_journey.25</a> after 30 days</li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.24.html"><code>sth_voth_great_journey.24</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.25.html"><code>sth_voth_great_journey.25</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.25.html"><code>sth_voth_great_journey.25</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.24.html"><code>sth_voth_great_journey.24</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.24.html"><code>sth_voth_great_journey.24</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.25.html"><code>sth_voth_great_journey.25</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

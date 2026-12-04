@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_start.26 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_start.26.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_start.26</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_start.26</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-start.html">Events &gt; sth_start</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.26">https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.26</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_start</code> (faction: generic, category: misc, 67 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_start.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country type is <strong>Fail text</strong> OR Country type is <strong>Borg Collective</strong> OR Is Medium Country: OR Is Minor Country: OR Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+<li>Is Tng Era: <strong>no</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "[THIS.GetName] sth_start.26 - Starting Fleets Assigned"</em></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the capital world</li></ul></li>
+  <li>Remember this as target <em>"capital_loc"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_fix.201.html">STH_fix.201</a> after 30 days (random delay up to 10 days)</li>
+<li><strong>Every Owned Ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong> OR Ship size is <strong>Civilian Transporter</strong></li></ul></li>
+  <li><strong>The fleet:</strong><ul>
+    <li><strong>Delete Fleet:</strong><ul>
+      <li><strong>Target:</strong> this</li>
+      <li>Kill leader: no</li>
+      <li>Destroy Template: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"stnh_sleeping_giant"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Create Fallen Empire Starting Navy: <strong>yes</strong></li>
+    <li><strong>Create Military Fleet:</strong><ul>
+      <li>Owner: Root</li>
+      <li>+1 Scaled Size</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set Location: Event Target:Capital Loc</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Top Tier Country: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"stnh_sleeping_giant"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "capital loc":</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Starfleet Graphical Culture: <strong>yes</strong></li>
+        <li>Is player-controlled</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><em>Log: "Russ test"</em></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The root scope</li>
+          <li>Set Location: Event Target:Capital Loc</li>
+          <li><strong>Repeat while:</strong><ul>
+            <li><code>count = 4</code></li>
+            <li><strong>Create a new ship:</strong><ul>
+              <li>Name:</li>
+              <li>Random Existing Design: Frigate</li>
+              <li>Graphical Culture: Root</li>
+              <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Country flag <em>"terran_empire"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>For every owned planet:</strong><ul>
+            <li><strong>Where:</strong><ul>
+              <li>Is not the capital</li></ul></li>
+            <li><strong>The star system:</strong><ul>
+              <li>Remember this as target <em>"system"</em></li></ul></li>
+            <li><strong>Create a new fleet:</strong><ul>
+              <li><strong>Effect:</strong><ul>
+                <li>Transfer ownership to: The root scope</li>
+                <li>Set Location: Event Target:Capital Loc</li>
+                <li><strong>Repeat while:</strong><ul>
+                  <li><code>count = 2</code></li>
+                  <li><strong>Create a new ship:</strong><ul>
+                    <li>Name:</li>
+                    <li>Random Existing Design: Frigate</li>
+                    <li>Graphical Culture: Root</li>
+                    <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Starfleet Graphical Culture: <strong>yes</strong></li>
+        <li>Is AI-controlled</li>
+        <li><strong>Not:</strong> Country flag <em>"TempTerranEmpire"</em> is set</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li><strong>Create Ship Design:</strong><ul>
+          <li>Design: Earth Emette</li></ul></li>
+        <li>Add Ship Design: Last Created Design</li>
+        <li><strong>Create a new fleet:</strong><ul>
+          <li><strong>Effect:</strong><ul>
+            <li>Transfer ownership to: The root scope</li>
+            <li>Set Location: Event Target:Capital Loc</li>
+            <li><strong>Repeat while:</strong><ul>
+              <li><code>count = 3</code></li>
+              <li><strong>Create a new ship:</strong><ul>
+                <li>Name:</li>
+                <li>Random Existing Design: Frigate</li>
+                <li>Graphical Culture: Root</li>
+                <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Country flag <em>"terran_empire"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>For every owned planet:</strong><ul>
+            <li><strong>Where:</strong><ul>
+              <li>Is not the capital</li></ul></li>
+            <li><strong>The star system:</strong><ul>
+              <li>Remember this as target <em>"system"</em></li></ul></li>
+            <li><strong>Create a new fleet:</strong><ul>
+              <li><strong>Effect:</strong><ul>
+                <li>Transfer ownership to: The root scope</li>
+                <li>Set Location: Event Target:Capital Loc</li>
+                <li><strong>Repeat while:</strong><ul>
+                  <li><code>count = 2</code></li>
+                  <li><strong>Create a new ship:</strong><ul>
+                    <li>Name:</li>
+                    <li>Random Existing Design: Frigate</li>
+                    <li>Graphical Culture: Root</li>
+                    <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Klingon Graphical Culture: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The root scope</li>
+          <li>Set Location: Event Target:Capital Loc</li>
+          <li><strong>Repeat while:</strong><ul>
+            <li><code>count = 4</code></li>
+            <li><strong>Create a new ship:</strong><ul>
+              <li>Name:</li>
+              <li>Random Existing Design: Bird-of-Prey</li>
+              <li>Graphical Culture: Root</li>
+              <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Romulan Graphical Culture: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The root scope</li>
+          <li>Set Location: Event Target:Capital Loc</li>
+          <li><strong>Repeat while:</strong><ul>
+            <li><code>count = 4</code></li>
+            <li><strong>Create a new ship:</strong><ul>
+              <li>Name:</li>
+              <li>Random Existing Design: Bird-of-Prey</li>
+              <li>Graphical Culture: Root</li>
+              <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Borg Graphical Culture: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The root scope</li>
+          <li>Set Location: Event Target:Capital Loc</li>
+          <li><strong>Repeat while:</strong><ul>
+            <li><code>count = 4</code></li>
+            <li><strong>Create a new ship:</strong><ul>
+              <li>Name:</li>
+              <li>Random Existing Design: Probe</li>
+              <li>Graphical Culture: Root</li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>The newly created fleet:</strong><ul>
+        <li>Set Fleet Bombardment Stance: Colony Harvest</li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Undine Graphical Culture: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The root scope</li>
+          <li>Set Location: Event Target:Capital Loc</li>
+          <li><strong>Repeat while:</strong><ul>
+            <li><code>count = 4</code></li>
+            <li><strong>Create a new ship:</strong><ul>
+              <li>Name:</li>
+              <li>Random Existing Design: Bio-Scout</li>
+              <li>Graphical Culture: Root</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Unique Ships Graphical Culture: <strong>no</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The root scope</li>
+          <li>Set Location: Event Target:Capital Loc</li>
+          <li><strong>Repeat while:</strong><ul>
+            <li><code>count = 4</code></li>
+            <li><strong>Create a new ship:</strong><ul>
+              <li>Name:</li>
+              <li>Random Existing Design: Patrol Frigate</li>
+              <li>Graphical Culture: Root</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Significant Country: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"stnh_sleeping_giant"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "capital loc":</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Unique Ships Graphical Culture: <strong>no</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The root scope</li>
+          <li>Set Location: Event Target:Capital Loc</li>
+          <li><strong>Repeat while:</strong><ul>
+            <li><code>count = 3</code></li>
+            <li><strong>Create a new ship:</strong><ul>
+              <li>Name:</li>
+              <li>Random Existing Design: Patrol Frigate</li>
+              <li>Graphical Culture: Root</li>
+              <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The root scope</li>
+          <li>Set Location: Event Target:Capital Loc</li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Random Existing Design: Science Ship</li>
+            <li>Graphical Culture: Root</li>
+            <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The root scope</li>
+          <li>Set Location: Event Target:Capital Loc</li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Random Existing Design: Science Ship</li>
+            <li>Graphical Culture: Root</li>
+            <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The root scope</li>
+          <li>Set Location: Event Target:Capital Loc</li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Random Existing Design: Construction Ship</li>
+            <li>Graphical Culture: Root</li>
+            <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Medium Country: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"stnh_sleeping_giant"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "capital loc":</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Unique Ships Graphical Culture: <strong>no</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The root scope</li>
+          <li>Set Location: Event Target:Capital Loc</li>
+          <li><strong>Repeat while:</strong><ul>
+            <li><code>count = 2</code></li>
+            <li><strong>Create a new ship:</strong><ul>
+              <li>Name:</li>
+              <li>Random Existing Design: Patrol Frigate</li>
+              <li>Graphical Culture: Root</li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The root scope</li>
+          <li>Set Location: Event Target:Capital Loc</li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Random Existing Design: Science Ship</li>
+            <li>Graphical Culture: Root</li></ul></li></ul></li></ul></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The root scope</li>
+          <li>Set Location: Event Target:Capital Loc</li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Random Existing Design: Construction Ship</li>
+            <li>Graphical Culture: Root</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Minor Country: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"stnh_sleeping_giant"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "capital loc":</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Unique Ships Graphical Culture: <strong>no</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The root scope</li>
+          <li>Set Location: Event Target:Capital Loc</li>
+          <li><strong>Repeat while:</strong><ul>
+            <li><code>count = 1</code></li>
+            <li><strong>Create a new ship:</strong><ul>
+              <li>Name:</li>
+              <li>Random Existing Design: Patrol Frigate</li>
+              <li>Graphical Culture: Root</li>
+              <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_onaction.7058.html"><code>STH_onaction.7058</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fix.201.html"><code>STH_fix.201</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.7058.html"><code>STH_onaction.7058</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.7058.html"><code>STH_onaction.7058</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_start.26.html"><code>sth_start.26</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.201.html"><code>STH_fix.201</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

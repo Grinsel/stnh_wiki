@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Latrunculo - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Latrunculo</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_romulan_flavour.1000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-romulan-flavour.html">Events &gt; STH_romulan_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&amp;selectedEvent=STH_romulan_flavour.1000">https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&amp;selectedEvent=STH_romulan_flavour.1000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_romulan_flavour</code> (faction: romulan, category: misc, 37 events)</li>
+<li><strong>Title:</strong> Latrunculo (text key <code>STH_romulan_flavour.1000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_latrunculo1</code> (<a href="https://www.stnewhorizons.org/pictures/latrunculo1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_romulan_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The game of Latrunculo is considered an effective test of a [Root.GetCaptainTitle]'s strategic thinking. As such, it has come to be played frequently between friends and rivals alike within the fleet.</p>
+
+<p>Following a period of relative calm, [romulanLeader1.GetName] of the [romulanLeaderFleet1.GetName] has challenged [romulanLeader2.GetName] of the [romulanLeaderFleet2.GetName] to a match.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Species class is <strong>Humanoid</strong></li>
+<li><strong>For any owned fleet where:</strong><ul>
+  <li>The leader exists</li>
+  <li>Is Fleet Idle: <strong>yes</strong></li>
+  <li><strong>The leader:</strong><ul>
+    <li><strong>The species:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li><strong>The root scope:</strong><ul>
+    <li><strong>For any owned fleet where:</strong><ul>
+      <li>The leader exists</li>
+      <li><strong>Not:</strong> Is the same as Two scopes back</li>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li><strong>The star system:</strong><ul>
+        <li>Is the same as Three scopes back -&gt; The star system</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>The leader exists</li>
+    <li>Is Fleet Idle: <strong>yes</strong></li>
+    <li><strong>The leader:</strong><ul>
+      <li><strong>The species:</strong><ul>
+        <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+    <li><strong>The root scope:</strong><ul>
+      <li><strong>For any owned fleet where:</strong><ul>
+        <li>The leader exists</li>
+        <li><strong>Not:</strong> Is the same as Two scopes back</li>
+        <li>Is Fleet Idle: <strong>yes</strong></li>
+        <li><strong>The star system:</strong><ul>
+          <li>Is the same as Three scopes back -&gt; The star system</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Remember this as target <em>"romulanLeaderFleet1"</em></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Remember this as target <em>"romulanLeader1"</em></li>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: RecentLatrunculo</li>
+      <li><code>years = 25</code></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>The leader exists</li>
+    <li>Target "romulanLeaderFleet1" exists</li>
+    <li><strong>Not:</strong> Is the same as Target "romulanLeaderFleet1"</li>
+    <li>Is Fleet Idle: <strong>yes</strong></li>
+    <li><strong>The star system:</strong><ul>
+      <li>Is the same as Target "romulanLeaderFleet1.solar system"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"romulanLeaderFleet2"</em></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Remember this as target <em>"romulanLeader2"</em></li>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: RecentLatrunculo</li>
+      <li><code>years = 25</code></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Fascinating.</li>
+</ol>
+
+<h2>Option 1 of 1: Fascinating.</h2>
+
+<p>Button text key: <code>STH_romulan_flavour.1000.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li><strong>Target "romulanLeader1":</strong><ul>
+          <li>Has Total Skill: more than 2</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li><strong>Target "romulanLeader1":</strong><ul>
+          <li>Has Total Skill: more than 3</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li><strong>Target "romulanLeader1":</strong><ul>
+          <li>Has Total Skill: more than 4</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li><strong>Target "romulanLeader1":</strong><ul>
+          <li>Has trait <strong>Latrunculo Master</strong></li></ul></li></ul></li>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>0:</strong><ul>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>add = 10</code></li>
+            <li><strong>Target "romulanLeader1":</strong><ul>
+              <li><strong>Not:</strong> Has trait <strong>Adaptable</strong></li></ul></li></ul></li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1001.html">STH_romulan_flavour.1001</a> after 7 days</li></ul></li>
+        <li><strong>0:</strong><ul>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>add = 10</code></li>
+            <li><strong>Target "romulanLeader1":</strong><ul>
+              <li><strong>Not:</strong> Has trait <strong>Latrunculo Master</strong></li></ul></li></ul></li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1002.html">STH_romulan_flavour.1002</a> after 7 days</li></ul></li>
+        <li><strong>10:</strong><ul>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1003.html">STH_romulan_flavour.1003</a> after 7 days</li></ul></li></ul></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li><strong>Target "romulanLeader2":</strong><ul>
+          <li>Has Total Skill: more than 2</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li><strong>Target "romulanLeader2":</strong><ul>
+          <li>Has Total Skill: more than 3</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li><strong>Target "romulanLeader2":</strong><ul>
+          <li>Has Total Skill: more than 4</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li><strong>Target "romulanLeader2":</strong><ul>
+          <li>Has trait <strong>Latrunculo Master</strong></li></ul></li></ul></li>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>0:</strong><ul>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>add = 10</code></li>
+            <li><strong>Target "romulanLeader2":</strong><ul>
+              <li><strong>Not:</strong> Has trait <strong>Adaptable</strong></li></ul></li></ul></li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1001.html">STH_romulan_flavour.1001</a> after 7 days</li></ul></li>
+        <li><strong>0:</strong><ul>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>add = 10</code></li>
+            <li><strong>Target "romulanLeader2":</strong><ul>
+              <li><strong>Not:</strong> Has trait <strong>Latrunculo Master</strong></li></ul></li></ul></li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1002.html">STH_romulan_flavour.1002</a> after 7 days</li></ul></li>
+        <li><strong>10:</strong><ul>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1003.html">STH_romulan_flavour.1003</a> after 7 days</li></ul></li></ul></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 50</code></li>
+        <li><strong>Target "romulanLeader1":</strong><ul>
+          <li>Has trait <strong>Latrunculo Master</strong></li></ul></li>
+        <li><strong>Target "romulanLeader2":</strong><ul>
+          <li>Has trait <strong>Latrunculo Master</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1004.html">STH_romulan_flavour.1004</a> after 7 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1001.html">Latrunculo</a> (<code>STH_romulan_flavour.1001</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1002.html">Latrunculo</a> (<code>STH_romulan_flavour.1002</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1003.html">Latrunculo</a> (<code>STH_romulan_flavour.1003</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1004.html">Latrunculo</a> (<code>STH_romulan_flavour.1004</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.99.html"><code>STH_romulan_flavour.99</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1001.html">Latrunculo</a> (<code>STH_romulan_flavour.1001</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1002.html">Latrunculo</a> (<code>STH_romulan_flavour.1002</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1003.html">Latrunculo</a> (<code>STH_romulan_flavour.1003</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1004.html">Latrunculo</a> (<code>STH_romulan_flavour.1004</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.99.html"><code>STH_romulan_flavour.99</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.99.html"><code>STH_romulan_flavour.99</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.100.html">The Wait</a> (<code>STH_romulan_flavour.100</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1000.html">Latrunculo</a> (<code>STH_romulan_flavour.1000</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1001.html">Latrunculo</a> (<code>STH_romulan_flavour.1001</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1002.html">Latrunculo</a> (<code>STH_romulan_flavour.1002</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1003.html">Latrunculo</a> (<code>STH_romulan_flavour.1003</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1004.html">Latrunculo</a> (<code>STH_romulan_flavour.1004</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recentLatrunculo</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[fromfrom.GetName] Starbase Cloak Detection Sabotaged - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_operation.2014.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[fromfrom.GetName] Starbase Cloak Detection Sabotaged</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_operation.2014</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-operation.html">Events &gt; STH_operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_operation&amp;selectedEvent=STH_operation.2014">https://www.stnewhorizons.org/events.html?namespace=STH_operation&amp;selectedEvent=STH_operation.2014</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_operation</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> [fromfrom.GetName] Starbase Cloak Detection Sabotaged (text key <code>STH_operation.2014.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:sabotaged_starbase_system</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_base_destroyed</code> (<a href="https://www.stnewhorizons.org/pictures/base_destroyed.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_operation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our operatives have successfully struck a blow against the ability of [fromfrom.GetName] to detect our cloak operations in [target.solar_system.GetName]. [spynetwork.leader.GetName]'s team has been successful and has done a significant service for our Empire.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+<li>Target "sabotaged starbase" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Espionage Sabotage Anti Cloak Starbase Module: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Exfiltrate quietly.</li>
+<li>Exfiltrate quietly.</li>
+<li>Cause as much damage as possible.</li>
+<li>Strike at the Light Defense Satellite as well.</li>
+</ol>
+
+<h2>Option 1 of 4: Exfiltrate quietly.</h2>
+
+<p>Button text key: <code>STH_operation.2014.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source -&gt; Target -&gt; The owner:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has Hostile Espionage Operation Ethics: <strong>yes</strong></li>
+    <li>Has Closed Borders: Root</li>
+    <li>Is at war with The root scope</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li>-30 Add Spy Network Level</li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: Exfiltrate quietly.</h2>
+
+<p>Button text key: <code>STH_operation.2014.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source -&gt; Target -&gt; The owner:</strong><ul>
+  <li>Has Hostile Espionage Operation Ethics: OR Has Closed Borders: Root OR Is at war with The root scope</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li>-45 Add Spy Network Level</li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: Cause as much damage as possible.</h2>
+
+<p>Button text key: <code>STH_operation.2014.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"sabotage_starbase_collateral"</em> is set</li>
+<li><em>@from = true</em></li>
+<li><code>target.owner = true</code></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"sabotage_starbase_collateral"</em></li>
+  <li><em>@from = true</em></li>
+  <li><code>target.owner = true</code></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Destroy Espionage Asset Technology: <strong>yes</strong></li>
+  <li><strong>Target:</strong><ul>
+    <li><strong>Remove Random Starbase Module:</strong><ul>
+      <li>Type: Shipyard</li>
+      <li><code>count = 1</code></li></ul></li></ul></li>
+  <li><strong>Spynetwork:</strong><ul>
+    <li>-45 Add Spy Network Level</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: Strike at the Light Defense Satellite as well.</h2>
+
+<p>Button text key: <code>STH_operation.2014.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li><strong>Count Controlled Ship:</strong><ul>
+      <li>Count: more than 0</li>
+      <li><strong>Where:</strong><ul>
+        <li>The owner exists</li>
+        <li>Ship size is <strong>Light Defense Satellite</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Kemocite</li>
+  <li>Value: at least 2</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"sabotage_starbase_defence"</em> is set</li>
+<li><em>@from = true</em></li>
+<li><code>target.owner = true</code></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source -&gt; Target:</strong><ul>
+    <li><strong>The fleet:</strong><ul>
+      <li><strong>Pick a random owned ship:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Ship size is <strong>Light Defense Satellite</strong></li></ul></li>
+        <li>Destroy Ship: This</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>The root scope:</strong><ul>
+  <li>Gain Kemocite -2</li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Destroy Espionage Asset Military: <strong>yes</strong></li>
+  <li><strong>Spynetwork:</strong><ul>
+    <li>-45 Add Spy Network Level</li></ul></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Not:</strong> Country flag <em>"STH_operation_complete_sabotage_starbase"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Set variable <em>"tinker_tailor_soldier_blorg_achievement_count"</em> = 1</li>
+      <li>Set country flag <em>"STH_operation_complete_sabotage_starbase"</em></li></ul></li></ul></li>
+  <li><strong>The source -&gt; Target -&gt; The owner:</strong><ul>
+    <li>Set country flag <em>"sabotaged_starbase_alert"</em> (1440 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2016.html">STH_operation.2016</a></li></ul></li></ul></li>
+<li>Destroy Espionage Operation: From</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.2016.html">Anti-Cloak Equipment Sabotaged at [target.GetName]</a> (<code>STH_operation.2016</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2016.html">Anti-Cloak Equipment Sabotaged at [target.GetName]</a> (<code>STH_operation.2016</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2014.html">[fromfrom.GetName] Starbase Cloak Detection Sabotaged</a> (<code>STH_operation.2014</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sabotaged_starbase_alert</code>, <code>STH_operation_complete_sabotage_starbase</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

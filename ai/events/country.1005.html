@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Wanderlust: A Glimpse - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/country.1005.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Wanderlust: A Glimpse</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>country.1005</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/country.html">Events &gt; country</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1005">https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1005</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>country</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Wanderlust: A Glimpse (text key <code>country.1005.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_ship_in_orbit</code> (<a href="https://www.stnewhorizons.org/pictures/ship_in_orbit.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>country_events_2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Researcher's ship is in this system - we think.</p>
+
+<p>We are unable to lock in their position on sensors, but they are hailing us. Patching them through to [Root.Capital.GetName].</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"scientist_country"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"completed_rogue_scientist_1"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader Class: Scientist</li></ul></li>
+  <li>Remember this as target <em>"scientist_portrait"</em></li></ul></li>
+<li>Set country flag <em>"completed_rogue_scientist_1"</em></li>
+<li><strong>The source's source:</strong><ul>
+  <li>Set star flag <em>"current_scientist_2_system"</em></li>
+  <li>Remember this as target <em>"probe_attack_system"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Open comms.</li>
+</ol>
+
+<h2>Option 1 of 1: Open comms.</h2>
+
+<p>Button text key: <code>country.1005.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>End event chain: <em>"rogue_scientist_1_chain"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/country.1010.html">country.1010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1010.html">country.1010.name</a> (<code>country.1010</code>)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1010.html">country.1010.name</a> (<code>country.1010</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/country.1005.html">Wanderlust: A Glimpse</a> (<code>country.1005</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/country.1005.html">Wanderlust: A Glimpse</a> (<code>country.1005</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.1010.html">country.1010.name</a> (<code>country.1010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/country.1011.html">country.1010.name</a> (<code>country.1011</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/country.1012.html">country.1010.name</a> (<code>country.1012</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/country.1015.html">Wanderlust: The Drones</a> (<code>country.1015</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>completed_rogue_scientist_1</code>, <code>current_scientist_2_system</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

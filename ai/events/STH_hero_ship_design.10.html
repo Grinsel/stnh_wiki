@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Flagship Construction - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_ship_design.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Flagship Construction</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_ship_design.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship-design.html">Events &gt; STH_hero_ship_design</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship_design&amp;selectedEvent=STH_hero_ship_design.10">https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship_design&amp;selectedEvent=STH_hero_ship_design.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_ship_design</code> (faction: generic, category: misc, 23 events)</li>
+<li><strong>Title:</strong> Flagship Construction (text key <code>STH_hero_ship_design.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_nx01Refit2</code> (<a href="https://www.stnewhorizons.org/pictures/nx01Refit2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_ship_design.txt</code></li>
+</ul>
+
+<h2>Description (11 variants)</h2>
+
+<p>The event text has 11 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 11</h2>
+
+<p>A new long range exploration vessel is ready for construction, utilising experimental technology and enhanced engineering.</p>
+
+<h2>Description variant 2 of 11</h2>
+
+<p>A new long range exploration vessel is ready for construction, utilising experimental technology and enhanced engineering.</p>
+
+<h2>Description variant 3 of 11</h2>
+
+<p>A new long range exploration vessel is ready for construction, utilising experimental technology and enhanced engineering. Our finest crews should serve aboard this flagship.</p>
+
+<p>We should reassign our previous captain, and retire our previous flagship first, before beginning construction of the new vessel.</p>
+
+<h2>Description variant 4 of 11</h2>
+
+<p>A new long range exploration vessel is ready for construction, utilising experimental technology and enhanced engineering.</p>
+
+<h2>Description variant 5 of 11</h2>
+
+<p>A new long range exploration vessel is ready for construction, utilising experimental technology and enhanced engineering. Our finest crews should serve aboard this flagship.</p>
+
+<p>We should reassign our previous captain, and retire our previous flagship first, before beginning construction of the new vessel.</p>
+
+<h2>Description variant 6 of 11</h2>
+
+<p>A new long range exploration vessel is ready for construction, utilising experimental technology and enhanced engineering.</p>
+
+<h2>Description variant 7 of 11</h2>
+
+<p>A new long range exploration vessel is ready for construction, utilising experimental technology and enhanced engineering. Our finest crews should serve aboard this flagship.</p>
+
+<p>We should reassign our previous captain, and retire our previous flagship first, before beginning construction of the new vessel.</p>
+
+<h2>Description variant 8 of 11</h2>
+
+<p>A new long range exploration vessel is ready for construction, utilising experimental technology and enhanced engineering.</p>
+
+<h2>Description variant 9 of 11</h2>
+
+<p>A new long range exploration vessel is ready for construction, utilising experimental technology and enhanced engineering. Our finest crews should serve aboard this flagship.</p>
+
+<p>We should reassign our previous captain, and retire our previous flagship first, before beginning construction of the new vessel.</p>
+
+<h2>Description variant 10 of 11</h2>
+
+<p>A new long range exploration vessel is ready for construction, utilising experimental technology and enhanced engineering.</p>
+
+<h2>Description variant 11 of 11</h2>
+
+<p>A new long range exploration vessel is ready for construction, utilising experimental technology and enhanced engineering. Our finest crews should serve aboard this flagship.</p>
+
+<p>We should reassign our previous captain, and retire our previous flagship first, before beginning construction of the new vessel.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Tng Era Scenario: <strong>no</strong></li>
+<li>Has Tng Era Mirror Scenario: <strong>no</strong></li>
+<li><strong>Any one of:</strong><ul>
+  <li>Last Increased Tech: The NX Project</li>
+  <li>Last Increased Tech: Advanced Cruiser Blueprints</li>
+  <li>Last Increased Tech: Third Generation Starship Technologies</li>
+  <li>Last Increased Tech: Exploration Cruiser Blueprints</li>
+  <li>Last Increased Tech: The Galaxy Project</li>
+  <li>Last Increased Tech: Streamlined Hull Design</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: The NX Project</li>
+  <li><strong>Not:</strong> Country flag <em>"nx_hero_ship_design_added"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create Ship Design:</strong><ul>
+    <li>Design: NX Flagship</li></ul></li>
+  <li>Add Ship Design: Last Created Design</li>
+  <li>Set country flag <em>"nx_hero_ship_design_added"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: Advanced Cruiser Blueprints</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"drydock_fed_hero_ship_nx"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: The Grand Experiment</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"drydock_fed_hero_ship_constitution"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: Exploration Cruiser Blueprints</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"drydock_fed_hero_ship_excelsior"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: The Galaxy Project</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"drydock_fed_hero_ship_ambassador"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: Streamlined Hull Design</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"drydock_fed_hero_ship_galaxy"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>STH_hero_ship_design.10.a</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship_design.1.html"><code>STH_hero_ship_design.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship_design.1.html"><code>STH_hero_ship_design.1</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship_design.1.html"><code>STH_hero_ship_design.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship_design.10.html">Flagship Construction</a> (<code>STH_hero_ship_design.10</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>drydock_fed_hero_ship_ambassador</code>, <code>drydock_fed_hero_ship_constitution</code>, <code>drydock_fed_hero_ship_excelsior</code>, <code>drydock_fed_hero_ship_galaxy</code>, <code>drydock_fed_hero_ship_nx</code>, <code>nx_hero_ship_design_added</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

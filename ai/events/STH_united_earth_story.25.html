@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_united_earth_story.25 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.25.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_united_earth_story.25</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_united_earth_story.25</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.html">Events &gt; STH_united_earth_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&amp;selectedEvent=STH_united_earth_story.25">https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&amp;selectedEvent=STH_united_earth_story.25</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_united_earth_story</code> (faction: federation, category: story, 97 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_united_earth_story_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Azati Prime</li></ul></li>
+  <li>Remember this globally as target <em>"azatiPlanet"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Target "xindi mammalian" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new species:</strong><ul>
+      <li>Name: Xindi-Primate</li>
+      <li>Class: Mammalian</li>
+      <li>Portrait: Xindi Mammalian</li>
+      <li>Namelist: Mammalian</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Xindi</li>
+        <li>Trait: Fragmented Society</li>
+        <li>Trait: Survivors</li>
+        <li>Trait: Sedentary</li>
+        <li>Ideal Planet Class: Class M-O (Temperate)</li></ul></li></ul></li>
+    <li><strong>Last Created Species:</strong><ul>
+      <li>Remember this globally as target <em>"xindi_mammalian"</em></li>
+      <li>Remember this globally as target <em>"xindimammalianSpecies"</em></li>
+      <li>Set Species Homeworld: Event Target:AzatiPlanet</li></ul></li></ul></li>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: Xindi Council</li>
+    <li>Type: Fail text</li>
+    <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+    <li>Auto Delete: <strong>no</strong></li>
+    <li><strong>Civics:</strong><ul>
+      <li>Civic: Convergent Evolution</li>
+      <li>Civic: Shadow Council</li></ul></li>
+    <li>Origin: The Xindi</li>
+    <li>Authority: Oligarchic</li>
+    <li>Name List: Mammalian</li>
+    <li><strong>Ethos:</strong><ul>
+      <li>Ethic: Xenophobe</li>
+      <li>Ethic: Authoritarian</li>
+      <li>Ethic: Materialist</li></ul></li>
+    <li>Species: Event Target:Xindi Mammalian</li>
+    <li><strong>Flag:</strong><ul>
+      <li><strong>Icon:</strong><ul>
+        <li>Category: Trek</li>
+        <li>File: Xindi.Dds</li></ul></li>
+      <li><strong>Background:</strong><ul>
+        <li>Category: Backgrounds</li>
+        <li>File: 00 Solid.Dds</li></ul></li>
+      <li><strong>Colors:</strong><ul>
+        <li>green</li>
+        <li>green</li>
+        <li>null</li>
+        <li>null</li></ul></li></ul></li>
+    <li>Ship Prefix: XCV</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Graphical Culture: Xindi 01</li>
+      <li>Set country flag <em>"xindi_council"</em></li>
+      <li>Set country flag <em>"sth_uses_plasma_weapons"</em></li>
+      <li>Set country flag <em>"custom_start_screen"</em></li>
+      <li>Set country flag <em>"generic_ent"</em></li>
+      <li>Set country flag <em>"alpha_beta_empire"</em></li>
+      <li>Set country flag <em>"init_spawned"</em></li>
+      <li>Set country flag <em>"no_spawn"</em></li>
+      <li>Set country flag <em>"significant_power"</em></li>
+      <li>Set country flag <em>"sth_event_country"</em></li>
+      <li>Remember this globally as target <em>"xindi_council"</em></li>
+      <li>+0.01 Create Fleet From Naval Cap</li>
+      <li>Apply modifier <strong>"Realistic Expansion II"</strong> for -1 days</li>
+      <li><strong>Set Policy:</strong><ul>
+        <li>Policy: Xeno Rights Policy</li>
+        <li>Option: Access to full rights</li>
+        <li>Cooldown: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li>Transfer ownership to: Target "xindi council"</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"xindi_council"</em> is set</li></ul></li>
+  <li>Establish Communications No Message: Event Target:United Earth</li>
+  <li>Gain Energy Credits +9000, Minerals +12000, Alloys +10000, Food +8000, Influence +500, Unity +600</li>
+  <li>Set Starting Resources: <strong>yes</strong></li>
+  <li>Generate Major Empire Start Fleets: <strong>yes</strong></li>
+  <li>+3 Unlock Council Slots</li>
+  <li>Set Council Position To Council: Minister of Defense</li>
+  <li>Set Council Position To Council: Head of Research</li>
+  <li>Set Council Position To Council: Minister of State</li>
+  <li>Remember this globally as target <em>"xindi_council"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Azati Prime</li></ul></li>
+  <li>Remember this globally as target <em>"azatiPlanet"</em></li>
+  <li>Generate Pops Xindi: <strong>yes</strong></li>
+  <li>Transfer ownership to: Target "xindi council"</li>
+  <li>Build: <strong>Administration Complex</strong></li>
+  <li>Generate Start Buildings And Districts: <strong>yes</strong></li>
+  <li>Generate Major Empire Start Fleets: <strong>yes</strong></li>
+  <li>-5 Change Colony Foundation Date</li>
+  <li>Set Capital: <strong>yes</strong></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Target "xindi mammalian" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new species:</strong><ul>
+      <li>Name: Xindi-Primate</li>
+      <li>Class: Mammalian</li>
+      <li>Portrait: Xindi Mammalian</li>
+      <li>Namelist: Mammalian</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Xindi</li>
+        <li>Trait: Fragmented Society</li>
+        <li>Trait: Survivors</li>
+        <li>Trait: Sedentary</li>
+        <li>Trait: Organic</li>
+        <li>Ideal Planet Class: Class M-O (Temperate)</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set species flag <em>"xindi_species"</em></li>
+        <li>Set species flag <em>"organic_species"</em></li>
+        <li>Set species flag <em>"xindi_mammal_species"</em></li></ul></li></ul></li>
+    <li><strong>Last Created Species:</strong><ul>
+      <li>Remember this globally as target <em>"xindi_mammalian"</em></li>
+      <li>Remember this globally as target <em>"xindimammalianSpecies"</em></li>
+      <li>Set Species Homeworld: Event Target:AzatiPlanet</li>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:Xindi Council</li>
+        <li>Type: Full Citizenship</li>
+        <li>Cooldown: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Target "xindi reptilian" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new species:</strong><ul>
+      <li>Name: Xindi-Reptilian</li>
+      <li>Class: Reptilian</li>
+      <li>Portrait: Xindi Reptilian</li>
+      <li>Namelist: Reptilian</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Xindi</li>
+        <li>Trait: Fragmented Society</li>
+        <li>Trait: Reptilian</li>
+        <li>Trait: Very Strong</li>
+        <li>Trait: Organic</li>
+        <li>Ideal Planet Class: Class M-O (Temperate)</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set species flag <em>"xindi_species"</em></li>
+        <li>Set species flag <em>"xindi_reptilian_species"</em></li>
+        <li>Set species flag <em>"organic_species"</em></li>
+        <li>Set species flag <em>"reptilian_species"</em></li>
+        <li>Set species flag <em>"strong_species"</em></li>
+        <li>Set species flag <em>"very_strong_species"</em></li></ul></li></ul></li>
+    <li><strong>Last Created Species:</strong><ul>
+      <li>Remember this globally as target <em>"xindi_reptilian"</em></li>
+      <li>Remember this globally as target <em>"xindireptilianSpecies"</em></li>
+      <li>Set Species Homeworld: Event Target:AzatiPlanet</li>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:Xindi Council</li>
+        <li>Type: Full Citizenship</li>
+        <li>Cooldown: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Target "xindi insectoid" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new species:</strong><ul>
+      <li>Name: Xindi-Insectoid</li>
+      <li>Class: Insectoid</li>
+      <li>Portrait: Xindi Insectoid</li>
+      <li>Namelist: Insectoid</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Xindi</li>
+        <li>Trait: Fragmented Society</li>
+        <li>Trait: Highly Industrious</li>
+        <li>Trait: Natural Engineers</li>
+        <li>Trait: Short Lived</li>
+        <li>Trait: Organic</li>
+        <li>Ideal Planet Class: Class M-H (Torrid)</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set species flag <em>"xindi_species"</em></li>
+        <li>Set species flag <em>"organic_species"</em></li>
+        <li>Set species flag <em>"insectoid_species"</em></li>
+        <li>Set species flag <em>"xindi_insectoid_species"</em></li></ul></li></ul></li>
+    <li><strong>Last Created Species:</strong><ul>
+      <li>Remember this globally as target <em>"xindi_insectoid"</em></li>
+      <li>Remember this globally as target <em>"xindiinsectoidSpecies"</em></li>
+      <li>Set Species Homeworld: Event Target:AzatiPlanet</li>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:Xindi Council</li>
+        <li>Type: Full Citizenship</li>
+        <li>Cooldown: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Target "xindi aquatic" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new species:</strong><ul>
+      <li>Name: Xindi-Aquatic</li>
+      <li>Class: Aquatic</li>
+      <li>Portrait: Xindi Aquatic</li>
+      <li>Namelist: Aquatic</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Xindi</li>
+        <li>Trait: Fragmented Society</li>
+        <li>Trait: Natural Physicists</li>
+        <li>Trait: Intelligent</li>
+        <li>Trait: Organic</li>
+        <li>Ideal Planet Class: Class M-O (Temperate)</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set species flag <em>"xindi_species"</em></li>
+        <li>Set species flag <em>"xindi_aquatic_species"</em></li>
+        <li>Set species flag <em>"organic_species"</em></li>
+        <li>Set species flag <em>"aquatic_species"</em></li></ul></li></ul></li>
+    <li><strong>Last Created Species:</strong><ul>
+      <li>Remember this globally as target <em>"xindi_aquatic"</em></li>
+      <li>Remember this globally as target <em>"xindiaquaticSpecies"</em></li>
+      <li>Set Species Homeworld: Event Target:AzatiPlanet</li>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:Xindi Council</li>
+        <li>Type: Full Citizenship</li>
+        <li>Cooldown: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Target "xindi arboreal" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new species:</strong><ul>
+      <li>Name: Xindi-Arboreal</li>
+      <li>Class: Arboreal</li>
+      <li>Portrait: Xindi Arboreal</li>
+      <li>Namelist: Arboreal</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Xindi</li>
+        <li>Trait: Fragmented Society</li>
+        <li>Trait: Natural Sociologists</li>
+        <li>Trait: Agrarian</li>
+        <li>Trait: Organic</li>
+        <li>Ideal Planet Class: Class M-O (Temperate)</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set species flag <em>"xindi_species"</em></li>
+        <li>Set species flag <em>"xindi_arboreal_species"</em></li>
+        <li>Set species flag <em>"organic_species"</em></li></ul></li></ul></li>
+    <li><strong>Last Created Species:</strong><ul>
+      <li>Remember this globally as target <em>"xindi_arboreal"</em></li>
+      <li>Remember this globally as target <em>"xindiarborealSpecies"</em></li>
+      <li>Set Species Homeworld: Event Target:AzatiPlanet</li>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:Xindi Council</li>
+        <li>Type: Full Citizenship</li>
+        <li>Cooldown: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:Xindi Arboreal</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Pop Group Flag: Init Spawn</li></ul></li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:Xindi Insectoid</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Pop Group Flag: Init Spawn</li></ul></li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:Xindi Insectoid</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Pop Group Flag: Init Spawn</li></ul></li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:Xindi Insectoid</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Pop Group Flag: Init Spawn</li></ul></li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:Xindi Mammalian</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Pop Group Flag: Init Spawn</li></ul></li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:Xindi Mammalian</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Pop Group Flag: Init Spawn</li></ul></li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:Xindi Mammalian</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Pop Group Flag: Init Spawn</li></ul></li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:Xindi Aquatic</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Pop Group Flag: Init Spawn</li></ul></li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:Xindi Aquatic</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Pop Group Flag: Init Spawn</li></ul></li></ul></li>
+  <li>Repair All Buildings: <strong>yes</strong></li>
+  <li>Build: <strong>Local Garrison</strong></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Create Starbase:</strong><ul>
+      <li>Size: Starbase (Level I)</li>
+      <li>Module: Shipyard</li>
+      <li>Owner: Event Target:Xindi Council</li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Deposit For: Mining Station</li>
+        <li>Has Mining Station: <strong>no</strong></li></ul></li>
+      <li><strong>Create Mining Station:</strong><ul>
+        <li>Owner: Event Target:Xindi Council</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Deposit For: Research Station</li></ul></li>
+      <li><strong>Create Research Station:</strong><ul>
+        <li>Owner: Event Target:Xindi Council</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Xindus Star</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "xindi council" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Set Surveyed:</strong><ul>
+      <li>Surveyed: <strong>yes</strong></li>
+      <li>Surveyor: Event Target:Xindi Council</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>alpha_beta_empire</code>, <code>aquatic_species</code>, <code>custom_start_screen</code>, <code>generic_ent</code>, <code>init_spawned</code>, <code>insectoid_species</code>, <code>no_spawn</code>, <code>organic_species</code>, <code>reptilian_species</code>, <code>significant_power</code>, <code>sth_event_country</code>, <code>sth_uses_plasma_weapons</code>, <code>strong_species</code>, <code>very_strong_species</code>, <code>xindi_aquatic_species</code>, <code>xindi_arboreal_species</code>, <code>xindi_council</code>, <code>xindi_insectoid_species</code>, <code>xindi_mammal_species</code>, <code>xindi_reptilian_species</code>, <code>xindi_species</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

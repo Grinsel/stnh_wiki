@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>country.1031 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/country.1031.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>country.1031</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>country.1031</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/country.html">Events &gt; country</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1031">https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1031</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>country</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>country_events_2.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"scisys_4"</em> is set</li>
+<li>Event chain <em>"rogue_scientist_2_chain"</em> is active</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"scientist_pirated"</em></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: NAME Sunblaster Pirates</li>
+  <li>Type: Neutral Faction</li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Establish Communications No Message: Root</li>
+  <li><strong>Establish Contact:</strong><ul>
+    <li>Who: Root</li></ul></li>
+  <li>Set country flag <em>"scientist_aggressor_pirates"</em></li>
+  <li>Remember this as target <em>"scientist_pirates"</em></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: NAME Sunblaster Pirates</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "scientist pirates"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: NAME Slices</li>
+        <li>Design: NAME Dagger</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: NAME Dices</li>
+        <li>Design: NAME Dagger</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li>Set Location: Event Target:Pirate Star</li></ul></li></ul></li>
+  <li><strong>Set Relation Flag:</strong><ul>
+    <li>Who: Root</li>
+    <li>Flag: Scientist Pirate Relation</li></ul></li></ul></li>
+<li>Remove Point Of Interest: Scientist Poi.4</li>
+<li><strong>Add Event Chain Counter:</strong><ul>
+  <li>Event Chain: Rogue Scientist 2 Chain</li>
+  <li>Counter: Scientist Pursued</li>
+  <li><code>amount = 1</code></li></ul></li>
+<li>End event chain: <em>"rogue_scientist_2_chain"</em></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader Class: Scientist</li></ul></li>
+  <li>Remember this as target <em>"scientist_portrait"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/country.1035.html">country.1035</a></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1030.html">Wanderlust: In Trouble</a> (<code>country.1030</code>) - via option 1 "Unfortunate."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1035.html">country.1035.name</a> (<code>country.1035</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/country.1030.html">Wanderlust: In Trouble</a> (<code>country.1030</code>); this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/country.1030.html">Wanderlust: In Trouble</a> (<code>country.1030</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.1031.html"><code>country.1031</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>scientist_aggressor_pirates</code>, <code>scientist_pirated</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Gift a Fleet - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.107.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Gift a Fleet</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics_new.107</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.html">Events &gt; STH_klingon_mechanics_new</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.107">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.107</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics_new</code> (faction: klingon, category: misc, 54 events)</li>
+<li><strong>Title:</strong> Gift a Fleet (text key <code>STH_klingon_mechanics_new.107.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Consider this a gift from your Chancellor, the Imperial Navy hearby transfers an agreed fleet to your House as a sign of great faith.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Get House Leader Or Gin Tak: <strong>yes</strong></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"factionCountryTemp"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"factionCountryTemp"</em></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+  <li>Remember this as target <em>"fleetChoice1"</em></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Target "fleetChoice1" exists AND Is the same as Target "fleetChoice1"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"fleetChoice2"</em></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Target "fleetChoice1" exists AND Is the same as Target "fleetChoice1"</li>
+      <li>Target "fleetChoice2" exists AND Is the same as Target "fleetChoice2"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"fleetChoice3"</em></li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Transfer [fleetChoice1.GetName].</li>
+<li>Transfer [fleetChoice2.GetName].</li>
+<li>Transfer [fleetChoice3.GetName].</li>
+<li>Back.</li>
+<li>Close channel.</li>
+</ol>
+
+<h2>Option 1 of 5: Transfer [fleetChoice1.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.107.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "fleetChoice1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+    <li><strong>Random Agreement:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as Target "klingon empire"</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+      <li>+20 Add Loyalty</li></ul></li></ul></li>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_provided_a_fleet"</em> towards Target "klingon empire"</li></ul></li>
+  <li><strong>Target "fleetChoice1":</strong><ul>
+    <li>Set fleet flag <em>"great_house_provided_fleet"</em></li>
+    <li>Transfer ownership to: Target "factionCountryTemp"</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_provided_fleet</code></p>
+
+<h2>Option 2 of 5: Transfer [fleetChoice2.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.107.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "fleetChoice2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+    <li><strong>Random Agreement:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as Target "klingon empire"</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+      <li>+20 Add Loyalty</li></ul></li></ul></li>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_provided_a_fleet"</em> towards Target "klingon empire"</li></ul></li>
+  <li><strong>Target "fleetChoice2":</strong><ul>
+    <li>Set fleet flag <em>"great_house_acquired_fleet"</em></li>
+    <li>Transfer ownership to: Target "factionCountryTemp"</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_acquired_fleet</code></p>
+
+<h2>Option 3 of 5: Transfer [fleetChoice3.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.107.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "fleetChoice3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+    <li><strong>Random Agreement:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as Target "klingon empire"</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+      <li>+20 Add Loyalty</li></ul></li></ul></li>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_provided_a_fleet"</em> towards Target "klingon empire"</li></ul></li>
+  <li><strong>Target "fleetChoice3":</strong><ul>
+    <li>Set fleet flag <em>"great_house_acquired_fleet"</em></li>
+    <li>Transfer ownership to: Target "factionCountryTemp"</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_acquired_fleet</code></p>
+
+<h2>Option 4 of 5: Back.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">STH_klingon_mechanics_new.100</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">The [Root.GetName]</a> (<code>STH_klingon_mechanics_new.100</code>)</li>
+</ul>
+
+<h2>Option 5 of 5: Close channel.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.100.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"factionCountryTemp"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"factionCountryTemp"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">The [Root.GetName]</a> (<code>STH_klingon_mechanics_new.100</code>) - via option 8 "Transfer a fleet to this house."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">The [Root.GetName]</a> (<code>STH_klingon_mechanics_new.100</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 46 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.html">Planet Administration</a> (<code>STH_klingon_mechanics_new.101</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">The [Root.GetName]</a> (<code>STH_klingon_mechanics_new.100</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.107.html">Gift a Fleet</a> (<code>STH_klingon_mechanics_new.107</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>great_house_acquired_fleet</code>, <code>great_house_provided_fleet</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

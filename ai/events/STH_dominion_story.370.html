@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>For Cardassia! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.370.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>For Cardassia!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.370</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.370">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.370</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> For Cardassia! (text key <code>STH_dominion_story.370.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_cardassiaPrime</code> (<a href="https://www.stnewhorizons.org/pictures/cardassiaPrime.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>With the clear favouritism being shown to [cardassia_jealous.GetName] over ourselves many within the Cardassian military are starting to chafe at life under the Dominion thumb.</p>
+
+<p>Our leaders resent the feeling of being second class citizens on our own planets and the promises presented by the Founders have yet to materialise and now they take more of our worlds as their own.</p>
+
+<p>This stops here, we must resist and free Cardassia!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The capital planet:</strong><ul>
+  <li><strong>The star system:</strong><ul>
+    <li>Remember this as target <em>"homeSystem"</em></li></ul></li></ul></li>
+<li><strong>For every owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>Not:</strong> Is the same as Target "homeSystem"</li></ul></li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li><strong>The star system:</strong><ul>
+        <li><strong>Every System Planet:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Has an owner</li>
+            <li><strong>The owner:</strong><ul>
+              <li>Is the same as The root scope</li></ul></li></ul></li>
+          <li>Set Carrier Flag: CardassianRebelPlanet</li></ul></li></ul></li></ul></li>
+    <li><strong>50:</strong></li></ul></li></ul></li>
+<li><strong>Random Planet Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a colony</li>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>Not:</strong> Is the same as Target "homeSystem"</li></ul></li>
+    <li><strong>Distance:</strong><ul>
+      <li>Source: Root.Capital Scope</li>
+      <li>+5 Min Jumps</li></ul></li></ul></li>
+  <li>Remember this as target <em>"fleet_spawn_planet"</em></li>
+  <li><strong>The star system:</strong><ul>
+    <li>Create Cardassian Rebel Country: <strong>yes</strong></li></ul></li>
+  <li>Transfer ownership to: Target "cardassian rebellion"</li>
+  <li><strong>The star system:</strong><ul>
+    <li>Set star flag <em>"former_cardassian_union_system"</em></li>
+    <li><strong>Starbase:</strong><ul>
+      <li><strong>The fleet:</strong><ul>
+        <li>Transfer ownership to: Target "cardassian rebellion"</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_rebellion"</em> is set</li></ul></li>
+  <li><strong>Copy Techs From:</strong><ul>
+    <li><strong>Target:</strong> event_target:cardassian_union</li></ul></li>
+  <li>Apply modifier <strong>"Cardassian Liberation Front"</strong></li>
+  <li>+0.01 Create Fleet From Naval Cap</li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Rename to <strong>""</strong></li>
+    <li>Set Location: Event Target:Fleet Spawn Planet</li></ul></li>
+  <li>+0.01 Create Fleet From Naval Cap</li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Rename to <strong>""</strong></li>
+    <li>Set Location: Event Target:Fleet Spawn Planet</li></ul></li>
+  <li>+0.01 Create Fleet From Naval Cap</li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Rename to <strong>""</strong></li>
+    <li>Set Location: Event Target:Fleet Spawn Planet</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Global flag <em>"cardassian_rebellion_1a"</em> is set</li>
+  <li>Global flag <em>"cardassian_rebellion_2a"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set variable <em>"cardassian_base_rebel_strength"</em> = 10</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Global flag <em>"cardassian_rebellion_1a"</em> is set OR Global flag <em>"cardassian_rebellion_2a"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set variable <em>"cardassian_base_rebel_strength"</em> = 7</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Set variable <em>"cardassian_base_rebel_strength"</em> = 3</li></ul></li>
+<li>Set country flag <em>"recent_cardassian_rebellion_boost"</em> (360 days)</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.371.html">STH_dominion_story.371</a> after 2 days</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>For Cardassia!</li>
+<li>Become the Rebellion.</li>
+</ol>
+
+<h2>Option 1 of 2: For Cardassia!</h2>
+
+<p>Button text key: <code>STH_dominion_story.370.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "cardassian rebellion":</strong><ul>
+  <li><strong>The capital planet -&gt; The star system:</strong><ul>
+    <li><strong>Add Claims:</strong><ul>
+      <li>Who: Root</li>
+      <li>+10 Num Of Claims</li>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.373.html">STH_dominion_story.373</a> after 1 days</li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"quadrant_invasion_target"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.372.html">STH_dominion_story.372</a> after 4 days</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.352.html">STH_dominion_story.352</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.352.html">Cardassians demand independence</a> (<code>STH_dominion_story.352</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.372.html">Cardassia Turns on he Dominion</a> (<code>STH_dominion_story.372</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.373.html"><code>STH_dominion_story.373</code></a></li>
+</ul>
+
+<h2>Option 2 of 2: Become the Rebellion.</h2>
+
+<p>Button text key: <code>STH_dominion_story.370.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "cardassian rebellion":</strong><ul>
+  <li>Set Player: Root</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.373.html">STH_dominion_story.373</a> after 1 days</li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"quadrant_invasion_target"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.372.html">STH_dominion_story.372</a> after 4 days</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.352.html">STH_dominion_story.352</a> after 2 days</li>
+    <li><strong>Add Static War Exhaustion:</strong><ul>
+      <li>Attacker: Event Target:The Dominion</li>
+      <li>Location: Event Target:The Dominion.Capital Scope</li>
+      <li>+0.45 Value For Planet Destruction</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.352.html">Cardassians demand independence</a> (<code>STH_dominion_story.352</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.372.html">Cardassia Turns on he Dominion</a> (<code>STH_dominion_story.372</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.373.html"><code>STH_dominion_story.373</code></a></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.350.html">Freedom for Cardassia</a> (<code>STH_dominion_story.350</code>) - via option 1 "Time for a free Cardassia."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.365.html">The Dogs of War</a> (<code>STH_dominion_story.365</code>) - via option 2 "Cardassia will not stand for this."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.352.html">Cardassians demand independence</a> (<code>STH_dominion_story.352</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.371.html"><code>STH_dominion_story.371</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.372.html">Cardassia Turns on he Dominion</a> (<code>STH_dominion_story.372</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.373.html"><code>STH_dominion_story.373</code></a> - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 15.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.html"><code>STH_dominion_story.323</code></a></li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.308</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.309.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.309</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.360.html">Alpha Quadrant Expansion</a> (<code>STH_dominion_story.360</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.361.html">The Dogs of War</a> (<code>STH_dominion_story.361</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.365.html">The Dogs of War</a> (<code>STH_dominion_story.365</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.370.html">For Cardassia!</a> (<code>STH_dominion_story.370</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>former_cardassian_union_system</code>, <code>recent_cardassian_rebellion_boost</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

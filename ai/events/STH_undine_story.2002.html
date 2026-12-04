@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Gomtuu Found - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2002.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Gomtuu Found</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.2002</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.2002">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.2002</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Gomtuu Found (text key <code>STH_undine_story.2002.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:gomtuuLocation</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_gomtuu</code> (<a href="https://www.stnewhorizons.org/pictures/gomtuu.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The strange beast refer to itself as the Gomtuu and is more creature than ship. It is hard to determine its intentions, but it does appear to possess psychic abilities as well as a great many years of travel.</p>
+
+<p>One of our Undine warriors should be able to easily open communications with the creature.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"sth_gomtuu_recovered"</em></li>
+<li>Create Undine Gomtuu Country: <strong>yes</strong></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Set country flag <em>"undine_gomtuu_country"</em></li>
+  <li>Remember this globally as target <em>"undine_gomtuu_country"</em></li>
+  <li><strong>For every country:</strong><ul>
+    <li>Establish Communications No Message: Prev</li></ul></li></ul></li>
+<li><strong>Target "undine gomtuu country":</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Is Boss: <strong>yes</strong></li></ul></li>
+    <li>Name: Gomtuu'S Mate</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "undine gomtuu country"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Gomtuu</li>
+        <li>Design: Gomtuu</li></ul></li>
+      <li>Set Location: Event Target:Undine Gomtuu Location</li></ul></li></ul></li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Set fleet flag <em>"undine_gomtuu_fleet"</em></li>
+    <li>Set Fleet Stance: Passive</li>
+    <li>Remember this globally as target <em>"undine_gomtuu_fleet"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Speak with the beast.</li>
+</ol>
+
+<h2>Option 1 of 1: Speak with the beast.</h2>
+
+<p>Button text key: <code>STH_undine_story.2002.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2003.html">STH_undine_story.2003</a> after 1 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2003.html">Communication from Gomtuu</a> (<code>STH_undine_story.2003</code>)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2003.html">Communication from Gomtuu</a> (<code>STH_undine_story.2003</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2002.html">Gomtuu Found</a> (<code>STH_undine_story.2002</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2002.html">Gomtuu Found</a> (<code>STH_undine_story.2002</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2003.html">Communication from Gomtuu</a> (<code>STH_undine_story.2003</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2004.html">Gomtuu Found</a> (<code>STH_undine_story.2004</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2005.html">Gomtuu Departs</a> (<code>STH_undine_story.2005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2007.html"><code>STH_undine_story.2007</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_gomtuu_recovered</code>, <code>undine_gomtuu_country</code>, <code>undine_gomtuu_fleet</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_hero_leader2.11 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader2.11.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_hero_leader2.11</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_leader2.11</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader2.html">Events &gt; STH_hero_leader2</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader2&amp;selectedEvent=STH_hero_leader2.11">https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader2&amp;selectedEvent=STH_hero_leader2.11</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_leader2</code> (faction: generic, category: misc, 4 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_hero_leader_events2.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"the_dominion"</em> is set</li>
+<li>Is Member World: <strong>no</strong></li>
+<li>Target "vortaSpecies" exists</li>
+<li>Target "jemHadarSpecies" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 10</li>
+  <li><strong>Not:</strong> Country flag <em>"deyosIvorta_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:VortaSpecies</li>
+    <li>Name: Deyos I</li>
+    <li>Gender: Male</li>
+    <li>+2 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Scientist Psionic</li>
+      <li>Trait: First Contact Specialist</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"deyosIvorta"</em></li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"deyosIvorta_spawned"</em></li>
+  <li><em>Log: "Deyos I Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 5</li>
+  <li><strong>Not:</strong> Country flag <em>"weyounIvorta_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:VortaSpecies</li>
+    <li>Name: Weyoun</li>
+    <li>Gender: Male</li>
+    <li>+2 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Intellectual</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"weyounIvorta"</em></li>
+      <li>Vorta Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharWeyoun</li></ul></li></ul></li>
+  <li>Set country flag <em>"weyounIvorta_spawned"</em></li>
+  <li><em>Log: "Weyoun I Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 10</li>
+  <li><strong>Not:</strong> Country flag <em>"keevanvorta_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:VortaSpecies</li>
+    <li>Name: Keevan</li>
+    <li>Gender: Male</li>
+    <li>+2 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Logician</li>
+      <li>Trait: Meticulous</li>
+      <li>Trait: Trickster</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"keevanIvorta"</em></li>
+      <li>Vorta Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"keevanvorta_spawned"</em></li>
+  <li><em>Log: "Keevan Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 230</li>
+  <li><strong>Not:</strong> Country flag <em>"yelgrunvorta_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:VortaSpecies</li>
+    <li>Name: Yelgrun</li>
+    <li>Gender: Male</li>
+    <li>+2 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Musician</li>
+      <li>Trait: Trickster</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"yelgrunvorta"</em></li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"yelgrunvorta_spawned"</em></li>
+  <li><em>Log: "Yelgrun Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 100</li>
+  <li><strong>Not:</strong> Country flag <em>"eris1vorta_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:VortaSpecies</li>
+    <li>Name: Eris</li>
+    <li>Gender: Female</li>
+    <li>+2 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Scientist Psionic</li>
+      <li>Trait: Meticulous</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"eris1vorta"</em></li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"eris1vorta_spawned"</em></li>
+  <li><em>Log: "Eris Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 200</li>
+  <li><strong>Not:</strong> Country flag <em>"ometiklanjem_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:JemHadarSpecies</li>
+    <li>Name: Omet'Iklan</li>
+    <li>Gender: Male</li>
+    <li>+2 Set Age</li>
+    <li>+3 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Hero</li>
+      <li>Trait: Honoured Elder</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"ometiklanjem"</em></li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"ometiklanjem_spawned"</em></li>
+  <li><em>Log: "Omet'iklan Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 230</li>
+  <li><strong>Not:</strong> Country flag <em>"goranagarjem_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:JemHadarSpecies</li>
+    <li>Name: Goran'Agar</li>
+    <li>Gender: Male</li>
+    <li>+1 Set Age</li>
+    <li>+3 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Resilient</li>
+      <li>Trait: Honoured Elder</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"goranagarjem"</em></li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"goranagarjem_spawned"</em></li>
+  <li><em>Log: "Goran'Agar Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 230</li>
+  <li><strong>Not:</strong> Country flag <em>"ixtanaraxjem_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: General</li>
+    <li>Species: Event Target:JemHadarSpecies</li>
+    <li>Name: Ixtana'Rax</li>
+    <li>Gender: Male</li>
+    <li>+1 Set Age</li>
+    <li>+3 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Honoured Elder</li>
+      <li>Trait: Glory Seeker</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"ixtanaraxjem"</em></li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"ixtanaraxjem_spawned"</em></li>
+  <li><em>Log: "Ixtana'Rax Spawned"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 55 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader2.11.html"><code>STH_hero_leader2.11</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>deyosIvorta</code>, <code>deyosIvorta_spawned</code>, <code>eris1vorta</code>, <code>eris1vorta_spawned</code>, <code>goranagarjem</code>, <code>goranagarjem_spawned</code>, <code>ixtanaraxjem</code>, <code>ixtanaraxjem_spawned</code>, <code>keevanIvorta</code>, <code>keevanvorta_spawned</code>, <code>ometiklanjem</code>, <code>ometiklanjem_spawned</code>, <code>weyounIvorta</code>, <code>weyounIvorta_spawned</code>, <code>yelgrunvorta</code>, <code>yelgrunvorta_spawned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

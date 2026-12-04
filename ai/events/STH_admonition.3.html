@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Admonition - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Admonition</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.3">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> The Admonition (text key <code>STH_admonition.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_octSystem</code> (<a href="https://www.stnewhorizons.org/pictures/oct_system.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The location provided by the Zhat Vash message leads to a previously unknown system, containing no less than eight stars! At the centre of this unnatural formation of stars lies a single planet, named Aia and this is where our Scientist has been asked to travel to uncover the secrets of the Admonition.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li>Has Carrier Flag: STH Aia Flag</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: STH Aia Flag</li></ul></li></ul></li>
+    <li>Remember this globally as target <em>"admonition_aia_planet"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the capital world</li></ul></li>
+    <li>Remember this globally as target <em>"admonition_aia_planet"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Set course for Aia.</li>
+<li>Set course for Aia.</li>
+</ol>
+
+<h2>Option 1 of 2: Set course for Aia.</h2>
+
+<p>Button text key: <code>STH_admonition.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Political Bundle: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The Admonition</li>
+  <li>Location: Event Target:Admonition Aia Planet</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Set course for Aia.</h2>
+
+<p>Button text key: <code>STH_admonition.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Political Bundle: <strong>yes</strong></li>
+<li>Set country flag <em>"romulan_zhat_vash_active"</em></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li>The leader exists</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.4.html">STH_admonition.4</a> after 10 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.4.html">The Admonition</a> (<code>STH_admonition.4</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>romulan_zhat_vash_active</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.2.html">The Admonition</a> (<code>STH_admonition.2</code>) - via option 1 "We must investigate at once."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fix.6.html"><code>STH_fix.6</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.4.html">The Admonition</a> (<code>STH_admonition.4</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 22 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1.html"><code>STH_admonition.1</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1.html"><code>STH_admonition.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.2.html">The Admonition</a> (<code>STH_admonition.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.3.html">The Admonition</a> (<code>STH_admonition.3</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>romulan_zhat_vash_active</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

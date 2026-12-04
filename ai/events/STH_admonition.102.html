@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Strange readings from the Romulan Star - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.102.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Strange readings from the Romulan Star</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.102</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.102">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.102</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Strange readings from the Romulan Star (text key <code>STH_admonition.102.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulan_sun</code> (<a href="https://www.stnewhorizons.org/pictures/romulan_sun.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle] it is troubling to say but the strange readings from the Primary Star of Romulus have only gotten worse, the outer layers of the sun's corona appear to becoming less and less stable. There are now more leading scientists that are voicing concerns that our stars behaviour is not a passing phase. Calls from the Romulan Astrophysical Academy to dedicate funding to investigate this strange behaviour are increasing, yet still many urge caution and to avoid panicking the masses and disrupting the Romulan order.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Star flag <em>"romulan_homeworld"</em> is set</li></ul></li>
+    <li><strong>The star system:</strong><ul>
+      <li>Set star flag <em>"romulus_star_nova_1"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Divert the funds.</li>
+<li>This is still nothing to worry about.</li>
+</ol>
+
+<h2>Option 1 of 2: Divert the funds.</h2>
+
+<p>Button text key: <code>STH_admonition.102.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Apply modifier <strong>"Very Concerning Events"</strong> for 90 days</li>
+  <li>Large Fixed Energy Cost: <strong>yes</strong></li>
+  <li><strong>Add Stored Research:</strong><ul>
+    <li>Type: Physics</li>
+    <li><code>amount = -100</code></li></ul></li>
+  <li>Set country flag <em>"romulus_star_nova_1"</em></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>romulus_star_nova_1</code></p>
+
+<h2>Option 2 of 2: This is still nothing to worry about.</h2>
+
+<p>Button text key: <code>STH_admonition.102.b</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>romulus_star_nova_1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

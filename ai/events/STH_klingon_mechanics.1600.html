@@ -1,0 +1,1162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Rite of Succession - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Rite of Succession</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics.1600</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.html">Events &gt; STH_klingon_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1600">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1600</a></li>
+</ul>
+
+<p>This entry is split into 2 parts. Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.part-2.html">2</a></p>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics</code> (faction: klingon, category: misc, 58 events)</li>
+<li><strong>Title:</strong> The Rite of Succession (text key <code>STH_klingon_mechanics.1600.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Only the High Council has the power and influence to select a new High Chancellor, the members of the council can decide that the current Chancellor is not acting honourably and revoke his position, but be aware doing so is a grave dishonour to the House stripped of its power and they will not take it lightly.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has valid civic: <strong>Great Houses</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the ruler</li></ul></li>
+  <li>Remember this as target <em>"klingon_high_chancellor"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_antaak"</em> is set OR Has trait <strong>House of Antaak</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10000</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li></ul></li>
+  <li>Remember this as target <em>"antaak_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_martok"</em> is set OR Has trait <strong>House of Martok</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10000</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10000</code></li>
+      <li>Leader flag <em>"martokLeader"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"martok_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_gowron"</em> is set OR Has trait <strong>House of Gowron</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10000</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10000</code></li>
+      <li>Leader flag <em>"gowronLeader"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"gowron_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_mogh"</em> is set OR Has trait <strong>House of Mogh</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10000</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10000</code></li>
+      <li>Leader flag <em>"moghLeader"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"mogh_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_duras"</em> is set OR Has trait <strong>House of Duras</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10000</code></li>
+      <li>Leader flag <em>"durasLeader"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Leader flag <em>"lursaLeader"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Leader flag <em>"betorLeader"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"duras_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_konjah"</em> is set OR Has trait <strong>House of Konjah</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li></ul></li>
+  <li>Remember this as target <em>"konjah_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_ktohmaag"</em> is set OR Has trait <strong>House of K'toh-maag</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li></ul></li>
+  <li>Remember this as target <em>"ktohmaag_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_kor"</em> is set OR Has trait <strong>House of Kor</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Leader flag <em>"korLeader"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"kor_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_kang"</em> is set OR Has trait <strong>House of Kang</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Leader flag <em>"kangLeader"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"kang_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_koloth"</em> is set OR Has trait <strong>House of Koloth</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Leader flag <em>"kolothLeader"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"koloth_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_gorkon"</em> is set OR Has trait <strong>House of Gorkon</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Leader flag <em>"gorkonLeader"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Leader flag <em>"AzetburLeader"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"gorkon_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_mokai"</em> is set OR Has trait <strong>House of Mo'Kai</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10000</code></li>
+      <li>Leader flag <em>"lrellLeader"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"mokai_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_mrek"</em> is set OR Has trait <strong>House of M'rek</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10000</code></li>
+      <li>Leader flag <em>"mrekLeader"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"mrek_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_tkuvma"</em> is set OR Has trait <strong>House of T'kuvma</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10000</code></li>
+      <li>Leader flag <em>"tkuvmaLeader"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"tkuvma_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_palkar"</em> is set OR Has trait <strong>House of Palkar</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li></ul></li>
+  <li>Remember this as target <em>"palkar_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_kmpec"</em> is set OR Has trait <strong>House of K'mpec</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10000</code></li>
+      <li>Leader flag <em>"kmpecLeader"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"kmpec_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_dgor"</em> is set OR Has trait <strong>House of D'Ghor</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li></ul></li>
+  <li>Remember this as target <em>"dgor_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_noggra"</em> is set OR Has trait <strong>House of Noggra</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li></ul></li>
+  <li>Remember this as target <em>"noggra_candidate"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"leader_klingon_house_kruge"</em> is set OR Has trait <strong>House of Kruge</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has Total Skill: more than 5</li></ul></li></ul></li>
+  <li>Remember this as target <em>"kruge_candidate"</em></li></ul></li>
+</ul>
+
+<h2>Options (20)</h2>
+
+<ol>
+<li>Refresh List.</li>
+<li>Select [antaak_candidate.GetName].</li>
+<li>Select [martok_candidate.GetName].</li>
+<li>Select [gowron_candidate.GetName].</li>
+<li>Select [duras_candidate.GetName].</li>
+<li>Select [mogh_candidate.GetName].</li>
+<li>Select [gorkon_candidate.GetName].</li>
+<li>Select [kor_candidate.GetName].</li>
+<li>Select [kang_candidate.GetName].</li>
+<li>Select [koloth_candidate.GetName].</li>
+<li>Select [mrek_candidate.GetName].</li>
+<li>Select [konjah_candidate.GetName].</li>
+<li>Select [ktohmaag_candidate.GetName].</li>
+<li>Select [tkuvma_candidate.GetName].</li>
+<li>Select [mokai_candidate.GetName].</li>
+<li>Select [palkar_candidate.GetName].</li>
+<li>Select [noggra_candidate.GetName].</li>
+<li>Select [dgor_candidate.GetName].</li>
+<li>Select [kruge_candidate.GetName].</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 20: Refresh List.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">STH_klingon_mechanics.1600</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1600</code>)</li>
+</ul>
+
+<h2>Option 2 of 20: Select [antaak_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.ant</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "antaak candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "antaak candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "antaak candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Antaak: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Antaak: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 3 of 20: Select [martok_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.martok</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "martok candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "martok candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "martok candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Martok: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Martok: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 4 of 20: Select [gowron_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.gow</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "gowron candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "gowron candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "gowron candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Gowron: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Gowron: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 5 of 20: Select [duras_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.duras</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "duras candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "duras candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "duras candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Duras: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Gowron: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 6 of 20: Select [mogh_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.mogh</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "mogh candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "mogh candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "mogh candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Mogh: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Mogh: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 7 of 20: Select [gorkon_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.gork</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "gorkon candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "gorkon candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "gorkon candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Gorkon: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Gorkon: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 8 of 20: Select [kor_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.kor</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "kor candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "kor candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "kor candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Kor: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Kor: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 9 of 20: Select [kang_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.kang</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "kang candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "kang candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "kang candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Kang: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Kang: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 10 of 20: Select [koloth_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.kolo</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "koloth candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "koloth candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "koloth candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Koloth: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Koloth: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 11 of 20: Select [mrek_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.mrek</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "mrek candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "mrek candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "mrek candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Mrek: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Mrek: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 12 of 20: Select [konjah_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.kon</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "konjah candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "konjah candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "konjah candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Konjah: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Konjah: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 13 of 20: Select [ktohmaag_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.kto</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "ktohmaag candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "ktohmaag candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "ktohmaag candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Ktohmaag: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Ktohmaag: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 14 of 20: Select [tkuvma_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.tkuv</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "tkuvma candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "tkuvma candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "tkuvma candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Tkuvma: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Tkuvma: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 15 of 20: Select [mokai_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.mok</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "mokai candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "mokai candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "mokai candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Mokai: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Mokai: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 16 of 20: Select [palkar_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.pal</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "palkar candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "palkar candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "palkar candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Palkar: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Palkar: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<h2>Option 17 of 20: Select [noggra_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.nog</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "noggra candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "noggra candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "noggra candidate"</li>
+<li>Set country flag <em>"new_chancellor_set"</em> (30 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Noggra: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "faction country temp" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Every Subject:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country type is <strong>Great House</strong></li>
+        <li>Is House Noggra: <strong>no</strong></li></ul></li>
+      <li><em><strong>Behind the scenes:</strong></em><ul>
+        <li><strong>Randomly choose one of:</strong><ul>
+          <li><strong>25:</strong></li>
+          <li><strong>25:</strong><ul>
+            <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+          <li><strong>25:</strong><ul>
+            <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+          <li><strong>25:</strong><ul>
+            <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>new_chancellor_set</code></p>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.part-2.html">2</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

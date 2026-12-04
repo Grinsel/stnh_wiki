@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The revolution ends - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.55.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The revolution ends</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.55</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.55">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.55</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> The revolution ends (text key <code>STH_synthetics.55.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_coppeliusPlanet3</code> (<a href="https://www.stnewhorizons.org/pictures/coppeliusPlanet3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>The council appear to have had a change of heart, energy reading from the transmitter have lowered and it appears that the androids have abandoned their plans to end organic life. A full scale war has been averted for now. The crew of La Sirena have have completed their mission and avoided an all out war.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"coppelius_council_angry"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>The council appear to have had a change their mind and the energy reading from the transmitter have lowered. A full scale war has been averted for now. The crew of La Sirena have have completed their mission and avoided an all out war.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"coppelius_council_calm"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>It appears that the majority of Androids did not want to continue the fight and calmer, more rational minds have won the day. The transmitter has been deactivated and there is no sign of the ancient machines, The crew of La Sirena can relax knowing it is a job well done.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"coppelius_council_pleased"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"synthetic_revolution_country"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"fallen_empire_synth_invasion_peace"</em></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Recommend the Council stays as is.</li>
+<li>Suggest the expansion of the Council.</li>
+<li>Suggest the expansion of the Council.</li>
+<li>Offer a place in the Federation.</li>
+</ol>
+
+<h2>Option 1 of 4: Recommend the Council stays as is.</h2>
+
+<p>Button text key: <code>STH_synthetics.55.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">STH_synthetics.103</a> after 14 days (random delay up to 3 days)</li>
+<li>Set country flag <em>"coppelius_council_angry_ignores"</em> (500 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">The End is the Beginning</a> (<code>STH_synthetics.103</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>coppelius_council_angry_ignores</code></p>
+
+<h2>Option 2 of 4: Suggest the expansion of the Council.</h2>
+
+<p>Button text key: <code>STH_synthetics.55.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"coppelius_council_angry"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">STH_synthetics.103</a> after 14 days (random delay up to 3 days)</li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"android_homeworld"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"coppelius_system"</em></li>
+  <li><strong>Create Starbase:</strong><ul>
+    <li>Size: Starbase (Level IV)</li>
+    <li>Owner: Event Target:Coppelius Council</li>
+    <li>Module: Shipyard</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"coppelius_council"</em> is set</li></ul></li>
+  <li>Set Graphical Culture: Generic 01</li>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Country Flag</li>
+    <li><strong>Stone Age:</strong><ul>
+      <li>Remove country flag <em>"stone_age"</em></li>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li>Set country flag <em>"uplifted_stone"</em></li></ul></li></ul></li>
+    <li><strong>Bronze Age:</strong><ul>
+      <li>Remove country flag <em>"bronze_age"</em></li>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li>Set country flag <em>"uplifted_bronze"</em></li></ul></li></ul></li>
+    <li><strong>Iron Age:</strong><ul>
+      <li>Remove country flag <em>"iron_age"</em></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Country flag <em>"was_bronze"</em> is set</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The root scope -&gt; The owner:</strong><ul>
+          <li>Set country flag <em>"uplifted_bronze"</em></li></ul></li></ul></li></ul></li>
+    <li><strong>Late Medieval Age:</strong><ul>
+      <li>Remove country flag <em>"late_medieval_age"</em></li></ul></li>
+    <li><strong>Renaissance Age:</strong><ul>
+      <li>Remove country flag <em>"renaissance_age"</em></li></ul></li>
+    <li><strong>Steam Age:</strong><ul>
+      <li>Remove country flag <em>"steam_age"</em></li></ul></li>
+    <li><strong>Industrial Age:</strong><ul>
+      <li>Remove country flag <em>"industrial_age"</em></li></ul></li>
+    <li><strong>Machine Age:</strong><ul>
+      <li>Remove country flag <em>"machine_age"</em></li></ul></li>
+    <li><strong>Atomic Age:</strong><ul>
+      <li>Remove country flag <em>"atomic_age"</em></li></ul></li>
+    <li><strong>Early Space Age:</strong><ul>
+      <li>Remove country flag <em>"early_space_age"</em></li></ul></li>
+    <li><strong>Warp-capable Age:</strong><ul>
+      <li>Remove country flag <em>"warpcapable_age"</em></li></ul></li></ul></li>
+  <li>Stnh Achieve Ftl Effect: <strong>yes</strong></li>
+  <li>Apply opinion modifier <em>"opinion_abandoned_insult"</em> towards The root scope -&gt; The owner</li>
+  <li><strong>Add Trust:</strong><ul>
+    <li><code>amount = -100</code></li>
+    <li>Who: Root.Owner</li></ul></li>
+  <li>Set Country Type: Fail text</li>
+  <li>Set country flag <em>"sth_medium_country"</em></li>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship size is <strong>Primitive Space Station</strong></li></ul></li>
+    <li><strong>The fleet:</strong><ul>
+      <li>Destroy Fleet: THIS</li></ul></li></ul></li>
+  <li>Rename to <strong>"The Android Coppelius Council"</strong></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Demolish: <strong>Primitive Dwellings</strong></li>
+    <li>Demolish: <strong>Stone Palaces</strong></li>
+    <li>Demolish: <strong>Primitive Farms</strong></li>
+    <li>Demolish: <strong>Basic Factories</strong></li>
+    <li>Demolish: <strong>Regional Capitals</strong></li>
+    <li>Demolish: <strong>Urban Dwellings</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Industrial District</strong></li>
+    <li>Add district: <strong>Commercial District</strong></li>
+    <li>Build: <strong>Administration Complex</strong></li></ul></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"android_homeworld"</em> is set</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "coppelius council"</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>The owner exists</li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li>
+      <li>Transfer ownership to: Target "coppelius council"</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">The End is the Beginning</a> (<code>STH_synthetics.103</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_medium_country</code>, <code>uplifted_bronze</code>, <code>uplifted_stone</code></p>
+
+<h2>Option 3 of 4: Suggest the expansion of the Council.</h2>
+
+<p>Button text key: <code>STH_synthetics.55.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"coppelius_council_angry"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">STH_synthetics.103</a> after 14 days (random delay up to 3 days)</li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"android_homeworld"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"coppelius_system"</em></li>
+  <li><strong>Create Starbase:</strong><ul>
+    <li>Size: Starbase (Level IV)</li>
+    <li>Owner: Event Target:Coppelius Council</li>
+    <li>Module: Shipyard</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"coppelius_council"</em> is set</li></ul></li>
+  <li>Set Graphical Culture: Generic 01</li>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Country Flag</li>
+    <li><strong>Stone Age:</strong><ul>
+      <li>Remove country flag <em>"stone_age"</em></li>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li>Set country flag <em>"uplifted_stone"</em></li></ul></li></ul></li>
+    <li><strong>Bronze Age:</strong><ul>
+      <li>Remove country flag <em>"bronze_age"</em></li>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li>Set country flag <em>"uplifted_bronze"</em></li></ul></li></ul></li>
+    <li><strong>Iron Age:</strong><ul>
+      <li>Remove country flag <em>"iron_age"</em></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Country flag <em>"was_bronze"</em> is set</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The root scope -&gt; The owner:</strong><ul>
+          <li>Set country flag <em>"uplifted_bronze"</em></li></ul></li></ul></li></ul></li>
+    <li><strong>Late Medieval Age:</strong><ul>
+      <li>Remove country flag <em>"late_medieval_age"</em></li></ul></li>
+    <li><strong>Renaissance Age:</strong><ul>
+      <li>Remove country flag <em>"renaissance_age"</em></li></ul></li>
+    <li><strong>Steam Age:</strong><ul>
+      <li>Remove country flag <em>"steam_age"</em></li></ul></li>
+    <li><strong>Industrial Age:</strong><ul>
+      <li>Remove country flag <em>"industrial_age"</em></li></ul></li>
+    <li><strong>Machine Age:</strong><ul>
+      <li>Remove country flag <em>"machine_age"</em></li></ul></li>
+    <li><strong>Atomic Age:</strong><ul>
+      <li>Remove country flag <em>"atomic_age"</em></li></ul></li>
+    <li><strong>Early Space Age:</strong><ul>
+      <li>Remove country flag <em>"early_space_age"</em></li></ul></li>
+    <li><strong>Warp-capable Age:</strong><ul>
+      <li>Remove country flag <em>"warpcapable_age"</em></li></ul></li></ul></li>
+  <li>Stnh Achieve Ftl Effect: <strong>yes</strong></li>
+  <li>Apply opinion modifier <em>"opinion_enlightened_us"</em> towards The root scope -&gt; The owner</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"coppelius_council_pleased"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li><code>amount = 50</code></li>
+      <li>Who: Root.Owner</li></ul></li>
+    <li>Apply opinion modifier <em>"opinion_large_boost"</em> towards The root scope -&gt; The owner</li></ul></li>
+  <li>Set Country Type: Fail text</li>
+  <li>Set country flag <em>"sth_medium_country"</em></li>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship size is <strong>Primitive Space Station</strong></li></ul></li>
+    <li><strong>The fleet:</strong><ul>
+      <li>Destroy Fleet: THIS</li></ul></li></ul></li>
+  <li>Rename to <strong>"The Android Coppelius Council"</strong></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Demolish: <strong>Primitive Dwellings</strong></li>
+    <li>Demolish: <strong>Stone Palaces</strong></li>
+    <li>Demolish: <strong>Primitive Farms</strong></li>
+    <li>Demolish: <strong>Basic Factories</strong></li>
+    <li>Demolish: <strong>Regional Capitals</strong></li>
+    <li>Demolish: <strong>Urban Dwellings</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Industrial District</strong></li>
+    <li>Add district: <strong>Commercial District</strong></li>
+    <li>Build: <strong>Administration Complex</strong></li></ul></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"android_homeworld"</em> is set</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "coppelius council"</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>The owner exists</li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li>
+      <li>Transfer ownership to: Target "coppelius council"</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">The End is the Beginning</a> (<code>STH_synthetics.103</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_medium_country</code>, <code>uplifted_bronze</code>, <code>uplifted_stone</code></p>
+
+<h2>Option 4 of 4: Offer a place in the Federation.</h2>
+
+<p>Button text key: <code>STH_synthetics.55.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"coppelius_council_pleased"</em> is set</li>
+<li>Country flag <em>"la_sirena_outcome_best"</em> is set</li>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">STH_synthetics.103</a> after 14 days (random delay up to 3 days)</li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"android_homeworld"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"coppelius_system"</em></li>
+  <li><strong>Create Starbase:</strong><ul>
+    <li>Size: Starbase (Level IV)</li>
+    <li>Owner: Event Target:Coppelius Council</li>
+    <li>Module: Shipyard</li></ul></li></ul></li>
+<li><strong>Target "coppelius council":</strong><ul>
+  <li>Set Graphical Culture: Generic 01</li>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Country Flag</li>
+    <li><strong>Stone Age:</strong><ul>
+      <li>Remove country flag <em>"stone_age"</em></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Set country flag <em>"uplifted_stone"</em></li></ul></li></ul></li>
+    <li><strong>Bronze Age:</strong><ul>
+      <li>Remove country flag <em>"bronze_age"</em></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Set country flag <em>"uplifted_bronze"</em></li></ul></li></ul></li>
+    <li><strong>Iron Age:</strong><ul>
+      <li>Remove country flag <em>"iron_age"</em></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Country flag <em>"was_bronze"</em> is set</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The root scope:</strong><ul>
+          <li>Set country flag <em>"uplifted_bronze"</em></li></ul></li></ul></li></ul></li>
+    <li><strong>Late Medieval Age:</strong><ul>
+      <li>Remove country flag <em>"late_medieval_age"</em></li></ul></li>
+    <li><strong>Renaissance Age:</strong><ul>
+      <li>Remove country flag <em>"renaissance_age"</em></li></ul></li>
+    <li><strong>Steam Age:</strong><ul>
+      <li>Remove country flag <em>"steam_age"</em></li></ul></li>
+    <li><strong>Industrial Age:</strong><ul>
+      <li>Remove country flag <em>"industrial_age"</em></li></ul></li>
+    <li><strong>Machine Age:</strong><ul>
+      <li>Remove country flag <em>"machine_age"</em></li></ul></li>
+    <li><strong>Atomic Age:</strong><ul>
+      <li>Remove country flag <em>"atomic_age"</em></li></ul></li>
+    <li><strong>Early Space Age:</strong><ul>
+      <li>Remove country flag <em>"early_space_age"</em></li></ul></li>
+    <li><strong>Warp-capable Age:</strong><ul>
+      <li>Remove country flag <em>"warpcapable_age"</em></li></ul></li></ul></li>
+  <li>Stnh Achieve Ftl Effect: <strong>yes</strong></li>
+  <li>Apply opinion modifier <em>"opinion_enlightened_us"</em> towards The root scope</li>
+  <li>Set Country Type: Fail text</li>
+  <li>Set country flag <em>"sth_medium_country"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li>Country flag <em>"united_federation_of_planets_member"</em> is set</li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Set Subject Of:</strong><ul>
+      <li>Who: Root</li>
+      <li>Preset: United Federation of Planets Member World</li></ul></li>
+    <li><strong>Change Country Flag:</strong><ul>
+      <li><strong>Icon:</strong><ul>
+        <li>Category: Trek</li>
+        <li>File: Federation4.Dds</li></ul></li>
+      <li><strong>Background:</strong><ul>
+        <li>Category: Backgrounds</li>
+        <li>File: 00 Solid.Dds</li></ul></li>
+      <li><strong>Colors:</strong><ul>
+        <li>blue</li>
+        <li>customcolor579</li>
+        <li>null</li>
+        <li>null</li></ul></li></ul></li>
+    <li><strong>The root scope:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1010.html">theFederation.1010</a> after 2 days</li></ul></li></ul></li>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship size is <strong>Primitive Space Station</strong></li></ul></li>
+    <li><strong>The fleet:</strong><ul>
+      <li>Destroy Fleet: THIS</li></ul></li></ul></li>
+  <li><strong>Change government:</strong><ul>
+    <li><strong>Civics:</strong><ul>
+      <li>Civic: Technological Revolution</li>
+      <li>Civic: Prime Directive</li></ul></li>
+    <li>Authority: Federation Sector</li></ul></li>
+  <li>Set Country Type: Ufp Member World</li>
+  <li>Stnh Set Capital Sector Name: <strong>yes</strong></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Demolish: <strong>Primitive Dwellings</strong></li>
+    <li>Demolish: <strong>Stone Palaces</strong></li>
+    <li>Demolish: <strong>Primitive Farms</strong></li>
+    <li>Demolish: <strong>Basic Factories</strong></li>
+    <li>Demolish: <strong>Regional Capitals</strong></li>
+    <li>Demolish: <strong>Urban Dwellings</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Industrial District</strong></li>
+    <li>Add district: <strong>Commercial District</strong></li>
+    <li>Build: <strong>Administration Complex</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">The End is the Beginning</a> (<code>STH_synthetics.103</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1010.html">The United Federation of Planets</a> (<code>theFederation.1010</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_medium_country</code>, <code>uplifted_bronze</code>, <code>uplifted_stone</code></p>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.51.html">The Day of Judgement</a> (<code>STH_synthetics.51</code>) - via option 2 "Attempt to persuade the Androids against the plan.", option 4 "Do this and we will destroy you."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.52.html">The Day of Judgement</a> (<code>STH_synthetics.52</code>) - via option 2 "It is time you joined the galactic stage as an empire in your right.", option 3 "Reconsider your decision."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.53.html">The Day of Judgement</a> (<code>STH_synthetics.53</code>) - via option 1 "Come out of the shadows and join the galactic community.", option 2 "Reconsider your actions."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">The End is the Beginning</a> (<code>STH_synthetics.103</code>) - from option 1, option 2, option 3, option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1010.html">The United Federation of Planets</a> (<code>theFederation.1010</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 41 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/theFederation.117.html">Time to join the Federation</a> (<code>theFederation.117</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/theFederation.117.html">Time to join the Federation</a> (<code>theFederation.117</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/theFederation.119.html">[From.GetName] Rejects the [Root.GetName]</a> (<code>theFederation.119</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1170.html">Time to join the Federation</a> (<code>theFederation.1170</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1171.html">[From.GetName] Joins the [Root.GetName]</a> (<code>theFederation.1171</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_observation.600.html">Federation Membership</a> (<code>STH_observation.600</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1010.html">The United Federation of Planets</a> (<code>theFederation.1010</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.55.html">The revolution ends</a> (<code>STH_synthetics.55</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>coppelius_council_angry_ignores</code>, <code>fallen_empire_synth_invasion_peace</code>, <code>sth_medium_country</code>, <code>uplifted_bronze</code>, <code>uplifted_stone</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

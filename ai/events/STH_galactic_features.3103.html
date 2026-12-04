@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Mugato rounded up - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3103.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Mugato rounded up</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3103</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3103">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3103</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Mugato rounded up (text key <code>STH_galactic_features.3103.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_mugato_world</code> (<a href="https://www.stnewhorizons.org/pictures/mugato_world.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our efforts to contain and round up the Mugato has been a success, despite initial resistance the beasts were subdued by [mugato_leader.GetName] without harming any of the creatures.</p>
+
+<p>We now have a couple of options, we can convert the area into a nature reserve, where a conservation team can care and protect them or we can transport them offworld to a safe location.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is player-controlled</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"mugato_leader"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Mugato World Planet</li></ul></li>
+  <li>Remember this as target <em>"mugato_world_planet"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Create a nature reserve.</li>
+<li>Transport offworld.</li>
+<li>Hunt the beasts for sport.</li>
+</ol>
+
+<h2>Option 1 of 3: Create a nature reserve.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3103.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 200</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+200 Add Experience</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Medium Fixed Energy Cost: <strong>yes</strong></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Mugato World Planet</li></ul></li></ul></li>
+    <li>Add deposit: <strong>Mugato World</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Transport offworld.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3103.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+200 Add Experience</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Unity +50, Influence +150</li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Hunt the beasts for sport.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3103.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Country flag <em>"hirogen_hunters"</em> is set</li>
+    <li>Country flag <em>"klingon_empire"</em> is set</li>
+    <li>Country flag <em>"hazari_tuatara"</em> is set</li>
+    <li>Country flag <em>"orion_free_states"</em> is set</li>
+    <li>Country flag <em>"oschean_hunters"</em> is set</li>
+    <li>Has <strong>Egalitarian</strong> ethic</li>
+    <li>Has <strong>Fanatic Egalitarian</strong> ethic</li>
+    <li>Has valid civic: <strong>Bounty Hunters</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+200 Add Experience</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Unity +150, Influence +600, Food +1000</li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Art of the Bribe - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Art of the Bribe</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_ferengi_flavour.100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-flavour.html">Events &gt; STH_ferengi_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_flavour&amp;selectedEvent=STH_ferengi_flavour.100">https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_flavour&amp;selectedEvent=STH_ferengi_flavour.100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_ferengi_flavour</code> (faction: ferengi, category: misc, 13 events)</li>
+<li><strong>Title:</strong> The Art of the Bribe (text key <code>STH_ferengi_flavour.100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ferenginar</code> (<a href="https://www.stnewhorizons.org/pictures/ferenginar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_ferengi_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>To this day, if I feel a Liquidator is under-bribing me, I'll open a channel, even if it's only for 5 slips or a strip of Latinum, and I'll complain.</p>
+
+<p>People say to me, 'What are you bothering for, over a few slips?'</p>
+
+<p>My answer is that the day I can't open a channel and make a two-slip transmission to save a strip of Latinum is the day I'm going to close up shop.</p>
+
+<p>The Art of the Bribe is taking [Root.Capital.GetName] by storm, ghost-written by Trunt, the CEO of a minor orbital housing outfit Trunt Industries.</p>
+
+<p>The unhelpful advice coupled with Trunt's style of speech common to the Bowog Bog region of [Root.Capital.GetName] has resulted in the book being widely regarded as one of the funniest pieces of Ferengi literature, however unintentional.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Species class is <strong>Humanoid</strong></li>
+<li>Years passed: more than 40</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Outstanding.</li>
+</ol>
+
+<h2>Option 1 of 1: Outstanding.</h2>
+
+<p>Button text key: <code>STH_ferengi_flavour.100.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Colossal Fixed Influence Reward: <strong>yes</strong></li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li><code>value = 18</code></li>
+  <li><code>min = 250</code></li>
+  <li><code>max = 5000</code></li></ul></li>
+<li>Apply modifier <strong>"The Art of the Bribe"</strong> for 10 years</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_five_year_random_pulse_country</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

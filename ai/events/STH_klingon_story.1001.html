@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Transmission - Doctor Antaak - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Transmission - Doctor Antaak</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_story.1001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.html">Events &gt; STH_klingon_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.1001">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.1001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_story</code> (faction: klingon, category: story, 88 events)</li>
+<li><strong>Title:</strong> Incoming Transmission - Doctor Antaak (text key <code>STH_klingon_story.1001.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle], I'm aware you rejected my proposal to perform trials on genetically engineered Human DNA, but I must request you reconsider. I truly believe I have discovered an opportunity of enormous potential for the Klingon people.</p>
+
+<p>With your permission I would like to conduct a series of experiments to reverse engineer their genetic enhancements, with the objective of applying them to our finest soldiers.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "antaak" exists</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Create a new species:</strong><ul>
+    <li>Name: Klingon</li>
+    <li>Class: TREKHEROES</li>
+    <li>Portrait: Antaak</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Strong</li>
+      <li>Trait: Resilient</li></ul></li></ul></li>
+  <li>Ensure Male Antaak: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Very well, you may proceed.</li>
+<li>This does not sound like an honourable venture.</li>
+<li>What are the risks?</li>
+<li>No, this is not the Klingon way.</li>
+</ol>
+
+<h2>Option 1 of 4: Very well, you may proceed.</h2>
+
+<p>Button text key: <code>STH_klingon_story.1001.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> The trials will begin shortly. Qapla'!</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1002.html">STH_klingon_story.1002</a> after 720 days (random delay up to 360 days)</li>
+  <li><strong>Begin event chain:</strong><ul>
+    <li>Event Chain: Augmented Realities Chain</li>
+    <li><strong>Target:</strong> ROOT</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1002.html"><code>STH_klingon_story.1002</code></a></li>
+</ul>
+
+<h2>Option 2 of 4: This does not sound like an honourable venture.</h2>
+
+<p>Button text key: <code>STH_klingon_story.1001.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> While I admit the battlefield of science is a pale substitute to true combat between warriors, should we really risk the empire by neglecting it? The threat these genetically engineered aliens pose is real!</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 4: What are the risks?</h2>
+
+<p>Button text key: <code>STH_klingon_story.1001.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> The risks are substantial, though with your permission I would limit my trials to dishonoured criminals. Let them earn their honour back by serving the empire.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 4 of 4: No, this is not the Klingon way.</h2>
+
+<p>Button text key: <code>STH_klingon_story.1001.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Very well [Root.GetRulerTitle]. Qapla'...</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1000.html">Incoming Transmission - Doctor Antaak</a> (<code>STH_klingon_story.1000</code>) - via option 4 "No, this is not the Klingon way."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1002.html"><code>STH_klingon_story.1002</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 12 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1000.html">Incoming Transmission - Doctor Antaak</a> (<code>STH_klingon_story.1000</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1000.html">Incoming Transmission - Doctor Antaak</a> (<code>STH_klingon_story.1000</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1001.html">Incoming Transmission - Doctor Antaak</a> (<code>STH_klingon_story.1001</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1002.html"><code>STH_klingon_story.1002</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1003.html">Incoming Transmission - Doctor Antaak</a> (<code>STH_klingon_story.1003</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1005.html">Incoming Transmission - Doctor Antaak</a> (<code>STH_klingon_story.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1006.html">Incoming Transmission - Doctor Antaak</a> (<code>STH_klingon_story.1006</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1007.html">Augmented Realities</a> (<code>STH_klingon_story.1007</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1008.html">Augmented Realities</a> (<code>STH_klingon_story.1008</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1011.html">Augmented Realities</a> (<code>STH_klingon_story.1011</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1012.html">Augmented Realities</a> (<code>STH_klingon_story.1012</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1013.html">Augmented Realities</a> (<code>STH_klingon_story.1013</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1010.html">Augmented Realities</a> (<code>STH_klingon_story.1010</code>)</li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>augmented_realities_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingonAugmentProject</code></li>
+<li><strong>Source file:</strong> <code>STH_klingon_event_chains.txt</code></li>
+<li><strong>Other events referring to it (2):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1000.html">Incoming Transmission - Doctor Antaak</a> (<code>STH_klingon_story.1000</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1014.html">Augmented Realities</a> (<code>STH_klingon_story.1014</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

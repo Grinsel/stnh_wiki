@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Klingon High Council - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1011.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Klingon High Council</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics.1011</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.html">Events &gt; STH_klingon_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1011">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1011</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics</code> (faction: klingon, category: misc, 58 events)</li>
+<li><strong>Title:</strong> Klingon High Council (text key <code>STH_klingon_mechanics.1011.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [Root.GetName] is not governed by tyrants, [Root.GetRulerTitle]. There is honour in allowing for an orderly succession from one house to another.</p>
+
+<p>If you wish, you may nominate a successor should any command enough support.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has valid civic: <strong>Great Houses</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Ensure Gin Tak TIn Exists: <strong>yes</strong></li>
+<li><strong>Every Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Loyal Great House Country: <strong>yes</strong></li>
+    <li>The leader exists</li></ul></li>
+  <li>Remember this as target <em>"greatHouse4"</em></li></ul></li>
+<li><strong>Every Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Loyal Great House Country: <strong>yes</strong></li>
+    <li>The leader exists</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Target "greatHouse4" exists AND Is the same as Target "greatHouse4"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"greatHouse5"</em></li></ul></li>
+<li><strong>Every Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Loyal Great House Country: <strong>yes</strong></li>
+    <li>The leader exists</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Target "greatHouse5" exists AND Is the same as Target "greatHouse5"</li>
+      <li>Target "greatHouse4" exists AND Is the same as Target "greatHouse4"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"greatHouse6"</em></li></ul></li>
+<li><strong>Every Pop Faction:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Faction: <strong>yes</strong></li>
+    <li>Support: more than 0.2</li>
+    <li>The leader exists</li></ul></li>
+  <li>Remember this as target <em>"greatHouse1"</em></li></ul></li>
+<li><strong>Every Pop Faction:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Faction: <strong>yes</strong></li>
+    <li>Support: more than 0.2</li>
+    <li>The leader exists</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Target "greatHouse1" exists AND Is the same as Target "greatHouse1"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"greatHouse2"</em></li></ul></li>
+<li><strong>Every Pop Faction:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Faction: <strong>yes</strong></li>
+    <li>Support: more than 0.2</li>
+    <li>The leader exists</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Target "greatHouse1" exists AND Is the same as Target "greatHouse1"</li>
+      <li>Target "greatHouse2" exists AND Is the same as Target "greatHouse2"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"greatHouse3"</em></li></ul></li>
+<li><strong>Every Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Loyal Great House Country: <strong>yes</strong></li>
+    <li>The leader exists</li></ul></li>
+  <li>Remember this as target <em>"greatHouse4"</em></li></ul></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>Nominate [greatHouse4.GetName].</li>
+<li>Nominate [greatHouse5.GetName].</li>
+<li>Nominate [greatHouse6.GetName].</li>
+<li>Nominate [greatHouse1.GetName].</li>
+<li>Nominate [greatHouse2.GetName].</li>
+<li>Nominate [greatHouse3.GetName].</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 7: Nominate [greatHouse4.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1011.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "greatHouse4" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Target "greatHouse4.leader":</strong><ul>
+    <li>Is the same as The root scope -&gt; The leader</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "greatHouse4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I will make the necessary preparations. The succession ceremony will take place in a month.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"recent_klingon_council_ruler"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.html">STH_klingon_mechanics.1012</a> after 30 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1012</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>recent_klingon_council_ruler</code></p>
+
+<h2>Option 2 of 7: Nominate [greatHouse5.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1011.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "greatHouse5" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Target "greatHouse5.leader":</strong><ul>
+    <li>Is the same as The root scope -&gt; The leader</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "greatHouse5" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I will make the necessary preparations. The succession ceremony will take place in a month.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"recent_klingon_council_ruler"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.html">STH_klingon_mechanics.1012</a> after 30 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1012</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>recent_klingon_council_ruler</code></p>
+
+<h2>Option 3 of 7: Nominate [greatHouse6.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1011.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "greatHouse6" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Target "greatHouse6.leader":</strong><ul>
+    <li>Is the same as The root scope -&gt; The leader</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "greatHouse6" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I will make the necessary preparations. The succession ceremony will take place in a month.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"recent_klingon_council_ruler"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.html">STH_klingon_mechanics.1012</a> after 30 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1012</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>recent_klingon_council_ruler</code></p>
+
+<h2>Option 4 of 7: Nominate [greatHouse1.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1011.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "greatHouse1" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Target "greatHouse1.leader":</strong><ul>
+    <li>Is the same as The root scope -&gt; The leader</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "greatHouse1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I will make the necessary preparations. The succession ceremony will take place in a month.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"recent_klingon_council_ruler"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.html">STH_klingon_mechanics.1013</a> after 30 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1013</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>recent_klingon_council_ruler</code></p>
+
+<h2>Option 5 of 7: Nominate [greatHouse2.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1011.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "greatHouse2" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Target "greatHouse2.leader":</strong><ul>
+    <li>Is the same as The root scope -&gt; The leader</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "greatHouse2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I will make the necessary preparations. The succession ceremony will take place in a month.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"recent_klingon_council_ruler"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.html">STH_klingon_mechanics.1013</a> after 30 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1013</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>recent_klingon_council_ruler</code></p>
+
+<h2>Option 6 of 7: Nominate [greatHouse3.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1011.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "greatHouse3" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Target "greatHouse3.leader":</strong><ul>
+    <li>Is the same as The root scope -&gt; The leader</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "greatHouse3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I will make the necessary preparations. The succession ceremony will take place in a month.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"recent_klingon_council_ruler"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.html">STH_klingon_mechanics.1013</a> after 30 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1013</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>recent_klingon_council_ruler</code></p>
+
+<h2>Option 7 of 7: Back.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1011.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">STH_klingon_mechanics.1010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1012</code>) - from option 1, option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1013</code>) - from option 4, option 5, option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1600</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1011.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1011</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_klingon_council_ruler</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

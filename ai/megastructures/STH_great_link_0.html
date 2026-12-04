@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Move the Great Link - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/megastructures/STH_great_link_0.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Move the Great Link</h1>
+
+<ul>
+<li><strong>Type:</strong> Megastructure</li>
+<li><strong>ID:</strong> <code>STH_great_link_0</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures &gt; STNH megastructures</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_great_link_0">https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_great_link_0</a></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Great Link is a unique and complex biome composed of a countless number of our gods, intertwined. When needed, in times of great effort and secrecy, we can relocate them to create the Link anywhere, on a different planet. Our new home will never be the same.</p>
+
+<h2>Stats</h2>
+
+<ul>
+<li><strong>Origin:</strong> STNH (shown on the wiki page by default)</li>
+<li><strong>Build Time:</strong> 720 days</li>
+<li><strong>Upgrade From:</strong> none in the data</li>
+<li><strong>File:</strong> <code>STH_great_link.txt</code></li>
+</ul>
+
+<h2>Prerequisites</h2>
+
+<p>No technology prerequisites in the data.</p>
+
+<h2>Resources (cost, upkeep, production)</h2>
+
+<ul>
+<li>Category: Megastructures</li>
+<li><strong>Cost:</strong><ul>
+  <li>+100 Unity</li></ul></li>
+</ul>
+
+<h2>Modifiers (effects while it exists)</h2>
+
+<ul>
+<li><strong>Country Modifier:</strong><ul>
+  <li>+10 Base Intel</li></ul></li>
+</ul>
+
+<h2>Potential (when it appears as an option)</h2>
+
+<ul>
+<li>Country flag <em>"the_dominion"</em> is set</li>
+<li>Has researched <strong>The Great Link Acorn</strong> OR Is AI-controlled</li>
+</ul>
+
+<h2>Possible (conditions to build)</h2>
+
+<ul>
+<li>starbase exists</li>
+<li><em>(On fail) [object Object],[object Object]</em></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip_fail = {
+    text = requires_inside_border
+    is_inside_border = from
+}</code></pre>
+
+<h2>On Build Complete (what happens when finished)</h2>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Every Planet Within Border:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Planet class is <strong>The Great Link</strong></li></ul></li>
+    <li>Change Pc: Class M-O (Temperate)</li>
+    <li>Rename to <strong>"Discarded Link"</strong></li>
+    <li>Demolish: <strong>The Great Link</strong></li>
+    <li>Build: <strong>Administration Complex</strong></li>
+    <li><strong>Every Owned Pop Group:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has trait <strong>Shapeshifter</strong></li></ul></li>
+      <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>The source's source -&gt; The planet:</strong><ul>
+  <li>Change Pc: The Great Link</li>
+  <li>Rename to <strong>"The New Link"</strong></li>
+  <li>Clear Deposits: <strong>yes</strong></li>
+  <li>Add deposit: <strong>Endless Pool</strong></li></ul></li>
+<li>Remove Megastructure: Fromfrom</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

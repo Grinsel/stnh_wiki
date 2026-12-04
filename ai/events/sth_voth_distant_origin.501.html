@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Voth Ultimatum - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.501.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Voth Ultimatum</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_voth_distant_origin.501</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.html">Events &gt; sth_voth_distant_origin</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.501">https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.501</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_voth_distant_origin</code> (faction: generic, category: misc, 41 events)</li>
+<li><strong>Title:</strong> The Voth Ultimatum (text key <code>sth_voth_distant_origin.501.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_voth_origin_2</code> (<a href="https://www.stnewhorizons.org/pictures/voth_origin_2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_voth_distant_origin_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Delegates of the [From.GetName] have delivered a formal ultimatum concerning Earth. They now demand recognition of Voth ancestral custodianship over the cradle world and warn that continued denial will give them cause to pursue the matter by force. They have not attacked, but neither is this merely a scholarly request.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Earth Or Ufp Story Empire: <strong>yes</strong></li>
+<li>The source exists</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Envoys of the [From.GetName] have issued a formal ultimatum concerning Earth. They claim the world as the ancestral cradle of their civilisation and now demand recognition of Voth custodianship rights. The message stops short of war, but refusal will clearly have consequences.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>The source exists</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>For any owned planet where:</strong><ul>
+  <li>Has Carrier Flag: Sol Earth</li></ul></li>
+<li>Country flag <em>"sth_voth_reclamation_ultimatum_target"</em> is set</li>
+<li>The source exists</li>
+<li><strong>Not:</strong> Is the same as The source</li>
+<li><strong>The source:</strong><ul>
+  <li>Is Voth Distant Origin Country: <strong>yes</strong></li>
+  <li>Country flag <em>"sth_voth_path_reclamation"</em> is set</li>
+  <li>Country flag <em>"sth_voth_reclamation_ultimatum_sent"</em> is set</li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Reject the ultimatum.</li>
+<li>Offer limited custodianship rights.</li>
+<li>Recognise only the scientific claim.</li>
+<li>Prepare Earth for war.</li>
+</ol>
+
+<h2>Option 1 of 4: Reject the ultimatum.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.501.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_voth_reclamation_ultimatum_rejected"</em></li>
+<li>Remove modifier <strong>"Earth Defence Preparations"</strong></li>
+<li>Remove modifier <strong>"Ultimatum Rejected"</strong></li>
+<li>Remove modifier <strong>"Prepared for Reclamation War"</strong></li>
+<li>Apply modifier <strong>"Earth Defence Preparations"</strong> for 3600 days</li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"sth_voth_reclamation_ultimatum_refused"</em></li>
+  <li>Grant Voth Reclamation Cb Effect: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_reclamation_ultimatum_refused</code>, <code>sth_voth_reclamation_ultimatum_rejected</code></p>
+
+<h2>Option 2 of 4: Offer limited custodianship rights.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.501.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_voth_limited_custodianship_offered"</em></li>
+<li>Gain Unity +75, Influence +50</li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"sth_voth_limited_custodianship_offered"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.510.html">sth_voth_distant_origin.510</a> after 30 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.510.html">Custodianship Offered</a> (<code>sth_voth_distant_origin.510</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_limited_custodianship_offered</code></p>
+
+<h2>Option 3 of 4: Recognise only the scientific claim.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.501.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_voth_scientific_claim_only"</em></li>
+<li>Gain Society Research +250, Unity +50</li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"sth_voth_scientific_claim_only"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.511.html">sth_voth_distant_origin.511</a> after 30 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.511.html">A Scientific Claim Only</a> (<code>sth_voth_distant_origin.511</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_scientific_claim_only</code></p>
+
+<h2>Option 4 of 4: Prepare Earth for war.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.501.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_voth_earth_prepares_for_reclamation_war"</em></li>
+<li>Remove modifier <strong>"Earth Defence Preparations"</strong></li>
+<li>Remove modifier <strong>"Ultimatum Rejected"</strong></li>
+<li>Remove modifier <strong>"Prepared for Reclamation War"</strong></li>
+<li>Apply modifier <strong>"Earth Defence Preparations"</strong> for 3600 days</li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"sth_voth_reclamation_ultimatum_refused"</em></li>
+  <li>Grant Voth Reclamation Cb Effect: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_earth_prepares_for_reclamation_war</code>, <code>sth_voth_reclamation_ultimatum_refused</code></p>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.510.html">Custodianship Offered</a> (<code>sth_voth_distant_origin.510</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.511.html">A Scientific Claim Only</a> (<code>sth_voth_distant_origin.511</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.501.html">The Voth Ultimatum</a> (<code>sth_voth_distant_origin.501</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.501.html">The Voth Ultimatum</a> (<code>sth_voth_distant_origin.501</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.510.html">Custodianship Offered</a> (<code>sth_voth_distant_origin.510</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.511.html">A Scientific Claim Only</a> (<code>sth_voth_distant_origin.511</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_voth_earth_prepares_for_reclamation_war</code>, <code>sth_voth_limited_custodianship_offered</code>, <code>sth_voth_reclamation_ultimatum_refused</code>, <code>sth_voth_reclamation_ultimatum_rejected</code>, <code>sth_voth_scientific_claim_only</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

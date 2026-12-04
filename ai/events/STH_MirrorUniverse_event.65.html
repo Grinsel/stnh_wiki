@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Rise of the Tellarites - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.65.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Rise of the Tellarites</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_event.65</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.html">Events &gt; STH_MirrorUniverse_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.65">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.65</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_event</code> (faction: mirror, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Rise of the Tellarites (text key <code>STH_MirrorUniverse_event.65.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_empire_fleet</code> (<a href="https://www.stnewhorizons.org/pictures/empire_fleet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[terran_empire.GetRulerTitle] [terran_empire.GetRulerName] has decreed today that the Tellarite race is now free and stands equal amongst the Terrans. They will have (nearly) the same rights as Terrans, providing they swear fealty to the [terran_empire.GetRulerTitle] and the Empire.</p>
+
+<p>The other alien races that remain as slaves throughout the Terran Empire are furious, but with the combined strength and power of the Terrans and their new Tellarite allies, they are all but powerless to do anything but silently scream in anger...</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"terran_empire"</em> is set</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Long live the Empire!</li>
+</ol>
+
+<h2>Option 1 of 1: Long live the Empire!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.65.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"tellarites_freed"</em></li>
+  <li>Remove country flag <em>"alien_rebellion_crisis_aftermath"</em></li></ul></li>
+<li><strong>Random Owned Pop Group:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Species: Tellarite</li></ul></li>
+  <li><strong>Set Citizenship Type:</strong><ul>
+    <li>Empire: Event Target:Terran Empire</li>
+    <li>Type: Full Citizenship</li>
+    <li>Cooldown: <strong>yes</strong></li></ul></li>
+  <li><strong>Set Living Standard:</strong><ul>
+    <li>Empire: Event Target:Terran Empire</li>
+    <li>Type: Decent Living Standards</li>
+    <li>Cooldown: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>tellarites_freed</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.62.html">Unequal Partners</a> (<code>STH_MirrorUniverse_event.62</code>) - via option 3 "Free the Tellarites."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.62.html">Unequal Partners</a> (<code>STH_MirrorUniverse_event.62</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.62.html">Unequal Partners</a> (<code>STH_MirrorUniverse_event.62</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.63.html">Rise of the Vulcans</a> (<code>STH_MirrorUniverse_event.63</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.64.html">Rise of the Andorians</a> (<code>STH_MirrorUniverse_event.64</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.65.html">Rise of the Tellarites</a> (<code>STH_MirrorUniverse_event.65</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>tellarites_freed</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

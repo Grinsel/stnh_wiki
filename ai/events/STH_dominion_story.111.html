@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Changeling - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.111.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Changeling</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.111</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.111">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.111</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> The Changeling (text key <code>STH_dominion_story.111.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_the_hundred_2</code> (<a href="https://www.stnewhorizons.org/pictures/theHundred2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Having been exposed to Kappa-band radiation, the morphogenic fluid has demonstrated what appears to be awareness of the stimuli. During the experiment the fluid appeared to create an elongated tendril which pushed the scientist conducting the experiment away from their console.</p>
+
+<p>With the radiation removed, the fluid returned to its original state. Researchers believe the fluid to be a life form, and recommend bringing in a team of xenobiologists to complete the study.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Is Changeling Empire: <strong>yes</strong></li>
+      <li>Has communications with The root scope -&gt; The owner</li></ul></li></ul></li>
+  <li><strong>Not:</strong> Country flag <em>"found_changeling"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Having been exposed to Kappa-band radiation, the changeling infant has demonstrated its first signs of awareness toward the stimuli. During the experiment the changeling created an elongated tendril which pushed the scientist conducting the experiment away from their console.</p>
+
+<p>Researchers believe it is now time to bring in a team of xenobiologists to complete the next stage of the changeling's development.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Is Changeling Empire: <strong>yes</strong></li>
+      <li>Has communications with The root scope -&gt; The owner</li></ul></li>
+    <li>Country flag <em>"found_changeling"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Assign a single xenobiologist.</li>
+<li>Assign a full team.</li>
+</ol>
+
+<h2>Option 1 of 2: Assign a single xenobiologist.</h2>
+
+<p>Button text key: <code>STH_dominion_story.111.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Strange Fluid</li>
+  <li>Owner: Root</li>
+  <li>Location: Root.Capital Scope</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Assign a full team.</h2>
+
+<p>Button text key: <code>STH_dominion_story.111.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Minerals: Amount: at least 200</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Strange Fluid</li>
+  <li>Owner: Root</li>
+  <li>Location: Root.Capital Scope</li></ul></li>
+<li>Medium Fixed Minerals Cost: <strong>yes</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

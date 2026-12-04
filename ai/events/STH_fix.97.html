@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_fix.97 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_fix.97.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_fix.97</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_fix.97</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-fix.html">Events &gt; STH_fix</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_fix&amp;selectedEvent=STH_fix.97">https://www.stnewhorizons.org/events.html?namespace=STH_fix&amp;selectedEvent=STH_fix.97</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_fix</code> (faction: generic, category: misc, 241 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_fixes.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Risa Pleasureworld</li></ul></li>
+  <li>Remove All Buildings: <strong>yes</strong></li>
+  <li>Remove All Districts: <strong>yes</strong></li>
+  <li><strong>Create a new species:</strong><ul>
+    <li>Class: Humanoid</li>
+    <li>Homeworld: THIS</li>
+    <li>Namelist: Risan</li>
+    <li>Portrait: Risian</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Docile</li>
+      <li>Trait: Communal</li>
+      <li>Trait: Charismatic</li>
+      <li>Ideal Planet Class: Class M-O (Temperate)</li></ul></li></ul></li>
+  <li><strong>Last Created Species:</strong><ul>
+    <li>Remember this globally as target <em>"risanSpecies"</em></li></ul></li>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: Risa Hedony</li>
+    <li><strong>Civics:</strong><ul>
+      <li>Civic: Increasing Urbanization</li>
+      <li>Civic: Artist Collective</li></ul></li>
+    <li>Authority: Democratic</li>
+    <li>Name List: Risan</li>
+    <li>Origin: Habitual Origins</li>
+    <li>Species: Event Target:RisanSpecies</li>
+    <li><strong>Ethos:</strong><ul>
+      <li>Ethic: Pacifist</li>
+      <li>Ethic: Fanatic Egalitarian</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set country flag <em>"risian_hedony"</em></li>
+      <li>Remember this globally as target <em>"risian_hedony"</em></li></ul></li>
+    <li>Type: Warp Capable</li></ul></li>
+  <li><strong>The newly created country:</strong><ul>
+    <li>Set Graphical Culture: Industrial 01</li>
+    <li>Set country flag <em>"warpcapable_age"</em></li>
+    <li>Set Pre Ftl Age: Warp-capable Age</li></ul></li>
+  <li><strong>Create Colony:</strong><ul>
+    <li>Owner: Last Created Country</li>
+    <li>Species: Event Target:RisanSpecies</li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:RisanSpecies</li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:RisanSpecies</li></ul></li>
+  <li>Build: <strong>Regional Capitals</strong></li>
+  <li>Build: <strong>Primitive Farms</strong></li>
+  <li><strong>The newly created country:</strong><ul>
+    <li><strong>The capital planet:</strong><ul>
+      <li>Rename to <strong>"Risa"</strong></li></ul></li></ul></li>
+  <li>Transfer ownership to: Target "risian hedony"</li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>risian_hedony</code>, <code>warpcapable_age</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

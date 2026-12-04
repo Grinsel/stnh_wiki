@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Researchers Suspect Foreign Ships - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/diplomatic.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Researchers Suspect Foreign Ships</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>diplomatic.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/diplomatic.html">Events &gt; diplomatic</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=diplomatic&amp;selectedEvent=diplomatic.10">https://www.stnewhorizons.org/events.html?namespace=diplomatic&amp;selectedEvent=diplomatic.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>diplomatic</code> (faction: generic, category: diplomacy, 34 events)</li>
+<li><strong>Title:</strong> Researchers Suspect Foreign Ships (text key <code>diplomatic.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:encroaching_research_fleet</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_big_landing_ship</code> (<a href="https://www.stnewhorizons.org/pictures/big_landing_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>diplomatic_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetName] is known for its academic standards and drive to innovate, but staying at the bleeding edge does not only require discretion in how to perform research, but who to share it with. Our trade secrets are highly valued, domestically as well as throughout the galaxy, and some scientists are very guarded against attempts to illicitly access their data.</p>
+
+<p>The presence of [From.From.Owner.GetAdj] science ships in our territory have caused many research facilities to suspect them of espionage. Some researchers have claimed that they cannot continue to operate under this perceived threat, requesting we close our borders to these suspicious [From.From.Owner.GetSpeciesNamePlural].</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Our scientists must feel safe from observation. Close the borders.</li>
+<li>Science vessels are fellow researchers, not spies.</li>
+</ol>
+
+<h2>Option 1 of 2: Our scientists must feel safe from observation. Close the borders.</h2>
+
+<p>Button text key: <code>diplomatic.10.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Set Closed Borders:</strong><ul>
+  <li>Who: FROMFROM</li>
+  <li>Status: <strong>yes</strong></li></ul></li>
+<li>Apply opinion modifier <em>"encroaching_scientists"</em> towards FROMFROM</li>
+<li><strong>FROMFROM:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/diplomatic.11.html">diplomatic.11</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.11.html">[From.GetName] Closes Borders</a> (<code>diplomatic.11</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Science vessels are fellow researchers, not spies.</h2>
+
+<p>Button text key: <code>diplomatic.10.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.9.html"><code>diplomatic.9</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.11.html">[From.GetName] Closes Borders</a> (<code>diplomatic.11</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 9 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.9.html"><code>diplomatic.9</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.9.html"><code>diplomatic.9</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.10.html">Researchers Suspect Foreign Ships</a> (<code>diplomatic.10</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.12.html">[From.From.GetName] Suspected of Mapping Genome</a> (<code>diplomatic.12</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.15.html">Prying [From.From.GetAdj] Scientist</a> (<code>diplomatic.15</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.11.html">[From.GetName] Closes Borders</a> (<code>diplomatic.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.13.html">[From.GetName] Closes Borders</a> (<code>diplomatic.13</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.16.html">[From.GetName] Closes Borders</a> (<code>diplomatic.16</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.17.html">Heretical Discovery in [From.GetName]</a> (<code>diplomatic.17</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.18.html">[encroaching_research_leader.GetName] Publishes Heresy</a> (<code>diplomatic.18</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

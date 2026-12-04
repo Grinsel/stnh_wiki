@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Remove Criminal Organsation - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_operation.3023.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Remove Criminal Organsation</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_operation.3023</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-operation.html">Events &gt; STH_operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_operation&amp;selectedEvent=STH_operation.3023">https://www.stnewhorizons.org/events.html?namespace=STH_operation&amp;selectedEvent=STH_operation.3023</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_operation</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Remove Criminal Organsation (text key <code>STH_operation.3023.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:corp_planet_target</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_operation_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>We have successfully expelled a [from.from.target.GetAdj] branch office on [corp_planet_target.GetName]! The [from.from.target.GetName] of course objected, but we were prepared for their legal arguments and were able to conclude our operation with minimal resistance. It may take years for the matter to be fully resolved in the courts, but in the mean time, we have the results we wanted.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Smooth Exit</li>
+  <li><strong>Target:</strong><ul>
+    <li>Is not a Criminal Syndicate</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>We have conducted a successful raid on a [from.from.target.GetAdj] criminal headquarters on [corp_planet_target.GetName]! Several high ranking crime bosses have been arrested, and the rest of their network has fled the [corp_planet_target.GetPlanetMoon].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Smooth Exit</li>
+  <li><strong>Target:</strong><ul>
+    <li>Is a Criminal Syndicate</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>The [from.from.target.GetAdj] branch office on [corp_planet_target.GetName] has proven far more entrenched than expected. Although the [from.from.target.GetName] have no legitimate authority to operate within our territories, they have constructed a compelling legal fiction that will take some time for the courts to unravel. We will need to seek alternative methods to root them out.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Not:</strong> Has Espionage Operation Flag: Smooth Exit</li>
+  <li><strong>Target:</strong><ul>
+    <li>Is not a Criminal Syndicate</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>The [from.from.target.GetAdj] criminals on [corp_planet_target.GetName] have proven far more entrenched than expected. The [from.from.target.GetName] were prepared for our raid, and most of the high ranking crime bosses were able to escape. We will need a new plan of action if we are to root them out.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Not:</strong> Has Espionage Operation Flag: Smooth Exit</li>
+  <li><strong>Target:</strong><ul>
+    <li>Is a Criminal Syndicate</li></ul></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source's source exists</li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Excellent.</li>
+<li>Buy their cooperation.</li>
+<li>Leave it to Operative.</li>
+<li>Leave it to Operative.</li>
+<li>Abandon the Plan.</li>
+</ol>
+
+<h2>Option 1 of 5: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<p><strong>Tooltip:</strong> <em>A branch office on [corp_planet_target.GetName] will be removed.</em> (key <code>STH_operation.3023.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source's source -&gt; Spynetwork:</strong><ul>
+  <li><strong>Add Spy Network Level On Success Effect:</strong><ul>
+    <li>-20 VALUE</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "corp planet target":</strong><ul>
+    <li>Close Branch Office: <strong>yes</strong></li>
+    <li>Set planet flag <em>"criminal_branch_closed_cooldown_planet"</em> (3600 days)</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source's source -&gt; Target:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.3024.html">STH_operation.3024</a></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has ascension perk <strong>The Weak will Perish</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Complete Crisis Objective: Crisobj Perform Upsetting Operations</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.3024.html">Branch Office Removed!</a> (<code>STH_operation.3024</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>criminal_branch_closed_cooldown_planet</code></p>
+
+<h2>Option 2 of 5: Buy their cooperation.</h2>
+
+<p>Button text: Buy their cooperation. (key <code>STH_operation.3023.b</code>)</p>
+
+<p>This button text is used if:</p>
+
+<ul>
+<li><strong>The source's source -&gt; Target:</strong><ul>
+  <li>Is not a Criminal Syndicate</li></ul></li>
+</ul>
+
+<p><strong>Tooltip:</strong> <em>A branch office on [corp_planet_target.GetName] will be removed.</em> (key <code>STH_operation.3023.a.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 2000</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Not:</strong> Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -2000</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source's source -&gt; Target:</strong><ul>
+    <li>Is a Criminal Syndicate</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "corp planet target":</strong><ul>
+    <li>Apply modifier <strong>"Rooting Out Criminals"</strong> for 3600 days</li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>The source's source -&gt; Target:</strong><ul>
+      <li>Large Plus Fixed Energy Reward: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "corp planet target":</strong><ul>
+    <li>Close Branch Office: <strong>yes</strong></li>
+    <li>Set planet flag <em>"criminal_branch_closed_cooldown_planet"</em> (3600 days)</li></ul></li></ul></li>
+<li><strong>The source's source -&gt; Spynetwork:</strong><ul>
+  <li><strong>Add Spy Network Level On Success Effect:</strong><ul>
+    <li>-30 VALUE</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source's source -&gt; Target:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.3024.html">STH_operation.3024</a></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has ascension perk <strong>The Weak will Perish</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Complete Crisis Objective: Crisobj Perform Upsetting Operations</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.3024.html">Branch Office Removed!</a> (<code>STH_operation.3024</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>criminal_branch_closed_cooldown_planet</code></p>
+
+<h2>Option 3 of 5: Leave it to Operative.</h2>
+
+<p>Button text key: <code>STH_operation.3023.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>A branch office on [corp_planet_target.GetName] will be removed.</em> (key <code>STH_operation.3023.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Not:</strong> Has Espionage Operation Flag: Smooth Exit</li>
+  <li>Has Espionage Asset Economy: <strong>yes</strong></li>
+  <li><strong>Target:</strong><ul>
+    <li>Is not a Criminal Syndicate</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li>Destroy Espionage Asset Economy: <strong>yes</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "corp planet target":</strong><ul>
+    <li>Close Branch Office: <strong>yes</strong></li>
+    <li>Set planet flag <em>"criminal_branch_closed_cooldown_planet"</em> (3600 days)</li></ul></li></ul></li>
+<li><strong>The source's source -&gt; Spynetwork:</strong><ul>
+  <li><strong>Add Spy Network Level On Success Effect:</strong><ul>
+    <li>-30 VALUE</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source's source -&gt; Target:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.3024.html">STH_operation.3024</a></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has ascension perk <strong>The Weak will Perish</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Complete Crisis Objective: Crisobj Perform Upsetting Operations</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.3024.html">Branch Office Removed!</a> (<code>STH_operation.3024</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>criminal_branch_closed_cooldown_planet</code></p>
+
+<h2>Option 4 of 5: Leave it to Operative.</h2>
+
+<p>Button text key: <code>STH_operation.3023.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>A branch office on [corp_planet_target.GetName] will be removed.</em> (key <code>STH_operation.3023.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Not:</strong> Has Espionage Operation Flag: Smooth Exit</li>
+  <li>Has Espionage Asset Criminal: <strong>yes</strong></li>
+  <li><strong>Target:</strong><ul>
+    <li>Is a Criminal Syndicate</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li>Destroy Espionage Asset Criminal: <strong>yes</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "corp planet target":</strong><ul>
+    <li>Close Branch Office: <strong>yes</strong></li>
+    <li>Set planet flag <em>"criminal_branch_closed_cooldown_planet"</em> (3600 days)</li></ul></li></ul></li>
+<li><strong>The source's source -&gt; Spynetwork:</strong><ul>
+  <li><strong>Add Spy Network Level On Success Effect:</strong><ul>
+    <li>-30 VALUE</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source's source -&gt; Target:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.3024.html">STH_operation.3024</a></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has ascension perk <strong>The Weak will Perish</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Complete Crisis Objective: Crisobj Perform Upsetting Operations</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.3024.html">Branch Office Removed!</a> (<code>STH_operation.3024</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>criminal_branch_closed_cooldown_planet</code></p>
+
+<h2>Option 5 of 5: Abandon the Plan.</h2>
+
+<p>Button text key: <code>STH_operation.3023.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Not:</strong> Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li>Is player-controlled</li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: fewer than 2000</li></ul></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Destroy Espionage Operation: Fromfrom</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.3022.html"><code>STH_operation.3022</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.3024.html">Branch Office Removed!</a> (<code>STH_operation.3024</code>) - from option 1, option 2, option 3, option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.3024.html">Branch Office Removed!</a> (<code>STH_operation.3024</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.3023.html">Remove Criminal Organsation</a> (<code>STH_operation.3023</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>criminal_branch_closed_cooldown_planet</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

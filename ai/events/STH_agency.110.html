@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_agency.110 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_agency.110.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_agency.110</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_agency.110</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-agency.html">Events &gt; STH_agency</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_agency&amp;selectedEvent=STH_agency.110">https://www.stnewhorizons.org/events.html?namespace=STH_agency&amp;selectedEvent=STH_agency.110</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_agency</code> (faction: generic, category: misc, 41 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_agency_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"foundedBRP"</em></li>
+<li><strong>The source:</strong><ul>
+  <li>Set Secondment Flags: <strong>yes</strong></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: The Borg Reclamation Project</li>
+  <li>Type: Agency</li>
+  <li>Authority: Agency</li>
+  <li>Civics: Root</li>
+  <li>Species: Root</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Borg.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: 00 Solid.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>blue</li>
+      <li>red</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li>Ethos: Root</li>
+  <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Remember this globally as target <em>"borg_reclamation_project"</em></li>
+    <li>Set country flag <em>"borg_reclamation_project"</em></li>
+    <li>Establish Communications No Message: Root</li>
+    <li>Assign leader: Target "brp leader hugh borg"</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"borg_reclamation_project"</em> is set</li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Name: Hugh</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Gender: Male</li>
+    <li>+40 Set Age</li>
+    <li>+3 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Spark of Genius</li>
+      <li>Trait: Partially Assimilated</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set leader flag <em>"leader_hugh_borg"</em></li>
+      <li>Change Leader Portrait: HughBorg</li>
+      <li>Set leader flag <em>"BRP_leader"</em></li>
+      <li>Hero Recruit Message: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"leader_hugh_borg"</em> is set</li></ul></li>
+    <li>Remember this globally as target <em>"brp_leader_hugh_borg"</em></li>
+    <li>Remember this globally as target <em>"foundedBRP"</em></li></ul></li>
+  <li>Assign leader: Target "brp leader hugh borg"</li></ul></li>
+<li>Set country flag <em>"BRP_member"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.112.html">STH_agency.112</a> after 7 days (random delay up to 3 days)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.101.html">The Borg Reclamation Project</a> (<code>STH_agency.101</code>) - via option 1 "Start the Project."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.112.html">The Borg Reclamation Project</a> (<code>STH_agency.112</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.50.html">Borg Cube detected in the Terix System</a> (<code>STH_admonition.50</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.50.html">Borg Cube detected in the Terix System</a> (<code>STH_admonition.50</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.51.html">Borg Cube found heavily damaged</a> (<code>STH_admonition.51</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.52.html">We now control the Borg Artifact</a> (<code>STH_admonition.52</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.53.html">The Borg Reclamation Project</a> (<code>STH_admonition.53</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.101.html">The Borg Reclamation Project</a> (<code>STH_agency.101</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.110.html"><code>STH_agency.110</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>borg_reclamation_project</code>, <code>BRP_leader</code>, <code>BRP_member</code>, <code>foundedBRP</code>, <code>leader_hugh_borg</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

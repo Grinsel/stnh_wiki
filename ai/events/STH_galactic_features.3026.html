@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>An Appointment with Eternity - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3026.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>An Appointment with Eternity</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3026</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3026">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3026</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> An Appointment with Eternity (text key <code>STH_galactic_features.3026.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_stellar_cartography</code> (<a href="https://www.stnewhorizons.org/pictures/stellar_cartography.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Having retrieved a lot of data from Dr.Soran's lab on the Observatory, the crew were able to plot a lot of data into the projected course of the Nexus Energy Ribbon.</p>
+
+<p>It was clear that Soran was attempting to artificially alter the course of the ribbon by destroying stars to alter the gravitational influence within the sector.</p>
+
+<p>Why Soran is so determined to return to the Nexus is unclear, but it seems he is willing to do whatever it takes to make this happen.</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Having collected a fair amount of data, but not the full set the crew were able to determine that Soran is destroying stars in order to alter the course of the Nexus Energy Ribbon.</p>
+
+<p>The missing telemetry data means that the exact location of the final star has not been calculated, but we have been able to narrow the search. We must investigate a location and hope that we are able to make it to the correct location on time.</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>With very little data collected from the Observatory, the crew have not been able to narrow down the location of the final star that Soran intends to destroy. The rogue scientist has a clear motive to return to the Nexus Energy ribbon by destroying stars to alter its course, but this still leaves a number of potential sites to which the Doctor could be heading.</p>
+
+<p>With time against the crew there will be limited choices of destination that can be made before Soran is able to complete his plan.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not the capital</li>
+    <li>Is a colony</li>
+    <li><strong>None of these:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Deneva Prime</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Weytahn</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Weytahn</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Bajor</li></ul></li></ul></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1000</code></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Veridian III</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li><strong>The star system:</strong><ul>
+        <li>Star flag <em>"sth_primitive"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Generations Crash 1</li></ul></li>
+  <li>Remember this as target <em>"generations_crash_1"</em></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not the capital</li>
+    <li>Is a colony</li>
+    <li><strong>None of these:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Deneva Prime</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Weytahn</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Weytahn</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Bajor</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash 1</li></ul></li></ul></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li><strong>The star system:</strong><ul>
+        <li>Star flag <em>"sth_primitive"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Generations Crash 2</li></ul></li>
+  <li>Remember this as target <em>"generations_crash_2"</em></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not the capital</li>
+    <li>Is a colony</li>
+    <li><strong>None of these:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Deneva Prime</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Weytahn</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Weytahn</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Bajor</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash 1</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash 2</li></ul></li></ul></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li><strong>The star system:</strong><ul>
+        <li>Star flag <em>"sth_primitive"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Generations Crash 3</li></ul></li>
+  <li>Remember this as target <em>"generations_crash_3"</em></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not the capital</li>
+    <li>Is a colony</li>
+    <li><strong>None of these:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Deneva Prime</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Weytahn</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Weytahn</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Bajor</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash 1</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash 2</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash 3</li></ul></li></ul></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li><strong>The star system:</strong><ul>
+        <li>Star flag <em>"sth_primitive"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Generations Crash 4</li></ul></li>
+  <li>Remember this as target <em>"generations_crash_4"</em></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Set course for [generations_crash_2.GetName].</li>
+<li>Set course for [generations_crash_1.GetName].</li>
+<li>Set course for [generations_crash_3.GetName].</li>
+<li>Set course for [generations_crash_4.GetName].</li>
+</ol>
+
+<h2>Option 1 of 4: Set course for [generations_crash_2.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_features.3026.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"generations_2"</em> is set OR Country flag <em>"generations_3"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Possible location of Star Destruction</li>
+  <li>Location: Event Target:Generations Crash 2</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash 2</li></ul></li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Generations Crash Selected</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: Set course for [generations_crash_1.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_features.3026.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"generations_1"</em> is set OR Country flag <em>"generations_2"</em> is set OR Country flag <em>"generations_3"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Possible location of Star Destruction</li>
+  <li>Location: Event Target:Generations Crash 1</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash 1</li></ul></li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Generations Crash Selected</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: Set course for [generations_crash_3.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_features.3026.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"generations_3"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Possible location of Star Destruction</li>
+  <li>Location: Event Target:Generations Crash 3</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash 3</li></ul></li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Generations Crash Selected</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: Set course for [generations_crash_4.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_features.3026.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"generations_4"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Possible location of Star Destruction</li>
+  <li>Location: Event Target:Generations Crash 4</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash 4</li></ul></li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Generations Crash Selected</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3025.html">Star Explodes</a> (<code>STH_galactic_features.3025</code>) - via option 1 "Head to Stellar Cartography."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3020.html">Observatory Under Attack</a> (<code>STH_galactic_features.3020</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3020.html">Observatory Under Attack</a> (<code>STH_galactic_features.3020</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3021.html">Time is the fire in which we burn</a> (<code>STH_galactic_features.3021</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3022.html">The Doctor Escapes</a> (<code>STH_galactic_features.3022</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3023.html">Crew Member Wounded</a> (<code>STH_galactic_features.3023</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3024.html">[amargosa_ship_leader.GetName] Killed</a> (<code>STH_galactic_features.3024</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3025.html">Star Explodes</a> (<code>STH_galactic_features.3025</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3026.html">An Appointment with Eternity</a> (<code>STH_galactic_features.3026</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

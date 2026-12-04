@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>To Boldly Go... - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_shipyards.170.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>To Boldly Go...</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_shipyards.170</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-shipyards.html">Events &gt; STH_shipyards</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&amp;selectedEvent=STH_shipyards.170">https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&amp;selectedEvent=STH_shipyards.170</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_shipyards</code> (faction: generic, category: misc, 125 events)</li>
+<li><strong>Title:</strong> To Boldly Go... (text key <code>STH_shipyards.170.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_utopiaPlanitia</code> (<a href="https://www.stnewhorizons.org/pictures/utopiaPlanitia.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_naval_shipyards_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As Starfleet looks to the future to secure its legacy, the time has come for a new ship to embody the spirit of the Final Frontier and to boldly go.</p>
+
+<p>Starfleet corp of Engineers has recommended three potential designs to service as the new Enterprise-G.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"flag_ship_odyssey"</em> is set</li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"exc_science_NO"</em> (3 days)</li></ul></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseF"</em> is set</li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"exc_military_NO"</em> (3 days)</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>The Constitution III.</li>
+<li>The Excalibur Class.</li>
+<li>The Polaris Class.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 4: The Constitution III.</h2>
+
+<p>Button text key: <code>STH_shipyards.170.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>No existing Odyssey Class Hero Ships.</li>
+<li>Country flag <em>"enterpriseF_comissioned"</em> is set</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"con_military_NO"</em> is set</li>
+  <li>Country flag <em>"naval_shipyards_constructing"</em> is set</li>
+  <li>Country flag <em>"enterprise_building"</em> is set</li>
+  <li>Country flag <em>"enterpriseG_comissioned"</em> is set</li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_constitution"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_excelsior"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_ambassador"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"fed_hero_ship_galaxy"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"fed_hero_ship_sovereign"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseB"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseC"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseD"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseE"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseF"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseG"</em> is set</li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 2750</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 900</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 800</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Tallonian Crystal</li>
+    <li>Value: at least 60</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 70</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 80</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trellium-D</li>
+    <li>Value: at least 1</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.171.html">STH_shipyards.171</a> after 450 days</li>
+<li>Gain Alloys -2750, Trained Officers -900, Dilithium +800, Tallonian Crystal +60, Kemocite +70, Topaline +80, Trellium-D +1</li>
+<li>Set country flag <em>"fed_exploration_cruiser_ody_decom"</em></li>
+<li>Set country flag <em>"enterprise_g_neo_connie"</em></li>
+<li>Remove country flag <em>"enterprise_g_excalibur"</em></li>
+<li>Set country flag <em>"flag_ship_owned"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+451 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+<li>Set country flag <em>"enterprise_building"</em> (455 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.171.html">USS Enterprise NCC-1701-G Commissioned</a> (<code>STH_shipyards.171</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>enterprise_building</code>, <code>enterprise_g_neo_connie</code>, <code>fed_exploration_cruiser_ody_decom</code>, <code>flag_ship_owned</code></p>
+
+<h2>Option 2 of 4: The Excalibur Class.</h2>
+
+<p>Button text key: <code>STH_shipyards.170.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has researched <strong>Typhon Class Carrier</strong></li>
+<li>Country flag <em>"enterpriseF_comissioned"</em> is set</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"con_military_NO"</em> is set</li>
+  <li>Country flag <em>"naval_shipyards_constructing"</em> is set</li>
+  <li>Country flag <em>"enterprise_building"</em> is set</li>
+  <li>Country flag <em>"enterpriseG_comissioned"</em> is set</li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_constitution"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_excelsior"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_ambassador"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"fed_hero_ship_galaxy"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"fed_hero_ship_sovereign"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseB"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseC"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseD"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseE"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseF"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseG"</em> is set</li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 3500</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 1600</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 880</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Tallonian Crystal</li>
+    <li>Value: at least 80</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 80</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 102</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trellium-D</li>
+    <li>Value: at least 2</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.172.html">STH_shipyards.172</a> after 450 days</li>
+<li>Gain Alloys -3500, Trained Officers -1600, Dilithium +880, Tallonian Crystal +80, Kemocite +70, Topaline +102, Trellium-D +2</li>
+<li>Set country flag <em>"fed_exploration_cruiser_ody_decom"</em></li>
+<li>Set country flag <em>"enterprise_g_excalibur"</em></li>
+<li>Remove country flag <em>"enterprise_g_neo_connie"</em></li>
+<li>Set country flag <em>"flag_ship_owned"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+451 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+<li>Set country flag <em>"enterprise_building"</em> (455 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.172.html">USS Enterprise NCC-1701-G Commissioned</a> (<code>STH_shipyards.172</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>enterprise_building</code>, <code>enterprise_g_excalibur</code>, <code>fed_exploration_cruiser_ody_decom</code>, <code>flag_ship_owned</code></p>
+
+<h2>Option 3 of 4: The Polaris Class.</h2>
+
+<p>Button text key: <code>STH_shipyards.170.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has researched <strong>Typhon Class Carrier</strong></li>
+<li>Country flag <em>"enterpriseF_comissioned"</em> is set</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"con_military_NO"</em> is set</li>
+  <li>Country flag <em>"naval_shipyards_constructing"</em> is set</li>
+  <li>Country flag <em>"enterprise_building"</em> is set</li>
+  <li>Country flag <em>"enterpriseG_comissioned"</em> is set</li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_constitution"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_excelsior"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_ambassador"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"fed_hero_ship_galaxy"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"fed_hero_ship_sovereign"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseB"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseC"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseD"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseE"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseF"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseG"</em> is set</li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 3200</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 1550</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 880</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Tallonian Crystal</li>
+    <li>Value: at least 90</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 70</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 110</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trellium-D</li>
+    <li>Value: at least 1</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.173.html">STH_shipyards.173</a> after 450 days</li>
+<li>Gain Alloys -3200, Trained Officers -1550, Dilithium +880, Tallonian Crystal +90, Kemocite +70, Topaline +110, Trellium-D +1</li>
+<li>Set country flag <em>"fed_exploration_cruiser_ody_decom"</em></li>
+<li>Remove country flag <em>"enterprise_g_neo_connie"</em></li>
+<li>Remove country flag <em>"enterprise_g_excalibur"</em></li>
+<li>Set country flag <em>"flag_ship_owned"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+451 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+<li>Set country flag <em>"enterprise_building"</em> (455 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.173.html">USS Enterprise NCC-1701-G Commissioned</a> (<code>STH_shipyards.173</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>enterprise_building</code>, <code>fed_exploration_cruiser_ody_decom</code>, <code>flag_ship_owned</code></p>
+
+<h2>Option 4 of 4: Back.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1001.y</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">STH_shipyards.10</a></li>
+  <li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.100.html">Flagship Designs</a> (<code>STH_shipyards.100</code>) - via option 9 "The Enterprise-G."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.171.html">USS Enterprise NCC-1701-G Commissioned</a> (<code>STH_shipyards.171</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.172.html">USS Enterprise NCC-1701-G Commissioned</a> (<code>STH_shipyards.172</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.173.html">USS Enterprise NCC-1701-G Commissioned</a> (<code>STH_shipyards.173</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.170.html">To Boldly Go...</a> (<code>STH_shipyards.170</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>enterprise_building</code>, <code>enterprise_g_excalibur</code>, <code>enterprise_g_neo_connie</code>, <code>exc_military_NO</code>, <code>exc_science_NO</code>, <code>fed_exploration_cruiser_ody_decom</code>, <code>flag_ship_owned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

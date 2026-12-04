@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Zhat Vash - New Recruit - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.31.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Zhat Vash - New Recruit</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.31</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.31">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.31</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Zhat Vash - New Recruit (text key <code>STH_admonition.31.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_zhatVash2</code> (<a href="https://www.stnewhorizons.org/pictures/zhatVash2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Leader [From.From.GetName] has come to our attention as a potential new recruit for the Zhat Vash. They would first need to prove themselves via the Admonition, which has claimed the lives of many who have faced it previously.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li>Has Carrier Flag: STH Aia Flag</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: STH Aia Flag</li></ul></li></ul></li>
+    <li>Remember this globally as target <em>"admonition_aia_planet"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the capital world</li></ul></li>
+    <li>Remember this globally as target <em>"admonition_aia_planet"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Send the scientist.</li>
+<li>Send the Admiral.</li>
+<li>Cancel.</li>
+</ol>
+
+<h2>Option 1 of 3: Send the scientist.</h2>
+
+<p>Button text key: <code>STH_admonition.31.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader flag <em>"zhat_vash_recruit"</em> is set</li>
+  <li>Leader Class: Scientist</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"zhat_vash_recruit"</em> is set</li>
+    <li><strong>Not:</strong> Has trait <strong>Zhat Vash Operative</strong></li>
+    <li>Leader Class: Scientist</li>
+    <li>Is Head Of Research: <strong>no</strong></li></ul></li>
+  <li>Gain trait: <strong>Candidate to join the Zhat Vash</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is player-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: The Admonition</li>
+    <li>Location: Event Target:Admonition Aia Planet</li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship class is <strong>Science Ship</strong></li>
+      <li>The leader exists</li>
+      <li><strong>The leader:</strong><ul>
+        <li>Has trait <strong>Candidate to join the Zhat Vash</strong></li></ul></li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 50</code></li>
+          <li><strong>The leader:</strong><ul>
+            <li>Has Total Skill: at least 5</li></ul></li></ul></li>
+        <li><strong>Randomly choose one of:</strong><ul>
+          <li><strong>70:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.4.html">STH_admonition.4</a> after 1 days</li></ul></li>
+          <li><strong>30:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.5.html">STH_admonition.5</a> after 1 days</li></ul></li></ul></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 50</code></li>
+          <li><strong>The leader:</strong><ul>
+            <li>Has Total Skill: at least 3</li>
+            <li>Has Total Skill: at most 4</li></ul></li></ul></li>
+        <li><strong>Randomly choose one of:</strong><ul>
+          <li><strong>30:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.4.html">STH_admonition.4</a> after 1 days</li></ul></li>
+          <li><strong>40:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.5.html">STH_admonition.5</a> after 1 days</li></ul></li>
+          <li><strong>30:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.6.html">STH_admonition.6</a> after 1 days</li></ul></li></ul></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 100</code></li>
+          <li><strong>The leader:</strong><ul>
+            <li>Has Total Skill: at most 2</li></ul></li></ul></li>
+        <li><strong>Randomly choose one of:</strong><ul>
+          <li><strong>10:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.5.html">STH_admonition.5</a> after 1 days</li></ul></li>
+          <li><strong>90:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.6.html">STH_admonition.6</a> after 1 days</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.4.html">The Admonition</a> (<code>STH_admonition.4</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.5.html">The Admonition</a> (<code>STH_admonition.5</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.6.html">The Admonition</a> (<code>STH_admonition.6</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Send the Admiral.</h2>
+
+<p>Button text key: <code>STH_admonition.31.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader flag <em>"zhat_vash_recruit"</em> is set</li>
+  <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"zhat_vash_recruit"</em> is set</li>
+    <li>Is Stnh Commander: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Has trait <strong>Zhat Vash Operative</strong></li></ul></li>
+  <li>Gain trait: <strong>Candidate to join the Zhat Vash</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is player-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: The Admonition</li>
+    <li>Location: Event Target:Admonition Aia Planet</li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>The leader exists</li>
+      <li><strong>The leader:</strong><ul>
+        <li>Has trait <strong>Candidate to join the Zhat Vash</strong></li></ul></li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 50</code></li>
+          <li><strong>The leader:</strong><ul>
+            <li>Has Total Skill: at least 5</li></ul></li></ul></li>
+        <li><strong>Randomly choose one of:</strong><ul>
+          <li><strong>70:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.4.html">STH_admonition.4</a> after 1 days</li></ul></li>
+          <li><strong>30:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.5.html">STH_admonition.5</a> after 1 days</li></ul></li></ul></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 50</code></li>
+          <li><strong>The leader:</strong><ul>
+            <li>Has Total Skill: at least 3</li>
+            <li>Has Total Skill: at most 4</li></ul></li></ul></li>
+        <li><strong>Randomly choose one of:</strong><ul>
+          <li><strong>30:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.4.html">STH_admonition.4</a> after 1 days</li></ul></li>
+          <li><strong>40:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.5.html">STH_admonition.5</a> after 1 days</li></ul></li>
+          <li><strong>30:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.6.html">STH_admonition.6</a> after 1 days</li></ul></li></ul></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 100</code></li>
+          <li><strong>The leader:</strong><ul>
+            <li>Has Total Skill: at most 2</li></ul></li></ul></li>
+        <li><strong>Randomly choose one of:</strong><ul>
+          <li><strong>10:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.5.html">STH_admonition.5</a> after 1 days</li></ul></li>
+          <li><strong>90:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.6.html">STH_admonition.6</a> after 1 days</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.4.html">The Admonition</a> (<code>STH_admonition.4</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.5.html">The Admonition</a> (<code>STH_admonition.5</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.6.html">The Admonition</a> (<code>STH_admonition.6</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Cancel.</h2>
+
+<p>Button text key: <code>STH_admonition.31.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"zhat_vash_recruit"</em> is set</li>
+    <li>Leader Class: Scientist</li></ul></li>
+  <li>Remove leader flag <em>"zhat_vash_recruit"</em></li>
+  <li>Set leader flag <em>"zhat_vash_rejected"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>zhat_vash_rejected</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.30.html"><code>STH_admonition.30</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.4.html">The Admonition</a> (<code>STH_admonition.4</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.5.html">The Admonition</a> (<code>STH_admonition.5</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.6.html">The Admonition</a> (<code>STH_admonition.6</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 22 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1.html"><code>STH_admonition.1</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1.html"><code>STH_admonition.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.2.html">The Admonition</a> (<code>STH_admonition.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.3.html">The Admonition</a> (<code>STH_admonition.3</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.4.html">The Admonition</a> (<code>STH_admonition.4</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.31.html">Zhat Vash - New Recruit</a> (<code>STH_admonition.31</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>zhat_vash_rejected</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

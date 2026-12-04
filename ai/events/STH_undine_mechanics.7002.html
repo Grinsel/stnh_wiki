@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Undine Cellular Contamination - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.7002.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Undine Cellular Contamination</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_mechanics.7002</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-mechanics.html">Events &gt; STH_undine_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_mechanics&amp;selectedEvent=STH_undine_mechanics.7002">https://www.stnewhorizons.org/events.html?namespace=STH_undine_mechanics&amp;selectedEvent=STH_undine_mechanics.7002</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_mechanics</code> (faction: species_8472, category: misc, 14 events)</li>
+<li><strong>Title:</strong> Undine Cellular Contamination (text key <code>STH_undine_mechanics.7002.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineCells</code> (<a href="https://www.stnewhorizons.org/pictures/undineCells.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_mechanics_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our recovery teams on [from.GetName] report residual Undine aggressive cells throughout the local biosphere. The planet has not simply been occupied; it has been wounded at a biological level.</p>
+
+<p>Containment is possible, but our scientists warn that conventional reconstruction will not be enough.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Is Undine Empire: <strong>no</strong></li>
+<li>The source exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"sth_undine_recovered_world_briefing_seen"</em></li>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"sth_undine_recovered_world"</em></li></ul></li>
+<li>Sth Undine Unlock Cell Countermeasure Research Effect: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Establish quarantine cordons.</li>
+</ol>
+
+<h2>Option 1 of 1: Establish quarantine cordons.</h2>
+
+<p>Button text key: <code>STH_undine_mechanics.7002.a</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_undine_recovered_world_briefing_seen</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

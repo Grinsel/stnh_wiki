@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Interference detected on Teplan - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gamma.125.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Interference detected on Teplan</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gamma.125</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gamma.html">Events &gt; STH_gamma</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.125">https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.125</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gamma</code> (faction: generic, category: misc, 73 events)</li>
+<li><strong>Title:</strong> Interference detected on Teplan (text key <code>STH_gamma.125.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_quickening1</code> (<a href="https://www.stnewhorizons.org/pictures/the_quickening_1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_gamma_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Mighty Founder, our listening posts have detected outsiders from [gamma_mission_teplan.GetName] attempting to cure the Teplan Blight we inflicted upon the unruly Teplan people. It seems a team of their medical experts beamed down to the planets surface and spent a number of days seeking to undo the punishment we applied. The fleet left the system before we could send in the Jem'Hadar who took appropriate action to remind the Teplan's of our might.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"the_dominion"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"gamma_mission_teplan"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"gamma_mission_teplan"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>This insult will not be allowed.</li>
+<li>Take no action.</li>
+</ol>
+
+<h2>Option 1 of 2: This insult will not be allowed.</h2>
+
+<p>Button text key: <code>STH_gamma.125.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "gamma mission teplan"</li>
+<li>Apply opinion modifier <em>"opinion_primitive_violation"</em> towards Target "gamma mission teplan"</li>
+<li><strong>Add Casus Belli:</strong><ul>
+  <li>Type: Cb Revenge</li>
+  <li>Who: Event Target:Gamma Mission Teplan</li>
+  <li><code>days = 900</code></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Take no action.</h2>
+
+<p>Button text key: <code>STH_gamma.125.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "gamma mission teplan"</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"gamma_mission_teplan"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"gamma_mission_teplan"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.126.html">STH_gamma.126</a> after 3 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.126.html">Incoming Transmission from the Dominion</a> (<code>STH_gamma.126</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.124.html">Unable to find a cure for the Quickening</a> (<code>STH_gamma.124</code>) - via option 1 "Resume the journey."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.129.html">The Quickening, a cure found</a> (<code>STH_gamma.129</code>) - via option 1 "The Teplans are cured."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.126.html">Incoming Transmission from the Dominion</a> (<code>STH_gamma.126</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 66 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.102.html"><code>STH_gamma.102</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.110.html">Gamma Quadrant... Intresting Planet on sensors</a> (<code>STH_gamma.110</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.124.html">Unable to find a cure for the Quickening</a> (<code>STH_gamma.124</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.125.html">Interference detected on Teplan</a> (<code>STH_gamma.125</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

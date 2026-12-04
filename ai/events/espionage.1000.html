@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>espionage.1000 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/espionage.1000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>espionage.1000</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>espionage.1000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/espionage.html">Events &gt; espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1000">https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>espionage</code> (faction: generic, category: misc, 33 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>nemesis_espionage_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a regular empire</li>
+<li>Is player-controlled</li>
+<li><strong>For any playable country where:</strong><ul>
+  <li>Country flag <em>"espionage_operation_targeted_by"</em> is set</li>
+  <li><em>@root = true</em></li>
+  <li>Is not homicidal</li>
+  <li>Is not a Gestalt Consciousness</li></ul></li>
+<li><strong>Not:</strong> Event chain <em>"operative_resurfaces_chain"</em> is active</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Playable Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"espionage_operation_targeted_by"</em> is set</li>
+    <li><em>@root = true</em></li>
+    <li>Is not homicidal</li>
+    <li>Is not a Gestalt Consciousness</li></ul></li>
+  <li>Remember this as target <em>"disavowed_agent_country"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1001.html">espionage.1001</a> after 360 days</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.2.html"><code>espionage.2</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1001.html">An Operative Resurfaces</a> (<code>espionage.1001</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/espionage.2.html"><code>espionage.2</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/espionage.1000.html"><code>espionage.1000</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

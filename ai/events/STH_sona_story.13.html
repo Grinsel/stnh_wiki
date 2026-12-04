@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Insurrection - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_sona_story.13.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Insurrection</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_sona_story.13</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-sona-story.html">Events &gt; STH_sona_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&amp;selectedEvent=STH_sona_story.13">https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&amp;selectedEvent=STH_sona_story.13</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_sona_story</code> (faction: generic, category: story, 26 events)</li>
+<li><strong>Title:</strong> Insurrection (text key <code>STH_sona_story.13.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_baku_planet</code> (<a href="https://www.stnewhorizons.org/pictures/baku_planet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_sona_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As [Leader.GetName] makes their way back to the Duckblind frantically chased by both [Root.Owner.GetName] scientists and Son'a operatives disrupting the peaceful setting of the Ba'ku village. Reaching the operation centre [Leader.GetName] is forced to make a big decision. Do they hold the scientist accountable for the attempt to forcibly remove people from their homes or allow the mission to continue?</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Site Progress Locked: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Hold the scientist hostage.</li>
+<li>The mission is more important.</li>
+</ol>
+
+<h2>Option 1 of 2: Hold the scientist hostage.</h2>
+
+<p>Button text key: <code>STH_sona_story.13.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Medium Fixed Unity Reward: <strong>yes</strong></li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li>Destroy Archaeological Site: This</li></ul></li>
+<li><strong>The leader:</strong><ul>
+  <li>Set leader flag <em>"insurrection_leader1"</em></li>
+  <li>Remember this globally as target <em>"insurrection_leader1"</em></li></ul></li>
+<li>Set fleet flag <em>"insurrection_fleet1"</em></li>
+<li>Set Event Locked: <strong>yes</strong></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.14.html">STH_sona_story.14</a> after 2 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.14.html">Scientist gone rogue</a> (<code>STH_sona_story.14</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>insurrection_fleet1</code>, <code>insurrection_leader1</code></p>
+
+<h2>Option 2 of 2: The mission is more important.</h2>
+
+<p>Button text key: <code>STH_sona_story.13.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Small Fixed Unity Cost: <strong>yes</strong></li>
+  <li><strong>Medium Scaling Research Reward:</strong><ul>
+    <li>Research Type: Society Research</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"sona_command"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.16.html">STH_sona_story.16</a> after 5 days</li>
+  <li>Apply opinion modifier <em>"opinion_large_boost"</em> towards Target "baku planet country"</li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li>Destroy Archaeological Site: This</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.16.html">TIme to get rid of the Baku</a> (<code>STH_sona_story.16</code>)</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Site Progress Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.14.html">Scientist gone rogue</a> (<code>STH_sona_story.14</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.16.html">TIme to get rid of the Baku</a> (<code>STH_sona_story.16</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 19 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.1.html"><code>STH_sona_story.1</code></a>; this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.1.html"><code>STH_sona_story.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.2.html">Fountain of Youth</a> (<code>STH_sona_story.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.3.html">Joint Venture within the Briar Patch</a> (<code>STH_sona_story.3</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.4.html">The Ba'ku mission has been approved</a> (<code>STH_sona_story.4</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.19.html"><code>STH_sona_story.19</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.16.html">TIme to get rid of the Baku</a> (<code>STH_sona_story.16</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.13.html">Insurrection</a> (<code>STH_sona_story.13</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>insurrection_fleet1</code>, <code>insurrection_leader1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

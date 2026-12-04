@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Klingon Civil War - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_redemption.56.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Klingon Civil War</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_redemption.56</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-redemption.html">Events &gt; STH_redemption</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.56">https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.56</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_redemption</code> (faction: klingon, category: misc, 74 events)</li>
+<li><strong>Title:</strong> Klingon Civil War (text key <code>STH_redemption.56.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingon_ship</code> (<a href="https://www.stnewhorizons.org/pictures/klingon.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_redemption_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Exposing the House of Duras has started a chain of events that has set in motion a Klingon Civil War, far earlier than anyone could have expected and has forced the hand of the Romulans, pulling them into the war. Now we shall see which faction is strong enough to lead the Empire as a true Klingon!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: Klingon Civil War.</li></ul></li>
+  <li>Abort Situation: This</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Qapla'.</li>
+</ol>
+
+<h2>Option 1 of 1: Qapla'.</h2>
+
+<p>Button text key: <code>STH_redemption.56.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Discomendation House Duras: <strong>yes</strong></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is House Duras: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"klingon_house_duras_war"</em></li>
+  <li>+0.0005 Create Fleet From Naval Cap</li>
+  <li>+0.0005 Create Fleet From Naval Cap</li>
+  <li>Establish Communications No Message: Event Target:Klingon Empire</li>
+  <li><strong>Add Casus Belli:</strong><ul>
+    <li>Type: Cb Klingon Civil War Rebel</li>
+    <li>Who: Event Target:Klingon Empire</li>
+    <li><code>days = 360</code></li></ul></li>
+  <li><strong>Declare War:</strong><ul>
+    <li><strong>Target:</strong> event_target:klingon_empire</li>
+    <li>Attacker War Goal: Wg Klingon Civil War Rebel</li></ul></li>
+  <li><strong>Every Relation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>Has Relation Flag:</strong><ul>
+          <li>Who: Prev</li>
+          <li>Flag: HouseAlliance</li></ul></li>
+        <li><strong>Has Opinion Modifier:</strong><ul>
+          <li>Who: Prev</li>
+          <li>Modifier: Allied Houses</li></ul></li></ul></li></ul></li>
+    <li>Join War: Event Target:Klingon House Duras War</li></ul></li>
+  <li><strong>Every Relation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Disloyal Great House Country: <strong>yes</strong></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Is House Gowron: <strong>yes</strong></li>
+        <li>Is House Mogh: <strong>yes</strong></li></ul></li></ul></li>
+    <li>Join War: Prev</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"romulan_star_empire"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.58.html">STH_redemption.58</a> after 1 days</li>
+  <li>Join War: Event Target:Klingon House Duras War</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.57.html">STH_redemption.57</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.57.html">Klingon Empire Decends into Civil War</a> (<code>STH_redemption.57</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.58.html">Klingon Empire Decends into Civil War</a> (<code>STH_redemption.58</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.33.html">Discommendation</a> (<code>STH_redemption.33</code>) - via option 4 "Expose the House of Duras."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.57.html">Klingon Empire Decends into Civil War</a> (<code>STH_redemption.57</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.58.html">Klingon Empire Decends into Civil War</a> (<code>STH_redemption.58</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 26 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.266.html"><code>STH_fix.266</code></a>; this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.266.html"><code>STH_fix.266</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.37.html">Time to Decide</a> (<code>STH_redemption.37</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.39.html">The Arbiter Has Spoken</a> (<code>STH_redemption.39</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.38.html">Time to Decide</a> (<code>STH_redemption.38</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.33.html">Discommendation</a> (<code>STH_redemption.33</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.56.html">Klingon Civil War</a> (<code>STH_redemption.56</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

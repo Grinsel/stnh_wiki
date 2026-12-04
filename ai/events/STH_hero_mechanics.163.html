@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Future of Ensign Ro - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.163.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Future of Ensign Ro</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mechanics.163</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.html">Events &gt; STH_hero_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.163">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.163</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mechanics</code> (faction: generic, category: misc, 60 events)</li>
+<li><strong>Title:</strong> The Future of Ensign Ro (text key <code>STH_hero_mechanics.163.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationFlag</code> (<a href="https://www.stnewhorizons.org/pictures/federationFlag.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Following the conclusion of the mission, Starfleet are after a recommendation on what they should do with Ro Laren, many in Starfleet would prefer that she is ushered out of the service, but she clearly has a method of getting things done.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Recruit Ro Laren.</li>
+<li>Her time in Starfleet is over.</li>
+</ol>
+
+<h2>Option 1 of 2: Recruit Ro Laren.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.163.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Unity: Amount: more than 100</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:BajoranSpecies</li>
+  <li>Name: Ro Laren</li>
+  <li>Gender: Female</li>
+  <li>+26 Set Age</li>
+  <li>+2 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Custom Description: A survivor of the Cardassian occupation of Bajor, Ro had a tumultuous career within Starfleet.</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Aggressive</li>
+    <li>Trait: Squadron Leader</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"rolaren"</em></li>
+    <li>Change Leader Portrait: Ro Laren</li>
+    <li>Generic Hero Recruit Message: <strong>yes</strong></li>
+    <li>Change Background Job: Freedom Fighter</li>
+    <li>Set leader flag <em>"stnh_hero_leader"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>rolaren</code>, <code>stnh_hero_leader</code></p>
+
+<h2>Option 2 of 2: Her time in Starfleet is over.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.163.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Reward: <strong>yes</strong></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.162.html">Response from Cardassia</a> (<code>STH_hero_mechanics.162</code>) - via option 1 "We understand.", option 2 "If you say so Cardassian."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.157.html">Contact made with Bajorans</a> (<code>STH_hero_mechanics.157</code>); this event is at depth 4.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.157.html">Contact made with Bajorans</a> (<code>STH_hero_mechanics.157</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.158.html">Dead End...</a> (<code>STH_hero_mechanics.158</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.160.html">Meeting with Orta</a> (<code>STH_hero_mechanics.160</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.161.html">Message from Starfleet</a> (<code>STH_hero_mechanics.161</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.164.html">Report from Starfleet</a> (<code>STH_hero_mechanics.164</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.162.html">Response from Cardassia</a> (<code>STH_hero_mechanics.162</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.165.html">Response from Cardassia</a> (<code>STH_hero_mechanics.165</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.163.html">The Future of Ensign Ro</a> (<code>STH_hero_mechanics.163</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>rolaren</code>, <code>stnh_hero_leader</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

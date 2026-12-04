@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Leviathan Down - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4020.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Leviathan Down</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4020</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4020">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4020</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Leviathan Down (text key <code>anomaly.4020.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_big_landing_ship</code> (<a href="https://www.stnewhorizons.org/pictures/big_landing_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Science Officer [Root.GetLeaderName] has found the source of the odd mineral readings. [From.GetName] is a graveyard for gargantuan spaceships that have been resting there for millions of years. [Root.GetLeaderName] goes on and on in the debriefing about a "profound sadness that the rockets are too broken down for even careful examination to yield results."</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has <strong>Gestalt Consciousness</strong> ethic</li></ul></li></ul></li>
+<li><strong>The leader:</strong><ul>
+  <li>Has trait <strong>Expertise: Propulsion</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>We have discovered that the source of the odd mineral readings are the remains of an unconfirmed number of abnormally large, technologically advanced spaceships. Material decomposition indicates an age of approximately 2 380 669 years. The science unit on site attempted to reverse engineer the vessels' rockets but failed due to their heavily damaged state.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has <strong>Gestalt Consciousness</strong> ethic</li></ul></li>
+<li><strong>The leader:</strong><ul>
+  <li>Has trait <strong>Expertise: Propulsion</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Thorough scans have revealed the cause of [From.GetName]'s odd metal composition. The [From.GetPlanetMoon] is the crash site of dozens of massive spaceships, larger than anything we could have ever imagined. Their construction dates back several million years.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li><strong>Not:</strong> Has trait <strong>Expertise: Propulsion</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/story.5.html">story.5</a> after 30 days</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>At least the materials will be useful.</li>
+<li>The materials will surely come in handy.</li>
+</ol>
+
+<h2>Option 1 of 2: At least the materials will be useful.</h2>
+
+<p>Button text key: <code>anomaly.4020.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Adds the Starship Graveyard modifier to [From.GetName]: +2</em> (key <code>anomaly.4020.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Has trait <strong>Expertise: Propulsion</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>FROM:</strong><ul>
+    <li>Apply modifier <strong>"Starship Graveyard"</strong> for -1 days</li>
+    <li>Add deposit: <strong>Ancient Mine</strong></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Pop Lcluster Event: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: The materials will surely come in handy.</h2>
+
+<p>Button text key: <code>anomaly.4020.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Adds the Starship Graveyard modifier to [From.GetName]: +2</em> (key <code>anomaly.4020.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li><strong>Not:</strong> Has trait <strong>Expertise: Propulsion</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>FROM:</strong><ul>
+    <li>Apply modifier <strong>"Starship Graveyard"</strong> for -1 days</li>
+    <li>Add deposit: <strong>Ancient Mine</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Pop Lcluster Event: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 79 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4020.html">Leviathan Down</a> (<code>anomaly.4020</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

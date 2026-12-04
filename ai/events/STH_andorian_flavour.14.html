@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Andorian troops on Paan Mokar - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.14.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Andorian troops on Paan Mokar</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_andorian_flavour.14</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-andorian-flavour.html">Events &gt; STH_andorian_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&amp;selectedEvent=STH_andorian_flavour.14">https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&amp;selectedEvent=STH_andorian_flavour.14</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_andorian_flavour</code> (faction: andorian, category: misc, 31 events)</li>
+<li><strong>Title:</strong> Andorian troops on Paan Mokar (text key <code>STH_andorian_flavour.14.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_andor_weytahn_2</code> (<a href="https://www.stnewhorizons.org/pictures/andor_weytahn2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_andorian_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our sentry outposts in the DX Cancri system have detected Andorian military troops on surface of Paan Mokar, which is a direct violation of the Territorial Compromise Treaty of 2050. This is a clear act of agression against our borders and once again puts Vulcan at risk, to make matters more confusing the Andorian General on the planet has only agreed to speak with us if the Human's are present.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"vulcan_high_command"</em> is set</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+  <li>Country flag <em>"united_federation_of_planets_member"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Weytahn</li></ul></li></ul></li>
+  <li>Remember this as target <em>"planet_weytahn"</em></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:AndorianSpecies</li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:AndorianSpecies</li></ul></li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Vulcan</li></ul></li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:VulcanSpecies</li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:VulcanSpecies</li></ul></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has communications with Target "vulcan high command"</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as Target "vulcan high command"</li>
+      <li>Is the same as Target "andorian empire"</li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.15.html">STH_andorian_flavour.15</a></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Request Starfleet's help.</li>
+<li>There is no need for Human involvement.</li>
+</ol>
+
+<h2>Option 1 of 2: Request Starfleet's help.</h2>
+
+<p>Button text key: <code>STH_andorian_flavour.14.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -10</li>
+<li>Set country flag <em>"andor_weytahn_hostage"</em></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Weytahn</li></ul></li></ul></li>
+  <li>Apply modifier <strong>"Andorian Siege of Weytahn"</strong> for 3600 days</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is an Earth story empire</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.24.html">STH_andorian_flavour.24</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li><strong>More likely (x1000)</strong> if Global flag <em>"galactic_war_YES"</em> is set</li>
+<li><strong>More likely (x1000)</strong> if Global flag <em>"STH_canon_mode_on"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.24.html">Incoming communication from Vulcan</a> (<code>STH_andorian_flavour.24</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>andor_weytahn_hostage</code></p>
+
+<h2>Option 2 of 2: There is no need for Human involvement.</h2>
+
+<p>Button text key: <code>STH_andorian_flavour.14.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"andor_weytahn_help_rejected"</em></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Weytahn</li></ul></li></ul></li>
+  <li>Apply modifier <strong>"Andorian Siege of Weytahn"</strong> for 3600 days</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>90:</strong><ul>
+        <li><strong>Pick a random country:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.16.html">STH_andorian_flavour.16</a> after 20 days</li></ul></li>
+        <li><strong>Pick a random owned ship:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.19.html">STH_andorian_flavour.19</a> after 20 days</li></ul></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Pick a random country:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.22.html">STH_andorian_flavour.22</a> after 20 days</li></ul></li>
+        <li><strong>Pick a random owned ship:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.21.html">STH_andorian_flavour.21</a> after 20 days</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is player-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Enable special project:</strong><ul>
+      <li>Name: Send in Strike Team</li>
+      <li>Location: Event Target:Planet Weytahn</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.16.html">Vulcan escalates Weytahn conflict</a> (<code>STH_andorian_flavour.16</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.19.html">Raid unsuccessful</a> (<code>STH_andorian_flavour.19</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.21.html">Andorian forces captured</a> (<code>STH_andorian_flavour.21</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.22.html">Our forces removed from Weytahn</a> (<code>STH_andorian_flavour.22</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>andor_weytahn_help_rejected</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.13.html">Weytahn request rejected</a> (<code>STH_andorian_flavour.13</code>) - via option 2 "Approve the action.", option 3 "Approve the action."</li>
+</ul>
+
+<h2>Triggers (6)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.15.html">Andor seizes former colony</a> (<code>STH_andorian_flavour.15</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.16.html">Vulcan escalates Weytahn conflict</a> (<code>STH_andorian_flavour.16</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.19.html">Raid unsuccessful</a> (<code>STH_andorian_flavour.19</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.21.html">Andorian forces captured</a> (<code>STH_andorian_flavour.21</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.22.html">Our forces removed from Weytahn</a> (<code>STH_andorian_flavour.22</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.24.html">Incoming communication from Vulcan</a> (<code>STH_andorian_flavour.24</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 25 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.html"><code>STH_andorian_flavour.10</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.html"><code>STH_andorian_flavour.10</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.11.html">Weytahn</a> (<code>STH_andorian_flavour.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.12.html">Incoming Message from Andorian Empire</a> (<code>STH_andorian_flavour.12</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.13.html">Weytahn request rejected</a> (<code>STH_andorian_flavour.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.14.html">Andorian troops on Paan Mokar</a> (<code>STH_andorian_flavour.14</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>andor_weytahn_help_rejected</code>, <code>andor_weytahn_hostage</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

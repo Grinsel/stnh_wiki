@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Gamesters of Triskelion - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Gamesters of Triskelion</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gamestersOfTriskelion_event.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gamestersoftriskelion-event.html">Events &gt; STH_gamestersOfTriskelion_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gamestersOfTriskelion_event&amp;selectedEvent=STH_gamestersOfTriskelion_event.3">https://www.stnewhorizons.org/events.html?namespace=STH_gamestersOfTriskelion_event&amp;selectedEvent=STH_gamestersOfTriskelion_event.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gamestersOfTriskelion_event</code> (faction: generic, category: anomaly, 22 events)</li>
+<li><strong>Title:</strong> The Gamesters of Triskelion (text key <code>STH_gamestersOfTriskelion_event.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_gamestersOfTriskelion1</code> (<a href="https://www.stnewhorizons.org/pictures/gamestersOfTriskelion1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_gamestersOfTriskelion.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Beaming to the surface, Captain [triskelion_enslaved_leader.GetName] and the away team prepare temporary accommodations to support the survey mission. The prefabricated structures are completed within three hours and the team begins the process of mapping the deposits in the immediate area.</p>
+
+<p>Several days pass and it has become increasingly difficult to confirm any of the mineral readings detected from orbit. The Captain orders the [Root.GetFleetName] to enter a lower orbit in order to boost the effectiveness of its sensors, but as the ship completes the maneuver a large energy spike is detected from the surface.</p>
+
+<p>The [Root.GetFleetName] attempts to contact Captain [triskelion_enslaved_leader.GetName], but it appears the entire away team has vanished from [From.From.GetName].</p>
+
+<p>The ship spends several days scanning the surface, but no clues are found to the explain what happened to the missing crew.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The fleet:</strong><ul>
+  <li>Set fleet flag <em>"triskelion_fleet"</em></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Remember this as target <em>"triskelion_enslaved_leader"</em></li></ul></li>
+  <li>Exile leader as: triskelion_enslaved_leader</li></ul></li>
+<li><strong>FROM:</strong><ul>
+  <li>Remember this as target <em>"triskelion_original_planet"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This is a disaster!</li>
+</ol>
+
+<h2>Option 1 of 1: This is a disaster!</h2>
+
+<p>Button text key: <code>STH_gamestersOfTriskelion_event.3.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.4.html">STH_gamestersOfTriskelion_event.4</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.4.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.4</code>)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.4.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.4</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.3.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.3</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.3.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.3</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.4.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.5.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.7.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.7</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.6.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.6</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.14.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.14</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.19.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.19</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.8.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.8</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.15.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.15</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.20.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.20</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.21.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.21</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.22.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.22</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.9.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.9</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.16.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.16</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.17.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.17</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.10.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.10</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.11.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.11</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.13.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.13</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.18.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.18</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.12.html">The Gamesters of Triskelion</a> (<code>STH_gamestersOfTriskelion_event.12</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>triskelion_fleet</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

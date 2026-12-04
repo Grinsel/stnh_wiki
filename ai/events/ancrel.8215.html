@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>System Lockout - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/ancrel.8215.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>System Lockout</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>ancrel.8215</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/ancrel.html">Events &gt; ancrel</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=ancrel&amp;selectedEvent=ancrel.8215">https://www.stnewhorizons.org/events.html?namespace=ancrel&amp;selectedEvent=ancrel.8215</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>ancrel</code> (faction: generic, category: misc, 40 events)</li>
+<li><strong>Title:</strong> System Lockout (text key <code>ancrel.8215.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_synth_sabotage</code> (<a href="https://www.stnewhorizons.org/pictures/synth_sabotage.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>ancient_relics_random_site_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As they were poking through the station's electronics, one of our [Owner.GetArchaeologistPlural] accidentally triggered some still-functional security measures left by its creators. As a result, our team were locked out from the station's systems for a considerable time before the right countermeasures could be deployed.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Set Site Progress Locked: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Unfortunate.</li>
+<li>Try kicking it.</li>
+</ol>
+
+<h2>Option 1 of 2: Unfortunate.</h2>
+
+<p>Button text key: <code>UNFORTUNATE</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>-3 Add Stage Clues</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Try kicking it.</h2>
+
+<p>Button text key: <code>ancrel.kick_it</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Has trait <strong>Percussive Maintainer</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li>+1 Add Stage Clues</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>-4 Add Stage Clues</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Set Site Progress Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

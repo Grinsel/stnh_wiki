@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Rebellion Crushed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.40.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Rebellion Crushed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_event.40</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.html">Events &gt; STH_MirrorUniverse_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.40">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.40</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_event</code> (faction: mirror, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Rebellion Crushed (text key <code>STH_MirrorUniverse_event.40.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_defiant_destroy_vulcans</code> (<a href="https://www.stnewhorizons.org/pictures/defiant_destroy_vulcans.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetLeaderName] led a ground assault against the Rebel Fortress on the surface of [coalition_of_hope.Capital.GetName], hoping to personally end the Rebellion by defeating their leaders in combat. However, whilst [Root.GetLeaderName] was an accomplished starship commander and fleet tactician, [Root.GetLeaderName] was not a ground soldier and the odds were stacked high.</p>
+
+<p>[Root.GetLeaderName]'s ground forces managed to storm the Rebel base and made quick work of their soldiers. The Rebel leaders were surrounded and [Root.GetLeaderName] personally executed the lot of them, but not before making them order the rest of the Rebellion's forces to surrender.</p>
+
+<p>With the Rebellion crushed, the [terran_empire.GetName] can look forward to a prosperous future...</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "coalition of hope":</strong><ul>
+  <li><strong>Every Controlled Fleet:</strong><ul>
+    <li>Destroy Fleet: This</li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Random Owned Pop Group:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>Not:</strong> Is the same species as The root scope -&gt; The owner</li></ul></li>
+      <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+    <li><strong>Create Pop Group:</strong><ul>
+      <li>Species: Root.Owner</li></ul></li>
+    <li>Transfer ownership to: The root scope -&gt; The owner</li>
+    <li>Remove modifier <strong>"Land Appropriated"</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Victory is ours!</li>
+</ol>
+
+<h2>Option 1 of 1: Victory is ours!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.40.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"terran_empire"</em> is set</li></ul></li>
+    <li><strong>Pick a random owned ship:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Ship flag <em>"USS_Defiant"</em> is set</li></ul></li>
+      <li><strong>The fleet:</strong><ul>
+        <li>Set Location: Event Target:Terran Empire.Capital Scope</li></ul></li></ul></li>
+    <li>Remove country flag <em>"alien_rebellion_begun"</em></li>
+    <li>Set country flag <em>"alien_rebellion_crisis_completed"</em></li>
+    <li>Remove country flag <em>"DefiantChainActive"</em></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>End event chain: <em>"capture_defiant_chain"</em></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Country flag <em>"DefiantFlagshipHeroSuccess"</em> is set</li></ul></li>
+    <li>Is an Earth story empire OR Is Any Starfleet Empire:</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.54.html">STH_MirrorUniverse_event.54</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.54.html">The Mirror Darkens</a> (<code>STH_MirrorUniverse_event.54</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>alien_rebellion_crisis_completed</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.54.html">The Mirror Darkens</a> (<code>STH_MirrorUniverse_event.54</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.38.html">Future Imperfect</a> (<code>STH_MirrorUniverse_event.38</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.38.html">Future Imperfect</a> (<code>STH_MirrorUniverse_event.38</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.39.html">Crush the Rebellion</a> (<code>STH_MirrorUniverse_event.39</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.43.html">Bright Future Ahead</a> (<code>STH_MirrorUniverse_event.43</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.54.html">The Mirror Darkens</a> (<code>STH_MirrorUniverse_event.54</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.40.html">Rebellion Crushed</a> (<code>STH_MirrorUniverse_event.40</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.46.html">New Leadership</a> (<code>STH_MirrorUniverse_event.46</code>)</li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>capture_defiant_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_defiant_in_base2</code></li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_event_chains.txt</code></li>
+<li><strong>Other events referring to it (17):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.html">Last Hope</a> (<code>STH_MirrorUniverse_event.5</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.7</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.8.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.8</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.12.html">No Deal</a> (<code>STH_MirrorUniverse_event.12</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.13.html">Shattered</a> (<code>STH_MirrorUniverse_event.13</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.15.html">Shattered Hopes</a> (<code>STH_MirrorUniverse_event.15</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.16.html">Shattered Hopes</a> (<code>STH_MirrorUniverse_event.16</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.31.html">Alien Victory</a> (<code>STH_MirrorUniverse_event.31</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.33.html">Alien Victory</a> (<code>STH_MirrorUniverse_event.33</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.html">New Intelligence</a> (<code>STH_MirrorUniverse_event.35</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.36.html">Upgrade Denied</a> (<code>STH_MirrorUniverse_event.36</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.37.html">Rebel Resolve</a> (<code>STH_MirrorUniverse_event.37</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.43.html">Bright Future Ahead</a> (<code>STH_MirrorUniverse_event.43</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.44.html">Upgrade Denied</a> (<code>STH_MirrorUniverse_event.44</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.45.html">Failed Insurrection</a> (<code>STH_MirrorUniverse_event.45</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.46.html">New Leadership</a> (<code>STH_MirrorUniverse_event.46</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.47.html">Failed Future</a> (<code>STH_MirrorUniverse_event.47</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>alien_rebellion_crisis_completed</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

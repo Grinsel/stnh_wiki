@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Sword of Kahless - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.63.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Sword of Kahless</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_story.63</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.html">Events &gt; STH_klingon_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.63">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.63</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_story</code> (faction: klingon, category: story, 88 events)</li>
+<li><strong>Title:</strong> The Sword of Kahless (text key <code>STH_klingon_story.63.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_theSwordOfKahless10</code> (<a href="https://www.stnewhorizons.org/pictures/theSwordOfKahless10.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>It has been several weeks since the expedition force under [Root.GetLeaderName] signalled the Imperial Fleet that they had located the Sword of Kahless. The armada sent to [From.From.GetName] to escort the blade back to the homeworld raced through the stars, and now at last an honour guard has beamed into the Council Chambers hand it to [Root.Owner.GetRulerTitle] [Root.Owner.GetRulerName].</p>
+
+<p>As the transport cycle finishes it is clear that something is wrong. [Root.GetLeaderName] and a force of fifty warriors storm through the hall, cutting aside all in their path. Within moments [Root.GetLeaderName] is before [Root.Owner.GetRulerTitle] [Root.Owner.GetRulerName] with the Sword of Kahless at the [Root.Owner.GetRulerTitle]'s throat.</p>
+
+<p>'Kahless chose ME!' [Root.GetLeaderName] bellows. 'You should feel honoured to die by his blade!'.</p>
+
+<p>In the hours that passed news spread throughout the homeworld. The Sword has returned, but in the hands of an usurper more concerned with science than combat.</p>
+
+<p>Immediately it is clear that not all are happy to see the Sword remain in [Root.GetLeaderName]'s hands. Fighting breaks out between a number of smaller houses, and the Imperial Fleet remains vigilant against the threat of civil war.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"usurpingOfficer"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>What would Kahless do?</li>
+</ol>
+
+<h2>Option 1 of 1: What would Kahless do?</h2>
+
+<p>Button text key: <code>STH_klingon_story.63.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em></li>
+<li><strong>The leader:</strong><ul>
+  <li>Gain trait: <strong>Reviled</strong></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Apply modifier <strong>"The Sword of Kahless"</strong> for 36000 days</li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Ruler: <strong>yes</strong></li>
+    <li>Show Notification: <strong>no</strong></li></ul></li>
+  <li>Assign leader: Target "usurpingOfficer"</li>
+  <li><strong>The leader:</strong><ul>
+    <li>Gain trait: <strong>Reviled</strong></li></ul></li>
+  <li>Add Relic: Sword of Kahless</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.52.html">The Sword of Kahless</a> (<code>STH_klingon_story.52</code>) - via option 2 "For the House of [Root.GetLeaderName]!"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.52.html">The Sword of Kahless</a> (<code>STH_klingon_story.52</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.52.html">The Sword of Kahless</a> (<code>STH_klingon_story.52</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.60.html">The Sword of Kahless</a> (<code>STH_klingon_story.60</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.61.html">The Sword of Kahless</a> (<code>STH_klingon_story.61</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.62.html">The Sword of Kahless</a> (<code>STH_klingon_story.62</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.63.html">The Sword of Kahless</a> (<code>STH_klingon_story.63</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.64.html">The Sword of Kahless</a> (<code>STH_klingon_story.64</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

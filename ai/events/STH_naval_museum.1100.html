@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>wo' noH 'angweD - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>wo' noH 'angweD</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_naval_museum.1100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.html">Events &gt; STH_naval_museum</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&amp;selectedEvent=STH_naval_museum.1100">https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&amp;selectedEvent=STH_naval_museum.1100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_naval_museum</code> (faction: generic, category: misc, 115 events)</li>
+<li><strong>Title:</strong> wo' noH 'angweD (text key <code>STH_naval_museum.1100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_museum_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_museum_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_naval_museum_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Qapla', [Root.GetRulerTitle] [Root.GetRulerName]. My name is [naval_museum_administrator.GetName] and I am the curator of this facility.</p>
+
+<p>How can I serve?</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"naval_museum_diplomacy_engaged"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"naval_museum_diplomacy_engaged"</em></li>
+<li><strong>FROM:</strong><ul>
+  <li>Remember this as target <em>"naval_museum_country"</em></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Remember this as target <em>"naval_museum_administrator"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>The 'wo' noH 'angweD'?</li>
+<li>Show Birds of Prey.</li>
+<li>Show Raptors.</li>
+<li>Show Raiders.</li>
+<li>Next</li>
+<li>Goodbye.</li>
+</ol>
+
+<h2>Option 1 of 6: The 'wo' noH 'angweD'?</h2>
+
+<p>Button text key: <code>STH_naval_museum.1100.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The wo' noH 'angweD is an ancient order of warrior monks, dedicated to the preservation of Klingon military history. Our responsibility is to ensure that all warriors have access to our shared legacy. In practical terms, we also facilitate the return of older vessels to active service, though this process can prove costly.</li>
+<li>Custom Gui: Enclave Curator Option</li>
+</ul>
+
+<h2>Option 2 of 6: Show Birds of Prey.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1100.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Hidden Trigger:</strong><ul>
+  <li>Has researched <strong>Raider Blueprints</strong></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Hidden Trigger:</strong><ul>
+  <li><em>Always</em></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1101.html">STH_naval_museum.1101</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1101.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1101</code>)</li>
+</ul>
+
+<h2>Option 3 of 6: Show Raptors.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1100.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has researched <strong>Raptor Blueprints</strong></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><em>Always</em></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">STH_naval_museum.1102</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>)</li>
+</ul>
+
+<h2>Option 4 of 6: Show Raiders.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1100.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has researched <strong>Raider Blueprints</strong></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><em>Always</em></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1103.html">STH_naval_museum.1103</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1103.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1103</code>)</li>
+</ul>
+
+<h2>Option 5 of 6: Next</h2>
+
+<p>Button text key: <code>NEXT</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.html">STH_naval_museum.4001</a></li>
+  <li>Remove country flag <em>"naval_museum_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.html">wo' noH 'angweD</a> (<code>STH_naval_museum.4001</code>)</li>
+</ul>
+
+<h2>Option 6 of 6: Goodbye.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1100.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"naval_museum_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"naval_museum_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (9)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1.html"><code>STH_naval_museum.1</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1101.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1101</code>) - via option 11 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>) - via option 11 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1103.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1103</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1104.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1104</code>) - via option 9 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1105.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1105</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.html">wo' noH 'angweD</a> (<code>STH_naval_museum.4000</code>) - via option 11 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.html">wo' noH 'angweD</a> (<code>STH_naval_museum.4001</code>) - via option 8 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>) - via option 8 "Klingon War Museum Menu."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1101.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1101</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1103.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1103</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.html">wo' noH 'angweD</a> (<code>STH_naval_museum.4001</code>) - from option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 9.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1100</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>naval_museum_diplomacy_engaged</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

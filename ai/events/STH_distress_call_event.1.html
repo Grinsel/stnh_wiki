@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Distress Call - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Distress Call</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_distress_call_event.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.html">Events &gt; STH_distress_call_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&amp;selectedEvent=STH_distress_call_event.1">https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&amp;selectedEvent=STH_distress_call_event.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_distress_call_event</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Distress Call (text key <code>STH_distress_call_event.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:distressLocation</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_spaceBackground</code> (<a href="https://www.stnewhorizons.org/pictures/spaceBackground.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_distress_call_event.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A distress call has been detected originating from [distressLocation.GetName] in the [distressLocation.Solar_System.GetName] system.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Years passed: more than 5</li>
+<li>Has Normal Events: <strong>yes</strong></li>
+<li>Is a normal country</li>
+<li>Is player-controlled</li>
+<li><strong>Any Planet Within Border:</strong><ul>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is the same as The root scope -&gt; The capital planet</li></ul></li></ul></li></ul></li>
+  <li>Is not a colony</li>
+  <li>Is Star: <strong>no</strong></li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"distress_call_cooldown"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Planet Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Is the same as The root scope -&gt; The capital planet</li></ul></li></ul></li></ul></li>
+    <li>Is not a colony</li>
+    <li>Is Star: <strong>no</strong></li></ul></li>
+  <li>Remember this as target <em>"distressLocation"</em></li>
+  <li>Set planet flag <em>"distressLocation"</em> (720 days)</li></ul></li>
+<li>Set country flag <em>"distress_call_cooldown"</em> (3650 days)</li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Dispatch a rescue mission.</li>
+<li>We cannot spare the ships.</li>
+<li>This does not concern us.</li>
+<li>Send a military vessel.</li>
+</ol>
+
+<h2>Option 1 of 4: Dispatch a rescue mission.</h2>
+
+<p>Button text key: <code>STH_distress_call_event.1.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Distress Call Near [distressLocation.GetName]</li>
+  <li>Owner: Root</li>
+  <li>Location: Event Target:DistressLocation</li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: We cannot spare the ships.</h2>
+
+<p>Button text key: <code>STH_distress_call_event.1.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Xenophile</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 3 of 4: This does not concern us.</h2>
+
+<p>Button text key: <code>STH_distress_call_event.1.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is not Xenophile</li>
+</ul>
+
+<h2>Option 4 of 4: Send a military vessel.</h2>
+
+<p>Button text key: <code>STH_distress_call_event.1.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Distress Call Near [distressLocation.GetName]</li>
+  <li>Owner: Root</li>
+  <li>Location: Event Target:DistressLocation</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Distress Call Near [distressLocation.GetName]</li>
+  <li>Owner: Root</li>
+  <li>Location: Event Target:DistressLocation</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.5000.html"><code>STH_distress_call_event.5000</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.5000.html"><code>STH_distress_call_event.5000</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.5000.html"><code>STH_distress_call_event.5000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1.html">Distress Call</a> (<code>STH_distress_call_event.1</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>distress_call_cooldown</code>, <code>distressLocation</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

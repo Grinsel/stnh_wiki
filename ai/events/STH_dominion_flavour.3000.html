@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>On the Subject of Solids - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>On the Subject of Solids</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_flavour.3000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.html">Events &gt; STH_dominion_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.3000">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.3000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_flavour</code> (faction: dominion, category: misc, 120 events)</li>
+<li><strong>Title:</strong> On the Subject of Solids (text key <code>STH_dominion_flavour.3000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_empireDominion</code> (<a href="https://www.stnewhorizons.org/pictures/dominion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The ebb and flow of our great dominion is like a tide that washes over the empires of the solid. Our loyal Vorta administrators try once again to bring up the matter of our Solid citizens. So many needs and wants, minutiae of logistics, supplies of foods, medicine and blankets, reports upon reports from every corner of our vast Dominion. We drown in the details. How has it come to this, that in our need to protect ourselves from the solid we end up caring for their wellbeing?</p>
+
+<p>Afters hours of deliberation, the Great Link agrees however that something must be done about one of our subject members.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Changeling Empire: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"LastDemandTarget"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"LastDemandTarget"</em></li>
+  <li>Set country flag <em>"LastDemandTarget"</em> (10 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Dominion Member: <strong>yes</strong></li>
+    <li>Is a normal country</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"LastDemandTarget"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"dominionMember1"</em></li>
+  <li>Set country flag <em>"dominionMember1"</em> (10 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Dominion Member: <strong>yes</strong></li>
+    <li>Is a normal country</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"LastDemandTarget"</em> is set</li>
+      <li>Country flag <em>"dominionMember1"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"dominionMember2"</em></li>
+  <li>Set country flag <em>"dominionMember2"</em> (10 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Dominion Member: <strong>yes</strong></li>
+    <li>Is a normal country</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"dominionMember1"</em> is set</li>
+      <li>Country flag <em>"dominionMember2"</em> is set</li>
+      <li>Country flag <em>"LastDemandTarget"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"dominionMember3"</em></li>
+  <li>Set country flag <em>"dominionMember3"</em> (10 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Dominion Member: <strong>yes</strong></li>
+    <li>Is a normal country</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"dominionMember1"</em> is set</li>
+      <li>Country flag <em>"dominionMember2"</em> is set</li>
+      <li>Country flag <em>"dominionMember3"</em> is set</li>
+      <li>Country flag <em>"LastDemandTarget"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"dominionMember4"</em></li>
+  <li>Set country flag <em>"dominionMember4"</em> (10 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Dominion Member: <strong>yes</strong></li>
+    <li>Is a normal country</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"dominionMember1"</em> is set</li>
+      <li>Country flag <em>"dominionMember2"</em> is set</li>
+      <li>Country flag <em>"dominionMember3"</em> is set</li>
+      <li>Country flag <em>"dominionMember4"</em> is set</li>
+      <li>Country flag <em>"LastDemandTarget"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"dominionMember5"</em></li>
+  <li>Set country flag <em>"dominionMember5"</em> (10 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Dominion Member: <strong>yes</strong></li>
+    <li>Is a normal country</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"dominionMember1"</em> is set</li>
+      <li>Country flag <em>"dominionMember2"</em> is set</li>
+      <li>Country flag <em>"dominionMember3"</em> is set</li>
+      <li>Country flag <em>"dominionMember4"</em> is set</li>
+      <li>Country flag <em>"dominionMember5"</em> is set</li>
+      <li>Country flag <em>"LastDemandTarget"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"dominionMember6"</em></li>
+  <li>Set country flag <em>"dominionMember6"</em> (10 days)</li></ul></li>
+</ul>
+
+<h2>Options (9)</h2>
+
+<ol>
+<li>Target [LastDemandTarget.GetName].</li>
+<li>Target [dominionMember1.GetName].</li>
+<li>Target [dominionMember2.GetName].</li>
+<li>Target [dominionMember3.GetName].</li>
+<li>Target [dominionMember4.GetName].</li>
+<li>Target [dominionMember5.GetName].</li>
+<li>Target [dominionMember6.GetName].</li>
+<li>Revise List.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 9: Target [LastDemandTarget.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3000.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "LastDemandTarget" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "LastDemandTarget" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"LastDemandTarget"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"LastDemandTarget"</em></li></ul></li>
+  <li><strong>Target "LastDemandTarget":</strong><ul>
+    <li>Set country flag <em>"LastDemandTarget"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">STH_dominion_flavour.3001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>LastDemandTarget</code></p>
+
+<h2>Option 2 of 9: Target [dominionMember1.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3000.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "dominionMember1" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "dominionMember1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"LastDemandTarget"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"LastDemandTarget"</em></li></ul></li>
+  <li><strong>Target "dominionMember1":</strong><ul>
+    <li>Set country flag <em>"LastDemandTarget"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">STH_dominion_flavour.3001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>LastDemandTarget</code></p>
+
+<h2>Option 3 of 9: Target [dominionMember2.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3000.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "dominionMember2" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "dominionMember2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"LastDemandTarget"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"LastDemandTarget"</em></li></ul></li>
+  <li><strong>Target "dominionMember2":</strong><ul>
+    <li>Set country flag <em>"LastDemandTarget"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">STH_dominion_flavour.3001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>LastDemandTarget</code></p>
+
+<h2>Option 4 of 9: Target [dominionMember3.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3000.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "dominionMember3" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "dominionMember3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"LastDemandTarget"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"LastDemandTarget"</em></li></ul></li>
+  <li><strong>Target "dominionMember3":</strong><ul>
+    <li>Set country flag <em>"LastDemandTarget"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">STH_dominion_flavour.3001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>LastDemandTarget</code></p>
+
+<h2>Option 5 of 9: Target [dominionMember4.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3000.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "dominionMember4" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "dominionMember4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"LastDemandTarget"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"LastDemandTarget"</em></li></ul></li>
+  <li><strong>Target "dominionMember4":</strong><ul>
+    <li>Set country flag <em>"LastDemandTarget"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">STH_dominion_flavour.3001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>LastDemandTarget</code></p>
+
+<h2>Option 6 of 9: Target [dominionMember5.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3000.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "dominionMember5" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "dominionMember5" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"LastDemandTarget"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"LastDemandTarget"</em></li></ul></li>
+  <li><strong>Target "dominionMember5":</strong><ul>
+    <li>Set country flag <em>"LastDemandTarget"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">STH_dominion_flavour.3001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>LastDemandTarget</code></p>
+
+<h2>Option 7 of 9: Target [dominionMember6.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3000.g</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "dominionMember6" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "dominionMember6" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"LastDemandTarget"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"LastDemandTarget"</em></li></ul></li>
+  <li><strong>Target "dominionMember6":</strong><ul>
+    <li>Set country flag <em>"LastDemandTarget"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">STH_dominion_flavour.3001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>LastDemandTarget</code></p>
+
+<h2>Option 8 of 9: Revise List.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3000.y</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3000.html">STH_dominion_flavour.3000</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3000.html">On the Subject of Solids</a> (<code>STH_dominion_flavour.3000</code>)</li>
+</ul>
+
+<h2>Option 9 of 9: Back.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3000.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.html">STH_dominion_flavour.1001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.html">The Great Link</a> (<code>STH_dominion_flavour.1001</code>)</li>
+</ul>
+
+<h2>Triggered By (4)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.html">The Great Link</a> (<code>STH_dominion_flavour.1001</code>) - via option 5 "Engage with Member States."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3000.html">On the Subject of Solids</a> (<code>STH_dominion_flavour.3000</code>) - via option 8 "Revise List."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.4000.html">The Great Link</a> (<code>STH_dominion_flavour.4000</code>) - via option 5 "Back."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.html">The Great Link</a> (<code>STH_dominion_flavour.1001</code>) - from option 9</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3000.html">On the Subject of Solids</a> (<code>STH_dominion_flavour.3000</code>) - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 12.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.550.html"><code>STH_onaction.550</code></a></li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.html">The Great Link</a> (<code>STH_dominion_flavour.1001</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3000.html">On the Subject of Solids</a> (<code>STH_dominion_flavour.3000</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>dominionMember1</code>, <code>dominionMember2</code>, <code>dominionMember3</code>, <code>dominionMember4</code>, <code>dominionMember5</code>, <code>dominionMember6</code>, <code>LastDemandTarget</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

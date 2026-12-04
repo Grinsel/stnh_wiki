@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Shifting Sands - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4110.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Shifting Sands</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4110</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4110">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4110</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Shifting Sands (text key <code>anomaly.4110.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_desert</code> (<a href="https://www.stnewhorizons.org/pictures/desert_planet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The sand dunes of [From.GetName] are treacherous indeed. The fine grained sand runs almost like a liquid, making most landings an ordeal beyond measure.</p>
+
+<p>However, our brilliant science team has found a solution thanks to some innovative thinking. A chemical solution, fabricated by Science Officer [Root.GetLeaderName], can be used to bind the sand in key locations, making the [From.GetPlanetMoon] easier to traverse.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Has trait <strong>Spark of Genius</strong> OR Has trait <strong>Expertise: New Worlds</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The sand dunes of [From.GetName] are treachearous indeed. The sand is so finely grained that it almost could be called a liquid, and it swallows anything that sets down upon it. Settling here would take a heavy toll on personnel as well as structures.</p>
+
+<p>With time we could probably learn how to work around these conditions. As the saying went: "Eventually our castle would stand upon the old one."</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has trait <strong>Spark of Genius</strong></li>
+    <li>Has trait <strong>Expertise: New Worlds</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Splendid!</li>
+<li>Unfortunate.</li>
+</ol>
+
+<h2>Option 1 of 2: Splendid!</h2>
+
+<p>Button text key: <code>SPLENDID</code></p>
+
+<p><strong>Tooltip:</strong> <em>Adds the Liquid Sands modifier to [From.GetName]: Physics Research +6 Quicksand Basin +5</em> (key <code>anomaly.4110.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Has trait <strong>Spark of Genius</strong> OR Has trait <strong>Expertise: New Worlds</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Apply modifier <strong>"Liquid Sands"</strong> for -1 days</li>
+    <li>Add deposit: <strong>Quicksand Basin</strong></li>
+    <li>Add deposit: <strong>Quicksand Basin</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Unfortunate.</h2>
+
+<p>Button text key: <code>UNFORTUNATE</code></p>
+
+<p><strong>Tooltip:</strong> <em>Adds the Shifting Sands and Liquid Sands modifier to [From.GetName]: +3 Quicksand Basin +7</em> (key <code>anomaly.4110.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has trait <strong>Spark of Genius</strong></li>
+    <li>Has trait <strong>Expertise: New Worlds</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Apply modifier <strong>"Shifting Sands"</strong> for 1500 days</li>
+    <li>Apply modifier <strong>"Liquid Sands"</strong> for -1 days</li>
+    <li>Add deposit: <strong>Quicksand Basin</strong></li>
+    <li>Add deposit: <strong>Quicksand Basin</strong></li>
+    <li>Add deposit: <strong>Quicksand Basin</strong></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

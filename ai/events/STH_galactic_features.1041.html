@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>D'Arsay Research Report: Language - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.1041.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>D'Arsay Research Report: Language</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.1041</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.1041">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.1041</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> D'Arsay Research Report: Language (text key <code>STH_galactic_features.1041.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_darsayMasaka</code> (<a href="https://www.stnewhorizons.org/pictures/darsayMasaka.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The D'Arsay group of languages continues to baffle even our most advanced universal translator algorithms and self-learning neural networks. The level of complexity and information density the D'Arsay pictographic script offers might explain the overwhelming corrupting elements we encountered when we first activated the Archive.</p>
+
+<p>Each pictograph can correspond to hundreds of different meaning, depending on subtle nuances of syntax, dialect, mode of approach and even the relative social position of the speaker to the potential reader of the text. Wise scholars and lore-masters often not only play tricks with the use of archaic words, but also archaic rules of grammar and reference modes that can lade a simple-looking text with symbolism and portents. We can only imagine the kind of communication devices and self-learning algorithms that were required to make modern-day D'Arsay culture make any sense to itself. What could this civilisation have evolved to if it ever had the chance and managed to discover Warp technology?</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Any Owned Megastructure:</strong><ul>
+  <li>Is Megastructure Type: D'Arsay Array</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"recentDarsayFluff"</em> is set</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>UNDERSTOOD</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"recentDarsayFluff"</em> (720 days)</li></ul></li>
+<li><strong>Add Stored Research:</strong><ul>
+  <li>Type: Society</li>
+  <li><code>amount = 50</code></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>recentDarsayFluff</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recentDarsayFluff</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

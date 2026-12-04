@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Havenfall - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_lembatta.105.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Havenfall</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_lembatta.105</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.html">Events &gt; STH_lembatta</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&amp;selectedEvent=STH_lembatta.105">https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&amp;selectedEvent=STH_lembatta.105</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_lembatta</code> (faction: generic, category: misc, 59 events)</li>
+<li><strong>Title:</strong> Havenfall (text key <code>STH_lembatta.105.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_lembatta_cluster2</code> (<a href="https://www.stnewhorizons.org/pictures/Lembatta_Cluster2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_lembatta_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Havenfall was not a colony, but a waystation built around fear. Beneath its toxic storms lie sealed bunkers, triage wards, and the final coherent logs of the Acheron expedition. They speak of the Ashen Bloom, a subspace-reactive bio-engineered pathogen uncovered in the cluster and judged too dangerous to expose to the wider galaxy.</p>
+
+<p>The survivors fought bitterly over what should be done with the discovery. One faction wanted to report it and withdraw. Another wanted to study it. In the end they did neither. They stayed behind, strengthened the Veil, and consigned themselves to obscurity to keep the cluster sealed.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"lembatta_site_quarantine_world_complete"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.163.html">STH_lembatta.163</a> after 1 days</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"lembatta_onferin_revealed"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"lembatta_onferin_revealed"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.107.html">STH_lembatta.107</a> after 1 days</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"lembatta_stage_9_reached"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.150.html">STH_lembatta.150</a></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Analyze the quarantine records.</li>
+<li>Preserve the Havenfall archive.</li>
+</ol>
+
+<h2>Option 1 of 2: Analyze the quarantine records.</h2>
+
+<p>Button text key: <code>STH_lembatta.105.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Small Scaling Research Reward:</strong><ul>
+  <li>Research Type: Society Research</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Preserve the Havenfall archive.</h2>
+
+<p>Button text key: <code>STH_lembatta.105.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Artifacts Reward: <strong>yes</strong></li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.107.html">The Onferin Revelation</a> (<code>STH_lembatta.107</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.150.html"><code>STH_lembatta.150</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.163.html">Opportunity: Establish a Havenfall Monitor</a> (<code>STH_lembatta.163</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.101.html">The Beacon Speaks</a> (<code>STH_lembatta.101</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.101.html">The Beacon Speaks</a> (<code>STH_lembatta.101</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.161.html">Opportunity: Acheron Relay Observatory</a> (<code>STH_lembatta.161</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.160.html">Lembatta Expedition Log</a> (<code>STH_lembatta.160</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.163.html">Opportunity: Establish a Havenfall Monitor</a> (<code>STH_lembatta.163</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.105.html">Havenfall</a> (<code>STH_lembatta.105</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>lembatta_onferin_revealed</code>, <code>lembatta_site_quarantine_world_complete</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Crash Site - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2021.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Crash Site</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_flavour.2021</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.html">Events &gt; STH_dominion_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.2021">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.2021</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_flavour</code> (faction: dominion, category: misc, 120 events)</li>
+<li><strong>Title:</strong> Crash Site (text key <code>STH_dominion_flavour.2021.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_theShip1</code> (<a href="https://www.stnewhorizons.org/pictures/theShip1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The [changelingEmpire.GetName] warship recovery effort is progressing at a rapid pace, however matters have been complicated by the appearance of a [changelingEmpire.GetName] representative demanding the return of the vessel and the withdrawal of our assets, in flagrant violation of [Root.Owner.GetName] sovereignty.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "changelingEmpire" exists</li>
+<li><strong>Target "changelingEmpire":</strong><ul>
+  <li>Has communications with The root scope -&gt; The owner</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The warship recovery effort has progressed at a rapid pace, with the vessel being successfully towed into orbit.</p>
+
+<p>Despite some damage, it appears capable of entering active service.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not all of these:</strong><ul>
+  <li>Target "changelingEmpire" exists</li>
+  <li><strong>Target "changelingEmpire":</strong><ul>
+    <li>Has communications with The root scope -&gt; The owner</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Changeling Empire: <strong>yes</strong></li>
+    <li>Has communications with The root scope -&gt; The owner</li></ul></li>
+  <li>Remember this as target <em>"changelingEmpire"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Reject [changelingEmpire.GetName]'s demands.</li>
+<li>Surrender the ship.</li>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 3: Reject [changelingEmpire.GetName]'s demands.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.2021.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "changelingEmpire" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "changelingEmpire" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>75:</strong><ul>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2022.html">STH_dominion_flavour.2022</a> after 30 days (random delay up to 7 days)</li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2023.html">STH_dominion_flavour.2023</a> after 30 days (random delay up to 7 days)</li></ul></li></ul></li></ul></li>
+<li><strong>Target "changelingEmpire":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2025.html">STH_dominion_flavour.2025</a></li>
+  <li>Apply opinion modifier <em>"opinion_outraged"</em> towards The root scope -&gt; The owner</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2022.html">Crash Site</a> (<code>STH_dominion_flavour.2022</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2023.html">Crash Site</a> (<code>STH_dominion_flavour.2023</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2025.html">Crash Site</a> (<code>STH_dominion_flavour.2025</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Surrender the ship.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.2021.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "changelingEmpire" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "changelingEmpire" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The fleet:</strong><ul>
+  <li>Set Event Locked: <strong>no</strong></li></ul></li>
+<li><strong>Target "changelingEmpire":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2026.html">STH_dominion_flavour.2026</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2026.html">Recovered Founder</a> (<code>STH_dominion_flavour.2026</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Excellent.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.2021.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "changelingEmpire" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "changelingEmpire" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The fleet:</strong><ul>
+  <li>Set Event Locked: <strong>no</strong></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: Recovered Vessel</li>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: Root -&gt; Owner</li>
+    <li><strong>Create Ship Design:</strong><ul>
+      <li>Design: Jem'Hadar Ship</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Last Created Design</li>
+      <li>Graphical Culture: Dominion 01</li></ul></li>
+    <li>Set Location: Root</li>
+    <li>Set Fleet Stance: Aggressive</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2020.html">Crash Site</a> (<code>STH_dominion_flavour.2020</code>) - via option 2 "Begin recovery operation."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2022.html">Crash Site</a> (<code>STH_dominion_flavour.2022</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2023.html">Crash Site</a> (<code>STH_dominion_flavour.2023</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2025.html">Crash Site</a> (<code>STH_dominion_flavour.2025</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2026.html">Recovered Founder</a> (<code>STH_dominion_flavour.2026</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2020.html">Crash Site</a> (<code>STH_dominion_flavour.2020</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2020.html">Crash Site</a> (<code>STH_dominion_flavour.2020</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2021.html">Crash Site</a> (<code>STH_dominion_flavour.2021</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2024.html">Recovered Founder</a> (<code>STH_dominion_flavour.2024</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2022.html">Crash Site</a> (<code>STH_dominion_flavour.2022</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2023.html">Crash Site</a> (<code>STH_dominion_flavour.2023</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2025.html">Crash Site</a> (<code>STH_dominion_flavour.2025</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2026.html">Recovered Founder</a> (<code>STH_dominion_flavour.2026</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

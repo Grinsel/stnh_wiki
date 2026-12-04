@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_pulse.2011 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_pulse.2011.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_pulse.2011</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_pulse.2011</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-pulse.html">Events &gt; sth_pulse</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_pulse&amp;selectedEvent=sth_pulse.2011">https://www.stnewhorizons.org/events.html?namespace=sth_pulse&amp;selectedEvent=sth_pulse.2011</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_pulse</code> (faction: generic, category: misc, 37 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_pulse_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+  <li>Is a subject/vassal</li></ul></li>
+<li>Country type is <strong>Ufp Member World</strong></li>
+<li><strong>Not:</strong> Has Overlord: Event Target:United Federation Of Planets</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "[THIS.GetName] Not owned by the UFP"</em></li>
+<li>Set Country Type: Fail text</li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Not:</strong> Is the same as Target "united federation of planets"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as The root scope</li></ul></li></ul></li>
+  <li><strong>Set Agreement Preset:</strong><ul>
+    <li>Preset: Vassal</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"starfleet_science_country"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Destroy country: yes</li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

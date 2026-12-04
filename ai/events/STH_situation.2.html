@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ketracel White Addiction removed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_situation.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ketracel White Addiction removed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_situation.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-situation.html">Events &gt; STH_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_situation&amp;selectedEvent=STH_situation.2">https://www.stnewhorizons.org/events.html?namespace=STH_situation&amp;selectedEvent=STH_situation.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_situation</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Ketracel White Addiction removed (text key <code>STH_situation.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_genetics</code> (<a href="https://www.stnewhorizons.org/pictures/genetics.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our scientists have made a major breakthrough in ridding the Jem'Hadar of their addiction to the chemical drug Ketracel White.</p>
+
+<p>By slightly modifying a number of key genome pairs we have successfully tricked the soldier's bodies into converting regular foods sources into the missing compound their body requires.</p>
+
+<p>It does neutralise some of the benefits of the White and doesnt provide a full cure, but it does give the Jem'Hadar under our care more freedom than ever before.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"the_dominion"</em> is set</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>The Jem'Hadar are free.</li>
+</ol>
+
+<h2>Option 1 of 1: The Jem'Hadar are free.</h2>
+
+<p>Button text key: <code>STH_situation.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Every Owned Pop Group:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Species class is <strong>Gene-Engineered</strong></li></ul></li>
+  <li><strong>Modify Species:</strong><ul>
+    <li>Species: Event Target:JemHadarSpecies</li>
+    <li>Base: Event Target:JemHadarSpecies</li>
+    <li>Lose trait: <strong>Ketracel-White Addiction</strong></li>
+    <li>Change Scoped Species: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

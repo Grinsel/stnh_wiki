@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Undine Infiltration - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_operation.2521.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Undine Infiltration</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_operation.2521</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-operation.html">Events &gt; STH_operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_operation&amp;selectedEvent=STH_operation.2521">https://www.stnewhorizons.org/events.html?namespace=STH_operation&amp;selectedEvent=STH_operation.2521</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_operation</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Undine Infiltration (text key <code>STH_operation.2521.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineThreat</code> (<a href="https://www.stnewhorizons.org/pictures/undineThreat.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_operation_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Mission Report We have successfully replaced [targeted_leader.GetName] a high ranking [From.GetCaptainTitle] from [Target.GetName] with one of specially bred infiltrator warriors. We now have multiple routes to sabotage this empire.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Has Espionage Operation Flag: Und Target Admiral</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Mission Report We have successfully replaced [targeted_leader.GetName] a high ranking [From.GetCaptainTitle] from [Target.GetName] with one of specially bred infiltrator warriors. We now have multiple routes to sabotage this empire.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Has Espionage Operation Flag: Und Target General</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Mission Report We have successfully replaced [targeted_leader.GetName] a high ranking General within the armies of [Target.GetName] with one of specially bred infiltrator warriors. We now have multiple routes to sabotage this empire.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Has Espionage Operation Flag: Und Target Science</li></ul></li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Mission Report We have successfully replaced [targeted_leader.GetName] the ruler of [Target.GetName] with one of specially bred infiltrator warriors. We now have multiple routes to sabotage this empire.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Has Espionage Operation Flag: Und Target Ruler</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Owned Species:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has trait <strong>Born of Fluidic Space</strong></li></ul></li>
+  <li>Remember this as target <em>"undineInfiltrator"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Has Espionage Operation Flag: Und Target Admiral</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source -&gt; Target:</strong><ul>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Hero: <strong>no</strong></li>
+        <li>Is Stnh Commander: <strong>yes</strong></li>
+        <li><strong>Not:</strong> Leader flag <em>"undine_infiltrator"</em> is set</li></ul></li>
+      <li>Remember this as target <em>"undine_targeted_leader"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Has Espionage Operation Flag: Und Target Science</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source -&gt; Target:</strong><ul>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Hero: <strong>no</strong></li>
+        <li>Leader Class: Scientist</li>
+        <li><strong>Not:</strong> Leader flag <em>"undine_infiltrator"</em> is set</li></ul></li>
+      <li>Remember this as target <em>"undine_targeted_leader"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Has Espionage Operation Flag: Und Target General</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source -&gt; Target:</strong><ul>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Hero: <strong>no</strong></li>
+        <li>Is Military Leader: <strong>yes</strong></li>
+        <li><strong>Not:</strong> Leader flag <em>"undine_infiltrator"</em> is set</li></ul></li>
+      <li>Remember this as target <em>"undine_targeted_leader"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Has Espionage Operation Flag: Und Target Ruler</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source -&gt; Target:</strong><ul>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is the ruler</li>
+        <li><strong>Not:</strong> Leader flag <em>"undine_infiltrator"</em> is set</li></ul></li>
+      <li>Remember this as target <em>"undine_targeted_leader"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "undine targeted leader" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "undine targeted leader":</strong><ul>
+    <li><strong>The species:</strong><ul>
+      <li>Remember this as target <em>"replaced_species"</em></li></ul></li>
+    <li>Change Species: Event Target:UndineInfiltrator</li>
+    <li>Change Leader Portrait: Event Target:Replaced Species</li>
+    <li>Set leader flag <em>"undine_infiltrator_for:@Root"</em></li>
+    <li>Set leader flag <em>"undine_infiltrator"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Mission Complete.</li>
+</ol>
+
+<h2>Option 1 of 1: Mission Complete.</h2>
+
+<p>Button text key: <code>STH_operation.1521.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain 30 intel on The source</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Destroy Espionage Operation: From</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>undine_infiltrator</code>, <code>undine_infiltrator_for:@Root</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

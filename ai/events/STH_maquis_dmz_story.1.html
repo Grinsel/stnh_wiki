@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_maquis_dmz_story.1 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_maquis_dmz_story.1</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_maquis_dmz_story.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-maquis-dmz-story.html">Events &gt; STH_maquis_dmz_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&amp;selectedEvent=STH_maquis_dmz_story.1">https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&amp;selectedEvent=STH_maquis_dmz_story.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_maquis_dmz_story</code> (faction: generic, category: story, 17 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_maquis_dmz_story_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country type is <strong>Demilitarized Zone</strong></li>
+<li>Country flag <em>"nzUnstableDMZ"</em> is set</li>
+<li>Target "united federation of planets" exists</li>
+<li>Target "cardassian union" exists</li>
+<li>Country flag <em>"dmZoneFor:@event_target:united_federation_of_planets"</em> is set</li>
+<li>Country flag <em>"dmZoneFor:@event_target:cardassian_union"</em> is set</li>
+<li><strong>For any system within borders where:</strong><ul>
+  <li>Star flag <em>"dmzFrom:@event_target:united_federation_of_planets"</em> is set OR Star flag <em>"dmZoneFrom:@event_target:united_federation_of_planets"</em> is set</li>
+  <li><strong>Any System Planet:</strong><ul>
+    <li>Is a colony</li></ul></li></ul></li>
+<li><strong>For any system within borders where:</strong><ul>
+  <li>Star flag <em>"dmzFrom:@event_target:cardassian_union"</em> is set OR Star flag <em>"dmZoneFrom:@event_target:cardassian_union"</em> is set</li>
+  <li><strong>Any System Planet:</strong><ul>
+    <li>Is a colony</li></ul></li></ul></li>
+<li><strong>For any neighboring country where:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+<li><strong>For any neighboring country where:</strong><ul>
+  <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"countryA"</em></li>
+  <li><em>Log: "got Country A"</em></li>
+  <li><em>Log: "Country A = [THIS.GetName]"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li>
+    <li><strong>Not:</strong> Is the same as Target "countryA"</li></ul></li>
+  <li>Remember this as target <em>"countryB"</em></li>
+  <li><em>Log: "got Country B"</em></li>
+  <li><em>Log: "Country B = [THIS.GetName]"</em></li></ul></li>
+<li><strong>Random System Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"dmzFrom:@event_target:countryA"</em> is set OR Star flag <em>"dmZoneFrom:@event_target:countryA"</em> is set</li>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Is a colony</li></ul></li></ul></li>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li></ul></li>
+    <li>Remember this as target <em>"countryAPlanet"</em></li>
+    <li><em>Log: "got Planet A"</em></li>
+    <li><em>Log: "Planet A = [THIS.GetName]"</em></li></ul></li></ul></li>
+<li><strong>Random System Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"dmzFrom:@event_target:countryB"</em> is set OR Star flag <em>"dmZoneFrom:@event_target:countryB"</em> is set</li>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Is a colony</li></ul></li></ul></li>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li></ul></li>
+    <li>Remember this as target <em>"countryBPlanet"</em></li>
+    <li><em>Log: "got Planet B"</em></li>
+    <li><em>Log: "Planet B = [THIS.GetName]"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Set variable <em>"nzTensionDMZ"</em> = [object Object]</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>Log: "tension greater than 60"</em></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li><em>Log: "Maquis 4"</em></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.html">STH_maquis_dmz_story.4</a> after 20 days (random delay up to 7 days)</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><em>Log: "Maquis 2"</em></li>
+      <li><strong>Target "countryB":</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.2.html">STH_maquis_dmz_story.2</a> after 20 days (random delay up to 7 days)</li></ul></li>
+      <li><em>Log: "Maquis 3"</em></li>
+      <li><strong>Target "countryA":</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.3.html">STH_maquis_dmz_story.3</a> after 20 days (random delay up to 7 days)</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><em>Log: "Maquis 2"</em></li>
+  <li><strong>Target "countryB":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.2.html">STH_maquis_dmz_story.2</a> after 20 days (random delay up to 7 days)</li></ul></li>
+  <li><em>Log: "Maquis 3"</em></li>
+  <li><strong>Target "countryA":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.3.html">STH_maquis_dmz_story.3</a> after 20 days (random delay up to 7 days)</li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>if = {
+    limit = {
+        check_variable = {
+            which = nzTensionDMZ
+            value &gt; 60
+        }
+    }
+    log = "tension greater than 60"
+    random_list = {
+        10 = {
+            log = "Maquis 4"
+            country_event = {
+                id = STH_maquis_dmz_story.4
+                days = 20
+                random = 7
+                scopes = {
+                    from = event_target:countryA
+                    fromfrom = event_target:countryB
+                    fromfromfrom = event_target:countryAPlanet
+                    fromfromfromfrom = event_target:countryBPlanet
+                }
+            }
+        }
+        10 = {
+            log = "Maquis 2"
+            event_target:countryB = {
+                country_event = {
+                    id = STH_maquis_dmz_story.2
+                    days = 20
+                    random = 7
+                    scopes = {
+                        from = event_target:countryA
+                        fromfrom = event_target:countryAPlanet
+                        fromfromfrom = event_target:countryBPlanet
+                        fromfromfromfrom = root
+                    }
+                }
+            }
+            log = "Maquis 3"
+            event_target:countryA = {
+                country_event = {
+                    id = STH_maquis_dmz_story.3
+                    days = 20
+                    random = 7
+                    scopes = {
+                        from = event_target:countryB
+                        fromfrom = event_target:countryAPlanet
+                        fromfromfrom = event_target:countryBPlanet
+                        fromfromfromfrom = root
+                    }
+                }
+            }
+        }
+    }
+}</code></pre>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.2.html">Tensions in the DMZ</a> (<code>STH_maquis_dmz_story.2</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.3.html">[FromFromFromFrom.GetName]</a> (<code>STH_maquis_dmz_story.3</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.html"><code>STH_maquis_dmz_story.4</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 16 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.html"><code>STH_maquis_dmz_story.1</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.html"><code>STH_maquis_dmz_story.1</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.2.html">Tensions in the DMZ</a> (<code>STH_maquis_dmz_story.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.3.html">[FromFromFromFrom.GetName]</a> (<code>STH_maquis_dmz_story.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.html"><code>STH_maquis_dmz_story.4</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.10.html">Tension in the DMZ Continues</a> (<code>STH_maquis_dmz_story.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.11.html">Tension in the DMZ Continues</a> (<code>STH_maquis_dmz_story.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.12.html">Tension in the DMZ Continues</a> (<code>STH_maquis_dmz_story.12</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.20.html">Tension in the DMZ Continues</a> (<code>STH_maquis_dmz_story.20</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.21.html">[FromFromFromFrom.GetName]</a> (<code>STH_maquis_dmz_story.21</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.22.html">[FromFromFromFrom.GetName]</a> (<code>STH_maquis_dmz_story.22</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.30.html">The Maquis</a> (<code>STH_maquis_dmz_story.30</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.31.html">The [FromFrom.GetName]</a> (<code>STH_maquis_dmz_story.31</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.40.html"><code>STH_maquis_dmz_story.40</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.34.html">The [FromFrom.GetName]</a> (<code>STH_maquis_dmz_story.34</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.32.html">The [FromFrom.GetName]</a> (<code>STH_maquis_dmz_story.32</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.33.html">The [FromFrom.GetName]</a> (<code>STH_maquis_dmz_story.33</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_borg.1010 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg.1010.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_borg.1010</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg.1010</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg.html">Events &gt; STH_borg</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.1010">https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.1010</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg</code> (faction: borg, category: misc, 98 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_borg_mechanics_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+<li>Is Borg Empire: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"borg"</em></li>
+<li><strong>The species:</strong><ul>
+  <li>Remember this globally as target <em>"borgSpecies"</em></li></ul></li>
+<li><strong>The capital planet:</strong><ul>
+  <li>Remember this as target <em>"unimatrix_main"</em></li></ul></li>
+<li><strong>The capital planet:</strong><ul>
+  <li><strong>The star system:</strong><ul>
+    <li>Set star flag <em>"unicomplex_4"</em></li>
+    <li><strong>Spawn Megastructure:</strong><ul>
+      <li>Name: Unicomplex Expansion Location</li>
+      <li>Type: Unfinished Unicomplex Section</li>
+      <li>+216 Orbit Angle</li>
+      <li>+100 Orbit Distance</li>
+      <li>Owner: Event Target:Borg</li>
+      <li>Graphical Culture: Event Target:Borg</li>
+      <li>Planet: Event Target:Unimatrix Main</li></ul></li>
+    <li><strong>Spawn Megastructure:</strong><ul>
+      <li>Name: Unicomplex Expansion Location</li>
+      <li>Type: Unfinished Unicomplex Section</li>
+      <li>+288 Orbit Angle</li>
+      <li>+100 Orbit Distance</li>
+      <li>Owner: Event Target:Borg</li>
+      <li>Graphical Culture: Event Target:Borg</li>
+      <li>Planet: Event Target:Unimatrix Main</li></ul></li></ul></li></ul></li>
+<li><strong>Every Owned Megastructure:</strong><ul>
+  <li>Remember this as target <em>"megastructure"</em></li>
+  <li><strong>Target "borg":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1001.html">STH_borg.1001</a></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.1001.html"><code>STH_borg.1001</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1010.html"><code>STH_borg.1010</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1010.html"><code>STH_borg.1010</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1001.html"><code>STH_borg.1001</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>unicomplex_4</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

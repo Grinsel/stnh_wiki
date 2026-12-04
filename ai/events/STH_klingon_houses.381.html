@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[rogue_klingon_house.GetName] has betrayed the Empire - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.381.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[rogue_klingon_house.GetName] has betrayed the Empire</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_houses.381</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.html">Events &gt; STH_klingon_houses</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.381">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.381</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_houses</code> (faction: klingon, category: misc, 88 events)</li>
+<li><strong>Title:</strong> [rogue_klingon_house.GetName] has betrayed the Empire (text key <code>STH_klingon_houses.381.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_qoNos</code> (<a href="https://www.stnewhorizons.org/pictures/qoNos.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_houses.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The dishonourable petaQ of [rogue_klingon_house.GetName] have betrayed the Empire and declared themselves a rogue faction. This act of dishonour just as the Empire goes to war will not be tolerated.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"rogue_klingon_house"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"rogue_klingon_house"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>They will pay dearly.</li>
+</ol>
+
+<h2>Option 1 of 1: They will pay dearly.</h2>
+
+<p>Button text key: <code>STH_klingon_houses.381.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"rogue_klingon_house"</em> is set</li></ul></li>
+  <li>Set Country Type: Pirate</li>
+  <li>Become hostile towards The root scope</li>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.380.html"><code>STH_klingon_houses.380</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.380.html"><code>STH_klingon_houses.380</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.380.html"><code>STH_klingon_houses.380</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.381.html">[rogue_klingon_house.GetName] has betrayed the Empire</a> (<code>STH_klingon_houses.381</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

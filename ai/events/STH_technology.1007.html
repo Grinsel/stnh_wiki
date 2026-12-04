@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Polaron Technology Breakthrough - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_technology.1007.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Polaron Technology Breakthrough</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_technology.1007</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-technology.html">Events &gt; STH_technology</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.1007">https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.1007</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_technology</code> (faction: generic, category: misc, 97 events)</li>
+<li><strong>Title:</strong> Polaron Technology Breakthrough (text key <code>STH_technology.1007.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>generic_science_room</code> (<a href="https://www.stnewhorizons.org/pictures/generic_science_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_technology_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName], my name is [scientist.GetName] and I've been leading a team researching advanced polaron weapons technologies. I'm pleased to announce that we've made a substantial breakthrough, offering us a number of potential applications to pursue.</p>
+
+<p>Please let us know which of the following avenues you wish us to develop.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Last Increased Tech: Polaron Weaponry Breakthrough</li>
+<li><strong>Not:</strong> Country flag <em>"tech_specialization_polaron_beam_decision"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Save Physics Scientist: <strong>yes</strong></li>
+<li>Set country flag <em>"tech_specialization_polaron_beam_decision"</em></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Can you provide more information?</li>
+<li>Charged Polaron Beams</li>
+<li>Neutral Particle Weaponry</li>
+<li>Ask again in six months.</li>
+</ol>
+
+<h2>Option 1 of 4: Can you provide more information?</h2>
+
+<p>Button text key: <code>STH_technology.1000.q</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Certainly, [Root.GetRulerTitle]. As you know, following a breakthrough in space-to-space polaron weapons, we must decide between 2 technological paths. Charged Polaron Beam: A rather straightforward upgrade to our already powerful polaron beam weapons, this modification increases the phase variable of the beam to allow the weapon to also tear through the hull material of enemy vessels. Neutral Particle Weaponry: A different direction entirely from our specialized and expensive weapons, this more primitive and brute-force weapon harkens back to the days of simple particle cannons, which is designed to blast through hull material. These weapons are both more efficient and powerful than a typical polaron beam.</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h2>Option 2 of 4: Charged Polaron Beams</h2>
+
+<p>Button text key: <code>STH_technology.1007.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Charged Polaron Beam</li>
+    <li>Message: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: Neutral Particle Weaponry</h2>
+
+<p>Button text key: <code>STH_technology.1007.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Neutral Particle Weaponry</li>
+    <li>Message: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: Ask again in six months.</h2>
+
+<p>Button text key: <code>STH_remind_6_months</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1007.html">STH_technology.1007</a> after 180 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1007.html">Polaron Technology Breakthrough</a> (<code>STH_technology.1007</code>)</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_tech_increased</code></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.6.html"><code>STH_technology.6</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1007.html">Polaron Technology Breakthrough</a> (<code>STH_technology.1007</code>) - via option 4 "Ask again in six months."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1007.html">Polaron Technology Breakthrough</a> (<code>STH_technology.1007</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 15 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.6.html"><code>STH_technology.6</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.6.html"><code>STH_technology.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1007.html">Polaron Technology Breakthrough</a> (<code>STH_technology.1007</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>tech_specialization_polaron_beam_decision</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

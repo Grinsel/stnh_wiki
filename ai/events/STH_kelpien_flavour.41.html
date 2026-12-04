@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Ba'ul High Council - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.41.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Ba'ul High Council</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_kelpien_flavour.41</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-kelpien-flavour.html">Events &gt; STH_kelpien_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_kelpien_flavour&amp;selectedEvent=STH_kelpien_flavour.41">https://www.stnewhorizons.org/events.html?namespace=STH_kelpien_flavour&amp;selectedEvent=STH_kelpien_flavour.41</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_kelpien_flavour</code> (faction: generic, category: misc, 35 events)</li>
+<li><strong>Title:</strong> The Ba'ul High Council (text key <code>STH_kelpien_flavour.41.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_metropolis</code> (<a href="https://www.stnewhorizons.org/pictures/metropolis.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_kelpien_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The superior technology and firepower at the disposal of the Ba'ul have allowed them to come out of this civil war on top, and our actions prevented any potential chance the Kelpiens had of taking control of the planet. The Ba'ul seem uneasy with our presence so close to their homeworld and our orbital station and outpost have gone silent, it seems our actions during the civil war has not warmed them to our empire. The remaining Kelpien population have now been enslaved and defeated. We shall see what becomes of this new power in the quadrant.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"baul_high_council"</em> is set</li></ul></li>
+  <li>Set Graphical Culture: Generic 01</li>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Country Flag</li>
+    <li><strong>Stone Age:</strong><ul>
+      <li>Remove country flag <em>"stone_age"</em></li>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li>Set country flag <em>"uplifted_stone"</em></li></ul></li></ul></li>
+    <li><strong>Bronze Age:</strong><ul>
+      <li>Remove country flag <em>"bronze_age"</em></li>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li>Set country flag <em>"uplifted_bronze"</em></li></ul></li></ul></li>
+    <li><strong>Iron Age:</strong><ul>
+      <li>Remove country flag <em>"iron_age"</em></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Country flag <em>"was_bronze"</em> is set</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The root scope -&gt; The owner:</strong><ul>
+          <li>Set country flag <em>"uplifted_bronze"</em></li></ul></li></ul></li></ul></li>
+    <li><strong>Late Medieval Age:</strong><ul>
+      <li>Remove country flag <em>"late_medieval_age"</em></li></ul></li>
+    <li><strong>Renaissance Age:</strong><ul>
+      <li>Remove country flag <em>"renaissance_age"</em></li></ul></li>
+    <li><strong>Steam Age:</strong><ul>
+      <li>Remove country flag <em>"steam_age"</em></li></ul></li>
+    <li><strong>Industrial Age:</strong><ul>
+      <li>Remove country flag <em>"industrial_age"</em></li></ul></li>
+    <li><strong>Machine Age:</strong><ul>
+      <li>Remove country flag <em>"machine_age"</em></li></ul></li>
+    <li><strong>Atomic Age:</strong><ul>
+      <li>Remove country flag <em>"atomic_age"</em></li></ul></li>
+    <li><strong>Early Space Age:</strong><ul>
+      <li>Remove country flag <em>"early_space_age"</em></li></ul></li>
+    <li><strong>Warp-capable Age:</strong><ul>
+      <li>Remove country flag <em>"warpcapable_age"</em></li></ul></li></ul></li>
+  <li>Stnh Achieve Ftl Effect: <strong>yes</strong></li>
+  <li>Apply opinion modifier <em>"opinion_enlightened_us"</em> towards FROM</li>
+  <li>Set Country Type: Fail text</li>
+  <li>Set country flag <em>"sth_medium_country"</em></li>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship size is <strong>Primitive Space Station</strong></li></ul></li>
+    <li><strong>The fleet:</strong><ul>
+      <li>Destroy Fleet: THIS</li></ul></li></ul></li>
+  <li><strong>Change government:</strong><ul>
+    <li><strong>Civics:</strong><ul>
+      <li>Civic: Technological Revolution</li>
+      <li>Civic: Predator species in the Great Balance</li></ul></li>
+    <li>Authority: Oligarchic</li></ul></li>
+  <li>Rename to <strong>"Ba'Ul High Council"</strong></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Demolish: <strong>Primitive Dwellings</strong></li>
+    <li>Demolish: <strong>Stone Palaces</strong></li>
+    <li>Demolish: <strong>Primitive Farms</strong></li>
+    <li>Demolish: <strong>Basic Factories</strong></li>
+    <li>Demolish: <strong>Regional Capitals</strong></li>
+    <li>Demolish: <strong>Urban Dwellings</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Industrial District</strong></li>
+    <li>Add district: <strong>Commercial District</strong></li>
+    <li>Build: <strong>Administration Complex</strong></li></ul></li>
+  <li><strong>Target "baul high council":</strong><ul>
+    <li><strong>Target "kelpianSpecies":</strong><ul>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:Baul High Council</li>
+        <li>Type: Slaves</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"kelpien_homeworld"</em> is set</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "baul high council"</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>The owner exists</li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li>
+      <li>Transfer ownership to: Target "baul high council"</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>The Ba'ul High Council rule Kaminar.</li>
+</ol>
+
+<h2>Option 1 of 1: The Ba'ul High Council rule Kaminar.</h2>
+
+<p>Button text key: <code>STH_kelpien_flavour.40.a</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.20.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.20</code>) - via option 2 "Open a channel to the planet.", option 4 "Contact the planet.", option 6 "Hail the surface."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 21.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">Manage Member World</a> (<code>theFederation.1201</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.50.html">The Barzan Wormhole</a> (<code>STH_warpcapable.50</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.5.html">Warp-Capable Species Contact</a> (<code>STH_warpcapable.5</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.2.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.2</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.3.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.3</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.4.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.4</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.5.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.5</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.50.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.50</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.15.html">The Vahar'ai</a> (<code>STH_kelpien_flavour.15</code>)</li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.100.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.100</code>)</li>
+<li>depth 20: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.20.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.20</code>)</li>
+<li>depth 21: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.41.html">The Ba'ul High Council</a> (<code>STH_kelpien_flavour.41</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_medium_country</code>, <code>uplifted_bronze</code>, <code>uplifted_stone</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

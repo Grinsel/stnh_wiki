@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_war_story.124 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_war_story.124.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_war_story.124</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_war_story.124</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-war-story.html">Events &gt; STH_war_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_war_story&amp;selectedEvent=STH_war_story.124">https://www.stnewhorizons.org/events.html?namespace=STH_war_story&amp;selectedEvent=STH_war_story.124</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_war_story</code> (faction: generic, category: story, 88 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_war_story_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+<li>Target "united federation of planets" exists</li>
+<li>Is at war with Target "united federation of planets"</li>
+<li><strong>Not:</strong> Global flag <em>"battle_of_cheron_started"</em> is set</li>
+<li><strong>Not:</strong> Global flag <em>"battle_of_cheron_finished"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Galaxy Planet:</strong><ul>
+    <li>Has Carrier Flag: Planet Cheron</li>
+    <li>Is owned by The root scope OR Is owned by Target "garidian republic"</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Planet Cheron</li></ul></li>
+    <li>Remember this globally as target <em>"planet_cheron"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li>Is not the capital</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not the capital</li></ul></li>
+    <li>Remember this globally as target <em>"planet_cheron"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Remember this globally as target <em>"planet_cheron"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"cheron_romulan_commit"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.121.html">STH_war_story.121</a> after 20 days (random delay up to 10 days)</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"cheron_romulan_trap"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.122.html">STH_war_story.122</a> after 35 days (random delay up to 15 days)</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.123.html">STH_war_story.123</a> after 20 days (random delay up to 10 days)</li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.119.html"><code>STH_war_story.119</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.120.html">Romulan Operational Briefing</a> (<code>STH_war_story.120</code>) - via option 1 "Commit the staging fleets.", option 2 "Turn Cheron into a trap.", option 3 "Use Cheron as a feint."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.121.html">The Cheron Concentration</a> (<code>STH_war_story.121</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.122.html">The Cheron Trap</a> (<code>STH_war_story.122</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.123.html">The Cheron Feint</a> (<code>STH_war_story.123</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 34 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.41.html">Failed to Defend our Planet</a> (<code>STH_war_story.41</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.41.html">Failed to Defend our Planet</a> (<code>STH_war_story.41</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.43.html">Weak Federation</a> (<code>STH_war_story.43</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.44.html">Romulans Declare War</a> (<code>STH_war_story.44</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.119.html"><code>STH_war_story.119</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.124.html"><code>STH_war_story.124</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ambush! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_war_story.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ambush!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_war_story.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-war-story.html">Events &gt; STH_war_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_war_story&amp;selectedEvent=STH_war_story.10">https://www.stnewhorizons.org/events.html?namespace=STH_war_story&amp;selectedEvent=STH_war_story.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_war_story</code> (faction: generic, category: story, 88 events)</li>
+<li><strong>Title:</strong> Ambush! (text key <code>STH_war_story.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulan_earth_war1</code> (<a href="https://www.stnewhorizons.org/pictures/romulan_earth_war_1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_war_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As our ships drop out of warp, it is clear we have dropped into an ambush... by vessels flying the flag of [Root.GetName], how could this be? Someone is clearly trying to set us up...</p>
+
+<p>It matters not we must stop this attack and uncover what is going on here.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Battle Stations.</li>
+</ol>
+
+<h2>Option 1 of 1: Battle Stations.</h2>
+
+<p>Button text key: <code>STH_war_story.10.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"romulan_war_attacked_country"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: Mysterious Country</li>
+    <li>Ship Prefix:</li>
+    <li>Type: Pirate</li>
+    <li>Auto Delete: <strong>no</strong></li>
+    <li>Species: Root</li>
+    <li><strong>Ethos:</strong><ul>
+      <li>Ethic: Militarist</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set country flag <em>"romulan_earth_war_fake_country2"</em></li>
+      <li>Remember this globally as target <em>"romulan_earth_war_fake_country2"</em></li>
+      <li>Set country flag <em>"sth_event_country"</em></li>
+      <li><strong>Set Faction Hostility:</strong><ul>
+        <li>Become hostile towards yes</li></ul></li>
+      <li><strong>Give Tech No Error Effect:</strong><ul>
+        <li>MESSAGE: <strong>no</strong></li>
+        <li>Tech: The NX Project</li></ul></li>
+      <li><strong>Give Tech No Error Effect:</strong><ul>
+        <li>MESSAGE: <strong>no</strong></li>
+        <li>Tech: Rea Class Bird-of-Prey</li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Target "united federation of planets" exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Establish Contact:</strong><ul>
+          <li>Who: Event Target:United Federation Of Planets</li>
+          <li>Location: Event Target:United Federation Of Planets.Capital Scope</li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Target "united earth" exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Establish Contact:</strong><ul>
+          <li>Who: Event Target:United Earth</li>
+          <li>Location: Event Target:United Earth.Capital Scope</li></ul></li></ul></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li>Name:</li>
+        <li><strong>Settings:</strong><ul>
+          <li>Can Upgrade: <strong>no</strong></li>
+          <li>Can Change Composition: <strong>no</strong></li></ul></li>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: Target "romulan earth war fake country2"</li>
+          <li>Set Location: Event Target:Earth Romulan War Unity Country 2.Capital Scope</li>
+          <li>Set fleet flag <em>"romulan_earth_war_fake_country_fleet"</em></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: NX 01</li>
+            <li>Design: NX Class</li></ul></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: NX 02</li>
+            <li>Design: NX Class</li></ul></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: NX 03</li>
+            <li>Design: NX Class</li></ul></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: Drone 1</li>
+            <li>Design: Romulan Drone</li>
+            <li>Graphical Culture: Romulan</li>
+            <li>Prefix: <strong>no</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>romulan_earth_war_fake_country2</code>, <code>romulan_earth_war_fake_country_fleet</code>, <code>romulan_war_attacked_country</code>, <code>sth_event_country</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>romulan_earth_war_fake_country2</code>, <code>romulan_earth_war_fake_country_fleet</code>, <code>romulan_war_attacked_country</code>, <code>sth_event_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

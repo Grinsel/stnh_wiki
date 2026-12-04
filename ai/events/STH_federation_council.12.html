@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Federation War Council Emergency Session - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_council.12.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Federation War Council Emergency Session</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_council.12</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-council.html">Events &gt; STH_federation_council</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&amp;selectedEvent=STH_federation_council.12">https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&amp;selectedEvent=STH_federation_council.12</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_council</code> (faction: federation, category: misc, 38 events)</li>
+<li><strong>Title:</strong> Federation War Council Emergency Session (text key <code>STH_federation_council.12.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:council_member.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationEarth</code> (<a href="https://www.stnewhorizons.org/pictures/federationEarth.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_council_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Failure to attend the conference set up to discuss the war effort has led to [ufp_member_war_concerns.GetName] feeling undervalued and unappreciated as part of the Federation council, they have made it clear that should they continue to be made to feel this way they will strongly consider their place within the United Federation of Planets.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+  <li>Is at war</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"fed_council_request_war_bad"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"ufp_member_war_concerns"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Close the council session.</li>
+</ol>
+
+<h2>Option 1 of 1: Close the council session.</h2>
+
+<p>Button text key: <code>STH_federation_council.10.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Apply modifier <strong>"UFP War Morale Negativity"</strong> for 360 days</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"fed_council_request_war_bad"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"fed_council_request_war_bad"</em></li>
+  <li>Apply opinion modifier <em>"opinion_ufp_war_concerns_1"</em> towards The root scope -&gt; The owner</li>
+  <li>Apply opinion modifier <em>"opinion_ufp_war_concerns_2"</em> towards The root scope -&gt; The owner</li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

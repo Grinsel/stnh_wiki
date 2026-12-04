@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Meditations on a Crimson Shadow - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Meditations on a Crimson Shadow</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_cardassian_flavour.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-cardassian-flavour.html">Events &gt; STH_cardassian_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_flavour&amp;selectedEvent=STH_cardassian_flavour.3">https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_flavour&amp;selectedEvent=STH_cardassian_flavour.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_cardassian_flavour</code> (faction: cardassian, category: misc, 22 events)</li>
+<li><strong>Title:</strong> Meditations on a Crimson Shadow (text key <code>STH_cardassian_flavour.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_cardassiaPrime</code> (<a href="https://www.stnewhorizons.org/pictures/cardassiaPrime.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_cardassian_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Drill Glin stood tall over the recruits, her face a stone and her stare stretching for light years.</p>
+
+<p>'You are all here for one reason, and one reason alone. To defend the Cardassian people,' her voice boomed across the courtyard.</p>
+
+<p>'None of us chose this war. It was thrust upon us. The [other_empire.GetSpeciesAdj] dogs will stop at nothing to destroy the [Root.GetName], to push our people back to Cardassia and there eradicate us from the galaxy. But you - YOU will not let that happen. Am I right?' she demanded as the thousands of volunteers shouted in unison:</p>
+
+<p>'For Cardassia!'</p>
+
+<p>The publication of Eleta Preloc's latest work of science fiction 'Meditations on a Crimson Shadow' has led to a surge in voluntary applications to the Orders across the [Root.GetName]. Preloc describes a series of wars in the distant future between the [Root.GetName] and a villainous [other_empire.GetName] focused on the extermination of the [Root.GetSpeciesAdj] people.</p>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName] has described the work as particularly relevant given current relations with the [other_empire.GetName] and has recommended Preloc for the prestigious Gerok Prize.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>no</strong></li>
+    <li>Years passed: more than 75</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>yes</strong></li>
+    <li>Years passed: more than 25</li></ul></li></ul></li>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+<li>Country flag <em>"enigmaTales"</em> is set</li>
+<li><strong>Not:</strong> Has Relic: Meditations on a Crimson Shadow</li>
+<li><strong>For any country where:</strong><ul>
+  <li>The capital planet exists</li>
+  <li>Has communications with The root scope</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Opinion:</strong><ul>
+      <li>Who: Root</li>
+      <li>Value: more than 0</li></ul></li></ul></li>
+  <li><strong>Not:</strong> Species class is <strong>Humanoid</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"meditationsOnACrimsonShadow"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>Opinion:</strong><ul>
+        <li>Who: Root</li>
+        <li>Value: more than 0</li></ul></li></ul></li>
+    <li>Country type is <strong>Fail text</strong></li>
+    <li>Has communications with The root scope</li>
+    <li><strong>Not:</strong> Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Remember this as target <em>"other_empire"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Thrilling!</li>
+</ol>
+
+<h2>Option 1 of 1: Thrilling!</h2>
+
+<p>Button text key: <code>STH_cardassian_flavour.3.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Large Fixed Influence Reward: <strong>yes</strong></li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Society Research</li>
+  <li><code>value = 24</code></li>
+  <li><code>min = 500</code></li>
+  <li><code>max = 1000000</code></li></ul></li>
+<li>Apply modifier <strong>"Meditations on a Crimson Shadow"</strong> for 3600 days</li>
+<li>Add Relic: Meditations on a Crimson Shadow</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>meditationsOnACrimsonShadow</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Good. Let them keep watching the wrong stars. - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_start.50.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Good. Let them keep watching the wrong stars.</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_start.50</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-start.html">Events &gt; sth_start</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.50">https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.50</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_start</code> (faction: generic, category: misc, 67 events)</li>
+<li><strong>Title:</strong> Good. Let them keep watching the wrong stars. (text key <code>sth_start.50.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>q_room</code> (<a href="https://www.stnewhorizons.org/pictures/q_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_start.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The multiverse and timeline is constantly in flux. Please select your choice for the amount of Empires on the main map before gameplay begins in earnest. This will allow you to tune your experience and performance further.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Sth Mirror Maps: <strong>no</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "sth_start.50"</em></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is player-controlled</li>
+    <li>Has civic <strong>Domestic Focus</strong></li></ul></li>
+  <li>Force Remove Civic: Domestic Focus</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li>Set country flag <em>"q_start_dummy"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Has Tng Era Mirror Scenario: <strong>no</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Official</li>
+      <li>Species: Event Target:HumanSpecies</li>
+      <li>Name: Q</li>
+      <li>Gender: Male</li>
+      <li>+55 Set Age</li>
+      <li>+1 Skill</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Change Leader Portrait: CharQTNG</li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Tng Era Mirror Scenario: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Official</li>
+      <li>Species: Event Target:HumanSpecies</li>
+      <li>Name: Q</li>
+      <li>Gender: Male</li>
+      <li>+55 Set Age</li>
+      <li>+1 Skill</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Change Leader Portrait: CharQMUTNG</li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Official</li>
+      <li>Species: Event Target:HumanSpecies</li>
+      <li>Name: Q</li>
+      <li>Gender: Male</li>
+      <li>+55 Set Age</li>
+      <li>+1 Skill</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Change Leader Portrait: CharQ</li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"the_q"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (11)</h2>
+
+<ol>
+<li>Randomise Empires.</li>
+<li>(Recommended) Default Play with all selected Empires.</li>
+<li>I'm playing Multiplayer.</li>
+<li>(Developer Chosen) Reduce Main Empires to ~25%.</li>
+<li>(Developer Chosen) Reduce Main Empires to ~50%.</li>
+<li>(Developer Chosen) Reduce Main Empires to ~75%.</li>
+<li>(Randomly Chosen) Reduce Main Empires to ~25%.</li>
+<li>(Randomly Chosen) Reduce Main Empires to ~50%.</li>
+<li>(Randomly Chosen) Reduce Main Empires to ~75%.</li>
+<li>Convert all Minors Empires to Static Empires.</li>
+<li>(Randomly Convert:) Minor Empires to Static Empires.</li>
+</ol>
+
+<h2>Option 1 of 11: Randomise Empires.</h2>
+
+<p>Button text key: <code>sth_start.50.k</code></p>
+
+<p><strong>Tooltip:</strong> <em>Special Blend of random major, medium and minor empires in random map positions.</em> (key <code>sth_start.50.k.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Country flag <em>"playing_random"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.400.html">sth_pulse.400</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_pulse.400.html"><code>sth_pulse.400</code></a></li>
+</ul>
+
+<h2>Option 2 of 11: (Recommended) Default Play with all selected Empires.</h2>
+
+<p>Button text key: <code>sth_start.50.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>This is the default galaxy, containing every single major species and the minor species you have previously selected. Minor races are randomised on game start and will not expand. This is considered the Default STNH experience.</em> (key <code>sth_start.50.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li><strong>Not:</strong> Country flag <em>"playing_random"</em> is set</li>
+</ul>
+
+<h2>Option 3 of 11: I'm playing Multiplayer.</h2>
+
+<p>Button text key: <code>sth_start.1006.mult</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 4 of 11: (Developer Chosen) Reduce Main Empires to ~25%.</h2>
+
+<p>Button text key: <code>sth_start.50.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>This form of the galaxy contains ~25% of the regular empires, chosen by the developers and the minor empires previously selected. This is the most optimal in terms of performance.</em> (key <code>sth_start.50.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li><strong>Not:</strong> Country flag <em>"playing_random"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.70.html">sth_start.70</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.70.html"><code>sth_start.70</code></a></li>
+</ul>
+
+<h2>Option 5 of 11: (Developer Chosen) Reduce Main Empires to ~50%.</h2>
+
+<p>Button text key: <code>sth_start.50.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>This form of the galaxy contains ~50% of the regular empires, chosen by the developers and the minor empires selected in the previous screens.</em> (key <code>sth_start.50.c.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li><strong>Not:</strong> Country flag <em>"playing_random"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.71.html">sth_start.71</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.71.html"><code>sth_start.71</code></a></li>
+</ul>
+
+<h2>Option 6 of 11: (Developer Chosen) Reduce Main Empires to ~75%.</h2>
+
+<p>Button text key: <code>sth_start.50.d</code></p>
+
+<p><strong>Tooltip:</strong> <em>This form of the galaxy contains ~75% of the regular empires, chosen by the developers and the minor empires selected in the previous screens.</em> (key <code>sth_start.50.d.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li><strong>Not:</strong> Country flag <em>"playing_random"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.72.html">sth_start.72</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.72.html"><code>sth_start.72</code></a></li>
+</ul>
+
+<h2>Option 7 of 11: (Randomly Chosen) Reduce Main Empires to ~25%.</h2>
+
+<p>Button text key: <code>sth_start.50.f</code></p>
+
+<p><strong>Tooltip:</strong> <em>This form of the galaxy contains ~25% of the regular empires, chosen randomly. Some minor empires will randomly be assigned major status or primitive status for randomisation.</em> (key <code>sth_start.50.f.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li><strong>Not:</strong> Country flag <em>"playing_random"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.74.html">sth_start.74</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.74.html"><code>sth_start.74</code></a></li>
+</ul>
+
+<h2>Option 8 of 11: (Randomly Chosen) Reduce Main Empires to ~50%.</h2>
+
+<p>Button text key: <code>sth_start.50.g</code></p>
+
+<p><strong>Tooltip:</strong> <em>This form of the galaxy contains ~50% of the regular empires, chosen randomly. Some minor empires will randomly be assigned major status or primitive status for randomisation.</em> (key <code>sth_start.50.g.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li><strong>Not:</strong> Country flag <em>"playing_random"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.75.html">sth_start.75</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.75.html"><code>sth_start.75</code></a></li>
+</ul>
+
+<h2>Option 9 of 11: (Randomly Chosen) Reduce Main Empires to ~75%.</h2>
+
+<p>Button text key: <code>sth_start.50.h</code></p>
+
+<p><strong>Tooltip:</strong> <em>This form of the galaxy contains ~75% of the regular empires, chosen randomly. Some minor empires will randomly be assigned major status or primitive status for randomisation.</em> (key <code>sth_start.50.h.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li><strong>Not:</strong> Country flag <em>"playing_random"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.76.html">sth_start.76</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.76.html"><code>sth_start.76</code></a></li>
+</ul>
+
+<h2>Option 10 of 11: Convert all Minors Empires to Static Empires.</h2>
+
+<p>Button text key: <code>sth_start.50.j</code></p>
+
+<p><strong>Tooltip:</strong> <em>A Beta Trial set up, which converts all selected Empires to Static, which means they will not expand.</em> (key <code>sth_start.50.j.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li><strong>Not:</strong> Country flag <em>"playing_random"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.78.html">sth_start.78</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.78.html"><code>sth_start.78</code></a></li>
+</ul>
+
+<h2>Option 11 of 11: (Randomly Convert:) Minor Empires to Static Empires.</h2>
+
+<p>Button text key: <code>sth_start.50.e</code></p>
+
+<p><strong>Tooltip:</strong> <em>This form of the galaxy is a special version created for running a full galaxy with only major empires capable of expanding. It has every single selected race but randomly reduces all selected minor races to static non-expanding empires only.</em> (key <code>sth_start.50.e.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li><strong>Not:</strong> Country flag <em>"playing_random"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.73.html">sth_start.73</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.73.html"><code>sth_start.73</code></a></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"q_start_dummy"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"the_q"</em> is set</li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+  <li>Remove country flag <em>"q_start_dummy"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.77.html">Start Conditions</a> (<code>sth_start.77</code>) - via option 6 "Return to previous screen."</li>
+</ul>
+
+<h2>Triggers (9)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_pulse.400.html"><code>sth_pulse.400</code></a> - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.70.html"><code>sth_start.70</code></a> - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.71.html"><code>sth_start.71</code></a> - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.72.html"><code>sth_start.72</code></a> - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.73.html"><code>sth_start.73</code></a> - from option 11</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.74.html"><code>sth_start.74</code></a> - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.75.html"><code>sth_start.75</code></a> - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.76.html"><code>sth_start.76</code></a> - from option 9</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.78.html"><code>sth_start.78</code></a> - from option 10</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.400.html"><code>sth_pulse.400</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/sth_start.50.html">Good. Let them keep watching the wrong stars.</a> (<code>sth_start.50</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fixPortrait</code>, <code>q_start_dummy</code>, <code>the_q</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

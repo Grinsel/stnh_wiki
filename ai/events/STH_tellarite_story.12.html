@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The colAndor Scrolls - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.12.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The colAndor Scrolls</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tellarite_story.12</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tellarite-story.html">Events &gt; STH_tellarite_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&amp;selectedEvent=STH_tellarite_story.12">https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&amp;selectedEvent=STH_tellarite_story.12</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tellarite_story</code> (faction: generic, category: story, 26 events)</li>
+<li><strong>Title:</strong> The colAndor Scrolls (text key <code>STH_tellarite_story.12.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>andorian_room</code> (<a href="https://www.stnewhorizons.org/pictures/andorian_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tellarite_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Ah, [Root.GetRulerTitle] [Root.GetRulerName]. Greetings from the [FromFrom.GetName].</p>
+
+<p>I come to you today to ask that you reconsider the request of the [From.GetName] and return the colAndor scrolls to their rightful place on [From.Capital.GetName].</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>The answer is still no.</li>
+<li>Perhaps we can negotiate a deal?</li>
+<li>Very well, the scrolls will return to [From.Capital.GetName].</li>
+</ol>
+
+<h2>Option 1 of 3: The answer is still no.</h2>
+
+<p>Button text key: <code>STH_tellarite_story.12.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I fear that our [From.GetSpeciesName] friends may not take kindly to that answer, [Root.GetRulerTitle].</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.14.html">STH_tellarite_story.14</a> after 10 days</li></ul></li>
+  <li><strong>The source's source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.6.html">STH_tellarite_story.6</a> after 10 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.6.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.6</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.14.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.14</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Perhaps we can negotiate a deal?</h2>
+
+<p>Button text key: <code>STH_tellarite_story.12.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Energy Credits: Amount: at least 300</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> A deal? I am authorised by our [From.GetSpeciesName] friends to formalise a loan in perpetuity with certain conditions to ensure access to citizens of the [From.GetName]...</li>
+<li>Gain Energy Credits -300</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"colAndorScrollsStolen"</em></li>
+  <li><strong>The source:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Tellarian Technocracy</li>
+      <li>Modifier: Stolen colAndor Scrolls</li></ul></li>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Tellarian Technocracy</li>
+      <li>Modifier: Favorable Trade Deal</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.25.html">STH_tellarite_story.25</a> after 10 days</li></ul></li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has communications with The root scope</li>
+      <li>Has communications with The root scope -&gt; The source</li>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same as The root scope</li>
+        <li>Is the same as The root scope -&gt; The source</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.28.html">STH_tellarite_story.28</a> after 10 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.25.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.25</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.28.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.28</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Very well, the scrolls will return to [From.Capital.GetName].</h2>
+
+<p>Button text key: <code>STH_tellarite_story.12.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Influence: Amount: at least 100</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I must say [Root.GetRulerTitle], I did not expect such... graciousness. I will convey the good news to [From.GetRulerTitle] [From.GetRulerName].</li>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Transfer Relic:</strong><ul>
+  <li>Target Country: Root.From</li>
+  <li>Country: Root</li>
+  <li>Relic: colAndor Scrolls</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"colAndorScrollsStolen"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.30.html">STH_tellarite_story.30</a> after 28 days</li>
+  <li><strong>The source:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Tellarian Technocracy</li>
+      <li>Modifier: Stolen colAndor Scrolls</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.26.html">STH_tellarite_story.26</a> after 10 days</li></ul></li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has communications with The root scope</li>
+      <li>Has communications with The root scope -&gt; The source</li>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same as The root scope</li>
+        <li>Is the same as The root scope -&gt; The source</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.27.html">STH_tellarite_story.27</a> after 10 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.26.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.26</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.27.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.27</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.30.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.30</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.11.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.11</code>) - via option 2 "We will assist our [From.GetSpeciesName] allies, of course."</li>
+</ul>
+
+<h2>Triggers (7)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.6.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.6</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.14.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.14</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.25.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.25</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.26.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.26</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.27.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.27</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.28.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.28</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.30.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.30</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 22 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.1.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.1</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.1.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.2.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.25.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.25</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.12.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.12</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

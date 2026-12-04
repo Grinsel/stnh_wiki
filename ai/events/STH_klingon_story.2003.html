@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Devastating Attack in Khitomer System - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2003.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Devastating Attack in Khitomer System</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_story.2003</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.html">Events &gt; STH_klingon_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.2003">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.2003</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_story</code> (faction: klingon, category: story, 88 events)</li>
+<li><strong>Title:</strong> Devastating Attack in Khitomer System (text key <code>STH_klingon_story.2003.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_khitomer1</code> (<a href="https://www.stnewhorizons.org/pictures/KhitomerPlanet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Chancellor [Root.GetRulerName] our defences in the Khitomer System have failed us, it appears that they have been sabotaged allowing a fleet of vessels through. Our warriors on the luna colonies have already perished at the hands of these cowardly fiends. Our experts say that cannot restore our defences and fleet coordination in time to prevent widespread losses. Should we call for aid or sacrifice our honourable warriors?</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Accept the offer.</li>
+<li>Reject the offer.</li>
+</ol>
+
+<h2>Option 1 of 2: Accept the offer.</h2>
+
+<p>Button text key: <code>STH_klingon_story.2003.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Log: "STH_klingon_story.2003: Khitomer - asked for help"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2004.html">STH_klingon_story.2004</a> after 3 days</li></ul></li></ul></li>
+<li>Apply opinion modifier <em>"opinion_khitomer_aid"</em> towards Target "rescueCountry"</li>
+<li>End Rivalry: Event Target:RescueCountry</li>
+<li><strong>Set Closed Borders:</strong><ul>
+  <li>Who: Event Target:RescueCountry</li>
+  <li>Status: <strong>no</strong></li>
+  <li>+5 Forced</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 80</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2004.html">Klingons call for aid</a> (<code>STH_klingon_story.2004</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Reject the offer.</h2>
+
+<p>Button text key: <code>STH_klingon_story.2003.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Log: "STH_klingon_story.2003: Khitomer - rejected help"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2007.html">STH_klingon_story.2007</a> after 28 days (random delay up to 3 days)</li>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2007.html">STH_klingon_story.2007</a> after 7 days</li></ul></li>
+  <li><strong>Set Closed Borders:</strong><ul>
+    <li>Who: Event Target:RescueCountry</li>
+    <li>Status: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2007.html">Khitomer: Arrived too late</a> (<code>STH_klingon_story.2007</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.html">Khitomer System under attack</a> (<code>STH_klingon_story.2001</code>) - via option 1 "Prepare to send the klingons aid.", option 2 "Leave the Klingons to deal with the situation."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2004.html">Klingons call for aid</a> (<code>STH_klingon_story.2004</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2007.html">Khitomer: Arrived too late</a> (<code>STH_klingon_story.2007</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2000.html">Khitomer System under attack</a> (<code>STH_klingon_story.2000</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2000.html">Khitomer System under attack</a> (<code>STH_klingon_story.2000</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.html">Khitomer System under attack</a> (<code>STH_klingon_story.2001</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2002.html">Khitomer System under attack</a> (<code>STH_klingon_story.2002</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2003.html">Devastating Attack in Khitomer System</a> (<code>STH_klingon_story.2003</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2004.html">Klingons call for aid</a> (<code>STH_klingon_story.2004</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2007.html">Khitomer: Arrived too late</a> (<code>STH_klingon_story.2007</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2005.html">Khitomer: Arrived too late</a> (<code>STH_klingon_story.2005</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2006.html">Khitomer: Arrived too late</a> (<code>STH_klingon_story.2006</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Broken Mirror - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.20.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Broken Mirror</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_mirror_invasion.20</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirror-invasion.html">Events &gt; STH_mirror_invasion</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&amp;selectedEvent=STH_mirror_invasion.20">https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&amp;selectedEvent=STH_mirror_invasion.20</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_mirror_invasion</code> (faction: mirror, category: misc, 44 events)</li>
+<li><strong>Title:</strong> Broken Mirror (text key <code>STH_mirror_invasion.20.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:mirror_universe_portal_system_1</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_MirrorUniverse1</code> (<a href="https://www.stnewhorizons.org/pictures/mirrorCrisis1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_mirror_invasion_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>[terran_empire_vanguard_leader.GetName]'s promise to restrict [terran_empire_vanguard_leader.GetHerHis] activities to scientific research appears to have been broken, as another series of high intensity zeta radiation bursts have been detected localised around the [mirror_universe_portal_system_1.GetName] black hole.</p>
+
+<p>The energies involved this time - coupled with unusual warp signatures from the system have prompted an urgent assessment of the situation in the area.</p>
+
+<p>A military expedition had been ordered, however a transmission from [terran_empire_vanguard_leader.GetName]'s ship near [mirror_universe_portal_system_1.GetName] singularity demanding a direct channel to [Root.GetRulerTitle] [Root.GetRulerName] has overshadowed matters.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"terran_empire_vanguard_leader_met"</em> is set</li>
+<li>Target "terran empire vanguard" exists</li>
+<li><strong>Target "terran empire vanguard":</strong><ul>
+  <li>Is Hostile: Root</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>[terran_empire_vanguard_leader.GetName]'s fleet in the [mirror_universe_portal_system_1.GetName] system appear to have been the catalyst for another series of high intensity zeta radiation bursts from the black hole.</p>
+
+<p>The energies involved this time - coupled with unusual warp signatures from the system have prompted an urgent assessment of the situation in the area.</p>
+
+<p>A military expedition had been ordered, however a transmission from [terran_empire_vanguard_leader.GetName]'s ship near [mirror_universe_portal_system_1.GetName] singularity demanding a direct channel to [Root.GetRulerTitle] [Root.GetRulerName] has overshadowed matters.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"terran_empire_vanguard_leader_met"</em> is set</li>
+<li>Target "terran empire vanguard" exists</li>
+<li><strong>Target "terran empire vanguard":</strong><ul>
+  <li><strong>Not:</strong> Is Hostile: Root</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>[mirror_universe_escapee.GetName]'s warning appears accurate, as another series of high intensity zeta radiation bursts have been detected localised around the [mirror_universe_portal_system_1.GetName] black hole.</p>
+
+<p>While no survey was conducted following the previous bursts, the energies involved this time - coupled with unusual warp signatures from the system have prompted an urgent assessment of the situation in the area.</p>
+
+<p>A military expedition had been ordered, however a transmission from a ship near the [mirror_universe_portal_system_1.GetName] singularity demanding a direct channel to [Root.GetRulerTitle] [Root.GetRulerName] has overshadowed matters.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"mirror_universe_crisis_escapee_met"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"terran_empire_vanguard_leader_met"</em> is set</li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Another series of high intensity zeta radiation bursts have been detected localised around the [mirror_universe_portal_system_1.GetName] black hole.</p>
+
+<p>While no survey was conducted following the previous bursts, the energies involved this time - coupled with unusual warp signatures from the system have prompted an urgent assessment of the situation in the area.</p>
+
+<p>An expedition had been ordered, however a transmission from a ship near the [mirror_universe_portal_system_1.GetName] singularity demanding a direct channel to [Root.GetRulerTitle] [Root.GetRulerName] has overshadowed matters.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"terran_empire_vanguard_leader_met"</em> is set</li>
+  <li>Country flag <em>"mirror_universe_crisis_escapee_met"</em> is set</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "terran empire vanguard" exists</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"mirror_universe_crisis_resolved_won"</em> is set</li>
+  <li>Country flag <em>"mirror_universe_crisis_full_invasion"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Establish Communications No Message: Event Target:Terran Empire Vanguard</li>
+<li>Set country flag <em>"mirror_universe_crisis_full_invasion"</em></li>
+<li>Remove Point Of Interest: Mirror Universe Fed Spawn 1</li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"mirror_universe_portal_system_1"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"invasionSystem"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> starbase exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create Starbase:</strong><ul>
+      <li>Size: Starbase (Level IV)</li>
+      <li>Owner: Event Target:Terran Empire Vanguard</li>
+      <li>Module: Shipyard</li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Starbase:</strong><ul>
+      <li>Set starbase size: <strong>Starbase (Level IV)</strong></li></ul></li></ul></li>
+  <li><strong>Spawn Planet:</strong><ul>
+    <li>Class: Class M-O (Temperate)</li>
+    <li><code>size = 20</code></li>
+    <li>+50 Orbit Distance</li>
+    <li>+30 Orbit Angle Offset</li>
+    <li><strong>Init Effect:</strong><ul>
+      <li>Set Carrier Flag: Terran Empire Vanguard Beach Head</li>
+      <li>Remember this globally as target <em>"terran_empire_vanguard_beach_head"</em></li>
+      <li><strong>Create Colony:</strong><ul>
+        <li>Owner: Event Target:Terran Empire Vanguard</li>
+        <li>Species: Event Target:Terran Empire Vanguard</li></ul></li>
+      <li>Configure Mirror Universe Beachhead: <strong>yes</strong></li>
+      <li>Rename to <strong>"Beach Head Alpha"</strong></li></ul></li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Explosion Particle Object</li>
+    <li>Location: Event Target:Terran Empire Vanguard Beach Head</li>
+    <li>+20 Duration</li>
+    <li>Use 3d Location: <strong>yes</strong></li>
+    <li><strong>Entity Offset:</strong><ul>
+      <li><code>min = 0</code></li>
+      <li><code>max = 0</code></li></ul></li>
+    <li><strong>Entity Offset Angle:</strong><ul>
+      <li><code>min = 0</code></li>
+      <li><code>max = 0</code></li></ul></li>
+    <li><strong>Entity Offset Height:</strong><ul>
+      <li><code>min = 0</code></li>
+      <li><code>max = 0</code></li></ul></li>
+    <li>Entity Scale To Size: <strong>yes</strong></li>
+    <li>+100 Scale</li></ul></li></ul></li>
+<li><strong>Target "terran empire vanguard":</strong><ul>
+  <li>Create Terran Empire Vanguard Ruler 1: <strong>yes</strong></li>
+  <li>Assign leader: Target "terran empire vanguard ruler"</li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "terran empire vanguard"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Science Ship</li></ul></li>
+      <li>Set Fleet Stance: Evasive</li>
+      <li>Set Location: Event Target:InvasionSystem.Starbase</li>
+      <li><strong>The owner:</strong><ul>
+        <li><strong>Create a new leader:</strong><ul>
+          <li>Class: Scientist</li>
+          <li>Sub Type: Survey</li>
+          <li>Name:</li>
+          <li>Species: Owner Species</li></ul></li></ul></li>
+      <li>Set Leader: Last Created Leader</li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "terran empire vanguard"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Construction Ship</li></ul></li>
+      <li>Set Fleet Stance: Evasive</li>
+      <li>Set Location: Event Target:InvasionSystem.Starbase</li></ul></li></ul></li>
+  <li>Create Terran Invasion Fleet 1: <strong>yes</strong></li>
+  <li>Apply modifier <strong>"Mirror Universe Supply Lines"</strong></li>
+  <li><strong>Every Owned Ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>The fleet exists</li>
+      <li><strong>The fleet:</strong><ul>
+        <li>Fleet flag <em>"mirror_universe_fed_fleet_vanguard_1"</em> is set</li></ul></li></ul></li>
+    <li>Rename to <strong>"Terran Vanguard Ship"</strong></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.92.html">STH_mirror_invasion.92</a> after 3 days</li>
+  <li><strong>Target "terran empire vanguard":</strong><ul>
+    <li>Set Country Type: Fail text</li>
+    <li>Set country flag <em>"terran_empire"</em></li>
+    <li>Remove country flag <em>"terran_empire_vanguard"</em></li>
+    <li>Remember this globally as target <em>"terran_empire"</em></li>
+    <li>Gain Energy Credits +10000, Minerals +10000, Alloys +10000, Supplies +5000, Dilithium +5000, Deuterium +5000, Trained Officers +5000</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>On screen.</li>
+</ol>
+
+<h2>Option 1 of 1: On screen.</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.20.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "terran empire vanguard leader" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.21.html">STH_mirror_invasion.21</a> after 2 days</li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.21.html">STH_mirror_invasion.21</a> after 2 days</li></ul></li>
+  <li>End event chain: <em>"mirror_invasion_fed_chain"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.21.html">Broken Mirror</a> (<code>STH_mirror_invasion.21</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.0.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.0</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1000.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.1000</code>) - via option 1 "Understood."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.21.html">Broken Mirror</a> (<code>STH_mirror_invasion.21</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.92.html"><code>STH_mirror_invasion.92</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1000.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.1000</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.20.html">Broken Mirror</a> (<code>STH_mirror_invasion.20</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>mirror_invasion_fed_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_MirrorUniverse1</code></li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_event_chains.txt</code></li>
+<li><strong>Other events referring to it (3):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.0.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.0</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.19.html">Broken Mirror</a> (<code>STH_mirror_invasion.19</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1000.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.1000</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>mirror_universe_crisis_full_invasion</code>, <code>terran_empire</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

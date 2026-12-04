@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Stone of Gol - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2032.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Stone of Gol</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relics_flavour.2032</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.html">Events &gt; STH_relics_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&amp;selectedEvent=STH_relics_flavour.2032">https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&amp;selectedEvent=STH_relics_flavour.2032</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relics_flavour</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Stone of Gol (text key <code>STH_relics_flavour.2032.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_stone_of_gol</code> (<a href="https://www.stnewhorizons.org/pictures/stone_of_gol.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_relics_flavour.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As the team arrives in the structure it is clear that it has been emptied in a hurry, with many personal items and machinery left behind.</p>
+
+<p>It seems the team was almost to the final room, but lacked the Vulcan knowledge on how to find and open the hidden doors. With the Vulcan Archeologist and the search team, the last part of the stone is found. As [Root.GetLeaderName] hands over the last part of the Stone of the Gol for the Vulcan Archaeologist to examine, they take it and assemble the ancient device - which remarkably begins to vibrate with power.</p>
+
+<p>The archaeologist turns to the team and demands surrender, or they will use the weapon against you!</p>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Strike first!</li>
+<li>Surrender.</li>
+<li>(Archaeologist OR Vulcan Only) The three symbols represent War, Death and Peace. You know what to do.</li>
+<li>(Romulan Only) Well done agent, excellent work.</li>
+</ol>
+
+<h2>Option 1 of 4: Strike first!</h2>
+
+<p>Button text key: <code>STH_relics_flavour.2032.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>75:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 25</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has <strong>Pacifist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 50</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 25</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Pacifist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 50</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2041.html">STH_relics_flavour.2041</a> after 2 days</li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 25</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has <strong>Militarist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 50</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has <strong>Fanatic Militarist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 25</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Militarist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 50</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Militarist</strong> ethic</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2042.html">STH_relics_flavour.2042</a> after 2 days</li></ul></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>End event chain: <em>"stone_of_gol_chain"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2041.html">Stone of Gol</a> (<code>STH_relics_flavour.2041</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2042.html">Stone of Gol</a> (<code>STH_relics_flavour.2042</code>)</li>
+</ul>
+
+<h2>Option 2 of 4: Surrender.</h2>
+
+<p>Button text key: <code>STH_relics_flavour.2032.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>75:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 25</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has <strong>Pacifist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 50</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 25</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Pacifist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 50</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2043.html">STH_relics_flavour.2043</a> after 2 days</li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 25</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has <strong>Militarist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 50</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has <strong>Fanatic Militarist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 25</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Militarist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 50</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Militarist</strong> ethic</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2044.html">STH_relics_flavour.2044</a> after 2 days</li></ul></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>End event chain: <em>"stone_of_gol_chain"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2043.html">Stone of Gol</a> (<code>STH_relics_flavour.2043</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2044.html">Stone of Gol</a> (<code>STH_relics_flavour.2044</code>)</li>
+</ul>
+
+<h2>Option 3 of 4: (Archaeologist OR Vulcan Only) The three symbols represent War, Death and Peace. You know what to do.</h2>
+
+<p>Button text key: <code>STH_relics_flavour.2032.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Has trait <strong>Archaeologist</strong> OR Is Species: Humanoid OR Leader flag <em>"jeanlucPicard"</em> is set OR Leader flag <em>"saavik"</em> is set OR Leader flag <em>"spock"</em> is set</li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"confederacy_of_surak"</em> is set OR Country flag <em>"vulcan_high_command"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2045.html">STH_relics_flavour.2045</a> after 2 days</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>End event chain: <em>"stone_of_gol_chain"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2045.html">Stone of Gol</a> (<code>STH_relics_flavour.2045</code>)</li>
+</ul>
+
+<h2>Option 4 of 4: (Romulan Only) Well done agent, excellent work.</h2>
+
+<p>Button text key: <code>STH_relics_flavour.2032.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"romulan_star_empire"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2046.html">STH_relics_flavour.2046</a> after 2 days</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>End event chain: <em>"stone_of_gol_chain"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2046.html">Stone of Gol</a> (<code>STH_relics_flavour.2046</code>)</li>
+</ul>
+
+<h2>Triggers (6)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2041.html">Stone of Gol</a> (<code>STH_relics_flavour.2041</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2042.html">Stone of Gol</a> (<code>STH_relics_flavour.2042</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2043.html">Stone of Gol</a> (<code>STH_relics_flavour.2043</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2044.html">Stone of Gol</a> (<code>STH_relics_flavour.2044</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2045.html">Stone of Gol</a> (<code>STH_relics_flavour.2045</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2046.html">Stone of Gol</a> (<code>STH_relics_flavour.2046</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2032.html">Stone of Gol</a> (<code>STH_relics_flavour.2032</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2032.html">Stone of Gol</a> (<code>STH_relics_flavour.2032</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2041.html">Stone of Gol</a> (<code>STH_relics_flavour.2041</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2042.html">Stone of Gol</a> (<code>STH_relics_flavour.2042</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2043.html">Stone of Gol</a> (<code>STH_relics_flavour.2043</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2044.html">Stone of Gol</a> (<code>STH_relics_flavour.2044</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2045.html">Stone of Gol</a> (<code>STH_relics_flavour.2045</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2046.html">Stone of Gol</a> (<code>STH_relics_flavour.2046</code>)</li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>stone_of_gol_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>stone_of_gol_clues</code> (goal 3)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_stone_of_gol</code></li>
+<li><strong>Source file:</strong> <code>STH_generic_event_chains.txt</code></li>
+<li><strong>Other events referring to it (4):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2001.html">Vulcan Archaeologist</a> (<code>STH_relics_flavour.2001</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2010.html">Stone of Gol</a> (<code>STH_relics_flavour.2010</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2021.html">Stone of Gol</a> (<code>STH_relics_flavour.2021</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2031.html">Stone of Gol</a> (<code>STH_relics_flavour.2031</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

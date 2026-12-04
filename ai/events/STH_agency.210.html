@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Heroes arrive to aid the fight - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_agency.210.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Heroes arrive to aid the fight</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_agency.210</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-agency.html">Events &gt; STH_agency</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_agency&amp;selectedEvent=STH_agency.210">https://www.stnewhorizons.org/events.html?namespace=STH_agency&amp;selectedEvent=STH_agency.210</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_agency</code> (faction: generic, category: misc, 41 events)</li>
+<li><strong>Title:</strong> Heroes arrive to aid the fight (text key <code>STH_agency.206.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federation_flag_32</code> (<a href="https://www.stnewhorizons.org/pictures/federation_flag_32.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_agency_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As promised the temporal portal brings forth a new fleet with one of the 32nd Century's greatest leaders. These fleets will be able to aid us in our war against the Andromedan Invaders.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"32"</em> is set</li>
+    <li><code>_united_federation_of_planets = true</code></li></ul></li>
+  <li>Spawn Future Ryn Fleet: <strong>yes</strong></li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Transfer ownership to: Target "united federation of planets"</li>
+    <li><strong>Every Owned Ship:</strong><ul>
+      <li>Apply modifier <strong>"32nd Century Ship"</strong></li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"32"</em> is set</li>
+      <li><code>_united_federation_of_planets = true</code></li></ul></li>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader flag <em>"32"</em> is set</li>
+        <li><code>_ryn = true</code></li></ul></li>
+      <li>Remember this as target <em>"32"</em></li>
+      <li><code>_ryn = true</code></li>
+      <li>Transfer ownership to: The root scope</li></ul></li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Fleet flag <em>"32"</em> is set</li>
+      <li><code>_ryn = true</code></li></ul></li>
+    <li>Assign leader: Target "32 osyraa"</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.205.html">Heroes from the Future</a> (<code>STH_agency.205</code>) - via option 5 "Recruit Ryn."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 11.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.201.html">32nd Century Starfleet Outpost</a> (<code>STH_agency.201</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.205.html">Heroes from the Future</a> (<code>STH_agency.205</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.210.html">Heroes arrive to aid the fight</a> (<code>STH_agency.210</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

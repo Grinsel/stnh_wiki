@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Friday's Child - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Friday's Child</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_fridayschild.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-fridayschild.html">Events &gt; STH_fridayschild</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_fridayschild&amp;selectedEvent=STH_fridayschild.2">https://www.stnewhorizons.org/events.html?namespace=STH_fridayschild&amp;selectedEvent=STH_fridayschild.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_fridayschild</code> (faction: generic, category: anomaly, 9 events)</li>
+<li><strong>Title:</strong> Friday's Child (text key <code>STH_fridayschild.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_alien_planet</code> (<a href="https://www.stnewhorizons.org/pictures/alien_planet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_FridaysChild.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our long range scans have picked up an impressive supply of the mineral Topaline on the planet Capella IV. The planet is occupied by the primitive Capellan Tribes who have a complex set of Taboos and are quick to anger. The Capellans have had contact with space faring civilisations for many years now, yet have chosen to maintain their lifestyle.</p>
+
+<p>We have been asked to dispatch a ship to secure this source of Topaline.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"fridays_child_started"</em></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Capella</li></ul></li>
+  <li>Remember this as target <em>"planet_capella"</em></li></ul></li>
+<li><strong>Random Neighbor Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a normal country</li>
+    <li>Is independent</li>
+    <li><strong>Any one of:</strong><ul>
+      <li>Has <strong>Militarist</strong> ethic</li>
+      <li>Has <strong>Fanatic Authoritarian</strong> ethic</li>
+      <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+      <li>Has <strong>Authoritarian</strong> ethic</li>
+      <li>Has <strong>Fanatic Authoritarian</strong> ethic</li>
+      <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+      <li>Has <strong>Xenophobe</strong> ethic</li></ul></li></ul></li>
+  <li>Set country flag <em>"fridays_child_rival"</em></li>
+  <li>Remember this as target <em>"fridays_child_rival"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Secure the Topaline.</li>
+<li>Secure the Topaline.</li>
+<li>This is too much hassle.</li>
+</ol>
+
+<h2>Option 1 of 3: Secure the Topaline.</h2>
+
+<p>Button text key: <code>STH_fridayschild.2.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Friday's Child</li>
+  <li>Location: Event Target:Planet Capella</li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Secure the Topaline.</h2>
+
+<p>Button text key: <code>STH_fridayschild.2.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Science Ship</strong></li>
+    <li>The leader exists</li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>20:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has Total Skill: at least 3</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has Total Skill: at least 5</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has trait <strong>Spark of Genius</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has trait <strong>Expertise: Voidcraft</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.4.html">STH_fridayschild.4</a> after 3 days</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has Total Skill: at most 3</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has trait <strong>Mad Doctor</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has trait <strong>Spark of Insanity</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has trait <strong>Spark of Madness</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.3.html">STH_fridayschild.3</a> after 3 days</li></ul></li>
+    <li><strong>5:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.9.html">STH_fridayschild.9</a> after 3 days</li></ul></li>
+    <li><strong>5:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.10.html">STH_fridayschild.10</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.3.html">Friday's Child</a> (<code>STH_fridayschild.3</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.4.html">Friday's Child The Coup</a> (<code>STH_fridayschild.4</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.9.html">Friday's Child Lost the Topaline</a> (<code>STH_fridayschild.9</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.10.html">Friday's Child Secured the Topaline</a> (<code>STH_fridayschild.10</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: This is too much hassle.</h2>
+
+<p>Button text key: <code>STH_fridayschild.2.b</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.1.html"><code>STH_fridayschild.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.3.html">Friday's Child</a> (<code>STH_fridayschild.3</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.4.html">Friday's Child The Coup</a> (<code>STH_fridayschild.4</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.9.html">Friday's Child Lost the Topaline</a> (<code>STH_fridayschild.9</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.10.html">Friday's Child Secured the Topaline</a> (<code>STH_fridayschild.10</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 11 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.1.html"><code>STH_fridayschild.1</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.1.html"><code>STH_fridayschild.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.2.html">Friday's Child</a> (<code>STH_fridayschild.2</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.10.html">Friday's Child Secured the Topaline</a> (<code>STH_fridayschild.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.3.html">Friday's Child</a> (<code>STH_fridayschild.3</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.4.html">Friday's Child The Coup</a> (<code>STH_fridayschild.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.9.html">Friday's Child Lost the Topaline</a> (<code>STH_fridayschild.9</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.5.html"><code>STH_fridayschild.5</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.6.html">Saved the Child</a> (<code>STH_fridayschild.6</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.7.html">Failed to save the Child</a> (<code>STH_fridayschild.7</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.35.html">Young Capellan Hero</a> (<code>STH_hero_leader.35</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.36.html">Capellan graduates with honours</a> (<code>STH_hero_leader.36</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fridays_child_rival</code>, <code>fridays_child_started</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

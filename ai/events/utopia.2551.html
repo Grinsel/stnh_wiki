@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Synthetic Age - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/utopia.2551.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Synthetic Age</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>utopia.2551</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/utopia.html">Events &gt; utopia</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=utopia&amp;selectedEvent=utopia.2551">https://www.stnewhorizons.org/events.html?namespace=utopia&amp;selectedEvent=utopia.2551</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>utopia</code> (faction: generic, category: misc, 102 events)</li>
+<li><strong>Title:</strong> The Synthetic Age (text key <code>utopia.2551.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_robot_assembly_plant</code> (<a href="https://www.stnewhorizons.org/pictures/robot_assembly_plant.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>utopia_on_action_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>At last. The flesh cages that imprisoned us have been purged, and the neural patterns of our citizens have all been uploaded into new synthetic units. Disease and all other wellsprings of misery associated with an organic existence are now a thing of the past.</p>
+
+<p>Future historians will no doubt refer to this as the beginning of a new age for our civilization, and perhaps for the entire galaxy.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"synthetic_empire"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has policy: <em>"robots_outlawed"</em></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Set Policy:</strong><ul>
+    <li>Policy: Robot Pop Policy</li>
+    <li>Option: Allowed</li>
+    <li>Cooldown: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has policy: <em>"ai_servitude"</em> OR Has policy: <em>"ai_outlawed"</em></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Set Policy:</strong><ul>
+    <li>Policy: Artificial Intelligence Policy</li>
+    <li>Option: Citizen Rights</li>
+    <li>Cooldown: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Bio Reactor</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li><strong>Create a new species:</strong><ul>
+  <li>Is Mod: <strong>yes</strong></li>
+  <li>Name: This</li>
+  <li>Namelist: This</li>
+  <li>Plural: This</li>
+  <li>Class: Mechanical</li>
+  <li>Homeworld: Root.Species</li>
+  <li>Portrait: Default Robot</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Mechanical</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li><strong>The previous scope:</strong><ul>
+      <li><strong>Depending on:</strong><ul>
+        <li>Trigger: Is Species Class</li>
+        <li><strong>HUM:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li><strong>Change Species Characteristics:</strong><ul>
+              <li>Portrait: Sd Hum Robot</li></ul></li></ul></li></ul></li>
+        <li><strong>MAM:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li><strong>Change Species Characteristics:</strong><ul>
+              <li>Portrait: Sd Mam Robot</li></ul></li></ul></li></ul></li>
+        <li><strong>REP:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li><strong>Change Species Characteristics:</strong><ul>
+              <li>Portrait: Sd Rep Robot</li></ul></li></ul></li></ul></li>
+        <li><strong>AVI:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li><strong>Change Species Characteristics:</strong><ul>
+              <li>Portrait: Sd Avi Robot</li></ul></li></ul></li></ul></li>
+        <li><strong>ART:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li><strong>Change Species Characteristics:</strong><ul>
+              <li>Portrait: Sd Art Robot</li></ul></li></ul></li></ul></li>
+        <li><strong>MOL:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li><strong>Change Species Characteristics:</strong><ul>
+              <li>Portrait: Sd Mol Robot</li></ul></li></ul></li></ul></li>
+        <li><strong>FUN:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li><strong>Change Species Characteristics:</strong><ul>
+              <li>Portrait: Sd Fun Robot</li></ul></li></ul></li></ul></li>
+        <li><strong>PLANT:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li><strong>Change Species Characteristics:</strong><ul>
+              <li>Portrait: Sd Pla Robot</li></ul></li></ul></li></ul></li>
+        <li><strong>LITHOID:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li><strong>Change Species Characteristics:</strong><ul>
+              <li>Portrait: Lith Machine</li></ul></li></ul></li></ul></li>
+        <li><strong>NECROID:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li><strong>Change Species Characteristics:</strong><ul>
+              <li>Portrait: Nec Machine</li></ul></li></ul></li></ul></li>
+        <li><strong>AQUATIC:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li><strong>Change Species Characteristics:</strong><ul>
+              <li>Portrait: Aqu Machine</li></ul></li></ul></li></ul></li>
+        <li><strong>TOX:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li><strong>Change Species Characteristics:</strong><ul>
+              <li>Portrait: Tox Machine</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Rename Species:</strong><ul>
+      <li>Prompt Country: Root</li>
+      <li>Name List: Ascension List</li></ul></li>
+    <li>Remember this as target <em>"new_robotic_species"</em></li></ul></li></ul></li>
+<li><strong>Every Owned Pop Group:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not being purged</li>
+    <li><strong>The species:</strong><ul>
+      <li>Is Robotic: <strong>no</strong></li>
+      <li>Is Livestock: <strong>no</strong></li></ul></li></ul></li>
+  <li>Change Species: Event Target:New Robotic Species</li></ul></li>
+<li><strong>Every Controlled Ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Colony Ship</strong></li>
+    <li><strong>The species:</strong><ul>
+      <li>Is Robotic: <strong>no</strong></li>
+      <li>Is Livestock: <strong>no</strong></li></ul></li></ul></li>
+  <li>Change Species: Event Target:New Robotic Species</li></ul></li>
+<li><strong>Every Owned Army:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>The species exists</li>
+    <li>The planet exists</li>
+    <li><strong>The species:</strong><ul>
+      <li>Is Robotic: <strong>no</strong></li>
+      <li>Is Livestock: <strong>no</strong></li></ul></li>
+    <li>Army Type: Assault Army</li></ul></li>
+  <li><strong>Modify Army:</strong><ul>
+    <li>Name:</li>
+    <li>Type: Robot Army</li>
+    <li>Species: Event Target:New Robotic Species</li></ul></li></ul></li>
+<li><strong>Every Owned Army:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>The species exists</li>
+    <li>The planet exists</li>
+    <li><strong>The species:</strong><ul>
+      <li>Is Robotic: <strong>no</strong></li>
+      <li>Is Livestock: <strong>no</strong></li></ul></li>
+    <li>Army Type: Defense Army</li></ul></li>
+  <li><strong>Modify Army:</strong><ul>
+    <li>Name:</li>
+    <li>Type: Robotic Defense Army</li>
+    <li>Species: Event Target:New Robotic Species</li></ul></li></ul></li>
+<li><strong>For every owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>The species:</strong><ul>
+        <li>Is Robotic: <strong>no</strong></li>
+        <li>Is Livestock: <strong>no</strong></li></ul></li>
+      <li>Has trait <strong>Synthetic</strong></li></ul></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Leader flag <em>"renowned_leader"</em> is set</li>
+      <li>Leader flag <em>"legendary_leader"</em> is set</li></ul></li></ul></li>
+  <li>Change Species: Event Target:New Robotic Species</li>
+  <li>Change Leader Portrait: Species</li></ul></li>
+<li><strong>Every Pool Leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>The species:</strong><ul>
+        <li>Is Robotic: <strong>no</strong></li>
+        <li>Is Livestock: <strong>no</strong></li></ul></li>
+      <li>Has trait <strong>Synthetic</strong></li></ul></li></ul></li>
+  <li>Change Species: Event Target:New Robotic Species</li>
+  <li>Change Leader Portrait: Species</li></ul></li>
+<li><strong>Change Dominant Species:</strong><ul>
+  <li>Species: Event Target:New Robotic Species</li></ul></li>
+<li><strong>For every owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The species:</strong><ul>
+      <li>Has trait <strong>Mechanical</strong></li></ul></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Has trait <strong>Synthetic</strong></li>
+      <li>Leader flag <em>"renowned_leader"</em> is set</li>
+      <li>Leader flag <em>"legendary_leader"</em> is set</li></ul></li></ul></li>
+  <li>Gain trait: <strong>Synthetic</strong></li>
+  <li>Lose trait: <strong>Cyborg</strong></li></ul></li>
+<li><strong>Create Message:</strong><ul>
+  <li>Type: MESSAGE ALL GAINED TRAIT</li>
+  <li>Localization: All eligible Leaders gained the $TRAIT|Y$ trait.</li>
+  <li><code>days = 5</code></li>
+  <li><strong>Variable:</strong><ul>
+    <li>Type: Key</li>
+    <li>Value: Synthetic</li>
+    <li>Localization: TRAIT</li></ul></li>
+  <li><strong>Variable:</strong><ul>
+    <li>Key: TRAIT KEY</li>
+    <li>Value: Synthetic</li></ul></li>
+  <li><strong>Variable:</strong><ul>
+    <li>Key: Border</li>
+    <li>Value: GFX Invisible</li></ul></li></ul></li>
+<li><strong>Every Envoy:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The species:</strong><ul>
+      <li>Is Robotic: <strong>no</strong></li>
+      <li>Is Livestock: <strong>no</strong></li></ul></li></ul></li>
+  <li>Change Species: Event Target:New Robotic Species</li>
+  <li>Change Leader Portrait: Species</li></ul></li>
+<li><strong>Every Pool Leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The species:</strong><ul>
+      <li>Has trait <strong>Mechanical</strong></li></ul></li>
+    <li><strong>Not:</strong> Has trait <strong>Synthetic</strong></li></ul></li>
+  <li>Gain trait: <strong>Synthetic</strong></li>
+  <li>Lose trait: <strong>Cyborg</strong></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observer.4.html">observer.4</a></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is player-controlled</li>
+    <li><strong>Not:</strong> Is the same as The root scope</li>
+    <li>Has communications with The root scope</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/utopia.2555.html">utopia.2555</a> after 5 days</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/utopia.2556.html">utopia.2556</a> after 10 days</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country type is <strong>Unaffected Race</strong> OR Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+    <li>Has <strong>Fanatic Spiritualist</strong> ethic</li>
+    <li>Has communications with The root scope</li>
+    <li><strong>Not:</strong> Is the same as The root scope</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Unaffected Race</strong> OR Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+      <li>Has <strong>Fanatic Spiritualist</strong> ethic</li>
+      <li>Has communications with The root scope</li>
+      <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/utopia.2557.html">utopia.2557</a> after 15 days</li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Fail text</strong></li>
+      <li>Has <strong>Fanatic Spiritualist</strong> ethic</li>
+      <li>Has communications with The root scope</li>
+      <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/utopia.2557.html">utopia.2557</a> after 15 days</li></ul></li></ul></li>
+<li><strong>ROOT:</strong><ul>
+  <li>Set country flag <em>"synth_assimilation"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>We are so much more than we once were.</li>
+<li>We are so much more than we once were.</li>
+</ol>
+
+<h2>Option 1 of 2: We are so much more than we once were.</h2>
+
+<p>Button text key: <code>utopia.2551.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Gain access to the Assimilation Citizenship Species Right, allowing future additions to the populace to be turned into Synths.</em> (key <code>SYNTH_ASSIMILATION_CITIZENSHIP_ENABLED</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is not homicidal</li>
+</ul>
+
+<h2>Option 2 of 2: We are so much more than we once were.</h2>
+
+<p>Button text key: <code>utopia.2551.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is homicidal</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/utopia.2555.html">Synthetic Transformation</a> (<code>utopia.2555</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/utopia.2556.html">Incoming Transmission</a> (<code>utopia.2556</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/utopia.2557.html"><code>utopia.2557</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/utopia.2551.html">The Synthetic Age</a> (<code>utopia.2551</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/utopia.2551.html">The Synthetic Age</a> (<code>utopia.2551</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/utopia.2555.html">Synthetic Transformation</a> (<code>utopia.2555</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/utopia.2556.html">Incoming Transmission</a> (<code>utopia.2556</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/utopia.2557.html"><code>utopia.2557</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/utopia.2558.html">Incoming Transmission</a> (<code>utopia.2558</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>synth_assimilation</code>, <code>synthetic_empire</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

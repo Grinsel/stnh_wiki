@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Sundering - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.500.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Sundering</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_romulan_story.500</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-romulan-story.html">Events &gt; STH_romulan_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&amp;selectedEvent=STH_romulan_story.500">https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&amp;selectedEvent=STH_romulan_story.500</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_romulan_story</code> (faction: romulan, category: story, 33 events)</li>
+<li><strong>Title:</strong> The Sundering (text key <code>STH_romulan_story.500.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_MirrorUniverse1</code> (<a href="https://www.stnewhorizons.org/pictures/mirrorCrisis1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_romulan_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The [Root.GetName] has entered the [From.GetName] system, a location that had become synonymous with dread following the Sundering with Vulcan hundreds of years prior.</p>
+
+<p>While eighteen ships left Vulcan only seven found their way to Romulus with just as many being lost following the collapse of [From.GetName] into a blackhole as they journeyed across the system at sublight speeds.</p>
+
+<p>There may be value in studying the region near the event horizon, just in case any traces of the ancient colony ships remain.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Target "corillian remnant country" exists</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The [Root.GetName] has entered the [From.GetName] system, a location that had become synonymous with dread following the Sundering with Vulcan hundreds of years prior.</p>
+
+<p>While eighteen ships left Vulcan only seven found their way to Romulus with just as many being lost following the collapse of [From.GetName] into a blackhole as they journeyed across the system at sublight speeds.</p>
+
+<p>There may be value in studying the region near the event horizon, just in case any traces of the ancient colony ships remain.</p>
+
+<p>Disturbing the sombre mood on the [Root.GetName]'s bridge, sensors report the detection of a small armada of vessels. They appear to be of a configuration consistent with the Stellar Kingdom of Corill, whose population were annihilated by the [Root.Owner.GetName] centuries prior.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "corillian remnant country" exists</li>
+<li><strong>Target "corillian remnant country":</strong><ul>
+  <li><strong>For any owned fleet where:</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li>Is the same as The root scope -&gt; The source</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Star flag <em>"198"</em> is set</li>
+  <li><code>_eridani = true</code></li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li>
+  <li><strong>Not:</strong> Global flag <em>"relicsOfTheSundering"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"relicsOfTheSundering"</em></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>+198 Has Carrier Flag</li>
+      <li><code>_eridani_black_hole = true</code></li></ul></li>
+    <li>Remember this as target <em>"198"</em></li>
+    <li><code>_eridani_black_hole = true</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Intriguing.</li>
+<li>Battlestations!</li>
+</ol>
+
+<h2>Option 1 of 2: Intriguing.</h2>
+
+<p>Button text key: <code>STH_romulan_story.500.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "corillian remnant country" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "corillian remnant country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Begin event chain:</strong><ul>
+    <li>Event Chain: Relics Of The Sundering Chain</li>
+    <li><strong>Target:</strong> this</li></ul></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Relics of the Sundering</li>
+    <li>Location: Event Target:198 Eridani Black Hole</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Battlestations!</h2>
+
+<p>Button text key: <code>STH_romulan_story.500.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "corillian remnant country" exists</li>
+<li><strong>Target "corillian remnant country":</strong><ul>
+  <li><strong>For any owned fleet where:</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li>Is the same as The root scope -&gt; The source</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "corillian remnant country" exists</li>
+<li><strong>Target "corillian remnant country":</strong><ul>
+  <li><strong>For any owned fleet where:</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li>Is the same as The root scope -&gt; The source</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.501.html">STH_romulan_story.501</a></li>
+    <li>Establish Communications No Message: Event Target:Corillian Remnant Country</li></ul></li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Begin event chain:</strong><ul>
+    <li>Event Chain: Relics Of The Sundering Chain</li>
+    <li><strong>Target:</strong> this</li></ul></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Relics of the Sundering</li>
+    <li>Location: Event Target:198 Eridani Black Hole</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.501.html">Corillian Remnant</a> (<code>STH_romulan_story.501</code>)</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_entering_system_first_time</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_first_contact.1001.html"><code>STH_first_contact.1001</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.501.html">Corillian Remnant</a> (<code>STH_romulan_story.501</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_first_contact.1001.html"><code>STH_first_contact.1001</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_first_contact.1001.html"><code>STH_first_contact.1001</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.500.html">The Sundering</a> (<code>STH_romulan_story.500</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.501.html">Corillian Remnant</a> (<code>STH_romulan_story.501</code>)</li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>relics_of_the_sundering_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>relics_of_the_sundering_chain_ships</code> (goal )</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_MirrorUniverse1</code></li>
+<li><strong>Source file:</strong> <code>STH_romulan_event_chains.txt</code></li>
+<li><strong>Other events referring to it (16):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.510.html">Relics of the Sundering</a> (<code>STH_romulan_story.510</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.511.html">Relics of the Sundering</a> (<code>STH_romulan_story.511</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.512.html">Relics of the Sundering</a> (<code>STH_romulan_story.512</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.520.html">Relics of the Sundering</a> (<code>STH_romulan_story.520</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.521.html">Relics of the Sundering</a> (<code>STH_romulan_story.521</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.522.html">Relics of the Sundering</a> (<code>STH_romulan_story.522</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.530.html">Relics of the Sundering</a> (<code>STH_romulan_story.530</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.531.html">Relics of the Sundering</a> (<code>STH_romulan_story.531</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.532.html">Relics of the Sundering</a> (<code>STH_romulan_story.532</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.540.html">Relics of the Sundering</a> (<code>STH_romulan_story.540</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.541.html">Relics of the Sundering</a> (<code>STH_romulan_story.541</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.542.html">Relics of the Sundering</a> (<code>STH_romulan_story.542</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.550.html">Relics of the Sundering</a> (<code>STH_romulan_story.550</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.551.html">Relics of the Sundering</a> (<code>STH_romulan_story.551</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.552.html">Relics of the Sundering</a> (<code>STH_romulan_story.552</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.600.html">Relics of the Sundering</a> (<code>STH_romulan_story.600</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>relicsOfTheSundering</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

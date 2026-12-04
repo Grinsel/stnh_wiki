@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Greetings from the Think Tank - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_caretaker.82.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Greetings from the Think Tank</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_caretaker.82</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.html">Events &gt; STH_caretaker</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.82">https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.82</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_caretaker</code> (faction: generic, category: misc, 137 events)</li>
+<li><strong>Title:</strong> Greetings from the Think Tank (text key <code>STH_caretaker.82.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>ethic_spaceship_room</code> (<a href="https://www.stnewhorizons.org/pictures/ethic_spaceship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_caretaker_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Greetings [root.GetName], we are the the collective known as the Think Tank, we have followed your ship through this sector and using our advanced cloaking technology we have remained hidden, observing your struggles and looking for a sign of something that may be of interest to us. We see that your species is intelligent and resourceful and to have survived an attack from the Undine peaks our interest. The species that you encountered go by many names - the Undine to most, Species 8472 to some, but to all they are a deadly foe - who seek out nothing but the destruction of anyone they encounter. But Human, this is of little interest to us, we seek only what is rare and of value ... knowledge. If you can share something of value to us, we will help you through this dangerous territory, does this sound like a fair trade human?</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Greetings [root.GetName], we are the the collective known as the Think Tank, we have followed your ship through this sector and using our advanced cloaking technology we have remained hidden, observing your struggles and looking for a sign of something that may be of interest to us. We see that your species is uniquely cunning and deceptive and that you managed to have survived an attack from the Undine peaks our interest. The species that you encountered goes by many names - the Undine to most, Species 8472 to some, but to all they are a deadly foe - who seek out nothing but the destruction of anyone they encounter. But Romulan, your struggles are of little concern to us, we seek knowledge, science and the unknown. If you can share something of value to us, we will help you through this dangerous territory, does this sound like a fair trade ?</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Greetings [root.GetName], we are the the collective known as the Think Tank, we have followed your ship through this sector and using our advanced cloaking technology we have remained hidden, we are continually amazed that you have made it this far and although we suspect luck or brute force we suspect there maybe something we have missed in your ship and crew. We see that your species is devious and resilient and to have survived an attack from the Undine peaks our interest. The species that you encountered go by many names - the Undine to most, Species 8472 to some, but to all they are a deadly foe - who seek out nothing but the destruction of anyone they encounter. But Gul Evek, this is of little interest to us, we seek only what is rare and of value ... knowledge. If you can share something of value to us, we will help you through this dangerous territory, does this sound like a fair trade or shall we explain it slower?</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>We have a cure to the Undine infection.</li>
+<li>Our Science Officer is exceptional and worthy of a higher calling.</li>
+<li>We have nothing to offer you.</li>
+</ol>
+
+<h2>Option 1 of 3: We have a cure to the Undine infection.</h2>
+
+<p>Button text key: <code>STH_caretaker.82.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Give up Undine Virus Cure.</em> (key <code>STH_caretaker.82.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"VOY_undine_cure"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"VOY_thinktank_accept"</em></li>
+<li>Remove country flag <em>"VOY_undine_cure"</em></li>
+<li><strong>The owner:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.83.html">STH_caretaker.83</a> after 2 days (random delay up to 1 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.83.html">The Scorpion - The escape</a> (<code>STH_caretaker.83</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>VOY_thinktank_accept</code></p>
+
+<h2>Option 2 of 3: Our Science Officer is exceptional and worthy of a higher calling.</h2>
+
+<p>Button text key: <code>STH_caretaker.82.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Hand over your science offer, but keep the cure.</em> (key <code>STH_caretaker.82.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"VOY_undine_cure"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"VOY_thinktank_accept"</em></li>
+<li>Set country flag <em>"VOY_crew_science_dead"</em></li>
+<li><strong>The owner:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.83.html">STH_caretaker.83</a> after 2 days (random delay up to 1 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.83.html">The Scorpion - The escape</a> (<code>STH_caretaker.83</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>VOY_crew_science_dead</code>, <code>VOY_thinktank_accept</code></p>
+
+<h2>Option 3 of 3: We have nothing to offer you.</h2>
+
+<p>Button text key: <code>STH_caretaker.82.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>Accept the risk and harder choice, battle on without sacrificing the cure or officer.</em> (key <code>STH_caretaker.82.c.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"VOY_thinktank_reject"</em></li>
+<li><strong>The owner:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.84.html">STH_caretaker.84</a> after 2 days (random delay up to 1 days)</li></ul></li>
+<li>Set variable <em>"voyaging_leader_health"</em> = -20</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.84.html">The Scorpion - The escape</a> (<code>STH_caretaker.84</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>VOY_thinktank_reject</code></p>
+
+<h2>Triggered By (4)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.76.html">A Derelict Ship</a> (<code>STH_caretaker.76</code>) - via option 1 "OK."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.79.html">Science Officer's death</a> (<code>STH_caretaker.79</code>) - via option 1 "Understood."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.80.html">Security Officer's death</a> (<code>STH_caretaker.80</code>) - via option 1 "Understood."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.81.html">A cure at last</a> (<code>STH_caretaker.81</code>) - via option 1 "On screen."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.83.html">The Scorpion - The escape</a> (<code>STH_caretaker.83</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.84.html">The Scorpion - The escape</a> (<code>STH_caretaker.84</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 151 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>); this event is at depth 14.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.11.html">Aunt Adah's Farm</a> (<code>STH_caretaker.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.13.html">An intervention</a> (<code>STH_caretaker.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.14.html">A debt that can never be repaid</a> (<code>STH_caretaker.14</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.15.html"><code>STH_caretaker.15</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.16.html">Incoming Transmission from [delta_quadrant_hostile_1.GetSpeciesName].</a> (<code>STH_caretaker.16</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.17.html"><code>STH_caretaker.17</code></a></li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.18.html">The adventure continues</a> (<code>STH_caretaker.18</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.40.html">Basics</a> (<code>STH_caretaker.40</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.73.html">The next adventure awaits</a> (<code>STH_caretaker.73</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.74.html">North West Passage</a> (<code>STH_caretaker.74</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.75.html">A Derelict Ship</a> (<code>STH_caretaker.75</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.76.html">A Derelict Ship</a> (<code>STH_caretaker.76</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.82.html">Greetings from the Think Tank</a> (<code>STH_caretaker.82</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>VOY_crew_science_dead</code>, <code>VOY_thinktank_accept</code>, <code>VOY_thinktank_reject</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Special Project Completed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/observation.1502.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Special Project Completed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>observation.1502</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/observation.html">Events &gt; observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.1502">https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.1502</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>observation</code> (faction: generic, category: misc, 105 events)</li>
+<li><strong>Title:</strong> Special Project Completed (text key <code>PROJECT_COMPLETE</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:pre_ftl_planet</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_landing_ship</code> (<a href="https://www.stnewhorizons.org/pictures/landing_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>observation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [Root.GetName] has finished its scientific mission to [pre_ftl_planet.GetName]. Sweeping in low over the ground at night, shuttles from the Science Ship used EMP pulses to disable the archaic combustion vehicles used by the [GetPreFTLLowerPlural]. Their occupants were then sedated and collected, while other away teams acquired samples by dissecting some of the local cattle.</p>
+
+<p>Our mission appears to have gone largely unnoticed by the [pre_ftl_planet.GetPlanetHabitat]'s population, despite a few reports of "unexplained lights" and an incident where one of our shuttle crews deliberately used their thrusters to create circular patterns in a crop field. They have been reprimanded.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>A job well done.</li>
+</ol>
+
+<h2>Option 1 of 1: A job well done.</h2>
+
+<p>Button text key: <code>observation.1502.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Society Research</li>
+    <li><code>value = 24</code></li>
+    <li><code>min = 500</code></li>
+    <li><code>max = 1000000</code></li></ul></li></ul></li>
+<li><strong>FROMFROMFROM -&gt; The owner:</strong><ul>
+  <li>+5 Add Awareness</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>FROMFROMFROM -&gt; The owner:</strong><ul>
+    <li><strong>Random Situation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Situation Type: Technological Progression</li></ul></li>
+      <li>Remove Situation Flag: Has Ongoing Observation Event Chain</li></ul></li>
+    <li><strong>The capital planet -&gt; Observation Outpost:</strong><ul>
+      <li>Set Event Locked: <strong>no</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

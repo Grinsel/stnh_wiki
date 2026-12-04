@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[pre_ftl_planet.GetName]: Task Force Activities - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/observation.1102.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[pre_ftl_planet.GetName]: Task Force Activities</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>observation.1102</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/observation.html">Events &gt; observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.1102">https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.1102</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>observation</code> (faction: generic, category: misc, 105 events)</li>
+<li><strong>Title:</strong> [pre_ftl_planet.GetName]: Task Force Activities (text key <code>observation.1102.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:pre_ftl_planet</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_colony_settlement</code> (<a href="https://www.stnewhorizons.org/pictures/colony_settlement.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>observation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Reconnaissance footage taken by our Observation Post above [pre_ftl_planet.GetName] has confirmed the construction of several new military bases and radar facilities on the [pre_ftl_planet.GetPlanetHabitat]'s surface, all under the control of the supranational anti-alien task force recently founded by the [pre_ftl_country.GetSpeciesNamePlural].</p>
+
+<p>We are seeing an unprecedented level of cooperation between their nation states, and our abduction flights are now being routinely intercepted by atmospheric fighters belonging to this force. Despite our technological edge, their sheer numbers have enabled them to bring down several of our abduction shuttles!</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This will impair our aggressive observation activities.</li>
+</ol>
+
+<h2>Option 1 of 1: This will impair our aggressive observation activities.</h2>
+
+<p>Button text key: <code>observation.1102.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>33:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li><strong>Target "pre ftl country":</strong><ul>
+          <li>Is Xenophobe OR Is Militarist</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.1</code></li>
+        <li><strong>Target "pre ftl planet.observation outpost":</strong><ul>
+          <li>Is Cloaked: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.1103.html">observation.1103</a> after 900 days (random delay up to 1800 days)</li></ul></li>
+    <li><strong>33:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.1105.html">observation.1105</a> after 900 days (random delay up to 1800 days)</li></ul></li>
+    <li><strong>33:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li><strong>Target "pre ftl country":</strong><ul>
+          <li>Is Xenophile OR Is Pacifist</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.1104.html">observation.1104</a> after 900 days (random delay up to 1800 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.1103.html">[pre_ftl_planet.GetName]: Observation Post Lost</a> (<code>observation.1103</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.1104.html">[pre_ftl_planet.GetName]: Task Force Disbanded</a> (<code>observation.1104</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.1105.html">[pre_ftl_planet.GetName]: Surgical Strike</a> (<code>observation.1105</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.1101.html">[pre_ftl_planet.GetName]: Anti-Alien Task Force</a> (<code>observation.1101</code>) - via option 1 "Disconcerting."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.1103.html">[pre_ftl_planet.GetName]: Observation Post Lost</a> (<code>observation.1103</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.1104.html">[pre_ftl_planet.GetName]: Task Force Disbanded</a> (<code>observation.1104</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.1105.html">[pre_ftl_planet.GetName]: Surgical Strike</a> (<code>observation.1105</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/observation.1100.html"><code>observation.1100</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/observation.1100.html"><code>observation.1100</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.1101.html">[pre_ftl_planet.GetName]: Anti-Alien Task Force</a> (<code>observation.1101</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/observation.1102.html">[pre_ftl_planet.GetName]: Task Force Activities</a> (<code>observation.1102</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/observation.1103.html">[pre_ftl_planet.GetName]: Observation Post Lost</a> (<code>observation.1103</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/observation.1104.html">[pre_ftl_planet.GetName]: Task Force Disbanded</a> (<code>observation.1104</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/observation.1105.html">[pre_ftl_planet.GetName]: Surgical Strike</a> (<code>observation.1105</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

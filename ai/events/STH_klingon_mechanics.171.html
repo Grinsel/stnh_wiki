@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>House feud heats up again - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.171.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>House feud heats up again</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics.171</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.html">Events &gt; STH_klingon_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.171">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.171</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics</code> (faction: klingon, category: misc, 58 events)</li>
+<li><strong>Title:</strong> none in the event data; the wiki's event list names it after the localisation key <code>STH_klingon_mechanics.171.name</code></li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has valid civic: <strong>Great Houses</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>The leader exists</li>
+    <li><strong>The leader:</strong><ul>
+      <li>Is the same as The root scope -&gt; The leader</li></ul></li></ul></li>
+  <li>Remove modifier <strong>"We have been stripped of our honour! This shameful act has caused major discontent amongst our warriors and left our House looking weak for the encircling petaQ!. Happiness: -50% Faction Influence: -50%"</strong></li>
+  <li>Get Faction Country Temp: <strong>yes</strong></li>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li><strong>Set Subject Of:</strong><ul>
+      <li>Who: Root</li>
+      <li>Preset: Great House</li></ul></li>
+    <li>Set variable <em>"houseDisloyalty"</em> = -200</li>
+    <li><strong>The overlord:</strong><ul>
+      <li><strong>Random Agreement:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li>Is the same as Target "klingon empire"</li></ul></li>
+          <li><strong>Target:</strong><ul>
+            <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+        <li>-25 Add Loyalty</li></ul></li></ul></li>
+    <li><strong>Every Relation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Great House Country: <strong>yes</strong></li>
+        <li><strong>Any one of:</strong><ul>
+          <li><strong>Has Relation Flag:</strong><ul>
+            <li>Who: Prev</li>
+            <li>Flag: HouseAlliance</li></ul></li>
+          <li><strong>Has Opinion Modifier:</strong><ul>
+            <li>Who: Prev</li>
+            <li>Modifier: Allied Houses</li></ul></li></ul></li></ul></li>
+      <li><strong>Set Subject Of:</strong><ul>
+        <li>Who: Root</li>
+        <li>Preset: Great House</li></ul></li>
+      <li>Set variable <em>"houseDisloyalty"</em> = 0</li>
+      <li><strong>Remove Opinion Modifier:</strong><ul>
+        <li>Who: Event Target:Klingon Empire</li>
+        <li>Modifier: Suffered a medium dishonour</li></ul></li>
+      <li><strong>Remove Opinion Modifier:</strong><ul>
+        <li>Who: Event Target:Klingon Empire</li>
+        <li>Modifier: Suffered a large dishonour</li></ul></li>
+      <li><strong>Remove Opinion Modifier:</strong><ul>
+        <li>Who: Event Target:Klingon Empire</li>
+        <li>Modifier: Suffered a small dishonour</li></ul></li>
+      <li><strong>Remove Opinion Modifier:</strong><ul>
+        <li>Who: Event Target:Klingon Empire</li>
+        <li>Modifier: Received a medium boost to our honour</li></ul></li>
+      <li><strong>Remove Opinion Modifier:</strong><ul>
+        <li>Who: Event Target:Klingon Empire</li>
+        <li>Modifier: Received a large boost to our honour</li></ul></li>
+      <li><strong>Remove Opinion Modifier:</strong><ul>
+        <li>Who: Event Target:Klingon Empire</li>
+        <li>Modifier: Received a small boost to our honour</li></ul></li></ul></li>
+    <li><strong>Every Relation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Great House Country: <strong>yes</strong></li>
+        <li><strong>Has Opinion Modifier:</strong><ul>
+          <li>Who: Prev</li>
+          <li>Modifier: Feuding Houses</li></ul></li></ul></li>
+      <li>Apply opinion modifier <em>"opinion_ruled_by_a_rival"</em> towards Target "klingon empire"</li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

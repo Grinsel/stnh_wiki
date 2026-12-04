@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Galaxy Creation - Minor Empires - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Galaxy Creation - Minor Empires</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_start.1005</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-start.html">Events &gt; sth_start</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.1005">https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.1005</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_start</code> (faction: generic, category: misc, 67 events)</li>
+<li><strong>Title:</strong> Galaxy Creation - Minor Empires (text key <code>sth_start.1005.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>q_room</code> (<a href="https://www.stnewhorizons.org/pictures/q_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_start.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The galaxy is full of tiny empires, doing their tiny empire things, all of which are far beneath the Q, but the more empires the more we get to meddle... what fun!</p>
+
+<p>From this screen you can define how many Star Trek minors and Warp Capable species you would like to have in this playthrough.</p>
+
+<p>The empires available depend on the map you have selected and remember if you try to create all minors at once, it will take time to process, if your setup can't handle it, load them one at a time.</p>
+
+<p>Now don't forget the powers of the Q are almighty and once an empire has been created it cannot be undone! Now go enjoy!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Tng Era: <strong>no</strong></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>You are almost there! You now need to set the tech level of the Minor Races...</p>
+
+<p>Dev Note: Adding the TNG era technologies is a resource-intensive activity and can take between 2-5mins to complete, during which time the game may freeze, let it complete and it will.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Tng Era: <strong>yes</strong></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li>Set country flag <em>"q_start_dummy"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Has Tng Era Mirror Scenario: <strong>no</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Official</li>
+      <li>Species: Event Target:HumanSpecies</li>
+      <li>Name: Q</li>
+      <li>Gender: Male</li>
+      <li>+55 Set Age</li>
+      <li>+1 Skill</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Change Leader Portrait: CharQTNG</li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Tng Era Mirror Scenario: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Official</li>
+      <li>Species: Event Target:HumanSpecies</li>
+      <li>Name: Q</li>
+      <li>Gender: Male</li>
+      <li>+55 Set Age</li>
+      <li>+1 Skill</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Change Leader Portrait: CharQMUTNG</li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Official</li>
+      <li>Species: Event Target:HumanSpecies</li>
+      <li>Name: Q</li>
+      <li>Gender: Male</li>
+      <li>+55 Set Age</li>
+      <li>+1 Skill</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Change Leader Portrait: CharQ</li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"the_q"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (12)</h2>
+
+<ol>
+<li>Create all Minors and Warp-Capables.</li>
+<li>Create all Minors and Warp-Capables.</li>
+<li>Create recommended Minors and Warp-Capables.</li>
+<li>Create all Minors and Warp-Capables.</li>
+<li>Create all Minors and Warp-Capables.</li>
+<li>Randomise Minors and Warp-Capables.</li>
+<li>Multiplayer Special (Host Only).</li>
+<li>Create Quadrant Specific minors and Warp-Capables.</li>
+<li>Manually add major Empires and Factions.</li>
+<li>Continue without adding Empires.</li>
+<li>I'm playing Multiplayer.</li>
+<li>Continue without adding Empires.</li>
+</ol>
+
+<h2>Option 1 of 12: Create all Minors and Warp-Capables.</h2>
+
+<p>Button text key: <code>sth_start.1005.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>This option creates all available minor races depending on whether their homeworld spawned as part of the map size option you selected. Warning! This option is intensive and will take some time to complete as it creates all the minor empires.</em> (key <code>sth_start.1005.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Sth Lore Maps: <strong>yes</strong></li>
+<li>Has Tng Era Scenario: <strong>no</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create All Minor Countries: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 12: Create all Minors and Warp-Capables.</h2>
+
+<p>Button text key: <code>sth_start.1005.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>This option creates all available minor races depending on whether their homeworld spawned as part of the map size option you selected. Warning! This option is intensive and will take some time to complete as it creates all the minor empires.</em> (key <code>sth_start.1005.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Sth Size Galaxy Maps: OR Sth Botf Maps:</li>
+<li>Has Tng Era Scenario: <strong>no</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Default Minor Countries: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Option 3 of 12: Create recommended Minors and Warp-Capables.</h2>
+
+<p>Button text key: <code>sth_start.1005.default</code></p>
+
+<p><strong>Tooltip:</strong> <em>This option will add all the applicable TNG era Minor Empires and convert them to the TNG era. Dev Note: This is an intensive action and could take up to 5 minutes to complete, at this point, it may appear to have hung... allow the process to complete and the next screen will appear.</em> (key <code>sth_start.1005.tng.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Tng Era Scenario: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Tng Minor Countries: <strong>yes</strong></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.html">sth_tng_tech.3</a></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html">STH_tng.1</a></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng.9.html">STH_tng.9</a> after 31 days</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng.10.html">STH_tng.10</a> after 15 days</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html">STH_tng.11</a> after 3 days</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+    <li>Is AI-controlled</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng.27.html">STH_tng.27</a> after 1 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.9.html"><code>STH_tng.9</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.10.html"><code>STH_tng.10</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.27.html"><code>STH_tng.27</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.html"><code>sth_tng_tech.3</code></a></li>
+</ul>
+
+<h2>Option 4 of 12: Create all Minors and Warp-Capables.</h2>
+
+<p>Button text key: <code>sth_start.1005.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>This option creates all available minor races depending on whether their homeworld spawned as part of the map size option you selected. Warning! This option is intensive and will take some time to complete as it creates all the minor empires.</em> (key <code>sth_start.1005.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Tng Era Lore Scenario: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create All Minor Countries: <strong>yes</strong></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.html">sth_tng_tech.3</a></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html">STH_tng.1</a></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng.9.html">STH_tng.9</a> after 31 days</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng.10.html">STH_tng.10</a> after 15 days</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html">STH_tng.11</a> after 3 days</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+    <li>Is AI-controlled</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng.27.html">STH_tng.27</a> after 1 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.9.html"><code>STH_tng.9</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.10.html"><code>STH_tng.10</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.27.html"><code>STH_tng.27</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.html"><code>sth_tng_tech.3</code></a></li>
+</ul>
+
+<h2>Option 5 of 12: Create all Minors and Warp-Capables.</h2>
+
+<p>Button text key: <code>sth_start.1005.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>This option creates all available minor races depending on whether their homeworld spawned as part of the map size option you selected. Warning! This option is intensive and will take some time to complete as it creates all the minor empires.</em> (key <code>sth_start.1005.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Tng Era Mirror Scenario: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create All Minor Tng Countries: <strong>yes</strong></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.html">sth_tng_tech.3</a></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.12.html">STH_tng_mu.12</a></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.13.html">STH_tng_mu.13</a> after 15 days</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.11.html">STH_tng_mu.11</a> after 3 days</li>
+<li>Set Tng Mu Era Contacts: <strong>yes</strong></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.11.html"><code>STH_tng_mu.11</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.12.html"><code>STH_tng_mu.12</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.13.html"><code>STH_tng_mu.13</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.html"><code>sth_tng_tech.3</code></a></li>
+</ul>
+
+<h2>Option 6 of 12: Randomise Minors and Warp-Capables.</h2>
+
+<p>Button text key: <code>sth_start.1005.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>The combination of minor/warp-capable races will be selected from those available at random.</em> (key <code>sth_start.1005.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Has Tng Era Scenario: <strong>no</strong></li>
+<li>Sth Size Galaxy Maps: OR Sth Botf Maps:</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>20:</strong><ul>
+      <li>Create Random 1 Countries: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Create Random 2 Countries: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Create Random 3 Countries: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Create Random 4 Countries: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Create Random 5 Countries: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 7 of 12: Multiplayer Special (Host Only).</h2>
+
+<p>Button text key: <code>sth_start.1005.mult</code></p>
+
+<p><strong>Tooltip:</strong> <em>Creates a random selection of minors, which is less taxing on the multiplayer setup. It should only be selected by one player.</em> (key <code>sth_start.1005.mult.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>20:</strong><ul>
+      <li>Create Random 1 Countries: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Create Random 2 Countries: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Create Random 3 Countries: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Create Random 4 Countries: <strong>yes</strong></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Create Random 5 Countries: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 8 of 12: Create Quadrant Specific minors and Warp-Capables.</h2>
+
+<p>Button text key: <code>sth_start.1005.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>Automatically selects the empires appropriate to the quadrant map size you have selected.</em> (key <code>sth_start.1005.c.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Sth Quadrant Maps: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Alphabeta Countries: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Option 9 of 12: Manually add major Empires and Factions.</h2>
+
+<p>Button text key: <code>sth_start.1006.h</code></p>
+
+<p><strong>Tooltip:</strong> <em>Manually decide which minor empires to add to your game.</em> (key <code>sth_start.1005.d.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Sth Random Maps: <strong>no</strong></li>
+<li>Has Tng Era Scenario: <strong>no</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_setup.1.html">sth_setup.1</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.1.html">Manually add Minors</a> (<code>sth_setup.1</code>)</li>
+</ul>
+
+<h2>Option 10 of 12: Continue without adding Empires.</h2>
+
+<p>Button text key: <code>sth_start.1005.e</code></p>
+
+<p><strong>Tooltip:</strong> <em>Moves onto the next screen. Warning: Once selected you cannot come back and add more empires.</em> (key <code>sth_start.1005.e.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Sth Random Maps: <strong>no</strong></li>
+<li>Has Tng Era Scenario: <strong>no</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+</ul>
+
+<h2>Option 11 of 12: I'm playing Multiplayer.</h2>
+
+<p>Button text key: <code>sth_start.1006.mult</code></p>
+
+<p><strong>Tooltip:</strong> <em>Select this option if you are playing multiplayer and the host or another player is selecting the player conditions and you don't want to duplicate them.</em> (key <code>sth_start.1006.mult.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.10017.html">sth_start.10017</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.10017.html"><code>sth_start.10017</code></a></li>
+</ul>
+
+<h2>Option 12 of 12: Continue without adding Empires.</h2>
+
+<p>Button text key: <code>sth_start.1005.e</code></p>
+
+<p><strong>Tooltip:</strong> <em>Moves onto the next screen. Warning: Once selected you cannot come back and add more empires.</em> (key <code>sth_start.1005.e.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Sth Random Maps: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Create All Main Countries: <strong>yes</strong></li>
+<li>Set global flag <em>"create_main_countries_done"</em></li>
+<li>Set global flag <em>"create_betaq_main_countries_done"</em></li>
+<li>Set global flag <em>"create_alphaq_main_countries_done"</em></li>
+<li>Set global flag <em>"create_gammaq_main_countries_done"</em></li>
+<li>Set global flag <em>"create_deltaq_main_countries_done"</em></li>
+<li>Set global flag <em>"sth_normal_survey_slowdown_on"</em></li>
+<li><strong>For every country:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.9.html">sth_start.9</a> after 2 days</li>
+  <li>Apply modifier <strong>"Realistic Expansion Random Maps"</strong> for -1 days</li>
+  <li>Remove country flag <em>"sth_medium_country"</em></li>
+  <li>Remove country flag <em>"sth_minor_country"</em></li>
+  <li>Remove country flag <em>"significant_power"</em></li>
+  <li>Set country flag <em>"major_faction"</em></li>
+  <li>Force Remove Civic: Domestic Focus</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.400.html">sth_pulse.400</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_pulse.400.html"><code>sth_pulse.400</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.9.html"><code>sth_start.9</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>create_alphaq_main_countries_done</code>, <code>create_betaq_main_countries_done</code>, <code>create_deltaq_main_countries_done</code>, <code>create_gammaq_main_countries_done</code>, <code>create_main_countries_done</code>, <code>major_faction</code>, <code>sth_normal_survey_slowdown_on</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"q_start_dummy"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"the_q"</em> is set</li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+  <li>Remove country flag <em>"q_start_dummy"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_fix.229.html">STH_fix.229</a> after 3 days</li>
+</ul>
+
+<h2>Triggered By (4)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.1.html">Manually add Minors</a> (<code>sth_setup.1</code>) - via option 4 "Return to previous screen."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.5.html">Manually add Majors</a> (<code>sth_setup.5</code>) - via option 1 "Continue Setup."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1006.html">Galaxy Creation - Major Empires</a> (<code>sth_start.1006</code>) - via option 1 "Create all major countries.", option 4 "Create all major countries.", option 10 "Progress to Minor Countries.", option 11 "Randomise Empires.", option 12 "I'm playing Multiplayer."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_tng_tech.2.html"><code>sth_tng_tech.2</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (14)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fix.229.html"><code>STH_fix.229</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_pulse.400.html"><code>sth_pulse.400</code></a> - from option 12</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.1.html">Manually add Minors</a> (<code>sth_setup.1</code>) - from option 9</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.9.html"><code>sth_start.9</code></a> - from option 12</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.10017.html"><code>sth_start.10017</code></a> - from option 11</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a> - from option 3, option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.9.html"><code>STH_tng.9</code></a> - from option 3, option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.10.html"><code>STH_tng.10</code></a> - from option 3, option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a> - from option 3, option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.27.html"><code>STH_tng.27</code></a> - from option 3, option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.11.html"><code>STH_tng_mu.11</code></a> - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.12.html"><code>STH_tng_mu.12</code></a> - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.13.html"><code>STH_tng_mu.13</code></a> - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.html"><code>sth_tng_tech.3</code></a> - from option 3, option 4, option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>create_alphaq_main_countries_done</code>, <code>create_betaq_main_countries_done</code>, <code>create_deltaq_main_countries_done</code>, <code>create_gammaq_main_countries_done</code>, <code>create_main_countries_done</code>, <code>fixPortrait</code>, <code>major_faction</code>, <code>q_start_dummy</code>, <code>sth_normal_survey_slowdown_on</code>, <code>the_q</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

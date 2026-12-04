@@ -1,0 +1,1390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Starfleet Historical Society - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Starfleet Historical Society</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_naval_museum.1005</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.html">Events &gt; STH_naval_museum</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&amp;selectedEvent=STH_naval_museum.1005">https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&amp;selectedEvent=STH_naval_museum.1005</a></li>
+</ul>
+
+<p>This entry is split into 2 parts. Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.part-2.html">2</a></p>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_naval_museum</code> (faction: generic, category: misc, 115 events)</li>
+<li><strong>Title:</strong> Starfleet Historical Society (text key <code>STH_naval_museum.1005.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>starfleet_museum_room</code> (<a href="https://www.stnewhorizons.org/pictures/starfleet_museum_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_naval_museum_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Taking the class name from the ancient naval warships heavy cruiser is a type of cruiser starship designed for long range and high speed with their intended targets being other cruisers and smaller vessels. The last ancient heavy cruiser in existence is the USS Salem, now a carefully preserved museum ship in Quincy, Massachusetts. Commissioned in 1949, she was the Earth's last heavy cruiser to enter service and the only one still in existence. She was decommissioned in 1959, after serving in the Atlantic and Mediterranean. Please select the Heavy Cruiser class you wish to Recommission.</p>
+
+<p>Obsolete ship classes will automatically be retired into the museum, they will still be designable for 5 years after being retired. Once they have been fully retired, we can recommission old ship classes again, consuming one slot of the Recommissioned Ship Classes Roster. Recommissioning old ship classes requires a huge amount of personnel to maintain production, resulting in a 5 year cooldown period before we are able to retire this class again.</p>
+
+<p>Slots: [root.GetMuseumNumber]/[root.GetMuseumMax]</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"naval_museum_diplomacy_engaged"</em></li>
+<li><strong>FROM:</strong><ul>
+  <li>Remember this as target <em>"starfleet_naval_museum_country"</em></li></ul></li>
+</ul>
+
+<h2>Options (22)</h2>
+
+<ol>
+<li>Recommission Yorktown-Class.</li>
+<li>Retire Yorktown-Class.</li>
+<li>Recommission Nimitz-Class.</li>
+<li>Retire Nimitz-Class.</li>
+<li>Recommission Ares-Class.</li>
+<li>Retire Ares-Class.</li>
+<li>Recommission Proxima-Class.</li>
+<li>Retire Proxima-Class.</li>
+<li>Recommission Shangri-La Class.</li>
+<li>Retire Shangri-La Class.</li>
+<li>Recommission Constitution-Class.</li>
+<li>Retire Constitution-Class.</li>
+<li>Recommission Nebula-Class.</li>
+<li>Retire Nebula-Class.</li>
+<li>Recommission Sovereign-Class.</li>
+<li>Retire Sovereign-Class.</li>
+<li>Recommission Odyssey-Class.</li>
+<li>Retire Odyssey-Class.</li>
+<li>Recommission Inquiry-Class.</li>
+<li>Retire Inquiry-Class.</li>
+<li>Back.</li>
+<li>Goodbye.</li>
+</ol>
+
+<h2>Option 1 of 22: Recommission Yorktown-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.g</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_heavy_cruiser_yorktown"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_yorktown_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_heavy_cruiser_yorktown
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_yorktown_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Multi-Mission Cruiser Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_heavy_cruiser_yorktown"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_heavy_cruiser_yorktown"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">STH_naval_museum.1005</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1005</code>)</li>
+</ul>
+
+<h2>Option 2 of 22: Retire Yorktown-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.h</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_heavy_cruiser_yorktown"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Multi-Mission Cruiser Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_heavy_cruiser_yorktown"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_heavy_cruiser_yorktown"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">STH_naval_museum.1005</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1005</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_heavy_cruiser_yorktown</code></p>
+
+<h2>Option 3 of 22: Recommission Nimitz-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.aa</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_heavy_cruiser_nimitz"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_nimitz_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_heavy_cruiser_nimitz
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_nimitz_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Heavy Cruiser Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_heavy_cruiser_nimitz"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_heavy_cruiser_nimitz"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">STH_naval_museum.1005</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1005</code>)</li>
+</ul>
+
+<h2>Option 4 of 22: Retire Nimitz-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.bb</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_heavy_cruiser_nimitz"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Heavy Cruiser Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_heavy_cruiser_nimitz"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_heavy_cruiser_nimitz"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">STH_naval_museum.1005</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1005</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_heavy_cruiser_nimitz</code></p>
+
+<h2>Option 5 of 22: Recommission Ares-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_heavy_cruiser_ares"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_ares_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_heavy_cruiser_ares
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_ares_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Tng Era: <strong>no</strong></li>
+<li>Has researched <strong>Ares Project</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_heavy_cruiser_ares"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_heavy_cruiser_ares"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">STH_naval_museum.1005</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1005</code>)</li>
+</ul>
+
+<h2>Option 6 of 22: Retire Ares-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_heavy_cruiser_ares"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Tng Era: <strong>no</strong></li>
+<li>Has researched <strong>Ares Project</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_heavy_cruiser_ares"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_heavy_cruiser_ares"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">STH_naval_museum.1005</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1005</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_heavy_cruiser_ares</code></p>
+
+<h2>Option 7 of 22: Recommission Proxima-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.o</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_heavy_cruiser_proxima"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_proxima_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_heavy_cruiser_proxima
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_proxima_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Tng Era: OR Has researched <strong>Proxima Class Experimental Battleship</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_heavy_cruiser_proxima"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_heavy_cruiser_proxima"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">STH_naval_museum.1005</a></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Has researched <strong>Proxima Class Experimental Battleship</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Proxima Class Experimental Battleship</li>
+      <li>Message: <strong>no</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Proxima Class Refit Blueprints</li>
+      <li>Message: <strong>no</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1005</code>)</li>
+</ul>
+
+<h2>Option 8 of 22: Retire Proxima-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.p</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_heavy_cruiser_proxima"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Proxima Class Experimental Battleship</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_heavy_cruiser_proxima"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_heavy_cruiser_proxima"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">STH_naval_museum.1005</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1005</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_heavy_cruiser_proxima</code></p>
+
+<h2>Option 9 of 22: Recommission Shangri-La Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.shang1</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_heavy_cruiser_shangri_la"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_shangri_la_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_heavy_cruiser_shangri_la
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_shangri_la_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Krause Inspired Design Aesthetics</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_heavy_cruiser_shangri_la"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_heavy_cruiser_shangri_la"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">STH_naval_museum.1005</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1005</code>)</li>
+</ul>
+
+<h2>Option 10 of 22: Retire Shangri-La Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.shang2</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_heavy_cruiser_shangri_la"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Krause Inspired Design Aesthetics</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_heavy_cruiser_shangri_la"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_heavy_cruiser_shangri_la"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">STH_naval_museum.1005</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1005</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_heavy_cruiser_shangri_la</code></p>
+
+<h2>Option 11 of 22: Recommission Constitution-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_heavy_cruiser_constitution"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_constitution_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_heavy_cruiser_constitution
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_constitution_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Advanced Cruiser Blueprints</strong> OR Is Tng Era:</li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_heavy_cruiser_constitution"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_heavy_cruiser_constitution"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">STH_naval_museum.1005</a></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Has researched <strong>Advanced Cruiser Blueprints</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Advanced Cruiser Blueprints</li>
+      <li>Message: <strong>no</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: The Grand Experiment</li>
+      <li>Message: <strong>no</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Advanced Field Prototypes</li>
+      <li>Message: <strong>no</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1005</code>)</li>
+</ul>
+
+<h2>Option 12 of 22: Retire Constitution-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_heavy_cruiser_constitution"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Advanced Cruiser Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_heavy_cruiser_constitution"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_heavy_cruiser_constitution"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">STH_naval_museum.1005</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1005</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_heavy_cruiser_constitution</code></p>
+
+<h2>Option 13 of 22: Recommission Nebula-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1004.g</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_heavy_cruiser_nebula"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_nebula_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_heavy_cruiser_nebula
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_nebula_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>The Galaxy Project</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_heavy_cruiser_nebula"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_heavy_cruiser_nebula"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1004.html">STH_naval_museum.1004</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1004.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1004</code>)</li>
+</ul>
+
+<h2>Option 14 of 22: Retire Nebula-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1004.h</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_heavy_cruiser_nebula"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>The Galaxy Project</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_heavy_cruiser_nebula"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_heavy_cruiser_nebula"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1004.html">STH_naval_museum.1004</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1004.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1004</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_heavy_cruiser_nebula</code></p>
+
+<h2>Option 15 of 22: Recommission Sovereign-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.i</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_heavy_cruiser_sovereign"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_sovereign_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_heavy_cruiser_sovereign
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_sovereign_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Streamlined Hull Design</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_heavy_cruiser_sovereign"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.html">STH_naval_museum.1003</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1003</code>)</li>
+</ul>
+
+<h2>Option 16 of 22: Retire Sovereign-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.j</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_heavy_cruiser_sovereign"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Streamlined Hull Design</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_heavy_cruiser_sovereign"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.html">STH_naval_museum.1003</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1003</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_heavy_cruiser_sovereign</code></p>
+
+<h2>Option 17 of 22: Recommission Odyssey-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.k</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_command_cruiser_odyssey"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_odyssey_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_command_cruiser_odyssey
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_odyssey_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Future-Tech Starship Design</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_command_cruiser_odyssey"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.html">STH_naval_museum.1003</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1003</code>)</li>
+</ul>
+
+<h2>Option 18 of 22: Retire Odyssey-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.l</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_command_cruiser_odyssey"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Future-Tech Starship Design</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_command_cruiser_odyssey"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.html">STH_naval_museum.1003</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1003</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_command_cruiser_odyssey</code></p>
+
+<h2>Option 19 of 22: Recommission Inquiry-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.m</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_adv_heavy_cruiser_inquiry"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_odyssey_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_adv_heavy_cruiser_inquiry
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_odyssey_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Future-Tech Starship Design</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_adv_heavy_cruiser_inquiry"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.html">STH_naval_museum.1003</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1003</code>)</li>
+</ul>
+
+<h2>Option 20 of 22: Retire Inquiry-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.n</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_adv_heavy_cruiser_inquiry"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Future-Tech Starship Design</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_adv_heavy_cruiser_inquiry"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.html">STH_naval_museum.1003</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1003</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_adv_heavy_cruiser_inquiry</code></p>
+
+<h2>Option 21 of 22: Back.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.y</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">STH_naval_museum.1000</a></li>
+  <li>Remove country flag <em>"naval_museum_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">Naval Museum</a> (<code>STH_naval_museum.1000</code>)</li>
+</ul>
+
+<h2>Option 22 of 22: Goodbye.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1005.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"naval_museum_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.part-2.html">2</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

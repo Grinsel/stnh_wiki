@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Nemesis - Rescue Failed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_nemesis.42.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Nemesis - Rescue Failed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_nemesis.42</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.html">Events &gt; STH_nemesis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&amp;selectedEvent=STH_nemesis.42">https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&amp;selectedEvent=STH_nemesis.42</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_nemesis</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Nemesis - Rescue Failed (text key <code>STH_nemesis.42.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_deadOfficer</code> (<a href="https://www.stnewhorizons.org/pictures/deadOfficer.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_nemesis_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Unfortunately for the the crew of [nemesis_ship.GetName] the rescue of [nemesis_leader.GetName] was a failure and the Remans were able to fend off the attempt killing [nemesis_leader.GetName] in the process. With their leader dead First Officer [nemesis_leader_1.GetName] is forced to step into the command chair and attempt to escape to rendezvous with the fleet at [nemesis_battle.GetName].</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"nemesis_ship"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"nemesis_ship"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"nemesis_leader"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"nemesis_leader"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Nemesis Battle</li></ul></li>
+  <li>Remember this as target <em>"nemesis_battle"</em></li>
+  <li><strong>The star system:</strong><ul>
+    <li>Remember this as target <em>"nemesis_battle_system"</em></li>
+    <li>Set star flag <em>"nemesis_battle_system"</em></li></ul></li></ul></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name:</li>
+  <li>+30 Set Age</li>
+  <li>+1 Skill</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Leading a diplomatic mission</li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Remember this as target <em>"nemesis_leader_1"</em></li>
+  <li>Set leader flag <em>"nemesis_leader_1"</em></li>
+  <li>Set leader flag <em>"nemesis_leader"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Set course for [nemesis_battle.GetName].</li>
+</ol>
+
+<h2>Option 1 of 1: Set course for [nemesis_battle.GetName].</h2>
+
+<p>Button text key: <code>STH_nemesis.42.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Escape from darkness</li>
+  <li>Location: Event Target:Nemesis Battle</li></ul></li>
+<li>Set country flag <em>"nemesis_captain_dead"</em></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"nemesis_leader"</em> is set</li></ul></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"nemesis_ship"</em> is set</li></ul></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Assign leader: Target "nemesis leader 1"</li></ul></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"nemesis_leader_1"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"nemesis_leader"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>nemesis_captain_dead</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.40.html">Nemesis</a> (<code>STH_nemesis.40</code>) - via option 1 "Attempt the rescue."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.36.html">Waiting in the Raptors Nest</a> (<code>STH_nemesis.36</code>); this event is at depth 5.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.36.html">Waiting in the Raptors Nest</a> (<code>STH_nemesis.36</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.37.html">Out of the Shadows</a> (<code>STH_nemesis.37</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.38.html">Nemesis</a> (<code>STH_nemesis.38</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.39.html">Nemesis</a> (<code>STH_nemesis.39</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.40.html">Nemesis</a> (<code>STH_nemesis.40</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.41.html">Nemesis - Leader rescued!</a> (<code>STH_nemesis.41</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.42.html">Nemesis - Rescue Failed</a> (<code>STH_nemesis.42</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>nemesis_battle_system</code>, <code>nemesis_captain_dead</code>, <code>nemesis_leader</code>, <code>nemesis_leader_1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

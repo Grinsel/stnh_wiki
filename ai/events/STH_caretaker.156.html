@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_caretaker.156 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_caretaker.156.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_caretaker.156</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_caretaker.156</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.html">Events &gt; STH_caretaker</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.156">https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.156</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_caretaker</code> (faction: generic, category: misc, 137 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_caretaker_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"VOY_Equinox_nucleogenic_power"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"VOY_Equinox_nucleogenic_power_end"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Nucleogenic Aliens</li>
+  <li>Type: Faction</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Fanatic Genocidal</li></ul></li>
+  <li>Flag:</li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Establish Communications No Message: Root.Owner</li>
+  <li>Set country flag <em>"Nucleogenic_Aliens"</em></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Is Boss: <strong>yes</strong></li></ul></li>
+    <li>Name: Nucleogenic Aliens</li>
+    <li><strong>Effect:</strong><ul>
+      <li>+900 Set Aggro Range</li>
+      <li>Set Fleet Stance: Aggressive</li>
+      <li>Set Aggro Range Measure From: Self</li>
+      <li>Transfer ownership to: PREV</li>
+      <li>Set fleet flag <em>"Nucleogenic Aliens"</em></li>
+      <li>Remember this as target <em>"N_alien_attack_fleet"</em></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Nucleogenic Alien</li>
+        <li>Design: Rogue Drone Ship</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Nucleogenic Alien</li>
+        <li>Design: Rogue Drone Ship</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Nucleogenic Alien</li>
+        <li>Design: Rogue Drone Ship</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Nucleogenic Alien</li>
+        <li>Design: Rogue Drone Ship</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Nucleogenic Alien</li>
+        <li>Design: Rogue Drone Ship</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Nucleogenic Alien</li>
+        <li>Design: Rogue Drone Ship</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Nucleogenic Alien</li>
+        <li>Design: Rogue Drone Ship</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Nucleogenic Alien</li>
+        <li>Design: Rogue Drone Ship</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:voyager_return_location1</li>
+        <li>+100 Distance</li>
+        <li>+100 Angle</li></ul></li></ul></li></ul></li>
+  <li><strong>Set Relation Flag:</strong><ul>
+    <li>Who: Root.Owner</li>
+    <li>Flag: Nucleogenic Aliens Enemy</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1007.html"><code>STH_caretaker.1007</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1007.html"><code>STH_caretaker.1007</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1007.html"><code>STH_caretaker.1007</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.156.html"><code>STH_caretaker.156</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>Nucleogenic Aliens</code>, <code>Nucleogenic_Aliens</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

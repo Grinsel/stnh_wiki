@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Decision Techs - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_qpedia.1112.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Decision Techs</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_qpedia.1112</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-qpedia.html">Events &gt; STH_qpedia</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_qpedia&amp;selectedEvent=STH_qpedia.1112">https://www.stnewhorizons.org/events.html?namespace=STH_qpedia&amp;selectedEvent=STH_qpedia.1112</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_qpedia</code> (faction: q, category: misc, 15 events)</li>
+<li><strong>Title:</strong> Decision Techs (text key <code>STH_qpedia.1112.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>q_room</code> (<a href="https://www.stnewhorizons.org/pictures/q_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_q_guide.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Dev Note: As part of our 4.0 release, we have examined several performance improvements and decided that we need to modify how the decision techs operate. These techs, once researched, enable you to select from multiple specialisations.</p>
+
+<p>In the 4.0 update, these will now be checked every 3 months, which will cause a small delay between the research being completed and the decision being made.</p>
+
+<p>If you would like to force the event to run earlier, then run STH_custom.51 from the console.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Is player-controlled</li>
+<li>Years passed: more than 2</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li>Set country flag <em>"q_start_dummy"</em></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Q</li>
+    <li>Gender: Male</li>
+    <li>+55 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Intellectual</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Leader Portrait: CharQ</li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"the_q"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"q_start_dummy"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"the_q"</em> is set</li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+  <li>Remove country flag <em>"q_start_dummy"</em></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fixPortrait</code>, <code>q_start_dummy</code>, <code>the_q</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

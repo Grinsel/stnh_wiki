@@ -1,0 +1,1285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Manually add Minors - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_setup.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Manually add Minors</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_setup.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-setup.html">Events &gt; sth_setup</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_setup&amp;selectedEvent=sth_setup.2">https://www.stnewhorizons.org/events.html?namespace=sth_setup&amp;selectedEvent=sth_setup.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_setup</code> (faction: generic, category: misc, 7 events)</li>
+<li><strong>Title:</strong> Manually add Minors (text key <code>sth_setup.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>q_room</code> (<a href="https://www.stnewhorizons.org/pictures/q_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_start_setup.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>These empires are considered some of the more well-known minor races, feel free to select them all or add each empire individually.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li>Set country flag <em>"q_start_dummy"</em></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Q</li>
+    <li>Gender: Male</li>
+    <li>+55 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Leader Portrait: CharQ</li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"the_q"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (29)</h2>
+
+<ol>
+<li>Return to previous screen.</li>
+<li>Add all Well Knowns.</li>
+<li>Coridan Republic.</li>
+<li>The Ba'ku.</li>
+<li>Malcorian Chancellery.</li>
+<li>Republic of Axanar.</li>
+<li>Kobliad Resurgency</li>
+<li>Alydians and Hotari.</li>
+<li>Antaran Commonwealth.</li>
+<li>Risa.</li>
+<li>Capellan Tribes.</li>
+<li>Pacificans.</li>
+<li>Mari Cooperative.</li>
+<li>Ocampa.</li>
+<li>Barzan Planetary Republic.</li>
+<li>Chalnoth Horde.</li>
+<li>Brikarian Solidarity.</li>
+<li>Ornara and Brekka.</li>
+<li>Edo Unity.</li>
+<li>Edosian Commission.</li>
+<li>Elaysians.</li>
+<li>Grazerite Herds.</li>
+<li>Illyrian Meritocracy.</li>
+<li>Kreetassans.</li>
+<li>Ktarian Coalition.</li>
+<li>Miradorn Alliance.</li>
+<li>Mizar.</li>
+<li>Ba'ul and Kelpiens.</li>
+<li>Efrosian Ministry.</li>
+</ol>
+
+<h2>Option 1 of 29: Return to previous screen.</h2>
+
+<p>Button text key: <code>sth_setup.1.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_setup.1.html">sth_setup.1</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.1.html">Manually add Minors</a> (<code>sth_setup.1</code>)</li>
+</ul>
+
+<h2>Option 2 of 29: Add all Well Knowns.</h2>
+
+<p>Button text key: <code>sth_setup.2.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Coridan Republic: <strong>yes</strong></li>
+  <li>Create Baku Community: <strong>yes</strong></li>
+  <li>Create Malcorian Chancellery: <strong>yes</strong></li>
+  <li>Create Antaran Commonwealth: <strong>yes</strong></li>
+  <li>Create Risa Hedony: <strong>yes</strong></li>
+  <li>Create Capellan Tribes: <strong>yes</strong></li>
+  <li>Create Mari Cooperative: <strong>yes</strong></li>
+  <li>Create Ocampan Commonwealth: <strong>yes</strong></li>
+  <li>Create Barzan Planetary Republic: <strong>yes</strong></li>
+  <li>Create Chalnoth Horde: <strong>yes</strong></li>
+  <li>Create Brikar Solidarity: <strong>yes</strong></li>
+  <li>Create Ornara Brekka: <strong>yes</strong></li>
+  <li>Create Edo Unity: <strong>yes</strong></li>
+  <li>Create Edosian Commission: <strong>yes</strong></li>
+  <li>Create Elaysian Aristocracy: <strong>yes</strong></li>
+  <li>Create Grazerite Herd Council: <strong>yes</strong></li>
+  <li>Create Illyrian Meritocracy: <strong>yes</strong></li>
+  <li>Create Kreetassan Chancellery: <strong>yes</strong></li>
+  <li>Create Ktarian Coalition: <strong>yes</strong></li>
+  <li>Create Miradorn Alliance: <strong>yes</strong></li>
+  <li>Create Mizar Council Of Peace: <strong>yes</strong></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Kelpian Duchies: <strong>yes</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Baul Kelpians: <strong>yes</strong></li></ul></li>
+  <li>Create Axanari Republic: <strong>yes</strong></li>
+  <li>Create Efrosian Ministry: <strong>yes</strong></li>
+  <li>Create Kobliad Remnant: <strong>yes</strong></li>
+  <li>Create Alydian Empire: <strong>yes</strong></li>
+  <li>Create Hotari Sovereignty: <strong>yes</strong></li>
+  <li>Set global flag <em>"coridan_republic_started"</em></li>
+  <li>Set global flag <em>"baku_community_started"</em></li>
+  <li>Set global flag <em>"malcorian_chancellery_started"</em></li>
+  <li>Set global flag <em>"antaran_commonwealth_started"</em></li>
+  <li>Set global flag <em>"risa_hedony_started"</em></li>
+  <li>Set global flag <em>"capellan_tribes_started"</em></li>
+  <li>Set global flag <em>"pacifica_started"</em></li>
+  <li>Set global flag <em>"mari_cooperative_started"</em></li>
+  <li>Set global flag <em>"ocampan_commonwealth_started"</em></li>
+  <li>Set global flag <em>"barzan_planetary_republic_started"</em></li>
+  <li>Set global flag <em>"chalnoth_horde_started"</em></li>
+  <li>Set global flag <em>"ornara_brekka_started"</em></li>
+  <li>Set global flag <em>"edo_unity_started"</em></li>
+  <li>Set global flag <em>"edosian_commission_started"</em></li>
+  <li>Set global flag <em>"elaysian_aristocracy_started"</em></li>
+  <li>Set global flag <em>"grazerite_herd_council_started"</em></li>
+  <li>Set global flag <em>"illyrian_meritocracy_started"</em></li>
+  <li>Set global flag <em>"kreetassan_chancellery_started"</em></li>
+  <li>Set global flag <em>"ktarian_coalition_started"</em></li>
+  <li>Set global flag <em>"miradorn_alliance_started"</em></li>
+  <li>Set global flag <em>"mizar_council_started"</em></li>
+  <li>Set global flag <em>"baul_kelpians_started"</em></li>
+  <li>Set global flag <em>"efrosian_ministry_started"</em></li>
+  <li>Set global flag <em>"axanari_republic_started"</em></li>
+  <li>Set global flag <em>"kobliad_remnant_started"</em></li>
+  <li>Set global flag <em>"alydians_hotari_started"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Aquatics: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Pacifican Selkie Alliance: <strong>yes</strong></li></ul></li>
+  <li>Set global flag <em>"set_any_minor_manually"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>alydians_hotari_started</code>, <code>antaran_commonwealth_started</code>, <code>axanari_republic_started</code>, <code>baku_community_started</code>, <code>barzan_planetary_republic_started</code>, <code>baul_kelpians_started</code>, <code>capellan_tribes_started</code>, <code>chalnoth_horde_started</code>, <code>coridan_republic_started</code>, <code>edo_unity_started</code>, <code>edosian_commission_started</code>, <code>efrosian_ministry_started</code>, <code>elaysian_aristocracy_started</code>, <code>grazerite_herd_council_started</code>, <code>illyrian_meritocracy_started</code>, <code>kobliad_remnant_started</code>, <code>kreetassan_chancellery_started</code>, <code>ktarian_coalition_started</code>, <code>malcorian_chancellery_started</code>, <code>mari_cooperative_started</code>, <code>miradorn_alliance_started</code>, <code>mizar_council_started</code>, <code>ocampan_commonwealth_started</code>, <code>ornara_brekka_started</code>, <code>pacifica_started</code>, <code>risa_hedony_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 3 of 29: Coridan Republic.</h2>
+
+<p>Button text key: <code>sth_setup.2.cor</code></p>
+
+<p><strong>Tooltip:</strong> <em>The natives of Coridan III, appeared across Trek history and beta sources list the empire as an early member of the fledgling UFP with large dilithium deposits.</em> (key <code>sth_setup.2.cor.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"coridan_republic_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Coridan Planet</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Coridan Republic: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"coridan_republic_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>coridan_republic_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 4 of 29: The Ba'ku.</h2>
+
+<p>Button text key: <code>sth_setup.2.baku</code></p>
+
+<p><strong>Tooltip:</strong> <em>Appeared in Star Trek: Insurrection as the ageless native species of the planet Ba'ku. Some of them can't swim.</em> (key <code>sth_setup.2.baku.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"baku_community_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Baku Homeworld</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Baku Community: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"baku_community_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>baku_community_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 5 of 29: Malcorian Chancellery.</h2>
+
+<p>Button text key: <code>sth_setup.2.mal</code></p>
+
+<p><strong>Tooltip:</strong> <em>Appears in the TNG episode 'First Contact'.</em> (key <code>sth_setup.2.mal.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"malcorian_chancellery_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Malcor</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Malcorian Chancellery: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"malcorian_chancellery_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>malcorian_chancellery_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 6 of 29: Republic of Axanar.</h2>
+
+<p>Button text key: <code>sth_setup.2.axa</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"axanari_republic_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Axanar</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Species appear in Enterprise and hold the honour of being the first new Aliens of that show.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Axanari Republic: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"axanari_republic_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>axanari_republic_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 7 of 29: Kobliad Resurgency</h2>
+
+<p>Button text key: <code>sth_setup.2.kobl</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"kobliad_remnant_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Kobliad</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> As seen in DS9 and ST:Resurgence.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Kobliad Remnant: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"kobliad_remnant_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kobliad_remnant_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 8 of 29: Alydians and Hotari.</h2>
+
+<p>Button text key: <code>sth_setup.2.res</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"alydians_hotari_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Alydia</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> As seen first and only seen in ST: Resurgence. Should they exist there will be a unique event for certain empires.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Alydian Empire: <strong>yes</strong></li>
+  <li>Create Hotari Sovereignty: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"alydians_hotari_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>alydians_hotari_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 9 of 29: Antaran Commonwealth.</h2>
+
+<p>Button text key: <code>sth_setup.2.ant</code></p>
+
+<p><strong>Tooltip:</strong> <em>Made an appearance in both Enterprise and Lower Decks. The species were involved in a long war with the Denobulans prior to the events of Enterprise.</em> (key <code>sth_setup.2.ant.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"antaran_commonwealth_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Antares Prime</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Antaran Commonwealth: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"antaran_commonwealth_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>antaran_commonwealth_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 10 of 29: Risa.</h2>
+
+<p>Button text key: <code>sth_setup.2.risa</code></p>
+
+<p><strong>Tooltip:</strong> <em>Who hasn't heard of Risa? All that is ours is yours.</em> (key <code>sth_setup.2.risa.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"risa_hedony_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Risa Pleasureworld</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Risa Hedony: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"risa_hedony_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>risa_hedony_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 11 of 29: Capellan Tribes.</h2>
+
+<p>Button text key: <code>sth_setup.2.cap</code></p>
+
+<p><strong>Tooltip:</strong> <em>Species and planet appear in TOS and is expanded upon in the novels with the introduction of Leonard James Akaar.</em> (key <code>sth_setup.2.cap.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"capellan_tribes_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Capella</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Capellan Tribes: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"capellan_tribes_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>capellan_tribes_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 12 of 29: Pacificans.</h2>
+
+<p>Button text key: <code>sth_setup.2.pac</code></p>
+
+<p><strong>Tooltip:</strong> <em>Available to those with the Aquatics DLC Only.</em> (key <code>sth_setup.2.pac.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"pacifica_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Aquatics: <strong>yes</strong></li>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Pacifica</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Pacifican Selkie Alliance: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"pacifica_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>pacifica_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 13 of 29: Mari Cooperative.</h2>
+
+<p>Button text key: <code>sth_setup.2.mari</code></p>
+
+<p><strong>Tooltip:</strong> <em>Telepathic race from the Delta Quadrant with rather strict views on violent thoughts.</em> (key <code>sth_setup.2.mari.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"mari_cooperative_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Mari</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Mari Cooperative: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"mari_cooperative_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>mari_cooperative_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 14 of 29: Ocampa.</h2>
+
+<p>Button text key: <code>sth_setup.2.oca</code></p>
+
+<p><strong>Tooltip:</strong> <em>Made famous by Star Trek Voyager and the character Kes.</em> (key <code>sth_setup.2.oca.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"ocampan_commonwealth_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Ocampa V</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Ocampan Commonwealth: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"ocampan_commonwealth_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ocampan_commonwealth_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 15 of 29: Barzan Planetary Republic.</h2>
+
+<p>Button text key: <code>sth_setup.2.bar</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Barzan's and their wormhole appeared in TNG, with Discovery expanding on them from their second series onwards.</em> (key <code>sth_setup.2.bar.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"barzan_planetary_republic_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: BarzanII</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Barzan Planetary Republic: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"barzan_planetary_republic_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>barzan_planetary_republic_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 16 of 29: Chalnoth Horde.</h2>
+
+<p>Button text key: <code>sth_setup.2.chal</code></p>
+
+<p><strong>Tooltip:</strong> <em>Big and ugly, dont mess with them!</em> (key <code>sth_setup.2.chal.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"chalnoth_horde_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Chalna Planet</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Chalnoth Horde: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"chalnoth_horde_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>chalnoth_horde_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 17 of 29: Brikarian Solidarity.</h2>
+
+<p>Button text key: <code>sth_setup.2.brik</code></p>
+
+<p><strong>Tooltip:</strong> <em>The big rock people from the novels and Rok-Tok (ST:PROD).</em> (key <code>sth_setup.2.brik.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"brikar_solidarity_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Brikar</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Brikar Solidarity: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"brikar_solidarity_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>brikar_solidarity_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 18 of 29: Ornara and Brekka.</h2>
+
+<p>Button text key: <code>sth_setup.2.or</code></p>
+
+<p><strong>Tooltip:</strong> <em>Makes a memorable appearance in TNG episode 'Symbiosis'.</em> (key <code>sth_setup.2.or.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"ornara_brekka_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Ornara</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Ornara Brekka: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"ornara_brekka_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ornara_brekka_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 19 of 29: Edo Unity.</h2>
+
+<p>Button text key: <code>sth_setup.2.edo</code></p>
+
+<p><strong>Tooltip:</strong> <em>A rather lovely species, with a unique sense of dress... don't step on the flowers Wesley!</em> (key <code>sth_setup.2.edo.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"edo_unity_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Rubicun</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Edo Unity: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"edo_unity_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>edo_unity_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 20 of 29: Edosian Commission.</h2>
+
+<p>Button text key: <code>sth_setup.2.edos</code></p>
+
+<p><strong>Tooltip:</strong> <em>Three armed species who were seen as part of TAS.</em> (key <code>sth_setup.2.edos.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"edosian_commission_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Edos</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Edosian Commission: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"edosian_commission_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>edosian_commission_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 21 of 29: Elaysians.</h2>
+
+<p>Button text key: <code>sth_setup.2.ela</code></p>
+
+<p><strong>Tooltip:</strong> <em>Melora Pazlar appears as a representative of this race in DS9.</em> (key <code>sth_setup.2.ela.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"elaysian_aristocracy_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Elaysia</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Elaysian Aristocracy: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"elaysian_aristocracy_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>elaysian_aristocracy_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 22 of 29: Grazerite Herds.</h2>
+
+<p>Button text key: <code>sth_setup.2.graz</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Grazerites were a sentient, humanoid species, whose homeworld was a member of the United Federation of Planets by the late 24th century and held high-ranking positions within the Federation.</em> (key <code>sth_setup.2.graz.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"grazerite_herd_council_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Grazer Planet</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Grazerite Herd Council: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"grazerite_herd_council_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>grazerite_herd_council_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 23 of 29: Illyrian Meritocracy.</h2>
+
+<p>Button text key: <code>sth_setup.2.ill</code></p>
+
+<p><strong>Tooltip:</strong> <em>A Number One species!</em> (key <code>sth_setup.2.ill.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"illyrian_meritocracy_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Illyria</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Illyrian Meritocracy: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"illyrian_meritocracy_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>illyrian_meritocracy_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 24 of 29: Kreetassans.</h2>
+
+<p>Button text key: <code>sth_setup.2.kree</code></p>
+
+<p><strong>Tooltip:</strong> <em>Like good table manners, ritual cutting up of trees, don't let your Beagle pee on their trees!</em> (key <code>sth_setup.2.kree.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"kreetassan_chancellery_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Kreetassa</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Kreetassan Chancellery: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"kreetassan_chancellery_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kreetassan_chancellery_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 25 of 29: Ktarian Coalition.</h2>
+
+<p>Button text key: <code>sth_setup.2.kta</code></p>
+
+<p><strong>Tooltip:</strong> <em>Watch out their games are more addicitve than STNH.</em> (key <code>sth_setup.2.kta.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"ktarian_coalition_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Ktarian Planet</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Ktarian Coalition: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"ktarian_coalition_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ktarian_coalition_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 26 of 29: Miradorn Alliance.</h2>
+
+<p>Button text key: <code>sth_setup.2.mir</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Miradorn were a spacefaring humanoid species from the Alpha Quadrant. According to Quark, they were typically known for being 'a quarrelsome people'.</em> (key <code>sth_setup.2.mir.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"miradorn_alliance_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Miradorn Planet</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Miradorn Alliance: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"miradorn_alliance_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>miradorn_alliance_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 27 of 29: Mizar.</h2>
+
+<p>Button text key: <code>sth_setup.2.miz</code></p>
+
+<p><strong>Tooltip:</strong> <em>Mizarians valued peaceful non-resistance over confrontation; because of this reputation, they were conquered six times in a matter of three centuries. The Mizarians survived these invasions by offering absolutely no resistance.</em> (key <code>sth_setup.2.miz.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"mizar_council_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Mizar</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Mizar Council Of Peace: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"mizar_council_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>mizar_council_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 28 of 29: Ba'ul and Kelpiens.</h2>
+
+<p>Button text key: <code>sth_setup.2.kelp</code></p>
+
+<p><strong>Tooltip:</strong> <em>Made famous in Star Trek Discovery, thanks to Saru and the awesome performance from Doug Jones.</em> (key <code>sth_setup.2.kelp.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"baul_kelpians_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Kaminar Kelpien Planet</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Kelpian Duchies: <strong>yes</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Baul Kelpians: <strong>yes</strong></li></ul></li></ul></li>
+<li>Set global flag <em>"baul_kelpians_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>baul_kelpians_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 29 of 29: Efrosian Ministry.</h2>
+
+<p>Button text key: <code>sth_setup.2.efr</code></p>
+
+<p><strong>Tooltip:</strong> <em>Background species that hosted at least one Federation President and in the novels an engineer who helped design the Luna-Class.</em> (key <code>sth_setup.2.efr.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"efrosian_ministry_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Efros</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Efrosian Ministry: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"efrosian_ministry_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>efrosian_ministry_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"q_start_dummy"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"the_q"</em> is set</li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+  <li>Remove country flag <em>"q_start_dummy"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.1.html">Manually add Minors</a> (<code>sth_setup.1</code>) - via option 2 "Select from the well known minors."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.1.html">Manually add Minors</a> (<code>sth_setup.1</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_setup.1.html">Manually add Minors</a> (<code>sth_setup.1</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/sth_setup.2.html">Manually add Minors</a> (<code>sth_setup.2</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>alydians_hotari_started</code>, <code>antaran_commonwealth_started</code>, <code>axanari_republic_started</code>, <code>baku_community_started</code>, <code>barzan_planetary_republic_started</code>, <code>baul_kelpians_started</code>, <code>brikar_solidarity_started</code>, <code>capellan_tribes_started</code>, <code>chalnoth_horde_started</code>, <code>coridan_republic_started</code>, <code>edo_unity_started</code>, <code>edosian_commission_started</code>, <code>efrosian_ministry_started</code>, <code>elaysian_aristocracy_started</code>, <code>fixPortrait</code>, <code>grazerite_herd_council_started</code>, <code>illyrian_meritocracy_started</code>, <code>kobliad_remnant_started</code>, <code>kreetassan_chancellery_started</code>, <code>ktarian_coalition_started</code>, <code>malcorian_chancellery_started</code>, <code>mari_cooperative_started</code>, <code>miradorn_alliance_started</code>, <code>mizar_council_started</code>, <code>ocampan_commonwealth_started</code>, <code>ornara_brekka_started</code>, <code>pacifica_started</code>, <code>q_start_dummy</code>, <code>risa_hedony_started</code>, <code>set_any_minor_manually</code>, <code>the_q</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

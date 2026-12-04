@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Flagship 3-Year Mission Year 1: Planet Survey - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.430.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Flagship 3-Year Mission Year 1: Planet Survey</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition_4.430</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.html">Events &gt; STH_expedition_4</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.430">https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.430</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition_4</code> (faction: generic, category: misc, 96 events)</li>
+<li><strong>Title:</strong> Flagship 3-Year Mission Year 1: Planet Survey (text key <code>STH_expedition.430.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_theAndroid1</code> (<a href="https://www.stnewhorizons.org/pictures/theAndroid1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events_4.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Our long range probes have identified a planet that deserves a closer look. Our scientists recommend an in depth survey of the planet to see what mysteries that can be uncovered. Our science teams are excited to get the mission off to an interesting start.</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Our expedition has passed a solar system which contains an interesting M-Class planet, our chief scientist has asked that it be given a closer look.</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>[sth_expedition_Leader_flag.GetName] has identified a rare planet on long range scans that could use a closer look. Our scientists recommend an in depth survey of the planet to see what mysteries that can be uncovered.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"sth_expedition_recalled"</em> is set</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Set a course.</li>
+<li>Let's investigate.</li>
+<li>We shall investigate.</li>
+</ol>
+
+<h2>Option 1 of 3: Set a course.</h2>
+
+<p>Button text key: <code>STH_expedition.430.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"STH_expedition_flag_year_1"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>90:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.html">STH_expedition_4.431</a> after 3 days</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.html">STH_expedition_4.432</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.html">Flagship 3-Year Mission Year 1: Planet Survey</a> (<code>STH_expedition_4.431</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.html">Flagship 3-Year Mission: Planet Survey</a> (<code>STH_expedition_4.432</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Let's investigate.</h2>
+
+<p>Button text key: <code>STH_expedition.430.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"STH_expedition_flag_year_2"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>40:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.html">STH_expedition_4.431</a> after 3 days</li></ul></li>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.html">STH_expedition_4.432</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.html">Flagship 3-Year Mission Year 1: Planet Survey</a> (<code>STH_expedition_4.431</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.html">Flagship 3-Year Mission: Planet Survey</a> (<code>STH_expedition_4.432</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: We shall investigate.</h2>
+
+<p>Button text key: <code>STH_expedition.430.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"STH_expedition_flag_year_3"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.html">STH_expedition_4.431</a> after 3 days</li></ul></li>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.html">STH_expedition_4.432</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.html">Flagship 3-Year Mission Year 1: Planet Survey</a> (<code>STH_expedition_4.431</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.html">Flagship 3-Year Mission: Planet Survey</a> (<code>STH_expedition_4.432</code>)</li>
+</ul>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.410.html"><code>STH_expedition_4.410</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.415.html"><code>STH_expedition_4.415</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.420.html"><code>STH_expedition_4.420</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.html">Flagship 3-Year Mission Year 1: Planet Survey</a> (<code>STH_expedition_4.431</code>) - from option 1, option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.html">Flagship 3-Year Mission: Planet Survey</a> (<code>STH_expedition_4.432</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 50 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.486.html">Flagship 3-Year Mission Year 3: Trader</a> (<code>STH_expedition.486</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.486.html">Flagship 3-Year Mission Year 3: Trader</a> (<code>STH_expedition.486</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.600.html">Flagship 3-Year Mission Year 3: Home</a> (<code>STH_expedition.600</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.482.html">Flagship 3-Year Mission Year 3: Attacked</a> (<code>STH_expedition_4.482</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.481.html">Flagship 3-Year Mission Year 3: Attacked</a> (<code>STH_expedition_4.481</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.420.html"><code>STH_expedition_4.420</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.430.html">Flagship 3-Year Mission Year 1: Planet Survey</a> (<code>STH_expedition_4.430</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

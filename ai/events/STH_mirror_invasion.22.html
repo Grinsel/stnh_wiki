@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Broken Mirror - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.22.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Broken Mirror</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_mirror_invasion.22</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirror-invasion.html">Events &gt; STH_mirror_invasion</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&amp;selectedEvent=STH_mirror_invasion.22">https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&amp;selectedEvent=STH_mirror_invasion.22</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_mirror_invasion</code> (faction: mirror, category: misc, 44 events)</li>
+<li><strong>Title:</strong> Broken Mirror (text key <code>STH_mirror_invasion.22.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>terran_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/terran_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_mirror_invasion_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>My name is [From.GetName] and I come from the universe on the Other Side. Call it what you will, parallel... mirror... the place is the same.</p>
+
+<p>I represent the Terran Empire, and we are here to destroy the [mirror_universe_target.GetName]. I suspect this may interest you too.</p>
+
+<p>Join us, and together we can carve up their worlds between us.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a normal country</li>
+<li>ruler exists</li>
+<li><strong>Can Declare War:</strong><ul>
+  <li><strong>Target:</strong> event_target:terran_empire_vanguard</li>
+  <li>Attacker War Goal: Wg Humiliation</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"terran_empire_war_invite"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"terran_empire_war_invite"</em></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>The 'Other Side'?</li>
+<li>Why have you come here?</li>
+<li>An opportunity too good to pass!</li>
+<li>This is not our fight...</li>
+<li>We will side with the [mirror_universe_target.GetName]!</li>
+</ol>
+
+<h2>Option 1 of 5: The 'Other Side'?</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.22.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Yes, the universe that exists parallel to this one. Call it what you will, alternate, mirror... whatever. Just know that it exists.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 5: Why have you come here?</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.22.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> To destroy the [mirror_universe_target.GetName]. It's as simple as that. You may not be aware of this, but we have suffered constant incursions by these meddlers over the years. It's only a matter of time before they sought to destroy us, so we've decided to take matters into our own hands and defend ourselves.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 5: An opportunity too good to pass!</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.22.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You truly are a visionary [Root.GetRulerTitle].</li>
+<li>Join War: Event Target:Terran Empire Vanguard</li>
+<li>Remember this as target <em>"mirror_universe_war_joiner_hostile"</em></li>
+<li><strong>Target "mirror universe target":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.23.html">STH_mirror_invasion.23</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+<li><strong>More likely (x10)</strong> if<ul>
+  <li>Has communications with Target "mirror universe target"</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Opinion:</strong><ul>
+      <li>Who: Event Target:Mirror Universe Target</li>
+      <li>Value: more than -100</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.23.html">Broken Mirror</a> (<code>STH_mirror_invasion.23</code>)</li>
+</ul>
+
+<h2>Option 4 of 5: This is not our fight...</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.22.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I just hope that decision doesn't come back to bite you.</li>
+<li>Remember this as target <em>"mirror_universe_war_joiner_neutral"</em></li>
+<li><strong>Target "mirror universe target":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.25.html">STH_mirror_invasion.25</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.25.html">Broken Mirror</a> (<code>STH_mirror_invasion.25</code>)</li>
+</ul>
+
+<h2>Option 5 of 5: We will side with the [mirror_universe_target.GetName]!</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.22.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> In that case [Root.GetRulerTitle], you can die alongside them.</li>
+<li>Join War: Event Target:Mirror Universe Target</li>
+<li>Remember this as target <em>"mirror_universe_war_joiner_friendly"</em></li>
+<li><strong>Target "mirror universe target":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.24.html">STH_mirror_invasion.24</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x10)</strong> if<ul>
+  <li>Has communications with Target "mirror universe target"</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Opinion:</strong><ul>
+      <li>Who: Event Target:Mirror Universe Target</li>
+      <li>Value: more than 100</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.24.html">Broken Mirror</a> (<code>STH_mirror_invasion.24</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.21.html">Broken Mirror</a> (<code>STH_mirror_invasion.21</code>) - via option 3 "It's war then."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.23.html">Broken Mirror</a> (<code>STH_mirror_invasion.23</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.24.html">Broken Mirror</a> (<code>STH_mirror_invasion.24</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.25.html">Broken Mirror</a> (<code>STH_mirror_invasion.25</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 12.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1000.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.1000</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.20.html">Broken Mirror</a> (<code>STH_mirror_invasion.20</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.21.html">Broken Mirror</a> (<code>STH_mirror_invasion.21</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.22.html">Broken Mirror</a> (<code>STH_mirror_invasion.22</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>terran_empire_war_invite</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

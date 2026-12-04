@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>New Assimilation Target - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.81.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>New Assimilation Target</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.81</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.81">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.81</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> none in the event data; the wiki's event list names it after the localisation key <code>STH_undine_story.81.name</code></li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"the_borg_collective"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "borg fluidic invasion country":</strong><ul>
+  <li>Set variable <em>"cube_power_level"</em> = 0</li></ul></li>
+<li><strong>Target "borg fluidic target invasion":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.82.html">STH_undine_story.82</a> after 1 days</li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li><strong>Settings:</strong><ul>
+    <li>Spawn Debris: <strong>no</strong></li>
+    <li>Can Upgrade: <strong>no</strong></li>
+    <li>Can Disband: <strong>no</strong></li>
+    <li>Can Change Composition: <strong>no</strong></li>
+    <li>Can Change Leader: <strong>no</strong></li>
+    <li>Uses Naval Capacity: <strong>no</strong></li></ul></li>
+  <li>Name: Fluidic Invasion Cube</li>
+  <li><strong>Effect:</strong><ul>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name: 804572</li>
+      <li>Design: NAME Fluidic Borg Cube</li>
+      <li>Graphical Culture: Borg 01</li>
+      <li>Upgradable: <strong>no</strong></li></ul></li>
+    <li><strong>The newly created ship:</strong><ul>
+      <li>Apply modifier <strong>"Fluidic Invasion Cube"</strong></li>
+      <li>Set ship flag <em>"borg_fluidic_invasion_ship"</em></li></ul></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:borg_fluidic_invasion_destination</li>
+      <li>+100 Distance</li>
+      <li>+100 Angle</li></ul></li>
+    <li>Set fleet flag <em>"borg_fluidic_fleet_1"</em></li>
+    <li>Remember this globally as target <em>"borg_fluidic_fleet_1"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.83.html">STH_undine_story.83</a></li>
+    <li>Transfer ownership to: Target "borg fluidic invasion country"</li></ul></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li><strong>Settings:</strong><ul>
+    <li>Spawn Debris: <strong>no</strong></li>
+    <li>Is Boss: <strong>no</strong></li>
+    <li>Can Upgrade: <strong>no</strong></li>
+    <li>Can Disband: <strong>no</strong></li>
+    <li>Can Change Composition: <strong>no</strong></li>
+    <li>Can Change Leader: <strong>no</strong></li>
+    <li>Uses Naval Capacity: <strong>no</strong></li></ul></li>
+  <li>Name: Fluidic Invasion Fleet</li>
+  <li><strong>Effect:</strong><ul>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Rogue Drone Ship</li>
+      <li>Graphical Culture: Borg 01</li>
+      <li>Upgradable: <strong>no</strong></li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Rogue Drone Ship</li>
+      <li>Graphical Culture: Borg 01</li>
+      <li>Upgradable: <strong>no</strong></li></ul></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:borg_fluidic_invasion_destination</li>
+      <li>+100 Distance</li>
+      <li>+100 Angle</li></ul></li>
+    <li>Remember this globally as target <em>"borg_fluidic_fleet_2"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.83.html">STH_undine_story.83</a></li>
+    <li>Transfer ownership to: Target "borg fluidic invasion country"</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.80.html"><code>STH_undine_story.80</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.82.html">Invasion Fleet Detected</a> (<code>STH_undine_story.82</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.83.html"><code>STH_undine_story.83</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.999.html">Strange readings detected</a> (<code>STH_undine_story.999</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.999.html">Strange readings detected</a> (<code>STH_undine_story.999</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.50.html">Fluidic Rift Detected</a> (<code>STH_undine_story.50</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.80.html"><code>STH_undine_story.80</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.81.html">New Assimilation Target</a> (<code>STH_undine_story.81</code>) &lt;- <strong>this event</strong></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.82.html">Invasion Fleet Detected</a> (<code>STH_undine_story.82</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.83.html"><code>STH_undine_story.83</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3001.html">Fluidic Rift Detected</a> (<code>STH_undine_story.3001</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.84.html"><code>STH_undine_story.84</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>borg_fluidic_fleet_1</code>, <code>borg_fluidic_invasion_ship</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

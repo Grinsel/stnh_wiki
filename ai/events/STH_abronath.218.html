@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Purchase complete - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_abronath.218.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Purchase complete</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_abronath.218</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-abronath.html">Events &gt; STH_abronath</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_abronath&amp;selectedEvent=STH_abronath.218">https://www.stnewhorizons.org/events.html?namespace=STH_abronath&amp;selectedEvent=STH_abronath.218</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_abronath</code> (faction: generic, category: misc, 31 events)</li>
+<li><strong>Title:</strong> Purchase complete (text key <code>STH_abronath.218.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_abronath_part</code> (<a href="https://www.stnewhorizons.org/pictures/abronath_part.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_abronath_event.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName], we have been completed the purchase of one of the missing sections of the Abronath device, bringing us that much closer to being able to use this mysterious piece of technology.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"r_abronath_1_buying"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remember this as target <em>"purchased_abronath_1"</em></li>
+  <li>Set country flag <em>"purchased_abronath_1"</em> (10 days)</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"r_abronath_2_buying"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remember this as target <em>"purchased_abronath_2"</em></li>
+  <li>Set country flag <em>"purchased_abronath_2"</em> (10 days)</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"r_abronath_3_buying"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remember this as target <em>"purchased_abronath_3"</em></li>
+  <li>Set country flag <em>"purchased_abronath_3"</em> (10 days)</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Fantastic work.</li>
+</ol>
+
+<h2>Option 1 of 1: Fantastic work.</h2>
+
+<p>Button text key: <code>STH_abronath.218.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -5000, Latinum -50</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.217.html">A bid for a section of Abronath</a> (<code>STH_abronath.217</code>) - via option 1 "Sell."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 9 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.211.html">The Abronath</a> (<code>STH_abronath.211</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.211.html">The Abronath</a> (<code>STH_abronath.211</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.212.html">The Abronath</a> (<code>STH_abronath.212</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.216.html">The Abronath</a> (<code>STH_abronath.216</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.217.html">A bid for a section of Abronath</a> (<code>STH_abronath.217</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.214.html">[r_abronath_buy.GetName] agree to purchase section</a> (<code>STH_abronath.214</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.215.html">[r_abronath_reject.GetName] decline to purchase</a> (<code>STH_abronath.215</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.218.html">Purchase complete</a> (<code>STH_abronath.218</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.219.html">Offer rejected</a> (<code>STH_abronath.219</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>purchased_abronath_1</code>, <code>purchased_abronath_2</code>, <code>purchased_abronath_3</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

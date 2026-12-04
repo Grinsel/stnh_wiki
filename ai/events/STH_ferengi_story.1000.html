@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Market Troubles - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Market Troubles</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_ferengi_story.1000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-story.html">Events &gt; STH_ferengi_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_story&amp;selectedEvent=STH_ferengi_story.1000">https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_story&amp;selectedEvent=STH_ferengi_story.1000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_ferengi_story</code> (faction: ferengi, category: story, 15 events)</li>
+<li><strong>Title:</strong> Market Troubles (text key <code>STH_ferengi_story.1000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ferenginar</code> (<a href="https://www.stnewhorizons.org/pictures/ferenginar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_ferengi_story_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>The introduction of a new flavour of Slug-o-Cola took [Root.Capital.GetName] by storm, leading to profit warnings and mass redundancies from market competitors such as Eelwasser and Beetlebrau.</p>
+
+<p>Analysts failed to predict the knock on effects the sudden surge in unemployment would have, exacerbated by the class diversity of the cross-section of the population employed in the beverage industry.</p>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName]'s guidance is sought to calm the financial storms that have emerged.</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>The introduction of a new variety of beetle snuff from manufacturer Snepp and Son took [Root.Capital.GetName] by storm, leading to profit warnings and mass redundancies from market competitors such as Honest Brogg's and Rainy Meadow.</p>
+
+<p>Analysts failed to predict the knock on effects the sudden surge in unemployment would have, exacerbated by the class diversity of the cross-section of the population employed in the beetle snuff industry.</p>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName]'s guidance is sought to calm the financial storms that have emerged.</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>The introduction of a new affordable yet fashionable line of headdresses from tailors Bok, Brok and Brek took [Root.Capital.GetName] by storm, leading to profit warnings and mass redundancies from market competitors such as Mal Family and Lobe Candy Company.</p>
+
+<p>Analysts failed to predict the knock on effects the sudden surge in unemployment would have, exacerbated by the class diversity of the cross-section of the population employed in the clothing industry.</p>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName]'s guidance is sought to calm the financial storms that have emerged.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: more than 100</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Years passed: more than 55</li></ul></li></ul></li>
+<li>Country flag <em>"ferengi_alliance"</em> is set</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Let the market decide winners and losers.</li>
+<li>Target some small investments.</li>
+<li>Prepare a large investment package.</li>
+</ol>
+
+<h2>Option 1 of 3: Let the market decide winners and losers.</h2>
+
+<p>Button text key: <code>STH_ferengi_story.1000.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>25:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.html">STH_ferengi_story.1001</a> after 360 days (random delay up to 60 days)</li></ul></li>
+    <li><strong>75:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.html">STH_ferengi_story.1002</a> after 360 days (random delay up to 60 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.html">Market Troubles Resolved</a> (<code>STH_ferengi_story.1001</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.html">Great Monetary Collapse</a> (<code>STH_ferengi_story.1002</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Target some small investments.</h2>
+
+<p>Button text key: <code>STH_ferengi_story.1000.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Energy Credits: Amount: at least 200</li>
+<li>Has Minerals: Amount: at least 100</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -200, Minerals -100</li>
+<li>Apply modifier <strong>"Economic Intervention"</strong> for 720 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.html">STH_ferengi_story.1001</a> after 360 days (random delay up to 60 days)</li></ul></li>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.html">STH_ferengi_story.1002</a> after 360 days (random delay up to 60 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.html">Market Troubles Resolved</a> (<code>STH_ferengi_story.1001</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.html">Great Monetary Collapse</a> (<code>STH_ferengi_story.1002</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Prepare a large investment package.</h2>
+
+<p>Button text key: <code>STH_ferengi_story.1000.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Energy Credits: Amount: at least 400</li>
+<li>Has Minerals: Amount: at least 200</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -400, Minerals -200</li>
+<li>Apply modifier <strong>"Major Economic Intervention"</strong> for 720 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>75:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.html">STH_ferengi_story.1001</a> after 360 days (random delay up to 60 days)</li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.html">STH_ferengi_story.1002</a> after 360 days (random delay up to 60 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.html">Market Troubles Resolved</a> (<code>STH_ferengi_story.1001</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.html">Great Monetary Collapse</a> (<code>STH_ferengi_story.1002</code>)</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.html">Market Troubles Resolved</a> (<code>STH_ferengi_story.1001</code>) - from option 1, option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.html">Great Monetary Collapse</a> (<code>STH_ferengi_story.1002</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1000.html">Market Troubles</a> (<code>STH_ferengi_story.1000</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1000.html">Market Troubles</a> (<code>STH_ferengi_story.1000</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.html">Market Troubles Resolved</a> (<code>STH_ferengi_story.1001</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.html">Great Monetary Collapse</a> (<code>STH_ferengi_story.1002</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1003.html">Ferengi Great Monetary Collapse</a> (<code>STH_ferengi_story.1003</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

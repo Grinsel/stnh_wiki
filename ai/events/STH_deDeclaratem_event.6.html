@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>De Declaratem - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.6.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>De Declaratem</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_deDeclaratem_event.6</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dedeclaratem-event.html">Events &gt; STH_deDeclaratem_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_deDeclaratem_event&amp;selectedEvent=STH_deDeclaratem_event.6">https://www.stnewhorizons.org/events.html?namespace=STH_deDeclaratem_event&amp;selectedEvent=STH_deDeclaratem_event.6</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_deDeclaratem_event</code> (faction: generic, category: anomaly, 15 events)</li>
+<li><strong>Title:</strong> De Declaratem (text key <code>STH_deDeclaratem_event.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_deDeclaratem1</code> (<a href="https://www.stnewhorizons.org/pictures/deDeclaratem1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_deDeclaratem.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Scans prove mostly ineffective, forcing Captain [Root.GetLeaderName] to plan an away team to the UESP Manhire.</p>
+
+<p>However, moments before departure a power surge was detected in the Manhire's Warp Ring assembly. Within seconds the surge cascaded through the protective shielding of the Warp Core, triggering a core breach. While the [Root.GetFleetName] was relatively close to the Manhire, the core breach effect was heavily dissipated by the proximity to [deDeclaratemBlackHole.GetName], resulting in only minor damage.</p>
+
+<p>While [Root.Owner.GetName] historians and the descendents of the Manhire's crew will be glad to know the fate of the vessel, many will wonder if Captain [Root.GetLeaderName]'s haste may have killed a crew which had survived for so long within the black hole.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is an Earth story empire OR Species class is <strong>Humanoid</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Scans prove mostly ineffective, forcing Captain [Root.GetLeaderName] to plan an away team to the UESP Manhire.</p>
+
+<p>However, moments before departure a power surge was detected in the Manhire's Warp Ring assembly. Within seconds the surge cascaded through the protective shielding of the Warp Core, triggering a core breach. While the [Root.GetFleetName] was relatively close to the Manhire, the core breach effect was heavily dissipated by the proximity to [deDeclaratemBlackHole.GetName], resulting in only minor damage.</p>
+
+<p>While [humanCountry.GetName] historians and the descendents of the Manhire's crew will be glad to know the fate of the vessel, many will wonder if Captain [Root.GetLeaderName]'s haste may have killed a crew which had survived for so long within the black hole.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is an Earth story empire OR Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+<li><strong>For any country where:</strong><ul>
+  <li>Is an Earth story empire OR Species class is <strong>Humanoid</strong></li>
+  <li><strong>Not:</strong> Is the same as The root scope -&gt; The owner</li>
+  <li>Has communications with The root scope -&gt; The owner</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Scans prove mostly ineffective, forcing Captain [Root.GetLeaderName] to plan an away team to the UESP Manhire.</p>
+
+<p>However, moments before departure a power surge was detected in the Manhire's Warp Ring assembly. Within seconds the surge cascaded through the protective shielding of the Warp Core, triggering a core breach. While the [Root.GetFleetName] was relatively close to the Manhire, the core breach effect was heavily dissipated by the proximity to [deDeclaratemBlackHole.GetName], resulting in only minor damage.</p>
+
+<p>Captain [Root.GetLeaderName] ponders whether [shipLeader.GetHerHis] haste may have killed a crew which had survived for so long within the black hole.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is an Earth story empire OR Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Is an Earth story empire OR Species class is <strong>Humanoid</strong></li>
+    <li><strong>Not:</strong> Is the same as The root scope -&gt; The owner</li>
+    <li><strong>Not:</strong> Has communications with The root scope -&gt; The owner</li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Is an Earth story empire OR Species class is <strong>Humanoid</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"shipLeader"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This is a disaster!</li>
+</ol>
+
+<h2>Option 1 of 1: This is a disaster!</h2>
+
+<p>Button text key: <code>STH_deDeclaratem_event.6.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Random System Ambient Object:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Ambient Object Flag: Xcv247</li></ul></li>
+      <li><strong>Create Ambient Object:</strong><ul>
+        <li>Type: Explosion Particle Object</li>
+        <li>Location: This</li>
+        <li>+10 Duration</li>
+        <li>Use 3d Location: <strong>yes</strong></li>
+        <li><strong>Entity Offset:</strong><ul>
+          <li><code>min = 0</code></li>
+          <li><code>max = 0</code></li></ul></li>
+        <li><strong>Entity Offset Angle:</strong><ul>
+          <li><code>min = 0</code></li>
+          <li><code>max = 0</code></li></ul></li>
+        <li><strong>Entity Offset Height:</strong><ul>
+          <li><code>min = 0</code></li>
+          <li><code>max = 0</code></li></ul></li>
+        <li>Entity Scale To Size: <strong>yes</strong></li>
+        <li>+100 Scale</li></ul></li>
+      <li>Destroy Ambient Object: This</li></ul></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Small Scaling Research Reward:</strong><ul>
+      <li>Research Type: Physics Research</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.1.html">De Declaratem</a> (<code>STH_deDeclaratem_event.1</code>) - via option 2 "Scan the vessel in more detail."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.11.html">De Declaratem</a> (<code>STH_deDeclaratem_event.11</code>) - via option 2 "Scan the vessel in more detail."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 12 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.1.html">De Declaratem</a> (<code>STH_deDeclaratem_event.1</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.1.html">De Declaratem</a> (<code>STH_deDeclaratem_event.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.2.html">De Declaratem</a> (<code>STH_deDeclaratem_event.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.3.html">De Declaratem</a> (<code>STH_deDeclaratem_event.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.4.html">De Declaratem</a> (<code>STH_deDeclaratem_event.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.5.html">De Declaratem</a> (<code>STH_deDeclaratem_event.5</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.6.html">De Declaratem</a> (<code>STH_deDeclaratem_event.6</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.7.html">De Declaratem</a> (<code>STH_deDeclaratem_event.7</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.8.html">De Declaratem</a> (<code>STH_deDeclaratem_event.8</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.9.html">Research Opportunities</a> (<code>STH_deDeclaratem_event.9</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.10.html">Captain [UESPManhireCaptain.GetName]'s Thanks</a> (<code>STH_deDeclaratem_event.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.12.html">De Declaratem</a> (<code>STH_deDeclaratem_event.12</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.11.html">De Declaratem</a> (<code>STH_deDeclaratem_event.11</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

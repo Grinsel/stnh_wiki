@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Communications Established - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/action.13.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Communications Established</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>action.13</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/action.html">Events &gt; action</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.13">https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.13</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>action</code> (faction: generic, category: misc, 78 events)</li>
+<li><strong>Title:</strong> Communications Established (text key <code>action.13.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_throne_room</code> (<a href="https://www.stnewhorizons.org/pictures/throne_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>on_action_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>We are receiving a transmission from the [From.GetName]! They appear to have successfully translated our language. Diplomatic channels are now open and all hostilities between us have ceased for the moment.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Country type is <strong>Nomad</strong></li>
+    <li><strong>Has Relation Flag:</strong><ul>
+      <li>Who: Root</li>
+      <li>Flag: AbandonedRefugees</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>We are receiving a transmission from the [From.GetName]! They appear to have successfully translated our language. As they open channels, we can recognize them as the refugees we once abandoned. Hostilities between us have ceased for the moment.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Has Relation Flag:</strong><ul>
+    <li>Who: Root</li>
+    <li>Flag: AbandonedRefugees</li></ul></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"day_0"</em> is set</li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"day_0"</em> is set</li>
+  <li>Is a normal country OR Country type is <strong>Nomad</strong> OR Country type is <strong>Enclave</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"contact_empire"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Interesting.</li>
+<li>Worrying.</li>
+<li>Not them again...</li>
+</ol>
+
+<h2>Option 1 of 3: Interesting.</h2>
+
+<p>Button text key: <code>action.13.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Has Relation Flag:</strong><ul>
+      <li>Who: Root</li>
+      <li>Flag: AbandonedRefugees</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li><strong>Not:</strong> Country type is <strong>Nomad</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/action.100.html">action.100</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/action.100.html">First Contact</a> (<code>action.100</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Worrying.</h2>
+
+<p>Button text key: <code>WORRYING</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Has Relation Flag:</strong><ul>
+    <li>Who: Root</li>
+    <li>Flag: AbandonedRefugees</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li><strong>Not:</strong> Country type is <strong>Nomad</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/action.100.html">action.100</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/action.100.html">First Contact</a> (<code>action.100</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Not them again...</h2>
+
+<p>Button text key: <code>action.13.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Has Relation Flag:</strong><ul>
+    <li>Who: Root</li>
+    <li>Flag: AbandonedRefugees</li></ul></li></ul></li>
+<li>Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophobe</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li><strong>Not:</strong> Country type is <strong>Nomad</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/action.100.html">action.100</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/action.100.html">First Contact</a> (<code>action.100</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/action.11.html">Communications Established</a> (<code>action.11</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/first_contact.1050.html"><code>first_contact.1050</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/action.100.html">First Contact</a> (<code>action.100</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 58 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/action.1.html">First Contact</a> (<code>action.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/action.11.html">Communications Established</a> (<code>action.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/action.13.html">Communications Established</a> (<code>action.13</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

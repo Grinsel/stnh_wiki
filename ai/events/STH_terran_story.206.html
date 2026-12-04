@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Terran Empire under attack! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_terran_story.206.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Terran Empire under attack!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_terran_story.206</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.html">Events &gt; STH_terran_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.206">https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.206</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_terran_story</code> (faction: mirror, category: story, 29 events)</li>
+<li><strong>Title:</strong> Terran Empire under attack! (text key <code>STH_terran_story.206.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_vengeance</code> (<a href="https://www.stnewhorizons.org/pictures/vengeance.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_terran_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Khan Noonien Singh's sudden appearance across universes and dimensions as a result of the experiments has given the genetically engineered human a new opportunity to place his augmented human's at the top of the food chain. His ship is powerful and his determination to take over the Terran Empire in a show of power is unquestionable. He must be stopped.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"terran_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Terran Augment Invasion</li></ul></li>
+  <li>Remember this as target <em>"terran_augment_invasion"</em></li></ul></li>
+<li>Set country flag <em>"terran_vengeance_war"</em></li>
+<li><strong>Create a new species:</strong><ul>
+  <li>Name: Human Augment</li>
+  <li>Class: Humanoid</li>
+  <li>Portrait: HumanAugment</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Strong</li>
+    <li>Trait: Resilient</li>
+    <li>Trait: Intelligent</li>
+    <li>Ideal Planet Class: Class M-O (Temperate)</li></ul></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Augment Khanate</li>
+  <li>Ship Prefix: KV</li>
+  <li>Type: Augments</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li>Species: Last Created Species</li>
+  <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+  <li>Authority: Dictatorial</li>
+  <li>Civics:</li>
+  <li>Name List: Human</li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Xenophobe</li>
+    <li>Ethic: Authoritarian</li></ul></li>
+  <li>Flag:</li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set country flag <em>"sth_event_country"</em></li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Remember this globally as target <em>"augmentKhanate_mirror"</em></li>
+  <li>Set Graphical Culture: Terran</li>
+  <li><strong>Change Country Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Khanate.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: Flame Circle.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>red</li>
+      <li>orange</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li>Establish Communications No Message: Root</li>
+  <li>Set country flag <em>"AugmentsCountrymirror"</em></li>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"AugmentsCountrymirror"</em> is set</li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Last Created Species</li>
+    <li>Name: Khan Noonien Singh</li>
+    <li>+5 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Army Veteran</li>
+      <li>Trait: Retired Fleet Officer</li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Set Gender: Male</li>
+    <li>Set leader flag <em>"khan_noonien_singh"</em></li>
+    <li>Remember this globally as target <em>"khan_noonien_singh"</em></li></ul></li></ul></li>
+<li>Create Vengeance Fleet: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set Location: Event Target:Terran Augment Invasion</li>
+  <li>Transfer ownership to: Target "augmentKhanate mirror"</li>
+  <li>Transfer control to: Target "augmentKhanate mirror"</li>
+  <li>Assign leader: Target "khan noonien singh"</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>For the Empire!</li>
+</ol>
+
+<h2>Option 1 of 1: For the Empire!</h2>
+
+<p>Button text key: <code>STH_terran_story.206.a</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.205.html">Incoming Transmission from experiment site</a> (<code>STH_terran_story.205</code>) - via option 2 "War it is!"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.202.html">Major scientific breakthrough</a> (<code>STH_terran_story.202</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.202.html">Major scientific breakthrough</a> (<code>STH_terran_story.202</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.205.html">Incoming Transmission from experiment site</a> (<code>STH_terran_story.205</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.207.html">Experiment Complete</a> (<code>STH_terran_story.207</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.206.html">Terran Empire under attack!</a> (<code>STH_terran_story.206</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.210.html">Khan Noonien Singh Takes over the Empire</a> (<code>STH_terran_story.210</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.203.html">Disappointing results</a> (<code>STH_terran_story.203</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>AugmentsCountrymirror</code>, <code>khan_noonien_singh</code>, <code>sth_event_country</code>, <code>terran_vengeance_war</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>No Logical Exit - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.6.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>No Logical Exit</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_griffin_incident.6</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-griffin-incident.html">Events &gt; STH_griffin_incident</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_griffin_incident&amp;selectedEvent=STH_griffin_incident.6">https://www.stnewhorizons.org/events.html?namespace=STH_griffin_incident&amp;selectedEvent=STH_griffin_incident.6</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_griffin_incident</code> (faction: generic, category: anomaly, 8 events)</li>
+<li><strong>Title:</strong> No Logical Exit (text key <code>STH_griffin_incident.6.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_GriffinIncident</code> (<a href="https://www.stnewhorizons.org/pictures/GriffinIncident.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_griffin_incident.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The away team forces open a pressure door and steps into a corridor that belongs to the Griffin, then to the [Root.GetName], then to neither vessel at all. The bulkheads breathe with old Starfleet distress codes. Faces from the crew manifest appear in the glass, mouthing warnings that arrive a heartbeat before the comms repeat them.</p>
+
+<p>The phenomenon is no longer content to imitate ghosts. It is arranging fear into evidence: lost children, dead officers, impossible blood on clean hands, every private wound dressed up as sensor truth. The officer leading the team feels the ship pressing for one admission: that there may be no rational explanation waiting at the end of this.</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Apply cold logic. Fear is not evidence.</li>
+<li>Anchor the team to voices, touch and verified readings.</li>
+<li>Follow the Griffin's nightmare to its source.</li>
+</ol>
+
+<h2>Option 1 of 3: Apply cold logic. Fear is not evidence.</h2>
+
+<p>Button text key: <code>STH_griffin_incident.6.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Ship flag <em>"sth_griffin_incident_logic_path"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove ship flag <em>"sth_griffin_incident_logic_path"</em></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>75:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.10.html">STH_griffin_incident.10</a> after 2 days</li></ul></li>
+  <li><strong>20:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.12.html">STH_griffin_incident.12</a> after 2 days</li></ul></li>
+  <li><strong>5:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.11.html">STH_griffin_incident.11</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.10.html">The Casefile Secured</a> (<code>STH_griffin_incident.10</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.11.html">An Officer Lost</a> (<code>STH_griffin_incident.11</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.12.html">A Partial Recovery</a> (<code>STH_griffin_incident.12</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Anchor the team to voices, touch and verified readings.</h2>
+
+<p>Button text key: <code>STH_griffin_incident.6.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Ship flag <em>"sth_griffin_incident_ground_path"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove ship flag <em>"sth_griffin_incident_ground_path"</em></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>50:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.10.html">STH_griffin_incident.10</a> after 2 days</li></ul></li>
+  <li><strong>40:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.12.html">STH_griffin_incident.12</a> after 2 days</li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.11.html">STH_griffin_incident.11</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.10.html">The Casefile Secured</a> (<code>STH_griffin_incident.10</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.11.html">An Officer Lost</a> (<code>STH_griffin_incident.11</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.12.html">A Partial Recovery</a> (<code>STH_griffin_incident.12</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Follow the Griffin's nightmare to its source.</h2>
+
+<p>Button text key: <code>STH_griffin_incident.6.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Ship flag <em>"sth_griffin_incident_pattern_path"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove ship flag <em>"sth_griffin_incident_pattern_path"</em></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>35:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.10.html">STH_griffin_incident.10</a> after 2 days</li></ul></li>
+  <li><strong>35:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.12.html">STH_griffin_incident.12</a> after 2 days</li></ul></li>
+  <li><strong>30:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.11.html">STH_griffin_incident.11</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.10.html">The Casefile Secured</a> (<code>STH_griffin_incident.10</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.11.html">An Officer Lost</a> (<code>STH_griffin_incident.11</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.12.html">A Partial Recovery</a> (<code>STH_griffin_incident.12</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.5.html">The Mind Reflected</a> (<code>STH_griffin_incident.5</code>) - via option 1 "Accept only what logic can prove.", option 2 "Ground the team in shared physical reality.", option 3 "Follow the impossible pattern to its source."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.10.html">The Casefile Secured</a> (<code>STH_griffin_incident.10</code>) - from option 1, option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.11.html">An Officer Lost</a> (<code>STH_griffin_incident.11</code>) - from option 1, option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.12.html">A Partial Recovery</a> (<code>STH_griffin_incident.12</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.1.html">The Griffin Incident</a> (<code>STH_griffin_incident.1</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.1.html">The Griffin Incident</a> (<code>STH_griffin_incident.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.10.html">The Casefile Secured</a> (<code>STH_griffin_incident.10</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.13.html">Quarantine Marker Deployed</a> (<code>STH_griffin_incident.13</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.5.html">The Mind Reflected</a> (<code>STH_griffin_incident.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.6.html">No Logical Exit</a> (<code>STH_griffin_incident.6</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.11.html">An Officer Lost</a> (<code>STH_griffin_incident.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_griffin_incident.12.html">A Partial Recovery</a> (<code>STH_griffin_incident.12</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

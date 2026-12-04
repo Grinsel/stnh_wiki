@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_tng.27 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tng.27.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_tng.27</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tng.27</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tng.html">Events &gt; STH_tng</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tng&amp;selectedEvent=STH_tng.27">https://www.stnewhorizons.org/events.html?namespace=STH_tng&amp;selectedEvent=STH_tng.27</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tng</code> (faction: generic, category: misc, 23 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_tng_scenario_mechanics.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Official</li>
+  <li>Species: Event Target:EfrosianSpecies</li>
+  <li>Name: Ra-Ghoratreii</li>
+  <li>Gender: Male</li>
+  <li>+45 Set Age</li>
+  <li>+2 Skill</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Iron Fist</li>
+    <li>Trait: Environmental Engineer</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"Ra-ghoratreii"</em></li>
+    <li>Remember this as target <em>"ra_ghoratreii"</em></li></ul></li></ul></li>
+<li>Set country flag <em>"ra_ghoratreii_spawned"</em></li>
+<li>Assign leader: Target "ra ghoratreii"</li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"ufp_member_pending"</em> is set</li></ul></li>
+  <li>Set Country Type: Ufp Member World</li>
+  <li><strong>Set Subject Of:</strong><ul>
+    <li>Who: Event Target:United Federation Of Planets</li>
+    <li>Preset: United Federation of Planets Member World</li></ul></li>
+  <li><strong>Change Country Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Federation4.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: 00 Solid.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>blue</li>
+      <li>customcolor579</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_federation_membership"</em> towards Target "united federation of planets"</li>
+  <li><strong>Change government:</strong><ul>
+    <li>Authority: Federation Sector</li></ul></li>
+  <li><strong>Target "united federation of planets":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_federation_members"</em> towards Target "fed member temp"</li>
+    <li><strong>Every Agreement:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Agreement Preset: United Federation of Planets Member World</li></ul></li>
+      <li><strong>Set Agreement Preset:</strong><ul>
+        <li>Preset: United Federation of Planets Member World</li>
+        <li>Apply Terms: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>) - via option 3 "Create recommended Minors and Warp-Capables.", option 4 "Create all Minors and Warp-Capables."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.27.html"><code>STH_tng.27</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>Ra-ghoratreii</code>, <code>ra_ghoratreii_spawned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

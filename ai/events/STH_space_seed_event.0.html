@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Unknown Vessel - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.0.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Unknown Vessel</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_space_seed_event.0</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-space-seed-event.html">Events &gt; STH_space_seed_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&amp;selectedEvent=STH_space_seed_event.0">https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&amp;selectedEvent=STH_space_seed_event.0</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_space_seed_event</code> (faction: generic, category: anomaly, 39 events)</li>
+<li><strong>Title:</strong> Unknown Vessel (text key <code>STH_space_seed_event.0.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Location scope:</strong> <code>Root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_space_seed_1</code> (<a href="https://www.stnewhorizons.org/pictures/spaceSeed1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_spaceSeed.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Unknown signal picked up by our satellites in orbit of Deneva Prime, it appears to share a signiture used by United Earth vessels from the late 20th century prior to the advent of warp drive.</p>
+
+<p>Starfleet has tasked us with investigating and recovering this potential relic from Earth's past.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"cold_storage_finished"</em> is set</li>
+<li>Is Tng Era: <strong>no</strong></li>
+<li>Years passed: at least 117</li>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li><strong>The planet:</strong><ul>
+    <li>Has Carrier Flag: Deneva Prime</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Space Seed</li></ul></li></ul></li>
+  <li>Remember this as target <em>"space_seed"</em></li></ul></li>
+<li><strong>Create Ambient Object:</strong><ul>
+  <li>Type: SS Botany Bay</li>
+  <li>Location: Event Target:Space Seed</li>
+  <li><strong>Entity Offset:</strong><ul>
+    <li><code>min = 10</code></li>
+    <li><code>max = 20</code></li></ul></li>
+  <li><strong>Entity Offset Height:</strong><ul>
+    <li><code>min = 10</code></li>
+    <li><code>max = 15</code></li></ul></li></ul></li>
+<li><strong>Last Created Ambient Object:</strong><ul>
+  <li>Set Ambient Object Flag: Ss Botany Bay</li></ul></li>
+<li><strong>Random Ambient Object:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Ambient Object Flag: Ss Botany Bay</li></ul></li>
+  <li>Remember this as target <em>"ss_botany_bay"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Leave it alone.</li>
+<li>Send a ship to investigate.</li>
+</ol>
+
+<h2>Option 1 of 2: Leave it alone.</h2>
+
+<p>Button text key: <code>STH_space_seed_event.0.a</code></p>
+
+<h2>Option 2 of 2: Send a ship to investigate.</h2>
+
+<p>Button text key: <code>STH_space_seed_event.0.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Relic from Earth's past</li>
+  <li>Location: Event Target:Space Seed</li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ss_botany_bay</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

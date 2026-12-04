@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Clerical Edict - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_voth_story.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Clerical Edict</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_voth_story.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-voth-story.html">Events &gt; STH_voth_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_voth_story&amp;selectedEvent=STH_voth_story.2">https://www.stnewhorizons.org/events.html?namespace=STH_voth_story&amp;selectedEvent=STH_voth_story.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_voth_story</code> (faction: generic, category: story, 4 events)</li>
+<li><strong>Title:</strong> Clerical Edict (text key <code>STH_voth_story.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_voth_origin_2</code> (<a href="https://www.stnewhorizons.org/pictures/voth_origin_2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_voth_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Ministry of Doctrine has issued a stern edict, condemning the 'alternative evolution theory' as blasphemy. They demand an immediate cessation of all related research and a public reaffirmation of our traditional beliefs.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>We must obey. The stability of our society is paramount.</li>
+<li>The truth cannot be dictated. We will continue the research in secret.</li>
+</ol>
+
+<h2>Option 1 of 2: We must obey. The stability of our society is paramount.</h2>
+
+<p>Button text key: <code>STH_voth_story.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply modifier <strong>"Clerical edict"</strong> for 7200 days</li>
+<li>Apply modifier <strong>"Clerical edict research slowdown"</strong> for 7200 days</li>
+</ul>
+
+<h2>Option 2 of 2: The truth cannot be dictated. We will continue the research in secret.</h2>
+
+<p>Button text key: <code>STH_voth_story.2.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_voth_story.3.html">STH_voth_story.3</a> after 40 days (random delay up to 5 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_voth_story.3.html">Exodus of the Enlightened</a> (<code>STH_voth_story.3</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_voth_story.1.html">Doctrinal Crisis</a> (<code>STH_voth_story.1</code>) - via option 2 "A fascinating puzzle. We must investigate this further."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_voth_story.3.html">Exodus of the Enlightened</a> (<code>STH_voth_story.3</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_voth_story.100.html"><code>STH_voth_story.100</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_voth_story.100.html"><code>STH_voth_story.100</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_voth_story.1.html">Doctrinal Crisis</a> (<code>STH_voth_story.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_voth_story.2.html">Clerical Edict</a> (<code>STH_voth_story.2</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_voth_story.3.html">Exodus of the Enlightened</a> (<code>STH_voth_story.3</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

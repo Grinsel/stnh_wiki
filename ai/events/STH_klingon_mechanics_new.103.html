@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Award Titles and Honours - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.103.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Award Titles and Honours</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics_new.103</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.html">Events &gt; STH_klingon_mechanics_new</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.103">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.103</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics_new</code> (faction: klingon, category: misc, 54 events)</li>
+<li><strong>Title:</strong> Award Titles and Honours (text key <code>STH_klingon_mechanics_new.103.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics2.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>As loyal servants of the [Root.Owner.GetName], the [factionCountryTemp.GetName] stands ready to accept any responsibility for upholding the honour of any order, or the defence of any you see fit.</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>So you wish to honour the [Root.GetName]? Very well, what will it be?</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Epetai, this may not be wise. While I have no doubt that the [Root.GetName] deserves these honours, the other Great Houses may not be so willing to agree.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"factionCountryEngaged"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"factionCountryTemp"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Is the same as Target "factionCountryTemp"</li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 100</code></li>
+      <li><strong>Opinion Level:</strong><ul>
+        <li>Who: Event Target:FactionCountryTemp</li>
+        <li>Level: at least good</li></ul></li></ul></li></ul></li>
+  <li>Remember this as target <em>"unhappyTargetCountry"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as Target "factionCountryTemp"</li>
+      <li>Is the same as Target "unhappyTargetCountry"</li>
+      <li><strong>Has Relation Flag:</strong><ul>
+        <li>Who: Event Target:FactionCountryTemp</li>
+        <li>Flag: HouseAlliance</li></ul></li></ul></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 100</code></li>
+      <li><strong>Opinion Level:</strong><ul>
+        <li>Who: Event Target:FactionCountryTemp</li>
+        <li>Level: at most neutral</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 1000</code></li>
+      <li><strong>Has Relation Flag:</strong><ul>
+        <li>Who: Event Target:FactionCountryTemp</li>
+        <li>Flag: HouseFeud</li></ul></li></ul></li></ul></li>
+  <li>Remember this as target <em>"happyTargetCountry"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has active modifier <strong>We claim the Torch of G'Boj! The Torch illuminates the darkness whence all other lights go out.</strong></li></ul></li>
+  <li>Remember this as target <em>"torch_of_gboj_owner"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has active modifier <strong>We claim the Hand of Kull! This weapon was once wielded by Kull, one of Kahless's greatest warriors.</strong></li></ul></li>
+  <li>Remember this as target <em>"hand_of_kull_owner"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has active modifier <strong>We claim the Sabak's Armour! This armour was worn by Sabak, one of Kahless's staunchest defenders.</strong></li></ul></li>
+  <li>Remember this as target <em>"sabaks_armour_owner"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has active modifier <strong>The Yan-Isleth, or Brotherhood of the Sword, are an elite Klingon division who will protect the Klingon chancellor with their lives.</strong></li></ul></li>
+  <li>Remember this as target <em>"yan_isleth_owner"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has active modifier <strong>The Order of the Bat'leth is an exclusive Klingon group, a status awarded to warriors who had distinguished themselves in battle. Their battlehardened veterans serve the Empire loyally.</strong></li></ul></li>
+  <li>Remember this as target <em>"order_of_the_batleth_owner"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has active modifier <strong>The Order of Basai is the name given to the master poets and storytellers amongst the Klingon people. Their passion and gift for telling tales of glory affords them great respect from fellow Klingons.</strong></li></ul></li>
+  <li>Remember this as target <em>"order_of_basai_owner"</em></li></ul></li>
+</ul>
+
+<h2>Options (14)</h2>
+
+<ol>
+<li>Bestow the Torch of G'boj relic.</li>
+<li>Reclaim the Torch of G'boj relic.</li>
+<li>Bestow the Hand of Kull relic.</li>
+<li>Reclaim the Hand of Kull relic.</li>
+<li>Bestow the Armour of Sabak relic.</li>
+<li>Reclaim the Armour of Sabak relic.</li>
+<li>Bestow oversight of the Yan-Isleth.</li>
+<li>Reclaim oversight of the Yan-Isleth.</li>
+<li>Bestow oversight of the Order of the Bat'leth.</li>
+<li>Reclaim oversight of the Order of the Bat'leth.</li>
+<li>Bestow oversight of the Order of Basai.</li>
+<li>Reclaim oversight of the Order of Basai.</li>
+<li>Back.</li>
+<li>Close channel.</li>
+</ol>
+
+<h2>Option 1 of 14: Bestow the Torch of G'boj relic.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Unity: Amount: at least 100</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Torch of G'boj</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>The owner:</strong><ul>
+  <li>Medium Fixed Unity Cost: <strong>yes</strong></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Relic: Torch of G'boj</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove Relic: Torch of G'boj</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Apply modifier <strong>"We claim the Torch of G'Boj! The Torch illuminates the darkness whence all other lights go out."</strong></li>
+    <li>Set country flag <em>"great_house_received_gift"</em> (3 days)</li>
+    <li>Apply opinion modifier <em>"opinion_add_artifact_gboj"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_bestowed_klingon_title"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "klingon empire"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+  <li>+10 Add Loyalty</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "happyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "happyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_ally_honoured"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_house_ally_awarded"</em> towards Target "factionCountryTemp"</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "unhappyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "unhappyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_awarded_a_rival"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_house_rival_awarded"</em> towards Target "factionCountryTemp"</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_received_gift</code></p>
+
+<h2>Option 2 of 14: Reclaim the Torch of G'boj relic.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.a.disable</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Has active modifier <strong>We claim the Torch of G'Boj! The Torch illuminates the darkness whence all other lights go out.</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Has Relic: Torch of G'boj</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Add Relic: Torch of G'boj</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Remove modifier <strong>"We claim the Torch of G'Boj! The Torch illuminates the darkness whence all other lights go out."</strong></li>
+    <li>Set country flag <em>"great_house_received_gift"</em> (3 days)</li>
+    <li>Apply opinion modifier <em>"opinion_remove_artifact_gboj"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_stripped_klingon_title"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "klingon empire"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+  <li>-25 Add Loyalty</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "happyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "happyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_stripped_ally"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "unhappyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "unhappyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_stripped_rival"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_received_gift</code></p>
+
+<h2>Option 3 of 14: Bestow the Hand of Kull relic.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Unity: Amount: at least 50</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Hand of Kull</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>The owner:</strong><ul>
+  <li>Small Fixed Unity Cost: <strong>yes</strong></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Relic: Hand of Kull</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove Relic: Hand of Kull</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Apply modifier <strong>"We claim the Hand of Kull! This weapon was once wielded by Kull, one of Kahless's greatest warriors."</strong></li>
+    <li>Add Relic: Hand of Kull</li>
+    <li>Set country flag <em>"great_house_received_gift"</em> (3 days)</li>
+    <li>Apply opinion modifier <em>"opinion_add_artifact_kull"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "klingon empire"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+  <li>+10 Add Loyalty</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "happyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "happyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_ally_honoured"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_house_ally_awarded"</em> towards Target "factionCountryTemp"</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "unhappyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "unhappyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_awarded_a_rival"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_house_rival_awarded"</em> towards Target "factionCountryTemp"</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_received_gift</code></p>
+
+<h2>Option 4 of 14: Reclaim the Hand of Kull relic.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.b.disable</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Has active modifier <strong>We claim the Hand of Kull! This weapon was once wielded by Kull, one of Kahless's greatest warriors.</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Has Relic: Hand of Kull</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Add Relic: Hand of Kull</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Remove modifier <strong>"We claim the Hand of Kull! This weapon was once wielded by Kull, one of Kahless's greatest warriors."</strong></li>
+    <li>Remove Relic: Hand of Kull</li>
+    <li>Apply opinion modifier <em>"opinion_stripped_klingon_title"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_remove_artifact_kull"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "klingon empire"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+  <li>-25 Add Loyalty</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "happyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "happyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_stripped_ally"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "unhappyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "unhappyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_stripped_rival"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 14: Bestow the Armour of Sabak relic.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Unity: Amount: at least 50</li></ul></li>
+<li><strong>Not:</strong> Target "sabaks armour owner" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Sabak's Armour</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Relic: Sabak's Armour</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove Relic: Sabak's Armour</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Apply modifier <strong>"We claim the Sabak's Armour! This armour was worn by Sabak, one of Kahless's staunchest defenders."</strong></li>
+    <li>Set country flag <em>"great_house_received_gift"</em> (3 days)</li>
+    <li>Apply opinion modifier <em>"opinion_add_artifact_sabaks"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "klingon empire"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+  <li>+10 Add Loyalty</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "happyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "happyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_ally_honoured"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_house_ally_awarded"</em> towards Target "factionCountryTemp"</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "unhappyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "unhappyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_awarded_a_rival"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_house_rival_awarded"</em> towards Target "factionCountryTemp"</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_received_gift</code></p>
+
+<h2>Option 6 of 14: Reclaim the Armour of Sabak relic.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.c.disable</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Has active modifier <strong>We claim the Sabak's Armour! This armour was worn by Sabak, one of Kahless's staunchest defenders.</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Has Relic: Sabak's Armour</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Add Relic: Sabak's Armour</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Remove modifier <strong>"We claim the Sabak's Armour! This armour was worn by Sabak, one of Kahless's staunchest defenders."</strong></li>
+    <li>Apply opinion modifier <em>"opinion_remove_artifact_sabaks"</em> towards Target "klingon empire"</li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has Relic: Sabak's Armour</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Remove Relic: Sabak's Armour</li></ul></li>
+    <li>Apply opinion modifier <em>"opinion_stripped_klingon_title"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "klingon empire"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+  <li>-10 Add Loyalty</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "happyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "happyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_stripped_ally"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "unhappyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "unhappyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_stripped_rival"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 7 of 14: Bestow oversight of the Yan-Isleth.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Unity: Amount: at least 50</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Order of the Basai</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Relic: Order of the Basai</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove Relic: Order of the Basai</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Apply modifier <strong>"The Order of Basai is the name given to the master poets and storytellers amongst the Klingon people. Their passion and gift for telling tales of glory affords them great respect from fellow Klingons."</strong></li>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Add Relic: Order of the Basai</li>
+    <li>Set country flag <em>"great_house_received_gift"</em> (3 days)</li>
+    <li>Apply opinion modifier <em>"opinion_add_artifact_basai"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "klingon empire"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+  <li>+10 Add Loyalty</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "happyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "happyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_ally_honoured"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_house_ally_awarded"</em> towards Target "factionCountryTemp"</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "unhappyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "unhappyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_awarded_a_rival"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_house_rival_awarded"</em> towards Target "factionCountryTemp"</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_received_gift</code></p>
+
+<h2>Option 8 of 14: Reclaim oversight of the Yan-Isleth.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.d.disable</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Has active modifier <strong>The Order of Basai is the name given to the master poets and storytellers amongst the Klingon people. Their passion and gift for telling tales of glory affords them great respect from fellow Klingons.</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Has Relic: Order of the Basai</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Add Relic: Order of the Basai</li></ul></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Remove modifier <strong>"The Order of Basai is the name given to the master poets and storytellers amongst the Klingon people. Their passion and gift for telling tales of glory affords them great respect from fellow Klingons."</strong></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Relic: Order of the Basai</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove Relic: Order of the Basai</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_remove_artifact_basai"</em> towards Target "klingon empire"</li>
+  <li>Apply opinion modifier <em>"opinion_stripped_klingon_title"</em> towards Target "klingon empire"</li></ul></li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "klingon empire"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+  <li>-10 Add Loyalty</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "happyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "happyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_stripped_ally"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "unhappyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "unhappyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_stripped_rival"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 9 of 14: Bestow oversight of the Order of the Bat'leth.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Unity: Amount: at least 50</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Order of the Bat'leth</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Relic: Order of the Bat'leth</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove Relic: Order of the Bat'leth</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Apply modifier <strong>"The Order of the Bat'leth is an exclusive Klingon group, a status awarded to warriors who had distinguished themselves in battle. Their battlehardened veterans serve the Empire loyally."</strong></li>
+    <li>Set country flag <em>"great_house_received_gift"</em> (3 days)</li>
+    <li>Add Relic: Order of the Bat'leth</li>
+    <li>Apply opinion modifier <em>"opinion_add_artifact_batleth"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "klingon empire"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+  <li>+20 Add Loyalty</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "happyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "happyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_ally_honoured"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_house_ally_awarded"</em> towards Target "factionCountryTemp"</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "unhappyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "unhappyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_awarded_a_rival"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_house_rival_awarded"</em> towards Target "factionCountryTemp"</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_received_gift</code></p>
+
+<h2>Option 10 of 14: Reclaim oversight of the Order of the Bat'leth.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.e.disable</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Unity: Amount: at least 50</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Has active modifier <strong>The Order of the Bat'leth is an exclusive Klingon group, a status awarded to warriors who had distinguished themselves in battle. Their battlehardened veterans serve the Empire loyally.</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Has Relic: Order of the Bat'leth</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Add Relic: Order of the Bat'leth</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Remove modifier <strong>"The Order of the Bat'leth is an exclusive Klingon group, a status awarded to warriors who had distinguished themselves in battle. Their battlehardened veterans serve the Empire loyally."</strong></li>
+    <li>Remove Relic: Order of the Bat'leth</li>
+    <li>Apply opinion modifier <em>"opinion_remove_artifact_batleth"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_stripped_klingon_title"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "klingon empire"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+  <li>-20 Add Loyalty</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "happyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "happyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_stripped_ally"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "unhappyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "unhappyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_stripped_rival"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 11 of 14: Bestow oversight of the Order of Basai.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Unity: Amount: at least 50</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Yan-Isleth</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Relic: Yan-Isleth</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove Relic: Yan-Isleth</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Apply modifier <strong>"The Yan-Isleth, or Brotherhood of the Sword, are an elite Klingon division who will protect the Klingon chancellor with their lives."</strong></li>
+    <li>Add Relic: Yan-Isleth</li>
+    <li>Set country flag <em>"great_house_received_gift"</em> (3 days)</li>
+    <li>Apply opinion modifier <em>"opinion_add_artifact_isleth"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "klingon empire"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+  <li>+15 Add Loyalty</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "happyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "happyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_ally_honoured"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_house_ally_awarded"</em> towards Target "factionCountryTemp"</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "unhappyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "unhappyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_awarded_a_rival"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_house_rival_awarded"</em> towards Target "factionCountryTemp"</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_received_gift</code></p>
+
+<h2>Option 12 of 14: Reclaim oversight of the Order of Basai.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.f.disable</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Has active modifier <strong>The Yan-Isleth, or Brotherhood of the Sword, are an elite Klingon division who will protect the Klingon chancellor with their lives.</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Has Relic: Yan-Isleth</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Add Relic: Yan-Isleth</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Remove modifier <strong>"The Yan-Isleth, or Brotherhood of the Sword, are an elite Klingon division who will protect the Klingon chancellor with their lives."</strong></li>
+    <li>Remove Relic: Yan-Isleth</li>
+    <li>Apply opinion modifier <em>"opinion_remove_artifact_isleth"</em> towards Target "klingon empire"</li>
+    <li>Apply opinion modifier <em>"opinion_stripped_klingon_title"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "klingon empire"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+  <li>-15 Add Loyalty</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "happyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "happyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_stripped_ally"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "unhappyTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "unhappyTargetCountry":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_stripped_rival"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 13 of 14: Back.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">STH_klingon_mechanics_new.100</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">The [Root.GetName]</a> (<code>STH_klingon_mechanics_new.100</code>)</li>
+</ul>
+
+<h2>Option 14 of 14: Close channel.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.100.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"factionCountryTemp"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"factionCountryTemp"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">The [Root.GetName]</a> (<code>STH_klingon_mechanics_new.100</code>) - via option 4 "Bestow titles and relics."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">The [Root.GetName]</a> (<code>STH_klingon_mechanics_new.100</code>) - from option 13</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 46 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.html">Planet Administration</a> (<code>STH_klingon_mechanics_new.101</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">The [Root.GetName]</a> (<code>STH_klingon_mechanics_new.100</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.103.html">Award Titles and Honours</a> (<code>STH_klingon_mechanics_new.103</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>great_house_received_gift</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

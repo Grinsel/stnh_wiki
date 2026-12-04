@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Select a group of specialists - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Select a group of specialists</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relic_hunters.701</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.html">Events &gt; STH_relic_hunters</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.701">https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.701</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relic_hunters</code> (faction: generic, category: misc, 146 events)</li>
+<li><strong>Title:</strong> Select a group of specialists (text key <code>STH_relic_hunters.701.title</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_smugglers_in_bar</code> (<a href="https://www.stnewhorizons.org/pictures/smugglers_in_bar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_relic_hunters_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Now that we have decided to take the cultural riches of the [STH_relic_hunters_mark_country.GetName], we must find persons of an adventurous and amoral nature that are willing to take the job. We have made contact with several groups, each with their own specialties:</p>
+
+<h2>Options (10)</h2>
+
+<ol>
+<li>Mercenaries.</li>
+<li>Infiltrators.</li>
+<li>Nausicaan Pirates.</li>
+<li>Orion Raiders.</li>
+<li>Klingon Warriors.</li>
+<li>Breen Operatives.</li>
+<li>Ferengi Negotiators.</li>
+<li>Yridian Hackers.</li>
+<li>Human Adventurers.</li>
+<li>Perhaps another time...</li>
+</ol>
+
+<h2>Option 1 of 10: Mercenaries.</h2>
+
+<p>Button text key: <code>STH_relic_hunters.701.mercenaries</code></p>
+
+<p><strong>Tooltip:</strong> <em>Mercenaries are good at brute force assaults and have a ship that is outfitted for quick skirmishes. They are likely to breach the vault and recover loot, but may not be careful in what they take. They are not as good at infiltration and are likely to rat us out if they are paid more than what we pay them for the job.</em> (key <code>STH_relic_hunters.701.mercenaries_desc</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_team"</em> = 1</li>
+  <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 5</li>
+  <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 5</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">STH_relic_hunters.702</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">Select an Amount of Support</a> (<code>STH_relic_hunters.702</code>)</li>
+</ul>
+
+<h2>Option 2 of 10: Infiltrators.</h2>
+
+<p>Button text key: <code>STH_relic_hunters.701.inflitrators</code></p>
+
+<p><strong>Tooltip:</strong> <em>Infiltrators are good at stealthy incursions and have a ship that is outfitted for discrete insertions. They are more likely to remain undetected and determine genuine relics from fakes. They are not as good at brute force assaults and are unlikely to retrive heavily guarded relics.</em> (key <code>STH_relic_hunters.701.inflitrators_desc</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_team"</em> = 2</li>
+  <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 5</li>
+  <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 5</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">STH_relic_hunters.702</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">Select an Amount of Support</a> (<code>STH_relic_hunters.702</code>)</li>
+</ul>
+
+<h2>Option 3 of 10: Nausicaan Pirates.</h2>
+
+<p>Button text key: <code>STH_relic_hunters.701.piratespecialists</code></p>
+
+<p><strong>Tooltip:</strong> <em>Nausicaans are brutal pirates and raiders. They will win most skirmishes and situations requiring brute force. They are not very subtle or imaginative, however, and our involvement is more likely to be discovered. (Specialist Mercenaries)</em> (key <code>STH_relic_hunters.701.piratespecialists_desc</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Latinum</li>
+  <li>Value: more than 25</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li><strong>Any Owned Species:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li>
+      <li><strong>Has Citizenship Type:</strong><ul>
+        <li>Empire: Prev</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li>
+    <li><strong>Any one of:</strong><ul>
+      <li>Has communications with Target "STH relic hunters hiring country"</li>
+      <li><strong>The capital planet:</strong><ul>
+        <li>Has Observation Outpost: <strong>yes</strong></li>
+        <li><strong>Observation Outpost Owner:</strong><ul>
+          <li>Is the same empire as Target "STH relic hunters hiring country"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Latinum Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_team"</em> = 1</li>
+  <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 5</li>
+  <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 15</li>
+  <li>Set country flag <em>"STH_relic_hunters_team_specialists_nausicaan"</em></li>
+  <li>Set country flag <em>"STH_relic_hunters_team_specialists"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">STH_relic_hunters.702</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">Select an Amount of Support</a> (<code>STH_relic_hunters.702</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_relic_hunters_team_specialists</code>, <code>STH_relic_hunters_team_specialists_nausicaan</code></p>
+
+<h2>Option 4 of 10: Orion Raiders.</h2>
+
+<p>Button text key: <code>STH_relic_hunters.701.raiderspecialists</code></p>
+
+<p><strong>Tooltip:</strong> <em>Members of the Orion Syndicate are ruthless smugglers and assassins. The team will have the support of any local Syndicate branches in any operations. However, the Syndicate will not tolerate any actions against itself or its allies. (Specialist Mercenaries)</em> (key <code>STH_relic_hunters.701.raiderspecialists_desc</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Latinum</li>
+  <li>Value: more than 25</li></ul></li>
+<li><strong>Target "STH relic hunters mark country":</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Not:</strong> Species class is <strong>Humanoid</strong></li>
+    <li><strong>All of:</strong><ul>
+      <li>Target "STH relic hunters orion syndicate country" exists</li>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same empire as Target "STH relic hunters orion syndicate country"</li>
+        <li>Is In Federation With: Event Target:STH Relic Hunters Orion Syndicate Country</li>
+        <li>Has Defensive Pact: Event Target:STH Relic Hunters Orion Syndicate Country</li>
+        <li>Is Overlord To: Event Target:STH Relic Hunters Orion Syndicate Country</li>
+        <li><strong>Target "STH relic hunters orion syndicate country":</strong><ul>
+          <li>Is Overlord To: Event Target:STH Relic Hunters Mark Country</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li><strong>Any Owned Species:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li>
+      <li><strong>Has Citizenship Type:</strong><ul>
+        <li>Empire: Prev</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li>
+    <li><strong>Any one of:</strong><ul>
+      <li>Has communications with Target "STH relic hunters hiring country"</li>
+      <li><strong>The capital planet:</strong><ul>
+        <li>Has Observation Outpost: <strong>yes</strong></li>
+        <li><strong>Observation Outpost Owner:</strong><ul>
+          <li>Is the same empire as Target "STH relic hunters hiring country"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Latinum Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_team"</em> = 1</li>
+  <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 10</li>
+  <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 5</li>
+  <li>Set country flag <em>"STH_relic_hunters_team_specialists_orion"</em></li>
+  <li>Set country flag <em>"STH_relic_hunters_team_specialists"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">STH_relic_hunters.702</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">Select an Amount of Support</a> (<code>STH_relic_hunters.702</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_relic_hunters_team_specialists</code>, <code>STH_relic_hunters_team_specialists_orion</code></p>
+
+<h2>Option 5 of 10: Klingon Warriors.</h2>
+
+<p>Button text key: <code>STH_relic_hunters.701.warriorspecialists</code></p>
+
+<p><strong>Tooltip:</strong> <em>Klingons are honorable warriors and fighters. They will win most melee engagements and situations requiring brute force. They are not very subtle, however, and our involvement is more likely to be discovered. (Specialist Mercenaries)</em> (key <code>STH_relic_hunters.701.warriorspecialists_desc</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Latinum</li>
+  <li>Value: more than 25</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li><strong>Any Owned Species:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li>
+      <li><strong>Has Citizenship Type:</strong><ul>
+        <li>Empire: Prev</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li>
+    <li><strong>Any one of:</strong><ul>
+      <li>Has communications with Target "STH relic hunters hiring country"</li>
+      <li><strong>The capital planet:</strong><ul>
+        <li>Has Observation Outpost: <strong>yes</strong></li>
+        <li><strong>Observation Outpost Owner:</strong><ul>
+          <li>Is the same empire as Target "STH relic hunters hiring country"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Latinum Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_team"</em> = 1</li>
+  <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 10</li>
+  <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 10</li>
+  <li>Set country flag <em>"STH_relic_hunters_team_specialists_klingon"</em></li>
+  <li>Set country flag <em>"STH_relic_hunters_team_specialists"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">STH_relic_hunters.702</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">Select an Amount of Support</a> (<code>STH_relic_hunters.702</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_relic_hunters_team_specialists</code>, <code>STH_relic_hunters_team_specialists_klingon</code></p>
+
+<h2>Option 6 of 10: Breen Operatives.</h2>
+
+<p>Button text key: <code>STH_relic_hunters.701.covertspecialists</code></p>
+
+<p><strong>Tooltip:</strong> <em>Breen are mysterious fighters and covert agents. They are more resillient than other infiltration groups. (Specialist Infiltrators)</em> (key <code>STH_relic_hunters.701.covertspecialists_desc</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Latinum</li>
+  <li>Value: more than 25</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li><strong>Any Owned Species:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li>
+      <li><strong>Has Citizenship Type:</strong><ul>
+        <li>Empire: Prev</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li>
+    <li><strong>Any one of:</strong><ul>
+      <li>Has communications with Target "STH relic hunters hiring country"</li>
+      <li><strong>The capital planet:</strong><ul>
+        <li>Has Observation Outpost: <strong>yes</strong></li>
+        <li><strong>Observation Outpost Owner:</strong><ul>
+          <li>Is the same empire as Target "STH relic hunters hiring country"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Latinum Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_team"</em> = 2</li>
+  <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 25</li>
+  <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 5</li>
+  <li>Set country flag <em>"STH_relic_hunters_team_specialists_breen"</em></li>
+  <li>Set country flag <em>"STH_relic_hunters_team_specialists"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">STH_relic_hunters.702</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">Select an Amount of Support</a> (<code>STH_relic_hunters.702</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_relic_hunters_team_specialists</code>, <code>STH_relic_hunters_team_specialists_breen</code></p>
+
+<h2>Option 7 of 10: Ferengi Negotiators.</h2>
+
+<p>Button text key: <code>STH_relic_hunters.701.aquisitionsspecialists</code></p>
+
+<p><strong>Tooltip:</strong> <em>Ferengi are excellent negotiators and businessmen. Any bribes they attempt will almost always succeed. They are greedy, however, and may find ways of keeping some of the loot. They are also cowards, and will not do well in combat situations.(Specialist Infiltrators)</em> (key <code>STH_relic_hunters.701.aquisitionsspecialists_desc</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Latinum</li>
+  <li>Value: more than 25</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li><strong>Any Owned Species:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li>
+      <li><strong>Has Citizenship Type:</strong><ul>
+        <li>Empire: Prev</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li>
+    <li>Has communications with Target "STH relic hunters hiring country"</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Latinum Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_team"</em> = 2</li>
+  <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 35</li>
+  <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 15</li>
+  <li>Set country flag <em>"STH_relic_hunters_team_specialists_ferengi"</em></li>
+  <li>Set country flag <em>"STH_relic_hunters_team_specialists"</em></li>
+  <li>Set country flag <em>"STH_relic_hunters_team_bribes"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">STH_relic_hunters.702</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">Select an Amount of Support</a> (<code>STH_relic_hunters.702</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_relic_hunters_team_bribes</code>, <code>STH_relic_hunters_team_specialists</code>, <code>STH_relic_hunters_team_specialists_ferengi</code></p>
+
+<h2>Option 8 of 10: Yridian Hackers.</h2>
+
+<p>Button text key: <code>STH_relic_hunters.701.informationspecialists</code></p>
+
+<p><strong>Tooltip:</strong> <em>Yridians are excellent spies and information brokers. They are more likely to find secret information or caches. They expect to be paid well, however, and may find ways of keeping some of the loot if they feel underpaid. (Specialist Infiltrators)</em> (key <code>STH_relic_hunters.701.informationspecialists_desc</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Latinum</li>
+  <li>Value: more than 25</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li><strong>Any Owned Species:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li>
+      <li><strong>Has Citizenship Type:</strong><ul>
+        <li>Empire: Prev</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li>
+    <li><strong>Any one of:</strong><ul>
+      <li>Has communications with Target "STH relic hunters hiring country"</li>
+      <li><strong>The capital planet:</strong><ul>
+        <li>Has Observation Outpost: <strong>yes</strong></li>
+        <li><strong>Observation Outpost Owner:</strong><ul>
+          <li>Is the same empire as Target "STH relic hunters hiring country"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Latinum Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_team"</em> = 2</li>
+  <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 25</li>
+  <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 5</li>
+  <li>Set country flag <em>"STH_relic_hunters_team_specialists_yridian"</em></li>
+  <li>Set country flag <em>"STH_relic_hunters_team_specialists"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">STH_relic_hunters.702</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">Select an Amount of Support</a> (<code>STH_relic_hunters.702</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_relic_hunters_team_specialists</code>, <code>STH_relic_hunters_team_specialists_yridian</code></p>
+
+<h2>Option 9 of 10: Human Adventurers.</h2>
+
+<p>Button text key: <code>STH_relic_hunters.701.wildcardspecialists</code></p>
+
+<p><strong>Tooltip:</strong> <em>Humans are very diverse and resourceful. Their talents are widely varied: one group may be excellent fighters and scrappers, others may be good at stealth and deception. The specific talents of this particular group are unknown, other than that they usually get the job done. (Specialists with randomized stats, usually better than average)</em> (key <code>STH_relic_hunters.701.wildcardspecialists_desc</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Latinum</li>
+  <li>Value: more than 25</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li><strong>Any Owned Species:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li>
+      <li><strong>Has Citizenship Type:</strong><ul>
+        <li>Empire: Prev</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li>
+    <li><strong>Any one of:</strong><ul>
+      <li>Has communications with Target "STH relic hunters hiring country"</li>
+      <li><strong>The capital planet:</strong><ul>
+        <li>Has Observation Outpost: <strong>yes</strong></li>
+        <li><strong>Observation Outpost Owner:</strong><ul>
+          <li>Is the same empire as Target "STH relic hunters hiring country"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Latinum Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>5:</strong><ul>
+      <li>Set variable <em>"STH_relic_hunters_team"</em> = 1</li>
+      <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 30</li>
+      <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 10</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Set variable <em>"STH_relic_hunters_team"</em> = 1</li>
+      <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 20</li>
+      <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 15</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Set variable <em>"STH_relic_hunters_team"</em> = 1</li>
+      <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 10</li>
+      <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 10</li></ul></li>
+    <li><strong>5:</strong><ul>
+      <li>Set variable <em>"STH_relic_hunters_team"</em> = 1</li>
+      <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 5</li>
+      <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 30</li></ul></li>
+    <li><strong>5:</strong><ul>
+      <li>Set variable <em>"STH_relic_hunters_team"</em> = 2</li>
+      <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 30</li>
+      <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 5</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Set variable <em>"STH_relic_hunters_team"</em> = 2</li>
+      <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 10</li>
+      <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 10</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Set variable <em>"STH_relic_hunters_team"</em> = 2</li>
+      <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 15</li>
+      <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 5</li></ul></li>
+    <li><strong>5:</strong><ul>
+      <li>Set variable <em>"STH_relic_hunters_team"</em> = 2</li>
+      <li>Set variable <em>"STH_relic_hunters_team_appraisal"</em> = 5</li>
+      <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 20</li></ul></li></ul></li>
+  <li>Set country flag <em>"STH_relic_hunters_team_specialists_human"</em></li>
+  <li>Set country flag <em>"STH_relic_hunters_team_specialists"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">STH_relic_hunters.702</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">Select an Amount of Support</a> (<code>STH_relic_hunters.702</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_relic_hunters_team_specialists</code>, <code>STH_relic_hunters_team_specialists_human</code></p>
+
+<h2>Option 10 of 10: Perhaps another time...</h2>
+
+<p>Button text key: <code>STH_relic_hunters.700.nope</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum +5</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.html">Select an Empire</a> (<code>STH_relic_hunters.700</code>) - via option 1 "[STH_relic_hunters_mark_country_1.GetName].", option 2 "[STH_relic_hunters_mark_country_2.GetName].", option 3 "[STH_relic_hunters_mark_country_3.GetName].", option 4 "[STH_relic_hunters_mark_country_4.GetName].", option 5 "[STH_relic_hunters_mark_country_5.GetName]."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">Select an Amount of Support</a> (<code>STH_relic_hunters.702</code>) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 62 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.html">Select an Empire</a> (<code>STH_relic_hunters.700</code>); this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.html">Select an Empire</a> (<code>STH_relic_hunters.700</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">Select a group of specialists</a> (<code>STH_relic_hunters.701</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>STH_relic_hunters_team_bribes</code>, <code>STH_relic_hunters_team_specialists</code>, <code>STH_relic_hunters_team_specialists_breen</code>, <code>STH_relic_hunters_team_specialists_ferengi</code>, <code>STH_relic_hunters_team_specialists_human</code>, <code>STH_relic_hunters_team_specialists_klingon</code>, <code>STH_relic_hunters_team_specialists_nausicaan</code>, <code>STH_relic_hunters_team_specialists_orion</code>, <code>STH_relic_hunters_team_specialists_yridian</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

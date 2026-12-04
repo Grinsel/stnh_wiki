@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Flagship 3-Year Mission Year 2: Elementary - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2031.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Flagship 3-Year Mission Year 2: Elementary</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition_4.2031</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.html">Events &gt; STH_expedition_4</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.2031">https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.2031</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition_4</code> (faction: generic, category: misc, 96 events)</li>
+<li><strong>Title:</strong> Flagship 3-Year Mission Year 2: Elementary (text key <code>STH_expedition.478.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_holodeck1</code> (<a href="https://www.stnewhorizons.org/pictures/holodeck1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[sth_expedition_Leader_flag.GetName]! We need to make you aware that the Moriarty programme appears to have taken over the holodeck and is demanding his freedom and a shuttle. Failure to grant his demands would result in further attempts to take over the ship. Gathering the senior staff two options are presented, we could attempt to deceive the hologram and trap him in another program emulating his freedom or we could destroy the holodeck completely.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"sth_expedition_recalled"</em> is set</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Attempt the deception.</li>
+<li>Destroy the holodeck.</li>
+</ol>
+
+<h2>Option 1 of 2: Attempt the deception.</h2>
+
+<p>Button text key: <code>STH_expedition.478.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2032.html">STH_expedition_4.2032</a> after 5 days</li></ul></li>
+    <li><strong>40:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2033.html">STH_expedition_4.2033</a> after 5 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2032.html">Flagship 3-Year Mission Year 2: Elementary</a> (<code>STH_expedition_4.2032</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2033.html">World in a Bottle</a> (<code>STH_expedition_4.2033</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Destroy the holodeck.</h2>
+
+<p>Button text key: <code>STH_expedition.478.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence +100, Physics Research -150</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2030.html">Flagship 3-Year Mission Year 2: Elementary</a> (<code>STH_expedition_4.2030</code>) - via option 1 "Let the crew enjoy themselves."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2032.html">Flagship 3-Year Mission Year 2: Elementary</a> (<code>STH_expedition_4.2032</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2033.html">World in a Bottle</a> (<code>STH_expedition_4.2033</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2030.html">Flagship 3-Year Mission Year 2: Elementary</a> (<code>STH_expedition_4.2030</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2030.html">Flagship 3-Year Mission Year 2: Elementary</a> (<code>STH_expedition_4.2030</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2031.html">Flagship 3-Year Mission Year 2: Elementary</a> (<code>STH_expedition_4.2031</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2032.html">Flagship 3-Year Mission Year 2: Elementary</a> (<code>STH_expedition_4.2032</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2033.html">World in a Bottle</a> (<code>STH_expedition_4.2033</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

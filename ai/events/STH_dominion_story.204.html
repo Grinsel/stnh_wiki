@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Vessel damaged whilst in the Gamma Quadrant - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.204.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Vessel damaged whilst in the Gamma Quadrant</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.204</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.204">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.204</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> Vessel damaged whilst in the Gamma Quadrant (text key <code>STH_dominion_story.204.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_bajoranWormhole_2</code> (<a href="https://www.stnewhorizons.org/pictures/bajoranWormhole2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Whilst engaging in operations within the Gamma Quadrant, one of our ships the [dominion_fleet_target_1.GetName] was attacked by unknown assailants, the ship took light damage in the hit and run attack and was unable to get a solid scan of the ships that attacked. One observer described 'bug-shaped' fighters that moved with dazzling speed and coordination.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"dominionTarget"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"dominion_fleet_target"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship flag <em>"legend_ship"</em> is set</li>
+        <li>Ship flag <em>"hero_ship"</em> is set</li></ul></li></ul></li>
+    <li>+40 Reduce Hp Percent</li></ul></li>
+  <li>Remember this as target <em>"dominion_fleet_target_1"</em></li></ul></li>
+<li><strong>Target "the dominion":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.205.html">STH_dominion_story.205</a> after 5 days</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>This is troubling.</li>
+<li>We must investigate further.</li>
+</ol>
+
+<h2>Option 1 of 2: This is troubling.</h2>
+
+<p>Button text key: <code>STH_dominion_story.204.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"dom_target_1"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"dom_target_1"</em> (360 days)</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Set country flag <em>"dom_target_2"</em> (360 days)</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dom_target_1</code>, <code>dom_target_2</code></p>
+
+<h2>Option 2 of 2: We must investigate further.</h2>
+
+<p>Button text key: <code>STH_dominion_story.204.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"dom_target_2"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.210.html">STH_dominion_story.210</a> after 5 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.210.html">Numerous ships missing or damaged in the Gamma Quadrant</a> (<code>STH_dominion_story.210</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.203.html"><code>STH_dominion_story.203</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.205.html">Enemy Ship Ambushed</a> (<code>STH_dominion_story.205</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.210.html">Numerous ships missing or damaged in the Gamma Quadrant</a> (<code>STH_dominion_story.210</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.html"><code>STH_dominion_story.200</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.html"><code>STH_dominion_story.200</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.201.html">Incursion into the Gamma Quadrant</a> (<code>STH_dominion_story.201</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.232.html">Encroaching Threat from the Solids</a> (<code>STH_dominion_story.232</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.203.html"><code>STH_dominion_story.203</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.204.html">Vessel damaged whilst in the Gamma Quadrant</a> (<code>STH_dominion_story.204</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>dom_target_1</code>, <code>dom_target_2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

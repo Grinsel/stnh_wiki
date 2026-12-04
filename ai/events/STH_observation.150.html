@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Art of the Deal - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_observation.150.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Art of the Deal</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_observation.150</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-observation.html">Events &gt; STH_observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_observation&amp;selectedEvent=STH_observation.150">https://www.stnewhorizons.org/events.html?namespace=STH_observation&amp;selectedEvent=STH_observation.150</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_observation</code> (faction: generic, category: misc, 12 events)</li>
+<li><strong>Title:</strong> Art of the Deal (text key <code>STH_observation.150.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_satellite_in_orbit</code> (<a href="https://www.stnewhorizons.org/pictures/satellite_in_orbit.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_observation_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Our operatives on [From.GetName] are requesting further resources and supplies in order to secure the loyalties of key members of the [From.Owner.GetName] government. Whilst they can continue to operate with their current budget, additional funding should speed up the process of annexing the [From.Owner.GetName] into our empire.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Traders on [From.GetName] are coming up against obstinate politicians who are talking about imposing 'tariffs' and 'taxes' upon our erstwhile hardworking businesses!</p>
+
+<p>Some well placed latinum in the right hands could soon placate the [From.GetName] government. Eliminators will be on hand to ensure the additional funding should speed up the process of monopolising their economy and forcing the [From.Owner.GetName] into our empire.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"ferengi_alliance"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Obsidian Order operatives on [From.GetName] have located some strategic sites around the planet which would be the ideal place for military outposts and fortresses. Some subtly smuggled in materials could be used to construct hidden military outposts across the planet.</p>
+
+<p>Some well placed tunnel networks under the largest cities should also provide security for our operatives, and convince the [From.Owner.GetName] government that they have a safe haven against any rebel activity.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Many citizens of the independence movement on [From.GetName] have begun protests against what they see as Federation meddling in their affairs. Exerting further diplomatic pressure and offering concessions to the [From.GetName] government may placate these protests.</p>
+
+<p>Alternatively, we could let the protests run their course, and instead focus our efforts elsewhere.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h2>Options (12)</h2>
+
+<ol>
+<li>Ensure that the Tal Shiar is well funded.</li>
+<li>Tariffs at spaceports? Buy their spaceports!</li>
+<li>Fortify all key locations.</li>
+<li>High expenditure. Meet these protestors face to face.</li>
+<li>Fund only their most important request.</li>
+<li>Fine, but not one strip more than required!</li>
+<li>Fortify only one central location.</li>
+<li>Subtle diplomatic measures only.</li>
+<li>Request denied.</li>
+<li>They'll not get a single strip!</li>
+<li>A waste of resources.</li>
+<li>Whilst disappointing, it is their right.</li>
+</ol>
+
+<h2>Option 1 of 12: Ensure that the Tal Shiar is well funded.</h2>
+
+<p>Button text key: <code>STH_observation.150.rom.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: more than 250</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -250</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Situation:</strong><ul>
+    <li>Is Situation Type: Minor Empire Integration</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Minor Empire Integration</li></ul></li>
+    <li>+10 Add Situation Progress</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 12: Tariffs at spaceports? Buy their spaceports!</h2>
+
+<p>Button text key: <code>STH_observation.150.fer.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"ferengi_alliance"</em> is set</li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Latinum</li>
+  <li>Value: more than 25</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Latinum Cost: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Situation:</strong><ul>
+    <li>Is Situation Type: Minor Empire Integration</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Minor Empire Integration</li></ul></li>
+    <li>+10 Add Situation Progress</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 12: Fortify all key locations.</h2>
+
+<p>Button text key: <code>STH_observation.150.car.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Minerals</li>
+  <li>Value: more than 300</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Minerals -250</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Situation:</strong><ul>
+    <li>Is Situation Type: Minor Empire Integration</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Minor Empire Integration</li></ul></li>
+    <li>+10 Add Situation Progress</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 12: High expenditure. Meet these protestors face to face.</h2>
+
+<p>Button text key: <code>STH_observation.150.fed.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: more than 50</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Situation:</strong><ul>
+    <li>Is Situation Type: Minor Empire Integration</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Minor Empire Integration</li></ul></li>
+    <li>+10 Add Situation Progress</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 12: Fund only their most important request.</h2>
+
+<p>Button text key: <code>STH_observation.150.rom.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: more than 50</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Fixed Energy Cost: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Situation:</strong><ul>
+    <li>Is Situation Type: Minor Empire Integration</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Minor Empire Integration</li></ul></li>
+    <li>+15 Add Situation Progress</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 6 of 12: Fine, but not one strip more than required!</h2>
+
+<p>Button text key: <code>STH_observation.150.fer.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"ferengi_alliance"</em> is set</li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Latinum</li>
+  <li>Value: more than 5</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum -5</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Situation:</strong><ul>
+    <li>Is Situation Type: Minor Empire Integration</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Minor Empire Integration</li></ul></li>
+    <li>+15 Add Situation Progress</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 7 of 12: Fortify only one central location.</h2>
+
+<p>Button text key: <code>STH_observation.150.car.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Minerals</li>
+  <li>Value: more than 100</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Minerals -100</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Situation:</strong><ul>
+    <li>Is Situation Type: Minor Empire Integration</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Minor Empire Integration</li></ul></li>
+    <li>+15 Add Situation Progress</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 8 of 12: Subtle diplomatic measures only.</h2>
+
+<p>Button text key: <code>STH_observation.150.fed.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: more than 5</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -5</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Situation:</strong><ul>
+    <li>Is Situation Type: Warp Capable Empire Federation Membership</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Warp Capable Empire Federation Membership</li></ul></li>
+    <li>+15 Add Situation Progress</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 9 of 12: Request denied.</h2>
+
+<p>Button text key: <code>STH_observation.150.rom.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Situation:</strong><ul>
+    <li>Is Situation Type: Warp Capable Empire Federation Membership</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Warp Capable Empire Federation Membership</li></ul></li>
+    <li>-10 Add Situation Progress</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 10 of 12: They'll not get a single strip!</h2>
+
+<p>Button text key: <code>STH_observation.150.fer.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"ferengi_alliance"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Situation:</strong><ul>
+    <li>Is Situation Type: Warp Capable Empire Federation Membership</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Warp Capable Empire Federation Membership</li></ul></li>
+    <li>-10 Add Situation Progress</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 11 of 12: A waste of resources.</h2>
+
+<p>Button text key: <code>STH_observation.150.car.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Situation:</strong><ul>
+    <li>Is Situation Type: Warp Capable Empire Federation Membership</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Warp Capable Empire Federation Membership</li></ul></li>
+    <li>-10 Add Situation Progress</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 12 of 12: Whilst disappointing, it is their right.</h2>
+
+<p>Button text key: <code>STH_observation.150.fed.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Situation:</strong><ul>
+    <li>Is Situation Type: Warp Capable Empire Federation Membership</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Warp Capable Empire Federation Membership</li></ul></li>
+    <li>-25 Add Situation Progress</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

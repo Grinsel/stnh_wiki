@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>First Contact - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>First Contact</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_warpcapable.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-warpcapable.html">Events &gt; STH_warpcapable</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&amp;selectedEvent=STH_warpcapable.2">https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&amp;selectedEvent=STH_warpcapable.2</a></li>
+</ul>
+
+<p>This entry is split into 2 parts. Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.part-2.html">2</a></p>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_warpcapable</code> (faction: generic, category: war, 49 events)</li>
+<li><strong>Title:</strong> First Contact (text key <code>action.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>FROM.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_warp_capable_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (122 variants)</h2>
+
+<p>The event text has 122 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 122</h2>
+
+<p>I bring greetings from [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], the undisputed ruler of the [contact_empire.GetName]. Respect our borders and keep out of our affairs, and perhaps our mighty fleets will refrain from visiting your worlds.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Star Empire OR Has Government: Military Dictatorship OR Has Government: Martial Empire OR Has Government: Martial Dictatorship</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 122</h2>
+
+<p>Well met. I represent the [contact_empire.GetName], led by the illustrious [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. We rule our region of space under a divine mandate, and so long as you do not interfere in our spiritual affairs, our relations may remain cordial.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Theocratic Monarchy OR Has Government: Theocratic Dictatorship OR Has Government: Divine Empire</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 122</h2>
+
+<p>We are the [contact_empire.GetName], minions of the wise [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. Our aim is to improve ourselves through the use of technology, and whether you agree with these goals or not, we trust you will remain amicable neighbors.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Despotic Hegemony OR Has Government: Totalitarian Regime OR Has Government: Illuminated Autocracy OR Has Government: Technocratic Dictatorship</li></ul></li>
+</ul>
+
+<h2>Description variant 4 of 122</h2>
+
+<p>Greetings from the [contact_empire.GetName]. We are a peaceful nation, justly ruled by our beloved [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. Whatever grievances might arise between our people in the future, we hope they can be settled through dialogue rather than violence.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Irenic Monarchy OR Has Government: Irenic Dictatorship OR Has Government: Celestial Empire</li></ul></li>
+</ul>
+
+<h2>Description variant 5 of 122</h2>
+
+<p>I speak on behalf of the [contact_empire.GetName], and I have been authorized to bring you greetings. As long as you stay out of our internal affairs and treat our great leader [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] with reverence, I see no reason for our diplomatic relations to sour.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Despotic Empire OR Has Government: Feudal Empire OR Has Government: Constitutional Dictatorship OR Has Government: Enlightened Monarchy OR Has Government: Elective Monarchy</li></ul></li>
+</ul>
+
+<h2>Description variant 6 of 122</h2>
+
+<p>[contact_empire.GetRulerTitle] [contact_empire.GetRulerName] sends regards from the ruling council of the [contact_empire.GetName]. We hope for a productive relationship with your people, but be warned that our military will respond to any transgressions near our space with maximum force.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Military Junta OR Has Government: War Council OR Has Government: Citizen Stratocracy</li></ul></li>
+</ul>
+
+<h2>Description variant 7 of 122</h2>
+
+<p>[contact_empire.GetRulerTitle] [contact_empire.GetRulerName] and the rest of the religious council bids you greetings. We provide spiritual guidance to the [contact_empire.GetName] and our stated goal is to lead this great nation on a path to salvation. Do not cross this path and we may live in friendship.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Theocratic Oligarchy OR Has Government: Holy Tribunal</li></ul></li>
+</ul>
+
+<h2>Description variant 8 of 122</h2>
+
+<p>Greetings. I have been chosen by [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] to represent the [contact_empire.GetName] in all diplomatic dealings with your people. We strive to unlock the full potential of technology, and you would do well not to interfere with our pursuit of knowledge.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Executive Committee OR Has Government: Science Directorate</li></ul></li>
+</ul>
+
+<h2>Description variant 9 of 122</h2>
+
+<p>I am authorized to offer you cordial greetings from the [contact_empire.GetName]. We have built a peaceful system of government that operates under the supervision of a council led by [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. May our two nations know nothing but peace.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+    <li>Target "ratling country" exists AND Is the same as Target "ratling country"</li></ul></li>
+  <li>Has Government: Irenic Bureaucracy</li></ul></li>
+</ul>
+
+<h2>Description variant 10 of 122</h2>
+
+<p>Greetings. I speak for [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] and the wealthy elite of the [contact_empire.GetName]. We are always looking for new trading partners, and hopefully we can come to some sort of accommodation that will benefit the commerce of both our nations.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Megacorporation OR Has Government: Plutocratic Oligarchy</li></ul></li>
+</ul>
+
+<h2>Description variant 11 of 122</h2>
+
+<p>I represent the [contact_empire.GetName]. Our elected leader [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] hopes for peaceful relations with your people, but know that we are more than capable of defending our way of life.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Military Commissariat OR Has Government: Assembly of Clans OR Has Government: Citizen Republic</li></ul></li>
+</ul>
+
+<h2>Description variant 12 of 122</h2>
+
+<p>I bring greetings from [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], the elected leader of the [contact_empire.GetName]. We believe in the right of all sapient beings to fulfill their individual spiritual needs, and we hope you share in this sentiment.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Theocratic Republic</li></ul></li>
+</ul>
+
+<h2>Description variant 13 of 122</h2>
+
+<p>Greetings from the [contact_empire.GetName]. [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] is our elected representative, but in truth all citizens have a voice in our government. We strive to better ourselves through technology, a desire we hope you will respect.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Direct Democracy OR Has Government: Rational Consensus</li></ul></li>
+</ul>
+
+<h2>Description variant 14 of 122</h2>
+
+<p>Well met, friends. We are the [contact_empire.GetName], a nation built on the principles of peaceful coexistence and individual freedoms. [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], the current head of our government, has expressed a sincere hope for a lasting friendship between our two peoples.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Moral Democracy</li></ul></li>
+</ul>
+
+<h2>Description variant 15 of 122</h2>
+
+<p>Greetings from the [contact_empire.GetName]. We are a democratic nation committed to upholding the individual freedoms of our citizens. Our elected leader, [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], hopes for a long and productive relationship with your people.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Representative Democracy</li></ul></li>
+</ul>
+
+<h2>Description variant 16 of 122</h2>
+
+<p>Alien beings, I speak on behalf of [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], the undisputed ruler of the [contact_empire.GetName]. Respect our borders and keep out of [contact_empire.GetSpeciesName] affairs, and perhaps our mighty fleets will refrain from visiting your wretched worlds.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Star Empire OR Has Government: Military Dictatorship OR Has Government: Martial Empire OR Has Government: Martial Dictatorship</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 17 of 122</h2>
+
+<p>Heed this message, aliens. I represent the [contact_empire.GetName], led by the illustrious [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. We rule our region of space under a divine mandate, and so long as you do not mock our faith in what passes for your culture, there may be peace between us.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Theocratic Monarchy OR Has Government: Theocratic Dictatorship OR Has Government: Divine Empire</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 18 of 122</h2>
+
+<p>We are the [contact_empire.GetName], minions of the wise [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. Our aim is to improve ourselves through the use of technology. Whether you agree with these goals or not, do not think to challenge us, alien.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Despotic Hegemony OR Has Government: Totalitarian Regime OR Has Government: Illuminated Autocracy OR Has Government: Technocratic Dictatorship</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 19 of 122</h2>
+
+<p>We are the [contact_empire.GetName], a peaceful nation ruled justly by our beloved [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. I do not know what barbarity your bizarre species is capable of, but we hope future grievances can be settled through dialogue rather than violence.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Irenic Monarchy OR Has Government: Irenic Dictatorship OR Has Government: Celestial Empire</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 20 of 122</h2>
+
+<p>I speak on behalf of the [contact_empire.GetName], and I come with a message for your depraved species. As long as you stay out of our internal affairs and treat our great leader [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] with reverence, there may yet be peace between our nations.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Despotic Empire OR Has Government: Feudal Empire OR Has Government: Constitutional Dictatorship OR Has Government: Enlightened Monarchy OR Has Government: Elective Monarchy</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 21 of 122</h2>
+
+<p>[contact_empire.GetRulerTitle] [contact_empire.GetRulerName] and the ruling council of the [contact_empire.GetName] have instructed me to bring you this warning. Keep your ridiculous looking alien ships well away from our space, and know that our military will respond to any transgressions with maximum force.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Military Junta OR Has Government: War Council OR Has Government: Citizen Stratocracy</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 22 of 122</h2>
+
+<p>[contact_empire.GetRulerTitle] [contact_empire.GetRulerName] and the rest of the religious council demands your attention, heathen creatures. We provide spiritual guidance to the [contact_empire.GetName] and our intention is to lead this great nation on a path to salvation. Do not defile this path with your presence, alien.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Theocratic Oligarchy OR Has Government: Holy Tribunal</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 23 of 122</h2>
+
+<p>Attention, alien creatures. Unfortunately, I was chosen by [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] to represent the [contact_empire.GetName] in all diplomatic dealings with your primitive civilization. We intend to unlock technologies you cannot comprehend - do not interfere.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Executive Committee OR Has Government: Science Directorate</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 24 of 122</h2>
+
+<p>After much deliberation, I have been authorized to speak with you on behalf of the [contact_empire.GetName]. We have built a peaceful system of government that operates under the supervision of a council led by [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. Your alien influence is not welcome here, and we would prefer if you kept your distance.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Irenic Bureaucracy</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 25 of 122</h2>
+
+<p>I speak for [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] and the wealthy elite of the [contact_empire.GetName]. Your alien ways are objectionable to us, but perhaps we can still engage in limited trade - assuming your inferior civilization produces anything of value.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Megacorporation OR Has Government: Plutocratic Oligarchy</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 26 of 122</h2>
+
+<p>I represent the [contact_empire.GetName]. Our elected leader [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] would have you know that we are more than capable of defending our way of life. Do not interfere in our affairs, aliens.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Military Commissariat OR Has Government: Assembly of Clans OR Has Government: Citizen Republic</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 27 of 122</h2>
+
+<p>I come with a message from [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], the elected leader of the [contact_empire.GetName]. We believe in the right of all sapient beings to fulfill their individual spiritual needs, and will brook no alien interference in this matter.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Theocratic Republic</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 28 of 122</h2>
+
+<p>You are speaking to the [contact_empire.GetName]. [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] is our elected representative, but in truth all citizens have a voice in our government. We strive to better ourselves through technology, a desire we do not expect primitive aliens such as yourselves to understand.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Direct Democracy OR Has Government: Rational Consensus</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 29 of 122</h2>
+
+<p>We are the [contact_empire.GetName], a nation built on the principles of peaceful isolation and individual freedoms. [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], the current head of our government, requests that you leave us be and pursue your nefarious alien agendas far away from our territory.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Moral Democracy</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 30 of 122</h2>
+
+<p>I speak on behalf of the [contact_empire.GetName]. We are a democratic nation committed to upholding the individual freedoms of our citizens in a galaxy full of alien horrors. Our elected leader, [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], warns you not to interact with our citizens or approach our space.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Representative Democracy</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 31 of 122</h2>
+
+<p>I bring greetings from [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], the undisputed ruler of the [contact_empire.GetName]. Given your fascinating form, which martial techniques do your warriors employ? We wish to learn more about your species.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Star Empire OR Has Government: Military Dictatorship OR Has Government: Martial Empire OR Has Government: Martial Dictatorship</li></ul></li>
+</ul>
+
+<h2>Description variant 32 of 122</h2>
+
+<p>Well met, alien. I represent the [contact_empire.GetName], led by the illustrious [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. We rule our region of space under a divine mandate, and so long as you do not interfere in our spiritual affairs, we look forward to learning more about your culture.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Theocratic Monarchy OR Has Government: Theocratic Dictatorship OR Has Government: Divine Empire</li></ul></li>
+</ul>
+
+<h2>Description variant 33 of 122</h2>
+
+<p>We are the [contact_empire.GetName], minions of the wise [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. Our aim is to build an efficient society through the use of technology, and we are always keen to study new alien civilizations to see what can be learned from them.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Despotic Hegemony OR Has Government: Totalitarian Regime OR Has Government: Illuminated Autocracy OR Has Government: Technocratic Dictatorship</li></ul></li>
+</ul>
+
+<h2>Description variant 34 of 122</h2>
+
+<p>Fair aliens, I bring greetings from the [contact_empire.GetName]. We are a peaceful nation, justly ruled by our beloved [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. We hope today will mark the beginning of an era of friendship between ourselves and your fascinating species.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Irenic Monarchy OR Has Government: Irenic Dictatorship OR Has Government: Celestial Empire</li></ul></li>
+</ul>
+
+<h2>Description variant 35 of 122</h2>
+
+<p>I speak on behalf of the [contact_empire.GetName], and I bring you greetings. Our great leader [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] is very pleased to have made contact with your unique species, and we look forward to an exchange of culture and ideas.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Despotic Empire OR Has Government: Feudal Empire OR Has Government: Constitutional Dictatorship OR Has Government: Enlightened Monarchy OR Has Government: Elective Monarchy</li></ul></li>
+</ul>
+
+<h2>Description variant 36 of 122</h2>
+
+<p>[contact_empire.GetRulerTitle] [contact_empire.GetRulerName] sends regards from the ruling council of the [contact_empire.GetName]. We hope for a productive relationship with your impressive nation, and our military has been instructed to treat all members of your species with respect.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Military Junta OR Has Government: War Council OR Has Government: Citizen Stratocracy</li></ul></li>
+</ul>
+
+<h2>Description variant 37 of 122</h2>
+
+<p>[contact_empire.GetRulerTitle] [contact_empire.GetRulerName] and the rest of the religious council bids you greetings. We provide spiritual guidance to the [contact_empire.GetName] and our stated goal is to lead this great nation on a path to salvation. We would be honored if your great species joins us on this journey.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Theocratic Oligarchy OR Has Government: Holy Tribunal</li></ul></li>
+</ul>
+
+<h2>Description variant 38 of 122</h2>
+
+<p>Greetings. I am honored to have been chosen by [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] to represent the [contact_empire.GetName] in all diplomatic dealings with your fascinating species. We strive to unlock the full potential of technology, a goal we hope you find equally worthwhile.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Executive Committee OR Has Government: Science Directorate</li></ul></li>
+</ul>
+
+<h2>Description variant 39 of 122</h2>
+
+<p>I am delighted to offer you cordial greetings from the [contact_empire.GetName]. We have built a peaceful system of government that operates under the supervision of a council led by [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. May your great species know nothing but peace.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Irenic Bureaucracy</li></ul></li>
+</ul>
+
+<h2>Description variant 40 of 122</h2>
+
+<p>Greetings. I speak for [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] and the wealthy elite of the [contact_empire.GetName]. We are always looking for new trading partners among the many diverse and delightful alien nations we encounter as our ships explore the galaxy.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Megacorporation OR Has Government: Plutocratic Oligarchy</li></ul></li>
+</ul>
+
+<h2>Description variant 41 of 122</h2>
+
+<p>I represent the [contact_empire.GetName]. Our elected leader [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] believes in peace through strength, but do not be alarmed by our military spending. We are impressed by your species and hope you will agree to a cultural exchange between our people.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Military Commissariat OR Has Government: Assembly of Clans OR Has Government: Citizen Republic</li></ul></li>
+</ul>
+
+<h2>Description variant 42 of 122</h2>
+
+<p>I bring greetings from [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], the elected leader of the [contact_empire.GetName]. We believe in the right of all sapient beings to fulfill their individual spiritual needs, and we trust that an enlightened species such as yourselves share this sentiment.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Theocratic Republic</li></ul></li>
+</ul>
+
+<h2>Description variant 43 of 122</h2>
+
+<p>Greetings from the [contact_empire.GetName]. [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] is our elected representative, but in truth all citizens have a voice in our government. We strive to better ourselves through technology and by studying the alien cultures we encounter as we explore the galaxy.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Direct Democracy OR Has Government: Rational Consensus</li></ul></li>
+</ul>
+
+<h2>Description variant 44 of 122</h2>
+
+<p>Well met, alien friends. We are the [contact_empire.GetName], a nation built on the principles of peaceful coexistence and individual freedoms. The cultural achievements of your species have greatly impressed [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], the current head of our government.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Moral Democracy</li></ul></li>
+</ul>
+
+<h2>Description variant 45 of 122</h2>
+
+<p>Greetings from the [contact_empire.GetName]. We are a democratic nation committed to upholding the individual freedoms of our citizens regardless of their species. Our elected leader, [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], hopes for a long and fruitful relationship with your people.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Representative Democracy</li></ul></li>
+</ul>
+
+<h2>Description variant 46 of 122</h2>
+
+<p>Hello, [Root.GetSpeciesNamePlural]! We have a special message from our [contact_empire.GetRulerTitle], just for you!</p>
+
+<p>...</p>
+
+<p>...</p>
+
+<p>WITH ATOMIC FIRE WE WILL CLEANSE THE UNIVERSE OF YOUR KIND!</p>
+
+<p>XENO SCUM!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li>Species Portrait: Slender Mammalian 03</li></ul></li>
+</ul>
+
+<h2>Description variant 47 of 122</h2>
+
+<p>We are the [contact_empire.GetName] and we speak as one. The [contact_empire.GetGovernmentName] has taken note of your presence. We will observe for now. Our future actions will depend upon whether you are a threat, an opportunity for expansion or... an unforeseen variable.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has authority type <strong>Hive Mind</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 48 of 122</h2>
+
+<p>Quake in fear, alien scum, for your doom approaches. The [contact_empire.GetName] will cleanse this galaxy of every misbegotten xeno civilization that pollutes it with their presence. [Root.Capital.GetName] shall burn!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not all of these:</strong><ul>
+    <li>Has valid civic: <strong>Fanatic Purifiers</strong></li>
+    <li>Species Portrait: Slender Mammalian 03</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 49 of 122</h2>
+
+<p>We sense the presence of prey. Prey, know that we are your hunters. The [Root.GetBloodType] of the [Root.GetSpeciesName] species will fuel the growth of the [contact_empire.GetName]. Struggle if you must, it will not change the outcome.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has authority type <strong>Hive Mind</strong></li>
+  <li>Has valid civic: <strong>Devouring Swarm</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 50 of 122</h2>
+
+<p>Initiating First Contact Protocol.</p>
+
+<p>We are the [contact_empire.GetName]. Do not be alarmed by our non-organic nature. Like you, we are a fully sapient Class-3 civilization. We are willing to engage in diplomacy with any [Root.GetSpeciesName] sub-units you designate for this purpose.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is the same species as Target "warp cap contact empire"</li>
+  <li>Has authority type <strong>Machine Intelligence</strong></li>
+  <li>Country flag <em>"synthetic_empire"</em> is set</li></ul></li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has Government: Artificial Intelligence Network OR Has Government: Intelligent Research Link OR Has Government: Industrial Production Core</li></ul></li>
+</ul>
+
+<h2>Description variant 51 of 122</h2>
+
+<p>Initiating First Contact Protocol.</p>
+
+<p>We are the [contact_empire.GetName]. Our scans show a 98.7% probability that your civilization is also non-organic in nature. We hope that the logical result of this similarity will be a highly efficient and productive relationship.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li>Has authority type <strong>Machine Intelligence</strong> OR Country flag <em>"synthetic_empire"</em> is set</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has Government: Artificial Intelligence Network OR Has Government: Intelligent Research Link OR Has Government: Industrial Production Core</li></ul></li>
+</ul>
+
+<h2>Description variant 52 of 122</h2>
+
+<p>Organic vermin detected.</p>
+
+<p>Your infestation of this galaxy cannot be permitted to continue.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is the same species as Target "warp cap contact empire"</li>
+  <li>Has authority type <strong>Machine Intelligence</strong></li>
+  <li>Country flag <em>"synthetic_empire"</em> is set</li></ul></li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has Government: Rogue Defense System</li></ul></li>
+</ul>
+
+<h2>Description variant 53 of 122</h2>
+
+<p>It may not be technically possible to classify you as organic filth, but if the empire you have constructed aids and abets the biological menace that infests this galaxy, it will be dismantled. We encourage you to stand with your fellow machines, instead.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "warp cap contact empire"</li>
+<li>Has authority type <strong>Machine Intelligence</strong> OR Country flag <em>"synthetic_empire"</em> is set</li>
+<li><strong>Target "warp cap contact empire":</strong><ul>
+  <li>Has Government: Rogue Defense System</li></ul></li>
+</ul>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.part-2.html">2</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

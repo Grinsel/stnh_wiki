@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>USS Enterprise Refit - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.61.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>USS Enterprise Refit</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_ship.61</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship.html">Events &gt; STH_hero_ship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&amp;selectedEvent=STH_hero_ship.61">https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&amp;selectedEvent=STH_hero_ship.61</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_ship</code> (faction: generic, category: misc, 25 events)</li>
+<li><strong>Title:</strong> USS Enterprise Refit (text key <code>STH_hero_ship.61.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starfleetTOSEra</code> (<a href="https://www.stnewhorizons.org/pictures/starfleetTOSEra.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_ship_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>For years the Constitution Class ships have been the pride of Starfleet engineers, pioneered by the Enterprise on her five year missions. New technologies can give this class of ship a new lease on life.</p>
+
+<p>If the Enterprise returns to [Owner.Capital.GetName], work on the upgrades can be begin immediately.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Ship flag <em>"hero_ship_enterprise"</em> is set</li>
+<li>Ship flag <em>"legend_ship"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"enterprise_refit_utopia"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Begin event chain:</strong><ul>
+    <li>Event Chain: Tos Refit Event Chain</li></ul></li></ul></li>
+<li>Set ship flag <em>"tmp_refit_planned"</em></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the capital world</li></ul></li>
+    <li>Remember this as target <em>"upgrade_location"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Understood.</li>
+<li>Hold off on the upgrade.</li>
+</ol>
+
+<h2>Option 1 of 2: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<p><strong>Tooltip:</strong> <em>Dev Note: Ensure that you send only the Enterprise in a fleet on its own to complete this project, all other ships will be deleted as part of the process.</em> (key <code>STH_hero_ship.61.a.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Minerals: Amount: at least 3000</li>
+  <li>Has Alloys: Amount: at least 1500</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Minerals -3000, Alloys -1500</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Enterprise Refit</li>
+  <li>Owner: Root.Owner</li>
+  <li>Location: Event Target:Upgrade Location</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.61.html">STH_hero_ship.61</a> after 360 days</li>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"enterprise_refit_utopia"</em></li>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship flag <em>"hero_ship_enterprise"</em> is set</li></ul></li>
+    <li>Set ship flag <em>"tmp_refit_planned"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.61.html">USS Enterprise Refit</a> (<code>STH_hero_ship.61</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>enterprise_refit_utopia</code>, <code>tmp_refit_planned</code></p>
+
+<h2>Option 2 of 2: Hold off on the upgrade.</h2>
+
+<p>Button text key: <code>STH_hero_ship.63.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.60.html">STH_hero_ship.60</a> after 360 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.60.html"><code>STH_hero_ship.60</code></a></li>
+</ul>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.60.html"><code>STH_hero_ship.60</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.61.html">USS Enterprise Refit</a> (<code>STH_hero_ship.61</code>) - via option 1 "Understood."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.100.html">Flagship Designs</a> (<code>STH_shipyards.100</code>) - via option 2 "Refit the Enterprise."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.60.html"><code>STH_hero_ship.60</code></a> - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.61.html">USS Enterprise Refit</a> (<code>STH_hero_ship.61</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.50.html">The Enterprise-B</a> (<code>STH_tng.50</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.131.html">USS Enterprise NCC-1701-B Commissioned</a> (<code>STH_shipyards.131</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.130.html">Excelsior-Class Starship</a> (<code>STH_shipyards.130</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.100.html">Flagship Designs</a> (<code>STH_shipyards.100</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.61.html">USS Enterprise Refit</a> (<code>STH_hero_ship.61</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>tos_refit_event_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starfleetTMPEra</code></li>
+<li><strong>Source file:</strong> <code>STH_hero_ship_event_chains.txt</code></li>
+<li><strong>Other events referring to it (3):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.62.html"><code>STH_hero_ship.62</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.64.html">USS Enterprise Refit</a> (<code>STH_hero_ship.64</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.67.html">USS Enterprise Refit</a> (<code>STH_hero_ship.67</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>enterprise_refit_utopia</code>, <code>tmp_refit_planned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[nemesis_leader.GetName] killed in action - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_nemesis.56.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[nemesis_leader.GetName] killed in action</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_nemesis.56</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.html">Events &gt; STH_nemesis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&amp;selectedEvent=STH_nemesis.56">https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&amp;selectedEvent=STH_nemesis.56</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_nemesis</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> [nemesis_leader.GetName] killed in action (text key <code>STH_nemesis.56.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starshipExplosion</code> (<a href="https://www.stnewhorizons.org/pictures/starshipExplosion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_nemesis_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Terrible news! Despite putting up a valiant fight against Shinzon [nemesis_leader.GetName] and their ship were defeated in battle.</p>
+
+<p>Shinzon is now free to continue his reign of terror.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"nemesis_defeated"</em> is set</li>
+<li>Country flag <em>"sth_nemesis_target_country"</em> is set</li>
+<li>FROM exists</li>
+<li><strong>FROM:</strong><ul>
+  <li>Is Stnh Commander: <strong>yes</strong></li>
+  <li>Leader flag <em>"nemesis_leader"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"nemesis_defeated"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"donatra_leader"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"donatra_survived"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>End event chain: <em>"sth_nemesis_chain"</em></li>
+<li>Remove country flag <em>"sth_nemesis_target_country"</em></li>
+<li><strong>Every Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Nemesis Battle</li></ul></li></ul></li>
+  <li>Remove planet flag <em>"nemesis_battle"</em></li></ul></li>
+<li><strong>For every system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"nemesis_battle_system"</em> is set</li></ul></li>
+  <li>Remove star flag <em>"nemesis_battle_system"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.51.html">STH_nemesis.51</a> after 5 days (random delay up to 1 days)</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.53.html">STH_nemesis.53</a> after 20 days (random delay up to 5 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.51.html">Shinzon defeated</a> (<code>STH_nemesis.51</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.53.html">The Reman Free State</a> (<code>STH_nemesis.53</code>)</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_leader_death</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.51.html">Shinzon defeated</a> (<code>STH_nemesis.51</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.53.html">The Reman Free State</a> (<code>STH_nemesis.53</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.20.html">The Reman Question</a> (<code>STH_nemesis.20</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.30.html">The Reman Problem</a> (<code>STH_nemesis.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.53.html">The Reman Free State</a> (<code>STH_nemesis.53</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.56.html">[nemesis_leader.GetName] killed in action</a> (<code>STH_nemesis.56</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>sth_nemesis_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCapital</code></li>
+<li><strong>Source file:</strong> <code>STH_romulan_event_chains.txt</code></li>
+<li><strong>Other events referring to it (4):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.35.html">Urgent Message from Romulus</a> (<code>STH_nemesis.35</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.46.html">Reman Scimitar Victorious</a> (<code>STH_nemesis.46</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.50.html">Shinzon defeated</a> (<code>STH_nemesis.50</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.52.html">Incoming hail from Remus</a> (<code>STH_nemesis.52</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>donatra_survived</code>, <code>nemesis_defeated</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

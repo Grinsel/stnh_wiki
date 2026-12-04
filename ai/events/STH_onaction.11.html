@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Encounter in [From.From.From.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_onaction.11.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Encounter in [From.From.From.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_onaction.11</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-onaction.html">Events &gt; STH_onaction</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_onaction&amp;selectedEvent=STH_onaction.11">https://www.stnewhorizons.org/events.html?namespace=STH_onaction&amp;selectedEvent=STH_onaction.11</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_onaction</code> (faction: generic, category: misc, 65 events)</li>
+<li><strong>Title:</strong> Encounter in [From.From.From.GetName] (text key <code>action.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROMFROMFROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_star_chart</code> (<a href="https://www.stnewhorizons.org/pictures/star_chart.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_onaction_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have encountered some form of alien vessels in the [From.From.From.GetName] System! These strange objects have been flagged as [From.GetName] until we can learn more about them.</p>
+
+<p>We should proceed with caution...</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a normal country</li>
+<li>The capital planet exists</li>
+<li><strong>FROM:</strong><ul>
+  <li>Country type is <strong>Undine</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Interesting.</li>
+</ol>
+
+<h2>Option 1 of 1: Interesting.</h2>
+
+<p>Button text key: <code>action.10.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Establish Communications No Message: FROM</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.html">STH_undine_crisis.101</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.html">Incoming Transmission</a> (<code>STH_undine_crisis.101</code>)</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_first_contact</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.html">Incoming Transmission</a> (<code>STH_undine_crisis.101</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 15 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.11.html">Encounter in [From.From.From.GetName]</a> (<code>STH_onaction.11</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.11.html">Encounter in [From.From.From.GetName]</a> (<code>STH_onaction.11</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.html">Incoming Transmission</a> (<code>STH_undine_crisis.101</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.29.html"><code>STH_fix.29</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.102.html"><code>STH_undine_crisis.102</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.59.html">The Weak Shall Perish</a> (<code>STH_undine_story.59</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.58.html">The Weak Shall Perish</a> (<code>STH_undine_story.58</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.60.html">Message from the Psi Commune</a> (<code>STH_undine_story.60</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.70.html">The Purge</a> (<code>STH_undine_story.70</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.53.html">Planetary Investigation Complete</a> (<code>STH_undine_story.53</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.54.html">Planetary Investigation Complete</a> (<code>STH_undine_story.54</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.55.html">Planetary Investigation Complete</a> (<code>STH_undine_story.55</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.56.html">Planetary Investigation Complete</a> (<code>STH_undine_story.56</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.57.html">Planetary Investigation Complete</a> (<code>STH_undine_story.57</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.61.html">The Undine Supremacy</a> (<code>STH_undine_story.61</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.71.html">Open Rifts to invade</a> (<code>STH_undine_story.71</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

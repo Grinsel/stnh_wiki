@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Protostar arrives - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_prodigy.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Protostar arrives</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_prodigy.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.html">Events &gt; STH_prodigy</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.10">https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_prodigy</code> (faction: generic, category: story, 89 events)</li>
+<li><strong>Title:</strong> The Protostar arrives (text key <code>STH_prodigy.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>vaunakat_room</code> (<a href="https://www.stnewhorizons.org/pictures/vaunakat_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_prodigy_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[prodigy_target_country.GetName] we are the Vau N'Akat Order from the world of Solum, a world that returns to take its vengeance and I am the Diviner... Note that we bring you your destruction at the hands of one of your vessels of peace.</p>
+
+<p>Prepare for the revenge of the Vau N'Akat.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"vau_nakat_order"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li>Remember this as target <em>"vau_nakat_order_leader"</em></li></ul></li></ul></li>
+<li>Remember this as target <em>"prodigy_target_country"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Battle Stations.</li>
+</ol>
+
+<h2>Option 1 of 1: Battle Stations.</h2>
+
+<p>Button text key: <code>STH_prodigy.10.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"fallen_empire_target"</em> (600 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"vau_nakat_order"</em> is set</li></ul></li>
+  <li>Stnh Make Awakened Giant: <strong>yes</strong></li>
+  <li>Gain Minerals +20000, Energy Credits +5000, Influence +1000</li>
+  <li>Apply opinion modifier <em>"opinion_refused_fallen_empire_demand"</em> towards Target "prodigy target country"</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.13.html">fallen_empires.13</a></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Is a normal country</li>
+      <li>Relative power: [{"who":"root"},{"category":"fleet"},{"value":{"&gt;=":"superior"}}]</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.13.html">fallen_empires.13</a></li></ul></li>
+  <li><strong>Add Casus Belli:</strong><ul>
+    <li>Type: Cb Fe Punishment</li>
+    <li>Who: Event Target:Prodigy Target Country</li>
+    <li><code>days = 600</code></li></ul></li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a normal country OR Country type is <strong>Unaffected Race</strong> OR Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+      <li><strong>Not:</strong> Has communications with The root scope</li></ul></li>
+    <li>Establish Communications No Message: Root</li>
+    <li><strong>The root scope:</strong><ul>
+      <li>Remember this as target <em>"contact_empire"</em></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/action.1.html">action.1</a></li></ul></li></ul></li>
+<li><strong>For every owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li>Is Hero Ship: <strong>no</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Ship size is <strong>Deep Space Station</strong></li>
+      <li>Ship size is <strong>Nor-Class Station</strong></li></ul></li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong></li>
+    <li><strong>40:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Unassign leader</li></ul></li>
+      <li>Transfer ownership to: Target "vau nakat order"</li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.11.html">STH_prodigy.11</a> after 2 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/action.1.html">First Contact</a> (<code>action.1</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/fallen_empires.13.html">OK</a> (<code>fallen_empires.13</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.11.html">Fleets compromised by the Construct</a> (<code>STH_prodigy.11</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fallen_empire_target</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.9.html">Protostar sent back to [Root.GetName]</a> (<code>STH_prodigy.9</code>) - via option 1 "Understood."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/action.1.html">First Contact</a> (<code>action.1</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/fallen_empires.13.html">OK</a> (<code>fallen_empires.13</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.11.html">Fleets compromised by the Construct</a> (<code>STH_prodigy.11</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 58 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/action.1.html">First Contact</a> (<code>action.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.10.html">The Protostar arrives</a> (<code>STH_prodigy.10</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fallen_empire_target</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

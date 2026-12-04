@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Broken Spire - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/archaeology/STH_abronath_3_site.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Broken Spire</h1>
+
+<ul>
+<li><strong>Type:</strong> Archaeological site</li>
+<li><strong>ID:</strong> <code>STH_abronath_3_site</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/archaeology/index.html">Archaeological sites</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/exploration.html?tab=archaeology&amp;select=STH_abronath_3_site">https://www.stnewhorizons.org/exploration.html?tab=archaeology&amp;select=STH_abronath_3_site</a></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A large artificial spire that has toppled to the ground lies upon the surface.</p>
+
+<h2>Stats</h2>
+
+<ul>
+<li><strong>Stages:</strong> 5</li>
+<li><strong>Max instances:</strong> 1 (how many of these sites can exist at once)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undergroundTunnels</code></li>
+<li><strong>File:</strong> <code>STH_abronath.txt</code></li>
+</ul>
+
+<h2>Stages (5)</h2>
+
+<p>Excavation chapters in order; each fires its event when the stage is completed. Direct follow-up events are listed after "leads to":</p>
+
+<ul>
+<li>Stage 1: event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath_site.301.html">Broken Spire</a> (<code>STH_abronath_site.301</code>) (difficulty 2, icon <code>GFX_archaeology_runes_F1</code>)</li>
+<li>Stage 2: event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath_site.302.html">Broken Spire</a> (<code>STH_abronath_site.302</code>) (difficulty 3, icon <code>GFX_archaeology_runes_F2</code>)</li>
+<li>Stage 3: event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath_site.303.html">Broken Spire</a> (<code>STH_abronath_site.303</code>) (difficulty 3, icon <code>GFX_archaeology_runes_F3</code>)</li>
+<li>Stage 4: event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath_site.304.html">Broken Spire</a> (<code>STH_abronath_site.304</code>) (difficulty 3, icon <code>GFX_archaeology_runes_F4</code>)</li>
+<li>Stage 5: event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath_site.305.html">Broken Spire</a> (<code>STH_abronath_site.305</code>) (difficulty 4, icon <code>GFX_archaeology_runes_F5</code>) - leads to: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath_site.306.html">Re-engineering the Engineering</a> (<code>STH_abronath_site.306</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_abronath_site.307.html">Re-engineering the Engineering</a> (<code>STH_abronath_site.307</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_abronath_site.308.html">Re-engineering the Engineering</a> (<code>STH_abronath_site.308</code>)</li>
+</ul>
+
+<h2>Weight (how likely the site is to spawn)</h2>
+
+<ul>
+<li>Base priority: 1</li>
+</ul>
+
+<h2>Visible (who can see the site)</h2>
+
+<ul>
+<li>Default Site Visible Trigger: <strong>yes</strong></li>
+</ul>
+
+<h2>Allow (who may excavate)</h2>
+
+<ul>
+<li>Ship class is <strong>Science Ship</strong></li>
+<li>The leader exists</li>
+</ul>
+
+<h2>On roll failed (what happens on a failed excavation roll)</h2>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>+1 Add Stage Clues</li>
+  <li><strong>Standard Archaeological Site On Roll Failed:</strong><ul>
+    <li>RANDOM EVENTS: Sth All Random Events</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/archaeology/index.html">Archaeological sites index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

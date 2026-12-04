@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Synthetics Expert Resigns - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.152.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Synthetics Expert Resigns</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.152</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.152">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.152</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Synthetics Expert Resigns (text key <code>STH_admonition.152.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationCouncil</code> (<a href="https://www.stnewhorizons.org/pictures/federationCouncil.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>In a shocking act of defiance [admonition_scientist_exile_2.GetName] has resigned their commission and their role as a leading robotics expert within [Root.GetName] and has gone into exile as a direct result of our recent policy announcements around AI. This is a major setback to our research efforts in this department.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>In a shocking turn of events [admonition_scientist_exile_2.GetName] has resigned their commision, unable to continue with the guilt in their role in the recent destruction and in the face of public anger at their involvement.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>This is a loss to our science division.</li>
+<li>This is a loss to our science division.</li>
+</ol>
+
+<h2>Option 1 of 2: This is a loss to our science division.</h2>
+
+<p>Button text key: <code>STH_admonition.152.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"synth_expert_1"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"synth_expert_1"</em> is set</li></ul></li>
+    <li>Exile leader as: admonition_scientist_exile_2</li>
+    <li>Set leader flag <em>"admonition_scientist_exile_2"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader Class: Scientist</li>
+    <li>Has trait <strong>Expertise: Synthetics</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has trait <strong>Expertise: Synthetics</strong></li>
+      <li>Leader Class: Scientist</li></ul></li>
+    <li>Remember this globally as target <em>"admonition_scientist_exile_2"</em></li>
+    <li>Exile leader as: admonition_scientist_exile_2</li>
+    <li>Set leader flag <em>"admonition_scientist_exile_2"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Has Total Skill: at least 3</li>
+    <li>Leader Class: Scientist</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Hero: <strong>no</strong></li>
+      <li>Leader Class: Scientist</li></ul></li>
+    <li>Remember this globally as target <em>"admonition_scientist_exile_2"</em></li>
+    <li>Exile leader as: admonition_scientist_exile_2</li>
+    <li>Set leader flag <em>"admonition_scientist_exile_2"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>admonition_scientist_exile_2</code></p>
+
+<h2>Option 2 of 2: This is a loss to our science division.</h2>
+
+<p>Button text key: <code>STH_admonition.152.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader Class: Scientist</li>
+    <li>Leader flag <em>"synth_expert_1"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"synth_expert_1"</em> is set</li></ul></li>
+    <li>Remember this globally as target <em>"admonition_scientist_exile_2"</em></li>
+    <li>Exile leader as: admonition_scientist_exile_2</li>
+    <li>Set leader flag <em>"admonition_scientist_exile_2"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Has Total Skill: at least 3</li>
+    <li>Leader Class: Scientist</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Hero: <strong>no</strong></li>
+      <li>Leader Class: Scientist</li></ul></li>
+    <li>Exile leader as: admonition_scientist_exile_2</li>
+    <li>Set leader flag <em>"em_ai_concern_2"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>admonition_scientist_exile_2</code>, <code>em_ai_concern_2</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.150.html">Children of [romulan_nova_rescue_planet.GetName] Aftermath</a> (<code>STH_admonition.150</code>) - via option 1 "Research into Synthetic Life is banned.", option 2 "Allow Synthetic usage to continue."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.155.html">Supernova Refugee Crisis</a> (<code>STH_admonition.155</code>) - via option 6 "Revise list."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 27 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.107.html">The Romulan Empire requires aid</a> (<code>STH_admonition.107</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.107.html">The Romulan Empire requires aid</a> (<code>STH_admonition.107</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.108.html">Romulan Sun Supernova</a> (<code>STH_admonition.108</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.112.html"><code>STH_admonition.112</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.113.html">Romulan Sun Supernova</a> (<code>STH_admonition.113</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.155.html">Supernova Refugee Crisis</a> (<code>STH_admonition.155</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.152.html">Synthetics Expert Resigns</a> (<code>STH_admonition.152</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>admonition_scientist_exile_2</code>, <code>em_ai_concern_2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

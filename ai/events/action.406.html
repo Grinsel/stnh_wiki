@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>action.406 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/action.406.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>action.406</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>action.406</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/action.html">Events &gt; action</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.406">https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.406</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>action</code> (faction: generic, category: misc, 78 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>on_action_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Is Heroic Leader: OR Is Named Leader:</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Pool Leader: <strong>yes</strong></li>
+    <li>Is Named Leader: <strong>no</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>90:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 100</code></li>
+          <li>Is Named Leader: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Is Named Leader: <strong>yes</strong></li></ul></li>
+        <li>Gain trait: <strong>Random Common</strong></li>
+        <li>Gain trait: <strong>Random Negative</strong></li>
+        <li><strong>Subtract Variable:</strong><ul>
+          <li>Which: Leader Pending Negative Traits Unmodified</li>
+          <li><code>value = 1</code></li></ul></li></ul></li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 100</code></li>
+          <li>Is Named Leader: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>20:</strong><ul>
+        <li>+5 Add Age</li></ul></li>
+      <li><strong>40:</strong><ul>
+        <li>+10 Add Age</li></ul></li>
+      <li><strong>20:</strong><ul>
+        <li>+15 Add Age</li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li>+20 Add Age</li></ul></li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>94:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 1000</code></li>
+          <li>Is Named Leader: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>5:</strong><ul>
+        <li>+1 Add Skill</li></ul></li>
+      <li><strong>1:</strong><ul>
+        <li>+2 Add Skill</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

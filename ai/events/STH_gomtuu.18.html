@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Gomtuu reaches out once more - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.18.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Gomtuu reaches out once more</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gomtuu.18</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.html">Events &gt; STH_gomtuu</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&amp;selectedEvent=STH_gomtuu.18">https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&amp;selectedEvent=STH_gomtuu.18</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gomtuu</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Gomtuu reaches out once more (text key <code>STH_gomtuu.18.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>event_target:GomtuuPlanet</code></li>
+<li><strong>Picture:</strong> <code>medical_room</code> (<a href="https://www.stnewhorizons.org/pictures/medical_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_gomtuu_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Thank you for aiding me, I sense a bond between your [gomtuu_leader.GetRulerTitle] and myself that I have not felt since I lost my former crew.</p>
+
+<p>This fills me with a new found desire for life, I offer you this once in a lifetime chance to join me on this adventure, but understand if this is not for you.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The anger for this injustice has rekindled my desire for life, I offer you this chance to join me on my quest [gomtuu_leader.GetName] - there is much we could do together, you are better than your cowardly masters.</p>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>What will you do next?</li>
+<li>What will happen to our officer?</li>
+<li>[gomtuu_leader.GetName] can join you.</li>
+<li>We insist they stay with us.</li>
+</ol>
+
+<h2>Option 1 of 4: What will you do next?</h2>
+
+<p>Button text key: <code>STH_gomtuu.18.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> These pirates have shown me that there is much still to live for and much more still to see, I ask you to join me.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 4: What will happen to our officer?</h2>
+
+<p>Button text key: <code>STH_gomtuu.18.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> They will see far more than you could ever imagine and see worlds they can only dream of.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 4: [gomtuu_leader.GetName] can join you.</h2>
+
+<p>Button text key: <code>STH_gomtuu.18.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"sth_gomtuu_defend"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.21.html">STH_gomtuu.21</a> after 3 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.21.html">[gomtuu_leader.GetName] &amp; Gomtuu depart together</a> (<code>STH_gomtuu.21</code>)</li>
+</ul>
+
+<h2>Option 4 of 4: We insist they stay with us.</h2>
+
+<p>Button text key: <code>STH_gomtuu.18.d</code></p>
+
+<p><strong>Tooltip:</strong> <em>You have enough resources to keep your leader.</em> (key <code>STH_gomtuu.18.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Has Influence: Amount: at least 500</li>
+  <li>Country flag <em>"sth_gomtuu_betrayed"</em> is set</li>
+  <li>Country flag <em>"sth_gomtuu_defend"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>50:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.22.html">STH_gomtuu.22</a> after 2 days</li></ul></li>
+  <li><strong>50:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.23.html">STH_gomtuu.23</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.22.html">Gomtuu departs alone</a> (<code>STH_gomtuu.22</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.23.html">Gomtuu departs alone</a> (<code>STH_gomtuu.23</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.17.html">Pirates defeated</a> (<code>STH_gomtuu.17</code>) - via option 1 "The pirates have been destroyed.", option 2 "What will happen next?"</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.21.html">[gomtuu_leader.GetName] &amp; Gomtuu depart together</a> (<code>STH_gomtuu.21</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.22.html">Gomtuu departs alone</a> (<code>STH_gomtuu.22</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.23.html">Gomtuu departs alone</a> (<code>STH_gomtuu.23</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 22 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.html"><code>STH_gomtuu.7</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.html"><code>STH_gomtuu.7</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.8.html">Tin Man found safe</a> (<code>STH_gomtuu.8</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.html">Gomtuu seeks revenge</a> (<code>STH_gomtuu.19</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.17.html">Pirates defeated</a> (<code>STH_gomtuu.17</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.18.html">Gomtuu reaches out once more</a> (<code>STH_gomtuu.18</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

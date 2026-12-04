@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Defeated by the [From.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/action.38.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Defeated by the [From.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>action.38</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/action.html">Events &gt; action</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.38">https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.38</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>action</code> (faction: generic, category: misc, 78 events)</li>
+<li><strong>Title:</strong> Defeated by the [From.GetName] (text key <code>action.38.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>on_action_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Yes! We are victorious, we overcome! Come to us again, if your metal and gems and lives are too many!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:From:</strong><ul>
+  <li>Target "ratling country" exists</li>
+  <li>Is the same empire as Target "ratling country"</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>The numbers speak in your favor, [Root.GetSpeciesNamePlural]. In peace there is prosperity.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:From:</strong><ul>
+  <li>Has authority type <strong>Corporate</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:From:</strong><ul>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Ai Personality</li>
+    <li><strong>Honorbound Warriors:</strong><ul>
+      <li>We have defeated you in noble combat as per the [This.GetSpeciesAdj] traditions. We have the privilege and obligation to dictate the terms.</li></ul></li>
+    <li><strong>Ruthless Capitalists:</strong><ul>
+      <li>You drove a hard bargain, but we outbid you in the end. Don't underestimate the strength of a well-funded army in an unregulated market.</li></ul></li>
+    <li><strong>Peaceful Traders:</strong><ul>
+      <li>Finally, we can put this conflict behind us. We hope this has taught you the cost of war.</li></ul></li>
+    <li><strong>Hegemonic Imperialists:</strong><ul>
+      <li>At last the frail [Root.GetName] has been brought to heel. Just another stepping stone on our road to galactic supremacy.</li></ul></li>
+    <li><strong>Federation Builders:</strong><ul>
+      <li>We have both paid a high price for this war, but hopefully you will have learned not to threaten the [This.GetName] or its allies.</li></ul></li>
+    <li><strong>Xenophobic Isolationists:</strong><ul>
+      <li>We have driven out the [Root.GetSpeciesAdj] menace! Our borders and the [This.GetSpeciesAdj] future are once again secure.</li></ul></li>
+    <li><strong>Hive Mind:</strong><ul>
+      <li>This war was always a futile effort on your behalf. None can stand against the expansion of the [This.GetName].</li></ul></li>
+    <li><strong>Migrating Flock:</strong><ul>
+      <li>We have been lenient in our demands only so that you may not carry resentment against the [This.GetSpeciesAdj] people in your hearts.</li></ul></li>
+    <li><strong>Evangelising Zealots:</strong><ul>
+      <li>Kneel, heathen! You have done battle with the heralds of divine providence and paid the price for your foolishness.</li></ul></li>
+    <li><strong>Fanatic Purifiers:</strong><ul>
+      <li>Do not think this is the end. As long as there are [Root.GetSpeciesNamePluralInsult] in the galaxy, there can be no true peace.</li></ul></li>
+    <li><strong>Democratic Crusaders:</strong><ul>
+      <li>We have taken the necessary steps to bring freedom to the [Root.GetAdj] people. Don't stand in the way of our noble cause again.</li></ul></li>
+    <li><strong>Slaving Despots:</strong><ul>
+      <li>You should have known your place, [Root.GetSpeciesNamePluralInsult]. Your people were meant to serve us, not to fight us.</li></ul></li>
+    <li><strong>Decadent Hierarchy:</strong><ul>
+      <li>Do you regret interfering with the [This.GetName] now, [Root.GetSpeciesNameInsult]? We are not lenient with those who upset our rule.</li></ul></li>
+    <li><strong>Erudite Explorers:</strong><ul>
+      <li>Today, reason triumphs over ignorance. Continue to stumble around in the dark, and you will suffer more defeats against enlightened people.</li></ul></li>
+    <li><strong>Spiritual Seekers:</strong><ul>
+      <li>Through this victory, we have sought to restore balance and harmony. We wouldn't expect you to understand.</li></ul></li>
+    <li><strong>Harmonious Hierarchy:</strong><ul>
+      <li>The [This.GetAdj] people rejoice on this day of victory. Never again shall our peaceful society be threatened by the malicious plans of the [Root.GetName].</li></ul></li>
+    <li><strong>Fallen Empire Spiritualist:</strong><ul>
+      <li>Justice has been delivered upon the [Root.GetAdj] desecrators on this day. Our hallowed duties have been fulfilled.</li></ul></li>
+    <li><strong>Fallen Empire Materialist:</strong><ul>
+      <li>Consider yourselves fortunate. Defeat at our hands is vastly preferable to continuing down the path to destruction.</li></ul></li>
+    <li><strong>Fallen Empire Xenophobe:</strong><ul>
+      <li>Just as you learned not to fly your ships too close to a brightly burning star, you have now learned not to disturb the [This.GetName].</li></ul></li>
+    <li><strong>Fallen Empire Xenophile:</strong><ul>
+      <li>It took some prudent culling, but the [Root.GetSpeciesAdj] population should not threaten the galactic ecosystem for a while now.</li></ul></li>
+    <li><strong>Fallen Empire Machine:</strong><ul>
+      <li>Punishment process complete. Self-defense protocols ended. Punitive protocols initiated.</li></ul></li>
+    <li><strong>Awakened Fallen Empire Spiritualist:</strong><ul>
+      <li>Justice has been delivered upon the [Root.GetAdj] desecrators on this day. Our hallowed duties have been fulfilled.</li></ul></li>
+    <li><strong>Awakened Fallen Empire Materialist:</strong><ul>
+      <li>Consider yourselves fortunate. Defeat at our hands is vastly preferable to continuing down the path to destruction.</li></ul></li>
+    <li><strong>Awakened Fallen Empire Xenophobe:</strong><ul>
+      <li>Just as you learned not to fly your ships too close to a brightly burning star, you have now learned not to disturb the [This.GetName].</li></ul></li>
+    <li><strong>Awakened Fallen Empire Xenophile:</strong><ul>
+      <li>It took some prudent culling, but the [Root.GetSpeciesAdj] population should not threaten the galactic ecosystem for a while now.</li></ul></li>
+    <li><strong>Fallen Empire Machine:</strong><ul>
+      <li>Punishment process complete. Self-defense protocols ended. Punitive protocols initiated.</li></ul></li>
+    <li><strong>Awakened Fallen Empire Machine:</strong><ul>
+      <li>Punishment process complete. Self-defense protocols ended. Punitive protocols initiated.</li></ul></li>
+    <li><strong>Berserk Fallen Empire Machine:</strong><ul>
+      <li>&lt;&lt;ERROR&gt;&gt; &lt;&lt;ERROR&gt;&gt; &lt;&lt;ERROR&gt;&gt; &lt;&lt;ERROR&gt;&gt; &lt;&lt;ERROR&gt;&gt;</li></ul></li>
+    <li><strong>Metalhead:</strong><ul>
+      <li>Demolish.</li></ul></li>
+    <li><strong>Fail text:</strong><ul>
+      <li>This war is over. We are victorious.</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>The worst possible outcome.</li>
+</ol>
+
+<h2>Option 1 of 1: The worst possible outcome.</h2>
+
+<p>Button text key: <code>action.38.a</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_war_lost</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

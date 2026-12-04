@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Plasma Torpedo Technology Breakthrough - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_technology.1022.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Plasma Torpedo Technology Breakthrough</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_technology.1022</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-technology.html">Events &gt; STH_technology</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.1022">https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.1022</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_technology</code> (faction: generic, category: misc, 97 events)</li>
+<li><strong>Title:</strong> Plasma Torpedo Technology Breakthrough (text key <code>STH_technology.1018.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>borg_room</code> (<a href="https://www.stnewhorizons.org/pictures/borg_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_technology_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Opening transwarp communication protocol with Main Administrative Node...</p>
+
+<p>Report from data archive T-105, located in sector A-19...</p>
+
+<p>Title: Assimilated Technologies</p>
+
+<p>Main Node. Accumulation of data resources in local archive has reached a key potential in the field of Plasma Warheads. Local network reports a 99.1% possibility of adapting this development for greater use in the Collective. However, resources are insufficient to pursue all avenue of development. Input is required in order to divest said resources. Comply.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Save Engineering Scientist: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Can you provide more information?</li>
+<li>Phased Plasma Torpedo</li>
+<li>Enriched Plasma Torpedo</li>
+<li>Ask again in six months.</li>
+</ol>
+
+<h2>Option 1 of 4: Can you provide more information?</h2>
+
+<p>Button text key: <code>STH_technology.1000.q</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> We must make a distinctive choice between these technological paths. Phased Plasma Torpedo: By selecting this specialisation, we adapt to focus their energies to develop plasma torpdoes that do more damage to enemy shields. Enriched Plasma Torpedo: By selecting this specialisation, we adapt to focus their energies to develop plasma torpedoes that have an enriched plasma charge, delivering a heavier payload to armour.</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h2>Option 2 of 4: Phased Plasma Torpedo</h2>
+
+<p>Button text key: <code>STH_technology.1018.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Phased Plasma Torpedo</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: Enriched Plasma Torpedo</h2>
+
+<p>Button text key: <code>STH_technology.1018.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Enriched Plasma Torpedo</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: Ask again in six months.</h2>
+
+<p>Button text key: <code>STH_remind_6_months</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1022.html">STH_technology.1022</a> after 180 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1022.html">Plasma Torpedo Technology Breakthrough</a> (<code>STH_technology.1022</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.2.html"><code>STH_technology.2</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1022.html">Plasma Torpedo Technology Breakthrough</a> (<code>STH_technology.1022</code>) - via option 4 "Ask again in six months."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1022.html">Plasma Torpedo Technology Breakthrough</a> (<code>STH_technology.1022</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.2.html"><code>STH_technology.2</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.2.html"><code>STH_technology.2</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.200.html">Bombardment Protocol Enhancement</a> (<code>STH_borg_story.200</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.250.html">Anomalous Chronometric Signal</a> (<code>STH_borg_story.250</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1021.html">Anti-Proton Technology Breakthrough</a> (<code>STH_technology.1021</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1022.html">Plasma Torpedo Technology Breakthrough</a> (<code>STH_technology.1022</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1023.html">Weapons Technology Breakthrough</a> (<code>STH_technology.1023</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6.html"><code>STH_borg.6</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

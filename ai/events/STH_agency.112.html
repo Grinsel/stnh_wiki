@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Borg Reclamation Project - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_agency.112.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Borg Reclamation Project</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_agency.112</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-agency.html">Events &gt; STH_agency</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_agency&amp;selectedEvent=STH_agency.112">https://www.stnewhorizons.org/events.html?namespace=STH_agency&amp;selectedEvent=STH_agency.112</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_agency</code> (faction: generic, category: misc, 41 events)</li>
+<li><strong>Title:</strong> The Borg Reclamation Project (text key <code>STH_agency.112.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_agency_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Greetings, [Root.Leader.GetTitle] [Root.Leader.GetName], I am Administrator [borg_reclamation_project.Leader.GetName] of the Borg Reclamation Project. Together we are changing the lives of the assimilated and the X-Bs here at the Artifact.</p>
+
+<p>What can the project do for you today?</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"BRP_member"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Greetings, [Root.Leader.GetTitle] [Root.Leader.GetName], I am Administrator [borg_reclamation_project.Leader.GetName] of the Borg Reclamation Project. We are doing amazing things here at the project and changing the lives of the assimilated and the X-Bs here at the Artifact, we would welcome a closer working relationship.</p>
+
+<p>What can the project do for you today?</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"BRP_member"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "borg reclamation project" exists</li>
+<li><strong>FROM:</strong><ul>
+  <li>Is the same as Target "borg reclamation project"</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"talkingToBRP"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"BRPleader"</em></li></ul></li>
+<li>Set country flag <em>"talkingToBRP"</em></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>Tell us more about the about the project.</li>
+<li>Join the project.</li>
+<li>Withdraw from the project.</li>
+<li>Request a scientist to work with us.</li>
+<li>Assign a scientist to the project.</li>
+<li>Request research data.</li>
+<li>Exit.</li>
+</ol>
+
+<h2>Option 1 of 7: Tell us more about the about the project.</h2>
+
+<p>Button text key: <code>STH_agency.112.q</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> The project was put together as a cross species project to bring the best scientific minds together to investigate the Borg Artifact that arrived in Romulan space some years ago.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 7: Join the project.</h2>
+
+<p>Button text key: <code>STH_agency.112.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"BRP_member"</em> is set</li>
+<li>Has Energy Credits: Amount: at least 150</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Thank you for joining, together we can make great strides in understanding and helping the Borg.</li>
+<li>Apply modifier <strong>"Borg Reclamation Project"</strong> for -1 days</li>
+<li>Gain Energy Credits -150</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"BRP_member"</em></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>BRP_member</code></p>
+
+<h2>Option 3 of 7: Withdraw from the project.</h2>
+
+<p>Button text key: <code>STH_agency.112.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"BRP_member"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.111.html">STH_agency.111</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.111.html">The Borg Reclamation Project</a> (<code>STH_agency.111</code>)</li>
+</ul>
+
+<h2>Option 4 of 7: Request a scientist to work with us.</h2>
+
+<p>Button text key: <code>STH_agency.112.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"BRP_member"</em> is set</li>
+<li><strong>Target "borg reclamation project":</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"BRP_exchange"</em> is set</li>
+    <li><strong>Not:</strong> Leader flag <em>"BRP_Loaned_From:@Root"</em> is set</li></ul></li></ul></li>
+<li>Has Influence: Amount: at least 100</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.114.html">STH_agency.114</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+<li><strong>More likely (x5)</strong> if<ul>
+  <li><strong>Target "borg reclamation project":</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"BRP_exchange"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.114.html">The Borg Reclamation Project</a> (<code>STH_agency.114</code>)</li>
+</ul>
+
+<h2>Option 5 of 7: Assign a scientist to the project.</h2>
+
+<p>Button text key: <code>STH_agency.112.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"BRP_member"</em> is set</li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Is Heroic Leader: <strong>yes</strong></li>
+    <li>Has trait <strong>Heroic Engineer</strong></li>
+    <li>Has trait <strong>Tal Shiar Operative</strong></li>
+    <li>Has trait <strong>Zhat Vash Operative</strong></li></ul></li>
+  <li>Leader Class: Scientist</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.115.html">STH_agency.115</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+<li><strong>More likely (x5)</strong> if<ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Has trait <strong>Legendary Admiral</strong></li>
+      <li>Has trait <strong>Heroic Engineer</strong></li>
+      <li>Has trait <strong>Tal Shiar Operative</strong></li>
+      <li>Has trait <strong>Zhat Vash Operative</strong></li></ul></li>
+    <li>Leader Class: Scientist</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.115.html">The Borg Reclamation Project</a> (<code>STH_agency.115</code>)</li>
+</ul>
+
+<h2>Option 6 of 7: Request research data.</h2>
+
+<p>Button text key: <code>STH_agency.112.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"BRP_member"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"BRP_research_cooldown"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.116.html">STH_agency.116</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.116.html">The Borg Reclamation Project</a> (<code>STH_agency.116</code>)</li>
+</ul>
+
+<h2>Option 7 of 7: Exit.</h2>
+
+<p>Button text key: <code>STH_agency.50.z</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"talkingToBRP"</em></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_custom_diplomacy</code></li>
+</ul>
+
+<h2>Triggered By (6)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.104.html">The Borg Reclamation Project</a> (<code>STH_agency.104</code>) - via option 1 "Join the project."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.110.html"><code>STH_agency.110</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.111.html">The Borg Reclamation Project</a> (<code>STH_agency.111</code>) - via option 2 "We change our minds."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.114.html">The Borg Reclamation Project</a> (<code>STH_agency.114</code>) - via option 3 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.115.html">The Borg Reclamation Project</a> (<code>STH_agency.115</code>) - via option 3 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.116.html">The Borg Reclamation Project</a> (<code>STH_agency.116</code>) - via option 2 "Back."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.111.html">The Borg Reclamation Project</a> (<code>STH_agency.111</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.114.html">The Borg Reclamation Project</a> (<code>STH_agency.114</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.115.html">The Borg Reclamation Project</a> (<code>STH_agency.115</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.116.html">The Borg Reclamation Project</a> (<code>STH_agency.116</code>) - from option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.50.html">Borg Cube detected in the Terix System</a> (<code>STH_admonition.50</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.50.html">Borg Cube detected in the Terix System</a> (<code>STH_admonition.50</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.51.html">Borg Cube found heavily damaged</a> (<code>STH_admonition.51</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.52.html">We now control the Borg Artifact</a> (<code>STH_admonition.52</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.53.html">The Borg Reclamation Project</a> (<code>STH_admonition.53</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.101.html">The Borg Reclamation Project</a> (<code>STH_agency.101</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.110.html"><code>STH_agency.110</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.112.html">The Borg Reclamation Project</a> (<code>STH_agency.112</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>BRP_member</code>, <code>talkingToBRP</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

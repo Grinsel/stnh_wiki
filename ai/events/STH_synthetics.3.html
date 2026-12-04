@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A mysterious contact - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A mysterious contact</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.3">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> A mysterious contact (text key <code>STH_synthetics.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Hello, I am Doctor Dahj Asha and I need your help. Up until a few days ago I was a scientist working at the Daystrom Institute when I was attacked by unknown assassins. My android programming kicked in and I was able to escape, now every instinct I have is telling me to seek you out [romulan_nova_rescue_leader.GetName] and that I would be safe with you.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Hello, I am Doctor Dahj Asha and I need your help. Up until a few days ago I was a scientist working at one of the top research institutes in the country, when I was attacked by unknown assassins. My android programming kicked in and I was able to escape, now every instinct I have is telling me to seek you out [romulan_nova_rescue_leader.GetName].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Hello, I am Doctor Dahj Asha and I need your help. Up until a few days ago I was a scientist working at one of the top research institutes in one of your neighbouring empires. I reached out to them for help but they rejected me, I have travelled to the only empire I know who may be able to help me.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"sth_synthetics_retry"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"romulan_star_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "STH_synthetics.3"</em></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Scientist</li>
+  <li>Name: Dahj Asha</li>
+  <li>Species: Event Target:Organic Android</li>
+  <li>Gender: Female</li>
+  <li>+3 Set Age</li>
+  <li>+2 Skill</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Spark of Genius</li>
+    <li>Trait: Doctor</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>no</strong></li>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"fixPortrait"</em></li>
+    <li>Change Leader Portrait: CharDahjAsha</li>
+    <li>Set leader flag <em>"dahjAsha"</em></li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Remember this as target <em>"leader_dahjasha"</em></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: The root scope -&gt; The owner</li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Science Ship</li>
+      <li>Prefix: <strong>yes</strong></li></ul></li>
+    <li>Set Fleet Stance: Evasive</li>
+    <li>Set Location: Root.Capital Scope</li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"dahj_ship"</em></li>
+  <li>Set Leader: Event Target:Leader Dahjasha</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"romulan_nova_rescue_leader"</em> is set</li>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"romulan_nova_rescue_leader"</em> is set</li></ul></li>
+    <li>Set leader flag <em>"asha_trusted"</em></li>
+    <li>Remember this as target <em>"asha_trusted_leader"</em></li>
+    <li>+550 Add Experience</li>
+    <li>Gain trait: <strong>Loyal Leader</strong></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li>
+    <li>Leader flag <em>"sthero"</em> is set OR Has trait <strong>Heroic Engineer</strong> OR Is Heroic Leader:</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Stnh Commander: <strong>yes</strong></li>
+      <li>Leader flag <em>"sthero"</em> is set OR Has trait <strong>Heroic Engineer</strong> OR Is Heroic Leader:</li></ul></li>
+    <li>Set leader flag <em>"asha_trusted"</em></li>
+    <li>Remember this as target <em>"asha_trusted_leader"</em></li>
+    <li>+250 Add Experience</li>
+    <li>Gain trait: <strong>Loyal Leader</strong></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li>
+    <li>Has Total Skill: at least 3</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Stnh Commander: <strong>yes</strong></li>
+      <li>Is Stnh Commander: <strong>yes</strong></li>
+      <li>Has Total Skill: at least 3</li></ul></li>
+    <li>Set leader flag <em>"asha_trusted"</em></li>
+    <li>Remember this as target <em>"asha_trusted_leader"</em></li>
+    <li>+250 Add Experience</li>
+    <li>Gain trait: <strong>Loyal Leader</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Please tell us who you are?</li>
+<li>Why do you believe that [romulan_nova_rescue_leader.GetName] can help?</li>
+<li>What must be done?</li>
+<li>Hang on, we will find you.</li>
+<li>You shall receive no help from us.</li>
+</ol>
+
+<h2>Option 1 of 5: Please tell us who you are?</h2>
+
+<p>Button text key: <code>STH_synthetics.3.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Until a few days ago I was a promising scientist, but following an attack a new side of me awoke. I cannot explain it, but I just know that I am more than I was before and part of something I cannot fathom.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 5: Why do you believe that [romulan_nova_rescue_leader.GetName] can help?</h2>
+
+<p>Button text key: <code>STH_synthetics.3.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I can only say that it feels like an instinct, but every part of my programming is telling me that you will help me.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 5: What must be done?</h2>
+
+<p>Button text key: <code>STH_synthetics.3.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I must find my twin sister, between us we should be able to solve this mystery, please come and find me on [Root.capital_scope.GetName] and we can talk properly.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 4 of 5: Hang on, we will find you.</h2>
+
+<p>Button text key: <code>STH_synthetics.3.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence +10, Unity +5</li>
+<li><strong>Begin event chain:</strong><ul>
+  <li>Event Chain: Picard 1 Chain</li>
+  <li><strong>Target:</strong> THIS</li></ul></li>
+<li>Set variable <em>"la_sirena_crew"</em> = 0</li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Return to [Root.capital_scope.GetName] to investigate mysterious contact</li>
+  <li>Location: Root.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"dahjAsha"</em> is set</li></ul></li>
+  <li>Exile leader as: dahjAsha_exiled</li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"dahj_ship"</em> is set</li></ul></li>
+  <li>Delete Fleet: This</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.34.html">STH_synthetics.34</a> after 200 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.34.html">Broken Pieces</a> (<code>STH_synthetics.34</code>)</li>
+</ul>
+
+<h2>Option 5 of 5: You shall receive no help from us.</h2>
+
+<p>Button text key: <code>STH_synthetics.3.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -10, Unity -5</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"dahjAsha"</em> is set</li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+        <li>Country flag <em>"romulan_nova_rescue_country"</em> is set</li></ul></li>
+      <li>Is player-controlled OR Country flag <em>"alpha_beta_empire"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.3.html">STH_synthetics.3</a> after 60 days (random delay up to 30 days)</li>
+    <li>Set country flag <em>"sth_synthetics_retry"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.3.html">A mysterious contact</a> (<code>STH_synthetics.3</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_synthetics_retry</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.1.html"><code>STH_synthetics.1</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.3.html">A mysterious contact</a> (<code>STH_synthetics.3</code>) - via option 5 "You shall receive no help from us."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.3.html">A mysterious contact</a> (<code>STH_synthetics.3</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.34.html">Broken Pieces</a> (<code>STH_synthetics.34</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>); this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.136.html">Romulan star goes Supernova</a> (<code>STH_admonition.136</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.122.html">Romulan Sun Supernova</a> (<code>STH_admonition.122</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.124</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.125.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.125</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.126.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.126</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.1.html"><code>STH_synthetics.1</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.3.html">A mysterious contact</a> (<code>STH_synthetics.3</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>picard_1_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>crew_recruited</code> (goal 5)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_LaSirena</code></li>
+<li><strong>Source file:</strong> <code>STH_picard_1_event_chains.txt</code></li>
+<li><strong>Other events referring to it (8):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.6.html">Dahj Asha Recruited</a> (<code>STH_synthetics.6</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.20.html">[admonition_scientist_exile_2.GetName] recruited</a> (<code>STH_synthetics.20</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.25.html">La Sirena victorious</a> (<code>STH_synthetics.25</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.32.html">Soji Asha Recruited</a> (<code>STH_synthetics.32</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.35.html">Broken Pieces</a> (<code>STH_synthetics.35</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.41.html">Zhat Vash: Day of Annihilation</a> (<code>STH_synthetics.41</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.56.html">Day of Annihilation</a> (<code>STH_synthetics.56</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">The End is the Beginning</a> (<code>STH_synthetics.103</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>asha_trusted</code>, <code>dahj_ship</code>, <code>dahjAsha</code>, <code>fixPortrait</code>, <code>sth_synthetics_retry</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

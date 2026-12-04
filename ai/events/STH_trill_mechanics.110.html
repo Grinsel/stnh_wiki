@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A joined Trill has died - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.110.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A joined Trill has died</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_trill_mechanics.110</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-trill-mechanics.html">Events &gt; STH_trill_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&amp;selectedEvent=STH_trill_mechanics.110">https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&amp;selectedEvent=STH_trill_mechanics.110</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_trill_mechanics</code> (faction: generic, category: misc, 32 events)</li>
+<li><strong>Title:</strong> A joined Trill has died (text key <code>STH_trill_mechanics.100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_trillDeath</code> (<a href="https://www.stnewhorizons.org/pictures/trillDeath.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_trill_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Trill Symbionts live long lives, but still the loss of their knowledge and experience is a tragic event and so is the case with the death of [deadLeaderTemp.GetName] symbiont. However time grows short for [hostLeader.GetName] who would be unable to survive without a new symbiont.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+<li><strong>Not:</strong> Country flag <em>"the_borg_collective"</em> is set</li>
+<li><strong>FROM:</strong><ul>
+  <li>Leader flag <em>"symbiont_host_joined"</em> is set</li>
+  <li>Is Species: Symbiotic</li>
+  <li><strong>Not:</strong> Leader flag <em>"trill_death_cleanup"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Clone a leader:</strong><ul>
+  <li><strong>Target:</strong> from</li>
+  <li><strong>Effect:</strong><ul>
+    <li>Remember this as target <em>"deadLeaderTemp"</em></li>
+    <li>Recruitable: <strong>no</strong></li>
+    <li>Set leader flag <em>"trill_death_cleanup"</em></li></ul></li></ul></li>
+<li><strong>Target "deadLeaderTemp":</strong><ul>
+  <li>Recruitable: <strong>no</strong></li>
+  <li>Set leader flag <em>"silentDeath"</em></li>
+  <li>Remove leader flag <em>"symbiont_host_joined"</em></li>
+  <li>Remove leader flag <em>"trill_host_joined"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"joinedTo@Prev"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"hostLeader"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Not:</strong> Leader flag <em>"symbiont_host_joined"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"newSymbiontLeader"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Search for a new symbiont.</li>
+<li>Allow [deadLeaderTemp.GetName] to pass peacefully.</li>
+</ol>
+
+<h2>Option 1 of 2: Search for a new symbiont.</h2>
+
+<p>Button text key: <code>STH_trill_mechanics.100.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hostLeader" exists</li>
+<li>Target "newSymbiontLeader" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>25:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -5</code></li>
+      <li>Has researched <strong>Interstellar Health Organisation</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -5</code></li>
+      <li>Has researched <strong>Long-Term Medical Holographic Program</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.101.html">STH_trill_mechanics.101</a></li></ul></li></ul></li>
+  <li><strong>75:</strong><ul>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.102.html">STH_trill_mechanics.102</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.101.html">Emergency Joining a Success</a> (<code>STH_trill_mechanics.101</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.102.html">Death of a Symbiont</a> (<code>STH_trill_mechanics.102</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Allow [deadLeaderTemp.GetName] to pass peacefully.</h2>
+
+<p>Button text key: <code>STH_trill_mechanics.100.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hostLeader" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "hostLeader":</strong><ul>
+  <li>Set leader flag <em>"trill_death_cleanup"</em></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>trill_death_cleanup</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "deadLeaderTemp":</strong><ul>
+    <li>Set leader flag <em>"trill_death_cleanup"</em></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_leader_death</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.101.html">Emergency Joining a Success</a> (<code>STH_trill_mechanics.101</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.102.html">Death of a Symbiont</a> (<code>STH_trill_mechanics.102</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.110.html">A joined Trill has died</a> (<code>STH_trill_mechanics.110</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.110.html">A joined Trill has died</a> (<code>STH_trill_mechanics.110</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.101.html">Emergency Joining a Success</a> (<code>STH_trill_mechanics.101</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.102.html">Death of a Symbiont</a> (<code>STH_trill_mechanics.102</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>silentDeath</code>, <code>trill_death_cleanup</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Subspace Interferences - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.80.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Subspace Interferences</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_occupation_situation.80</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.html">Events &gt; STH_occupation_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.80">https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.80</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_occupation_situation</code> (faction: dominion, category: misc, 95 events)</li>
+<li><strong>Title:</strong> Subspace Interferences (text key <code>STH_occupation_situation.80.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_vedekAssembly</code> (<a href="https://www.stnewhorizons.org/pictures/vedekAssembly.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_occupation_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Strange subspace readings have been detected in the capital city of our acquired Bajoran colony. These irregular interferences block a substantial part of our subspace communication channels and thus reduce our ability to engage in trade with the world.</p>
+
+<p>We must find out where the jamming devices are located on the surface to restore channels to central command on Cardassia Prime.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "bajoran republic" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Overlord To: Event Target:Bajoran Republic</li></ul></li>
+    <li>Set country flag <em>"bajoran_overlords"</em></li>
+    <li>Remember this as target <em>"bajoran_overlords"</em></li></ul></li>
+  <li>Apply modifier <strong>"Jammed Subspace Communications"</strong> for -1 days</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>For any owned planet where:</strong><ul>
+        <li>Has Carrier Flag: Planet Bajor</li></ul></li></ul></li>
+    <li>Set country flag <em>"bajoran_overlords"</em></li>
+    <li>Remember this as target <em>"bajoran_overlords"</em></li></ul></li>
+  <li>Apply modifier <strong>"Jammed Subspace Communications"</strong> for -1 days</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Dispatch a counter-insurgency team.</li>
+<li>This is not worthy of attention.</li>
+</ol>
+
+<h2>Option 1 of 2: Dispatch a counter-insurgency team.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.80.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.81.html">STH_occupation_situation.81</a> after 120 days (random delay up to 30 days)</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li><strong>More likely (x100)</strong> if Global flag <em>"STH_canon_mode_on"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.81.html">Bajoran Resistance</a> (<code>STH_occupation_situation.81</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: This is not worthy of attention.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.80.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Bajor</li></ul></li></ul></li>
+    <li>Apply modifier <strong>"Heavily Armed Bajoran Resistance Cells"</strong> for -1 days</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.html">STH_occupation_situation.82</a> after 250 days (random delay up to 60 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.html">Subspace Interferences</a> (<code>STH_occupation_situation.82</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.79.html">A further oppertunity</a> (<code>STH_occupation_situation.79</code>) - via option 1 "Excellent."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.81.html">Bajoran Resistance</a> (<code>STH_occupation_situation.81</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.html">Subspace Interferences</a> (<code>STH_occupation_situation.82</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 29 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.html">Peace conference sabotaged</a> (<code>STH_occupation_situation.115</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.html">Peace conference sabotaged</a> (<code>STH_occupation_situation.115</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.html">Bajoran population pacified</a> (<code>STH_occupation_situation.130</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.html">Subspace Interferences</a> (<code>STH_occupation_situation.82</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.80.html">Subspace Interferences</a> (<code>STH_occupation_situation.80</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>bajoran_overlords</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

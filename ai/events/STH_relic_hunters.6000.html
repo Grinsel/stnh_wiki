@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Auction Failed! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.6000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Auction Failed!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relic_hunters.6000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.html">Events &gt; STH_relic_hunters</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.6000">https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.6000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relic_hunters</code> (faction: generic, category: misc, 146 events)</li>
+<li><strong>Title:</strong> Auction Failed! (text key <code>STH_relic_hunters.6000.title</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_smugglers_in_bar</code> (<a href="https://www.stnewhorizons.org/pictures/smugglers_in_bar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_relic_hunters_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>No bidder met the minumum bid for the relic, and so it has returned to our vaults.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Target "STH relic hunters broker country" exists</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>No bidder met the minumum bid for the relic, and so it has returned to our vaults. The [STH_relic_hunters_broker_country.GetName] are somewhat miffed that the relic did not attract as much attention as they expected.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "STH relic hunters broker country" exists</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>At least we recovered most of our expenses on this venture.</li>
+<li>Unfortunate.</li>
+</ol>
+
+<h2>Option 1 of 2: At least we recovered most of our expenses on this venture.</h2>
+
+<p>Button text key: <code>STH_relic_hunters.6000.unfortunate_recover</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "STH relic hunters broker country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum +4</li>
+</ul>
+
+<h2>Option 2 of 2: Unfortunate.</h2>
+
+<p>Button text key: <code>STH_relic_hunters.6000.unfortunate</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "STH relic hunters broker country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "STH relic hunters broker country":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_hosted_failed_auction"</em> towards Target "STH relic hunters selling country"</li></ul></li>
+</ul>
+
+<h2>Triggered By (26)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.601.html"><code>STH_relic_hunters.601</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.603.html"><code>STH_relic_hunters.603</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.605.html"><code>STH_relic_hunters.605</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.607.html"><code>STH_relic_hunters.607</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.609.html"><code>STH_relic_hunters.609</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.611.html"><code>STH_relic_hunters.611</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.613.html"><code>STH_relic_hunters.613</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.615.html"><code>STH_relic_hunters.615</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.617.html"><code>STH_relic_hunters.617</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.619.html"><code>STH_relic_hunters.619</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.621.html"><code>STH_relic_hunters.621</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.623.html"><code>STH_relic_hunters.623</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.625.html"><code>STH_relic_hunters.625</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.627.html"><code>STH_relic_hunters.627</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.629.html"><code>STH_relic_hunters.629</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.631.html"><code>STH_relic_hunters.631</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.633.html"><code>STH_relic_hunters.633</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.635.html"><code>STH_relic_hunters.635</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.637.html"><code>STH_relic_hunters.637</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.639.html"><code>STH_relic_hunters.639</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.641.html"><code>STH_relic_hunters.641</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.643.html"><code>STH_relic_hunters.643</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.645.html"><code>STH_relic_hunters.645</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.647.html"><code>STH_relic_hunters.647</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.649.html"><code>STH_relic_hunters.649</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.651.html"><code>STH_relic_hunters.651</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 54 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.600.html">Auctioning A Relic</a> (<code>STH_relic_hunters.600</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.600.html">Auctioning A Relic</a> (<code>STH_relic_hunters.600</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.601.html"><code>STH_relic_hunters.601</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.6000.html">Auction Failed!</a> (<code>STH_relic_hunters.6000</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

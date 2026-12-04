@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Rite of Succession (part 2 of 2) - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.part-2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Rite of Succession (part 2 of 2)</h1>
+
+<p>Continuation of <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a>. Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.part-2.html">2</a></p>
+
+<h2>Option 19 of 19: Select [kruge_candidate.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1600.kruge</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "kruge candidate" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "kruge candidate" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Assign leader: Target "kruge candidate"</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Kruge: <strong>yes</strong></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li>Remember this as target <em>"faction_country_temp"</em></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Is House Kruge: <strong>no</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Set Klingon Ruling House: <strong>yes</strong></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.401.html">STH_klingon_houses.401</a> after 2 days</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_leader_death</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.401.html"><code>STH_klingon_houses.401</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1600</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.401.html"><code>STH_klingon_houses.401</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1600</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1020.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1020</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1030.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1030</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1042</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1504.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1504</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1505.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1505</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1510.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1510</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1021.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1021</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1031.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1031</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1040.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1040</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1050.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1050</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1051.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1051</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1052.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1052</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1053.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1053</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1054.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1054</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1055.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1055</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1056.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1056</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1057.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1057</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1058.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1058</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1059.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1059</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1060.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1060</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1061</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1507.html">Commision a new House Shipyard</a> (<code>STH_klingon_mechanics.1507</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.html">Promote to Great House</a> (<code>STH_klingon_mechanics.1506</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1022.html">[FromFrom.GetName]'s Commission</a> (<code>STH_klingon_mechanics.1022</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1032.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1032</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1033.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1033</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1034.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1034</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1011.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1011</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1012</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1013</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1041.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1041</code>)</li>
+</ul>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.part-2.html">2</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fountain of Youth - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_sona_story.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fountain of Youth</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_sona_story.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-sona-story.html">Events &gt; STH_sona_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&amp;selectedEvent=STH_sona_story.2">https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&amp;selectedEvent=STH_sona_story.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_sona_story</code> (faction: generic, category: story, 26 events)</li>
+<li><strong>Title:</strong> Fountain of Youth (text key <code>STH_sona_story.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_baku_briar_patch</code> (<a href="https://www.stnewhorizons.org/pictures/baku_briar_patch.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_sona_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>For too long we have been forced to sit on the sidelines and watch the wretche Ba'ku live off our birthright having forced us from a world that we should have inherited.</p>
+
+<p>Our contacts within [baku_planet_country.GetName], who own the space the Briar Patch sits within, and they believe now is the time to approach them about a joint venture.</p>
+
+<p>Once we have access we can dispose of any 'temporary alliance'.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>For any system within borders where:</strong><ul>
+        <li>Star flag <em>"baku_homeworld"</em> is set</li></ul></li>
+      <li><strong>For any owned planet where:</strong><ul>
+        <li>Has Carrier Flag: Baku Homeworld</li></ul></li></ul></li>
+    <li><strong>For any system within borders where:</strong><ul>
+      <li>Star flag <em>"baku_homeworld"</em> is set</li></ul></li></ul></li>
+  <li>Remember this globally as target <em>"baku_planet_country"</em></li>
+  <li>Set country flag <em>"baku_planet_country"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Yes, begin the operation.</li>
+<li>No, we should be done with the Ba'ku.</li>
+</ol>
+
+<h2>Option 1 of 2: Yes, begin the operation.</h2>
+
+<p>Button text key: <code>STH_sona_story.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"baku_planet_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.3.html">STH_sona_story.3</a> after 5 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.3.html">Joint Venture within the Briar Patch</a> (<code>STH_sona_story.3</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: No, we should be done with the Ba'ku.</h2>
+
+<p>Button text key: <code>STH_sona_story.2.b</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.1.html"><code>STH_sona_story.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.3.html">Joint Venture within the Briar Patch</a> (<code>STH_sona_story.3</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 19 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.1.html"><code>STH_sona_story.1</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.1.html"><code>STH_sona_story.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.2.html">Fountain of Youth</a> (<code>STH_sona_story.2</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>baku_planet_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>preftl_espionage.1000 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>preftl_espionage.1000</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl_espionage.1000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl-espionage.html">Events &gt; preftl_espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&amp;selectedEvent=preftl_espionage.1000">https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&amp;selectedEvent=preftl_espionage.1000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl_espionage</code> (faction: generic, category: misc, 21 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_espionage_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a regular empire</li>
+<li>Is player-controlled</li>
+<li><strong>For any country where:</strong><ul>
+  <li>Country type is <strong>Primitive</strong></li>
+  <li>Is not a Gestalt Consciousness</li>
+  <li>Is Pre Industrial: <strong>no</strong></li>
+  <li>Country flag <em>"preftl_espionage_operation_targeted_by"</em> is set</li>
+  <li><em>@root = true</em></li>
+  <li><strong>Not:</strong> Country flag <em>"ongoing_preftl_espionage_chain"</em> is set</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"rogue_agent_chain"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Primitive</strong></li>
+    <li>Is Pre Industrial: <strong>no</strong></li>
+    <li>Country flag <em>"preftl_espionage_operation_targeted_by"</em> is set</li>
+    <li><em>@root = true</em></li>
+    <li><strong>Not:</strong> Country flag <em>"ongoing_preftl_espionage_chain"</em> is set</li></ul></li>
+  <li>Set country flag <em>"ongoing_preftl_espionage_chain"</em></li>
+  <li>Remember this as target <em>"rogue_agent_country"</em></li>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Remember this as target <em>"rogue_agent_planet"</em></li></ul></li></ul></li>
+<li><strong>Pick a random spy network:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as The root scope</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "rogue agent country"</li></ul></li></ul></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Remember this as target <em>"rogue_agent_spymaster"</em></li>
+    <li>Exile leader as: rogue_agent_spymaster</li></ul></li></ul></li>
+<li>Set country flag <em>"rogue_agent_chain"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1001.html">preftl_espionage.1001</a></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.2.html"><code>preftl_espionage.2</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1001.html">[rogue_agent_planet.GetName]: Rogue Agent</a> (<code>preftl_espionage.1001</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.2.html"><code>preftl_espionage.2</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.2.html"><code>preftl_espionage.2</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1000.html"><code>preftl_espionage.1000</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ongoing_preftl_espionage_chain</code>, <code>rogue_agent_chain</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

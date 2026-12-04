@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fleets compromised by the Construct - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_prodigy.11.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fleets compromised by the Construct</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_prodigy.11</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.html">Events &gt; STH_prodigy</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.11">https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.11</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_prodigy</code> (faction: generic, category: story, 89 events)</li>
+<li><strong>Title:</strong> Fleets compromised by the Construct (text key <code>STH_prodigy.11.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_prodigy_wormhole</code> (<a href="https://www.stnewhorizons.org/pictures/prodigy_wormhole.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_prodigy_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As the Vau N'Akat's plans begin to come into effect as they declare war against us, the Construct's virus begins to take effect on a number of our ships, with their systems quickly succumbing and the vessels joining the Vau N'Akat's fleets against us.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this globally as target <em>"prodigy_target_country"</em></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"vau_nakat_homeworld"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"solum_system"</em></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not the capital</li>
+    <li>Is a colony</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li>Remember this as target <em>"prodigy_system"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>We are now at war.</li>
+</ol>
+
+<h2>Option 1 of 1: We are now at war.</h2>
+
+<p>Button text key: <code>STH_prodigy.11.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"vau_nakat_order"</em> is set</li></ul></li>
+  <li><strong>Declare War:</strong><ul>
+    <li><strong>Target:</strong> event_target:prodigy_target_country</li>
+    <li>Attacker War Goal: Wg Fe Cleanse Border Worlds</li></ul></li></ul></li>
+<li>Set global flag <em>"wormhole_to_solum"</em></li>
+<li>Add Seen Bypass Type: Wormhole</li>
+<li><strong>Target "prodigy system":</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Natural Wormhole: <strong>no</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Spawn Natural Wormhole:</strong><ul>
+      <li>Bypass Type: Wormhole</li>
+      <li>Random Pos: <strong>no</strong></li>
+      <li>+100 Orbit Angle</li>
+      <li>-150 Orbit Distance</li></ul></li></ul></li></ul></li>
+<li><strong>Target "solum system":</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Natural Wormhole: <strong>no</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Spawn Natural Wormhole:</strong><ul>
+      <li>Bypass Type: Wormhole</li>
+      <li>Random Pos: <strong>no</strong></li>
+      <li>+360 Orbit Angle</li>
+      <li>+20 Orbit Distance</li></ul></li>
+    <li>Link Wormholes: Event Target:Prodigy System</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.12.html">STH_prodigy.12</a> after 10 days (random delay up to 2 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.12.html">Ships fall prey to the Construct</a> (<code>STH_prodigy.12</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>wormhole_to_solum</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.10.html">The Protostar arrives</a> (<code>STH_prodigy.10</code>) - via option 1 "Battle Stations."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.12.html">Ships fall prey to the Construct</a> (<code>STH_prodigy.12</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 58 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/action.1.html">First Contact</a> (<code>action.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.10.html">The Protostar arrives</a> (<code>STH_prodigy.10</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.11.html">Fleets compromised by the Construct</a> (<code>STH_prodigy.11</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>wormhole_to_solum</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

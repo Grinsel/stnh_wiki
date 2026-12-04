@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>paragon.549 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/paragon.549.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>paragon.549</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>paragon.549</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/paragon.html">Events &gt; paragon</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=paragon&amp;selectedEvent=paragon.549">https://www.stnewhorizons.org/events.html?namespace=paragon&amp;selectedEvent=paragon.549</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>paragon</code> (faction: generic, category: misc, 26 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>paragon_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Requires Paragon DLC</li>
+<li>Country type is <strong>Fail text</strong></li>
+<li>The source exists</li>
+<li><strong>The source:</strong><ul>
+  <li>Is Pool Leader: <strong>no</strong></li>
+  <li><strong>Not:</strong> Leader Class: Envoy</li>
+  <li>Leader Years Of Service: at least 2</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Leader flag <em>"leader_death_events_blocked"</em> is set</li>
+    <li>Leader flag <em>"trill_host_joined"</em> is set</li>
+    <li>Has trait <strong>Trill Symbiont</strong></li></ul></li>
+  <li><strong>Or:</strong><ul>
+    <li>Has Base Skill: at least 4</li>
+    <li>Is the ruler</li>
+    <li>Leader flag <em>"renowned_leader"</em> is set</li>
+    <li>Leader flag <em>"legendary_leader"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>80:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li><strong>The source:</strong><ul>
+        <li>Is the ruler</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 5</code></li>
+      <li>Country flag <em>"recently_had_leader_funeral"</em> is set</li></ul></li></ul></li>
+  <li><strong>0:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 1000</code></li>
+      <li><strong>The source:</strong><ul>
+        <li>Is the ruler</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li><strong>The source:</strong><ul>
+        <li>Is Councilor: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li><strong>The source:</strong><ul>
+        <li>Leader flag <em>"renowned_leader"</em> is set</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 20</code></li>
+      <li><strong>The source:</strong><ul>
+        <li>Leader flag <em>"legendary_leader"</em> is set</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li><strong>The source:</strong><ul>
+        <li>Has Base Skill: at least 4</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 20</code></li>
+      <li><strong>The source:</strong><ul>
+        <li>Has Base Skill: at least 6</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 30</code></li>
+      <li><strong>The source:</strong><ul>
+        <li>Has Base Skill: at least 8</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 40</code></li>
+      <li><strong>The source:</strong><ul>
+        <li>Has Base Skill: at least 10</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li><strong>The source:</strong><ul>
+        <li>Leader Years Of Service: at least 10</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 50</code></li>
+      <li><strong>The source:</strong><ul>
+        <li>Leader Years Of Service: at least 25</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 100</code></li>
+      <li><strong>The source:</strong><ul>
+        <li>Leader Years Of Service: at least 50</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 300</code></li>
+      <li><strong>The source:</strong><ul>
+        <li>Leader Years Of Service: at least 100</li></ul></li></ul></li>
+    <li>Set country flag <em>"recently_had_leader_funeral"</em> (5 years)</li>
+    <li><strong>Create a new country:</strong><ul>
+      <li>Name: NAME Dead Leader Country</li>
+      <li>Type: Faction</li>
+      <li>Auto Delete: <strong>yes</strong></li></ul></li>
+    <li><strong>The newly created country:</strong><ul>
+      <li><strong>Clone a leader:</strong><ul>
+        <li><strong>Target:</strong> from</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Set Immortal: <strong>yes</strong></li>
+          <li>Remember this as target <em>"dead_leader_clone"</em></li></ul></li></ul></li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li>Transfer ownership to: The root scope</li>
+      <li>Exile leader as: dead_leader_clone_exile</li>
+      <li>Set Years Served: From</li>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>The source:</strong><ul>
+          <li>Is the ruler</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Set leader flag <em>"was_ruler_before_death"</em></li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is not a Gestalt Consciousness</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The source:</strong><ul>
+        <li>Set leader flag <em>"use_unspecific_death_reason"</em></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.550.html">paragon.550</a></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li>Is a Hive Mind</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The source:</strong><ul>
+        <li>Set leader flag <em>"use_unspecific_death_reason"</em></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.571.html">paragon.571</a></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li><strong>The source:</strong><ul>
+        <li><strong>The species:</strong><ul>
+          <li><strong>Or:</strong><ul>
+            <li>Species class is <strong>Mechanical</strong></li>
+            <li>Species class is <strong>Machine</strong></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The source:</strong><ul>
+        <li>Set leader flag <em>"use_unspecific_death_reason"</em></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.570.html">paragon.570</a></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li><strong>Target "dead leader clone":</strong><ul>
+        <li><strong>Kill leader:</strong><ul>
+          <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_leader_death_notify</code></li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.550.html">Death of a Great Leader</a> (<code>paragon.550</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.570.html">Servitude in Death</a> (<code>paragon.570</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.571.html">The [root.GetGestaltEntityName] Endures</a> (<code>paragon.571</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 17 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/paragon.549.html"><code>paragon.549</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/paragon.549.html"><code>paragon.549</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/paragon.550.html">Death of a Great Leader</a> (<code>paragon.550</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/paragon.570.html">Servitude in Death</a> (<code>paragon.570</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/paragon.571.html">The [root.GetGestaltEntityName] Endures</a> (<code>paragon.571</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/paragon.551.html">A Public Funeral</a> (<code>paragon.551</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/paragon.552.html">A Private Funeral</a> (<code>paragon.552</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/paragon.553.html">An Awaited Death</a> (<code>paragon.553</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/paragon.554.html">From Matter to Matter</a> (<code>paragon.554</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/paragon.555.html">A Somber Departure</a> (<code>paragon.555</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/paragon.556.html">A Distinguished Farewell</a> (<code>paragon.556</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/paragon.557.html">Foundation</a> (<code>paragon.557</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/paragon.558.html">A Traditional Funeral</a> (<code>paragon.558</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/paragon.559.html">Silent Voyage</a> (<code>paragon.559</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/paragon.560.html">A Towering Figure</a> (<code>paragon.560</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/paragon.561.html">Name on the Wall</a> (<code>paragon.561</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/paragon.562.html">Landmark</a> (<code>paragon.562</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/paragon.563.html">New Life</a> (<code>paragon.563</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recently_had_leader_funeral</code>, <code>use_unspecific_death_reason</code>, <code>was_ruler_before_death</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

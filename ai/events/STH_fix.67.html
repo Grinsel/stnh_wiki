@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_fix.67 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_fix.67.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_fix.67</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_fix.67</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-fix.html">Events &gt; STH_fix</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_fix&amp;selectedEvent=STH_fix.67">https://www.stnewhorizons.org/events.html?namespace=STH_fix&amp;selectedEvent=STH_fix.67</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_fix</code> (faction: generic, category: misc, 241 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_fixes.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Sth Pcm</li></ul></li>
+  <li><strong>Create a new species:</strong><ul>
+    <li>Class: Humanoid</li>
+    <li>Portrait: Axanari</li>
+    <li>Homeworld: THIS</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Random Traits</li>
+      <li>Ideal Planet Class: Class M-O (Temperate)</li></ul></li></ul></li>
+  <li><strong>Last Created Species:</strong><ul>
+    <li>Remember this globally as target <em>"axanariSpecies"</em></li></ul></li>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: Republic Of Axanar</li>
+    <li><strong>Civics:</strong><ul>
+      <li>Civic: Increasing Urbanization</li>
+      <li>Civic: Atmospheric Pollution</li></ul></li>
+    <li>Origin: Militaristic</li>
+    <li>Authority: Democratic</li>
+    <li>Species: Event Target:AxanariSpecies</li>
+    <li>Ethos:</li>
+    <li>Type: Static Primitive</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Graphical Culture: Industrial 01</li>
+      <li>Set country flag <em>"republic_of_axanar"</em></li>
+      <li>Set country flag <em>"sth_uses_plasma_weapons"</em></li>
+      <li>Set country flag <em>"warpcapable_age"</em></li>
+      <li>Set Pre Ftl Age: Warp-capable Age</li>
+      <li>Remember this globally as target <em>"republic_of_axanar"</em></li></ul></li></ul></li>
+  <li>Transfer ownership to: Target "republic of axanar"</li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Space Station</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "republic of axanar"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Space Station</li>
+        <li>Design: NAME Space Station</li></ul></li>
+      <li>Set Location: Previous</li></ul></li></ul></li>
+  <li><strong>Generate Starting Pops:</strong><ul>
+    <li>+5500 Pops Species 1</li>
+    <li>Pops Ethic 1: Authoritarian</li></ul></li>
+  <li>Build: <strong>Regional Capitals</strong></li>
+  <li>Build: <strong>Basic Factories</strong></li>
+  <li>Rename to <strong>"Axanar"</strong></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Coridan Planet</li></ul></li>
+  <li><strong>Create a new species:</strong><ul>
+    <li>Class: Humanoid</li>
+    <li>Homeworld: THIS</li>
+    <li>Namelist: Coridian</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Sedentary</li>
+      <li>Trait: Industrious</li>
+      <li>Ideal Planet Class: Class M-H (Torrid)</li></ul></li></ul></li>
+  <li><strong>Last Created Species:</strong><ul>
+    <li>Remember this globally as target <em>"coridanSpecies"</em></li></ul></li>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: People's Republic of Coridan</li>
+    <li><strong>Civics:</strong><ul>
+      <li>Civic: Increasing Urbanization</li>
+      <li>Civic: Atmospheric Pollution</li></ul></li>
+    <li>Authority: Oligarchic</li>
+    <li>Origin: Habitual Origins</li>
+    <li>Species: Last Created Species</li>
+    <li>Name List: Coridian</li>
+    <li>Ethos:</li>
+    <li>Type: Static Primitive</li></ul></li>
+  <li><strong>The newly created country:</strong><ul>
+    <li>Set Graphical Culture: Industrial 01</li>
+    <li>Set country flag <em>"warpcapable_age"</em></li>
+    <li>Set Pre Ftl Age: Warp-capable Age</li>
+    <li>Set country flag <em>"coridian_alliance"</em></li>
+    <li>Remember this globally as target <em>"coridian_alliance"</em></li></ul></li>
+  <li>Transfer ownership to: Target "coridian alliance"</li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Space Station</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "coridian alliance"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Space Station</li>
+        <li>Design: NAME Space Station</li></ul></li>
+      <li>Set Location: Previous</li></ul></li></ul></li>
+  <li><strong>Generate Starting Pops:</strong><ul>
+    <li>+5500 Pops Species 1</li>
+    <li>Pops Ethic 1: Authoritarian</li></ul></li>
+  <li>Build: <strong>Regional Capitals</strong></li>
+  <li>Build: <strong>Basic Factories</strong></li>
+  <li>Rename to <strong>"Coridan Prime"</strong></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>coridian_alliance</code>, <code>republic_of_axanar</code>, <code>sth_uses_plasma_weapons</code>, <code>warpcapable_age</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

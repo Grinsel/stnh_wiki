@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>No Longer Covert - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/espionage.1071.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>No Longer Covert</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>espionage.1071</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/espionage.html">Events &gt; espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1071">https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1071</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>espionage</code> (faction: generic, category: misc, 33 events)</li>
+<li><strong>Title:</strong> No Longer Covert (text key <code>espionage.1071.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_cover_blown</code> (<a href="https://www.stnewhorizons.org/pictures/cover_blown.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_espionage_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Our recent targets of espionage, the [from.GetName], have not only seen through our scheme but have chosen to expose us for our actions!</p>
+
+<p>It's possible that no verifiable evidence backs up these claims - few may choose to believe them. The accusation alone may be damaging enough, however.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Unfriendly: <strong>yes</strong></li>
+  <li>Is Xenophobe</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Our recent targets of espionage, the [from.GetName], have not only seen through our scheme but have decided to expose us for our actions against them.</p>
+
+<p>It's possible that they hold no actual evidence for this - they may simply try to bluff their way to insulting us or earning favor with their galactic neighbors.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Unfriendly: OR Is Xenophobe</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Curses!</li>
+<li>Two can play at that game.</li>
+</ol>
+
+<h2>Option 1 of 2: Curses!</h2>
+
+<p>Button text: Curses! (key <code>CURSES</code>)</p>
+
+<p>This button text is used if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Unfriendly: <strong>yes</strong></li>
+  <li>Is Xenophobe</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 3</code></li>
+</ul>
+
+<h2>Option 2 of 2: Two can play at that game.</h2>
+
+<p>Button text key: <code>espionage.1071.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 50</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Unfriendly: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>The root scope:</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_exposed_espionage"</em> towards The source</li></ul></li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 6</code></li>
+  <li><code>min = 100</code></li>
+  <li><code>max = 500</code></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>) - via option 5 "Somebody must be held accountable."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1071.html">No Longer Covert</a> (<code>espionage.1071</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

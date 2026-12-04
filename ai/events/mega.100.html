@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Consecrated Worlds: Profaned - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/mega.100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Consecrated Worlds: Profaned</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>mega.100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/mega.html">Events &gt; mega</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=mega&amp;selectedEvent=mega.100">https://www.stnewhorizons.org/events.html?namespace=mega&amp;selectedEvent=mega.100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>mega</code> (faction: generic, category: misc, 18 events)</li>
+<li><strong>Title:</strong> Consecrated Worlds: Profaned (text key <code>mega.100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_ruined_system</code> (<a href="https://www.stnewhorizons.org/pictures/ruined_system.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>megacorp_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have lost access to the objects of worship in the [From.GetName] system!</p>
+
+<p>Grief and a profound sense of loss grips the [Root.GetAdj] colonies. Different from a world being declared unconsecrated, this violent denial of spiritual agency leaves the believers of [Root.GetName] shell-shocked and disoriented. The clergy have decreed a half-decade of mourning.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The root scope exists</li>
+<li>Country type is <strong>Fail text</strong></li>
+<li>Has ascension perk <strong>Consecrated Worlds</strong></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Any System Planet:</strong><ul>
+    <li>Has Carrier Flag: Consecrated</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Repeat while:</strong><ul>
+  <li><code>count = 3</code></li>
+  <li><strong>The source:</strong><ul>
+    <li><strong>Random System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Carrier Flag: Consecrated</li>
+        <li><em>@root = true</em></li></ul></li>
+      <li>Remove planet flag <em>"consecrated"</em></li>
+      <li><em>@root = true</em></li>
+      <li><strong>Depending on:</strong><ul>
+        <li>Trigger: Has Modifier</li>
+        <li><strong>Consecrated (Holy World):</strong><ul>
+          <li>Remove modifier <strong>"Consecrated (Venerated World)"</strong></li>
+          <li><strong>The root scope:</strong><ul>
+            <li>Set variable <em>"num_consecrated_worlds"</em> = -4</li></ul></li></ul></li>
+        <li><strong>Consecrated (Venerated World):</strong><ul>
+          <li>Remove modifier <strong>"Consecrated (Venerated World)"</strong></li>
+          <li><strong>The root scope:</strong><ul>
+            <li>Set variable <em>"num_consecrated_worlds"</em> = -3</li></ul></li></ul></li>
+        <li><strong>Consecrated (Respected World):</strong><ul>
+          <li>Remove modifier <strong>"Consecrated (Respected World)"</strong></li>
+          <li><strong>The root scope:</strong><ul>
+            <li>Set variable <em>"num_consecrated_worlds"</em> = -2</li></ul></li></ul></li>
+        <li><strong>Consecrated (Profane World):</strong><ul>
+          <li>Remove modifier <strong>"Consecrated (Profane World)"</strong></li>
+          <li><strong>The root scope:</strong><ul>
+            <li>Set variable <em>"num_consecrated_worlds"</em> = -1</li></ul></li></ul></li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Recalculate Consecrated World Modifier: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Unfortunate.</li>
+</ol>
+
+<h2>Option 1 of 1: Unfortunate.</h2>
+
+<p>Button text key: <code>UNFORTUNATE</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has active modifier <strong>Stellar Object Worship: Mourning</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove modifier <strong>"Stellar Object Worship: Mourning"</strong></li></ul></li>
+  <li>Apply modifier <strong>"Stellar Object Worship: Mourning"</strong> for 1800 days</li>
+  <li><strong>Tooltip info:</strong><ul>
+    <li>Apply modifier <strong>"Stellar Object Worship: Mourning"</strong> for 1800 days</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_system_lost</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

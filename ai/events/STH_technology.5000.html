@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_technology.5000 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_technology.5000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_technology.5000</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_technology.5000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-technology.html">Events &gt; STH_technology</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.5000">https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.5000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_technology</code> (faction: generic, category: misc, 97 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_technology_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Global flag <em>"STH_canon_mode_on"</em> is set OR Global flag <em>"sth_tech_slowdown_on"</em> is set</li>
+<li>Is Tng Era: <strong>no</strong></li>
+<li>Is AI-controlled</li>
+<li>Country flag <em>"romulan_star_empire"</em> is set OR Country flag <em>"klingon_empire"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"terran_empire"</em> is set OR Country flag <em>"confederacy_of_earth"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_cooldown"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_tos"</em> is set</li>
+  <li>Years passed: at least 116</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has researched <strong>Advanced Starbird Prototype</strong></li>
+    <li>Has researched <strong>Advanced Warbird Prototype</strong></li>
+    <li>Has researched <strong>Praetor Class Battleship</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Rea Class Bird-of-Prey</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Interceptor Blueprints</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Starbird Blueprints</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Advanced Starbird Prototype</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Advanced Warbird Prototype</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Praetor Class Battleship</li></ul></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_cooldown"</em> (10 years)</li>
+  <li>Set country flag <em>"ship_tech_canon_assist_tos"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_tng"</em> is set</li>
+  <li>Years passed: at least 211</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has researched <strong>Heavy Bird-of-Prey Design</strong></li>
+    <li>Has researched <strong>Battleship Blueprints</strong></li>
+    <li>Has researched <strong>Advanced Romulan Ship Design</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Heavy Bird-of-Prey Design</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Battleship Blueprints</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Advanced Romulan Ship Design</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: The D'Deridex Project</li></ul></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_tng"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_nem"</em> is set</li>
+  <li>Years passed: at least 220</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has researched <strong>The Sword and the Scimitar</strong></li>
+    <li>Has researched <strong>Reman Design Principles Incorporation</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: The Sword and the Scimitar</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Reman Design Principles Incorporation</li></ul></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_nem"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_tos"</em> is set</li>
+  <li>Years passed: at least 116</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has researched <strong>Borghel-Class Bird-of-Prey</strong></li>
+    <li>Has researched <strong>Advanced B-Series Bird-of-Prey</strong></li>
+    <li>Has researched <strong>Next Generation Rapid Deployment Gunboat</strong></li>
+    <li>Has researched <strong>Raptor Blueprints</strong></li>
+    <li>Has researched <strong>The D5 Project</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Borghel-Class Bird-of-Prey</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Advanced B-Series Bird-of-Prey</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Next Generation Rapid Deployment Gunboat</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Raptor Blueprints</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: The D5 Project</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Raider Blueprints</li></ul></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_cooldown"</em> (10 years)</li>
+  <li>Set country flag <em>"ship_tech_canon_assist_tos"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_tmp"</em> is set</li>
+  <li>Years passed: at least 135</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has researched <strong>Battlecruiser Blueprints</strong></li>
+    <li>Has researched <strong>Advanced Battlecruiser Prototype</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Battlecruiser Blueprints</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Advanced Battlecruiser Prototype</li></ul></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_cooldown"</em> (10 years)</li>
+  <li>Set country flag <em>"ship_tech_canon_assist_tmp"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_tng"</em> is set</li>
+  <li>Years passed: at least 211</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has researched <strong>Warship Blueprints</strong></li>
+    <li>Has researched <strong>The Vor'Cha Project</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Warship Blueprints</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: The Vor'Cha Project</li></ul></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_tng"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_nem"</em> is set</li>
+  <li>Years passed: at least 220</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has researched <strong>The Negh'Var Project</strong></li>
+    <li>Has researched <strong>Fist of Kahless</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: The Negh'Var Project</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Fist of Kahless</li></ul></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_nem"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Earth Or Ufp Story Empire: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_tos"</em> is set</li>
+  <li>Years passed: at least 116</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has researched <strong>Advanced Cruiser Blueprints</strong></li>
+    <li>Has researched <strong>Ares Project</strong></li>
+    <li>Has researched <strong>Multi-Mission Cruiser Advanced Prototype</strong></li>
+    <li>Has researched <strong>Heavy Cruiser Blueprints</strong></li>
+    <li>Has researched <strong>Proxima Class Experimental Battleship</strong></li>
+    <li>Has researched <strong>Age of Discovery</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Advanced Cruiser Blueprints</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Ares Project</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Multi-Mission Cruiser Advanced Prototype</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Heavy Cruiser Blueprints</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Proxima Class Experimental Battleship</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Age of Discovery</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Light Cruiser Advanced Prototype</li></ul></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_cooldown"</em> (10 years)</li>
+  <li>Set country flag <em>"ship_tech_canon_assist_tos"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Earth Or Ufp Story Empire: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_tmp"</em> is set</li>
+  <li>Years passed: at least 137</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has researched <strong>Third Generation Starship Technologies</strong></li>
+    <li>Has researched <strong>The Grand Experiment</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Battlecruiser Blueprints</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: The Grand Experiment</li></ul></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_cooldown"</em> (10 years)</li>
+  <li>Set country flag <em>"ship_tech_canon_assist_tmp"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Earth Or Ufp Story Empire: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_lost"</em> is set</li>
+  <li>Years passed: at least 159</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has researched <strong>Exploration Cruiser Blueprints</strong></li>
+    <li>Has researched <strong>Civilian Ships Retooling</strong></li>
+    <li>Has researched <strong>Third Generation Starship Technologies</strong></li>
+    <li>Has researched <strong>Krause Inspired Design Aesthetics</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Exploration Cruiser Blueprints</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Civilian Ships Retooling</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Third Generation Starship Technologies</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Krause Inspired Design Aesthetics</li></ul></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_cooldown"</em> (10 years)</li>
+  <li>Set country flag <em>"ship_tech_canon_assist_lost"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Earth Or Ufp Story Empire: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_tng1"</em> is set</li>
+  <li>Years passed: at least 209</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has researched <strong>The Galaxy Project</strong></li>
+    <li>Has researched <strong>Galaxy Project Design Principles</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: The Galaxy Project</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Galaxy Project Design Principles</li></ul></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_cooldown"</em> (5 years)</li>
+  <li>Set country flag <em>"ship_tech_canon_assist_tng1"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Earth Or Ufp Story Empire: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_tng2"</em> is set</li>
+  <li>Years passed: at least 215</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has researched <strong>The Galaxy Project</strong></li>
+    <li>Has researched <strong>Civilian Industries</strong></li>
+    <li>Has researched <strong>Heavy Escort Blueprints</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: The Galaxy Project</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Civilian Industries</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Heavy Escort Blueprints</li></ul></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_cooldown"</em> (5 years)</li>
+  <li>Set country flag <em>"ship_tech_canon_assist_tng2"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Earth Or Ufp Story Empire: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_nem"</em> is set</li>
+  <li>Years passed: at least 220</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has researched <strong>Streamlined Hull Design</strong></li>
+    <li>Has researched <strong>Small Starship Retooling Phase</strong></li>
+    <li>Has researched <strong>Fist of Kahless</strong></li>
+    <li>Has researched <strong>Future-Tech Overhaul</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Streamlined Hull Design</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Small Starship Retooling Phase</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Future-Tech Overhaul</li></ul></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_nem"</em></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_cooldown"</em> (5 years)</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Earth Or Ufp Story Empire: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"ship_tech_canon_assist_pic"</em> is set</li>
+  <li>Years passed: at least 230</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has researched <strong>Future-Tech Overhaul</strong></li>
+    <li>Has researched <strong>Advanced Heavy Escort Prototype</strong></li>
+    <li>Has researched <strong>Century Class Advanced Explorer</strong></li>
+    <li>Has researched <strong>Future-Tech Overhaul</strong></li>
+    <li>Has researched <strong>Long Range Slipstream Prototype</strong></li>
+    <li>Has researched <strong>Future-Tech Starship Design</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Future-Tech Overhaul</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Advanced Heavy Escort Prototype</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Century Class Advanced Explorer</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Long Range Slipstream Prototype</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Future-Tech Starship Design</li></ul></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_pic"</em></li>
+  <li>Set country flag <em>"ship_tech_canon_assist_cooldown"</em></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_five_year_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ship_tech_canon_assist_cooldown</code>, <code>ship_tech_canon_assist_lost</code>, <code>ship_tech_canon_assist_nem</code>, <code>ship_tech_canon_assist_pic</code>, <code>ship_tech_canon_assist_tmp</code>, <code>ship_tech_canon_assist_tng</code>, <code>ship_tech_canon_assist_tng1</code>, <code>ship_tech_canon_assist_tng2</code>, <code>ship_tech_canon_assist_tos</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

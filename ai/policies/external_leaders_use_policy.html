@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Hire External Leaders Policy - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/external_leaders_use_policy.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Hire External Leaders Policy</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>external_leaders_use_policy</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=external_leaders_use_policy">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=external_leaders_use_policy</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 3</li>
+<li><strong>File:</strong> <code>STH_policies.txt</code></li>
+<li><strong>Name key:</strong> <code>policy_external_leaders_use_policy</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>This policy defines our usage of externally hired leaders.</p>
+
+<p>(Text from localisation key <code>policy_external_leaders_use_policy_desc</code>; the interactive page looks up <code>external_leaders_use_policy_desc</code> and shows no description for this entry.)</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li>Is not an Assimilator</li>
+<li>Is Undine Empire: <strong>no</strong></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: Allow</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>policy_external_leaders_yes</code></li>
+<li><strong>Policy flags:</strong> <code>yes_external_leaders</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>We may engage and hire external leaders.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Allow</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li>Is Pacifist OR Is Xenophile OR Is Egalitarian OR Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+<li><strong>Less likely (x0.35)</strong> if Is Xenophobe</li>
+<li><strong>Less likely (x0.45)</strong> if Is Authoritarian</li>
+<li><strong>Less likely (x0.6)</strong> if Is Militarist</li>
+</ul>
+
+<h3>Option 2: Prohibited</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>policy_external_leaders_no</code></li>
+<li><strong>Policy flags:</strong> <code>no_external_leaders</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>We may not engage and hire external leaders.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Prohibited</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li>Is Militarist OR Is Xenophobe OR Is Authoritarian</li></ul></li>
+<li><strong>More likely (x2.5)</strong> if<ul>
+  <li>Is Xenophobe AND Is Authoritarian</li></ul></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+    <li>Country flag <em>"the_dominion"</em> is set</li>
+    <li>Country flag <em>"cardassian_union"</em> is set</li>
+    <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+    <li>Country flag <em>"krenim_imperium"</em> is set</li>
+    <li>Country flag <em>"hirogen_hunters"</em> is set</li>
+    <li>Country flag <em>"kzinti_empire"</em> is set</li>
+    <li>Country flag <em>"tzenkethi_coalition"</em> is set</li>
+    <li>Country flag <em>"breen_confederacy"</em> is set</li>
+    <li>Country flag <em>"tholian_assembly"</em> is set</li></ul></li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if Is Xenophile</li>
+<li><strong>Less likely (x0.5)</strong> if Is Egalitarian</li>
+<li><strong>Less likely (x0.7)</strong> if Is Pacifist</li>
+</ul>
+
+<h3>Option 3: Leaders from the Great Houses</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>policy_external_leaders_great_houses</code></li>
+<li><strong>Policy flags:</strong> <code>yes_great_houses_leaders</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Allow the Great Houses to provide external leaders</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Leaders from the Great Houses</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x1000)</strong> if Country flag <em>"klingon_empire"</em> is set</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

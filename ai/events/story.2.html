@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Contact Report: Deep Space Dwellers - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/story.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Contact Report: Deep Space Dwellers</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>story.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/story.html">Events &gt; story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.2">https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>story</code> (faction: generic, category: story, 28 events)</li>
+<li><strong>Title:</strong> Contact Report: Deep Space Dwellers (text key <code>story.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_news_room</code> (<a href="https://www.stnewhorizons.org/pictures/news_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>story_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>The [Root.GetName] is abuzz with news of the alien organisms encountered some time ago.</p>
+
+<p>Seemingly native to deep space, they make the extremophile creatures of [Root.Capital.GetName] appear frail by comparison.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Country flag <em>"StoryFirst"</em> is set</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+      <li>Has <strong>Xenophile</strong> ethic</li>
+      <li>Has <strong>Gestalt Consciousness</strong> ethic</li></ul></li></ul></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"StoryFirst"</em> is set</li>
+    <li>Has <strong>Gestalt Consciousness</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>We have observed extremophile organics navigating deep space.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Gestalt Consciousness</strong> ethic</li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>The [Root.GetName] is abuzz with news of the alien organisms encountered some time ago.</p>
+
+<p>Seemingly native to deep space, they make the extremophile creatures of [Root.Capital.GetName] appear frail by comparison. While some doubted, encountering alien life was ultimately expected and anticipated - but nothing could have prepared expectant [Root.GetSpeciesAdj] xeno-biologists for the fascinatingly extreme conditions in which this life thrives.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophile</strong> ethic OR Has <strong>Xenophile</strong> ethic</li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>The subjects of the [Root.GetName] receive the report of the encounter with new and unusual alien beings with relative calm.</p>
+
+<p>The supposed vacuum habitat of the aliens sparked some short-lived controversy in certain circles of the scientific community on [Root.Capital.GetName], but the previous discovery of lower forms of life had largely prepared all [Root.GetSpeciesNamePlural] for the shock.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"Story1"</em> is set</li>
+<li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Normal Events: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"Story2"</em> is set</li>
+  <li>Country flag <em>"Story3"</em> is set</li>
+  <li>Country flag <em>"Story4"</em> is set</li>
+  <li>Country flag <em>"Story5"</em> is set</li>
+  <li>Country flag <em>"Story6"</em> is set</li>
+  <li>Country flag <em>"Story7"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"StoryFirst"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"StoryFirst"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"first_alien_life"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"first_alien_life"</em></li></ul></li>
+<li>Set country flag <em>"Story2"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Fascinating.</li>
+</ol>
+
+<h2>Option 1 of 1: Fascinating.</h2>
+
+<p>Button text key: <code>FASCINATING</code></p>
+
+<h2>Triggered By (4)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.10.html">Asteroid Fauna</a> (<code>anomaly.10</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.300.html">Atmospheric Ecosystem</a> (<code>anomaly.300</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.695.html">Silicon Life Forms</a> (<code>anomaly.695</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.2520.html">Gigantic Skeleton</a> (<code>anomaly.2520</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/anomaly.10.html">Asteroid Fauna</a> (<code>anomaly.10</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/anomaly.10.html">Asteroid Fauna</a> (<code>anomaly.10</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.2.html">Contact Report: Deep Space Dwellers</a> (<code>story.2</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.2520.html">Gigantic Skeleton</a> (<code>anomaly.2520</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.300.html">Atmospheric Ecosystem</a> (<code>anomaly.300</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.695.html">Silicon Life Forms</a> (<code>anomaly.695</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>first_alien_life</code>, <code>Story2</code>, <code>StoryFirst</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

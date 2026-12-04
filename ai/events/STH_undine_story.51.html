@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Alien ship found - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.51.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Alien ship found</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.51</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.51">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.51</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Alien ship found (text key <code>STH_undine_story.51.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_fluidicRift</code> (<a href="https://www.stnewhorizons.org/pictures/fluidic_rift.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Bioship sent to investigate the rift has come back with a number of concerning findings. A strange rift has been found that must be investigated, it appears to link to another dimension and was forced open from the other side.</p>
+
+<p>More concerning is that the invaders ship was found not far from the rift, heavily damaged with all the crew deceased. The aliens on board the ship are unlike anything we have seen before, a strange mix of organic and metalic compounds - a true heresy to organic superiority!</p>
+
+<p>The rift remains open and available for exploration.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"undine_vanguard"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"fluidic_rift_formed"</em></li>
+<li>Set country flag <em>"rift_event_spawn"</em> (10 days)</li>
+<li>Add Seen Bypass Type: Fluidic Rift</li>
+<li>Set country flag <em>"first_fluidic_rift"</em></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Not:</strong> Star flag <em>"fluidic_space_home"</em> is set</li>
+    <li>Star flag <em>"fluidic_breach_1"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"fluidic_breach_system"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+  <li>Add Seen Bypass Type: Fluidic Rift</li>
+  <li>Remember this as target <em>"borg_country"</em></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is owned by Target "borg country"</li>
+    <li><strong>Not:</strong> Star flag <em>"borg_homeworld"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"borg_breach_1"</em></li>
+  <li>Set star flag <em>"borg_breach_1_system"</em></li></ul></li>
+<li><strong>Target "fluidic breach system":</strong><ul>
+  <li>Set star flag <em>"fluidic_rift_system_1"</em></li>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Central Fluidic Gateway</li>
+    <li>Type: Fluidic Rift Generator</li>
+    <li>Random Pos: <strong>yes</strong></li>
+    <li>+360 Orbit Angle</li>
+    <li><strong>Init Effect:</strong><ul>
+      <li>Set Megastructure Flag: Fluidic Rift</li>
+      <li><em>@root = true</em></li>
+      <li>Set Megastructure Flag: Rift Event Spawn</li>
+      <li>Remember this as target <em>"fluidic_rift_undine_home"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Target "borg breach 1":</strong><ul>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Borg Space Fluidic Rift</li>
+    <li>Type: Fluidic Rift Gateway</li>
+    <li>Random Pos: <strong>yes</strong></li>
+    <li>+360 Orbit Angle</li>
+    <li><strong>Init Effect:</strong><ul>
+      <li>Set Megastructure Flag: Fluidic Rift</li>
+      <li><em>@root = true</em></li>
+      <li>Set Megastructure Flag: Rift Event Spawn</li>
+      <li>Remember this as target <em>"fluidic_rift_borg"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This is alarming.</li>
+</ol>
+
+<h2>Option 1 of 1: This is alarming.</h2>
+
+<p>Button text key: <code>STH_undine_story.51.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.52.html">STH_undine_story.52</a> after 400 days (random delay up to 7 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.52.html">Fluidic Rifts</a> (<code>STH_undine_story.52</code>)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.52.html">Fluidic Rifts</a> (<code>STH_undine_story.52</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.51.html">Alien ship found</a> (<code>STH_undine_story.51</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.51.html">Alien ship found</a> (<code>STH_undine_story.51</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.52.html">Fluidic Rifts</a> (<code>STH_undine_story.52</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>borg_breach_1_system</code>, <code>first_fluidic_rift</code>, <code>fluidic_rift</code>, <code>fluidic_rift_formed</code>, <code>fluidic_rift_system_1</code>, <code>rift_event_spawn</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Mysterious Signal Detected - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.102.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Mysterious Signal Detected</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_cause_effect.102</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-cause-effect.html">Events &gt; STH_cause_effect</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&amp;selectedEvent=STH_cause_effect.102">https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&amp;selectedEvent=STH_cause_effect.102</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_cause_effect</code> (faction: generic, category: anomaly, 23 events)</li>
+<li><strong>Title:</strong> Mysterious Signal Detected (text key <code>STH_cause_effect.102.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>Root</code></li>
+<li><strong>Picture:</strong> <code>andorian_room</code> (<a href="https://www.stnewhorizons.org/pictures/andorian_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_causeEffect.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings, I'm glad you're listening, our long-range scans have detected an unusual reading close to [investigation_target_c_e.GetName], the USS Bozeman has recently been refitted with an upgraded sensor suite and would be the ideal ship to carry out this investigation.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"morgan_bateson"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"bateson_leader"</em></li></ul></li>
+<li><strong>Random System Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>space_owner exists</li>
+    <li>Is Capital System: <strong>no</strong></li>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Is not a colony</li></ul></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Is Inside Nebula: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Star: <strong>yes</strong></li></ul></li>
+    <li>Set Carrier Flag: Investigation Target C E</li>
+    <li>Remember this as target <em>"investigation_target_c_e"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Send the Bozeman.</li>
+</ol>
+
+<h2>Option 1 of 1: Send the Bozeman.</h2>
+
+<p>Button text key: <code>STH_cause_effect.102.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Unusual temporal distortion</li>
+  <li>Location: Event Target:Investigation Target C E</li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: USS Bozeman</li>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: Target "united federation of planets"</li>
+    <li><strong>Create Ship Design:</strong><ul>
+      <li>Design: Bozeman</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name: USS Bozeman NCC-1941</li>
+      <li>Design: Last Created Design</li>
+      <li>Graphical Culture: In Federation</li></ul></li>
+    <li>Set Location: Event Target:United Federation Of Planets.Capital Scope</li>
+    <li>Set Fleet Stance: Aggressive</li>
+    <li>Assign leader: Target "bateson leader"</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.html"><code>STH_hero_leader.10</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.html"><code>STH_hero_leader_tng.10</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 55 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.html"><code>STH_hero_leader.10</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.102.html">Mysterious Signal Detected</a> (<code>STH_cause_effect.102</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

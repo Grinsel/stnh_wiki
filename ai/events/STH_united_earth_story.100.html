@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[From.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[From.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_united_earth_story.100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.html">Events &gt; STH_united_earth_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&amp;selectedEvent=STH_united_earth_story.100">https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&amp;selectedEvent=STH_united_earth_story.100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_united_earth_story</code> (faction: federation, category: story, 97 events)</li>
+<li><strong>Title:</strong> [From.GetName] (text key <code>STH_united_earth_story.100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_expanseKumari2</code> (<a href="https://www.stnewhorizons.org/pictures/expanseKumari2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_united_earth_story_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>With tremendous gratitude the [Root.GetName] thanks the [From.GetName] for its assistance. As they depart [Root.Capital.Solar_System.GetName] for [From.Owner.Capital.GetName], the people of [Root.Capital.GetName] reflect upon what has transpired.</p>
+
+<p>The [From.GetName] and its crew risked death, to help defend [Root.Capital.GetName]. Not because there was something for them to gain in doing so other than an expression of their friendship and mutual respect.</p>
+
+<p>In the aftermath of the attack, many are left wondering whether growing our alliances might be the key to securing our future.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"xindi_crisis_complete_loss"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>While the [Root.GetName] thanks the [From.GetName] for its assistance in the battle against the Xindi, the loss of the homeworld leaves a bitter sense among many that the [From.Owner.GetName] could have done more...</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"xindi_crisis_complete_loss"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>It isn't often that the Vulcans offer Humanity such overt assistance. Not even the early warnings of the Xindi's plan stirred them into action. The Enterprise's rescue of the [From.GetName] from the Expanse changed that.</p>
+
+<p>The [Root.GetName] can only hope that as the [From.GetName] returns to [From.Owner.Capital.GetName], its crew advocate more equal treatment and cooperation.</p>
+
+<p>An unexpected positive from this whole ordeal is that the crews of the Seleya and Kumari worked really well together defending Earth, it could be a start in repairing the rifts between both species. A word from our liaisons on both homeworlds could go a long way to improving relations between Andor and Vulcan.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>All of:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"xindi_crisis_complete_loss"</em> is set</li>
+  <li>Country flag <em>"expanseShranHelped"</em> is set</li>
+  <li>Country flag <em>"expanseHelpedVulcansWin"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"xindi_chain_andor_helped"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_earth"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"xindiEarth1"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a Vulcan story empire</li></ul></li>
+  <li>Remember this globally as target <em>"xindiVulcan1"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"xindiAndoria1"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Understood.</li>
+<li>Understood.</li>
+<li>Time to mend wounds.</li>
+</ol>
+
+<h2>Option 1 of 3: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"xindi_crisis_complete_loss"</em> is set</li>
+</ul>
+
+<h2>Option 2 of 3: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"xindi_crisis_complete_loss"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"xindi_chain_andor_helped"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_earth"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"triggered_repelled_xindi"</em> towards Target "xindiAndoria1"</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"triggered_repelled_xindi"</em> towards Target "xindiEarth1"</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>xindi_chain_andor_helped</code></p>
+
+<h2>Option 3 of 3: Time to mend wounds.</h2>
+
+<p>Button text key: <code>STH_united_earth_story.100.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"xindi_chain_vulcan_helped"</em> is set</li>
+<li>Country flag <em>"xindi_chain_andor_helped"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_earth"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"triggered_repelled_xindi"</em> towards Target "xindiAndoria1"</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"triggered_repelled_xindi"</em> towards Target "xindiEarth1"</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a Vulcan story empire</li></ul></li>
+  <li>Apply opinion modifier <em>"triggered_repelled_xindi"</em> towards Target "xindiAndoria1"</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"triggered_repelled_xindi"</em> towards Target "xindiVulcan1"</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1001.html"><code>STH_united_earth_story.1001</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1001.html"><code>STH_united_earth_story.1001</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1001.html"><code>STH_united_earth_story.1001</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.100.html">[From.GetName]</a> (<code>STH_united_earth_story.100</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.101.html">[From.GetName]</a> (<code>STH_united_earth_story.101</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.102.html">[From.GetName]</a> (<code>STH_united_earth_story.102</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.103.html">[From.GetName]</a> (<code>STH_united_earth_story.103</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.104.html">[From.GetName]</a> (<code>STH_united_earth_story.104</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.105.html">[From.GetName]</a> (<code>STH_united_earth_story.105</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>xindi_chain_andor_helped</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

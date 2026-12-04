@@ -292,3 +292,62 @@ die Seite erreichbar ist (curl: 200, `text/markdown; charset=utf-8`). Ursache: D
   (davon Teilseiten 21 -> 34), geteilte Einträge 11 -> 11 (Teildateien 22 -> 23),
   relative `.md`-Linkziele 234.976 -> 0.
 - Offen: erneuter ChatGPT-Test gegen die Live-Seite nach dem nächsten Push.
+
+## Testbefund ChatGPT/Gemini 04.12.: Ausgabe als HTML
+
+Test auf der Live-Seite mit der Frage „Welche Technologie brauche ich als Borg für einen Kubus?
+Info auf https://www.stnewhorizons.org/":
+
+- **Claude** (mit echtem Browser) navigiert den Markdown-Spiegel ohne Probleme.
+- **ChatGPT** (Web) fand den Fußzeilen-Link auf der HTML-Startseite und holte `/ai/index.md`,
+  konnte aber weder `/ai/ships/index.md` noch den Tech-Index öffnen, weder mit relativen noch
+  (nach dem Umbau oben) mit absoluten URLs im Markdown-Text. Die Seiten antworten mit 200 und
+  `text/markdown; charset=utf-8`, auch mit ChatGPT-User-Agent. Arbeitshypothese: Das Werkzeug
+  öffnet nur URLs vom Nutzer und echte Hyperlinks (HTML `<a href>`) geöffneter Seiten; URLs im
+  Text einer `text/markdown`-Antwort sind für es keine Links.
+- **Google Gemini** konnte den Spiegel gar nicht lesen; es stützt sich vor allem auf Googles
+  Index, und Google indexiert HTML weit besser als `.md`.
+
+Entscheid: Die Spiegelseiten werden schlichtes statisches HTML mit echten `<a href>`-Links statt
+`.md`-Dateien. Gleicher Inhalt, gleiche Struktur, gleiche Vollständigkeitsgarantien.
+
+- Umsetzung: Bereichs-Module und die ganze Markdown-Erzeugung bleiben. Neu ist ein Schritt beim
+  Schreiben: eigener Wandler Markdown -> HTML ohne npm-Pakete (`update/ai/lib/mdhtml.mjs`), genau
+  für den Dialekt, den der Generator erzeugt (Bestandsaufnahme über die ganze Ausgabe: Überschriften
+  h1-h4, einzeilige Absätze, verschachtelte `- `-Listen mit 2 Leerzeichen je Ebene, `1. `-Listen
+  nur oben, `---`, ```` ```text ````-Blöcke der Rohdaten, Code-Spans auch mit doppeltem Backtick,
+  `**`/`*`/`***`, Links, Backslash-Escapes; keine Tabellen, Zitate, Bilder, kein rohes HTML).
+  Was außerhalb des Dialekts liegt, meldet der Wandler, Prüfung (d) wird dann rot. Selbsttest:
+  `node update/ai/test/mdhtml_selftest.mjs` (97 Fälle, grün). Der Wandler lief vorab über alle
+  22.277 alten `.md`-Seiten: 0 Meldungen, 0 Wohlgeformtheits-Fehler.
+- Jede Seite: `<!doctype html>`, `<html lang="en">`, `<meta charset="utf-8">`, Viewport,
+  `<title>` = Name + " - STNH Wiki (text mirror)", `<link rel="canonical">` auf die eigene
+  absolute URL, eine Zeile Inline-Stil, Inhalt in `<main>`, kein JavaScript, nichts Externes.
+  Listenpunkte stehen je auf einer eigenen Zeile, verschachtelte Punkte mit Einrückung, so dass
+  auch ein naives Entfernen aller Tags die Zeilen und die Verschachtelung des Markdown behält.
+- Pfade `ai/<bereich>/<id>.html`, `ai/<bereich>/index.html`, Gruppenseiten `.html`, Wurzel
+  `ai/index.html`; alle Links absolute `https://www.stnewhorizons.org/ai/....html`. Fußzeilen-Link
+  der 9 Seiten, `llms.txt` und Navigationstext zeigen auf `/ai/index.html`. Kein `.md` mehr in `ai/`
+  (der Volllauf löscht `ai/` vorher). `sitemap.xml` listet die `.html`-Seiten.
+- Prüfungen: (b) Größe auf der fertigen HTML-Datei; die Teilung misst ebenfalls die fertige
+  HTML-Datei (eine Funktion `finalPage()` für Messen und Schreiben). (c) liest die `href` aus dem
+  HTML, kein relativer Link, jede Seite genau ein Canonical auf sich selbst. (d) neu: kein rohes
+  HTML im Zwischen-Markdown, keine Wandler-Meldung, HTML wohlgeformt (nur die erzeugten Tags,
+  balanciert, kein nacktes `<`, `>`, `&`). (e) auf dem geschriebenen HTML.
+- `Caddyfile`: `.md`-Regel entfernt; die `no-cache`-Regel der Wiki-Seiten (`*.html`, `/`) nimmt
+  `/ai/*` aus, so hat jede Spiegelseite genau ein `Cache-Control: public, max-age=3600,
+  must-revalidate`; HTML kommt von `file_server` als `text/html; charset=utf-8`. Alte
+  `.md`-Adressen unter `/ai/` (Fußzeile bis jetzt, frühere Tests) leiten mit 301 auf die
+  gleichnamige `.html`-Seite um. Geprüft mit `caddy validate` und einem lokalen Caddy (Docker)
+  über dem Repo: Spiegelseiten, `/ai/`, `llms.txt`, `robots.txt`, `sitemap.xml` und die
+  Wiki-Seiten tragen je genau einen passenden `Cache-Control` und den Zeichensatz.
+- Lauf `--strict`: Exit 0, (a)-(e) grün, zwei Läufe byte-gleich. Vorher (Markdown) -> nachher
+  (HTML): 22.277 -> 22.328 Seiten, 72.286.373 -> 110.527.612 Bytes (+53 %; Seitenrahmen rund
+  560 Bytes je Seite, `<li>`/`<strong>`/`<a href>` statt `- `/`**`/`[]()`), Median 2.440 ->
+  3.928 Bytes, größte Seite 48.623 (`events/STH_hero_age.1000.md`) -> 49.087
+  (`policies/diplomatic_stance.html`), geteilte Einträge 11 -> 25 (Teildateien 23 -> 51),
+  Gruppenseiten 472 -> 495 (davon Teilseiten 34 -> 37). Links zwischen Spiegelseiten als
+  `<a href>`: 235.865, alle auflösbar, 0 relativ, 0 auf `.md`.
+- Nicht geprüft: ob ChatGPT und Gemini mit der HTML-Fassung zurechtkommen. Das zeigt erst der
+  nächste Test nach dem Push. Unverändert offen: Ein fehlender Pfad unter `/ai/` liefert weiter
+  die Wiki-Startseite mit 200 (`try_files ... /index.html`) statt 404.

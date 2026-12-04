@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Alliance Proposal - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.501.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Alliance Proposal</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_event.501</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.html">Events &gt; STH_MirrorUniverse_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.501">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.501</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_event</code> (faction: mirror, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Alliance Proposal (text key <code>STH_MirrorUniverse_event.501.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_alliance_logo</code> (<a href="https://www.stnewhorizons.org/pictures/alliance_logo.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Terran Empire is becoming a dangerous threat to the future of the Alpha and Beta Quadrants. Their power and influence already greatly exceeds our own and unless something is done to stop them, they will soon be in a position to wipe us out. However, if we were to form an Alliance with another empire, then we may be able to turn the tide against the Terrans once and for all.</p>
+
+<p>The only other power that has similar ideals of our own and that would be amenable to such a proposal is the Cardassian Union. Our diplomats have drawn up proposals to present to the Cardassians, in the hope that they agree to join forces with us. Then we may finally have the chance to rid the galaxy of the devious Terrans and their empire, once and for all...</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Begin negotiations at once!</li>
+<li>We do not need help from others...</li>
+</ol>
+
+<h2>Option 1 of 2: Begin negotiations at once!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.501.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mirror cardassian union":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.504.html">STH_MirrorUniverse_event.504</a> after 10 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 90</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.504.html">Alliance Proposal</a> (<code>STH_MirrorUniverse_event.504</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: We do not need help from others...</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.501.b</code></p>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.504.html">Alliance Proposal</a> (<code>STH_MirrorUniverse_event.504</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.501.html">Alliance Proposal</a> (<code>STH_MirrorUniverse_event.501</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.501.html">Alliance Proposal</a> (<code>STH_MirrorUniverse_event.501</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.504.html">Alliance Proposal</a> (<code>STH_MirrorUniverse_event.504</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.505.html">Alliance Proposal</a> (<code>STH_MirrorUniverse_event.505</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.507.html">Rejection</a> (<code>STH_MirrorUniverse_event.507</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.509.html">Formation of the Alliance</a> (<code>STH_MirrorUniverse_event.509</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.510.html">Formation of the Alliance</a> (<code>STH_MirrorUniverse_event.510</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.550.html"><code>STH_MirrorUniverse_event.550</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.551.html"><code>STH_MirrorUniverse_event.551</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.552.html"><code>STH_MirrorUniverse_event.552</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.506.html">Formation of the Alliance</a> (<code>STH_MirrorUniverse_event.506</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.503.html">Alliance Proposal</a> (<code>STH_MirrorUniverse_event.503</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.553.html"><code>STH_MirrorUniverse_event.553</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.502.html">Alliance Proposal</a> (<code>STH_MirrorUniverse_event.502</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.508.html">Rejection</a> (<code>STH_MirrorUniverse_event.508</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

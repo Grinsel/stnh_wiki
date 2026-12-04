@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_disease.1002 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_disease.1002.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_disease.1002</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_disease.1002</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-disease.html">Events &gt; STH_disease</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_disease&amp;selectedEvent=STH_disease.1002">https://www.stnewhorizons.org/events.html?namespace=STH_disease&amp;selectedEvent=STH_disease.1002</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_disease</code> (faction: generic, category: misc, 46 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_disease_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Current Situation Approach: Cull diseased pops OR Current Situation Approach: Leave to local authorities</li>
+<li><strong>Target:</strong><ul>
+  <li>Pops on planet: at least 100</li>
+  <li><strong>Count Owned Pop Amount:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Plague: <strong>yes</strong></li></ul></li>
+    <li>Count: more than 2</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target:</strong><ul>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>All of:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Has Situation Flag: Has Tanerian Plague</li></ul></li>
+          <li>Has active modifier <strong>Tanerian Plague</strong></li></ul></li>
+        <li><strong>All of:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Has Situation Flag: Has Laurentian Plague</li></ul></li>
+          <li>Has active modifier <strong>Laurentian Plague</strong></li></ul></li>
+        <li><strong>All of:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Has Situation Flag: Has Seripian Flu</li></ul></li>
+          <li>Has active modifier <strong>Seripian Flu</strong></li></ul></li>
+        <li><strong>All of:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Has Situation Flag: Has Centauran Flu</li></ul></li>
+          <li>Has active modifier <strong>Centauran Flu</strong></li></ul></li>
+        <li><strong>All of:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Has Situation Flag: Has Ynorian Pox</li></ul></li>
+          <li>Has active modifier <strong>Ynorian Pox</strong></li></ul></li>
+        <li><strong>All of:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Has Situation Flag: Has Kentaran Pox</li></ul></li>
+          <li>Has active modifier <strong>Kentaran Pox</strong></li></ul></li>
+        <li><strong>All of:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Has Situation Flag: Has Rhombic Paguphage</li></ul></li>
+          <li>Has active modifier <strong>Rhombic Paguphage</strong></li></ul></li>
+        <li><strong>All of:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Has Situation Flag: Has Monoclinic Paguphage</li></ul></li>
+          <li>Has active modifier <strong>Monoclinic Paguphage</strong></li></ul></li>
+        <li><strong>All of:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Has Situation Flag: Has Arxolite Corruption</li></ul></li>
+          <li>Has active modifier <strong>Arxolite Corruption</strong></li></ul></li>
+        <li><strong>All of:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Has Situation Flag: Has Manxilite Corruption</li></ul></li>
+          <li>Has active modifier <strong>Manxilite Corruption</strong></li></ul></li></ul></li></ul></li>
+    <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

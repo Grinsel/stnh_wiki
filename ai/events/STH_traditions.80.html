@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>What is rightfully ours - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_traditions.80.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>What is rightfully ours</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_traditions.80</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-traditions.html">Events &gt; STH_traditions</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_traditions&amp;selectedEvent=STH_traditions.80">https://www.stnewhorizons.org/events.html?namespace=STH_traditions&amp;selectedEvent=STH_traditions.80</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_traditions</code> (faction: generic, category: misc, 22 events)</li>
+<li><strong>Title:</strong> What is rightfully ours (text key <code>STH_traditions.80.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_groundBattle1</code> (<a href="https://www.stnewhorizons.org/pictures/groundBattle1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tradition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>For too long our neighbours have converted our territory and claimed worlds that should be right belong to us. Our governing body has granted us the chance to right this wrong and place a casus belli against them.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Active Tradition: Righteous minds OR Has adopted tradition <strong>Righteous minds</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"tradition_80_cooldown"</em> is set</li>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+  <li>Is an Earth story empire</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li>Has <strong>Pacifist</strong> ethic</li>
+  <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Neighbor Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"tradition_80_2"</em> is set</li>
+      <li>Country flag <em>"tradition_80_3"</em> is set</li>
+      <li>Country flag <em>"tradition_80_4"</em> is set</li>
+      <li>Country flag <em>"tradition_80_5"</em> is set</li></ul></li></ul></li>
+  <li>Set country flag <em>"tradition_80_1"</em> (3 days)</li>
+  <li>Remember this as target <em>"tradition_80_1"</em></li></ul></li>
+<li><strong>Random Neighbor Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"tradition_80_1"</em> is set</li>
+      <li>Country flag <em>"tradition_80_3"</em> is set</li>
+      <li>Country flag <em>"tradition_80_4"</em> is set</li>
+      <li>Country flag <em>"tradition_80_5"</em> is set</li></ul></li></ul></li>
+  <li>Set country flag <em>"tradition_80_2"</em> (3 days)</li>
+  <li>Remember this as target <em>"tradition_80_2"</em></li></ul></li>
+<li><strong>Random Neighbor Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"tradition_80_1"</em> is set</li>
+      <li>Country flag <em>"tradition_80_2"</em> is set</li>
+      <li>Country flag <em>"tradition_80_4"</em> is set</li>
+      <li>Country flag <em>"tradition_80_5"</em> is set</li></ul></li></ul></li>
+  <li>Set country flag <em>"tradition_80_3"</em> (3 days)</li>
+  <li>Remember this as target <em>"tradition_80_3"</em></li></ul></li>
+<li><strong>Random Neighbor Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"tradition_80_1"</em> is set</li>
+      <li>Country flag <em>"tradition_80_2"</em> is set</li>
+      <li>Country flag <em>"tradition_80_3"</em> is set</li>
+      <li>Country flag <em>"tradition_80_5"</em> is set</li></ul></li></ul></li>
+  <li>Set country flag <em>"tradition_80_4"</em> (3 days)</li>
+  <li>Remember this as target <em>"tradition_80_4"</em></li></ul></li>
+<li><strong>Random Neighbor Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"tradition_80_1"</em> is set</li>
+      <li>Country flag <em>"tradition_80_2"</em> is set</li>
+      <li>Country flag <em>"tradition_80_3"</em> is set</li>
+      <li>Country flag <em>"tradition_80_4"</em> is set</li></ul></li></ul></li>
+  <li>Set country flag <em>"tradition_80_5"</em> (3 days)</li>
+  <li>Remember this as target <em>"tradition_80_5"</em></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Target [tradition_80_1.GetName].</li>
+<li>Target [tradition_80_2.GetName].</li>
+<li>Target [tradition_80_3.GetName].</li>
+<li>Target [tradition_80_4.GetName].</li>
+<li>Target [tradition_80_5.GetName].</li>
+<li>Not right now.</li>
+</ol>
+
+<h2>Option 1 of 6: Target [tradition_80_1.GetName].</h2>
+
+<p>Button text key: <code>STH_traditions.80.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "tradition 80 1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"tradition_80_cooldown"</em> (2000 days)</li>
+<li><strong>Add Casus Belli:</strong><ul>
+  <li>Type: Cb Rightfully Ours</li>
+  <li>Who: Event Target:Tradition 80 1</li>
+  <li><code>days = 1800</code></li></ul></li>
+<li>Set country flag <em>"rightfully_ours_country"</em> (1800 days)</li>
+<li><strong>Target "tradition 80 1":</strong><ul>
+  <li>Set country flag <em>"rightfully_ours_target"</em> (1800 days)</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>rightfully_ours_country</code>, <code>rightfully_ours_target</code>, <code>tradition_80_cooldown</code></p>
+
+<h2>Option 2 of 6: Target [tradition_80_2.GetName].</h2>
+
+<p>Button text key: <code>STH_traditions.80.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "tradition 80 2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"tradition_80_cooldown"</em> (2000 days)</li>
+<li><strong>Add Casus Belli:</strong><ul>
+  <li>Type: Cb Rightfully Ours</li>
+  <li>Who: Event Target:Tradition 80 2</li>
+  <li><code>days = 1800</code></li></ul></li>
+<li>Set country flag <em>"rightfully_ours_country"</em> (1800 days)</li>
+<li><strong>Target "tradition 80 2":</strong><ul>
+  <li>Set country flag <em>"rightfully_ours_target"</em> (1800 days)</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>rightfully_ours_country</code>, <code>rightfully_ours_target</code>, <code>tradition_80_cooldown</code></p>
+
+<h2>Option 3 of 6: Target [tradition_80_3.GetName].</h2>
+
+<p>Button text key: <code>STH_traditions.80.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "tradition 80 3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"tradition_80_cooldown"</em> (2000 days)</li>
+<li><strong>Add Casus Belli:</strong><ul>
+  <li>Type: Cb Rightfully Ours</li>
+  <li>Who: Event Target:Tradition 80 3</li>
+  <li><code>days = 1800</code></li></ul></li>
+<li>Set country flag <em>"rightfully_ours_country"</em> (1800 days)</li>
+<li><strong>Target "tradition 80 3":</strong><ul>
+  <li>Set country flag <em>"rightfully_ours_target"</em> (1800 days)</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>rightfully_ours_country</code>, <code>rightfully_ours_target</code>, <code>tradition_80_cooldown</code></p>
+
+<h2>Option 4 of 6: Target [tradition_80_4.GetName].</h2>
+
+<p>Button text key: <code>STH_traditions.80.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "tradition 80 4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"tradition_80_cooldown"</em> (2000 days)</li>
+<li><strong>Add Casus Belli:</strong><ul>
+  <li>Type: Cb Rightfully Ours</li>
+  <li>Who: Event Target:Tradition 80 4</li>
+  <li><code>days = 1800</code></li></ul></li>
+<li>Set country flag <em>"rightfully_ours_country"</em> (1800 days)</li>
+<li><strong>Target "tradition 80 4":</strong><ul>
+  <li>Set country flag <em>"rightfully_ours_target"</em> (1800 days)</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>rightfully_ours_country</code>, <code>rightfully_ours_target</code>, <code>tradition_80_cooldown</code></p>
+
+<h2>Option 5 of 6: Target [tradition_80_5.GetName].</h2>
+
+<p>Button text key: <code>STH_traditions.80.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "tradition 80 5" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"tradition_80_cooldown"</em> (2000 days)</li>
+<li><strong>Add Casus Belli:</strong><ul>
+  <li>Type: Cb Rightfully Ours</li>
+  <li>Who: Event Target:Tradition 80 5</li>
+  <li><code>days = 1800</code></li></ul></li>
+<li>Set country flag <em>"rightfully_ours_country"</em> (1800 days)</li>
+<li><strong>Target "tradition 80 5":</strong><ul>
+  <li>Set country flag <em>"rightfully_ours_target"</em> (1800 days)</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>rightfully_ours_country</code>, <code>rightfully_ours_target</code>, <code>tradition_80_cooldown</code></p>
+
+<h2>Option 6 of 6: Not right now.</h2>
+
+<p>Button text key: <code>STH_traditions.80.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"tradition_80_cooldown"</em> (2000 days)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>tradition_80_cooldown</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>rightfully_ours_country</code>, <code>rightfully_ours_target</code>, <code>tradition_80_1</code>, <code>tradition_80_2</code>, <code>tradition_80_3</code>, <code>tradition_80_4</code>, <code>tradition_80_5</code>, <code>tradition_80_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

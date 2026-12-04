@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>ancrel.9999 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/ancrel.9999.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>ancrel.9999</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>ancrel.9999</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/ancrel.html">Events &gt; ancrel</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=ancrel&amp;selectedEvent=ancrel.9999">https://www.stnewhorizons.org/events.html?namespace=ancrel&amp;selectedEvent=ancrel.9999</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>ancrel</code> (faction: generic, category: misc, 40 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>ancient_relics_site_spawn_event.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>archaeological_site exists</li>
+    <li>Has Carrier Flag: Suppress Archaeological Sites</li>
+    <li><strong>The star system:</strong><ul>
+      <li>Star flag <em>"suppress_archaeological_sites"</em> is set</li></ul></li>
+    <li>Has deposit <strong>+1</strong></li>
+    <li>Has deposit <strong>+2</strong></li>
+    <li>Has deposit <strong>+3</strong></li>
+    <li>Has deposit <strong>+4</strong></li>
+    <li>Has deposit <strong>+5</strong></li>
+    <li>Has deposit <strong>+6</strong></li>
+    <li>Has deposit <strong>+7</strong></li>
+    <li>Has deposit <strong>+8</strong></li>
+    <li>Has deposit <strong>+9</strong></li>
+    <li>Has deposit <strong>+10</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>400:</strong></li>
+  <li><strong>5:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li>Factor: Value:Scripted Modifier Mult</li>
+      <li><code>MODIFIER = true</code></li>
+      <li><code>find_arc_site_on_survey_chance_mult = true</code></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.2</code></li>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is AI-controlled</li></ul></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Country flag <em>"discovered_site"</em> is set</li></ul></li></ul></li></ul></li>
+    <li><strong>The source:</strong><ul>
+      <li>Prevent Anomaly: <strong>yes</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>The source -&gt; Archaeological Site exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Set country flag <em>"discovered_site"</em> (1800 days)</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>discovered_site</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

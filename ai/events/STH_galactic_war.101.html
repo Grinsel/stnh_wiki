@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>An audiance with the House of T'Kuvma - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.101.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>An audiance with the House of T'Kuvma</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.101</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.101">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.101</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> An audiance with the House of T'Kuvma (text key <code>STH_galactic_war.101.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings my Chancellor, I am T'Kuvma of the House T'Kuvma and I come to you with a request on behalf of my house. The House of T'Kuvma has fallen from power and I seek to return us to our former position of strength, I set out to seek the ship of my ancestors, the Ship of the Dead.</p>
+
+<p>With this ship I promise great things for the Empire and for T'Kuvma.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"tkuvmaLeader"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"tkuvmaLeader"</em> is set</li></ul></li>
+    <li>Remember this globally as target <em>"tkuvmaLeader"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:KlingonSpecies</li>
+    <li>Name: T'Kuvma</li>
+    <li>Gender: Male</li>
+    <li>+30 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Beacon of Kahless</li>
+      <li>Trait: Stubborn</li>
+      <li>Trait: Squadron Leader</li>
+      <li>Trait: House of T'kuvma</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"tkuvmaLeader"</em></li>
+      <li>Kdf Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: Chartkuvma</li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this globally as target <em>"tkuvmaLeader"</em></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: QonosSystemHurq</li></ul></li>
+  <li>Set Carrier Flag: Ship Of The Dead Resting Place</li>
+  <li>Remember this as target <em>"ship_of_the_dead_resting_place"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Go recover your relic.</li>
+<li>Waste someone elses time.</li>
+<li>Go recover your relic.</li>
+</ol>
+
+<h2>Option 1 of 3: Go recover your relic.</h2>
+
+<p>Button text key: <code>STH_galactic_war.101.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Claim the Sarcophagus Ship</li>
+  <li>Location: Event Target:Ship Of The Dead Resting Place</li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"tkuvmaLeader"</em> is set</li></ul></li>
+  <li>Gain trait: <strong>Beacon of Kahless</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Waste someone elses time.</h2>
+
+<p>Button text key: <code>STH_galactic_war.101.b</code></p>
+
+<h2>Option 3 of 3: Go recover your relic.</h2>
+
+<p>Button text key: <code>STH_galactic_war.101.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"tkuvmaLeader"</em> is set</li></ul></li>
+  <li>Gain trait: <strong>Beacon of Kahless</strong></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>The leader exists</li>
+    <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.html">STH_galactic_war.131</a> after 30 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.html">Ship of the Dead recovered</a> (<code>STH_galactic_war.131</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.100.html"><code>STH_galactic_war.100</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.html">Ship of the Dead recovered</a> (<code>STH_galactic_war.131</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 31 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.133.html"><code>STH_fix.133</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.133.html"><code>STH_fix.133</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.html">Ship of the Dead recovered</a> (<code>STH_galactic_war.131</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.101.html">An audiance with the House of T'Kuvma</a> (<code>STH_galactic_war.101</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>tkuvmaLeader</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

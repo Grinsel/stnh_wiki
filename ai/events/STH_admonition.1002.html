@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Intelligence Oversight Committee - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.1002.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Intelligence Oversight Committee</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.1002</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.1002">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.1002</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Intelligence Oversight Committee (text key <code>STH_espionage_mechanic.4.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_zhatVash2</code> (<a href="https://www.stnewhorizons.org/pictures/zhatVash2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our secret agencies recruit only the most cunning and skilled Romulan men and women, who have proven that they have the unique skills that are demanded from all Tal Shiar Operative, or maybe the rumours are true and there is an even more discreet organisation that requires talented Romulans.A high turnover in agents is a hazard of the job and so we must constantly look for those leaders who have the talent we need. Review a list of potential recruits.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has Tal Shiar: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Recruit for the Tal Shiar.</li>
+<li>Recruit for the Zhat Vash.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 3: Recruit for the Tal Shiar.</h2>
+
+<p>Button text key: <code>STH_admonition.1002.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"sth_romulan_esp_recruit_1"</em> is set</li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Has Total Skill: at least 3</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has trait <strong>Tal Shiar Operative</strong></li>
+    <li>Has trait <strong>Zhat Vash Operative</strong></li>
+    <li>Has trait <strong>Candidate to join the Zhat Vash</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1003.html">STH_admonition.1003</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1003.html">Tal Shiar Recruitment Candidate</a> (<code>STH_admonition.1003</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Recruit for the Zhat Vash.</h2>
+
+<p>Button text key: <code>STH_admonition.1002.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Edict: Edict Zhat Vash</li>
+<li><strong>Not:</strong> Country flag <em>"sth_romulan_esp_recruit_2"</em> is set</li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader Class: Scientist OR Is Stnh Commander:</li>
+  <li>Has Total Skill: at least 5</li>
+  <li>Has trait <strong>Tal Shiar Operative</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has trait <strong>Zhat Vash Operative</strong></li>
+    <li>Has trait <strong>Candidate to join the Zhat Vash</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1006.html">STH_admonition.1006</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1006.html">Zhat Vash recruitment candidate</a> (<code>STH_admonition.1006</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Back.</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.3.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">STH_espionage_mechanic.2</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.2</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.2</code>) - via option 4 "Secret Agency recruitment."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1003.html">Tal Shiar Recruitment Candidate</a> (<code>STH_admonition.1003</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1006.html">Zhat Vash recruitment candidate</a> (<code>STH_admonition.1006</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.2</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 41 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1902.html">Intelligence Oversight Committee</a> (<code>STH_operation.1902</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1902.html">Intelligence Oversight Committee</a> (<code>STH_operation.1902</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.10.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.9</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.2</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1002.html">Intelligence Oversight Committee</a> (<code>STH_admonition.1002</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

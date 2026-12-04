@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Message from the Klingon Empire - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_redemption.48.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Message from the Klingon Empire</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_redemption.48</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-redemption.html">Events &gt; STH_redemption</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.48">https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.48</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_redemption</code> (faction: klingon, category: misc, 74 events)</li>
+<li><strong>Title:</strong> Message from the Klingon Empire (text key <code>STH_redemption.48.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_redemption_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Qapla' to our allies! I invite you to travel to Qo'noS to celebrate in my ascension to my rightful position as ruler of the Klingon Empire, no thanks to the help that you provided.</p>
+
+<p>I look forward to showing your representative a true Klingon welcome!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li>Remember this as target <em>"klingon_ruler"</em></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Qunos</li></ul></li>
+  <li>Remember this as target <em>"klingon_homeworld_location"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Send a representative.</li>
+<li>We have served our part.</li>
+</ol>
+
+<h2>Option 1 of 2: Send a representative.</h2>
+
+<p>Button text key: <code>STH_redemption.48.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Rite of Succession</li>
+  <li>Location: Event Target:Klingon Homeworld Location</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader Class: Legendary Leader</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Rite of Succession</li>
+    <li>Location: Event Target:Klingon Homeworld Location</li></ul></li></ul></li>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: Klingon Civil War.</li></ul></li>
+  <li>Set Situation Locked: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: We have served our part.</h2>
+
+<p>Button text key: <code>STH_redemption.48.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "klingon empire":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.50.html">STH_redemption.50</a> after 5 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.50.html">Rebel Attack</a> (<code>STH_redemption.50</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.47.html">The New Chancellor</a> (<code>STH_redemption.47</code>) - via option 1 "Send the invites."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.50.html">Rebel Attack</a> (<code>STH_redemption.50</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.47.html">The New Chancellor</a> (<code>STH_redemption.47</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.47.html">The New Chancellor</a> (<code>STH_redemption.47</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.48.html">Message from the Klingon Empire</a> (<code>STH_redemption.48</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.50.html">Rebel Attack</a> (<code>STH_redemption.50</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.49.html"><code>STH_redemption.49</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

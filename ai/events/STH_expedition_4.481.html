@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Flagship 3-Year Mission Year 3: Attacked - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.481.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Flagship 3-Year Mission Year 3: Attacked</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition_4.481</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.html">Events &gt; STH_expedition_4</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.481">https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.481</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition_4</code> (faction: generic, category: misc, 96 events)</li>
+<li><strong>Title:</strong> Flagship 3-Year Mission Year 3: Attacked (text key <code>STH_expedition.481.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_spaceBattle3</code> (<a href="https://www.stnewhorizons.org/pictures/spaceBattle3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Scans have picked up a small civilian passenger ship under attack by a group of interstellar pirates, the ships shields are failing and they will not be able to last much longer. It looks like they are after the crew to sell into slavery. We could engage the attackers but it would be a risky venture, with small reward.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"sth_expedition_recalled"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"sth_expedition_hero_Leader_1"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"sth_expedition_hero_Leader_1"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Engage the pirates.</li>
+<li>This is not our fight.</li>
+</ol>
+
+<h2>Option 1 of 2: Engage the pirates.</h2>
+
+<p>Button text key: <code>STH_expedition.481.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 4</code></li>
+        <li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+          <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.1</code></li>
+        <li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+          <li>Has Total Skill: more than 4</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>Target "sth expedition hero fleet":</strong><ul>
+          <li>Num Ships: more than 3</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.482.html">STH_expedition_4.482</a></li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.2</code></li>
+        <li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+          <li>Is Hero: <strong>no</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.1</code></li>
+        <li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+          <li>+1 Has Total Skill</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>Target "sth expedition hero fleet":</strong><ul>
+          <li>Num Ships: fewer than 2</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>Target "sth expedition hero ship":</strong><ul>
+          <li>Ship class is <strong>Science Ship</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.483.html">STH_expedition_4.483</a></li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+          <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+          <li>Has Total Skill: more than 3</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>Target "sth expedition hero fleet":</strong><ul>
+          <li>Num Ships: more than 3</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li><strong>Target "sth expedition hero ship":</strong><ul>
+          <li>Has Component: Escape Pods OR Has Component: Escape Pods OR Has Component: Escape Pods</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.1002.html">STH_expedition_4.1002</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.482.html">Flagship 3-Year Mission Year 3: Attacked</a> (<code>STH_expedition_4.482</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.483.html">Flagship 3-Year Mission Year 3: Attacked</a> (<code>STH_expedition_4.483</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.1002.html">Ship Destroyed, escape pods found!</a> (<code>STH_expedition_4.1002</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: This is not our fight.</h2>
+
+<p>Button text key: <code>STH_expedition.481.b</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.420.html"><code>STH_expedition_4.420</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.482.html">Flagship 3-Year Mission Year 3: Attacked</a> (<code>STH_expedition_4.482</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.483.html">Flagship 3-Year Mission Year 3: Attacked</a> (<code>STH_expedition_4.483</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.1002.html">Ship Destroyed, escape pods found!</a> (<code>STH_expedition_4.1002</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 50 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.486.html">Flagship 3-Year Mission Year 3: Trader</a> (<code>STH_expedition.486</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.486.html">Flagship 3-Year Mission Year 3: Trader</a> (<code>STH_expedition.486</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.600.html">Flagship 3-Year Mission Year 3: Home</a> (<code>STH_expedition.600</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.482.html">Flagship 3-Year Mission Year 3: Attacked</a> (<code>STH_expedition_4.482</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.481.html">Flagship 3-Year Mission Year 3: Attacked</a> (<code>STH_expedition_4.481</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

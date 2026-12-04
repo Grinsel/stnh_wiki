@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_war.2050 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_war.2050.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_war.2050</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_war.2050</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-war.html">Events &gt; STH_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_war&amp;selectedEvent=STH_war.2050">https://www.stnewhorizons.org/events.html?namespace=STH_war&amp;selectedEvent=STH_war.2050</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_war</code> (faction: generic, category: war, 79 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_war_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is at war</li>
+<li>Is AI-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random System Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any Neighbor System:</strong><ul>
+      <li>The owner exists</li>
+      <li><strong>The owner:</strong><ul>
+        <li>Is at war with The root scope</li></ul></li></ul></li></ul></li>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Star: <strong>no</strong></li></ul></li>
+    <li>Remember this as target <em>"target_loction_1"</em></li>
+    <li>Set planet flag <em>"target_loction_1"</em> (1 days)</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li>Has Carrier Flag: Target Loction 1</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remember this as target <em>"target_loction_1"</em></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Random Controlled Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not a colony</li></ul></li>
+    <li>Remember this as target <em>"target_loction_1"</em></li></ul></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li>Is Fleet Idle: <strong>yes</strong></li>
+    <li>Is Being Repaired: <strong>no</strong></li>
+    <li>+1 Has Hp Percentage</li>
+    <li>Is Upgrading: <strong>no</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "target loction 1" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Auto Move To Planet:</strong><ul>
+      <li><strong>Target:</strong> event_target:target_loction_1</li>
+      <li>Clear Auto Move On Arrival: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>target_loction_1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

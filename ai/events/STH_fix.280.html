@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_fix.280 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_fix.280.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_fix.280</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_fix.280</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-fix.html">Events &gt; STH_fix</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_fix&amp;selectedEvent=STH_fix.280">https://www.stnewhorizons.org/events.html?namespace=STH_fix&amp;selectedEvent=STH_fix.280</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_fix</code> (faction: generic, category: misc, 241 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_fixes.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "STH AI EXPANSION DEBUG: starting galaxy diagnostic pass"</em></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country type is <strong>Primitive</strong></li>
+      <li>Country type is <strong>Static Primitive</strong></li>
+      <li>Country type is <strong>Global Event</strong></li>
+      <li>Country type is <strong>Enclave</strong></li>
+      <li>Country type is <strong>Agency</strong></li>
+      <li>Country type is <strong>Naval Museum</strong></li>
+      <li>Country type is <strong>Science Ship</strong></li>
+      <li>Country type is <strong>Shipyard</strong></li></ul></li>
+    <li><strong>Any one of:</strong><ul>
+      <li>Is Major Country: <strong>yes</strong></li>
+      <li>Is Significant Country: <strong>yes</strong></li>
+      <li>Is Medium Country: <strong>yes</strong></li>
+      <li>Country flag <em>"klingon_empire"</em> is set</li>
+      <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+      <li>Country flag <em>"cardassian_union"</em> is set</li>
+      <li>Country flag <em>"the_dominion"</em> is set</li>
+      <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+      <li>Country flag <em>"breen_confederacy"</em> is set</li>
+      <li>Country flag <em>"gorn_empire"</em> is set</li>
+      <li>Country flag <em>"tholian_assembly"</em> is set</li>
+      <li>Country flag <em>"orion_free_states"</em> is set</li></ul></li></ul></li>
+  <li>Sth Ai Expansion Debug Log Effect: <strong>yes</strong></li>
+  <li>Sth Ai Expansion Frontier Debug Log Effect: <strong>yes</strong></li></ul></li>
+<li><em>Log: "STH AI EXPANSION DEBUG: finished galaxy diagnostic pass"</em></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Undine Infiltration - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Undine Infiltration</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_espionage_mechanic.150</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.html">Events &gt; STH_espionage_mechanic</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&amp;selectedEvent=STH_espionage_mechanic.150">https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&amp;selectedEvent=STH_espionage_mechanic.150</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_espionage_mechanic</code> (faction: generic, category: misc, 61 events)</li>
+<li><strong>Title:</strong> Undine Infiltration (text key <code>STH_espionage_mechanic.150.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineCells</code> (<a href="https://www.stnewhorizons.org/pictures/undineCells.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_espionage_mechanic.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>By recalling assets embedded in enemy empires, we are able to gather more intelligence than would be available through methods which would normally be employed to preserve said asset's cover. Thus increasing our intel on that species.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Undine Empire: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a normal country</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"undine_infiltrator_for:@Root"</em> is set</li></ul></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"undine_infiltrator_for:@Root"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"und_exfiltrationTarget1"</em></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a normal country</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"undine_infiltrator_for:@Root"</em> is set</li>
+      <li><strong>Not:</strong> Is the same as Target "und exfiltrationTarget1"</li></ul></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"undine_infiltrator_for:@Root"</em> is set</li>
+      <li><strong>Not:</strong> Is the same as Target "und exfiltrationTarget1"</li></ul></li>
+    <li>Remember this as target <em>"und_exfiltrationTarget2"</em></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a normal country</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"undine_infiltrator_for:@Root"</em> is set</li>
+      <li><strong>Not:</strong> Is the same as Target "und exfiltrationTarget1"</li>
+      <li><strong>Not:</strong> Is the same as Target "und exfiltrationTarget2"</li></ul></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"undine_infiltrator_for:@Root"</em> is set</li>
+      <li><strong>Not:</strong> Is the same as Target "und exfiltrationTarget1"</li>
+      <li><strong>Not:</strong> Is the same as Target "und exfiltrationTarget2"</li></ul></li>
+    <li>Remember this as target <em>"und_exfiltrationTarget3"</em></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a normal country</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"undine_infiltrator_for:@Root"</em> is set</li>
+      <li><strong>Not:</strong> Is the same as Target "und exfiltrationTarget1"</li>
+      <li><strong>Not:</strong> Is the same as Target "und exfiltrationTarget2"</li>
+      <li><strong>Not:</strong> Is the same as Target "und exfiltrationTarget3"</li></ul></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"undine_infiltrator_for:@Root"</em> is set</li>
+      <li><strong>Not:</strong> Is the same as Target "und exfiltrationTarget1"</li>
+      <li><strong>Not:</strong> Is the same as Target "und exfiltrationTarget2"</li>
+      <li><strong>Not:</strong> Is the same as Target "und exfiltrationTarget3"</li></ul></li>
+    <li>Remember this as target <em>"und_exfiltrationTarget4"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Exfiltrate [exfiltrationTarget1.GetName] from [exfiltrationTarget1.Owner.GetName]. ([exfiltrationTarget1.GetTitle])</li>
+<li>Exfiltrate [exfiltrationTarget2.GetName] from [exfiltrationTarget2.Owner.GetName]. ([exfiltrationTarget2.GetTitle])</li>
+<li>Exfiltrate [exfiltrationTarget3.GetName] from [exfiltrationTarget3.Owner.GetName]. ([exfiltrationTarget3.GetTitle])</li>
+<li>Exfiltrate [exfiltrationTarget4.GetName] from [exfiltrationTarget4.Owner.GetName]. ([exfiltrationTarget4.GetTitle])</li>
+<li>Revise List.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 6: Exfiltrate [exfiltrationTarget1.GetName] from [exfiltrationTarget1.Owner.GetName]. ([exfiltrationTarget1.GetTitle])</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.1050.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "und exfiltrationTarget1" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "und exfiltrationTarget1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.html">STH_espionage_mechanic.152</a></li>
+  <li><strong>Target "und exfiltrationTarget1.owner":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.html">STH_espionage_mechanic.151</a> after 7 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.html">Infiltrator Missing in Action</a> (<code>STH_espionage_mechanic.151</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.html">Infiltrator Recovered</a> (<code>STH_espionage_mechanic.152</code>)</li>
+</ul>
+
+<h2>Option 2 of 6: Exfiltrate [exfiltrationTarget2.GetName] from [exfiltrationTarget2.Owner.GetName]. ([exfiltrationTarget2.GetTitle])</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.1050.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "und exfiltrationTarget2" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "und exfiltrationTarget2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.html">STH_espionage_mechanic.152</a></li>
+  <li><strong>Target "und exfiltrationTarget2.owner":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.html">STH_espionage_mechanic.151</a> after 7 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.html">Infiltrator Missing in Action</a> (<code>STH_espionage_mechanic.151</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.html">Infiltrator Recovered</a> (<code>STH_espionage_mechanic.152</code>)</li>
+</ul>
+
+<h2>Option 3 of 6: Exfiltrate [exfiltrationTarget3.GetName] from [exfiltrationTarget3.Owner.GetName]. ([exfiltrationTarget3.GetTitle])</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.1050.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "und exfiltrationTarget3" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "und exfiltrationTarget3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.html">STH_espionage_mechanic.152</a></li>
+  <li><strong>Target "und exfiltrationTarget3.owner":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.html">STH_espionage_mechanic.151</a> after 7 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.html">Infiltrator Missing in Action</a> (<code>STH_espionage_mechanic.151</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.html">Infiltrator Recovered</a> (<code>STH_espionage_mechanic.152</code>)</li>
+</ul>
+
+<h2>Option 4 of 6: Exfiltrate [exfiltrationTarget4.GetName] from [exfiltrationTarget4.Owner.GetName]. ([exfiltrationTarget4.GetTitle])</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.1050.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "und exfiltrationTarget4" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "und exfiltrationTarget4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.html">STH_espionage_mechanic.152</a></li>
+  <li><strong>Target "und exfiltrationTarget4.owner":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.html">STH_espionage_mechanic.151</a> after 7 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.html">Infiltrator Missing in Action</a> (<code>STH_espionage_mechanic.151</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.html">Infiltrator Recovered</a> (<code>STH_espionage_mechanic.152</code>)</li>
+</ul>
+
+<h2>Option 5 of 6: Revise List.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.1050.y</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.html">STH_espionage_mechanic.150</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.150</code>)</li>
+</ul>
+
+<h2>Option 6 of 6: Back.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.1050.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.html">STH_espionage_mechanic.100</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.100</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.100</code>) - via option 2 "Recall an Infiltrator from action."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.150</code>) - via option 5 "Revise List."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.100</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.150</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.html">Infiltrator Missing in Action</a> (<code>STH_espionage_mechanic.151</code>) - from option 1, option 2, option 3, option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.html">Infiltrator Recovered</a> (<code>STH_espionage_mechanic.152</code>) - from option 1, option 2, option 3, option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.100</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.100</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.150</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.html">Infiltrator Missing in Action</a> (<code>STH_espionage_mechanic.151</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.html">Infiltrator Recovered</a> (<code>STH_espionage_mechanic.152</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

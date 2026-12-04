@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Mercenary Enclave Destroyed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/enclave.25.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Mercenary Enclave Destroyed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>enclave.25</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/enclave.html">Events &gt; enclave</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.25">https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.25</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>enclave</code> (faction: generic, category: misc, 68 events)</li>
+<li><strong>Title:</strong> Mercenary Enclave Destroyed (text key <code>enclave.25</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:merc_system</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_space_debris</code> (<a href="https://www.stnewhorizons.org/pictures/space_debris.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>overlord_enclaves_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our fleet has overcome the defenses of the mercenaries in [merc_system.GetName], and their station has been blown to pieces. The rest of the [FROM.GetName] collapsed quickly after, and their remaining fleets have disbanded. While some of the surviving captains may turn to piracy, others have announced their plans to honor smaller contracts, offering logistical support or space station garrisoning. But such trifling affairs are of little consequence. The important fact is that the Mercenary Enclave is no more, and from its wreckage we have been able to salvage a sizable amount of resources.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"destroyed_mercs"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Alloys +2000, Energy Credits +2000</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.23.html"><code>enclave.23</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/enclave.23.html"><code>enclave.23</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/enclave.23.html"><code>enclave.23</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.24.html"><code>enclave.24</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.25.html">Mercenary Enclave Destroyed</a> (<code>enclave.25</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.26.html">Mercenary Enclave Destroyed</a> (<code>enclave.26</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>destroyed_mercs</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

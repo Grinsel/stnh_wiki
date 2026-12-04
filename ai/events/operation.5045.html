@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Operative Defects - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.5045.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Operative Defects</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.5045</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5045">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5045</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Operative Defects (text key <code>operation.5045.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from.target.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_operative_chase</code> (<a href="https://www.stnewhorizons.org/pictures/operative_chase.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Our Spymaster in the [from.target.GetName], [from.spynetwork.leader.GetName], reports a drastic failure in [from.spynetwork.leader.GetHisHer] process for screening operatives. Word from the [from.target.GetAdj] capital is that [root.GetOperativeRoleIndefiniteArticle] has chosen to defect.</p>
+
+<p>It seems that the [root.GetOperativeRole] has grown more sympathetic towards the culture and founding ethics of the [from.target.GetName], in opposition to our own. Our screening process has failed in that it is supposed to rule out such flakiness.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"operative_defects_culture"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Our Spymaster in the [from.target.GetName], [from.spynetwork.leader.GetName], reports a drastic failure in [from.spynetwork.leader.GetHisHer] process for screening operatives. Word from the [from.target.GetAdj] capital is that [root.GetOperativeRoleIndefiniteArticle] has chosen to defect.</p>
+
+<p>Despite the fact we are supposed to be able to screen out such disloyalty, the [root.GetOperativeRole] has been 'turned' - either by act of Counter-Espionage, or some innate sympathy towards [from.target.GetName] which we were unable to detect before.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"operative_defects_turned"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+<li>Is a regular empire</li>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Is not homicidal</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>yes</strong></li>
+  <li>Operation Choose Operative Role: <strong>yes</strong></li></ul></li>
+<li>Set country flag <em>"recent_op_operative_defects"</em> (600 days)</li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>Has Opposing Ethics:</strong><ul>
+          <li>COUNTRY1: Root</li>
+          <li>COUNTRY2: From.Target</li></ul></li>
+        <li><strong>All of:</strong><ul>
+          <li>Is Autocracy: OR Is Oligarchy:</li>
+          <li><strong>The source -&gt; Target:</strong><ul>
+            <li>Has valid civic: <strong>Shared Burdens</strong></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li><strong>The source -&gt; Target:</strong><ul>
+        <li>Is a Gestalt Consciousness</li></ul></li></ul></li>
+    <li>Set country flag <em>"operative_defects_culture"</em></li></ul></li>
+  <li><strong>3:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><strong>The root scope:</strong><ul>
+        <li><strong>Relative Encryption Decryption:</strong><ul>
+          <li><strong>Target:</strong> from.target</li>
+          <li>Value: fewer than 0.7</li></ul></li></ul></li></ul></li>
+    <li>Set country flag <em>"operative_defects_turned"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>So be it.</li>
+<li>Get your house in order, [from.spynetwork.leader.GetName]!</li>
+<li>Disavow.</li>
+</ol>
+
+<h2>Option 1 of 3: So be it.</h2>
+
+<p>Button text key: <code>operation.5045.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>If the [from.target.GetName] have a Spy Network on us, they will be warned of a plot against them. They may identify us if their Codebreaking is superior to our Encryption.</em> (key <code>operation.5045.a.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 20</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>no</strong></li></ul></li>
+<li>Tiny Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has Espionage Category: Provocation OR Has Espionage Category: Sabotage</li>
+      <li><strong>Any Spynetwork:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The source -&gt; Target</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Remember this as target <em>"insidious_plot_country"</em></li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">espionage.1070</a> after 10 days</li></ul></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li><strong>No Scope:</strong><ul>
+        <li><strong>Any Spynetwork:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li>Is the same as The source -&gt; Target</li></ul></li>
+          <li><strong>Target:</strong><ul>
+            <li>Is the same as The root scope</li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Remember this as target <em>"insidious_plot_country"</em></li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1080.html">espionage.1080</a> after 10 days</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1080.html"><code>espionage.1080</code></a></li>
+</ul>
+
+<h2>Option 2 of 3: Get your house in order, [from.spynetwork.leader.GetName]!</h2>
+
+<p>Button text key: <code>operation.5045.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>50% chance that if the [from.target.GetName] have a Spy Network on us, they will be warned of a plot against them. They may identify us if their Codebreaking is superior to our Encryption.</em> (key <code>operation.5045.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li><strong>Not:</strong> Has active modifier <strong>Rigorous Screening of Operatives</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>no</strong></li></ul></li>
+<li>Apply modifier <strong>"Rigorous Screening of Operatives"</strong> for 360 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>The source:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li>Has Espionage Category: Provocation OR Has Espionage Category: Sabotage</li>
+          <li><strong>No Scope:</strong><ul>
+            <li><strong>Any Spynetwork:</strong><ul>
+              <li><strong>The owner:</strong><ul>
+                <li>Is the same as The source -&gt; Target</li></ul></li>
+              <li><strong>Target:</strong><ul>
+                <li>Is the same as The root scope</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li>Remember this as target <em>"insidious_plot_country"</em></li></ul></li>
+          <li><strong>Target:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">espionage.1070</a> after 10 days</li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>No Scope:</strong><ul>
+            <li><strong>Any Spynetwork:</strong><ul>
+              <li><strong>The owner:</strong><ul>
+                <li>Is the same as The source -&gt; Target</li></ul></li>
+              <li><strong>Target:</strong><ul>
+                <li>Is the same as The root scope</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li>Remember this as target <em>"insidious_plot_country"</em></li></ul></li>
+          <li><strong>Target:</strong><ul>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1080.html">espionage.1080</a> after 10 days</li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x5)</strong> if Is Authoritarian</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1080.html"><code>espionage.1080</code></a></li>
+</ul>
+
+<h2>Option 3 of 3: Disavow.</h2>
+
+<p>Button text key: <code>DISAVOW</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The root scope:</strong><ul>
+    <li>Set country flag <em>"has_disavowed_operative"</em> (36000 days)</li>
+    <li>Set country flag <em>"burn_notice_achievement"</em></li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Destroy Espionage Operation: This</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li><strong>More likely (x4)</strong> if<ul>
+  <li><strong>Relative Encryption Decryption:</strong><ul>
+    <li><strong>Target:</strong> from.target</li>
+    <li>Value: fewer than 0.85</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>burn_notice_achievement</code>, <code>has_disavowed_operative</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Remove country flag <em>"operative_defects_turned"</em></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1080.html"><code>espionage.1080</code></a> - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/operation.5045.html">Operative Defects</a> (<code>operation.5045</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>burn_notice_achievement</code>, <code>has_disavowed_operative</code>, <code>operative_defects_culture</code>, <code>operative_defects_turned</code>, <code>recent_op_operative_defects</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>observation.2029 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/observation.2029.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>observation.2029</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>observation.2029</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/observation.html">Events &gt; observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.2029">https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.2029</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>observation</code> (faction: generic, category: misc, 105 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>observation_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Observed Pre Ftl Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Under Societal Enlightenment: Root OR Country flag <em>"espionage_operation_targeted_by"</em> is set OR @Root = true</li></ul></li>
+  <li>Remember this as target <em>"pre_ftl_country"</em></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li><strong>Target "pre ftl country":</strong><ul>
+        <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.2030.html">observation.2030</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li><strong>Target "pre ftl country":</strong><ul>
+        <li>Is Xenophobe</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.2031.html">observation.2031</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li><strong>Target "pre ftl country":</strong><ul>
+        <li>Is Militarist</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.2032.html">observation.2032</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li><strong>Target "pre ftl country":</strong><ul>
+        <li>Is Pacifist</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.2033.html">observation.2033</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li><strong>Target "pre ftl country":</strong><ul>
+        <li>Is Egalitarian</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.2034.html">observation.2034</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li><strong>Target "pre ftl country":</strong><ul>
+        <li>Is Authoritarian</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.2035.html">observation.2035</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li><strong>Target "pre ftl country":</strong><ul>
+        <li>Is Spiritualist</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.2036.html">observation.2036</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li><strong>Target "pre ftl country":</strong><ul>
+        <li>Is Materialist</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.2037.html">observation.2037</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li><strong>Target "pre ftl country":</strong><ul>
+        <li>Has <strong>Fanatic Militarist</strong> ethic</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.2038.html">observation.2038</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li><strong>Target "pre ftl country":</strong><ul>
+        <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.2039.html">observation.2039</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li><strong>Target "pre ftl country":</strong><ul>
+        <li>Has <strong>Fanatic Spiritualist</strong> ethic</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.2040.html">observation.2040</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li><strong>Target "pre ftl country":</strong><ul>
+        <li>Has <strong>Fanatic Materialist</strong> ethic</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.2041.html">observation.2041</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li><strong>Target "pre ftl country":</strong><ul>
+        <li>Has <strong>Fanatic Authoritarian</strong> ethic</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.2042.html">observation.2042</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li><strong>Target "pre ftl country":</strong><ul>
+        <li>Has <strong>Fanatic Egalitarian</strong> ethic</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.2043.html">observation.2043</a></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (14)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2030.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2030</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2031.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2031</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2032.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2032</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2033.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2033</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2034.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2034</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2035.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2035</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2036.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2036</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2037.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2037</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2038.html">Technological Development: Setback on [pre_ftl_planet.GetName]</a> (<code>observation.2038</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2039.html">Technological Development: Setback on [pre_ftl_planet.GetName]</a> (<code>observation.2039</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2040.html">Technological Development: Setback on [pre_ftl_planet.GetName]</a> (<code>observation.2040</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2041.html">Technological Development: Setback on [pre_ftl_planet.GetName]</a> (<code>observation.2041</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2042.html">Technological Development: Setback on [pre_ftl_planet.GetName]</a> (<code>observation.2042</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2043.html">Technological Development: Setback on [pre_ftl_planet.GetName]</a> (<code>observation.2043</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 15 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/observation.2029.html"><code>observation.2029</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/observation.2029.html"><code>observation.2029</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2030.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2030</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2031.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2031</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2032.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2032</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2033.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2033</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2034.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2034</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2035.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2035</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2036.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2036</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2037.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2037</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2038.html">Technological Development: Setback on [pre_ftl_planet.GetName]</a> (<code>observation.2038</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2039.html">Technological Development: Setback on [pre_ftl_planet.GetName]</a> (<code>observation.2039</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2040.html">Technological Development: Setback on [pre_ftl_planet.GetName]</a> (<code>observation.2040</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2041.html">Technological Development: Setback on [pre_ftl_planet.GetName]</a> (<code>observation.2041</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2042.html">Technological Development: Setback on [pre_ftl_planet.GetName]</a> (<code>observation.2042</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2043.html">Technological Development: Setback on [pre_ftl_planet.GetName]</a> (<code>observation.2043</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

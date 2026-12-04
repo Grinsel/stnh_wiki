@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Soul of Alar - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1149.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Soul of Alar</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.1149</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1149">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1149</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Soul of Alar (text key <code>STH_federation_story.1149.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>My name is Minister C'Chee of the Kingdom of Skorr, greetings once again.</p>
+
+<p>Your fleet captains have proved themselves many times over in defeating the forces of the traitor TChar.</p>
+
+<p>Having killed TChar in lawful defence, you are entitled to the contents of his library... however we believe you may find a substitute in access to the Soul itself to be more valuable.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"skorr_jihad_crisis_finished"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"kingdom_of_skorr"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"kingdom_of_skorr"</em></li></ul></li>
+<li>Set country flag <em>"skorr_jihad_crisis_resolved_forcefully"</em></li>
+<li>Remove country flag <em>"skorr_jihad_crisis_war"</em></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>What is the wisdom of Alar?</li>
+<li>What is in TChar's library?</li>
+<li>We wish to sample Alar's wisdom.</li>
+<li>We wish to inherit TChar's library.</li>
+</ol>
+
+<h2>Option 1 of 4: What is the wisdom of Alar?</h2>
+
+<p>Button text key: <code>STH_federation_story.1149.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Alar taught us to understand our place in the galaxy, and to better live among the younger races such as yourselves. Your politicians would be granted limited access to the telepathic aura of the Soul of Alar.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 4: What is in TChar's library?</h2>
+
+<p>Button text key: <code>STH_federation_story.1149.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> TChar's library is mostly technical, and contains details of some of our advanced weaponry. You are entitled to its contents, but consider the wisdom of Alar the greater prize.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 4: We wish to sample Alar's wisdom.</h2>
+
+<p>Button text key: <code>STH_federation_story.1149.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Add Research Option: The Word of Alar</li>
+</ul>
+
+<h2>Option 4 of 4: We wish to inherit TChar's library.</h2>
+
+<p>Button text key: <code>STH_federation_story.1149.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Add Research Option: Dervish Device</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1148.html"><code>STH_federation_story.1148</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1148.html"><code>STH_federation_story.1148</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1148.html"><code>STH_federation_story.1148</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1149.html">Soul of Alar</a> (<code>STH_federation_story.1149</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>skorr_jihad_crisis_finished</code>, <code>skorr_jihad_crisis_resolved_forcefully</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

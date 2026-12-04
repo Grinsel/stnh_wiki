@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_expedition_4.425 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_expedition_4.425</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition_4.425</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.html">Events &gt; STH_expedition_4</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.425">https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.425</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition_4</code> (faction: generic, category: misc, 96 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events_4.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has Situation Flag: Expedition Leader Cooldown</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: more than 90</li>
+    <li>Years passed: fewer than 130</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"christopherPike"</em> is set OR Leader flag <em>"april"</em> is set</li>
+      <li>Has trait <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>75:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"una_chin_riley"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.20.html">STH_hero_mechanics.20</a></li></ul></li>
+      <li><strong>0:</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: more than 90</li>
+    <li>Years passed: fewer than 140</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"christopherPike"</em> is set OR Leader flag <em>"jamesKirk"</em> is set OR Leader flag <em>"hemmer"</em> is set OR Leader flag <em>"una_chin_riley"</em> is set OR Leader flag <em>"spock"</em> is set</li>
+      <li>Has trait <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>75:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"nyotauhura"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.21.html">STH_hero_mechanics.21</a></li></ul></li>
+      <li><strong>60:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"georgeSKirk"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.22.html">STH_hero_mechanics.22</a></li></ul></li>
+      <li><strong>0:</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: more than 90</li>
+    <li>Years passed: fewer than 130</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"christopherPike"</em> is set OR Leader flag <em>"una_chin_riley"</em> is set OR Leader flag <em>"april"</em> is set</li>
+      <li>Has trait <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>50:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"ericaOrtegas"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_age.45.html">STH_hero_age.45</a></li></ul></li>
+      <li><strong>20:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"georgeSKirk"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.22.html">STH_hero_mechanics.22</a></li></ul></li>
+      <li><strong>0:</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: more than 90</li>
+    <li>Years passed: fewer than 130</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"christopherPike"</em> is set OR Leader flag <em>"jamesKirk"</em> is set OR Leader flag <em>"drMbenga"</em> is set</li>
+      <li>Has trait <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>75:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"nurseChapel"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_age.44.html">STH_hero_age.44</a></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"georgeSKirk"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.22.html">STH_hero_mechanics.22</a></li></ul></li>
+      <li><strong>0:</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: more than 70</li>
+    <li>Years passed: fewer than 150</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li>Leader flag <em>"hughculber"</em> is set</li>
+        <li>Leader flag <em>"mburnham"</em> is set</li>
+        <li>Leader flag <em>"drMbenga"</em> is set</li>
+        <li>Leader flag <em>"saruLeader"</em> is set</li>
+        <li>Leader flag <em>"paulstahmets"</em> is set</li>
+        <li>Leader flag <em>"mirrorlorca"</em> is set</li></ul></li>
+      <li>Has trait <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>75:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"DrPollard"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.23.html">STH_hero_mechanics.23</a></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"landrey"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.24.html">STH_hero_mechanics.24</a></li></ul></li>
+      <li><strong>0:</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: more than 100</li>
+    <li>Years passed: fewer than 123</li>
+    <li><strong>Not:</strong> Country flag <em>"expo_leader_cooldown"</em> is set</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li>Leader flag <em>"mirrorlorca"</em> is set</li>
+        <li>Leader flag <em>"mburnham"</em> is set</li>
+        <li>Leader flag <em>"philippaGeorgiou"</em> is set</li>
+        <li>Leader flag <em>"KeylaDetmer"</em> is set</li>
+        <li>Leader flag <em>"christopherPike"</em> is set</li>
+        <li>Leader flag <em>"saruLeader"</em> is set</li>
+        <li>Leader flag <em>"airiam"</em> is set</li></ul></li>
+      <li>Has trait <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Country flag <em>"airiam_spawned"</em> is set</li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.211.html">STH_hero_mechanics.211</a></li>
+        <li>Set country flag <em>"expo_leader_cooldown"</em> (180 days)</li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Country flag <em>"rhys_spawned"</em> is set</li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.212.html">STH_hero_mechanics.212</a></li>
+        <li>Set country flag <em>"expo_leader_cooldown"</em> (180 days)</li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Country flag <em>"detmer_spawned"</em> is set</li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.213.html">STH_hero_mechanics.213</a></li>
+        <li>Set country flag <em>"expo_leader_cooldown"</em> (180 days)</li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Country flag <em>"owo_spawned"</em> is set</li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.214.html">STH_hero_mechanics.214</a></li>
+        <li>Set country flag <em>"expo_leader_cooldown"</em> (180 days)</li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Country flag <em>"byrce_spawned"</em> is set</li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.215.html">STH_hero_mechanics.215</a></li>
+        <li>Set country flag <em>"expo_leader_cooldown"</em> (180 days)</li></ul></li>
+      <li><strong>20:</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"jeanlucPicard"</em> is set OR Leader flag <em>"androidData"</em> is set OR Leader flag <em>"worfLeader"</em> is set</li>
+      <li>Has trait <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>33:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Is Tng Era: <strong>no</strong></li>
+          <li>Years passed: at most 219</li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"raffaelamusiker"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.208.html">STH_hero_mechanics.208</a></li></ul></li>
+      <li><strong>33:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Is Tng Era: <strong>no</strong></li>
+          <li>Years passed: at most 210</li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"tashayar"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.209.html">STH_hero_mechanics.209</a></li></ul></li>
+      <li><strong>33:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Is Tng Era: <strong>no</strong></li>
+          <li>Years passed: at most 207</li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"wesleycrusher"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.210.html">STH_hero_mechanics.210</a></li></ul></li>
+      <li><strong>33:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Is Tng Era: <strong>yes</strong></li>
+          <li>Years passed: at most 75</li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"raffaelamusiker"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.208.html">STH_hero_mechanics.208</a></li></ul></li>
+      <li><strong>33:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Is Tng Era: <strong>yes</strong></li>
+          <li>Years passed: at most 63</li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"tashayar"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.209.html">STH_hero_mechanics.209</a></li></ul></li>
+      <li><strong>33:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Is Tng Era: <strong>yes</strong></li>
+          <li>Years passed: at most 65</li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"wesleycrusher"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.210.html">STH_hero_mechanics.210</a></li></ul></li>
+      <li><strong>0:</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>All of:</strong><ul>
+        <li>Is Tng Era: <strong>no</strong></li>
+        <li>Years passed: more than 185</li>
+        <li>Years passed: fewer than 220</li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li>Is Tng Era: <strong>yes</strong></li>
+        <li>Years passed: more than 63</li>
+        <li>Years passed: fewer than 79</li></ul></li></ul></li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"drPulaski"</em> is set OR Leader flag <em>"drcrusher"</em> is set</li>
+      <li>Has trait <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>50:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"selar"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.201.html">STH_hero_mechanics.201</a></li></ul></li>
+      <li><strong>50:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"nurseOgawa"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.202.html">STH_hero_mechanics.202</a></li></ul></li>
+      <li><strong>0:</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Years passed: more than 203</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li>Leader flag <em>"tomparis"</em> is set</li>
+        <li>Leader flag <em>"tuvok"</em> is set</li>
+        <li>Leader flag <em>"kathrynJaneway"</em> is set</li>
+        <li>Leader flag <em>"btorres"</em> is set</li>
+        <li>Leader flag <em>"chakotay"</em> is set</li>
+        <li>Leader flag <em>"harrykim"</em> is set</li></ul></li>
+      <li>Has trait <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>50:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"vorik"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.203.html">STH_hero_mechanics.203</a></li></ul></li>
+      <li><strong>50:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"lon_suder"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.204.html">STH_hero_mechanics.204</a></li></ul></li>
+      <li><strong>0:</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>All of:</strong><ul>
+        <li>Is Tng Era: <strong>no</strong></li>
+        <li>Years passed: more than 225</li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li>Is Tng Era: <strong>yes</strong></li>
+        <li>Years passed: more than 75</li></ul></li></ul></li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"willriker"</em> is set OR Leader flag <em>"deannatroi"</em> is set OR Leader flag <em>"christinevale"</em> is set OR Leader flag <em>"tuvok"</em> is set</li>
+      <li>Has trait <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>33:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"ranulkeru"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.205.html">STH_hero_mechanics.205</a></li></ul></li>
+      <li><strong>33:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"christinevale"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.206.html">STH_hero_mechanics.206</a></li></ul></li>
+      <li><strong>33:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"Ra-Havreii"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.207.html">STH_hero_mechanics.207</a></li></ul></li>
+      <li><strong>0:</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>All of:</strong><ul>
+        <li>Is Tng Era: <strong>no</strong></li>
+        <li>Years passed: more than 225</li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li>Is Tng Era: <strong>yes</strong></li>
+        <li>Years passed: more than 75</li></ul></li></ul></li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"chakotay"</em> is set OR Leader flag <em>"kathrynJaneway"</em> is set OR Leader flag <em>"tysess"</em> is set</li>
+      <li>Has trait <strong>On an Expedition</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>50:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"tysess"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.25.html">STH_hero_mechanics.25</a></li></ul></li>
+      <li><strong>50:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>For any owned leader where:</strong><ul>
+            <li>Leader flag <em>"adreek_hu"</em> is set</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.26.html">STH_hero_mechanics.26</a></li></ul></li>
+      <li><strong>0:</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Set Timed Situation Flag:</strong><ul>
+  <li>Flag: Expedition Leader Cooldown</li>
+  <li><code>days = 360</code></li></ul></li>
+</ul>
+
+<h2>Triggers (24)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_age.44.html">Nurse Chapel I presume?</a> (<code>STH_hero_age.44</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_age.45.html">Lt Ortegas</a> (<code>STH_hero_age.45</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.20.html">Number One</a> (<code>STH_hero_mechanics.20</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.21.html">Open Hailing Frequences</a> (<code>STH_hero_mechanics.21</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.22.html">So you've met my Brother?</a> (<code>STH_hero_mechanics.22</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.23.html">Doctor Pollard</a> (<code>STH_hero_mechanics.23</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.24.html">Ellen Landry</a> (<code>STH_hero_mechanics.24</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.25.html">Commander Adreek-Hu</a> (<code>STH_hero_mechanics.25</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.26.html">Commander Tysess</a> (<code>STH_hero_mechanics.26</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.201.html">Dr Selar Reporting for Duty</a> (<code>STH_hero_mechanics.201</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.202.html">Nurse Ogawa</a> (<code>STH_hero_mechanics.202</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.203.html">Engineer Vorik</a> (<code>STH_hero_mechanics.203</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.204.html">Watch out Suder's About</a> (<code>STH_hero_mechanics.204</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.205.html">Security Officer Keru</a> (<code>STH_hero_mechanics.205</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.206.html">Ms Vale, I presume?</a> (<code>STH_hero_mechanics.206</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.207.html">Dr Xin in the House</a> (<code>STH_hero_mechanics.207</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.208.html">The Star Gazer</a> (<code>STH_hero_mechanics.208</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.209.html">Tasha Yar reporting for duty</a> (<code>STH_hero_mechanics.209</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.210.html">Shut up Wesley!</a> (<code>STH_hero_mechanics.210</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.211.html">Lieutenant Commander Airiam</a> (<code>STH_hero_mechanics.211</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.212.html">Gen Rhys</a> (<code>STH_hero_mechanics.212</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.213.html">Keyla Detmer</a> (<code>STH_hero_mechanics.213</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.214.html">Joann 'Owo' Owosekun</a> (<code>STH_hero_mechanics.214</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.215.html">R.A. Bryce</a> (<code>STH_hero_mechanics.215</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 25 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.html"><code>STH_expedition_4.425</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.html"><code>STH_expedition_4.425</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_age.44.html">Nurse Chapel I presume?</a> (<code>STH_hero_age.44</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_age.45.html">Lt Ortegas</a> (<code>STH_hero_age.45</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.20.html">Number One</a> (<code>STH_hero_mechanics.20</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.201.html">Dr Selar Reporting for Duty</a> (<code>STH_hero_mechanics.201</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.202.html">Nurse Ogawa</a> (<code>STH_hero_mechanics.202</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.203.html">Engineer Vorik</a> (<code>STH_hero_mechanics.203</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.204.html">Watch out Suder's About</a> (<code>STH_hero_mechanics.204</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.205.html">Security Officer Keru</a> (<code>STH_hero_mechanics.205</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.206.html">Ms Vale, I presume?</a> (<code>STH_hero_mechanics.206</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.207.html">Dr Xin in the House</a> (<code>STH_hero_mechanics.207</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.208.html">The Star Gazer</a> (<code>STH_hero_mechanics.208</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.209.html">Tasha Yar reporting for duty</a> (<code>STH_hero_mechanics.209</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.21.html">Open Hailing Frequences</a> (<code>STH_hero_mechanics.21</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.210.html">Shut up Wesley!</a> (<code>STH_hero_mechanics.210</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.211.html">Lieutenant Commander Airiam</a> (<code>STH_hero_mechanics.211</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.212.html">Gen Rhys</a> (<code>STH_hero_mechanics.212</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.213.html">Keyla Detmer</a> (<code>STH_hero_mechanics.213</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.214.html">Joann 'Owo' Owosekun</a> (<code>STH_hero_mechanics.214</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.215.html">R.A. Bryce</a> (<code>STH_hero_mechanics.215</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.22.html">So you've met my Brother?</a> (<code>STH_hero_mechanics.22</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.23.html">Doctor Pollard</a> (<code>STH_hero_mechanics.23</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.24.html">Ellen Landry</a> (<code>STH_hero_mechanics.24</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.25.html">Commander Adreek-Hu</a> (<code>STH_hero_mechanics.25</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.26.html">Commander Tysess</a> (<code>STH_hero_mechanics.26</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>expo_leader_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

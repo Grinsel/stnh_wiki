@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Children of [romulan_nova_rescue_planet.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.126.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Children of [romulan_nova_rescue_planet.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.126</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.126">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.126</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Children of [romulan_nova_rescue_planet.GetName] (text key <code>STH_admonition.126.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_marsAttack3</code> (<a href="https://www.stnewhorizons.org/pictures/marsAttack3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The rogue synths have captured a number of vessels and are looking to make a final bombing run against [romulan_nova_rescue_planet.GetName], should they be successful the death toll would be staggering, all ships in the area must convene on the androids vessels and put an end to this attack before any more lives are lost.</p>
+
+<p>The attack has been devastating, but we could lose the whole planet if those attack ships are allowed to complete their attack.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Abort Special Project:</strong><ul>
+  <li>Type: Use Synthetics Work force to boost production</li>
+  <li>Location: Event Target:Romulan Nova Rescue Planet</li></ul></li>
+<li>Set country flag <em>"children_of_mars_devastation"</em></li>
+<li><strong>Create a new species:</strong><ul>
+  <li>Name: Compromised Synths</li>
+  <li>Class: Android</li>
+  <li>Portrait: Data 01</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Android</li>
+    <li>Trait: Custom-Made</li></ul></li></ul></li>
+<li><strong>Last Created Species:</strong><ul>
+  <li>Remember this globally as target <em>"compromised_synthSpecies"</em></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Compromised A500 Synths</li>
+  <li>Type: Enclave</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li>Species: Event Target:Compromised SynthSpecies</li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Zoological</li>
+      <li>File: Flag Zoological 4.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: Circle.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>red</li>
+      <li>black</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Militarist</li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Set country flag <em>"compromised_synths"</em></li>
+  <li>Remember this as target <em>"compromised_synths"</em></li>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li></ul></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: Compromised Synths</li>
+  <li><strong>Settings:</strong><ul>
+    <li>Can Upgrade: <strong>no</strong></li>
+    <li>Can Disband: <strong>no</strong></li>
+    <li>Can Change Composition: <strong>no</strong></li>
+    <li>Can Change Leader: <strong>no</strong></li>
+    <li>Uses Naval Capacity: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: Target "compromised synths"</li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Generic TMP Era Ship</li>
+    <li>Graphical Culture: Andorian 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Generic TMP Era Ship</li>
+    <li>Graphical Culture: Bajoran 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Yridian Destroyer</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Amarie Cruiser</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Miradorn Raider</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Yridian Destroyer</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Amarie Cruiser</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Miradorn Raider</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Modi'in Class</li>
+    <li>Graphical Culture: In Federation</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Generic TMP Era Ship</li>
+    <li>Graphical Culture: Bajoran 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Generic TMP Era Ship</li>
+    <li>Graphical Culture: Bajoran 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Generic TMP Era Ship</li>
+    <li>Graphical Culture: Tellarite 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Black Earl</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Generic TMP Era Ship</li>
+    <li>Graphical Culture: Vidiian 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Modi'in Class</li>
+    <li>Graphical Culture: In Federation</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Reaver</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Reaver</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Yridian Destroyer</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Amarie Cruiser</li>
+    <li>Graphical Culture: Cardassian 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Black Earl</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Reaver</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Reaver</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Reaver</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Modi'in Class</li>
+    <li>Graphical Culture: In Federation</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Rom Bop Rea</li>
+    <li>Graphical Culture: Romulan</li>
+    <li>Prefix: <strong>no</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Yridian Destroyer</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Amarie Cruiser</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Miradorn Raider</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Miradorn Raider</li>
+    <li>Graphical Culture: Tellarite 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Modi'in Class</li>
+    <li>Graphical Culture: In Federation</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Modi'in Class</li>
+    <li>Graphical Culture: In Federation</li></ul></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:romulan_nova_rescue_planet</li>
+    <li>+100 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Apply Era Buff: <strong>yes</strong></li>
+  <li><strong>Every Owned Ship:</strong><ul>
+    <li>Apply modifier <strong>"Crewed by Rogue AI"</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Species: Event Target:Compromised SynthSpecies</li>
+      <li>Name: F-8</li>
+      <li>Skill:</li></ul></li></ul></li>
+  <li>Assign leader: last_created_leader</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>The planet burns.</li>
+</ol>
+
+<h2>Option 1 of 1: The planet burns.</h2>
+
+<p>Button text key: <code>STH_admonition.126.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"utopia_destroyed"</em> (6 years)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.1.html">STH_synthetics.1</a> after 3600 days (random delay up to 360 days)</li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has communications with Target "romulan nova rescue country"</li>
+      <li><strong>Not:</strong> Is the same as Target "romulan nova rescue country"</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.127.html">STH_admonition.127</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.127.html">Devastating Synth attack against [romulan_nova_rescue_country.GetName]</a> (<code>STH_admonition.127</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.1.html"><code>STH_synthetics.1</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>utopia_destroyed</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.125.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.125</code>) - via option 1 "What is happening?"</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.127.html">Devastating Synth attack against [romulan_nova_rescue_country.GetName]</a> (<code>STH_admonition.127</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.1.html"><code>STH_synthetics.1</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.136.html">Romulan star goes Supernova</a> (<code>STH_admonition.136</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.122.html">Romulan Sun Supernova</a> (<code>STH_admonition.122</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.124</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.125.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.125</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.126.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.126</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>children_of_mars_devastation</code>, <code>compromised_synths</code>, <code>utopia_destroyed</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

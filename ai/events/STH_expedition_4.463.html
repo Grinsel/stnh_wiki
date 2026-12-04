@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Flagship 3-Year Mission Year 2: Strange Events - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.463.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Flagship 3-Year Mission Year 2: Strange Events</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition_4.463</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.html">Events &gt; STH_expedition_4</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.463">https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.463</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition_4</code> (faction: generic, category: misc, 96 events)</li>
+<li><strong>Title:</strong> Flagship 3-Year Mission Year 2: Strange Events (text key <code>STH_expedition.463.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_lonelyAmong1</code> (<a href="https://www.stnewhorizons.org/pictures/lonely_among1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The ship has remained too close to the lightning cloud for too long, and a lightning bolt has struck the warp nacelles resulting in a cascade to the warp core. The chief engineer informs the bridge that there is nothing that they can do, the warp core will breach imminently.</p>
+
+<p>The First Officer signals for the crew to abandon ship and can only hope the crew can reach the escape pods in time...</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"sth_expedition_recalled"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"sth_expedition_hero_Leader_1"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"sth_expedition_hero_Leader_1"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>The ship explodes.</li>
+</ol>
+
+<h2>Option 1 of 1: The ship explodes.</h2>
+
+<p>Button text key: <code>STH_expedition.463.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+  <li>Lose trait: <strong>On an Expedition</strong></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"sth_expedition_flagship"</em> is set</li></ul></li>
+  <li>Set Event Locked: <strong>no</strong></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> owner.capital_scope</li>
+    <li>+300 Distance</li>
+    <li>+100 Angle</li></ul></li></ul></li>
+<li><strong>Target "sth expedition flagship":</strong><ul>
+  <li>Set Disabled: <strong>no</strong></li>
+  <li>Destroy Ship: This</li></ul></li>
+<li>Remove country flag <em>"sth_expedition_flag_ongoing"</em></li>
+<li>Remove country flag <em>"STH_expedition_flag_year_2"</em></li>
+<li>Clear Global Event Target: Sth Expedition Hero Leader 1</li>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: Flagship Expedition: To Boldly Go</li></ul></li>
+  <li>Abort Situation: This</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.462.html">Flagship 3-Year Mission Year 2: Strange Events</a> (<code>STH_expedition_4.462</code>) - via option 2 "Keep looking."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.459.html">Flagship 3-Year Mission Year 2: Strange Events</a> (<code>STH_expedition_4.459</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.459.html">Flagship 3-Year Mission Year 2: Strange Events</a> (<code>STH_expedition_4.459</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.460.html">Flagship 3-Year Mission Year 2: Strange Events</a> (<code>STH_expedition_4.460</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.461.html">Flagship 3-Year Mission Year 2: Strange Events</a> (<code>STH_expedition_4.461</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.462.html">Flagship 3-Year Mission Year 2: Strange Events</a> (<code>STH_expedition_4.462</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.463.html">Flagship 3-Year Mission Year 2: Strange Events</a> (<code>STH_expedition_4.463</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

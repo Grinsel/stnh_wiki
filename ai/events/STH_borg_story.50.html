@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Assimilation Target Identified - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.50.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Assimilation Target Identified</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.50</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.50">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.50</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> Assimilation Target Identified (text key <code>STH_borg_story.50.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgTMPEra</code> (<a href="https://www.stnewhorizons.org/pictures/borgTMPEra.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Warning: Detection of species with abnormal resistance coefficient confirmed. Potential threat to Collective acknowledged. Engaging strategic response algorithms. Analyzing...</p>
+
+<p>Recommendation: Direct assault on species homeworld by a Class 5 tactical vessel offers optimal probability of successful neutralization. All secondary and tertiary resource nodes will be adapted for the construction of the required asset. Vessel will be configured for long range interstellar combat and planetary assault.</p>
+
+<p>Choose priority target.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"the_borg_collective"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li>Is player-controlled</li>
+  <li>Country flag <em>"stnh_borg_campaign_launch"</em> is set</li>
+  <li><strong>Not:</strong> Global flag <em>"sth_borg_cooldown_on"</em> is set</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"borg_invasion_cooldown"</em> is set</li>
+<li>Owned planets: at least 5</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>no</strong></li>
+    <li>Years passed: more than 200</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>yes</strong></li>
+    <li>Years passed: more than 63</li></ul></li></ul></li>
+<li><strong>For any relation where:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:BorgCollective</li>
+      <li>Modifier: Hostile Presence Detected</li></ul></li>
+    <li>Country flag <em>"the_borg_have_noticed_us"</em> is set</li>
+    <li>Owned planets: more than 5</li>
+    <li>Relative power: [{"who":"root"},{"category":"fleet"},{"value":{"&gt;=":"equivalent"}}]</li></ul></li>
+  <li><strong>Not:</strong> Is at war with The root scope</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Is Borg Empire: <strong>yes</strong></li>
+    <li>Is Undine Empire: <strong>yes</strong></li>
+    <li>Country flag <em>"defeated_borg"</em> is set</li>
+    <li>Country flag <em>"recent_borg_target"</em> is set</li>
+    <li>Country flag <em>"lost_homeworld_to_borg"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remove country flag <em>"stnh_borg_campaign_launch"</em></li>
+<li>Set global flag <em>"borg_359_event"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Owned planets: more than 0</li>
+    <li>Is at peace</li>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>Has Opinion Modifier:</strong><ul>
+        <li>Who: Event Target:BorgCollective</li>
+        <li>Modifier: Hostile Presence Detected</li></ul></li>
+      <li>Country flag <em>"the_borg_have_noticed_us"</em> is set</li>
+      <li>Owned planets: more than 5</li>
+      <li>Relative power: [{"who":"root"},{"category":"fleet"},{"value":{"&gt;=":"equivalent"}}]</li></ul></li>
+    <li><strong>Not:</strong> Is at war with The root scope</li>
+    <li>Is player-controlled</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as The root scope</li>
+      <li>Country flag <em>"recent_borg_target"</em> is set</li>
+      <li>Country flag <em>"borg_target_2"</em> is set</li>
+      <li>Country flag <em>"borg_target_3"</em> is set</li>
+      <li>Country flag <em>"borg_target_4"</em> is set</li>
+      <li>Country flag <em>"defeated_borg"</em> is set</li>
+      <li>Country flag <em>"lost_homeworld_to_borg"</em> is set</li>
+      <li>Is Borg Empire: <strong>yes</strong></li>
+      <li>Is Undine Empire: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"borg_target_1"</em> (20 days)</li>
+  <li>Remember this as target <em>"borg_target_name_1"</em></li>
+  <li><em>Log: "Borg Target - [borg_target_name_1.GetName] (Player)"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Owned planets: more than 5</li>
+    <li>Is at peace</li>
+    <li>Relative power: [{"who":"root"},{"category":"fleet"},{"value":{"&gt;=":"equivalent"}}]</li>
+    <li><strong>Not:</strong> Is at war with The root scope</li>
+    <li>Is AI-controlled</li>
+    <li>Has Established Contact: Root</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as The root scope</li>
+      <li>Country flag <em>"recent_borg_target"</em> is set</li>
+      <li>Country flag <em>"borg_target_1"</em> is set</li>
+      <li>Country flag <em>"borg_target_3"</em> is set</li>
+      <li>Country flag <em>"borg_target_4"</em> is set</li>
+      <li>Country flag <em>"defeated_borg"</em> is set</li>
+      <li>Country flag <em>"lost_homeworld_to_borg"</em> is set</li>
+      <li>Is Borg Empire: <strong>yes</strong></li>
+      <li>Is Undine Empire: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"borg_target_2"</em> (20 days)</li>
+  <li>Remember this as target <em>"borg_target_name_2"</em></li>
+  <li><em>Log: "Borg Target - [borg_target_name_2.GetName]"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Owned planets: more than 5</li>
+    <li>Is at peace</li>
+    <li>Relative power: [{"who":"root"},{"category":"fleet"},{"value":{"&gt;=":"equivalent"}}]</li>
+    <li><strong>Not:</strong> Is at war with The root scope</li>
+    <li>Is AI-controlled</li>
+    <li>Has Established Contact: Root</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as The root scope</li>
+      <li>Country flag <em>"recent_borg_target"</em> is set</li>
+      <li>Country flag <em>"borg_target_1"</em> is set</li>
+      <li>Country flag <em>"borg_target_2"</em> is set</li>
+      <li>Country flag <em>"borg_target_4"</em> is set</li>
+      <li>Country flag <em>"defeated_borg"</em> is set</li>
+      <li>Country flag <em>"lost_homeworld_to_borg"</em> is set</li>
+      <li>Is Borg Empire: <strong>yes</strong></li>
+      <li>Is Undine Empire: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"borg_target_3"</em> (20 days)</li>
+  <li>Remember this as target <em>"borg_target_name_3"</em></li>
+  <li><em>Log: "Borg Target - [borg_target_name_3.GetName]"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Owned planets: more than 2</li>
+    <li>Is at peace</li>
+    <li>Relative power: [{"who":"root"},{"category":"fleet"},{"value":{"&gt;=":"inferior"}}]</li>
+    <li><strong>Not:</strong> Is at war with The root scope</li>
+    <li>Is AI-controlled</li>
+    <li>Has Established Contact: Root</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as The root scope</li>
+      <li>Country flag <em>"recent_borg_target"</em> is set</li>
+      <li>Country flag <em>"borg_target_1"</em> is set</li>
+      <li>Country flag <em>"borg_target_2"</em> is set</li>
+      <li>Country flag <em>"borg_target_3"</em> is set</li>
+      <li>Country flag <em>"defeated_borg"</em> is set</li>
+      <li>Country flag <em>"lost_homeworld_to_borg"</em> is set</li>
+      <li>Is Borg Empire: <strong>yes</strong></li>
+      <li>Is Undine Empire: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"borg_target_4"</em> (20 days)</li>
+  <li>Remember this as target <em>"borg_target_name_4"</em></li>
+  <li><em>Log: "Borg Target - [borg_target_name_4.GetName]"</em></li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Assimilate [borg_target_name_1.owner_species.GetBorgSpecies] homeworld, designation [borg_target_name_1.capital_scope.GetName]. (Player Empire)</li>
+<li>Assimilate [borg_target_name_2.owner_species.GetBorgSpecies] homeworld, designation [borg_target_name_2.capital_scope.GetName].</li>
+<li>Assimilate [borg_target_name_3.owner_species.GetBorgSpecies] homeworld, designation [borg_target_name_3.capital_scope.GetName].</li>
+<li>Assimilate [borg_target_name_4.owner_species.GetBorgSpecies] homeworld, designation [borg_target_name_4.capital_scope.GetName].</li>
+<li>Abort Operation.</li>
+</ol>
+
+<h2>Option 1 of 5: Assimilate [borg_target_name_1.owner_species.GetBorgSpecies] homeworld, designation [borg_target_name_1.capital_scope.GetName]. (Player Empire)</h2>
+
+<p>Button text key: <code>STH_borg_story.50.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"borg_target_1"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"borg_invasion_cooldown"</em> (10000 days)</li>
+<li><strong>Target "borg target name 1":</strong><ul>
+  <li>Set country flag <em>"recent_borg_target"</em> (8000 days)</li>
+  <li>Set country flag <em>"borg_chosen_target"</em> (20 days)</li>
+  <li>Apply modifier <strong>"Borg Attention"</strong> for 1080 days</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is player-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1024.html">STH_borg.1024</a> after 1 days</li></ul></li>
+  <li><em>Log: "Borg Target - [borg_target_name_1.GetName]"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.51.html">STH_borg_story.51</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"borg_target_1"</em> is set</li>
+    <li>Country flag <em>"previous_borg_victim"</em> is set</li></ul></li></ul></li>
+<li><strong>More likely (x10)</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:BorgCollective</li>
+      <li>Modifier: Hostile Presence Detected</li></ul></li></ul></li></ul></li>
+<li><strong>More likely (x1000)</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"the_borg_have_noticed_us"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.1024.html">Borg Threat</a> (<code>STH_borg.1024</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.51.html"><code>STH_borg_story.51</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>borg_chosen_target</code>, <code>borg_invasion_cooldown</code>, <code>recent_borg_target</code></p>
+
+<h2>Option 2 of 5: Assimilate [borg_target_name_2.owner_species.GetBorgSpecies] homeworld, designation [borg_target_name_2.capital_scope.GetName].</h2>
+
+<p>Button text key: <code>STH_borg_story.50.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"borg_target_2"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"borg_invasion_cooldown"</em> (9000 days)</li>
+<li><strong>Target "borg target name 2":</strong><ul>
+  <li>Set country flag <em>"recent_borg_target"</em> (8000 days)</li>
+  <li>Set country flag <em>"borg_chosen_target"</em> (20 days)</li>
+  <li>Apply modifier <strong>"Borg Attention"</strong> for 1080 days</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is player-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1024.html">STH_borg.1024</a> after 1 days</li></ul></li>
+  <li><em>Log: "Borg Target - [borg_target_name_2.GetName]"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.51.html">STH_borg_story.51</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"borg_target_2"</em> is set</li>
+    <li>Country flag <em>"previous_borg_victim"</em> is set</li></ul></li></ul></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:BorgCollective</li>
+      <li>Modifier: Hostile Presence Detected</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.1024.html">Borg Threat</a> (<code>STH_borg.1024</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.51.html"><code>STH_borg_story.51</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>borg_chosen_target</code>, <code>borg_invasion_cooldown</code>, <code>recent_borg_target</code></p>
+
+<h2>Option 3 of 5: Assimilate [borg_target_name_3.owner_species.GetBorgSpecies] homeworld, designation [borg_target_name_3.capital_scope.GetName].</h2>
+
+<p>Button text key: <code>STH_borg_story.50.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"borg_target_3"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"borg_invasion_cooldown"</em> (9000 days)</li>
+<li><strong>Target "borg target name 3":</strong><ul>
+  <li>Set country flag <em>"recent_borg_target"</em> (8000 days)</li>
+  <li>Set country flag <em>"borg_chosen_target"</em> (20 days)</li>
+  <li>Apply modifier <strong>"Borg Attention"</strong> for 1080 days</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is player-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1024.html">STH_borg.1024</a> after 1 days</li></ul></li>
+  <li><em>Log: "Borg Target - [borg_target_name_3.GetName]"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.51.html">STH_borg_story.51</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"borg_target_3"</em> is set</li>
+    <li>Country flag <em>"previous_borg_victim"</em> is set</li></ul></li></ul></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:BorgCollective</li>
+      <li>Modifier: Hostile Presence Detected</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.1024.html">Borg Threat</a> (<code>STH_borg.1024</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.51.html"><code>STH_borg_story.51</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>borg_chosen_target</code>, <code>borg_invasion_cooldown</code>, <code>recent_borg_target</code></p>
+
+<h2>Option 4 of 5: Assimilate [borg_target_name_4.owner_species.GetBorgSpecies] homeworld, designation [borg_target_name_4.capital_scope.GetName].</h2>
+
+<p>Button text key: <code>STH_borg_story.50.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"borg_target_4"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"borg_invasion_cooldown"</em> (9000 days)</li>
+<li><strong>Target "borg target name 4":</strong><ul>
+  <li>Set country flag <em>"recent_borg_target"</em> (8000 days)</li>
+  <li>Set country flag <em>"borg_chosen_target"</em> (20 days)</li>
+  <li>Apply modifier <strong>"Borg Attention"</strong> for 1080 days</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is player-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1024.html">STH_borg.1024</a> after 1 days</li></ul></li>
+  <li><em>Log: "Borg Target - [borg_target_name_4.GetName]"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.51.html">STH_borg_story.51</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"borg_target_4"</em> is set</li>
+    <li>Country flag <em>"previous_borg_victim"</em> is set</li></ul></li></ul></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:BorgCollective</li>
+      <li>Modifier: Hostile Presence Detected</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.1024.html">Borg Threat</a> (<code>STH_borg.1024</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.51.html"><code>STH_borg_story.51</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>borg_chosen_target</code>, <code>borg_invasion_cooldown</code>, <code>recent_borg_target</code></p>
+
+<h2>Option 5 of 5: Abort Operation.</h2>
+
+<p>Button text key: <code>STH_borg_story.50.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"borg_invasion_cooldown"</em> (720 days)</li>
+<li><em>Log: "Borg Target - None"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>borg_invasion_cooldown</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggered By (5)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.1023.html"><code>STH_borg.1023</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fix.4.html"><code>STH_fix.4</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.83.html">Let Sleeping Borg Lie</a> (<code>STH_prodigy.83</code>) - via option 1 "Understood."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.84.html">Let Sleeping Borg Lie</a> (<code>STH_prodigy.84</code>) - via option 1 "Resistance is Futile."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.87.html">Let Sleeping Borg Lie</a> (<code>STH_prodigy.87</code>) - via option 1 "Understood."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.1024.html">Borg Threat</a> (<code>STH_borg.1024</code>) - from option 1, option 2, option 3, option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.51.html"><code>STH_borg_story.51</code></a> - from option 1, option 2, option 3, option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 24 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1022.html"><code>STH_borg.1022</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1022.html"><code>STH_borg.1022</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1023.html"><code>STH_borg.1023</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.50.html">Assimilation Target Identified</a> (<code>STH_borg_story.50</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>borg_359_event</code>, <code>borg_chosen_target</code>, <code>borg_invasion_cooldown</code>, <code>borg_target_1</code>, <code>borg_target_2</code>, <code>borg_target_3</code>, <code>borg_target_4</code>, <code>recent_borg_target</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

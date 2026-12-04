@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Gravimetric disturbances getting severe! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2201.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Gravimetric disturbances getting severe!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relics_flavour.2201</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.html">Events &gt; STH_relics_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&amp;selectedEvent=STH_relics_flavour.2201">https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&amp;selectedEvent=STH_relics_flavour.2201</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relics_flavour</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Gravimetric disturbances getting severe! (text key <code>STH_relics_flavour.2201.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_research1</code> (<a href="https://www.stnewhorizons.org/pictures/research1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_relics_flavour.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our research station conducting experiments with the crystalline jewel relic reports ever-increasing gravimetric disturbances in both intensity and strength emanating from the jewel after each time it is studied. An increasing power drain from the research station's reactors is also observed together with the gravimetric disturbances making the situation ever more unpredictable.</p>
+
+<p>Recently the situation has gotten so bad that the structural integrity of the research station is starting to fail under all the stress. However, the telemetry we get from the station is something we have never seen before. What should we do?</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship size is <strong>Research Station</strong></li></ul></li>
+  <li>Set ship flag <em>"r_crystalline_jewel_study_location"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Continue the experiments.</li>
+<li>Get rid of the jewel.</li>
+</ol>
+
+<h2>Option 1 of 2: Continue the experiments.</h2>
+
+<p>Button text key: <code>STH_relics_flavour.2201.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2202.html">STH_relics_flavour.2202</a> after 10 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2202.html">The station is ripped apart</a> (<code>STH_relics_flavour.2202</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Get rid of the jewel.</h2>
+
+<p>Button text key: <code>STH_relics_flavour.2202.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2203.html">STH_relics_flavour.2203</a> after 10 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2203.html">The jewel beamed to space</a> (<code>STH_relics_flavour.2203</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2200.html"><code>STH_relics_flavour.2200</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2202.html">The station is ripped apart</a> (<code>STH_relics_flavour.2202</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2203.html">The jewel beamed to space</a> (<code>STH_relics_flavour.2203</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2200.html"><code>STH_relics_flavour.2200</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2200.html"><code>STH_relics_flavour.2200</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2201.html">Gravimetric disturbances getting severe!</a> (<code>STH_relics_flavour.2201</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2202.html">The station is ripped apart</a> (<code>STH_relics_flavour.2202</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2203.html">The jewel beamed to space</a> (<code>STH_relics_flavour.2203</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>r_crystalline_jewel_study_location</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

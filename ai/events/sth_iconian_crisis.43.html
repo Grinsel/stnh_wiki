@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Iconian Empire Defeated - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.43.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Iconian Empire Defeated</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_iconian_crisis.43</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-iconian-crisis.html">Events &gt; sth_iconian_crisis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&amp;selectedEvent=sth_iconian_crisis.43">https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&amp;selectedEvent=sth_iconian_crisis.43</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_iconian_crisis</code> (faction: generic, category: crisis, 34 events)</li>
+<li><strong>Title:</strong> Iconian Empire Defeated (text key <code>sth_iconian_crisis.43.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_iconiaPlanet2</code> (<a href="https://www.stnewhorizons.org/pictures/iconiaPlanet2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_iconian_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Following many lives lost and the sacrifices made by our troops and those from other empires, the Iconian hold over their former territory has been weakened to the point that the ancient superpower has retreated back to its remaining stronghold at the centre of our galaxy.</p>
+
+<p>Whilst they remain dormant the threat is no longer active, but there might come a day when they once again re-awaken and threaten all our lives.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>For now we can celebrate.</li>
+</ol>
+
+<h2>Option 1 of 1: For now we can celebrate.</h2>
+
+<p>Button text key: <code>sth_iconian_crisis.43.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Scaling Unity Reward: <strong>yes</strong></li>
+<li>Set global flag <em>"iconian_crisis_finished"</em></li>
+<li>End event chain: <em>"iconian_crisis_chain"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>iconian_crisis_finished</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.42.html"><code>sth_iconian_crisis.42</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.41.html">[Root.GetName] has been reclaimed</a> (<code>sth_iconian_crisis.41</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.41.html">[Root.GetName] has been reclaimed</a> (<code>sth_iconian_crisis.41</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.42.html"><code>sth_iconian_crisis.42</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.43.html">Iconian Empire Defeated</a> (<code>sth_iconian_crisis.43</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>iconian_crisis_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>iconian_num_invaded_planets</code> (goal )</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_iconianProbe</code></li>
+<li><strong>Source file:</strong> <code>STH_generic_event_chains.txt</code></li>
+<li><strong>Other events referring to it (2):</strong> <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.40.html">[FromFrom.GetName] has fallen</a> (<code>sth_iconian_crisis.40</code>), <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.41.html">[Root.GetName] has been reclaimed</a> (<code>sth_iconian_crisis.41</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>iconian_crisis_finished</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

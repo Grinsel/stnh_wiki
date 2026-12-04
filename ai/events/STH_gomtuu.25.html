@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Gomtuu Returns - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.25.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Gomtuu Returns</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gomtuu.25</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.html">Events &gt; STH_gomtuu</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&amp;selectedEvent=STH_gomtuu.25">https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&amp;selectedEvent=STH_gomtuu.25</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gomtuu</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Gomtuu Returns (text key <code>STH_gomtuu.25.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_gomtuu</code> (<a href="https://www.stnewhorizons.org/pictures/gomtuu.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_gomtuu_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have picked up a signal that appears to match the Gomtuu we encountered last year. It is impossible to know if it is the same creature or another member of the species, but it is acting hostile. It is clearly not happy that it was attacked whilst in our space, and is on an attack approach.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Create Gomtuu Country: <strong>yes</strong></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Set country flag <em>"gomtuu_country"</em></li>
+  <li><strong>For every country:</strong><ul>
+    <li>Establish Communications No Message: Prev</li></ul></li>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li></ul></li></ul></li>
+<li><strong>Target "gomtuu country":</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>yes</strong></li>
+      <li>Is Boss: <strong>yes</strong></li></ul></li>
+    <li>Name: Vengeful Gomtuu</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "gomtuu country"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Gomtuu</li>
+        <li>Design: Gomtuu</li></ul></li>
+      <li>Set Location: Event Target:GomtuuPlanet</li></ul></li></ul></li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Set fleet flag <em>"gomtuu_fleet"</em></li>
+    <li>Set Fleet Stance: Aggressive</li>
+    <li>Remember this globally as target <em>"gomtuu_fleet"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.101.html">STH_gomtuu.101</a> after 3 days</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Our actions have returned to haunt us.</li>
+</ol>
+
+<h2>Option 1 of 1: Our actions have returned to haunt us.</h2>
+
+<p>Button text key: <code>STH_gomtuu.25.a</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.12.html">Incoming Message</a> (<code>STH_gomtuu.12</code>) - via option 2 "We concede, take Gomtuu."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.29.html"><code>STH_gomtuu.29</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.101.html"><code>STH_gomtuu.101</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 22 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.html"><code>STH_gomtuu.7</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.html"><code>STH_gomtuu.7</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.8.html">Tin Man found safe</a> (<code>STH_gomtuu.8</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.html">Gomtuu seeks revenge</a> (<code>STH_gomtuu.19</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.29.html"><code>STH_gomtuu.29</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.25.html">Gomtuu Returns</a> (<code>STH_gomtuu.25</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>gomtuu_country</code>, <code>gomtuu_fleet</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

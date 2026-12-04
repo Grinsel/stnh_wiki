@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_map.1 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_map.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_map.1</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_map.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-map.html">Events &gt; STH_map</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_map&amp;selectedEvent=STH_map.1">https://www.stnewhorizons.org/events.html?namespace=STH_map&amp;selectedEvent=STH_map.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_map</code> (faction: generic, category: misc, 3 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_map_setup.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>For every system:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Star flag <em>"drone_system_1"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>95:</strong></li>
+      <li><strong>5:</strong><ul>
+        <li>Create Drone Country: <strong>yes</strong></li>
+        <li><strong>Random System Planet:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Has Deposit For: Mining Station</li></ul></li>
+          <li><strong>Target "drone country":</strong><ul>
+            <li>Remember this as target <em>"mining_drones"</em></li>
+            <li><strong>Create a new fleet:</strong><ul>
+              <li>Name: Ancient Mining Drones</li>
+              <li><strong>Effect:</strong><ul>
+                <li>Transfer ownership to: Target "drone country"</li>
+                <li><strong>Repeat while:</strong><ul>
+                  <li><code>count = 10</code></li>
+                  <li><strong>Create a new ship:</strong><ul>
+                    <li>Name:</li>
+                    <li>Design: NAME Ancient Mining Drone</li></ul></li></ul></li>
+                <li><strong>Repeat while:</strong><ul>
+                  <li><code>count = 4</code></li>
+                  <li><strong>Create a new ship:</strong><ul>
+                    <li>Name:</li>
+                    <li>Design: NAME Ancient Combat Drone</li></ul></li></ul></li>
+                <li>Set Location: PREVPREV</li>
+                <li>Set Fleet Stance: Aggressive</li>
+                <li>Set Aggro Range Measure From: Return Point</li>
+                <li>+150 Set Aggro Range</li></ul></li></ul></li></ul></li>
+          <li><strong>Create Mining Station:</strong><ul>
+            <li>Owner: Event Target:Mining Drones</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Star flag <em>"drone_system_2"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>95:</strong></li>
+      <li><strong>3:</strong><ul>
+        <li>Create Drone Country: <strong>yes</strong></li>
+        <li><strong>Random System Planet:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Has Deposit For: Mining Station</li></ul></li>
+          <li>Set Deposit: Ancient Mine</li>
+          <li><strong>Target "drone country":</strong><ul>
+            <li>Remember this as target <em>"mining_drones"</em></li>
+            <li><strong>Create a new fleet:</strong><ul>
+              <li>Name: NAME Ancient Mining Drones</li>
+              <li><strong>Effect:</strong><ul>
+                <li>Transfer ownership to: Target "drone country"</li>
+                <li><strong>Repeat while:</strong><ul>
+                  <li><code>count = 10</code></li>
+                  <li><strong>Create a new ship:</strong><ul>
+                    <li>Name:</li>
+                    <li>Design: NAME Ancient Mining Drone</li></ul></li></ul></li>
+                <li><strong>Repeat while:</strong><ul>
+                  <li><code>count = 4</code></li>
+                  <li><strong>Create a new ship:</strong><ul>
+                    <li>Name:</li>
+                    <li>Design: NAME Ancient Combat Drone</li></ul></li></ul></li>
+                <li>Set Location: PREVPREV</li>
+                <li>Set Fleet Stance: Aggressive</li>
+                <li>Set Aggro Range Measure From: Return Point</li>
+                <li>+150 Set Aggro Range</li>
+                <li><strong>Queue Actions:</strong><ul>
+                  <li><strong>Repeat:</strong><ul>
+                    <li><strong>Wait:</strong><ul>
+                      <li>+999 Duration</li>
+                      <li>+10</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+          <li><strong>Create Mining Station:</strong><ul>
+            <li>Owner: Event Target:Mining Drones</li></ul></li></ul></li></ul></li>
+      <li><strong>2:</strong><ul>
+        <li>Create Drone Country: <strong>yes</strong></li>
+        <li><strong>Random System Planet:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Has Deposit For: Mining Station</li></ul></li>
+          <li><strong>Target "drone country":</strong><ul>
+            <li>Remember this as target <em>"mining_drones"</em></li>
+            <li><strong>Create a new fleet:</strong><ul>
+              <li>Name: Ancient Mining Destroyers</li>
+              <li><strong>Effect:</strong><ul>
+                <li>Transfer ownership to: Target "drone country"</li>
+                <li><strong>Repeat while:</strong><ul>
+                  <li><code>count = 30</code></li>
+                  <li><strong>Create a new ship:</strong><ul>
+                    <li>Name:</li>
+                    <li>Design: NAME Ancient Destroyer</li></ul></li></ul></li>
+                <li>Set Location: PREVPREV</li>
+                <li>Set Fleet Stance: Aggressive</li>
+                <li>Set Aggro Range Measure From: Return Point</li>
+                <li>+150 Set Aggro Range</li>
+                <li><strong>Queue Actions:</strong><ul>
+                  <li><strong>Repeat:</strong><ul>
+                    <li><strong>Wait:</strong><ul>
+                      <li>+999 Duration</li>
+                      <li>+10</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+          <li><strong>Create Mining Station:</strong><ul>
+            <li>Owner: Event Target:Mining Drones</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Star flag <em>"elite_system"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>95:</strong></li>
+      <li><strong>2:</strong><ul>
+        <li>Create Crystal Country: <strong>yes</strong></li>
+        <li><strong>Random System Planet:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Is Star: <strong>yes</strong></li></ul></li>
+          <li><strong>Target "crystal country":</strong><ul>
+            <li>Remember this as target <em>"elite1_owner"</em></li>
+            <li><strong>Create a new fleet:</strong><ul>
+              <li>Name: Crystalline Entity</li>
+              <li><strong>Effect:</strong><ul>
+                <li>Transfer ownership to: Target "crystal country"</li>
+                <li><strong>Create a new ship:</strong><ul>
+                  <li>Name: NAME Crystal Nidus</li>
+                  <li>Design: NAME Crystal Nidus</li></ul></li>
+                <li><strong>Set Location:</strong><ul>
+                  <li><strong>Target:</strong> prevprev</li>
+                  <li>+210 Distance</li>
+                  <li>+0 Angle</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Star flag <em>"void_system"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>95:</strong></li>
+      <li><strong>2:</strong><ul>
+        <li>Create Cloud Country: <strong>yes</strong></li>
+        <li><strong>Random System Planet:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Is Star: <strong>yes</strong></li></ul></li>
+          <li><strong>Target "cloud country":</strong><ul>
+            <li><strong>If the following is true:</strong><ul>
+              <li><strong>Not:</strong> Has active modifier <strong>Cloud Power</strong></li></ul></li>
+            <li><strong>Then do:</strong><ul>
+              <li>Apply modifier <strong>"Cloud Power"</strong> for -1 days</li></ul></li>
+            <li>+500 Set Aggro Range</li>
+            <li><strong>Create a new fleet:</strong><ul>
+              <li>Name: Void Cloud</li>
+              <li><strong>Effect:</strong><ul>
+                <li>Transfer ownership to: Target "cloud country"</li>
+                <li><strong>Create a new ship:</strong><ul>
+                  <li>Name:</li>
+                  <li>Design: NAME Cloud Entity</li></ul></li>
+                <li>Set Location: PREVPREV</li>
+                <li>Set Fleet Stance: Aggressive</li>
+                <li>Set Aggro Range Measure From: Self</li>
+                <li>+500 Set Aggro Range</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

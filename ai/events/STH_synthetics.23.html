@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Sirena under attack - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.23.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Sirena under attack</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.23</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.23">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.23</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> Sirena under attack (text key <code>STH_synthetics.23.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_freecloudBattle</code> (<a href="https://www.stnewhorizons.org/pictures/freecloudBattle.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Sir! There is another vessel entering the battle, a small fleet of attack ships under the jurisdiction of the Fenris Rangers - an independent group of peacekeepers who try to maintain a semblance of law and order in the wake of the damage done as a result of the incident with the Romulan Sun. Many call them vigilanties, but they are attracting more and more influential figures from across the galaxy.</p>
+
+<p>The fleet leader is hailing us, claiming to be former Borg drone Seven of Nine they are offering assistance claiming that we have aligned goals and that 'resistance would be futile and pointless'.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"freecloudBattle_1"</em></li>
+<li>Set country flag <em>"fenris_leader_seven"</em></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: Seven Of Nine</li>
+  <li>Gender: Female</li>
+  <li>+35 Set Age</li>
+  <li>+3 Skill</li>
+  <li>Custom Description: As a young girl Annika Hanson was captured and assimilated by the Borg, following her liberation she has become a strong-willed and brilliant individual.</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Ex-Borg</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set leader flag <em>"sevenofnine"</em></li>
+    <li>Change Leader Portrait: CharSevenofNine 03</li>
+    <li>Change Background Job: Ex Borg</li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Remember this as target <em>"synthetics_sevenofnine"</em></li></ul></li>
+<li>Spawn Hero Ship Fenris Ranger: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set Leader: Event Target:Synthetics Sevenofnine</li>
+  <li>Set fleet flag <em>"freecloudBattle_fenris"</em></li>
+  <li>Set Location: Event Target:Freecloud Loc</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Thank you Seven.</li>
+</ol>
+
+<h2>Option 1 of 1: Thank you Seven.</h2>
+
+<p>Button text key: <code>STH_synthetics.23.a</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.22.html">Sirena under attack</a> (<code>STH_synthetics.22</code>) - via option 1 "Red Alert!"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.20.html">[admonition_scientist_exile_2.GetName] recruited</a> (<code>STH_synthetics.20</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.20.html">[admonition_scientist_exile_2.GetName] recruited</a> (<code>STH_synthetics.20</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.22.html">Sirena under attack</a> (<code>STH_synthetics.22</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.23.html">Sirena under attack</a> (<code>STH_synthetics.23</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.24.html">Sirena under attack</a> (<code>STH_synthetics.24</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.21.html">[admonition_scientist_exile_2.GetName] dies</a> (<code>STH_synthetics.21</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fenris_leader_seven</code>, <code>freecloudBattle_1</code>, <code>freecloudBattle_fenris</code>, <code>sevenofnine</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

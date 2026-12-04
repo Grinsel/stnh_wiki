@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Free the Jem'Hadar - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_situation.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Free the Jem'Hadar</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_situation.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-situation.html">Events &gt; STH_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_situation&amp;selectedEvent=STH_situation.1">https://www.stnewhorizons.org/events.html?namespace=STH_situation&amp;selectedEvent=STH_situation.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_situation</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Free the Jem'Hadar (text key <code>STH_situation.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_jemHadarWithdrawal</code> (<a href="https://www.stnewhorizons.org/pictures/jemHadarWithdrawal.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our leading scientific minds have seen our pressing situation with the Jem'Hadar population and the shortage of Ketracel White as a motivator to find a method of removing their addiction to this substance and preventing the devastating effects of Ketracel White withdrawel from impacting those who live inside our borders.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"the_dominion"</em> is set</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Research Ketracel White Cure.</li>
+<li>Abandon the attempt.</li>
+</ol>
+
+<h2>Option 1 of 2: Research Ketracel White Cure.</h2>
+
+<p>Button text key: <code>STH_situation.1.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Cordrazine: Amount: more than 40</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Cordrazine -40</li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Free the Jem'Hadar</li>
+  <li>Owner: Root</li>
+  <li>Location: Root.Capital Scope</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Abandon the attempt.</h2>
+
+<p>Button text key: <code>STH_situation.1.b</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

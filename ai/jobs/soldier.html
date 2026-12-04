@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Soldier - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/jobs/soldier.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Soldier</h1>
+
+<ul>
+<li><strong>Type:</strong> Job</li>
+<li><strong>ID:</strong> <code>soldier</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/jobs/groups/worker.html">Jobs &gt; worker</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=soldier">https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=soldier</a></li>
+</ul>
+
+<h2>Info</h2>
+
+<ul>
+<li><strong>Category:</strong> <code>worker</code></li>
+<li><strong>Capped by Modifier:</strong> No</li>
+<li><strong>Icon:</strong> <code>job_soldier</code></li>
+<li><strong>File:</strong> <code>STH_soldier_jobs.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A soldier is one who fights as part of an army. A soldier can be a conscripted or voluntarily-enlisted person, a non-commissioned officer, or an officer.</p>
+
+<h2>Resources</h2>
+
+<p>What this job produces and consumes:</p>
+
+<ul>
+<li>Category: Soldier Jobs</li>
+<li><strong>Produces:</strong><ul>
+  <li>+1 Unity</li></ul></li>
+</ul>
+
+<h2>Resource links</h2>
+
+<p>How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):</p>
+
+<ul>
+<li><strong>Produces:</strong> <a href="https://www.stnewhorizons.org/ai/resources/unity.html">Unity</a> (<code>unity</code>) +1</li>
+</ul>
+
+<h2>Modifiers</h2>
+
+<ul>
+<li><strong>Planet Modifier:</strong><ul>
+  <li>-3 Crime</li>
+  <li>+3 Stability</li>
+  <li>+1 Defense Armies</li></ul></li>
+<li><strong>Country Modifier:</strong><ul>
+  <li>+0.55 Naval Capacity</li></ul></li>
+<li><strong>Triggered Planet Modifier:</strong><ul>
+  <li><strong>Potential:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has active modifier <strong>Martial Law</strong></li></ul></li></ul></li>
+  <li><strong>Modifier:</strong><ul>
+    <li>+5 Stability</li></ul></li></ul></li>
+<li><strong>Triggered Country Modifier:</strong><ul>
+  <li><strong>Potential:</strong><ul>
+    <li>The owner exists</li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Is Councilor: <strong>yes</strong></li>
+        <li>Has trait <strong>Esteemed Quartermaster</strong></li></ul></li></ul></li></ul></li>
+  <li>+0.5 Naval Capacity</li>
+  <li>Mult: Value:Bellicose Naval Cap</li></ul></li>
+</ul>
+
+<h2>Possible (pre-triggers)</h2>
+
+<p>Basic conditions a pop must meet to take this job (<code>possible_pre_triggers</code>):</p>
+
+<ul>
+<li>Has an owner</li>
+<li>Is not being purged</li>
+<li>Is not being assimilated</li>
+<li>Is sapient</li>
+</ul>
+
+<h2>Possible</h2>
+
+<p>Further conditions for a pop to work this job (<code>possible</code>):</p>
+
+<ul>
+<li>Soldier Job Check Trigger: <strong>yes</strong></li>
+<li><strong>Hidden Trigger:</strong><ul>
+  <li>The owner exists</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Does not have a drone authority</li></ul></li>
+</ul>
+
+<h2>Weight</h2>
+
+<p>How strongly pops are drawn to this job (<code>weight</code>):</p>
+
+<ul>
+<li>Base priority: 100</li>
+<li><strong>More likely (x10)</strong> if<ul>
+  <li>The planet exists</li>
+  <li><strong>The planet:</strong><ul>
+    <li>The leader exists</li>
+    <li><strong>The leader:</strong><ul>
+      <li>Leader Class: Commander</li></ul></li></ul></li></ul></li>
+<li><strong>More likely (x1.4)</strong> if Is Strong Species:</li>
+<li><strong>Less likely (x0.6)</strong> if Is Weak Species:</li>
+<li><strong>Less likely (x0.1)</strong> if<ul>
+  <li>Is enslaved</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Has Slavery Type:</strong><ul>
+      <li>Type: Battle Thralls</li></ul></li></ul></li></ul></li>
+<li><strong>More likely (x5)</strong> if<ul>
+  <li>Is enslaved</li>
+  <li><strong>Has Slavery Type:</strong><ul>
+    <li>Type: Battle Thralls</li></ul></li></ul></li>
+<li><strong>Less likely (x0.1)</strong> if Can Take Servant Job:</li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>The species:</strong><ul>
+    <li>Can Be Soldier: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Provided by (32)</h2>
+
+<p>Buildings, districts and deposits whose modifiers add this job (<code>job_soldier_add</code>):</p>
+
+<h3>Buildings (32)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_link_capital_2.html">The Great Link</a> (<code>building_link_capital_2</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_mars_perimeter.html">Mars Defense Perimeter</a> (<code>building_mars_perimeter</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_mars_utopia_planitia.html">Utopia Planitia Fleet Yards</a> (<code>building_mars_utopia_planitia</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_military_camp_1.html">Local Garrison</a> (<code>building_military_camp_1</code>): +200 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_military_camp_2.html">Division Headquarters</a> (<code>building_military_camp_2</code>): +300 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_military_camp_3.html">Stronghold</a> (<code>building_military_camp_3</code>): +300 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_military_camp_4.html">Fortress</a> (<code>building_military_camp_4</code>): +300 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_military_capital_3.html">Military Complex</a> (<code>building_military_capital_3</code>): +600 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_military_capital_4.html">Military Capital</a> (<code>building_military_capital_4</code>): +600 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_military_capital_5.html">Military Hub</a> (<code>building_military_capital_5</code>): +600 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_military_contractors.html">Military Contractors</a> (<code>building_military_contractors</code>): +300 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_breen.html">Confederate Command</a> (<code>building_naval_HQ_1_breen</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_cardassian.html">Central Command HQ</a> (<code>building_naval_HQ_1_cardassian</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_confederacy.html">Confederation Corp Command</a> (<code>building_naval_HQ_1_confederacy</code>): +150 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_klingon.html">Order of the Bat'leth HQ</a> (<code>building_naval_HQ_1_klingon</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_romulan.html">Romulan Navy HQ</a> (<code>building_naval_HQ_1_romulan</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_sona.html">Son'a Command</a> (<code>building_naval_HQ_1_sona</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_starfleet.html">Starfleet HQ</a> (<code>building_naval_HQ_1_starfleet</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_terran.html">Imperial Starfleet HQ</a> (<code>building_naval_HQ_1_terran</code>): +150 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_vulcan.html">Vulcan High Command</a> (<code>building_naval_HQ_1_vulcan</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_2.html">Rura Penthe Penal HQ</a> (<code>building_penal_capital_rure_2</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_3.html">Rura Penthe Penal Complex</a> (<code>building_penal_capital_rure_3</code>): +300 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_4.html">Rura Penthe Penal Citadel</a> (<code>building_penal_capital_rure_4</code>): +2400 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_penal_slave_colony_2.html">Overseer Administration</a> (<code>building_penal_slave_colony_2</code>): +400 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_pirate_haven.html">Pirate Haven</a> (<code>building_pirate_haven</code>): +300 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_1.html">Bunker Network</a> (<code>building_planetary_shield_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_training_centre_1.html">Military Training Centre</a> (<code>building_training_centre_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_training_centre_2.html">Zakdornian Training Centre</a> (<code>building_training_centre_2</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_wilderness_capital_2.html">Hunter's Cabin</a> (<code>building_wilderness_capital_2</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/space_building_military_camp_1_voth.html">City Ship Barracks</a> (<code>space_building_military_camp_1_voth</code>): +600 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/space_building_planetary_shield_1_voth.html">City Ship Deflector Array</a> (<code>space_building_planetary_shield_1_voth</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/temporal_defense_agency_1.html">Temporal Defense Authority</a> (<code>temporal_defense_agency_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/jobs/index.html">Jobs index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

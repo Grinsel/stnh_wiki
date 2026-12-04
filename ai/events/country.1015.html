@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Wanderlust: The Drones - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/country.1015.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Wanderlust: The Drones</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>country.1015</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/country.html">Events &gt; country</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1015">https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1015</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>country</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Wanderlust: The Drones (text key <code>country.1015.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_ship_in_orbit</code> (<a href="https://www.stnewhorizons.org/pictures/ship_in_orbit.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>country_events_2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Chair has vanished, inexplicably, yet again.</p>
+
+<p>However, they did leave a number of drones behind, as promised. The drones are armed, and their weapons are powering up!</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Country flag <em>"scientist_probed"</em> is set</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Battlestations!</li>
+</ol>
+
+<h2>Option 1 of 1: Battlestations!</h2>
+
+<p>Button text key: <code>BATTLESTATIONS</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "probe attack system":</strong><ul>
+    <li><strong>Random System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Star: <strong>yes</strong></li></ul></li>
+      <li>Remember this as target <em>"unknown_probe_star"</em></li></ul></li></ul></li>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: NAME Scrap Probes</li>
+    <li>Type: Faction</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Establish Communications No Message: Root</li>
+      <li><strong>Establish Contact:</strong><ul>
+        <li>Who: Root</li>
+        <li>Location: Event Target:Probe Attack System</li></ul></li>
+      <li>Set country flag <em>"scientist_aggressor_probes"</em></li>
+      <li>Remember this as target <em>"unknown_probes"</em></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li>Name: NAME Scrap Probes</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The previous scope</li>
+          <li>Set fleet flag <em>"scientist_probe_fleet"</em></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: NAME Junk Probe Alpha</li>
+            <li>Design: NAME Ancient Combat Drone</li></ul></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: NAME Junk Probe Beta</li>
+            <li>Design: NAME Ancient Combat Drone</li></ul></li>
+          <li>Set Location: Event Target:Unknown Probe Star</li>
+          <li>Set Fleet Stance: Aggressive</li>
+          <li>Set Aggro Range Measure From: Self</li>
+          <li>+999 Set Aggro Range</li></ul></li></ul></li>
+      <li><strong>Set Relation Flag:</strong><ul>
+        <li>Who: Root</li>
+        <li>Flag: Scientist Probe Relation</li></ul></li>
+      <li><strong>Set Faction Hostility:</strong><ul>
+        <li>Become hostile towards yes</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>scientist_aggressor_probes</code>, <code>scientist_probe_fleet</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1011.html">country.1010.name</a> (<code>country.1011</code>) - via option 1 "This conversation is over."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1012.html">country.1010.name</a> (<code>country.1012</code>) - via option 1 "This conversation is over."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/country.1005.html">Wanderlust: A Glimpse</a> (<code>country.1005</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/country.1005.html">Wanderlust: A Glimpse</a> (<code>country.1005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.1010.html">country.1010.name</a> (<code>country.1010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/country.1011.html">country.1010.name</a> (<code>country.1011</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/country.1012.html">country.1010.name</a> (<code>country.1012</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/country.1015.html">Wanderlust: The Drones</a> (<code>country.1015</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>scientist_aggressor_probes</code>, <code>scientist_probe_fleet</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

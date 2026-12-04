@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Changeling - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.137.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Changeling</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.137</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.137">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.137</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> The Changeling (text key <code>STH_dominion_story.137.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>dominion_room</code> (<a href="https://www.stnewhorizons.org/pictures/dominion_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[changeling_empire.GetName] rejects your pathetic demands. We will annihilate your fleets ship by ship until you return what is ours.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>Can Declare War:</strong><ul>
+      <li><strong>Target:</strong> root</li>
+      <li>Attacker War Goal: Wg Conquest</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Set Relation Flag:</strong><ul>
+    <li>Who: Root</li>
+    <li>Flag: The Hundred War</li></ul></li>
+  <li><strong>Add Casus Belli:</strong><ul>
+    <li>Type: Cb Humiliation</li>
+    <li>Who: Root</li>
+    <li><code>days = 10000</code></li></ul></li>
+  <li><strong>Declare War:</strong><ul>
+    <li><strong>Target:</strong> root</li>
+    <li>Name: Dominion War of Reclamation</li>
+    <li>Attacker War Goal: Wg Humiliation</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>This is a disaster!</li>
+<li>We will defend the [Root.GetName].</li>
+<li>[From.GetName] threats do not concern us!</li>
+</ol>
+
+<h2>Option 1 of 3: This is a disaster!</h2>
+
+<p>Button text key: <code>STH_dominion_story.137.a</code></p>
+
+<h2>Option 2 of 3: We will defend the [Root.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_story.137.b</code></p>
+
+<h2>Option 3 of 3: [From.GetName] threats do not concern us!</h2>
+
+<p>Button text key: <code>STH_dominion_story.137.c</code></p>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.131.html">The Changeling</a> (<code>STH_dominion_story.131</code>) - via option 2 "Such insolence invites war!"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.132.html">The Changeling</a> (<code>STH_dominion_story.132</code>) - via option 2 "Such insolence invites war!"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.133.html">The Changeling</a> (<code>STH_dominion_story.133</code>) - via option 2 "Such insolence invites war!"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 15 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.102.html">Anomalous Substance</a> (<code>STH_dominion_story.102</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.102.html">Anomalous Substance</a> (<code>STH_dominion_story.102</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.130.html">The Changeling</a> (<code>STH_dominion_story.130</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.131.html">The Changeling</a> (<code>STH_dominion_story.131</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.137.html">The Changeling</a> (<code>STH_dominion_story.137</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

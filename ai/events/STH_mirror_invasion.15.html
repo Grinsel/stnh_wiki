@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Broken Mirror - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.15.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Broken Mirror</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_mirror_invasion.15</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirror-invasion.html">Events &gt; STH_mirror_invasion</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&amp;selectedEvent=STH_mirror_invasion.15">https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&amp;selectedEvent=STH_mirror_invasion.15</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_mirror_invasion</code> (faction: mirror, category: misc, 44 events)</li>
+<li><strong>Title:</strong> Broken Mirror (text key <code>STH_mirror_invasion.15.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>event_target:mirror_universe_portal_system_1</code></li>
+<li><strong>Picture:</strong> <code>tholian_room</code></li>
+<li><strong>Source file:</strong> <code>STH_mirror_invasion_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Ah, [Root.GetRulerTitle] [Root.Leader.GetName]... My name is [tholian_vanguard_leader.GetName] and I come from the universe on the Other Side.</p>
+
+<p>Let's get straight to the point. Your time in this world is short, so try not to make it even shorter by getting in my way.</p>
+
+<p>You can leave now, and you have my word my fleet won't venture beyond the spatial interphase. Remaining will be considered a hostile act.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"tho_leader"</em></li></ul></li>
+<li>Set country flag <em>"tholian_vanguard_leader_met"</em></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Why have you come here?</li>
+<li>Can we not work together?</li>
+<li>As long as you agree to stay in this system...</li>
+<li>Return to your own universe. Now.</li>
+<li>Welcome home lattice kin. We will prepare for the emergence.</li>
+</ol>
+
+<h2>Option 1 of 5: Why have you come here?</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.15.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"tholian_assembly"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> The lattice binds us all together.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 5: Can we not work together?</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.15.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"tholian_assembly"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You are trespassing in a territorial annex of the Tholian Assembly. You must leave this area immediately.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 5: As long as you agree to stay in this system...</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.15.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"tholian_assembly"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> In the interest of interstellar amity, we will wait. But be correct. We do not tolerate deceit.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "tholian vanguard":</strong><ul>
+    <li><strong>Set Faction Hostility:</strong><ul>
+      <li>Become hostile towards no</li></ul></li></ul></li>
+  <li>Set country flag <em>"mirror_universe_appeased_vanguard"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>mirror_universe_appeased_vanguard</code></p>
+
+<h2>Option 4 of 5: Return to your own universe. Now.</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.15.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"tholian_assembly"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We claim this territory and are prepared to use force, if necessary, to protect the lattice.</li>
+</ul>
+
+<h2>Option 5 of 5: Welcome home lattice kin. We will prepare for the emergence.</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.15.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"tholian_assembly"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> The lattice binds us together. We will prepare for the emergence.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "tholian vanguard":</strong><ul>
+    <li><strong>Set Faction Hostility:</strong><ul>
+      <li>Become hostile towards no</li></ul></li></ul></li>
+  <li>Set country flag <em>"mirror_universe_appeased_vanguard"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>mirror_universe_appeased_vanguard</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.14.html">Broken Mirror</a> (<code>STH_mirror_invasion.14</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.14.html">Broken Mirror</a> (<code>STH_mirror_invasion.14</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.14.html">Broken Mirror</a> (<code>STH_mirror_invasion.14</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.15.html">Broken Mirror</a> (<code>STH_mirror_invasion.15</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>mirror_universe_appeased_vanguard</code>, <code>tholian_vanguard_leader_met</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

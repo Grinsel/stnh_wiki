@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Planet Administration - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Planet Administration</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics_new.101</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.html">Events &gt; STH_klingon_mechanics_new</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.101">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.101</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics_new</code> (faction: klingon, category: misc, 54 events)</li>
+<li><strong>Title:</strong> Planet Administration (text key <code>STH_klingon_mechanics_new.101.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics2.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Qapla', [Root.Owner.GetRulerTitle]! We stand ready to take ownership of one of the Empires mighty worlds and govern it with honour.</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>We stand ready to receive stewardship of a new planet and demonstrate what true leadership looks like.</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>qaleghqa'neS, Epetai [Root.Owner.GetRulerName]. It is I [houseLeader.GetName], Gin'tak of our house while you lead the Empire to glory. We stand read to govern a world with honour in your name.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"great_house_ignore"</em> (5 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"factionCountryTemp"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"factionCountryTemp"</em></li>
+  <li>Set country flag <em>"new_house_planet"</em> (2 days)</li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Great House</strong></li></ul></li>
+  <li>Set country flag <em>"great_house_ignore"</em> (30 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not the capital</li>
+      <li>Is a colony</li>
+      <li>Is Under Colonization: <strong>no</strong></li>
+      <li>Is owned by Target "klingon empire"</li>
+      <li><strong>None of these:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Boreth Planet</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Khitomer Planet</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Rura Penthe</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Planet Qunos</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Narendra 3</li></ul></li></ul></li></ul></li>
+    <li>Remember this as target <em>"planetChoice1"</em></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set planet flag <em>"planetChoice1"</em> (3 days)</li></ul></li></ul></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not the capital</li>
+      <li>Is a colony</li>
+      <li>Is Under Colonization: <strong>no</strong></li>
+      <li>Is owned by Target "klingon empire"</li>
+      <li><strong>None of these:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Boreth Planet</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Khitomer Planet</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Rura Penthe</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Planet Qunos</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Narendra 3</li></ul></li>
+        <li>Target "planetChoice1" exists AND Is the same as Target "planetChoice1"</li></ul></li></ul></li>
+    <li>Remember this as target <em>"planetChoice2"</em></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set planet flag <em>"planetChoice2"</em> (3 days)</li></ul></li></ul></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not the capital</li>
+      <li>Is a colony</li>
+      <li>Is Under Colonization: <strong>no</strong></li>
+      <li>Is owned by Target "klingon empire"</li>
+      <li><strong>None of these:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Boreth Planet</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Khitomer Planet</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Rura Penthe</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Planet Qunos</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Narendra 3</li></ul></li>
+        <li>Target "planetChoice1" exists AND Is the same as Target "planetChoice1"</li>
+        <li>Target "planetChoice2" exists AND Is the same as Target "planetChoice2"</li></ul></li></ul></li>
+    <li>Remember this as target <em>"planetChoice3"</em></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set planet flag <em>"planetChoice3"</em> (3 days)</li></ul></li></ul></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not the capital</li>
+      <li>Is a colony</li>
+      <li>Is Under Colonization: <strong>no</strong></li>
+      <li>Is owned by Target "klingon empire"</li>
+      <li><strong>None of these:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Boreth Planet</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Khitomer Planet</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Rura Penthe</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Planet Qunos</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Narendra 3</li></ul></li>
+        <li>Target "planetChoice1" exists AND Is the same as Target "planetChoice1"</li>
+        <li>Target "planetChoice2" exists AND Is the same as Target "planetChoice2"</li>
+        <li>Target "planetChoice3" exists AND Is the same as Target "planetChoice3"</li></ul></li></ul></li>
+    <li>Remember this as target <em>"planetChoice4"</em></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set planet flag <em>"planetChoice4"</em> (3 days)</li></ul></li></ul></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not the capital</li>
+      <li>Is a colony</li>
+      <li>Is Under Colonization: <strong>no</strong></li>
+      <li>Is owned by Target "klingon empire"</li>
+      <li><strong>None of these:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Boreth Planet</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Khitomer Planet</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Rura Penthe</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Planet Qunos</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Narendra 3</li></ul></li>
+        <li>Target "planetChoice1" exists AND Is the same as Target "planetChoice1"</li>
+        <li>Target "planetChoice2" exists AND Is the same as Target "planetChoice2"</li>
+        <li>Target "planetChoice3" exists AND Is the same as Target "planetChoice3"</li>
+        <li>Target "planetChoice4" exists AND Is the same as Target "planetChoice4"</li></ul></li></ul></li>
+    <li>Remember this as target <em>"planetChoice5"</em></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set planet flag <em>"planetChoice5"</em> (3 days)</li></ul></li></ul></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not the capital</li>
+      <li>Is a colony</li>
+      <li>Is Under Colonization: <strong>no</strong></li>
+      <li>Is owned by Target "klingon empire"</li>
+      <li><strong>None of these:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Boreth Planet</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Khitomer Planet</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Rura Penthe</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Planet Qunos</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Narendra 3</li></ul></li>
+        <li>Target "planetChoice1" exists AND Is the same as Target "planetChoice1"</li>
+        <li>Target "planetChoice2" exists AND Is the same as Target "planetChoice2"</li>
+        <li>Target "planetChoice3" exists AND Is the same as Target "planetChoice3"</li>
+        <li>Target "planetChoice4" exists AND Is the same as Target "planetChoice4"</li>
+        <li>Target "planetChoice5" exists AND Is the same as Target "planetChoice5"</li></ul></li></ul></li>
+    <li>Remember this as target <em>"planetChoice6"</em></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set planet flag <em>"planetChoice6"</em> (3 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (8)</h2>
+
+<ol>
+<li>[planetChoice1.GetName].</li>
+<li>[planetChoice2.GetName].</li>
+<li>[planetChoice3.GetName].</li>
+<li>[planetChoice4.GetName].</li>
+<li>[planetChoice6.GetName].</li>
+<li>[planetChoice5.GetName].</li>
+<li>Back.</li>
+<li>Close channel.</li>
+</ol>
+
+<h2>Option 1 of 8: [planetChoice1.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.101.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "planetChoice1" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "planetChoice1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Great House</strong></li></ul></li>
+  <li>Set country flag <em>"extantHouse"</em> (2 days)</li>
+  <li>Set country flag <em>"great_house_ignore"</em> (30 days)</li></ul></li>
+<li>Set country flag <em>"gainedPlanet"</em> (720 days)</li>
+<li><strong>Target "planetChoice1":</strong><ul>
+  <li><strong>The planet:</strong><ul>
+    <li>Set planet flag <em>"new_house_planet"</em> (2 days)</li></ul></li>
+  <li><strong>Carrier Event:</strong><ul>
+    <li>Id: STH Klingon Mechanics New.108</li>
+    <li><code>days = 1</code></li></ul></li></ul></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_house_granted_stewardship"</em> towards Target "klingon empire"</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: New House Planet</li></ul></li></ul></li>
+  <li>Transfer ownership to: Target "factionCountryTemp"</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+    <li><strong>Random Agreement:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as Target "klingon empire"</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+      <li>+20 Add Loyalty</li></ul></li></ul></li>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li><strong>Settings:</strong><ul>
+        <li>Spawn Debris: <strong>no</strong></li>
+        <li>Is Boss: <strong>no</strong></li></ul></li>
+      <li><strong>Name:</strong><ul>
+        <li>Key: $1$ Shipyard</li>
+        <li>Variable String: \[FactionCountryTemp.GetName]</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Transfer ownership to: Target "factionCountryTemp"</li>
+        <li>Set fleet flag <em>"great_house_shipyard"</em></li>
+        <li>Set fleet flag <em>"great_house:"</em></li>
+        <li><em>@event_target = true</em></li>
+        <li><code>planetChoice1 = true</code></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: Shipyard</li>
+          <li>Random Existing Design: Great House Starbase</li>
+          <li>Graphical Culture: Klingon</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li><strong>Set Location:</strong><ul>
+          <li><strong>Target:</strong> event_target:planetChoice1</li></ul></li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html">STH_klingon_mechanics_new.400</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>Blocked</strong> if Country flag <em>"gainedPlanet"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>extantHouse</code>, <code>gainedPlanet</code>, <code>great_house:</code>, <code>great_house_ignore</code>, <code>great_house_shipyard</code>, <code>new_house_planet</code></p>
+
+<h2>Option 2 of 8: [planetChoice2.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.101.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "planetChoice2" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "planetChoice2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Set country flag <em>"gainedPlanet"</em> (720 days)</li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Great House</strong></li></ul></li>
+  <li>Set country flag <em>"extantHouse"</em> (2 days)</li>
+  <li>Set country flag <em>"great_house_ignore"</em> (30 days)</li></ul></li>
+<li><strong>Target "planetChoice2":</strong><ul>
+  <li><strong>The planet:</strong><ul>
+    <li>Set planet flag <em>"new_house_planet"</em> (2 days)</li></ul></li>
+  <li><strong>Carrier Event:</strong><ul>
+    <li>Id: STH Klingon Mechanics New.108</li>
+    <li><code>days = 1</code></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: New House Planet</li></ul></li>
+  <li>Transfer ownership to: Target "factionCountryTemp"</li></ul></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_house_granted_stewardship"</em> towards Target "klingon empire"</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+    <li><strong>Random Agreement:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as Target "klingon empire"</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+      <li>+45 Add Loyalty</li></ul></li></ul></li></ul></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Is Boss: <strong>no</strong></li></ul></li>
+    <li><strong>Name:</strong><ul>
+      <li>Key: $1$ Shipyard</li>
+      <li>Variable String: \[FactionCountryTemp.GetName]</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "factionCountryTemp"</li>
+      <li>Set fleet flag <em>"great_house_shipyard"</em></li>
+      <li>Set fleet flag <em>"great_house:"</em></li>
+      <li><em>@event_target = true</em></li>
+      <li><code>planetChoice2 = true</code></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Shipyard</li>
+        <li>Random Existing Design: Great House Starbase</li>
+        <li>Graphical Culture: Klingon</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:planetChoice2</li>
+        <li>+25 Distance</li>
+        <li>+100 Angle</li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html">STH_klingon_mechanics_new.400</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>Blocked</strong> if Country flag <em>"gainedPlanet"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>extantHouse</code>, <code>gainedPlanet</code>, <code>great_house:</code>, <code>great_house_ignore</code>, <code>great_house_shipyard</code>, <code>new_house_planet</code></p>
+
+<h2>Option 3 of 8: [planetChoice3.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.101.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "planetChoice3" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "planetChoice3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Great House</strong></li></ul></li>
+  <li>Set country flag <em>"extantHouse"</em> (2 days)</li>
+  <li>Set country flag <em>"great_house_ignore"</em> (30 days)</li></ul></li>
+<li>Set country flag <em>"gainedPlanet"</em> (720 days)</li>
+<li><strong>Target "planetChoice3":</strong><ul>
+  <li>Set planet flag <em>"new_house_planet"</em> (2 days)</li>
+  <li><strong>Carrier Event:</strong><ul>
+    <li>Id: STH Klingon Mechanics New.108</li>
+    <li><code>days = 1</code></li></ul></li></ul></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_house_granted_stewardship"</em> towards Target "klingon empire"</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: New House Planet</li></ul></li>
+  <li>Transfer ownership to: Target "factionCountryTemp"</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+    <li><strong>Random Agreement:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as Target "klingon empire"</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+      <li>+45 Add Loyalty</li></ul></li></ul></li></ul></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Is Boss: <strong>no</strong></li></ul></li>
+    <li><strong>Name:</strong><ul>
+      <li>Key: $1$ Shipyard</li>
+      <li>Variable String: \[FactionCountryTemp.GetName]</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "factionCountryTemp"</li>
+      <li>Set fleet flag <em>"great_house_shipyard"</em></li>
+      <li>Set fleet flag <em>"great_house:"</em></li>
+      <li><em>@event_target = true</em></li>
+      <li><code>planetChoice3 = true</code></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Shipyard</li>
+        <li>Random Existing Design: Great House Starbase</li>
+        <li>Graphical Culture: Klingon</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:planetChoice3</li>
+        <li>+90 Distance</li>
+        <li>+290 Angle</li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html">STH_klingon_mechanics_new.400</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>Blocked</strong> if Country flag <em>"gainedPlanet"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>extantHouse</code>, <code>gainedPlanet</code>, <code>great_house:</code>, <code>great_house_ignore</code>, <code>great_house_shipyard</code>, <code>new_house_planet</code></p>
+
+<h2>Option 4 of 8: [planetChoice4.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.101.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "planetChoice4" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "planetChoice4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Great House</strong></li></ul></li>
+  <li>Set country flag <em>"extantHouse"</em> (2 days)</li>
+  <li>Set country flag <em>"great_house_ignore"</em> (30 days)</li></ul></li>
+<li>Set country flag <em>"gainedPlanet"</em> (720 days)</li>
+<li><strong>Target "planetChoice4":</strong><ul>
+  <li>Set planet flag <em>"new_house_planet"</em> (2 days)</li>
+  <li><strong>Carrier Event:</strong><ul>
+    <li>Id: STH Klingon Mechanics New.108</li>
+    <li><code>days = 1</code></li></ul></li></ul></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_house_granted_stewardship"</em> towards Target "klingon empire"</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: New House Planet</li></ul></li>
+  <li>Transfer ownership to: Target "factionCountryTemp"</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+    <li><strong>Random Agreement:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as Target "klingon empire"</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+      <li>+45 Add Loyalty</li></ul></li></ul></li></ul></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Is Boss: <strong>no</strong></li></ul></li>
+    <li><strong>Name:</strong><ul>
+      <li>Key: $1$ Shipyard</li>
+      <li>Variable String: \[FactionCountryTemp.GetName]</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "factionCountryTemp"</li>
+      <li>Set fleet flag <em>"great_house_shipyard"</em></li>
+      <li>Set fleet flag <em>"great_house:"</em></li>
+      <li><em>@event_target = true</em></li>
+      <li><code>planetChoice4 = true</code></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Shipyard</li>
+        <li>Random Existing Design: Great House Starbase</li>
+        <li>Graphical Culture: Klingon</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:planetChoice4</li>
+        <li>+10 Distance</li>
+        <li>+300 Angle</li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html">STH_klingon_mechanics_new.400</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>Blocked</strong> if Country flag <em>"gainedPlanet"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>extantHouse</code>, <code>gainedPlanet</code>, <code>great_house:</code>, <code>great_house_ignore</code>, <code>great_house_shipyard</code>, <code>new_house_planet</code></p>
+
+<h2>Option 5 of 8: [planetChoice6.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.101.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "planetChoice5" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "planetChoice5" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Set country flag <em>"gainedPlanet"</em> (720 days)</li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Great House</strong></li></ul></li>
+  <li>Set country flag <em>"extantHouse"</em> (2 days)</li>
+  <li>Set country flag <em>"great_house_ignore"</em> (30 days)</li></ul></li>
+<li><strong>Target "planetChoice5":</strong><ul>
+  <li>Set planet flag <em>"new_house_planet"</em> (2 days)</li>
+  <li><strong>Carrier Event:</strong><ul>
+    <li>Id: STH Klingon Mechanics New.108</li>
+    <li><code>days = 1</code></li></ul></li></ul></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_house_granted_stewardship"</em> towards Target "klingon empire"</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: New House Planet</li></ul></li>
+  <li>Transfer ownership to: Target "factionCountryTemp"</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+    <li><strong>Random Agreement:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as Target "klingon empire"</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+      <li>+45 Add Loyalty</li></ul></li></ul></li></ul></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Is Boss: <strong>no</strong></li></ul></li>
+    <li><strong>Name:</strong><ul>
+      <li>Key: $1$ Shipyard</li>
+      <li>Variable String: \[FactionCountryTemp.GetName]</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "factionCountryTemp"</li>
+      <li>Set fleet flag <em>"great_house_shipyard"</em></li>
+      <li>Set fleet flag <em>"great_house:"</em></li>
+      <li><em>@event_target = true</em></li>
+      <li><code>planetChoice5 = true</code></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Shipyard</li>
+        <li>Random Existing Design: Great House Starbase</li>
+        <li>Graphical Culture: Klingon</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:planetChoice5</li>
+        <li>+110 Distance</li>
+        <li>+45 Angle</li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html">STH_klingon_mechanics_new.400</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>Blocked</strong> if Country flag <em>"gainedPlanet"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>extantHouse</code>, <code>gainedPlanet</code>, <code>great_house:</code>, <code>great_house_ignore</code>, <code>great_house_shipyard</code>, <code>new_house_planet</code></p>
+
+<h2>Option 6 of 8: [planetChoice5.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.101.g</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "planetChoice6" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "planetChoice6" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Set country flag <em>"gainedPlanet"</em> (720 days)</li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Great House</strong></li></ul></li>
+  <li>Set country flag <em>"extantHouse"</em> (2 days)</li>
+  <li>Set country flag <em>"great_house_ignore"</em> (30 days)</li></ul></li>
+<li><strong>Target "planetChoice6":</strong><ul>
+  <li>Set planet flag <em>"new_house_planet"</em> (2 days)</li>
+  <li><strong>Carrier Event:</strong><ul>
+    <li>Id: STH Klingon Mechanics New.108</li>
+    <li><code>days = 1</code></li></ul></li></ul></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_house_granted_stewardship"</em> towards Target "klingon empire"</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: New House Planet</li></ul></li></ul></li>
+  <li>Transfer ownership to: Target "factionCountryTemp"</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+    <li><strong>Random Agreement:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as Target "klingon empire"</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "factionCountryTemp"</li></ul></li></ul></li>
+      <li>+45 Add Loyalty</li></ul></li></ul></li></ul></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Is Boss: <strong>no</strong></li></ul></li>
+    <li><strong>Name:</strong><ul>
+      <li>Key: $1$ Shipyard</li>
+      <li>Variable String: \[FactionCountryTemp.GetName]</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "factionCountryTemp"</li>
+      <li>Set fleet flag <em>"great_house_shipyard"</em></li>
+      <li>Set fleet flag <em>"great_house:"</em></li>
+      <li><em>@event_target = true</em></li>
+      <li><code>planetChoice6 = true</code></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Shipyard</li>
+        <li>Random Existing Design: Great House Starbase</li>
+        <li>Graphical Culture: Klingon</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:planetChoice6</li>
+        <li>+25 Distance</li>
+        <li>+190 Angle</li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html">STH_klingon_mechanics_new.400</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>Blocked</strong> if Country flag <em>"gainedPlanet"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>extantHouse</code>, <code>gainedPlanet</code>, <code>great_house:</code>, <code>great_house_ignore</code>, <code>great_house_shipyard</code>, <code>new_house_planet</code></p>
+
+<h2>Option 7 of 8: Back.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.103.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">STH_klingon_mechanics_new.100</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">The [Root.GetName]</a> (<code>STH_klingon_mechanics_new.100</code>)</li>
+</ul>
+
+<h2>Option 8 of 8: Close channel.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.100.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"factionCountryTemp"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"factionCountryTemp"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.1.html"><code>STH_klingon_mechanics_new.1</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">The [Root.GetName]</a> (<code>STH_klingon_mechanics_new.100</code>) - via option 1 "Grant administration of a planet."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">The [Root.GetName]</a> (<code>STH_klingon_mechanics_new.100</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a> - from option 1, option 2, option 3, option 4, option 5, option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 46 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.html">Planet Administration</a> (<code>STH_klingon_mechanics_new.101</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>extantHouse</code>, <code>gainedPlanet</code>, <code>great_house:</code>, <code>great_house_ignore</code>, <code>great_house_shipyard</code>, <code>new_house_planet</code>, <code>planetChoice1</code>, <code>planetChoice2</code>, <code>planetChoice3</code>, <code>planetChoice4</code>, <code>planetChoice5</code>, <code>planetChoice6</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

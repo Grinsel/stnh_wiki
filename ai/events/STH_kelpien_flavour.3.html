@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Sound of Thunder - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Sound of Thunder</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_kelpien_flavour.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-kelpien-flavour.html">Events &gt; STH_kelpien_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_kelpien_flavour&amp;selectedEvent=STH_kelpien_flavour.3">https://www.stnewhorizons.org/events.html?namespace=STH_kelpien_flavour&amp;selectedEvent=STH_kelpien_flavour.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_kelpien_flavour</code> (faction: generic, category: misc, 35 events)</li>
+<li><strong>Title:</strong> The Sound of Thunder (text key <code>STH_kelpien_flavour.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_kelpien_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Greetings and thank you for taking the time to listen to our plea for help, we, the Kelpien Tribes have spent too long living in a state of perpetual fear under the Watchful eye of the Ba'ul. My people are ritually sacrificed as part of the 'Great Balance', but this appears to be just another ruse by the Ba'ul to enslave and kill our people. We know that one of our brothers, a Kelpien named Saru escaped with you some years ago, so we know that you are aware of our plight. We only ask for a chance to free ourselves.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"Kelpien_Leader_Recruited"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Greetings and thank you for taking the time to listen to our plea for help, we, the Kelpien Tribes have spent too long living in a state of perpetual fear under the Watchful eye of the Ba'ul. My people are ritually sacrificed as part of the 'Great Balance', but this appears to be just another ruse by the Ba'ul to enslave and kill our people. We hope this message reaches you and that you can sympathise with our plight, all we ask for a chance to free ourselves.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"Kelpien_Leader_Recruited"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Species:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Remember this as target <em>"kelpianSpecies"</em></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Yes, we have met Saru.</li>
+<li>Please tell us your version of events.</li>
+<li>What would you have us do?</li>
+<li>What is it you want, Veruul?</li>
+<li>What do you want from us?</li>
+<li>We should hear from the Ba'ul High Council.</li>
+</ol>
+
+<h2>Option 1 of 6: Yes, we have met Saru.</h2>
+
+<p>Button text key: <code>STH_kelpien_flavour.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"Kelpien_Leader_Recruited"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We hope that he is safe and well with you.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 6: Please tell us your version of events.</h2>
+
+<p>Button text key: <code>STH_kelpien_flavour.3.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> The Ba'ul have us locked into the Great Balance for the good of the ecosystem, when our time comes we are called forth and ritually killed. This has dominated our way of life for too long now.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 6: What would you have us do?</h2>
+
+<p>Button text key: <code>STH_kelpien_flavour.3.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We know the Ba'ul have far greater weapons than we do, all we wish for is a fair chance to gain our freedom without getting irradicated by the advanced weapons they own. We have obtained some Ba'ul technology, so all we ask for is a level playing field.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 4 of 6: What is it you want, Veruul?</h2>
+
+<p>Button text key: <code>STH_kelpien_flavour.3.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We know the Ba'ul have far greater weapons than we do, all we wish for is a fair chance to gain our freedom without getting irradicated by the advanced weapons they own. We have obtained some Ba'ul technology so we do not require much from your Empire.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 5 of 6: What do you want from us?</h2>
+
+<p>Button text key: <code>STH_kelpien_flavour.3.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> The Ba'ul have greater weaponary than us, and could easily wipe us out on mass, all we wish for is a fair chance to gain our freedom without getting irradicated by the advanced weapons they own. We have obtained some Ba'ul technology, all we need is a chance.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 6 of 6: We should hear from the Ba'ul High Council.</h2>
+
+<p>Button text key: <code>STH_kelpien_flavour.3.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.4.html">STH_kelpien_flavour.4</a> after 3 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.4.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.4</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.2.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.2</code>) - via option 1 "Answer the hail."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.4.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.4</code>) - from option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 14.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">Manage Member World</a> (<code>theFederation.1201</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.50.html">The Barzan Wormhole</a> (<code>STH_warpcapable.50</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.5.html">Warp-Capable Species Contact</a> (<code>STH_warpcapable.5</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.2.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.2</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.3.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.3</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

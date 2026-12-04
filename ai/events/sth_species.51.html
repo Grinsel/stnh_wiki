@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_species.51 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_species.51.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_species.51</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_species.51</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-species.html">Events &gt; sth_species</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_species&amp;selectedEvent=sth_species.51">https://www.stnewhorizons.org/events.html?namespace=sth_species&amp;selectedEvent=sth_species.51</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_species</code> (faction: generic, category: misc, 15 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_species_mechanics.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"sth_species_pop_ethics_backfill_dirty"</em> is set</li>
+<li>Global flag <em>"sth_global_ethics_off"</em> is set OR Global flag <em>"sth_global_ethics_ai_off"</em> is set</li>
+<li>Is a normal country</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remove country flag <em>"sth_species_pop_ethics_backfill_dirty"</em></li>
+<li>Set country flag <em>"sth_species_pop_ethics_backfill_cooldown"</em> (90 days)</li>
+<li><strong>Every Owned Pop Group:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Not:</strong> Pop Group Has Any Ethic:</li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Authoritarian</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Authoritarian</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Fanatic Authoritarian</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Fanatic Authoritarian</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Authoritarian</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Authoritarian</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Authoritarian</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Authoritarian</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Egalitarian</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Egalitarian</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Egalitarian</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Egalitarian</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Egalitarian</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Egalitarian</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Fanatic Egalitarian</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Fanatic Egalitarian</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Xenophile</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is Fanatic Xenophile: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Xenophile</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Xenophile</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is Fanatic Xenophile: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Xenophile</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Fanatic Xenophile</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Fanatic Xenophile</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Xenophobe</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Xenophobe</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Xenophobe</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Xenophobe</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Fanatic Xenophobe</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Fanatic Xenophobe</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Spiritualist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Spiritualist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Spiritualist</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Spiritualist</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Spiritualist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Spiritualist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Fanatic Spiritualist</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Fanatic Spiritualist</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Materialist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Materialist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Materialist</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Materialist</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Materialist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Materialist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Fanatic Materialist</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Fanatic Materialist</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Militarist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Militarist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Militarist</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Militarist</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Militarist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Militarist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Fanatic Militarist</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Fanatic Militarist</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Pacifist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Pacifist</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Pacifist</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Pacifist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Fanatic Pacifist</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Fanatic Pacifist</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 100</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Fanatic Collectivist</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Fanatic Collectivist</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Fanatic Collectivist</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 100</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Psionic Consensus</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Psionic Consensus</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Psionic Consensus</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has <strong>Cybernetic Consensus</strong> ethic</li></ul></li></ul></li>
+      <li><strong>Pop Force Add Ethic:</strong><ul>
+        <li>Ethic: Cybernetic Consensus</li>
+        <li>+1 Percentage</li></ul></li>
+      <li>Set Pop Group Flag: Cybernetic Consensus</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_monthly_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_species_pop_ethics_backfill_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

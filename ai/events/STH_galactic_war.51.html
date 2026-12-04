@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Suspicious Activities within the Cardassian Union - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.51.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Suspicious Activities within the Cardassian Union</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.51</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.51">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.51</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> Suspicious Activities within the Cardassian Union (text key <code>STH_galactic_war.51.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Qapla' my Chancellor, I bring you news of great importance to the safely of our glorious Empire. For many months now I have had my suspicions about those miserable petaQ governing that pathetic excuse for an empire, the Cardassians.</p>
+
+<p>However now I have proof that they have been infiltrated by the Dominion's Changelings as part of prelude to an invasion of the Alpha and Beta Quadrants. For the safely of the Empire I emplore you to strike and wipe the changeling filth from this side of the wormhole.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Hero: <strong>no</strong></li>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+  <li>Set leader flag <em>"klingon_cardassian_leader_01"</em></li>
+  <li>Remember this globally as target <em>"klingon_cardassian_leader_01"</em></li>
+  <li>+500 Add Experience</li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>What evidence do you bring with you?</li>
+<li>Demand the Cardassians surrender their leadership.</li>
+<li>Dismiss the idea.</li>
+</ol>
+
+<h2>Option 1 of 3: What evidence do you bring with you?</h2>
+
+<p>Button text key: <code>STH_galactic_war.51.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> My officers have secured blood samples from their leaders and it confirms they are not who they claim to be.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 3: Demand the Cardassians surrender their leadership.</h2>
+
+<p>Button text key: <code>STH_galactic_war.51.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.52.html">STH_galactic_war.52</a> after 3 days</li>
+  <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "klingon empire"</li></ul></li>
+<li><strong>Add Trust:</strong><ul>
+  <li><code>amount = -100</code></li>
+  <li>Who: Event Target:Cardassian Union</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.52.html">Incoming Message from Q'onoS</a> (<code>STH_galactic_war.52</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Dismiss the idea.</h2>
+
+<p>Button text key: <code>STH_galactic_war.51.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>33:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.55.html">STH_galactic_war.55</a> after 30 days (random delay up to 5 days)</li></ul></li>
+    <li><strong>33:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.56.html">STH_galactic_war.56</a> after 30 days (random delay up to 5 days)</li></ul></li>
+    <li><strong>33:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.57.html">STH_galactic_war.57</a> after 30 days (random delay up to 5 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.55.html">Fleet destroyed by renegade warrior</a> (<code>STH_galactic_war.55</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.56.html">Cowardly attack on [klingon_bombed_planet.GetName]</a> (<code>STH_galactic_war.56</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.57.html">Ship Sabotaged</a> (<code>STH_galactic_war.57</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.50.html"><code>STH_galactic_war.50</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.52.html">Incoming Message from Q'onoS</a> (<code>STH_galactic_war.52</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.55.html">Fleet destroyed by renegade warrior</a> (<code>STH_galactic_war.55</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.56.html">Cowardly attack on [klingon_bombed_planet.GetName]</a> (<code>STH_galactic_war.56</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.57.html">Ship Sabotaged</a> (<code>STH_galactic_war.57</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 21.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.html"><code>STH_dominion_story.323</code></a></li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.html">Passage through the wormhole granted</a> (<code>STH_dominion_story.305</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.html">A Time to Stand</a> (<code>STH_dominion_story.306</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.html">Tal Shiar Report</a> (<code>STH_dominion_story.230</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.244.html">Jem'Hadar Ambushed Defeated</a> (<code>STH_dominion_story.244</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.224.html">Contact from the Cardassian Union</a> (<code>STH_dominion_story.224</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.225.html">Contact from The Dominion</a> (<code>STH_dominion_story.225</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.502.html">[Root.Capital.GetName] Will Rise Again</a> (<code>STH_cardassian_story.502</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.501.html">[From.GetName] Interests</a> (<code>STH_cardassian_story.501</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.500.html">[Root.Capital.GetName] Will Rise Again</a> (<code>STH_cardassian_story.500</code>)</li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.0.html"><code>STH_cardassian_story.0</code></a></li>
+<li>depth 20: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.52.html">Incoming Message from Q'onoS</a> (<code>STH_galactic_war.52</code>)</li>
+<li>depth 21: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.51.html">Suspicious Activities within the Cardassian Union</a> (<code>STH_galactic_war.51</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>klingon_cardassian_leader_01</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Iconian Gateway - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_iconian_dig_site.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Iconian Gateway</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_iconian_dig_site.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-site-iconia-probe.html">Events &gt; STH_site_iconia_probe</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&amp;selectedEvent=sth_iconian_dig_site.5">https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&amp;selectedEvent=sth_iconian_dig_site.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_site_iconia_probe</code> (faction: generic, category: misc, 52 events)</li>
+<li><strong>Title:</strong> Iconian Gateway (text key <code>sth_iconian_dig_site.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_iconianGateway</code> (<a href="https://www.stnewhorizons.org/pictures/iconianGateway.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_generic_dig_sites.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Leader.GetName] has managed to uncover what is known as an 'Iconian gateway', a large arch like structure capable of transportation across the entire galaxy.</p>
+
+<p>Physically the gateway appears literally as a 'door' through which was the destination. According to the data recovered, the gateway network used to span the galaxy and allowed the Iconians to travel throughout the galaxy without the use of starships and was the primary means through which they controlled their vast empire, earning them a reputation among their primitive subject peoples as 'Demons of Air and Darkness'.</p>
+
+<p>[Leader.GetName] reports that further study of the gateway should now be possible and, when we understand the technology better, a site could be constructed on this planet to utilise the gateway itself.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Site Progress Locked: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>An excellent find.</li>
+</ol>
+
+<h2>Option 1 of 1: An excellent find.</h2>
+
+<p>Button text key: <code>sth_iconian_dig_site.5.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Large Scaling Research Reward:</strong><ul>
+    <li>Research Type: Physics Research</li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Huge Fixed Artifacts Reward: <strong>yes</strong></li></ul></li>
+<li><strong>The source -&gt; The planet:</strong><ul>
+  <li>Add deposit: <strong>Iconian Gateway</strong></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Site Progress Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

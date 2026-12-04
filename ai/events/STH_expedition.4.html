@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Where no man has gone before - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition.4.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Where no man has gone before</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition.4</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition.html">Events &gt; STH_expedition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition&amp;selectedEvent=STH_expedition.4">https://www.stnewhorizons.org/events.html?namespace=STH_expedition&amp;selectedEvent=STH_expedition.4</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition</code> (faction: generic, category: misc, 31 events)</li>
+<li><strong>Title:</strong> Where no man has gone before (text key <code>STH_expedition.4.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>starfleettng_room</code> (<a href="https://www.stnewhorizons.org/pictures/starfleettng_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The deep space exploration mission is ready to begin, the ship and crew will be unavailable throughout the duration of the three year event. Proceed when ready.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The fleet:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Remember this as target <em>"expo_leader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Send expedition 1 into deep space.</li>
+<li>Send expedition 2 to journey to uncharted space.</li>
+<li>Commission expedition 3 to head to new territories.</li>
+<li>Begin a Heroic Expedition.</li>
+<li>End all Expeditions.</li>
+<li>Cancel the mission.</li>
+</ol>
+
+<h2>Option 1 of 6: Send expedition 1 into deep space.</h2>
+
+<p>Button text key: <code>STH_expedition.4.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"sth_expedition_recalled"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Energy Credits -1000, Trained Officers -20</li>
+  <li><strong>Start Situation:</strong><ul>
+    <li>Type: Expedition: To Boldly Go</li>
+    <li><strong>Target:</strong> root.owner</li></ul></li></ul></li>
+<li><strong>The fleet:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Gain trait: <strong>On an Expedition</strong></li>
+    <li>Set leader flag <em>"sth_expedition_leader_1"</em></li>
+    <li>Remember this globally as target <em>"sth_expedition_leader_1"</em></li></ul></li></ul></li>
+<li><strong>The root scope:</strong><ul>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Remember this as target <em>"sth_expedition_ship_1"</em></li>
+    <li>Set ship flag <em>"sth_expedition_ship_1"</em></li>
+    <li><strong>The fleet:</strong><ul>
+      <li>Set fleet flag <em>"sth_expedition_fleet_1"</em></li>
+      <li>Set Event Locked: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_expedition_fleet_1</code>, <code>sth_expedition_leader_1</code>, <code>sth_expedition_ship_1</code></p>
+
+<h2>Option 2 of 6: Send expedition 2 to journey to uncharted space.</h2>
+
+<p>Button text key: <code>STH_expedition.4.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"sth_expedition_recalled"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Energy Credits -1000, Trained Officers -20</li>
+  <li><strong>Start Situation:</strong><ul>
+    <li>Type: Expedition: To Boldly Go</li>
+    <li><strong>Target:</strong> root.owner</li></ul></li></ul></li>
+<li><strong>The fleet:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Gain trait: <strong>On an Expedition</strong></li>
+    <li>Set leader flag <em>"sth_expedition_leader_2"</em></li>
+    <li>Remember this globally as target <em>"sth_expedition_leader_2"</em></li></ul></li></ul></li>
+<li><strong>The root scope:</strong><ul>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Remember this as target <em>"sth_expedition_ship_2"</em></li>
+    <li>Set ship flag <em>"sth_expedition_ship_2"</em></li>
+    <li><strong>The fleet:</strong><ul>
+      <li>Set fleet flag <em>"sth_expedition_fleet_2"</em></li>
+      <li>Set Event Locked: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_expedition_fleet_2</code>, <code>sth_expedition_leader_2</code>, <code>sth_expedition_ship_2</code></p>
+
+<h2>Option 3 of 6: Commission expedition 3 to head to new territories.</h2>
+
+<p>Button text key: <code>STH_expedition.4.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"sth_expedition_recalled"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Energy Credits -1000, Trained Officers -20</li>
+  <li><strong>Start Situation:</strong><ul>
+    <li>Type: Expedition: To Boldly Go</li>
+    <li><strong>Target:</strong> root.owner</li></ul></li></ul></li>
+<li><strong>The fleet:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Gain trait: <strong>On an Expedition</strong></li>
+    <li>Set leader flag <em>"sth_expedition_leader_3"</em></li>
+    <li>Remember this globally as target <em>"sth_expedition_leader_3"</em></li></ul></li></ul></li>
+<li><strong>The root scope:</strong><ul>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Remember this as target <em>"sth_expedition_ship_3"</em></li>
+    <li>Set ship flag <em>"sth_expedition_ship_3"</em></li>
+    <li><strong>The fleet:</strong><ul>
+      <li>Set fleet flag <em>"sth_expedition_fleet_3"</em></li>
+      <li>Set Event Locked: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_expedition_fleet_3</code>, <code>sth_expedition_leader_3</code>, <code>sth_expedition_ship_3</code></p>
+
+<h2>Option 4 of 6: Begin a Heroic Expedition.</h2>
+
+<p>Button text key: <code>STH_expedition.4.g</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Is Hero: <strong>yes</strong></li></ul></li>
+  <li><strong>Not:</strong> Country flag <em>"sth_expedition_recalled"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Flagship Expedition: To Boldly Go</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Energy Credits -1000, Trained Officers -20</li>
+  <li><strong>Start Situation:</strong><ul>
+    <li>Type: Flagship Expedition: To Boldly Go</li>
+    <li><strong>Target:</strong> root.owner</li></ul></li></ul></li>
+<li>Set ship flag <em>"sth_expedition_hero_ship"</em></li>
+<li><strong>The fleet:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Gain trait: <strong>On an Expedition</strong></li>
+    <li>Set leader flag <em>"sth_expedition_hero_Leader_1"</em></li>
+    <li>Remember this globally as target <em>"sth_expedition_hero_Leader_1"</em></li></ul></li></ul></li>
+<li><strong>The root scope:</strong><ul>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Remember this as target <em>"sth_expedition_hero_fleet"</em></li>
+    <li>Set ship flag <em>"sth_expedition_hero_fleet"</em></li>
+    <li><strong>The fleet:</strong><ul>
+      <li>Set fleet flag <em>"sth_expedition_hero_fleet"</em></li>
+      <li>Set Event Locked: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_expedition_hero_fleet</code>, <code>sth_expedition_hero_Leader_1</code>, <code>sth_expedition_hero_ship</code></p>
+
+<h2>Option 5 of 6: End all Expeditions.</h2>
+
+<p>Button text key: <code>STH_expedition.4.f</code></p>
+
+<p><strong>Tooltip:</strong> <em>All expeditions that are active will return home within the year.</em> (key <code>STH_expedition.4.f.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Flagship Expedition: To Boldly Go</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.5001.html">STH_expedition.5001</a> after 360 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition.5001.html">Recall Expeditions</a> (<code>STH_expedition.5001</code>)</li>
+</ul>
+
+<h2>Option 6 of 6: Cancel the mission.</h2>
+
+<p>Button text key: <code>STH_expedition.4.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"sth_expedition_reject"</em> (360 days)</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_expedition_reject</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition.5001.html">Recall Expeditions</a> (<code>STH_expedition.5001</code>) - from option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.0.html"><code>STH_expedition.0</code></a>; this event is at depth 4.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.0.html"><code>STH_expedition.0</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.1.html">A new 3 year mission awaits</a> (<code>STH_expedition.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.2.html">Send a ship to prepare</a> (<code>STH_expedition.2</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.5001.html">Recall Expeditions</a> (<code>STH_expedition.5001</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2000.html">Where no man has gone before</a> (<code>STH_expedition_4.2000</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.1001.html">Where no man has gone before</a> (<code>STH_expedition.1001</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.4.html">Where no man has gone before</a> (<code>STH_expedition.4</code>) &lt;- <strong>this event</strong></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.5000.html"><code>STH_expedition.5000</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_expedition_fleet_1</code>, <code>sth_expedition_fleet_2</code>, <code>sth_expedition_fleet_3</code>, <code>sth_expedition_hero_fleet</code>, <code>sth_expedition_hero_Leader_1</code>, <code>sth_expedition_hero_ship</code>, <code>sth_expedition_leader_1</code>, <code>sth_expedition_leader_2</code>, <code>sth_expedition_leader_3</code>, <code>sth_expedition_reject</code>, <code>sth_expedition_ship_1</code>, <code>sth_expedition_ship_2</code>, <code>sth_expedition_ship_3</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

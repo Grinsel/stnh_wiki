@@ -1,0 +1,1001 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_hero_leader.10 (part 2 of 6) - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_hero_leader.10 (part 2 of 6)</h1>
+
+<p>Continuation of <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.html">STH_hero_leader.10</a>. Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-2.html">2</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-3.html">3</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-4.html">4</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-5.html">5</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-6.html">6</a></p>
+
+<h2>Immediate Effects (continued)</h2>
+
+<ul>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:BetazoidSpecies</li>
+    <li>Name: Deanna Troi</li>
+    <li>Gender: Female</li>
+    <li>+21 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Ethic: Xenophile</li>
+    <li>Custom Catch Phrase: I never met a chocolate I didn't like.</li>
+    <li>Custom Description: Deanna Troi, was born on Betazed to a Betazoid mother and human father, gifting her with empathic abilities that allowed her to become one of the best councillors and diplomatic officers in the fleet.</li>
+    <li>Background Planet: Event Target:BetazedPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Counselor</li>
+      <li>Trait: Expertise: Psionics</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"deannatroi"</em></li>
+      <li>Change Leader Portrait: Deanna Troi</li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Starfleet Recruit</li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2336</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"d_troi_spawned"</em></li>
+  <li><em>Log: "Deanna Spawned"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Target "humanBetazoidSpecies" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Random Pool Leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader flag <em>"deannatroi"</em> is set</li></ul></li>
+      <li>Change Species: Event Target:BetazoidSpecies</li>
+      <li>Change Leader Portrait: Deanna Troi</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 8</li>
+  <li>Country flag <em>"terra_prime"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li>Target "terraPrime" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Daniel Greaves</li>
+    <li>Gender: Male</li>
+    <li>+35 Set Age</li>
+    <li>+4 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Ruthless</li>
+      <li>Trait: Aggressive</li>
+      <li>Trait: Hero</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Leader Portrait: Daniel Greaves</li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"danielgreaves"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 240</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"tamarian_unity"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li>Target "tamarianSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"kayshon_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: General</li>
+    <li>Species: Event Target:TamarianSpecies</li>
+    <li>Name: Kayshon</li>
+    <li>Gender: Male</li>
+    <li>+27 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Defender</li>
+      <li>Trait: Careful</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"kayshon"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"kayshon_spawned"</em></li>
+  <li><em>Log: "Kayshon Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 223</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"aurelian_parliaments"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Avian</strong></li></ul></li></ul></li>
+  <li>Target "aurelianSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"migleemo_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:AurelianSpecies</li>
+    <li>Name: Gabers Migleemo</li>
+    <li>Gender: Male</li>
+    <li>+37 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Counselor</li>
+      <li>Trait: Careful</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"migleemo"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharMigleemo</li>
+      <li>Change Background Job: Starfleet Recruit</li></ul></li></ul></li>
+  <li>Set country flag <em>"migleemo_spawned"</em></li>
+  <li><em>Log: "Dr Migleemo Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 75</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"andorian_empire"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li>Target "andorianSpecies" exists</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"shukar_spawned"</em> is set</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"shukar"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:AndorianSpecies</li>
+    <li>Name: Shukar</li>
+    <li>Gender: Male</li>
+    <li>+24 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:AndoriaPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Eager</li>
+      <li>Trait: Fleet Logistician</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"shukar"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"shukar_spawned"</em></li>
+  <li><em>Log: "Shukar Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 81</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"andorian_empire"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li>Target "andorianSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"shras_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:AndorianSpecies</li>
+    <li>Name: Shras Endilev</li>
+    <li>Gender: Male</li>
+    <li>+23 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:AndoriaPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Architectural Interest</li>
+      <li>Trait: Diplomat</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"shras"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"shras_spawned"</em></li>
+  <li><em>Log: "Shras Endilev Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 102</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"andorian_empire"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li>Target "aenarSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"hemmer_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:AenarSpecies</li>
+    <li>Name: Hemmer</li>
+    <li>Gender: Male</li>
+    <li>+33 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:AndoriaPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Miracle Worker</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"hemmer"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Chief Supply Officer</li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"Hemmer"</em></li></ul></li>
+  <li>Set country flag <em>"hemmer_spawned"</em></li>
+  <li><em>Log: "Hemmer Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 106</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"andorian_empire"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li>Target "andorianSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"thelin_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:AndorianSpecies</li>
+    <li>Name: Thelin Th'Valrass</li>
+    <li>Gender: Male</li>
+    <li>+24 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Eager</li>
+      <li>Trait: Fleet Logistician</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"thelin"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"thelin_spawned"</em></li>
+  <li><em>Log: "Thelin th'Valrass Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 175</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"andorian_empire"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li>Target "acamarianSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"marouk_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:AcamarianSpecies</li>
+    <li>Name: Marouk</li>
+    <li>Gender: Female</li>
+    <li>+26 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Diplomat</li>
+      <li>Trait: Iron Fist</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"marouk"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"marouk_spawned"</em></li>
+  <li><em>Log: "Marouk Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 181</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"zakdorn_alliance"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li>Target "zakdornSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"sirnakolrami_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:AcamarianSpecies</li>
+    <li>Name: Marouk</li>
+    <li>Gender: Female</li>
+    <li>+26 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Diplomat</li>
+      <li>Trait: Iron Fist</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"marouk"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"sirnakolrami_spawned"</em></li>
+  <li><em>Log: "Kolrami Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 171</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"zakdorn_alliance"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li>Target "zakdornSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"klimdokachin_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:ZakdornSpecies</li>
+    <li>Name: Klim Dokachin</li>
+    <li>Gender: Male</li>
+    <li>+34 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Retired Fleet Officer</li>
+      <li>Trait: Righteous</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"klimdokachin"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"klimdokachin_spawned"</em></li>
+  <li><em>Log: "Dokachin Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 115</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"caitian_union"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Felinoid</strong></li></ul></li></ul></li>
+  <li>Target "caitianSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"shibolenemress_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:CaitianSpecies</li>
+    <li>Name: Shibolene M'Ress</li>
+    <li>Gender: Female</li>
+    <li>+21 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:CaitPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Carefree</li>
+      <li>Trait: Roamer</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"shibolenemress"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"shibolenemress_spawned"</em></li>
+  <li><em>Log: "MRess Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 90</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"xahean_council"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li>Target "xaheanSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"disco_po_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:XaheanSpecies</li>
+    <li>Name: Me Hani Ika Hali Ka Po</li>
+    <li>Gender: Female</li>
+    <li>+23 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Background Planet: Event Target:XaheaPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Intellectual</li>
+      <li>Trait: Spark of Genius</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"disco_po"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"disco_po_spawned"</em></li>
+  <li><em>Log: "Po Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 223</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li>Target "ferengiSpecies" exists</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"nog_spawned"</em> is set</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"nog"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Nog</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:FerenginarPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Scout</li>
+      <li>Trait: Nervous</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"nog"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Starfleet Recruit</li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Change Leader Portrait: CharNog</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2353</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"nog_spawned"</em></li>
+  <li><em>Log: "Nog Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 170</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li>Target "ferengiSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"ishka_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Ishka</li>
+    <li>Gender: Female</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:FerenginarPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Trading Background</li>
+      <li>Trait: Agrarian Upbringing</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"ishka"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li></ul></li></ul></li>
+  <li>Set country flag <em>"ishka_spawned"</em></li>
+  <li><em>Log: "Moogie Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 201</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li>Target "ferengiSpecies" exists</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"quark_spawned"</em> is set</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"quark"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Quark</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Background Ethic: Materialist</li>
+    <li>Custom Catch Phrase: Every once in a while, declare peace. It confuses the hell out of your enemies.</li>
+    <li>Custom Description: Quark was born on Ferenginar to Keldar and Ishka; he had one younger brother, Rom.</li>
+    <li>Background Planet: Event Target:FerenginarPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Trading Background</li>
+      <li>Trait: Energy Tycoon</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2333</li></ul></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"quark"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Ship Chef</li>
+      <li>Change Leader Portrait: CharQuark</li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li></ul></li></ul></li>
+  <li>Set country flag <em>"quark_spawned"</em></li>
+  <li><em>Log: "Quark Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 205</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li>Target "ferengiSpecies" exists</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"rom_spawned"</em> is set</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"rom"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Rom</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Background Ethic: Materialist</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:FerenginarPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Eager</li>
+      <li>Trait: Expertise: Computing</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2336</li></ul></li>
+      <li>Set leader flag <em>"stengineer"</em></li>
+      <li>Set leader flag <em>"rom"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Change Leader Portrait: CharRom</li></ul></li></ul></li>
+  <li>Set country flag <em>"rom_spawned"</em></li>
+  <li><em>Log: "Rom Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 110</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+      <li>Is Member World: <strong>yes</strong></li></ul></li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+  <li>Target "ferengiSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"zek_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Zek</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+3 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:FerenginarPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Energy Tycoon</li>
+      <li>Trait: Resilient</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"zek"</em></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharZek</li></ul></li></ul></li>
+  <li>Set country flag <em>"zek_spawned"</em></li>
+  <li><em>Log: "Zek Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 2</li>
+  <li>Country flag <em>"tellarian_technocracy"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Group:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "tellariteSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TellariteSpecies</li>
+    <li>Name: Gral</li>
+    <li>Gender: Male</li>
+    <li>+50 Set Age</li>
+    <li>+3 Skill</li>
+    <li>Background Planet: Event Target:TellarPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Wall Builder</li>
+      <li>Trait: Retired Fleet Officer</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"tellargral"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharGral</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 60</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"tellarian_technocracy"</em> is set</li>
+    <li>Is Member World: <strong>yes</strong></li></ul></li>
+  <li><strong>Any Owned Pop Group:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "tellariteSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"tellargav_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TellariteSpecies</li>
+    <li>Name: Gav</li>
+    <li>Gender: Male</li>
+    <li>+24 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Fortifier</li>
+      <li>Trait: Decisive Action</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"tellargav"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Change Leader Portrait: CharGav</li></ul></li></ul></li>
+  <li>Set country flag <em>"tellargav_spawned"</em></li>
+  <li><em>Log: "Gav Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 85</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"tellarian_technocracy"</em> is set</li>
+    <li>Is Member World: <strong>yes</strong></li></ul></li>
+  <li><strong>Any Owned Pop Group:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "tellariteSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"tellargorch_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:TellariteSpecies</li>
+    <li>Name: Gorch</li>
+    <li>Gender: Male</li>
+    <li>+26 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:TellarPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Aggressive</li>
+      <li>Trait: Eager</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"tellargorch"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"tellargorch_spawned"</em></li>
+  <li><em>Log: "Gorch Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: more than 30</li>
+  <li>Years passed: fewer than 89</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"trill_republic"</em> is set</li>
+    <li>Is Member World: <strong>yes</strong></li></ul></li>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"dax"</em> is set</li></ul></li></ul></li>
+  <li><strong>Not:</strong> Country flag <em>"leladax_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Lela Dax</li>
+    <li>Gender: Female</li>
+    <li>+80 Set Age</li>
+    <li>+5 Skill</li>
+    <li>Background Planet: Event Target:TrillPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Righteous</li>
+      <li>Trait: Dax Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"leladax"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Change Leader Portrait: CharLelaDax</li></ul></li></ul></li>
+  <li>Set country flag <em>"leladax_spawned"</em></li>
+  <li><em>Log: "Lela Dax Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 90</li>
+  <li>Years passed: fewer than 179</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"terran_empire"</em> is set</li>
+    <li>Country flag <em>"confederacy_of_earth"</em> is set</li></ul></li>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"dax"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Tobin Dax</li>
+    <li>Gender: Male</li>
+    <li>+31 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:TrillPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Engineer</li>
+      <li>Trait: Dax Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"tobindax"</em></li>
+      <li>Set leader flag <em>"stengineer"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Researcher</li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li></ul></li></ul></li>
+  <li>Set country flag <em>"tobindax_spawned"</em></li>
+  <li><em>Log: "Tobin Dax Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 180</li>
+  <li>Years passed: fewer than 210</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"trill_republic"</em> is set</li>
+    <li>Is Member World: <strong>yes</strong></li></ul></li>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"dax"</em> is set</li></ul></li></ul></li>
+  <li><strong>Not:</strong> Country flag <em>"emonydax_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Emony Dax</li>
+    <li>Gender: Female</li>
+    <li>+32 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Renowned Athlete</li>
+      <li>Trait: Dax Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"emonydax"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li></ul></li></ul></li>
+  <li>Set country flag <em>"emonydax_spawned"</em></li>
+  <li><em>Log: "Emony Dax Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 90</li>
+  <li>Years passed: fewer than 179</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"trill_republic"</em> is set</li>
+    <li>Is Member World: <strong>yes</strong></li></ul></li>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"kahn"</em> is set</li></ul></li></ul></li>
+  <li><strong>Not:</strong> Country flag <em>"nilanikahn_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Nilani Kahn</li>
+    <li>Gender: Female</li>
+    <li>+30 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>yes</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Joined Trill</li>
+      <li>Trait: Kahn Symbiont</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"nilanikahn"</em></li>
+      <li>Set leader flag <em>"kahn"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li></ul></li></ul></li>
+  <li>Set country flag <em>"nilanikahn_spawned"</em></li>
+  <li><em>Log: "Nilani Kahn Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 201</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"trill_republic"</em> is set</li>
+    <li>Is Member World: <strong>yes</strong></li></ul></li>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"amanijoula_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Aman Ijoula</li>
+    <li>Gender: Female</li>
+    <li>+26 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>yes</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"amanijoula"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"amanijoula_spawned"</em></li>
+  <li><em>Log: "Ijoula Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 45</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"trill_republic"</em> is set</li>
+    <li>Is Member World: <strong>yes</strong></li></ul></li>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"darzenodan_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Darzen Odan</li>
+    <li>Gender: Female</li>
+    <li>+21 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>yes</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Odan Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"darzenodan"</em></li>
+      <li>Set leader flag <em>"odan"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"darzenodan_spawned"</em></li>
+  <li><em>Log: "Darzen Odan Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 135</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"trill_republic"</em> is set</li>
+    <li>Is Member World: <strong>yes</strong></li></ul></li>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"darzenodan_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Selena Cyl</li>
+    <li>Gender: Female</li>
+    <li>+18 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>yes</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Wizkid</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"selencyl"</em></li>
+      <li>Set leader flag <em>"cyl"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"darzenodan_spawned"</em></li>
+  <li><em>Log: "Selen Cyl Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 221</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"trill_republic"</em> is set</li>
+    <li>Is Member World: <strong>yes</strong></li></ul></li>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"orionegard_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Orione Gard</li>
+    <li>Gender: Male</li>
+    <li>+28 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>yes</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"orionegard"</em></li>
+      <li>Set leader flag <em>"gard"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"orionegard_spawned"</em></li>
+  <li><em>Log: "Orione Gard Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 50</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"trill_republic"</em> is set</li>
+    <li>Is Member World: <strong>yes</strong></li></ul></li>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"kashatal_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Karsha Tal</li>
+    <li>Gender: Female</li>
+    <li>+19 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>yes</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Joined Trill</li>
+      <li>Trait: Tal Symbiont</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"kashatal"</em></li>
+      <li>Set leader flag <em>"tal"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"kashatal_spawned"</em></li>
+  <li><em>Log: "Karsha Tal Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 245</li>
+  <li>Is Any Starfleet Empire: <strong>yes</strong></li>
+  <li>Target "orionSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"tendi_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:OrionSpecies</li>
+    <li>Name: D'Vana Tendi</li>
+    <li>Gender: Female</li>
+    <li>+26 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:OrionPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: The Dog</li>
+      <li>Trait: Crime Family</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"tendi"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharTendi</li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Set leader flag <em>"crime_family_known"</em></li></ul></li></ul></li>
+  <li>Set country flag <em>"tendi_spawned"</em></li>
+  <li><em>Log: "Tendi Spawned"</em></li></ul></li>
+</ul>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-2.html">2</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-3.html">3</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-4.html">4</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-5.html">5</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-6.html">6</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

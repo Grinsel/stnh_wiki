@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Imperium Declares Us "Galactic Crisis" - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/crisis.4106.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Imperium Declares Us "Galactic Crisis"</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>crisis.4106</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/crisis.html">Events &gt; crisis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=crisis&amp;selectedEvent=crisis.4106">https://www.stnewhorizons.org/events.html?namespace=crisis&amp;selectedEvent=crisis.4106</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>crisis</code> (faction: generic, category: crisis, 23 events)</li>
+<li><strong>Title:</strong> Imperium Declares Us "Galactic Crisis" (text key <code>crisis.4106.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_crisis_declared</code> (<a href="https://www.stnewhorizons.org/pictures/crisis_declared.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_crisis_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Recognizing the threat we pose, the wretched members of the Galactic Imperium have passed a resolution condemning our actions and declaring us a "crisis of galactic proportions." In a rare moment of Imperial unity, the members of the Imperium have all joined forces and declared war on us.</p>
+
+<p>Under the leadership of the [gal_emperor.GetRulerTitle], their fleets are assembling to launch an attack on our territory. The battle for the galaxy has begun.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is homicidal OR Has ascension perk <strong>The Weak will Perish</strong></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The [gal_emperor.GetRulerTitle] and their corrupt lackeys in the Imperial Senate have passed a resolution declaring us a "crisis" and a "threat to all sapient life." In light of these absurds allegations, a state of total war now exists between the [Root.GetName] and the entirety of the Galactic Imperium.</p>
+
+<p>This war will continue until either us or the Imperium have been utterly destroyed... or they repeal the resolution.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is not homicidal</li>
+<li><strong>Not:</strong> Has ascension perk <strong>The Weak will Perish</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Playable Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Galactic Emperor: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"gal_emperor"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>This will be glorious.</li>
+<li>This is madness!</li>
+</ol>
+
+<h2>Option 1 of 2: This will be glorious.</h2>
+
+<p>Button text key: <code>crisis.4105.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is homicidal OR Has ascension perk <strong>The Weak will Perish</strong></li>
+</ul>
+
+<h2>Option 2 of 2: This is madness!</h2>
+
+<p>Button text key: <code>crisis.4105.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is not homicidal</li>
+<li><strong>Not:</strong> Has ascension perk <strong>The Weak will Perish</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Republic of Hope - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Republic of Hope</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tng_mu.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tng-mu.html">Events &gt; STH_tng_mu</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tng_mu&amp;selectedEvent=STH_tng_mu.5">https://www.stnewhorizons.org/events.html?namespace=STH_tng_mu&amp;selectedEvent=STH_tng_mu.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tng_mu</code> (faction: generic, category: misc, 12 events)</li>
+<li><strong>Title:</strong> Republic of Hope (text key <code>STH_tng_mu.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tng_mu_scenario_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have lived too long under the oppression of the Terrans and our freedom came at a terrible price, but with the Terran Empire in ruins now is our chance to form our republic, a republic free from those who seek to oppress us.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the ruler</li></ul></li>
+  <li>Remember this as target <em>"coh_ruler"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"sarek"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:VulcanSpecies</li>
+    <li>Name: Sarek</li>
+    <li>Gender: Male</li>
+    <li>+55 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Intellectual</li>
+      <li>Trait: Righteous</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Leader Portrait: CharMirrorSarek</li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"sarek"</em></li>
+      <li>Legend Hero Recruit Message: <strong>yes</strong></li>
+      <li><strong>Change Leader Birthday2:</strong><ul>
+        <li>BIRTHDAY: 2165</li></ul></li>
+      <li>Remember this globally as target <em>"sarekLeader"</em></li></ul></li></ul></li></ul></li>
+<li>Assign leader: Target "sarekLeader"</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Relocate to Vulcan.</li>
+<li>Relocate to Andoria.</li>
+<li>Relocate to Tellar.</li>
+</ol>
+
+<h2>Option 1 of 3: Relocate to Vulcan.</h2>
+
+<p>Button text key: <code>STH_tng_mu.5.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Rename to <strong>"Republic Of Hope"</strong></li>
+<li>Set Empire Name: Republic Of Hope</li>
+<li>Remember this globally as target <em>"coalition_of_hope"</em></li>
+<li><strong>Change Country Flag:</strong><ul>
+  <li><strong>Icon:</strong><ul>
+    <li>Category: Trek</li>
+    <li>File: Coalition Of Hope.Dds</li></ul></li>
+  <li><strong>Background:</strong><ul>
+    <li>Category: Backgrounds</li>
+    <li>File: 00 Solid.Dds</li></ul></li>
+  <li><strong>Colors:</strong><ul>
+    <li>blue</li>
+    <li>blue</li>
+    <li>null</li>
+    <li>null</li></ul></li></ul></li>
+<li>Set Graphical Culture: Coalition Of Hope 01</li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Patrol Frigate Blueprints</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Destroyer Blueprints</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Cruiser Blueprints</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Battlecruiser Blueprints</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li>Set country flag <em>"coalition_of_hope"</em></li>
+<li>Set country flag <em>"coalition_of_hope_tng"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"andorian_rebellion"</em> is set OR Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"vulcan_high_command"</em> is set OR Country flag <em>"vulcan_rebellion"</em> is set</li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"coalition_of_hope_tng"</em> is set</li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"tellarian_technocracy"</em> is set OR Country flag <em>"tellarian_rebellion"</em> is set</li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Vulcan</li></ul></li>
+  <li>Set Capital: <strong>yes</strong></li></ul></li>
+<li>Apply modifier <strong>"TNG Era Major Empire"</strong> for -1 days</li>
+<li>Establish Communications No Message: Event Target:Terran Empire</li>
+<li>Establish Communications No Message: Event Target:Klingon Cardassian Alliance</li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Ad Leonis</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Create Starbase:</strong><ul>
+      <li>Size: Outpost</li>
+      <li>Owner: Revent Target:Coalition Of Hope</li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Deposit For: Mining Station</li>
+        <li>Has Mining Station: <strong>no</strong></li></ul></li>
+      <li><strong>Create Mining Station:</strong><ul>
+        <li>Owner: Event Target:Coalition Of Hope</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Set Surveyed:</strong><ul>
+        <li>Surveyed: <strong>yes</strong></li>
+        <li>Surveyor: Event Target:Coalition Of Hope</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 3</code></li>
+<li><strong>More likely (x10000)</strong> if<ul>
+  <li>Country flag <em>"vulcan_high_command"</em> is set OR Country flag <em>"vulcan_rebellion"</em> is set OR Country flag <em>"coalition_of_hope_tng"</em> is set</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>coalition_of_hope</code>, <code>coalition_of_hope_tng</code></p>
+
+<h2>Option 2 of 3: Relocate to Andoria.</h2>
+
+<p>Button text key: <code>STH_tng_mu.5.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Rename to <strong>"Republic Of Hope"</strong></li>
+<li>Set Empire Name: Republic Of Hope</li>
+<li>Remember this globally as target <em>"coalition_of_hope"</em></li>
+<li><strong>Change Country Flag:</strong><ul>
+  <li><strong>Icon:</strong><ul>
+    <li>Category: Trek</li>
+    <li>File: Coalition Of Hope.Dds</li></ul></li>
+  <li><strong>Background:</strong><ul>
+    <li>Category: Backgrounds</li>
+    <li>File: 00 Solid.Dds</li></ul></li>
+  <li><strong>Colors:</strong><ul>
+    <li>blue</li>
+    <li>blue</li>
+    <li>null</li>
+    <li>null</li></ul></li></ul></li>
+<li>Set Graphical Culture: Coalition Of Hope 01</li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Patrol Frigate Blueprints</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Destroyer Blueprints</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Cruiser Blueprints</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Battlecruiser Blueprints</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li>Set country flag <em>"coalition_of_hope"</em></li>
+<li>Set country flag <em>"coalition_of_hope_tng"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"andorian_rebellion"</em> is set OR Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"vulcan_high_command"</em> is set OR Country flag <em>"vulcan_rebellion"</em> is set</li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"coalition_of_hope_tng"</em> is set</li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"tellarian_technocracy"</em> is set OR Country flag <em>"tellarian_rebellion"</em> is set</li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Andoria</li></ul></li>
+  <li>Set Capital: <strong>yes</strong></li></ul></li>
+<li>Apply modifier <strong>"TNG Era Major Empire"</strong> for -1 days</li>
+<li>Establish Communications No Message: Event Target:Terran Empire</li>
+<li>Establish Communications No Message: Event Target:Klingon Cardassian Alliance</li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Ad Leonis</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Create Starbase:</strong><ul>
+      <li>Size: Outpost</li>
+      <li>Owner: Revent Target:Coalition Of Hope</li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Deposit For: Mining Station</li>
+        <li>Has Mining Station: <strong>no</strong></li></ul></li>
+      <li><strong>Create Mining Station:</strong><ul>
+        <li>Owner: Event Target:Coalition Of Hope</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Set Surveyed:</strong><ul>
+        <li>Surveyed: <strong>yes</strong></li>
+        <li>Surveyor: Event Target:Coalition Of Hope</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>More likely (x10000)</strong> if<ul>
+  <li>Country flag <em>"andorian_empire"</em> is set OR Country flag <em>"andorian_rebellion"</em> is set</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>coalition_of_hope</code>, <code>coalition_of_hope_tng</code></p>
+
+<h2>Option 3 of 3: Relocate to Tellar.</h2>
+
+<p>Button text key: <code>STH_tng_mu.5.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Rename to <strong>"Republic Of Hope"</strong></li>
+<li>Set Empire Name: Republic Of Hope</li>
+<li>Remember this globally as target <em>"coalition_of_hope"</em></li>
+<li><strong>Change Country Flag:</strong><ul>
+  <li><strong>Icon:</strong><ul>
+    <li>Category: Trek</li>
+    <li>File: Coalition Of Hope.Dds</li></ul></li>
+  <li><strong>Background:</strong><ul>
+    <li>Category: Backgrounds</li>
+    <li>File: 00 Solid.Dds</li></ul></li>
+  <li><strong>Colors:</strong><ul>
+    <li>blue</li>
+    <li>blue</li>
+    <li>null</li>
+    <li>null</li></ul></li></ul></li>
+<li>Set Graphical Culture: Coalition Of Hope 01</li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Patrol Frigate Blueprints</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Destroyer Blueprints</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Cruiser Blueprints</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Battlecruiser Blueprints</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li>Set country flag <em>"coalition_of_hope"</em></li>
+<li>Set country flag <em>"coalition_of_hope_tng"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"andorian_rebellion"</em> is set OR Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"vulcan_high_command"</em> is set OR Country flag <em>"vulcan_rebellion"</em> is set</li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"coalition_of_hope_tng"</em> is set</li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"tellarian_technocracy"</em> is set OR Country flag <em>"tellarian_rebellion"</em> is set</li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li>Transfer ownership to: Target "coalition of hope"</li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Tellar</li></ul></li>
+  <li>Set Capital: <strong>yes</strong></li></ul></li>
+<li>Apply modifier <strong>"TNG Era Major Empire"</strong> for -1 days</li>
+<li>Establish Communications No Message: Event Target:Terran Empire</li>
+<li>Establish Communications No Message: Event Target:Klingon Cardassian Alliance</li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Ad Leonis</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Create Starbase:</strong><ul>
+      <li>Size: Outpost</li>
+      <li>Owner: Revent Target:Coalition Of Hope</li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Deposit For: Mining Station</li>
+        <li>Has Mining Station: <strong>no</strong></li></ul></li>
+      <li><strong>Create Mining Station:</strong><ul>
+        <li>Owner: Event Target:Coalition Of Hope</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Set Surveyed:</strong><ul>
+        <li>Surveyed: <strong>yes</strong></li>
+        <li>Surveyor: Event Target:Coalition Of Hope</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>More likely (x10000)</strong> if<ul>
+  <li>Country flag <em>"tellarian_technocracy"</em> is set OR Country flag <em>"tellarian_rebellion"</em> is set</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>coalition_of_hope</code>, <code>coalition_of_hope_tng</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>coalition_of_hope</code>, <code>coalition_of_hope_tng</code>, <code>fixPortrait</code>, <code>sarek</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

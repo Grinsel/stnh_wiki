@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>High Aspirations - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.42.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>High Aspirations</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_event.42</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.html">Events &gt; STH_MirrorUniverse_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.42">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.42</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_event</code> (faction: mirror, category: misc, 98 events)</li>
+<li><strong>Title:</strong> High Aspirations (text key <code>STH_MirrorUniverse_event.42.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_defiant_earth</code> (<a href="https://www.stnewhorizons.org/pictures/defiant_earth.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Although [Root.GetLeaderName] disobeyed direct orders by going straight to [coalition_of_hope.Capital.GetName] instead of taking the Defiant back to Earth to be studied, the Admiralty and even the [terran_empire.GetRulerTitle] are extremely pleased with the good results. [Root.Owner.GetCaptainTitle] [Root.GetLeaderName] has been granted command of the Defiant and has been ordered to return to Earth to be officially congratulated and for the Defiant to be studied. [Root.GetLeaderName] feels that they have made far better decisions than the leadership of the [terran_empire.GetName] and Imperial Starfleet Command.</p>
+
+<p>With the power of the Defiant and the backing of the other fleet commanders, [Root.GetLeaderName] could return to Earth and become the next ruler of the [terran_empire.GetName]...</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "coalition of hope":</strong><ul>
+  <li><strong>Every Controlled Fleet:</strong><ul>
+    <li>Destroy Fleet: This</li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Random Owned Pop Group:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>Not:</strong> Is the same species as The root scope -&gt; The owner</li></ul></li>
+      <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+    <li><strong>Create Pop Group:</strong><ul>
+      <li>Species: Root.Owner</li></ul></li>
+    <li>Transfer ownership to: The root scope -&gt; The owner</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Follow orders...</li>
+<li>Take over the Empire!</li>
+</ol>
+
+<h2>Option 1 of 2: Follow orders...</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.42.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Study the Defiant</li>
+    <li>Location: Event Target:Terran Empire.Capital Scope</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Take over the Empire!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.42.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Take over the Empire</li>
+    <li>Location: Event Target:Terran Empire.Capital Scope</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.41.html">Rebellion Crushed</a> (<code>STH_MirrorUniverse_event.41</code>) - via option 1 "Victory is ours!"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.41.html">Rebellion Crushed</a> (<code>STH_MirrorUniverse_event.41</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.41.html">Rebellion Crushed</a> (<code>STH_MirrorUniverse_event.41</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.42.html">High Aspirations</a> (<code>STH_MirrorUniverse_event.42</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

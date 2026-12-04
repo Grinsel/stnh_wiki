@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Live Prey - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/jobs/gorn_livestock.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Live Prey</h1>
+
+<ul>
+<li><strong>Type:</strong> Job</li>
+<li><strong>ID:</strong> <code>gorn_livestock</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/jobs/groups/worker.html">Jobs &gt; worker</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=gorn_livestock">https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=gorn_livestock</a></li>
+</ul>
+
+<h2>Info</h2>
+
+<ul>
+<li><strong>Category:</strong> <code>worker</code></li>
+<li><strong>Capped by Modifier:</strong> No</li>
+<li><strong>Icon:</strong> <code>job_gorn_livestock</code></li>
+<li><strong>File:</strong> <code>STH_event_jobs.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Slaves of the Gorn, used as live prey for their young or breeding sacs to host their hatchlings. A terrible fate for anyone.</p>
+
+<h2>Resources</h2>
+
+<p>What this job produces and consumes:</p>
+
+<ul>
+<li>Category: Livestock</li>
+<li><strong>Upkeep:</strong><ul>
+  <li>-0.1 Food</li></ul></li>
+<li><strong>Produces:</strong><ul>
+  <li>+0.5 Alloys</li>
+  <li>+1 Energy Credits</li>
+  <li>+1 Supplies</li></ul></li>
+</ul>
+
+<h2>Resource links</h2>
+
+<p>How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):</p>
+
+<ul>
+<li><strong>Produces:</strong> <a href="https://www.stnewhorizons.org/ai/resources/alloys.html">Alloys</a> (<code>alloys</code>) +0.5, <a href="https://www.stnewhorizons.org/ai/resources/consumer_goods.html">Supplies</a> (<code>consumer_goods</code>) +1, <a href="https://www.stnewhorizons.org/ai/resources/energy.html">Energy Credits</a> (<code>energy</code>) +1</li>
+<li><strong>Upkeep:</strong> <a href="https://www.stnewhorizons.org/ai/resources/food.html">Food</a> (<code>food</code>) --0.1</li>
+</ul>
+
+<h2>Modifiers</h2>
+
+<ul>
+<li><strong>Triggered Planet Modifier:</strong><ul>
+  <li><strong>Potential:</strong><ul>
+    <li>The owner exists</li>
+    <li><strong>The owner:</strong><ul>
+      <li>Country flag <em>"gorn_empire"</em> is set</li></ul></li>
+    <li>The planet -&gt; Growing Species exists</li>
+    <li><strong>The planet -&gt; Growing Species:</strong><ul>
+      <li>Has trait <strong>Reptilian</strong></li></ul></li></ul></li>
+  <li><strong>Modifier:</strong><ul>
+    <li>+33% Pop Growth</li></ul></li></ul></li>
+</ul>
+
+<h2>Possible (pre-triggers)</h2>
+
+<p>Basic conditions a pop must meet to take this job (<code>possible_pre_triggers</code>):</p>
+
+<ul>
+<li>Is enslaved</li>
+</ul>
+
+<h2>Possible</h2>
+
+<p>Further conditions for a pop to work this job (<code>possible</code>):</p>
+
+<ul>
+<li>Is organic</li>
+<li>The owner exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"gorn_empire"</em> is set</li></ul></li>
+<li>Is Robotic Species: <strong>no</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has trait <strong>Reptilian</strong></li>
+  <li>Has trait <strong>Assimilated</strong></li>
+  <li>Has trait <strong>Holographic Lifeform</strong></li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>Has Citizenship Type:</strong><ul>
+    <li>Type: Slaves</li></ul></li>
+  <li><strong>Has Slavery Type:</strong><ul>
+    <li>Type: Indentured Servitude</li></ul></li>
+  <li><strong>Has Slavery Type:</strong><ul>
+    <li>Type: Livestock</li></ul></li></ul></li>
+</ul>
+
+<h2>Weight</h2>
+
+<p>How strongly pops are drawn to this job (<code>weight</code>):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li><strong>Blocked</strong> if Is Robotic Species:</li>
+<li><strong>More likely (x100)</strong> if Is enslaved</li>
+</ul>
+
+<h2>Provided by (1)</h2>
+
+<p>Buildings, districts and deposits whose modifiers add this job (<code>job_gorn_livestock_add</code>):</p>
+
+<h3>Buildings (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_harvesting_gorn_1.html">Gorn Harvesting Compounds</a> (<code>building_harvesting_gorn_1</code>): +500 (planet modifier)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/jobs/index.html">Jobs index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

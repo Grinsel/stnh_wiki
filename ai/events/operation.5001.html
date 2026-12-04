@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Contact Re-Established - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.5001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Contact Re-Established</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.5001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5001">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Contact Re-Established (text key <code>operation.5001.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our efforts proved successful - contact with our operatives has been restored. Spymaster [fromfrom.spynetwork.leader.GetName] is already working to review the monitoring procedures [fromfrom.spynetwork.leader.GetHeShe] [fromfrom.spynetwork.leader.GetHasHave] in place for work in the [fromfrom.target.GetName].</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source's source exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source's source -&gt; Spynetwork:</strong><ul>
+  <li>+10 Add Spy Network Level</li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Good.</li>
+</ol>
+
+<h2>Option 1 of 1: Good.</h2>
+
+<p>Button text key: <code>GOOD</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5000.html">Contact Lost</a> (<code>operation.5000</code>) - via option 1 "Find our operatives.", option 3 "Call in our local Asset."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/operation.5000.html">Contact Lost</a> (<code>operation.5000</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/operation.5001.html">Contact Re-Established</a> (<code>operation.5001</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

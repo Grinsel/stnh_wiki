@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Worf, New Hero graduates - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2044.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Worf, New Hero graduates</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_story.2044</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.html">Events &gt; STH_klingon_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.2044">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.2044</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_story</code> (faction: klingon, category: story, 88 events)</li>
+<li><strong>Title:</strong> Worf, New Hero graduates (text key <code>STH_klingon_story.2044.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingon_ship</code> (<a href="https://www.stnewhorizons.org/pictures/klingon.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[rescueCountry.GetTitle] [rescueCountry.GetLeaderName] after completing his training and proving himself multiples times, the new Klingon officer is ready to join our ranks as a heroic admiral. This is a glorious day for the empire as the son of Mogh joins the battle.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "STH_klingon_story.2044 - Worf Choice"</em></li>
+<li>Set country flag <em>"Worf_Leader_Recruited"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Welcome Worf.</li>
+</ol>
+
+<h2>Option 1 of 1: Welcome Worf.</h2>
+
+<p>Button text key: <code>STH_klingon_story.2044.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:KlingonSpecies</li>
+  <li>Name: Worf</li>
+  <li>Gender: Male</li>
+  <li>+25 Set Age</li>
+  <li>+2 Skill</li>
+  <li>Background Ethic: Militarist</li>
+  <li>Custom Description: Worf son of Mogh, of the Klingon House of Martok, of the Human family Rozhenko; mate to K'Ehleyr, father to Alexander Rozhenko, and husband to Jadzia Dax; Starfleet officer and soldier of the Empire; bane of the House of Duras; slayer of Gowron.</li>
+  <li>Custom Catch Phrase: Today is a good day to die.</li>
+  <li>Background Planet: Event Target:QunosPlanet</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Security Chief</li>
+    <li>Trait: Expertise: Military Theory</li>
+    <li>Trait: Hero</li>
+    <li>Trait: House of Mogh</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"leader_klingon_house_mogh"</em></li>
+    <li>Set leader flag <em>"worfLeader"</em></li>
+    <li>Set leader flag <em>"sthero1"</em></li>
+    <li>Change Leader Portrait: CharWorfKDF</li>
+    <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_klingon_house_mogh</code>, <code>sthero1</code>, <code>worfLeader</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2042.html">Potential new recruit</a> (<code>STH_klingon_story.2042</code>) - via option 1 "Sponsor the application."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2019.html">Khitomer: Aid delivered successfully</a> (<code>STH_klingon_story.2019</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2019.html">Khitomer: Aid delivered successfully</a> (<code>STH_klingon_story.2019</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2041.html">Potential new recruit</a> (<code>STH_klingon_story.2041</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2042.html">Potential new recruit</a> (<code>STH_klingon_story.2042</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2043.html">Worf, New Hero graduates</a> (<code>STH_klingon_story.2043</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2044.html">Worf, New Hero graduates</a> (<code>STH_klingon_story.2044</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>leader_klingon_house_mogh</code>, <code>sthero1</code>, <code>Worf_Leader_Recruited</code>, <code>worfLeader</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

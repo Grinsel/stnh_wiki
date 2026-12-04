@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_borg.6009 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg.6009.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_borg.6009</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg.6009</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg.html">Events &gt; STH_borg</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.6009">https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.6009</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg</code> (faction: borg, category: misc, 98 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_borg_mechanics_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Is Variable Set: Borg Cube Assembly Progress</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"borg_cube_assembly_3"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set variable <em>"borg_cube_assembly_progress"</em> = 15</li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"borg_cube_assembly_2"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set variable <em>"borg_cube_assembly_progress"</em> = 10</li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"borg_cube_assembly_1"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set variable <em>"borg_cube_assembly_progress"</em> = 5</li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Set variable <em>"borg_cube_assembly_progress"</em> = 0</li></ul></li></ul></li>
+<li>Remove country flag <em>"borg_ship_cube_started"</em></li>
+<li>Remove country flag <em>"borg_cube_assembly_1"</em></li>
+<li>Remove country flag <em>"borg_cube_assembly_2"</em></li>
+<li>Remove country flag <em>"borg_cube_assembly_3"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Is Large Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set variable <em>"borg_cube_assembly_progress"</em> = 4</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set variable <em>"borg_cube_assembly_progress"</em> = 2</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Set variable <em>"borg_cube_assembly_progress"</em> = 1</li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Destroy Ship: THIS</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set variable <em>"borg_cube_assembly_progress"</em> = 0</li>
+  <li>Set country flag <em>"borg_cube_assembly_4"</em> (360 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6004.html">STH_borg.6004</a> after 30 days (random delay up to 10 days)</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Set country flag <em>"borg_ship_cube_started"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"borg_cube_assembly_3"</em></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"borg_cube_assembly_2"</em></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"borg_cube_assembly_1"</em></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entries shown above as "[object Object]" (the wiki's readable view cannot display these values):</p>
+
+<pre><code>if = {
+    limit = {
+        check_variable = {
+            which = borg_cube_assembly_progress
+            value &gt;= 20
+        }
+    }
+    set_variable = {
+        which = borg_cube_assembly_progress
+        value = 0
+    }
+    set_timed_country_flag = {
+        flag = borg_cube_assembly_4
+        days = 360
+    }
+    country_event = {
+        id = STH_borg.6004
+        days = 30
+        random = 10
+    }
+}
+else = {
+    set_country_flag = borg_ship_cube_started
+    if = {
+        limit = {
+            check_variable = {
+                which = borg_cube_assembly_progress
+                value &gt;= 15
+            }
+        }
+        set_country_flag = borg_cube_assembly_3
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = borg_cube_assembly_progress
+                value &gt;= 10
+            }
+        }
+        set_country_flag = borg_cube_assembly_2
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = borg_cube_assembly_progress
+                value &gt;= 5
+            }
+        }
+        set_country_flag = borg_cube_assembly_1
+    }
+}</code></pre>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.6001.html">Hostile vessel captured</a> (<code>STH_borg.6001</code>) - via option 4 "Finish construction of new Cube.", option 5 "Continue construction of new Cube. Completion draws near.", option 6 "Continue construction of new Cube.", option 7 "Prepare for construction of a Cube.", option 8 "Prepare for construction of a Cube."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.6004.html">Cube ready for deployment</a> (<code>STH_borg.6004</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_borg_situation.20.html"><code>sth_borg_situation.20</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_borg_situation.20.html"><code>sth_borg_situation.20</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6001.html">Hostile vessel captured</a> (<code>STH_borg.6001</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6002.html">Vessel has been assimilated</a> (<code>STH_borg.6002</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.60020.html">Vessel has been assimilated</a> (<code>STH_borg.60020</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.60021.html">Vessel has been assimilated</a> (<code>STH_borg.60021</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6009.html"><code>STH_borg.6009</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6004.html">Cube ready for deployment</a> (<code>STH_borg.6004</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.7051.html">[This.GetName] Under Assimilation</a> (<code>STH_borg.7051</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.7050.html"><code>STH_borg.7050</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.7052.html">[This.GetName] Destroyed</a> (<code>STH_borg.7052</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>borg_cube_assembly_1</code>, <code>borg_cube_assembly_2</code>, <code>borg_cube_assembly_3</code>, <code>borg_cube_assembly_4</code>, <code>borg_ship_cube_started</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

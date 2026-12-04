@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Victory - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.24.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Victory</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.24</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.24">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.24</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Victory (text key <code>STH_undine_story.24.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undinePlanetKiller</code> (<a href="https://www.stnewhorizons.org/pictures/undinePlanetKiller.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Andine were able to wield some impressive technology against us, ships and weapons that would benefit our evolution. Now that they have been defeated we should send a team to their world to harvest what is ours by right of conquest. What is clear is that we are now the true and undisputed masters of fluidic space.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"undine_civil_war"</em> is set</li>
+<li>Country flag <em>"undine_vanguard"</em> is set</li>
+<li><strong>From:</strong><ul>
+  <li>Country flag <em>"andine_illuminatus"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"undine_civil_war_over"</em></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Undine Rebel Planet</li></ul></li>
+  <li>Remember this as target <em>"undine_rebel_planet"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Send in the investigating units.</li>
+</ol>
+
+<h2>Option 1 of 1: Send in the investigating units.</h2>
+
+<p>Button text key: <code>STH_undine_story.24.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Sack the Andine homeworld</li>
+  <li>Location: Event Target:Undine Rebel Planet</li></ul></li>
+<li><strong>Add Event Chain Counter:</strong><ul>
+  <li>Event Chain: Master Of The Fluidic Chain</li>
+  <li>Counter: Mastery Items Achieved</li>
+  <li><code>amount = 1</code></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2006.html">STH_undine_story.2006</a> after 800 days (random delay up to 50 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2006.html">Gomtuu defeated</a> (<code>STH_undine_story.2006</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.9971.html"><code>STH_war.9971</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2006.html">Gomtuu defeated</a> (<code>STH_undine_story.2006</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 65 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.html">Time to put the Bajoran's to Work</a> (<code>STH_occupation_situation.3</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.html">Time to put the Bajoran's to Work</a> (<code>STH_occupation_situation.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.html">A Prefect for Bajor</a> (<code>STH_occupation_situation.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.7.html">Bajor belongs to us</a> (<code>STH_occupation_situation.7</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_war.9971.html"><code>STH_war.9971</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.24.html">Victory</a> (<code>STH_undine_story.24</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>master_of_the_fluidic_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>mastery_objects_gained</code> (goal 4)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineThreat</code></li>
+<li><strong>Source file:</strong> <code>STH_undine_event_chains.txt</code></li>
+<li><strong>Other events referring to it (10):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2.html">Parasitic Lifeforms detected</a> (<code>STH_undine_story.2</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3.html"><code>STH_undine_story.3</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.4.html">Lifeforms eradicated</a> (<code>STH_undine_story.4</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.30.html">No information found</a> (<code>STH_undine_story.30</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.31.html">Under Attack!</a> (<code>STH_undine_story.31</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.33.html">No trace of the Andine found</a> (<code>STH_undine_story.33</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.34.html">Ancient Relic Found</a> (<code>STH_undine_story.34</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.50.html">Fluidic Rift Detected</a> (<code>STH_undine_story.50</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.87.html">Victory</a> (<code>STH_undine_story.87</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3001.html">Fluidic Rift Detected</a> (<code>STH_undine_story.3001</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>undine_civil_war_over</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

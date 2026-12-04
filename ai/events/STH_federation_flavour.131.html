@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Criminal Underworld Concerns - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.131.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Criminal Underworld Concerns</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_flavour.131</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.html">Events &gt; STH_federation_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.131">https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.131</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_flavour</code> (faction: federation, category: misc, 80 events)</li>
+<li><strong>Title:</strong> Criminal Underworld Concerns (text key <code>STH_federation_flavour.131.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>federation_council_room</code></li>
+<li><strong>Source file:</strong> <code>STH_federation_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Hello, [accessionStateLeader.GetName] we have had disturbing reports about the criminal underworld and activity that makes up much of your society, the [Root.GetName] has established a community free from violence and crime that plagues your empire.</p>
+
+<p>In order to progress your membership you must rid yourselves of these criminal elements and we will help you.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has valid civic: <strong>Criminal Heritage</strong></li>
+<li><strong>From:</strong><ul>
+  <li>Has valid civic: <strong>Criminal Heritage</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"situation_federation_membership_criminal"</em> is set</li></ul></li>
+<li><strong>FromFrom:</strong><ul>
+  <li>Has Ufp Membership Situation Stage 2: OR Has Ufp Membership Situation Stage 3:</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has Situation Flag: Situation Federation Membership Event Cooldown</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>FromFrom:</strong><ul>
+  <li><strong>Set Timed Situation Flag:</strong><ul>
+    <li>Flag: Situation Federation Membership Event Cooldown</li>
+    <li><code>days = 36</code></li></ul></li>
+  <li>Set Situation Locked: <strong>yes</strong></li></ul></li>
+<li><strong>From:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li>Remember this as target <em>"accessionStateLeader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Support Clean-up Activities.</li>
+<li>Demand reform.</li>
+<li>Agree an exception.</li>
+</ol>
+
+<h2>Option 1 of 3: Support Clean-up Activities.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.131.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Agree to fund education programs and fund police activities to root out the crime syndicates.</em> (key <code>STH_federation_flavour.131.a.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Unity</li>
+  <li>Amount: more than 250</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -250</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>From:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.132.html">STH_federation_flavour.132</a> after 7 days (random delay up to 2 days)</li>
+    <li>Set country flag <em>"situation_federation_membership_fund_education"</em></li>
+    <li>Set country flag <em>"situation_federation_membership_criminal"</em></li></ul></li></ul></li>
+<li><strong>FromFrom:</strong><ul>
+  <li>Set Situation Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.132.html">Criminal Underworld Concerns</a> (<code>STH_federation_flavour.132</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>situation_federation_membership_criminal</code>, <code>situation_federation_membership_fund_education</code></p>
+
+<h2>Option 2 of 3: Demand reform.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.131.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>From:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.133.html">STH_federation_flavour.133</a> after 7 days (random delay up to 2 days)</li>
+    <li>Set country flag <em>"situation_federation_membership_fund_demand"</em></li>
+    <li>Set country flag <em>"situation_federation_membership_criminal"</em></li></ul></li></ul></li>
+<li><strong>FromFrom:</strong><ul>
+  <li>Set Situation Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.133.html">[temp_target.GetName] agrees to remove crime</a> (<code>STH_federation_flavour.133</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>situation_federation_membership_criminal</code>, <code>situation_federation_membership_fund_demand</code></p>
+
+<h2>Option 3 of 3: Agree an exception.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.131.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>FromFrom:</strong><ul>
+  <li>Set Situation Locked: <strong>no</strong></li></ul></li>
+<li><strong>From:</strong><ul>
+  <li>Set country flag <em>"federation_integration_criminal_exception"</em></li>
+  <li>Set country flag <em>"situation_federation_membership_criminal"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong></li>
+    <li><strong>50:</strong><ul>
+      <li><strong>Random Subject:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Country type is <strong>Ufp Member World</strong></li></ul></li>
+        <li>Set country flag <em>"member_world_objection"</em> (30 days)</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.136.html">STH_federation_flavour.136</a> after 7 days (random delay up to 2 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.136.html">Message from Member World</a> (<code>STH_federation_flavour.136</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federation_integration_criminal_exception</code>, <code>member_world_objection</code>, <code>situation_federation_membership_criminal</code></p>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.132.html">Criminal Underworld Concerns</a> (<code>STH_federation_flavour.132</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.133.html">[temp_target.GetName] agrees to remove crime</a> (<code>STH_federation_flavour.133</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.136.html">Message from Member World</a> (<code>STH_federation_flavour.136</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.131.html">Criminal Underworld Concerns</a> (<code>STH_federation_flavour.131</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.131.html">Criminal Underworld Concerns</a> (<code>STH_federation_flavour.131</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.132.html">Criminal Underworld Concerns</a> (<code>STH_federation_flavour.132</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.133.html">[temp_target.GetName] agrees to remove crime</a> (<code>STH_federation_flavour.133</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.136.html">Message from Member World</a> (<code>STH_federation_flavour.136</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.134.html">Bribe Requested</a> (<code>STH_federation_flavour.134</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.135.html">[temp_target.GetName] refuse to change</a> (<code>STH_federation_flavour.135</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.137.html">Slaving Concerns</a> (<code>STH_federation_flavour.137</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.138.html">Slaving Concerns</a> (<code>STH_federation_flavour.138</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.139.html">[temp_target.GetName] agrees to remove crime</a> (<code>STH_federation_flavour.139</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.140.html">[temp_target.GetName] refuses to change</a> (<code>STH_federation_flavour.140</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>federation_integration_criminal_exception</code>, <code>member_world_objection</code>, <code>situation_federation_membership_criminal</code>, <code>situation_federation_membership_fund_demand</code>, <code>situation_federation_membership_fund_education</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

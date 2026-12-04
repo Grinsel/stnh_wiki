@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>paragon_2.1005 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/paragon_2.1005.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>paragon_2.1005</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>paragon_2.1005</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/paragon-2.html">Events &gt; paragon_2</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=paragon_2&amp;selectedEvent=paragon_2.1005">https://www.stnewhorizons.org/events.html?namespace=paragon_2&amp;selectedEvent=paragon_2.1005</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>paragon_2</code> (faction: generic, category: misc, 5 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>paragon_events_2.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>FROMFROM:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>The fleet -&gt; The leader exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The fleet -&gt; The leader:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Has trait <strong>Hero</strong> OR Has trait <strong>Elite Admiral</strong> OR Has trait <strong>Legendary Admiral</strong> OR Has trait <strong>Order of Bat'leth</strong> OR Has trait <strong>Order of Kahless</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li>Has trait <strong>Order of Bat'leth</strong> OR Has trait <strong>Order of Kahless</strong></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>+1 Add Experience</li></ul></li>
+        <li><strong>Otherwise:</strong><ul>
+          <li>+3 Add Experience</li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Has trait <strong>Material Liberator</strong> OR Has trait <strong>Material Liberator II</strong> OR Has trait <strong>Corsair 3</strong> OR Has trait <strong>Order of Bat'leth</strong> OR Has trait <strong>Order of Kahless</strong></li>
+        <li><strong>ROOT -&gt; FROM:</strong><ul>
+          <li>Is Default Or Fallen: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li>Has trait <strong>Material Liberator</strong> OR Has trait <strong>Order of Bat'leth</strong> OR Has trait <strong>Order of Kahless</strong></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>ROOT:</strong><ul>
+            <li>Gain Energy Credits +6, Mult value:hells_heart_effect</li></ul></li></ul></li>
+        <li><strong>Otherwise:</strong><ul>
+          <li><strong>ROOT:</strong><ul>
+            <li>Gain Energy Credits +15, Mult value:hells_heart_effect</li></ul></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>Has Trait Tier1or2or3:</strong><ul>
+          <li>TRAIT: Crusader</li></ul></li>
+        <li><strong>ROOT -&gt; FROM:</strong><ul>
+          <li>Is Default Or Fallen: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>ROOT:</strong><ul>
+          <li><strong>If the following is true:</strong><ul>
+            <li><strong>Previous:</strong><ul>
+              <li>Has trait <strong>Crusader</strong></li></ul></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li>Gain Unity +2</li></ul></li>
+          <li><strong>Otherwise:</strong><ul>
+            <li>Gain Unity +8</li></ul></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Has trait <strong>Shipbreaker</strong> OR Has trait <strong>Shipbreaker II</strong> OR Has trait <strong>Shipbreaker 3</strong> OR Has trait <strong>Order of Bat'leth</strong> OR Has trait <strong>Order of Kahless</strong></li>
+        <li><strong>ROOT -&gt; FROM:</strong><ul>
+          <li>Is Default Or Fallen: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li>Has trait <strong>Shipbreaker</strong></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>ROOT:</strong><ul>
+            <li>Gain Alloys +3, Mult value:hells_heart_effect</li></ul></li></ul></li>
+        <li><strong>Otherwise:</strong><ul>
+          <li><strong>ROOT:</strong><ul>
+            <li>Gain Alloys +8, Mult value:hells_heart_effect</li></ul></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Has trait <strong>Jury-Rigger</strong> OR Has trait <strong>Jury-Rigger II</strong> OR Has trait <strong>Juryrigger 3</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>ROOT -&gt; FROMFROM:</strong><ul>
+          <li><strong>If the following is true:</strong><ul>
+            <li><strong>Previous:</strong><ul>
+              <li>Has trait <strong>Jury-Rigger</strong></li></ul></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li>+0.1 Repair Percentage</li></ul></li>
+          <li><strong>Otherwise:</strong><ul>
+            <li>+0.25 Repair Percentage</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

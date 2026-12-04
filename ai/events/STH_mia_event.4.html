@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A repair ship is sent to aid the mia fleet - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_mia_event.4.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A repair ship is sent to aid the mia fleet</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_mia_event.4</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mia-event.html">Events &gt; STH_mia_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_mia_event&amp;selectedEvent=STH_mia_event.4">https://www.stnewhorizons.org/events.html?namespace=STH_mia_event&amp;selectedEvent=STH_mia_event.4</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_mia_event</code> (faction: generic, category: misc, 6 events)</li>
+<li><strong>Title:</strong> A repair ship is sent to aid the mia fleet (text key <code>STH_mia_event.4.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_shipTug</code> (<a href="https://www.stnewhorizons.org/pictures/shipTug.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_missing_in_action_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The ship [This.GetName] with all the neccessary materials and expertice has been send to offer assistance to the severely damaged [STH_mia_fleet_1.GetName] and aid them in their repairs to get them home.</p>
+
+<p>Note: The repair ship will also now be MIA for some time.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set ship flag <em>"STH_missing_in_action_rescue_1"</em></li>
+<li><strong>The fleet:</strong><ul>
+  <li>Set Mia: Mia Return Home</li>
+  <li>+180 Set Mia Return Delay</li></ul></li>
+<li><strong>The source (3rd level):</strong><ul>
+  <li>Remember this as target <em>"STH_mia_fleet_1"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>STH_mia_event.4.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_mia_event.5.html">STH_mia_event.5</a> after 100 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mia_event.5.html">Repair ship arrives at [TH_mia_fleet_1.GetName]</a> (<code>STH_mia_event.5</code>)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mia_event.5.html">Repair ship arrives at [TH_mia_fleet_1.GetName]</a> (<code>STH_mia_event.5</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_mia_event.4.html">A repair ship is sent to aid the mia fleet</a> (<code>STH_mia_event.4</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_mia_event.4.html">A repair ship is sent to aid the mia fleet</a> (<code>STH_mia_event.4</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_mia_event.5.html">Repair ship arrives at [TH_mia_fleet_1.GetName]</a> (<code>STH_mia_event.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_mia_event.6.html">[STH_mia_fleet_1.GetName] repaired</a> (<code>STH_mia_event.6</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>STH_missing_in_action_rescue_1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

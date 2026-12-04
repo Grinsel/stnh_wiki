@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_tomed.20 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tomed.20.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_tomed.20</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tomed.20</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tomed.html">Events &gt; STH_tomed</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tomed&amp;selectedEvent=STH_tomed.20">https://www.stnewhorizons.org/events.html?namespace=STH_tomed&amp;selectedEvent=STH_tomed.20</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tomed</code> (faction: romulan, category: misc, 45 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Source file:</strong> <code>STH_tomed_incident_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is at war with Target "united federation of planets"</li>
+      <li>Is at war with Target "romulan star empire"</li></ul></li>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>Opinion Level:</strong><ul>
+        <li>Who: Event Target:United Federation Of Planets</li>
+        <li>Level: at least good</li></ul></li>
+      <li><strong>Opinion Level:</strong><ul>
+        <li>Who: Event Target:Romulan Star Empire</li>
+        <li>Level: at most poor</li></ul></li>
+      <li><strong>Has Opinion Modifier:</strong><ul>
+        <li>Who: Event Target:United Federation Of Planets</li>
+        <li>Modifier: The Khitomer Accords</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "klingon empire":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.21.html">STH_tomed.21</a> after 2 days</li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.23.html">STH_tomed.23</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (4)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.15.html"><code>STH_tomed.15</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.16.html">The Tomed Incident</a> (<code>STH_tomed.16</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.18.html">The Tomed Incident</a> (<code>STH_tomed.18</code>) - via option 1 "We must decide our next move."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.55.html">The Tomed Incident</a> (<code>STH_tomed.55</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.21.html">Romulus attacks the Federation</a> (<code>STH_tomed.21</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.23.html">Starfleet Security Meeting</a> (<code>STH_tomed.23</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.16.html">The Tomed Incident</a> (<code>STH_tomed.16</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.20.html"><code>STH_tomed.20</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

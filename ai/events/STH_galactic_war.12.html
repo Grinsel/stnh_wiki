@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Federation War Conference - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Federation War Conference</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.12</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.12">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.12</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> Federation War Conference (text key <code>STH_galactic_war.12.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_obsidianOrder</code> (<a href="https://www.stnewhorizons.org/pictures/obsidianOrder.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our operatives within the Obsidian Order have identified an oppertunity to strike at a key meeting being held within Federation space, our agents report that they are hosting a war summit with their allies discussing their plans to attack our borders and arm their colonies to use them as staging grounds in a war against the Union.</p>
+
+<p>The Obsidian Order recommeneds commissioning a covert operation to sabotage this conference and disrupt their plans.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"cardassian_federation_border_war_bombing"</em></li>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: Federation - Cardassian Border Tension.</li></ul></li>
+  <li>Set Situation Locked: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Plan a small operation.</li>
+<li>Plan a medium operation.</li>
+<li>Plan a large operation.</li>
+<li>Plan an operation.</li>
+</ol>
+
+<h2>Option 1 of 4: Plan a small operation.</h2>
+
+<p>Button text key: <code>STH_galactic_war.12.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -10, Energy Credits -100</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.html">STH_galactic_war.13</a> after 10 days (random delay up to 5 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"cardassian_federation_border_war_bombing_small"</em></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+    <li>Set country flag <em>"cardassian_federation_border_war_bombing_small"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.html"><code>STH_galactic_war.13</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cardassian_federation_border_war_bombing_small</code></p>
+
+<h2>Option 2 of 4: Plan a medium operation.</h2>
+
+<p>Button text key: <code>STH_galactic_war.12.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has policy: <em>"obsidian_espionage_3"</em> OR Has policy: <em>"obsidian_espionage_2"</em></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -20, Energy Credits -120</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.html">STH_galactic_war.13</a> after 10 days (random delay up to 5 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"cardassian_federation_border_war_bombing_medium"</em></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+    <li>Set country flag <em>"cardassian_federation_border_war_bombing_medium"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.html"><code>STH_galactic_war.13</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cardassian_federation_border_war_bombing_medium</code></p>
+
+<h2>Option 3 of 4: Plan a large operation.</h2>
+
+<p>Button text key: <code>STH_galactic_war.12.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has policy: <em>"obsidian_espionage_3"</em></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -25, Energy Credits -150</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.html">STH_galactic_war.13</a> after 10 days (random delay up to 5 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"cardassian_federation_border_war_bombing_large"</em></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+    <li>Set country flag <em>"cardassian_federation_border_war_bombing_large"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.html"><code>STH_galactic_war.13</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cardassian_federation_border_war_bombing_large</code></p>
+
+<h2>Option 4 of 4: Plan an operation.</h2>
+
+<p>Button text key: <code>STH_galactic_war.12.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.html">STH_galactic_war.13</a> after 10 days (random delay up to 5 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"cardassian_federation_border_war_bombing_medium"</em></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+    <li>Set country flag <em>"cardassian_federation_border_war_bombing_medium"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.html"><code>STH_galactic_war.13</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cardassian_federation_border_war_bombing_medium</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.11</code>) - via option 1 "It is time we acted."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.html"><code>STH_galactic_war.13</code></a> - from option 1, option 2, option 3, option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.html"><code>STH_galactic_war.10</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.html"><code>STH_galactic_war.10</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.html">Federation War Conference</a> (<code>STH_galactic_war.12</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>cardassian_federation_border_war_bombing</code>, <code>cardassian_federation_border_war_bombing_large</code>, <code>cardassian_federation_border_war_bombing_medium</code>, <code>cardassian_federation_border_war_bombing_small</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

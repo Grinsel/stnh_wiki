@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Parameter Designation - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Parameter Designation</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_operation.1101</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-operation.html">Events &gt; STH_borg_operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_operation&amp;selectedEvent=STH_borg_operation.1101">https://www.stnewhorizons.org/events.html?namespace=STH_borg_operation&amp;selectedEvent=STH_borg_operation.1101</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_operation</code> (faction: borg, category: misc, 13 events)</li>
+<li><strong>Title:</strong> Parameter Designation (text key <code>STH_borg_operation.1005.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgTOSEra</code> (<a href="https://www.stnewhorizons.org/pictures/borgTOSEra.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_operation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Displaying available target types. Resource allocation sufficient for single target acquisition and assimilation. Designate priority objective configuration.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li>
+      <li>Is not the capital</li>
+      <li>Pops on planet: at least 100</li>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>The root scope -&gt; The owner:</strong><ul>
+          <li>Has Active Tradition: Hyper-Compression Pattern Buffers</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Pops on planet: at most 3000</li></ul></li>
+      <li><strong>Otherwise:</strong><ul>
+        <li>Pops on planet: at most 1500</li></ul></li>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li><strong>Intel Level:</strong><ul>
+          <li>Level: more than low</li>
+          <li>System: Prev.Solar System</li></ul></li></ul></li></ul></li>
+    <li>Remember this as target <em>"colony_harvest_target_1"</em></li>
+    <li>Set variable <em>"pops_to_harvest"</em> = trigger:pop_amount</li></ul></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Is the same as Target "colony harvest target 1"</li>
+      <li>Is a colony</li>
+      <li>Is not the capital</li>
+      <li>Pops on planet: at least 1</li>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>The root scope -&gt; The owner:</strong><ul>
+          <li>Has Active Tradition: Hyper-Compression Pattern Buffers</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Pops on planet: at most 30</li></ul></li>
+      <li><strong>Otherwise:</strong><ul>
+        <li>Pops on planet: at most 15</li></ul></li>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li><strong>Intel Level:</strong><ul>
+          <li>Level: more than low</li>
+          <li>System: Prev.Solar System</li></ul></li></ul></li></ul></li>
+    <li>Remember this as target <em>"colony_harvest_target_2"</em></li>
+    <li>Set variable <em>"pops_to_harvest"</em> = trigger:pop_amount</li></ul></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same as Target "colony harvest target 1"</li>
+        <li>Is the same as Target "colony harvest target 2"</li></ul></li>
+      <li>Is a colony</li>
+      <li>Is not the capital</li>
+      <li>Pops on planet: at least 1</li>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>The root scope -&gt; The owner:</strong><ul>
+          <li>Has Active Tradition: Hyper-Compression Pattern Buffers</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Pops on planet: at most 30</li></ul></li>
+      <li><strong>Otherwise:</strong><ul>
+        <li>Pops on planet: at most 15</li></ul></li>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li><strong>Intel Level:</strong><ul>
+          <li>Level: more than low</li>
+          <li>System: Prev.Solar System</li></ul></li></ul></li></ul></li>
+    <li>Remember this as target <em>"colony_harvest_target_3"</em></li>
+    <li>Set variable <em>"pops_to_harvest"</em> = trigger:pop_amount</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Assimilate [colony_harvest_target_1.GetName] ([colony_harvest_target_1.pops_to_harvest] Pops).</li>
+<li>Assimilate [colony_harvest_target_2.GetName] ([colony_harvest_target_2.pops_to_harvest] Pops).</li>
+<li>Assimilate [colony_harvest_target_3.GetName] ([colony_harvest_target_3.pops_to_harvest] Pops).</li>
+<li>Revise list.</li>
+<li>Abort operation.</li>
+</ol>
+
+<h2>Option 1 of 5: Assimilate [colony_harvest_target_1.GetName] ([colony_harvest_target_1.pops_to_harvest] Pops).</h2>
+
+<p>Button text key: <code>STH_borg_operation.1101.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>This may provoke a hostile response!</em> (key <code>STH_borg_operation.1101.warning.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "colony harvest target 1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Assimilation Cube Country: <strong>yes</strong></li>
+  <li><strong>Target "colony harvest target 1":</strong><ul>
+    <li>Set Carrier Flag: Colony Harvest Target</li></ul></li>
+  <li><strong>The source:</strong><ul>
+    <li>Set Espionage Operation Progress Locked: <strong>no</strong></li></ul></li>
+  <li><strong>The source's source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.html">STH_borg_operation.1151</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.html">Silent Colony</a> (<code>STH_borg_operation.1151</code>)</li>
+</ul>
+
+<h2>Option 2 of 5: Assimilate [colony_harvest_target_2.GetName] ([colony_harvest_target_2.pops_to_harvest] Pops).</h2>
+
+<p>Button text key: <code>STH_borg_operation.1101.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>This may provoke a hostile response!</em> (key <code>STH_borg_operation.1101.warning.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "colony harvest target 2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Assimilation Cube Country: <strong>yes</strong></li>
+  <li><strong>Target "colony harvest target 2":</strong><ul>
+    <li>Set Carrier Flag: Colony Harvest Target</li></ul></li>
+  <li><strong>The source:</strong><ul>
+    <li>Set Espionage Operation Progress Locked: <strong>no</strong></li></ul></li>
+  <li><strong>The source's source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.html">STH_borg_operation.1151</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.html">Silent Colony</a> (<code>STH_borg_operation.1151</code>)</li>
+</ul>
+
+<h2>Option 3 of 5: Assimilate [colony_harvest_target_3.GetName] ([colony_harvest_target_3.pops_to_harvest] Pops).</h2>
+
+<p>Button text key: <code>STH_borg_operation.1101.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>This may provoke a hostile response!</em> (key <code>STH_borg_operation.1101.warning.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "colony harvest target 3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Assimilation Cube Country: <strong>yes</strong></li>
+  <li><strong>Target "colony harvest target 3":</strong><ul>
+    <li>Set Carrier Flag: Colony Harvest Target</li></ul></li>
+  <li><strong>The source:</strong><ul>
+    <li>Set Espionage Operation Progress Locked: <strong>no</strong></li></ul></li>
+  <li><strong>The source's source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.html">STH_borg_operation.1151</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.html">Silent Colony</a> (<code>STH_borg_operation.1151</code>)</li>
+</ul>
+
+<h2>Option 4 of 5: Revise list.</h2>
+
+<p>Button text key: <code>STH_borg_operation.1101.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.html">STH_borg_operation.1101</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.html">Parameter Designation</a> (<code>STH_borg_operation.1101</code>)</li>
+</ul>
+
+<h2>Option 5 of 5: Abort operation.</h2>
+
+<p>Button text key: <code>STH_borg_operation.1101.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Destroy Espionage Operation: From</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.html">Parameter Designation</a> (<code>STH_borg_operation.1101</code>) - via option 4 "Revise list."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.html">Parameter Designation</a> (<code>STH_borg_operation.1101</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.html">Silent Colony</a> (<code>STH_borg_operation.1151</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.html">Parameter Designation</a> (<code>STH_borg_operation.1101</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.html">Parameter Designation</a> (<code>STH_borg_operation.1101</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.html">Silent Colony</a> (<code>STH_borg_operation.1151</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_operation.1154.html">Colony Rescue</a> (<code>STH_borg_operation.1154</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

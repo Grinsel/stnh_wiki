@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[mercenary_enclave_country.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/enclave.2030.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[mercenary_enclave_country.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>enclave.2030</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/enclave.html">Events &gt; enclave</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.2030">https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.2030</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>enclave</code> (faction: generic, category: misc, 68 events)</li>
+<li><strong>Title:</strong> [mercenary_enclave_country.GetName] (text key <code>enclave.205.name</code>)</li>
+<li><strong>Triggered only:</strong> No (can fire on its own when its trigger conditions are met)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:mercenary_enclave_system</code></li>
+<li><strong>Based on event:</strong> <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>) (inherits its definition)</li>
+<li><strong>Picture:</strong> <code>mercenary_enclave_room</code> (<a href="https://www.stnewhorizons.org/pictures/mercenary_enclave_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>overlord_enclaves_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our logistic support service is there to help you deploy your fleets to the farthest reaches of the galaxy. Our dedicated experts will make sure that your ships are equipped with all they need, from ammunition to food, down to the last bolt on your temperature regulators. Additionally, we will set up supply depots ahead of the fleet, or broker provisioning contracts with local civilian companies. Your ships deserve the best care, and we are here to provide it.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li><strong>The species:</strong><ul>
+    <li>Remember this as target <em>"mercenary_enclave_species"</em></li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship size is <strong>Mercenary Starbase</strong></li></ul></li>
+    <li><strong>The star system:</strong><ul>
+      <li>Remember this as target <em>"mercenary_enclave_system"</em></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>space_owner exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Space Owner:</strong><ul>
+          <li>Remember this as target <em>"mercenary_patron"</em></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li>Run In Ai Mode: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>It's a deal!</li>
+<li>It's a deal!</li>
+<li>It's a deal!</li>
+<li>It's a deal!</li>
+<li>It's a deal!</li>
+<li>We'd like to discuss another matter.</li>
+</ol>
+
+<h2>Option 1 of 6: It's a deal!</h2>
+
+<p>Button text key: <code>DEAL</code></p>
+
+<p><strong>Tooltip:</strong> <em>Opinion: +10</em> (key <code>opinion10</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 1000</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Max Naval Capacity: fewer than 76</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Energy Cost: <strong>yes</strong></li>
+<li>Apply modifier <strong>"Logistic Support Solutions"</strong> for 3600 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 10</code></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.2035.html">enclave.2035</a> after 3600 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.2035.html">Logistic Support Contract Ending</a> (<code>enclave.2035</code>)</li>
+</ul>
+
+<h2>Option 2 of 6: It's a deal!</h2>
+
+<p>Button text key: <code>DEAL</code></p>
+
+<p><strong>Tooltip:</strong> <em>Opinion: +20</em> (key <code>opinion20</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 1500</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Max Naval Capacity: more than 75</li>
+<li>Max Naval Capacity: fewer than 151</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -1500</li>
+<li>Apply modifier <strong>"Logistic Support Solutions"</strong> for 3600 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 20</code></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.2035.html">enclave.2035</a> after 3600 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.2035.html">Logistic Support Contract Ending</a> (<code>enclave.2035</code>)</li>
+</ul>
+
+<h2>Option 3 of 6: It's a deal!</h2>
+
+<p>Button text key: <code>DEAL</code></p>
+
+<p><strong>Tooltip:</strong> <em>Opinion: +20</em> (key <code>opinion20</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 2500</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Max Naval Capacity: more than 150</li>
+<li>Max Naval Capacity: fewer than 276</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Massive Fixed Energy Cost: <strong>yes</strong></li>
+<li>Apply modifier <strong>"Logistic Support Solutions"</strong> for 3600 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 20</code></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.2035.html">enclave.2035</a> after 3600 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.2035.html">Logistic Support Contract Ending</a> (<code>enclave.2035</code>)</li>
+</ul>
+
+<h2>Option 4 of 6: It's a deal!</h2>
+
+<p>Button text key: <code>DEAL</code></p>
+
+<p><strong>Tooltip:</strong> <em>Opinion: +20</em> (key <code>opinion20</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 4000</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Max Naval Capacity: more than 275</li>
+<li>Max Naval Capacity: fewer than 451</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Colossal Fixed Energy Cost: <strong>yes</strong></li>
+<li>Apply modifier <strong>"Logistic Support Solutions"</strong> for 3600 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 20</code></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.2035.html">enclave.2035</a> after 3600 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.2035.html">Logistic Support Contract Ending</a> (<code>enclave.2035</code>)</li>
+</ul>
+
+<h2>Option 5 of 6: It's a deal!</h2>
+
+<p>Button text key: <code>DEAL</code></p>
+
+<p><strong>Tooltip:</strong> <em>Opinion: +20</em> (key <code>opinion20</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 6000</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Max Naval Capacity: more than 450</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Colossal Fixed Energy Cost: <strong>yes</strong></li>
+<li>Apply modifier <strong>"Logistic Support Solutions"</strong> for 3600 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 20</code></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.2035.html">enclave.2035</a> after 3600 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.2035.html">Logistic Support Contract Ending</a> (<code>enclave.2035</code>)</li>
+</ul>
+
+<h2>Option 6 of 6: We'd like to discuss another matter.</h2>
+
+<p>Button text key: <code>enclave.215.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">enclave.205</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>)</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"mercenary_enclave_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (8)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>) - via option 6 "What logistical solutions can you offer?"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.211.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.211</code>) - via option 6 "What logistical solutions can you offer?"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.225.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.225</code>) - via option 6 "What logistical solutions can you offer?"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.245.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.245</code>) - via option 6 "What logistical solutions can you offer?"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.250.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.250</code>) - via option 6 "What logistical solutions can you offer?"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.255.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.255</code>) - via option 6 "What logistical solutions can you offer?"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.260.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.260</code>) - via option 6 "What logistical solutions can you offer?"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.265.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.265</code>) - via option 6 "What logistical solutions can you offer?"</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.2035.html">Logistic Support Contract Ending</a> (<code>enclave.2035</code>) - from option 1, option 2, option 3, option 4, option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 36 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_start.14.html"><code>sth_start.14</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_start.14.html"><code>sth_start.14</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.2.html">Mercenary Enclave Foundation</a> (<code>enclave.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/enclave.21.html"><code>enclave.21</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/enclave.2030.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.2030</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

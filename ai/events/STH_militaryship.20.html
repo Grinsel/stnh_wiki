@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Planetary Devastation Relief Mission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_militaryship.20.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Planetary Devastation Relief Mission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_militaryship.20</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.html">Events &gt; STH_militaryship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.20">https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.20</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_militaryship</code> (faction: generic, category: misc, 92 events)</li>
+<li><strong>Title:</strong> Planetary Devastation Relief Mission (text key <code>STH_militaryship.20.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_buildingDestroyed</code> (<a href="https://www.stnewhorizons.org/pictures/buildingDestroyed.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_military_ship_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The suffering of the people of [Root.GetName] on [planetDevastationTarget.GetName] cannot be ignored any longer. We must send a relief mission to aid the planet and help as many of the population as possible.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>The source exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Has Carrier Flag: PlanetDevastationTarget</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Remember this as target <em>"planetDevastationTarget"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: PlanetDevastationTarget</li></ul></li></ul></li>
+    <li>Remember this as target <em>"planetDevastationTarget"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>Send all available help.</li>
+<li>Send a small amount.</li>
+<li>We cannot help at this time.</li>
+<li>Send in a hero engineer.</li>
+<li>They will get no aid...</li>
+<li>A waste of resources.</li>
+<li>Send in an engineer.</li>
+</ol>
+
+<h2>Option 1 of 7: Send all available help.</h2>
+
+<p>Button text key: <code>STH_militaryship.20.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Energy Credits: Amount: at least 5000</li>
+<li>Has Minerals: Amount: at least 5000</li>
+<li>Has Cordrazine: Amount: at least 10</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Minerals -5000, Energy Credits -5000, Cordrazine -10</li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Planetary Devastation Relief</li>
+  <li>Location: Event Target:PlanetDevastationTarget</li></ul></li>
+</ul>
+
+<h2>Option 2 of 7: Send a small amount.</h2>
+
+<p>Button text key: <code>STH_militaryship.20.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Minerals -2500, Energy Credits -2500</li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Planetary Devastation Relief</li>
+  <li>Location: Event Target:PlanetDevastationTarget</li></ul></li>
+</ul>
+
+<h2>Option 3 of 7: We cannot help at this time.</h2>
+
+<p>Button text key: <code>STH_militaryship.20.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Energy Credits: Amount: fewer than 2500</li>
+<li>Has Minerals: Amount: fewer than 2500</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "planetDevastationTarget":</strong><ul>
+  <li>Remove Carrier Flag: PlanetDevastationTarget</li></ul></li>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 4 of 7: Send in a hero engineer.</h2>
+
+<p>Button text key: <code>STH_militaryship.20.g</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Has trait <strong>Heroic Engineer</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Planetary Devastation Relief</li>
+  <li>Location: Event Target:PlanetDevastationTarget</li></ul></li>
+</ul>
+
+<h2>Option 5 of 7: They will get no aid...</h2>
+
+<p>Button text key: <code>STH_militaryship.20.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "planetDevastationTarget":</strong><ul>
+  <li>Remove Carrier Flag: PlanetDevastationTarget</li></ul></li>
+<li>Gain Influence -100, Unity -10</li>
+</ul>
+
+<h2>Option 6 of 7: A waste of resources.</h2>
+
+<p>Button text key: <code>STH_militaryship.20.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Genocidal</strong> ethic OR Has <strong>Authoritarian</strong> ethic OR Has <strong>Xenophobe</strong> ethic OR Has <strong>Militarist</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "planetDevastationTarget":</strong><ul>
+  <li>Remove Carrier Flag: PlanetDevastationTarget</li></ul></li>
+<li>Gain Unity +100, Influence +50</li>
+</ul>
+
+<h2>Option 7 of 7: Send in an engineer.</h2>
+
+<p>Button text key: <code>STH_militaryship.20.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Materialist</strong> ethic OR Has <strong>Fanatic Egalitarian</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "planetDevastationTarget":</strong><ul>
+  <li>Remove Carrier Flag: PlanetDevastationTarget</li></ul></li>
+<li>Medium Fixed Latinum Reward: <strong>yes</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

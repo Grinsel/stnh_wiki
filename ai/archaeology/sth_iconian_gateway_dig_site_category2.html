@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Gateways - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/archaeology/sth_iconian_gateway_dig_site_category2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Gateways</h1>
+
+<ul>
+<li><strong>Type:</strong> Archaeological site</li>
+<li><strong>ID:</strong> <code>sth_iconian_gateway_dig_site_category2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/archaeology/index.html">Archaeological sites</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/exploration.html?tab=archaeology&amp;select=sth_iconian_gateway_dig_site_category2">https://www.stnewhorizons.org/exploration.html?tab=archaeology&amp;select=sth_iconian_gateway_dig_site_category2</a></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A faint energy signature is emanating from the surface of this world, which appears completely uninhabited. We should investigate more thoroughly.</p>
+
+<h2>Stats</h2>
+
+<ul>
+<li><strong>Stages:</strong> 5</li>
+<li><strong>Max instances:</strong> 1 (how many of these sites can exist at once)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_iconianGateway</code></li>
+<li><strong>File:</strong> <code>STH_general_dig_sites.txt</code></li>
+</ul>
+
+<h2>Stages (5)</h2>
+
+<p>Excavation chapters in order; each fires its event when the stage is completed. Direct follow-up events are listed after "leads to":</p>
+
+<ul>
+<li>Stage 1: event <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_dig_site.1.html">Collapsed Rocks</a> (<code>sth_iconian_dig_site.1</code>) (difficulty 5, icon <code>GFX_archaeology_runes_B1</code>)</li>
+<li>Stage 2: event <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_dig_site.2.html">Hidden Entrance</a> (<code>sth_iconian_dig_site.2</code>) (difficulty 5, icon <code>GFX_archaeology_runes_B2</code>)</li>
+<li>Stage 3: event <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_dig_site.3.html">Strange Device</a> (<code>sth_iconian_dig_site.3</code>) (difficulty 8, icon <code>GFX_archaeology_runes_B3</code>)</li>
+<li>Stage 4: event <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_dig_site.4.html">Underground Complex</a> (<code>sth_iconian_dig_site.4</code>) (difficulty 3, icon <code>GFX_archaeology_runes_B4</code>)</li>
+<li>Stage 5: event <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_dig_site.5.html">Iconian Gateway</a> (<code>sth_iconian_dig_site.5</code>) (difficulty 9, icon <code>GFX_archaeology_runes_B5</code>)</li>
+</ul>
+
+<h2>Weight (how likely the site is to spawn)</h2>
+
+<ul>
+<li>Base priority: 0</li>
+<li><strong>+100 priority</strong></li>
+</ul>
+
+<p>Full definition (the summary above omits the conditions of some entries):</p>
+
+<ul>
+<li><code>base = 0</code></li>
+<li><strong>Modifier:</strong><ul>
+  <li><code>add = 100</code></li>
+  <li>Is M Class: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Visible (who can see the site)</h2>
+
+<ul>
+<li>Default Site Visible Trigger: <strong>yes</strong></li>
+</ul>
+
+<h2>Allow (who may excavate)</h2>
+
+<ul>
+<li>The leader exists</li>
+<li><strong>The leader:</strong><ul>
+  <li>Leader Class: Scientist</li></ul></li>
+</ul>
+
+<h2>On roll failed (what happens on a failed excavation roll)</h2>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Standard Archaeological Site On Roll Failed:</strong><ul>
+    <li>RANDOM EVENTS: Sth All Random Events</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/archaeology/index.html">Archaeological sites index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

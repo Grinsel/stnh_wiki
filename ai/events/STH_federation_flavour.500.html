@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Anbo-jytsu - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.500.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Anbo-jytsu</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_flavour.500</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.html">Events &gt; STH_federation_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.500">https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.500</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_flavour</code> (faction: federation, category: misc, 80 events)</li>
+<li><strong>Title:</strong> Anbo-jytsu (text key <code>STH_federation_flavour.500.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_anboJytsu1</code> (<a href="https://www.stnewhorizons.org/pictures/anboJytsu1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.Owner.GetCaptainTitle] [Root.Leader.GetName] has risen rapidly in the fleet Anbo-jytsu championship league tables, and now prepares to face the current champion [anboJytsuChampion.GetName].</p>
+
+<p>Anbo-jytsu, regarded by many as the ultimate form of [Root.Leader.Species.GetName] martial arts, is at the same time seen by some as a foolishly dangerous pastime.</p>
+
+<p>Taking place in a circular arena where two opponents compete against each other, both competitors wear light protective armor and a helmet which effectively blinds the participants. A staff is used as a weapon, with a proximity sensor on one end and a small spherical cushion on the other.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is In Combat: <strong>no</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"hadAnboJytsuCountry"</em> (14400 days)</li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Owner Species</li>
+    <li>Name:</li>
+    <li>+1 Skill</li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Remember this as target <em>"anboJytsuChampion"</em></li>
+  <li>Exile leader as: anboJytsuChampion</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Understood.</li>
+<li>Now is not the time for this competition.</li>
+</ol>
+
+<h2>Option 1 of 2: Understood.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.500.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.501.html">STH_federation_flavour.501</a> after 7 days</li></ul></li>
+    <li><strong>40:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.502.html">STH_federation_flavour.502</a> after 7 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.501.html">Anbo-jytsu</a> (<code>STH_federation_flavour.501</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.502.html">Anbo-jytsu</a> (<code>STH_federation_flavour.502</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Now is not the time for this competition.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.500.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"hadAnboJytsu_cooldown"</em> (4000 days)</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>hadAnboJytsu_cooldown</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.503.html"><code>STH_federation_flavour.503</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.501.html">Anbo-jytsu</a> (<code>STH_federation_flavour.501</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.502.html">Anbo-jytsu</a> (<code>STH_federation_flavour.502</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.503.html"><code>STH_federation_flavour.503</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.503.html"><code>STH_federation_flavour.503</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.500.html">Anbo-jytsu</a> (<code>STH_federation_flavour.500</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.501.html">Anbo-jytsu</a> (<code>STH_federation_flavour.501</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.502.html">Anbo-jytsu</a> (<code>STH_federation_flavour.502</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>hadAnboJytsu_cooldown</code>, <code>hadAnboJytsuCountry</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

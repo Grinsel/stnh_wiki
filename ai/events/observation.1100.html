@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>observation.1100 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/observation.1100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>observation.1100</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>observation.1100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/observation.html">Events &gt; observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.1100">https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.1100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>observation</code> (faction: generic, category: misc, 105 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>observation_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"observation_1100_fired"</em> is set</li>
+  <li>Pre Ftl Modern Era: <strong>yes</strong></li>
+  <li>Current Awareness Level: at least medium</li>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Has Observation Outpost: <strong>yes</strong></li>
+    <li><strong>Observation Outpost:</strong><ul>
+      <li>Has Mission: Specimen Collection</li></ul></li>
+    <li><strong>Observation Outpost Owner:</strong><ul>
+      <li>Is player-controlled</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"observation_1100_fired"</em></li>
+  <li>Remember this as target <em>"pre_ftl_country"</em></li>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Remember this as target <em>"pre_ftl_planet"</em></li>
+    <li><strong>Observation Outpost Owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.1101.html">observation.1101</a></li>
+      <li><strong>Set Relation Flag:</strong><ul>
+        <li>Who: Event Target:Pre Ftl Country</li>
+        <li>Flag: Defense Force</li></ul></li></ul></li></ul></li></ul></li>
+<li>Set Situation Flag: Has Ongoing Observation Event Chain</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.1101.html">[pre_ftl_planet.GetName]: Anti-Alien Task Force</a> (<code>observation.1101</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/observation.1100.html"><code>observation.1100</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/observation.1100.html"><code>observation.1100</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.1101.html">[pre_ftl_planet.GetName]: Anti-Alien Task Force</a> (<code>observation.1101</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/observation.1102.html">[pre_ftl_planet.GetName]: Task Force Activities</a> (<code>observation.1102</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/observation.1103.html">[pre_ftl_planet.GetName]: Observation Post Lost</a> (<code>observation.1103</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/observation.1104.html">[pre_ftl_planet.GetName]: Task Force Disbanded</a> (<code>observation.1104</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/observation.1105.html">[pre_ftl_planet.GetName]: Surgical Strike</a> (<code>observation.1105</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>observation_1100_fired</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

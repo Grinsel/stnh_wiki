@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[lost_leader.GetName] lost to the Nexus - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3010.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[lost_leader.GetName] lost to the Nexus</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3010</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3010">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3010</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> [lost_leader.GetName] lost to the Nexus (text key <code>STH_galactic_features.3010.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_nexus_damage</code> (<a href="https://www.stnewhorizons.org/pictures/nexus_damage.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>In a bid to escape the clutches of the Nexus [lost_leader.GetName] made their way to deflector control in a bid to use the ships deflector to free the ship. As the ship was leaving an errant wave of energy struck the ship resulting in hull breach not far from [lost_leader.GetName]'s location.</p>
+
+<p>There is no sign of the captain following the breach.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"nexus_leader"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"lost_leader"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"leader_lost_to_nexus"</em></li>
+<li>Set country flag <em>"sth_generations_event_p2"</em></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"nexus_leader"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"leader_stuck_in_nexus"</em></li>
+  <li>Exile leader as: leader_stuck_in_nexus</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_lost_to_nexus</code>, <code>sth_generations_event_p2</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3008.html">El-Aurians Rescued</a> (<code>STH_galactic_features.3008</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 12 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3015.html">Energy ribbon in space</a> (<code>STH_galactic_features.3015</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3015.html">Energy ribbon in space</a> (<code>STH_galactic_features.3015</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3002.html">Transports destroyed</a> (<code>STH_galactic_features.3002</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3004.html">Ship destroyed by the Nexus</a> (<code>STH_galactic_features.3004</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3005.html">Research gained</a> (<code>STH_galactic_features.3005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3006.html">Entering the Nexus</a> (<code>STH_galactic_features.3006</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3007.html">Ship destroyed by the Nexus</a> (<code>STH_galactic_features.3007</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3008.html">El-Aurians Rescued</a> (<code>STH_galactic_features.3008</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3012.html">Into the Nexus</a> (<code>STH_galactic_features.3012</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3013.html">Rescue attempt failed</a> (<code>STH_galactic_features.3013</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3009.html">Leaving the Nexus</a> (<code>STH_galactic_features.3009</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3010.html">[lost_leader.GetName] lost to the Nexus</a> (<code>STH_galactic_features.3010</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3011.html">Ship damaged within the Nexus</a> (<code>STH_galactic_features.3011</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>leader_lost_to_nexus</code>, <code>sth_generations_event_p2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_MirrorUniverse_tng_event.43 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.43.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_MirrorUniverse_tng_event.43</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_tng_event.43</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-tng-event.html">Events &gt; STH_MirrorUniverse_tng_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&amp;selectedEvent=STH_MirrorUniverse_tng_event.43">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&amp;selectedEvent=STH_MirrorUniverse_tng_event.43</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_tng_event</code> (faction: mirror, category: misc, 44 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_tng_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Global flag <em>"terran_crossover_starfleet_revenge"</em> is set</li>
+<li>FROM exists</li>
+<li><strong>FROM:</strong><ul>
+  <li>Country flag <em>"event_starfleet_prime"</em> is set</li></ul></li>
+<li><strong>FromFromFrom:</strong><ul>
+  <li>Fleet flag <em>"event_starfleet_prime_fleet"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"event_starfleet_prime"</em> is set</li></ul></li>
+  <li>Destroy country: yes</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"terran_empire"</em> is set</li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.44.html">STH_MirrorUniverse_tng_event.44</a> after 1 days</li></ul></li>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.45.html">STH_MirrorUniverse_tng_event.45</a> after 1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_fleet_destroyed_perp</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.44.html">Victory</a> (<code>STH_MirrorUniverse_tng_event.44</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.45.html">Victory</a> (<code>STH_MirrorUniverse_tng_event.45</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.html"><code>STH_MirrorUniverse_tng_event.36</code></a>; this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.html"><code>STH_MirrorUniverse_tng_event.36</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.39.html">Shattered Mirror</a> (<code>STH_MirrorUniverse_tng_event.39</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.40.html">Shattered Mirror</a> (<code>STH_MirrorUniverse_tng_event.40</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.48.html">The ISS Defiant</a> (<code>STH_MirrorUniverse_tng_event.48</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.44.html">Victory</a> (<code>STH_MirrorUniverse_tng_event.44</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.43.html"><code>STH_MirrorUniverse_tng_event.43</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

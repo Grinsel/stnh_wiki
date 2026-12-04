@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Victory on [From.From.GetName]! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/colony.56.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Victory on [From.From.GetName]!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>colony.56</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/colony.html">Events &gt; colony</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=colony&amp;selectedEvent=colony.56">https://www.stnewhorizons.org/events.html?namespace=colony&amp;selectedEvent=colony.56</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>colony</code> (faction: generic, category: colony, 16 events)</li>
+<li><strong>Title:</strong> Victory on [From.From.GetName]! (text key <code>colony.56.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROMFROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_ground_combat</code> (<a href="https://www.stnewhorizons.org/pictures/ground_combat.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>colony_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our forces have managed to drive the subterranean aliens on [From.From.GetName] back into their underground lairs, and they are contained for the moment. This is a temporary solution, however, and it is only a matter of time before they break out onto the surface again.</p>
+
+<p>We need to strike at them below ground, and our strategists have devised a new attack plan. It has been added to the Situation Log.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"subterranean_invasion_country"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"subterraneans_defeated_once"</em> is set</li>
+<li><strong>FROMFROM:</strong><ul>
+  <li>Has Carrier Flag: Subterranean Invasion Planet</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remove country flag <em>"subterranean_invasion_country"</em></li>
+<li>Set country flag <em>"subterraneans_defeated_once"</em></li>
+<li><strong>FROMFROM:</strong><ul>
+  <li>Set Carrier Flag: Seismic Disturbance War</li>
+  <li>Remove planet flag <em>"subterranean_invasion_planet"</em></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>25:</strong><ul>
+        <li><strong>Carrier Event:</strong><ul>
+          <li>Id: Colony.60</li>
+          <li><code>days = 30</code></li>
+          <li>+10</li></ul></li></ul></li>
+      <li><strong>25:</strong><ul>
+        <li><strong>Carrier Event:</strong><ul>
+          <li>Id: Colony.61</li>
+          <li><code>days = 30</code></li>
+          <li>+10</li></ul></li></ul></li>
+      <li><strong>25:</strong><ul>
+        <li><strong>Carrier Event:</strong><ul>
+          <li>Id: Colony.62</li>
+          <li><code>days = 30</code></li>
+          <li>+10</li></ul></li></ul></li>
+      <li><strong>25:</strong><ul>
+        <li><strong>Carrier Event:</strong><ul>
+          <li>Id: Colony.63</li>
+          <li><code>days = 30</code></li>
+          <li>+10</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>We need to solve this problem for good.</li>
+</ol>
+
+<h2>Option 1 of 1: We need to solve this problem for good.</h2>
+
+<p>Button text key: <code>colony.56.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Destroy Subterranean Civilization</li>
+  <li>Location: FROMFROM</li>
+  <li>Owner: ROOT</li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_colony_defenders_win</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>subterraneans_defeated_once</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

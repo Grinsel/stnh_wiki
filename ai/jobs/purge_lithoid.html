@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Purging - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/jobs/purge_lithoid.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Purging</h1>
+
+<ul>
+<li><strong>Type:</strong> Job</li>
+<li><strong>ID:</strong> <code>purge_lithoid</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/jobs/groups/purge.html">Jobs &gt; purge</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=purge_lithoid">https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=purge_lithoid</a></li>
+</ul>
+
+<h2>Info</h2>
+
+<ul>
+<li><strong>Category:</strong> <code>purge</code></li>
+<li><strong>Capped by Modifier:</strong> No</li>
+<li><strong>Icon:</strong> <code>job_purge_lithoid</code></li>
+<li><strong>File:</strong> <code>00_other_jobs.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>This pop is being purged in accordance with our policies.</p>
+
+<h2>Resources</h2>
+
+<p>What this job produces and consumes:</p>
+
+<ul>
+<li>Category: Jobs</li>
+<li><strong>Produces:</strong><ul>
+  <li><strong>Trigger:</strong><ul>
+    <li>The owner exists</li>
+    <li><strong>The owner:</strong><ul>
+      <li>Has valid civic: <strong>Fanatic Purifiers</strong></li></ul></li></ul></li>
+  <li>+2 Unity</li></ul></li>
+</ul>
+
+<h2>Resource links</h2>
+
+<p>How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):</p>
+
+<ul>
+<li><strong>Produces:</strong> <a href="https://www.stnewhorizons.org/ai/resources/unity.html">Unity</a> (<code>unity</code>) +2</li>
+</ul>
+
+<h2>Possible (pre-triggers)</h2>
+
+<p>Basic conditions a pop must meet to take this job (<code>possible_pre_triggers</code>):</p>
+
+<ul>
+<li>Has an owner</li>
+<li>Is being purged</li>
+</ul>
+
+<h2>Possible</h2>
+
+<p>Further conditions for a pop to work this job (<code>possible</code>):</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>Has Citizenship Type:</strong><ul>
+    <li>Type: Undesirables</li>
+    <li>Empire: Owner</li></ul></li>
+  <li><strong>Has Citizenship Type:</strong><ul>
+    <li>Type: Undesirables</li>
+    <li>Empire: Owner</li></ul></li>
+  <li>Has Pop Group Flag: Event Purge</li></ul></li>
+<li>Is Lithoid: <strong>yes</strong></li>
+</ul>
+
+<h2>Weight</h2>
+
+<p>How strongly pops are drawn to this job (<code>weight</code>):</p>
+
+<ul>
+<li>Base priority: 0.01</li>
+<li><strong>More likely (x200)</strong> if<ul>
+  <li>The planet exists</li>
+  <li>The planet -&gt; The controller exists</li>
+  <li><strong>Any one of:</strong><ul>
+    <li>Has Pop Group Flag: Event Purge</li>
+    <li><strong>The planet -&gt; The controller:</strong><ul>
+      <li>Country type is <strong>Swarm</strong> OR Country type is <strong>Ai Empire</strong></li></ul></li></ul></li></ul></li>
+<li><strong>More likely (x9999)</strong> if Has Pop Group Flag: Event Purge</li>
+<li><strong>More likely (x9999)</strong> if<ul>
+  <li>The planet exists</li>
+  <li>The planet -&gt; The controller exists</li>
+  <li><strong>The planet -&gt; The controller:</strong><ul>
+    <li>Country type is <strong>Swarm</strong> OR Country type is <strong>Ai Empire</strong></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/jobs/index.html">Jobs index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

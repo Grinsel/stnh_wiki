@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Under Attack! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.31.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Under Attack!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.31</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.31">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.31</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Under Attack! (text key <code>STH_undine_story.31.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undinePlanet1</code> (<a href="https://www.stnewhorizons.org/pictures/undine.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Our investigations into the location of the Andine appears to have triggered a response from our long lost kin. They have correctly perceived us as a threat and have launched a preemptive strike against our systems.</p>
+
+<p>We must prepare our defences.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"andine_ignored"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>It appears we were foolish to ignore the Andine threat, it seems those cowards have launched a sneak attack against our hives. However in doing so the fools have revealed the location of their homeworld.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"andine_ignored"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Country flag <em>"undine_vanguard"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"undine_rebels_2"</em></li>
+<li>Remove country flag <em>"undine_rebels_1"</em></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"fluidic_space_11"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"undine_rebel_system"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Prepare our defences.</li>
+</ol>
+
+<h2>Option 1 of 1: Prepare our defences.</h2>
+
+<p>Button text key: <code>STH_undine_story.31.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Add Event Chain Counter:</strong><ul>
+  <li>Event Chain: Master Of The Fluidic Chain</li>
+  <li>Counter: Mastery Items Achieved</li>
+  <li><code>amount = 1</code></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.32.html">STH_undine_story.32</a> after 5 days (random delay up to 2 days)</li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"fluidic_space_1"</em> is set</li></ul></li>
+  <li><strong>Add Hyperlane:</strong><ul>
+    <li>From: THIS</li>
+    <li>To: Event Target:Undine Rebel System</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.32.html"><code>STH_undine_story.32</code></a></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.20.html">Ancient Undine Temple</a> (<code>STH_undine_story.20</code>) - via option 2 "Decline the investigation."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.22.html">Incoming message</a> (<code>STH_undine_story.22</code>) - via option 4 "Now we declare war!"</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.32.html"><code>STH_undine_story.32</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.20.html">Ancient Undine Temple</a> (<code>STH_undine_story.20</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.20.html">Ancient Undine Temple</a> (<code>STH_undine_story.20</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.31.html">Under Attack!</a> (<code>STH_undine_story.31</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.32.html"><code>STH_undine_story.32</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.22.html">Incoming message</a> (<code>STH_undine_story.22</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.21.html">Andine homeworld located</a> (<code>STH_undine_story.21</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.23.html">Undine Civil War</a> (<code>STH_undine_story.23</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.30.html">No information found</a> (<code>STH_undine_story.30</code>)</li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>master_of_the_fluidic_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>mastery_objects_gained</code> (goal 4)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineThreat</code></li>
+<li><strong>Source file:</strong> <code>STH_undine_event_chains.txt</code></li>
+<li><strong>Other events referring to it (10):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2.html">Parasitic Lifeforms detected</a> (<code>STH_undine_story.2</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3.html"><code>STH_undine_story.3</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.4.html">Lifeforms eradicated</a> (<code>STH_undine_story.4</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.24.html">Victory</a> (<code>STH_undine_story.24</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.30.html">No information found</a> (<code>STH_undine_story.30</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.33.html">No trace of the Andine found</a> (<code>STH_undine_story.33</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.34.html">Ancient Relic Found</a> (<code>STH_undine_story.34</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.50.html">Fluidic Rift Detected</a> (<code>STH_undine_story.50</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.87.html">Victory</a> (<code>STH_undine_story.87</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3001.html">Fluidic Rift Detected</a> (<code>STH_undine_story.3001</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>undine_rebels_2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

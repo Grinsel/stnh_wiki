@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Children of [romulan_nova_rescue_planet.GetName] Aftermath - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.150.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Children of [romulan_nova_rescue_planet.GetName] Aftermath</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.150</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.150">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.150</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Children of [romulan_nova_rescue_planet.GetName] Aftermath (text key <code>STH_admonition.150.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationCouncil</code> (<a href="https://www.stnewhorizons.org/pictures/federationCouncil.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As the dust settles on the devastated world of [romulan_nova_rescue_planet.GetName], it is time to look to the future. In the aftermath of the attack the ruling council of [romulan_nova_rescue_country.GetName] have forced a ban on the further development and research into Synthetic life.</p>
+
+<p>As a result of the ban [admonition_scientist.GetName] has fled our borders to parts unknown. The remaining A500 units have been terminated, yet suspicion and anger towards A.I linger. For now it is time to heal and recover.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Research into Synthetic Life is banned.</li>
+<li>Allow Synthetic usage to continue.</li>
+</ol>
+
+<h2>Option 1 of 2: Research into Synthetic Life is banned.</h2>
+
+<p>Button text key: <code>STH_admonition.150.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"children_of_mars_complete"</em></li>
+<li>Set country flag <em>"ai_banned"</em></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"admonition_scientist"</em> is set</li></ul></li>
+  <li>+100 Add Experience</li>
+  <li>Remember this globally as target <em>"admonition_scientist_exile"</em></li>
+  <li>Exile leader as: admonition_scientist_exile</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.152.html">STH_admonition.152</a> after 7 days (random delay up to 5 days)</li>
+<li>Apply modifier <strong>"Ban on all synthetic tech"</strong> for 3600 days</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 50</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.152.html">Synthetics Expert Resigns</a> (<code>STH_admonition.152</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ai_banned</code>, <code>children_of_mars_complete</code></p>
+
+<h2>Option 2 of 2: Allow Synthetic usage to continue.</h2>
+
+<p>Button text key: <code>STH_admonition.150.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Influence</li>
+    <li>Value: at least 500</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"children_of_mars_complete"</em></li>
+<li>Colossal Fixed Influence Cost: <strong>yes</strong></li>
+<li>Set country flag <em>"ai_allowed"</em></li>
+<li><strong>Add Stored Research:</strong><ul>
+  <li>Type: Physics</li>
+  <li><code>amount = 250</code></li></ul></li>
+<li><strong>Add Stored Research:</strong><ul>
+  <li>Type: Engineering</li>
+  <li><code>amount = 1250</code></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"admonition_scientist"</em> is set</li></ul></li>
+  <li>+200 Add Experience</li>
+  <li>Remember this globally as target <em>"admonition_scientist_exile"</em></li>
+  <li>Exile leader as: admonition_scientist_exile</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.152.html">STH_admonition.152</a> after 7 days (random delay up to 5 days)</li>
+<li>Apply modifier <strong>"Fear of AI"</strong> for 3600 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.152.html">Synthetics Expert Resigns</a> (<code>STH_admonition.152</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ai_allowed</code>, <code>children_of_mars_complete</code></p>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.129.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.129</code>) - via option 1 "We will survive."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.145.html">Aid rendered to [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.145</code>) - via option 1 "Good News."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.146.html">Aid rendered to [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.146</code>) - via option 1 "Good News."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.152.html">Synthetics Expert Resigns</a> (<code>STH_admonition.152</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 27 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.107.html">The Romulan Empire requires aid</a> (<code>STH_admonition.107</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.107.html">The Romulan Empire requires aid</a> (<code>STH_admonition.107</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.108.html">Romulan Sun Supernova</a> (<code>STH_admonition.108</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.112.html"><code>STH_admonition.112</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.113.html">Romulan Sun Supernova</a> (<code>STH_admonition.113</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.155.html">Supernova Refugee Crisis</a> (<code>STH_admonition.155</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.152.html">Synthetics Expert Resigns</a> (<code>STH_admonition.152</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.150.html">Children of [romulan_nova_rescue_planet.GetName] Aftermath</a> (<code>STH_admonition.150</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ai_allowed</code>, <code>ai_banned</code>, <code>children_of_mars_complete</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

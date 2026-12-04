@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[raiding_target_planet.GetName] Raided! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_pirate.28.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[raiding_target_planet.GetName] Raided!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_pirate.28</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-pirate.html">Events &gt; STH_pirate</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_pirate&amp;selectedEvent=STH_pirate.28">https://www.stnewhorizons.org/events.html?namespace=STH_pirate&amp;selectedEvent=STH_pirate.28</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_pirate</code> (faction: generic, category: misc, 17 events)</li>
+<li><strong>Title:</strong> [raiding_target_planet.GetName] Raided! (text key <code>STH_pirate.28.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_burning_settlement</code> (<a href="https://www.stnewhorizons.org/pictures/burning_settlement.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_pirate_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We were unable to prevent the raiders from pillaging [raiding_target_planet.GetName], the Raiders have made off with a great deal of valuable resources and disappeared into warp, leaving chaos and destruction in their wake.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Raiding Target Planet</li></ul></li></ul></li>
+  <li>Remember this as target <em>"raiding_target_planet"</em></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>25:</strong><ul>
+    <li>Set country flag <em>"raiding_outcome_1"</em> (100 days)</li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li>Set country flag <em>"raiding_outcome_2"</em> (100 days)</li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li>Set country flag <em>"raiding_outcome_3"</em> (100 days)</li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li>Set country flag <em>"raiding_outcome_4"</em> (100 days)</li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li>Set country flag <em>"raiding_outcome_5"</em> (100 days)</li></ul></li></ul></li>
+<li><strong>Random Galaxy Fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"sth_raiding_fleet"</em> is set</li></ul></li>
+  <li>Transfer ownership to: Target "raiding country overlord"</li>
+  <li>Set Mia: Mia Return Home</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"current_raiding_country"</em> is set</li></ul></li>
+  <li>Destroy country: yes</li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>We have been raided.</li>
+<li>This is a disaster.</li>
+<li>This is an outrage.</li>
+<li>How dare they!</li>
+<li>We must not let this happen again.</li>
+</ol>
+
+<h2>Option 1 of 5: We have been raided.</h2>
+
+<p>Button text key: <code>STH_pirate.28.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"raiding_outcome_1"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum -300, Energy Credits -2500, Luxuries -200, Alloys -5500, Minerals -6500, Deuterium -50</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"raiding_country_overlord"</em> is set</li></ul></li>
+    <li>Set country flag <em>"raiding_outcome_1"</em> (30 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.29.html">STH_pirate.29</a> after 2 days</li></ul></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Raiding Target Planet</li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Remove planet flag <em>"raiding_target_planet"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_pirate.29.html">Raid Successful</a> (<code>STH_pirate.29</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>raiding_outcome_1</code></p>
+
+<h2>Option 2 of 5: This is a disaster.</h2>
+
+<p>Button text key: <code>STH_pirate.28.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"raiding_outcome_2"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum -300, Energy Credits -3750, Luxuries -100, Alloys -5500, Minerals -4500, Deuterium -50, Food -1000, Kemocite -275</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"raiding_country_overlord"</em> is set</li></ul></li>
+    <li>Set country flag <em>"raiding_outcome_2"</em> (30 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.29.html">STH_pirate.29</a> after 2 days</li></ul></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Raiding Target Planet</li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Remove planet flag <em>"raiding_target_planet"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_pirate.29.html">Raid Successful</a> (<code>STH_pirate.29</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>raiding_outcome_2</code></p>
+
+<h2>Option 3 of 5: This is an outrage.</h2>
+
+<p>Button text key: <code>STH_pirate.28.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"raiding_outcome_3"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum -300, Energy Credits -3750, Luxuries -100, Alloys -5500, Minerals -4500, Deuterium -50, Food -1000, Kemocite -275</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"raiding_country_overlord"</em> is set</li></ul></li>
+    <li>Set country flag <em>"raiding_outcome_3"</em> (30 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.29.html">STH_pirate.29</a> after 2 days</li></ul></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Raiding Target Planet</li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Remove planet flag <em>"raiding_target_planet"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_pirate.29.html">Raid Successful</a> (<code>STH_pirate.29</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>raiding_outcome_3</code></p>
+
+<h2>Option 4 of 5: How dare they!</h2>
+
+<p>Button text key: <code>STH_pirate.28.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"raiding_outcome_4"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum -300, Energy Credits -500, Luxuries -100, Alloys -6000, Minerals -4500, Deuterium -100, Food -600, Topaline -275</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"raiding_country_overlord"</em> is set</li></ul></li>
+    <li>Set country flag <em>"raiding_outcome_4"</em> (30 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.29.html">STH_pirate.29</a> after 2 days</li></ul></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Raiding Target Planet</li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Remove planet flag <em>"raiding_target_planet"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_pirate.29.html">Raid Successful</a> (<code>STH_pirate.29</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>raiding_outcome_4</code></p>
+
+<h2>Option 5 of 5: We must not let this happen again.</h2>
+
+<p>Button text key: <code>STH_pirate.28.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"raiding_outcome_5"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum -300, Energy Credits -5000, Alloys -4000, Minerals -5000, Deuterium -50, Food -5000, Kemocite -50, Cordrazine -50</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"raiding_country_overlord"</em> is set</li></ul></li>
+    <li>Set country flag <em>"raiding_outcome_5"</em> (30 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.29.html">STH_pirate.29</a> after 2 days</li></ul></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Raiding Target Planet</li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Remove planet flag <em>"raiding_target_planet"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_pirate.29.html">Raid Successful</a> (<code>STH_pirate.29</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>raiding_outcome_5</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_pirate.29.html">Raid Successful</a> (<code>STH_pirate.29</code>) - from option 1, option 2, option 3, option 4, option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.28.html">[raiding_target_planet.GetName] Raided!</a> (<code>STH_pirate.28</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.28.html">[raiding_target_planet.GetName] Raided!</a> (<code>STH_pirate.28</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.29.html">Raid Successful</a> (<code>STH_pirate.29</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>raiding_outcome_1</code>, <code>raiding_outcome_2</code>, <code>raiding_outcome_3</code>, <code>raiding_outcome_4</code>, <code>raiding_outcome_5</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

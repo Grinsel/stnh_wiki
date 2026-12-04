@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Warning! Non-Delta Quadrant race selected! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_start.16.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Warning! Non-Delta Quadrant race selected!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_start.16</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-start.html">Events &gt; sth_start</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.16">https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.16</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_start</code> (faction: generic, category: misc, 67 events)</li>
+<li><strong>Title:</strong> none in the event data; the wiki's event list names it after the localisation key <code>sth_start.16.name</code></li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Source file:</strong> <code>STH_start.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "sth_start.16"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is player-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Every Controlled Fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship size is <strong>Construction Ship</strong> OR Ship size is <strong>Science Ship</strong></li></ul></li>
+    <li>Set Location: Root.Capital Star</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Earth Or Ufp Story Empire: <strong>yes</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The capital planet:</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>Every Fleet In System:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>For any owned ship where:</strong><ul>
+            <li>Ship class is <strong>Starbase</strong></li></ul></li></ul></li>
+        <li>Remember this as target <em>"starbaseFleet"</em></li>
+        <li><strong>Every Owned Ship:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Ship class is <strong>Starbase</strong></li></ul></li>
+          <li>Set ship flag <em>"starbaseFleet"</em></li>
+          <li>Remember this as target <em>"starbaseFleet"</em></li>
+          <li>Rename to <strong>"Earth Spacedock"</strong></li></ul></li></ul></li></ul></li></ul></li>
+  <li>Set variable <em>"starbaseCount"</em> = 1</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is a normal country</li>
+  <li>Is Nomadic: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"united_earth"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The previous scope</li>
+      <li>Set Location: Prev.Capital Scope</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Construction Ship</li>
+        <li>Graphical Culture: Prev</li>
+        <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The previous scope</li>
+      <li>Set Location: Prev.Capital Scope</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Science Ship</li>
+        <li>Graphical Culture: Prev</li>
+        <li>Prefix: <strong>yes</strong></li></ul></li>
+      <li><strong>The owner:</strong><ul>
+        <li><strong>Create a new leader:</strong><ul>
+          <li>Name:</li>
+          <li>Species: Owner Species</li>
+          <li>Class: Scientist</li>
+          <li>Skill:</li>
+          <li><strong>Traits:</strong><ul>
+            <li>Trait: Carefree</li></ul></li></ul></li></ul></li>
+      <li>Assign leader: last_created_leader</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"united_earth"</em> is set</li>
+  <li>Sth Mirror Maps: <strong>no</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The previous scope</li>
+      <li>Set Location: Prev.Capital Scope</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Construction Ship</li>
+        <li>Graphical Culture: Prev</li>
+        <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The previous scope</li>
+      <li>Set Location: Prev.Capital Scope</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Science Ship</li>
+        <li>Graphical Culture: Prev</li>
+        <li>Prefix: <strong>yes</strong></li></ul></li>
+      <li><strong>The owner:</strong><ul>
+        <li><strong>Create a new leader:</strong><ul>
+          <li>Name:</li>
+          <li>Species: Owner Species</li>
+          <li>Class: Scientist</li>
+          <li>Skill:</li>
+          <li>Randomize Traits: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Assign leader: last_created_leader</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any owned fleet where:</strong><ul>
+        <li>Fleet flag <em>"USS_Franklin"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Pick a random owned ship:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Ship size is <strong>Science Ship</strong></li></ul></li>
+      <li>Rename to <strong>"Franklin"</strong></li>
+      <li><strong>The fleet:</strong><ul>
+        <li>Rename to <strong>"Franklin"</strong></li>
+        <li>Set fleet flag <em>"USS_Franklin"</em></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"terran_empire"</em> is set</li>
+  <li>Sth Mirror Maps: <strong>yes</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The previous scope</li>
+      <li>Set Location: Prev.Capital Scope</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Construction Ship</li>
+        <li>Graphical Culture: Prev</li>
+        <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The previous scope</li>
+      <li>Set Location: Prev.Capital Scope</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Science Ship</li>
+        <li>Graphical Culture: Prev</li>
+        <li>Prefix: <strong>yes</strong></li></ul></li>
+      <li><strong>The owner:</strong><ul>
+        <li><strong>Create a new leader:</strong><ul>
+          <li>Name:</li>
+          <li>Species: Owner Species</li>
+          <li>Class: Scientist</li>
+          <li>Skill:</li>
+          <li>Randomize Traits: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Assign leader: last_created_leader</li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The previous scope</li>
+      <li>Set Location: Prev.Capital Scope</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Science Ship</li>
+        <li>Graphical Culture: Prev</li>
+        <li>Prefix: <strong>yes</strong></li></ul></li>
+      <li><strong>The owner:</strong><ul>
+        <li><strong>Create a new leader:</strong><ul>
+          <li>Name:</li>
+          <li>Species: Owner Species</li>
+          <li>Class: Scientist</li>
+          <li>Skill:</li>
+          <li>Randomize Traits: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Assign leader: last_created_leader</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any owned fleet where:</strong><ul>
+        <li>Fleet flag <em>"ISS_Franklin"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Pick a random owned ship:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Ship size is <strong>Science Ship</strong></li></ul></li>
+      <li>Rename to <strong>"Franklin"</strong></li>
+      <li><strong>The fleet:</strong><ul>
+        <li>Rename to <strong>"Franklin"</strong></li>
+        <li>Set fleet flag <em>"ISS_Franklin"</em></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_game_start_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ISS_Franklin</code>, <code>starbaseFleet</code>, <code>USS_Franklin</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

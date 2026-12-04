@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_tng.11 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_tng.11</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tng.11</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tng.html">Events &gt; STH_tng</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tng&amp;selectedEvent=STH_tng.11">https://www.stnewhorizons.org/events.html?namespace=STH_tng&amp;selectedEvent=STH_tng.11</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tng</code> (faction: generic, category: misc, 23 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_tng_scenario_mechanics.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3000.html">STH_klingon_story.3000</a> after 15840 days (random delay up to 360 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng.54.html">STH_tng.54</a> after 3960 days (random delay up to 30 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.1.html">STH_redemption.1</a> after 23400 days (random delay up to 360 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"romulan_star_empire"</em> is set</li></ul></li>
+  <li>Set country flag <em>"romulan_tng_events"</em></li>
+  <li>Set country flag <em>"romulan_zhat_vash_active"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">STH_tomed.2</a> after 3600 days (random delay up to 180 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.20.html">STH_nemesis.20</a> after 26900 days (random delay up to 180 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+  <li>Set country flag <em>"enhanced_borg_bombardment"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Set country flag <em>"sth_generations_event_p2"</em></li>
+  <li>Set country flag <em>"leader_lost_to_nexus"</em></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Sol Mars</li></ul></li></ul></li>
+    <li>Remember this globally as target <em>"utopia_planitia_planet"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.103.html">STH_federation_council.103</a> after 30 days</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng.50.html">STH_tng.50</a> after 60 days</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">STH_shipyards.528</a> after 62 days</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tng.15.html">STH_tng.15</a> after 5 days</li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"altamid_system"</em> is set</li></ul></li>
+  <li>Remove star flag <em>"event_sealed"</em></li>
+  <li>Remove modifier <strong>"Sealed System"</strong></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>) - via option 3 "Create recommended Minors and Warp-Capables.", option 4 "Create all Minors and Warp-Capables."</li>
+</ul>
+
+<h2>Triggers (9)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.103.html"><code>STH_federation_council.103</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3000.html"><code>STH_klingon_story.3000</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.20.html">The Reman Question</a> (<code>STH_nemesis.20</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.1.html"><code>STH_redemption.1</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.15.html">Romulan Neutral Zone</a> (<code>STH_tng.15</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.50.html">The Enterprise-B</a> (<code>STH_tng.50</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.54.html">Leadership Challenge</a> (<code>STH_tng.54</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>enhanced_borg_bombardment</code>, <code>leader_lost_to_nexus</code>, <code>romulan_tng_events</code>, <code>romulan_zhat_vash_active</code>, <code>sth_generations_event_p2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

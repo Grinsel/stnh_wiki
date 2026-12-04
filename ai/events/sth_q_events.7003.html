@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Tutorial: Diplomacy - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_q_events.7003.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Tutorial: Diplomacy</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_q_events.7003</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-q-events.html">Events &gt; sth_q_events</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_q_events&amp;selectedEvent=sth_q_events.7003">https://www.stnewhorizons.org/events.html?namespace=sth_q_events&amp;selectedEvent=sth_q_events.7003</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_q_events</code> (faction: q, category: misc, 42 events)</li>
+<li><strong>Title:</strong> Tutorial: Diplomacy (text key <code>tutorial.2007.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>q_room</code> (<a href="https://www.stnewhorizons.org/pictures/q_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_q.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have made First Contact with a different type of civilization - one which is generally unwilling to engage in Diplomacy with others.</p>
+
+<p>The diplomatic actions we can take with civilizations like this are limited, however they may decide to contact us from time to time.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Event chain <em>"tutorial_23_chain"</em> is active</li>
+<li><strong>Not:</strong> Country flag <em>"firstcontact_tutorial_established_fe_marauder"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"firstcontact_tutorial_established_fe_marauder"</em></li>
+<li>+15 Complete Tutorial Step</li>
+<li><code>_researched_contact = true</code></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>OK</li>
+</ol>
+
+<h2>Option 1 of 1: OK</h2>
+
+<p>Button text key: <code>OK</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>firstcontact_tutorial_established_fe_marauder</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

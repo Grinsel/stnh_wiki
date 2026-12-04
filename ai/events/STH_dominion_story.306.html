@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A Time to Stand - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A Time to Stand</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.306</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.306">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.306</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> A Time to Stand (text key <code>STH_dominion_story.306.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>dominion_room</code> (<a href="https://www.stnewhorizons.org/pictures/dominion_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greeting [Root.GetRulerTitle] you may have heard that our fleets have secured access to the Alpha Quadrant and you maybe concerned given your recent history with our ally Cardassia. We want to assure you our fleets are only here to provide protection and much needed morale support for our friends.</p>
+
+<p>We mean you no hard and only wish to co-exist peacefully with our neighbours and friends on this side of the wormhole.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this globally as target <em>"quadrant_invaquadrant_invasion_target"</em></li>
+<li>Set country flag <em>"quadrant_invasion_target"</em></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>We look forward to peace.</li>
+<li>We shall keep an eye on you.</li>
+<li>We do not believe your lies!</li>
+</ol>
+
+<h2>Option 1 of 3: We look forward to peace.</h2>
+
+<p>Button text key: <code>STH_dominion_story.306.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> As do we...</li>
+<li>Set country flag <em>"quadrant_invasion_chamberlin"</em></li>
+<li>Set global flag <em>"dominion_war_free_passage"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.html">STH_dominion_story.307</a> after 3 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">STH_dominion_story.308</a> after 14 days (random delay up to 5 days)</li>
+    <li>Set country flag <em>"quadrant_invasion_chamberlin"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.html">STH_dominion_story.324</a> after 6 days (random delay up to 1 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.html">A Time to Stand</a> (<code>STH_dominion_story.307</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.308</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.html">Mine the Wormhole?</a> (<code>STH_dominion_story.324</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dominion_war_free_passage</code>, <code>quadrant_invasion_chamberlin</code></p>
+
+<h2>Option 2 of 3: We shall keep an eye on you.</h2>
+
+<p>Button text key: <code>STH_dominion_story.306.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Whatever do you mean?</li>
+<li>Set country flag <em>"quadrant_invasion_prepare"</em></li>
+<li>Set global flag <em>"dominion_war_stall"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.html">STH_dominion_story.307</a> after 3 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "romulan star empire":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.html">STH_dominion_story.230</a> after 30 days</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">STH_dominion_story.308</a> after 14 days (random delay up to 5 days)</li>
+    <li>Set country flag <em>"quadrant_invasion_prepare"</em></li>
+    <li>Apply opinion modifier <em>"opinion_threat_order"</em> towards Target "quadrant invasion gatekeeper"</li>
+    <li>Apply opinion modifier <em>"opinion_threat_order"</em> towards Target "cardassian dom enemy"</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.html">STH_dominion_story.324</a> after 6 days (random delay up to 1 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.html">Tal Shiar Report</a> (<code>STH_dominion_story.230</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.html">A Time to Stand</a> (<code>STH_dominion_story.307</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.308</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.html">Mine the Wormhole?</a> (<code>STH_dominion_story.324</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dominion_war_stall</code>, <code>quadrant_invasion_prepare</code></p>
+
+<h2>Option 3 of 3: We do not believe your lies!</h2>
+
+<p>Button text key: <code>STH_dominion_story.306.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> So be it...</li>
+<li>Set country flag <em>"quadrant_invasion_war"</em></li>
+<li>Set global flag <em>"dominion_war_no_bs"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.html">STH_dominion_story.307</a> after 3 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "romulan star empire":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.html">STH_dominion_story.230</a> after 30 days</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">STH_dominion_story.308</a> after 5 days (random delay up to 2 days)</li>
+    <li>Set country flag <em>"quadrant_invasion_war"</em></li>
+    <li>Apply opinion modifier <em>"opinion_threat_order"</em> towards Target "quadrant invasion gatekeeper"</li>
+    <li>Apply opinion modifier <em>"opinion_threat_order"</em> towards Target "cardassian dom enemy"</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.html">STH_dominion_story.324</a> after 6 days (random delay up to 1 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.html">Tal Shiar Report</a> (<code>STH_dominion_story.230</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.html">A Time to Stand</a> (<code>STH_dominion_story.307</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.308</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.html">Mine the Wormhole?</a> (<code>STH_dominion_story.324</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dominion_war_no_bs</code>, <code>quadrant_invasion_war</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.html">Passage through the wormhole granted</a> (<code>STH_dominion_story.305</code>) - via option 1 "Proceed with the invasion."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.html">Tal Shiar Report</a> (<code>STH_dominion_story.230</code>) - from option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.html">A Time to Stand</a> (<code>STH_dominion_story.307</code>) - from option 1, option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.308</code>) - from option 1, option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.html">Mine the Wormhole?</a> (<code>STH_dominion_story.324</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 11.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.html"><code>STH_dominion_story.323</code></a></li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.html">Passage through the wormhole granted</a> (<code>STH_dominion_story.305</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.html">A Time to Stand</a> (<code>STH_dominion_story.306</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>dominion_war_free_passage</code>, <code>dominion_war_no_bs</code>, <code>dominion_war_stall</code>, <code>quadrant_invasion_chamberlin</code>, <code>quadrant_invasion_prepare</code>, <code>quadrant_invasion_target</code>, <code>quadrant_invasion_war</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

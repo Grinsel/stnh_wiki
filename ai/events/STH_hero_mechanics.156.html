@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ro Laren - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.156.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ro Laren</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mechanics.156</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.html">Events &gt; STH_hero_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.156">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.156</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mechanics</code> (faction: generic, category: misc, 60 events)</li>
+<li><strong>Title:</strong> Ro Laren (text key <code>STH_hero_mechanics.156.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>starfleettng_room</code> (<a href="https://www.stnewhorizons.org/pictures/starfleettng_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings I am [hero_choice_1.GetName] and I am preparing to lead the investigation into the bombings on [bajoran_rebels_target.GetName].</p>
+
+<p>Starfleet has provided the services of a Bajoran national, Ro Laren, currently serving time in a penal colony for causing the deaths of a number of her crew mates whilst on a mission with the USS Wellington. Our diplomatic services believe that Ro would be able to provide valuable insights into the Bajoran cell but be warned of her reputation with her fellow officers. Many believe she has no right to be free from her confinement.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Hero: <strong>yes</strong></li>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1000</code></li>
+      <li>Leader flag <em>"jeanlucPicard"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"hero_choice_1"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Hero: <strong>yes</strong></li>
+    <li>Is Stnh Commander: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Is the same as Target "hero choice 1"</li></ul></li>
+  <li>Remember this as target <em>"hero_choice_2"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as Target "hero choice 1"</li>
+      <li>Is the same as Target "hero choice 2"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"hero_choice_3"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as Target "hero choice 1"</li>
+      <li>Is the same as Target "hero choice 2"</li>
+      <li>Is the same as Target "hero choice 3"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"hero_choice_4"</em></li></ul></li>
+</ul>
+
+<h2>Options (9)</h2>
+
+<ol>
+<li>Tell me more about Ro Laren.</li>
+<li>Send [hero_choice_1.GetName] without Ensign Ro.</li>
+<li>Send [hero_choice_1.GetName] with Ensign Ro.</li>
+<li>Send [hero_choice_2.GetName] without Ensign Ro.</li>
+<li>Send [hero_choice_2.GetName] with Ensign Ro.</li>
+<li>Send [hero_choice_3.GetName] without Ensign Ro.</li>
+<li>Send [hero_choice_3.GetName] with Ensign Ro.</li>
+<li>Send [hero_choice_4.GetName] without Ensign Ro.</li>
+<li>Send [hero_choice_4.GetName] with Ensign Ro.</li>
+</ol>
+
+<h2>Option 1 of 9: Tell me more about Ro Laren.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.156.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Ro Laren, grew up under the Cardassian occupation of her people, but served with distinction in Starfleet until her actions during an away mission led to the deaths of eight of her away team.</li>
+</ul>
+
+<h2>Option 2 of 9: Send [hero_choice_1.GetName] without Ensign Ro.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.156.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hero choice 1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate terror attack</li>
+  <li>Location: Event Target:Bajoran Rebels Target</li></ul></li>
+<li><strong>Target "hero choice 1":</strong><ul>
+  <li>Gain trait: <strong>On Assignment</strong></li>
+  <li>Set leader flag <em>"ensign_ro_leader"</em></li></ul></li>
+<li>Set country flag <em>"hero_mission_ro_laren_no"</em></li>
+<li>Custom Gui: STH Yellow Option</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ensign_ro_leader</code>, <code>hero_mission_ro_laren_no</code></p>
+
+<h2>Option 3 of 9: Send [hero_choice_1.GetName] with Ensign Ro.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.156.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hero choice 1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate terror attack</li>
+  <li>Location: Event Target:Bajoran Rebels Target</li></ul></li>
+<li><strong>Target "hero choice 1":</strong><ul>
+  <li>Gain trait: <strong>On Assignment</strong></li>
+  <li>Set leader flag <em>"ensign_ro_leader"</em></li></ul></li>
+<li>Custom Gui: STH Green Option</li>
+<li>Set country flag <em>"hero_mission_ro_laren_yes"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ensign_ro_leader</code>, <code>hero_mission_ro_laren_yes</code></p>
+
+<h2>Option 4 of 9: Send [hero_choice_2.GetName] without Ensign Ro.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.156.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hero choice 2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate terror attack</li>
+  <li>Location: Event Target:Bajoran Rebels Target</li></ul></li>
+<li><strong>Target "hero choice 2":</strong><ul>
+  <li>Gain trait: <strong>On Assignment</strong></li>
+  <li>Set leader flag <em>"ensign_ro_leader"</em></li></ul></li>
+<li>Set country flag <em>"hero_mission_ro_laren_no"</em></li>
+<li>Custom Gui: STH Yellow Option</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ensign_ro_leader</code>, <code>hero_mission_ro_laren_no</code></p>
+
+<h2>Option 5 of 9: Send [hero_choice_2.GetName] with Ensign Ro.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.156.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hero choice 2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate terror attack</li>
+  <li>Location: Event Target:Bajoran Rebels Target</li></ul></li>
+<li><strong>Target "hero choice 2":</strong><ul>
+  <li>Gain trait: <strong>On Assignment</strong></li>
+  <li>Set leader flag <em>"ensign_ro_leader"</em></li></ul></li>
+<li>Custom Gui: STH Green Option</li>
+<li>Set country flag <em>"hero_mission_ro_laren_yes"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ensign_ro_leader</code>, <code>hero_mission_ro_laren_yes</code></p>
+
+<h2>Option 6 of 9: Send [hero_choice_3.GetName] without Ensign Ro.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.156.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hero choice 3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate terror attack</li>
+  <li>Location: Event Target:Bajoran Rebels Target</li></ul></li>
+<li><strong>Target "hero choice 3":</strong><ul>
+  <li>Gain trait: <strong>On Assignment</strong></li>
+  <li>Set leader flag <em>"ensign_ro_leader"</em></li></ul></li>
+<li>Set country flag <em>"hero_mission_ro_laren_no"</em></li>
+<li>Custom Gui: STH Yellow Option</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ensign_ro_leader</code>, <code>hero_mission_ro_laren_no</code></p>
+
+<h2>Option 7 of 9: Send [hero_choice_3.GetName] with Ensign Ro.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.156.g</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hero choice 3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate terror attack</li>
+  <li>Location: Event Target:Bajoran Rebels Target</li></ul></li>
+<li><strong>Target "hero choice 3":</strong><ul>
+  <li>Gain trait: <strong>On Assignment</strong></li>
+  <li>Set leader flag <em>"ensign_ro_leader"</em></li></ul></li>
+<li>Custom Gui: STH Green Option</li>
+<li>Set country flag <em>"hero_mission_ro_laren_yes"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ensign_ro_leader</code>, <code>hero_mission_ro_laren_yes</code></p>
+
+<h2>Option 8 of 9: Send [hero_choice_4.GetName] without Ensign Ro.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.156.h</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hero choice 4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate terror attack</li>
+  <li>Location: Event Target:Bajoran Rebels Target</li></ul></li>
+<li><strong>Target "hero choice 4":</strong><ul>
+  <li>Gain trait: <strong>On Assignment</strong></li>
+  <li>Set leader flag <em>"ensign_ro_leader"</em></li></ul></li>
+<li>Set country flag <em>"hero_mission_ro_laren_no"</em></li>
+<li>Custom Gui: STH Yellow Option</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ensign_ro_leader</code>, <code>hero_mission_ro_laren_no</code></p>
+
+<h2>Option 9 of 9: Send [hero_choice_4.GetName] with Ensign Ro.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.156.i</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hero choice 4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate terror attack</li>
+  <li>Location: Event Target:Bajoran Rebels Target</li></ul></li>
+<li><strong>Target "hero choice 4":</strong><ul>
+  <li>Gain trait: <strong>On Assignment</strong></li>
+  <li>Set leader flag <em>"ensign_ro_leader"</em></li></ul></li>
+<li>Custom Gui: STH Green Option</li>
+<li>Set country flag <em>"hero_mission_ro_laren_yes"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ensign_ro_leader</code>, <code>hero_mission_ro_laren_yes</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.152.html">Incoming Message from Cardassia Prime</a> (<code>STH_hero_mechanics.152</code>) - via option 1 "We shall investigate."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.150.html">Terrorist Attack on [bajoran_rebels_target.GetName]</a> (<code>STH_hero_mechanics.150</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.150.html">Terrorist Attack on [bajoran_rebels_target.GetName]</a> (<code>STH_hero_mechanics.150</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.151.html">Cardassian planet attacked</a> (<code>STH_hero_mechanics.151</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.152.html">Incoming Message from Cardassia Prime</a> (<code>STH_hero_mechanics.152</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.153.html">Federation refuse our Request</a> (<code>STH_hero_mechanics.153</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.154.html">Federation condemns the Bajoran Republic</a> (<code>STH_hero_mechanics.154</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.155.html">Federations wishes to investigate</a> (<code>STH_hero_mechanics.155</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.156.html">Ro Laren</a> (<code>STH_hero_mechanics.156</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ensign_ro_leader</code>, <code>hero_mission_ro_laren_no</code>, <code>hero_mission_ro_laren_yes</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

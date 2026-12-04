@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Aggressive Negotiations - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.67.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Aggressive Negotiations</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_event.67</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.html">Events &gt; STH_MirrorUniverse_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.67">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.67</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_event</code> (faction: mirror, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Aggressive Negotiations (text key <code>STH_MirrorUniverse_event.67.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:terran_mirrorMirror_colony_planet</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_empire_fleet</code> (<a href="https://www.stnewhorizons.org/pictures/empire_fleet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetName] Intelligence has detected a planet with an unusually high concentration of dilithium deposits on the surface. [terran_mirrorMirror_colony_planet.GetName], which is in the [terran_mirrorMirror_colony_system.GetName] system, is currently inhabited by a prewarp civilisation known as the [terran_mirrorMirror_colony_species.GetName]. Standard procedure dictates that the world is invaded, its people subjugated and enslaved, and its resources extracted. However, due to the large amount of dilithium present, it is feared that any attack on the surface could result in setting of a chain reaction, destroying the dilithium and the planet itself.</p>
+
+<p>It has been decided that a ship must be sent to [terran_mirrorMirror_colony_planet.GetName] to make the [terran_mirrorMirror_colony_species.GetName] surrender the dilithium. If they will not do so willingly, [Root.GetName] Fleet Command has given authorisation for the planet to be bombarded, so as to not let the dilithium fall into someone else's hands.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"terran_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The capital planet -&gt; The star system:</strong><ul>
+  <li><strong>Closest System:</strong><ul>
+    <li>+10 Min Steps</li>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is Colonizable: <strong>yes</strong></li>
+        <li>Has Anomaly: <strong>no</strong></li>
+        <li><strong>Is Surveyed:</strong><ul>
+          <li>Who: ROOT</li>
+          <li>Status: <strong>no</strong></li></ul></li></ul></li>
+      <li>Has Access Fleet: Root</li>
+      <li>Is Pirate System: <strong>no</strong></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Star flag <em>"hostile_system"</em> is set</li>
+        <li>Star flag <em>"capital_system"</em> is set</li>
+        <li>Star class is <strong>Black Hole</strong></li>
+        <li>space_owner exists</li></ul></li></ul></li>
+    <li>Remember this globally as target <em>"terran_mirrorMirror_colony_system"</em></li>
+    <li>Set star flag <em>"terran_mirrorMirror_colony_system"</em></li>
+    <li><strong>Random System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Colonizable: <strong>yes</strong></li>
+        <li>Has Anomaly: <strong>no</strong></li>
+        <li><strong>Is Surveyed:</strong><ul>
+          <li>Who: ROOT</li>
+          <li>Status: <strong>no</strong></li></ul></li></ul></li>
+      <li>Remember this globally as target <em>"terran_mirrorMirror_colony_planet"</em></li>
+      <li>Set Carrier Flag: Terran MirrorMirror Colony Planet</li>
+      <li><strong>Set Surveyed:</strong><ul>
+        <li>Surveyed: <strong>yes</strong></li>
+        <li>Surveyor: ROOT</li></ul></li>
+      <li><strong>Create a new species:</strong><ul>
+        <li>Name:</li>
+        <li>Class: Humanoid</li>
+        <li>Portrait:</li>
+        <li>Homeworld: THIS</li>
+        <li><strong>Traits:</strong><ul>
+          <li>Trait: Random Traits</li></ul></li></ul></li>
+      <li><strong>Last Created Species:</strong><ul>
+        <li>Remember this globally as target <em>"terran_mirrorMirror_colony_species"</em></li></ul></li>
+      <li><strong>Create a new country:</strong><ul>
+        <li>Name:</li>
+        <li>Authority:</li>
+        <li><strong>Civics:</strong><ul>
+          <li>Civic: Increasing Urbanization</li>
+          <li>Civic: Atmospheric Pollution</li></ul></li>
+        <li>Species: Last Created Species</li>
+        <li>Ethos:</li>
+        <li>Flag:</li>
+        <li>Type: Primitive</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Set country flag <em>"sth_event_country"</em></li></ul></li></ul></li>
+      <li><strong>The newly created country:</strong><ul>
+        <li>Set Graphical Culture: Industrial 01</li>
+        <li>Remember this globally as target <em>"terran_mirrorMirror_colony_country"</em></li>
+        <li>Establish Communications No Message: Root</li>
+        <li>Set country flag <em>"terran_mirrorMirror_colony_country"</em></li>
+        <li><strong>Randomly choose one of:</strong><ul>
+          <li><strong>25:</strong><ul>
+            <li>Set country flag <em>"industrial_age"</em></li>
+            <li>Set Pre Ftl Age: Industrial Age</li></ul></li>
+          <li><strong>25:</strong><ul>
+            <li>Set country flag <em>"machine_age"</em></li>
+            <li>Set Pre Ftl Age: Machine Age</li></ul></li>
+          <li><strong>25:</strong><ul>
+            <li>Set country flag <em>"atomic_age"</em></li>
+            <li>Set Pre Ftl Age: Atomic Age</li></ul></li>
+          <li><strong>25:</strong><ul>
+            <li>Set country flag <em>"early_space_age"</em></li>
+            <li>Set Pre Ftl Age: Early Space Age</li></ul></li></ul></li></ul></li>
+      <li><strong>Create Colony:</strong><ul>
+        <li>Owner: Last Created Country</li>
+        <li>Species: Last Created</li>
+        <li>Ethos: Owner</li></ul></li>
+      <li><strong>Create Pop Group:</strong><ul>
+        <li>Species: Last Created</li></ul></li>
+      <li><strong>Create Pop Group:</strong><ul>
+        <li>Species: Last Created</li></ul></li>
+      <li><strong>Create Pop Group:</strong><ul>
+        <li>Species: Last Created</li></ul></li>
+      <li>Build: <strong>Regional Capitals</strong></li>
+      <li>Add district: <strong>Agricultural District</strong></li>
+      <li>Add district: <strong>Agricultural District</strong></li>
+      <li>Add deposit: <strong>Dilithium Caverns</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Set a course!</li>
+</ol>
+
+<h2>Option 1 of 1: Set a course!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.67.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"mirrorMirror_event_begun"</em></li></ul></li>
+<li><strong>Begin event chain:</strong><ul>
+  <li>Event Chain: Terran MirrorMirror Chain</li>
+  <li><strong>Target:</strong> THIS</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Contact Primitives</li>
+  <li>Location: Event Target:Terran MirrorMirror Colony Planet</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>mirrorMirror_event_begun</code></p>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>terran_mirrorMirror_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_empire_fleet</code></li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_event_chains.txt</code></li>
+<li><strong>Other events referring to it (2):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.81.html">No Mercy</a> (<code>STH_MirrorUniverse_event.81</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.82.html">Enslaved Diplomacy</a> (<code>STH_MirrorUniverse_event.82</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>atomic_age</code>, <code>early_space_age</code>, <code>industrial_age</code>, <code>machine_age</code>, <code>mirrorMirror_event_begun</code>, <code>sth_event_country</code>, <code>terran_mirrorMirror_colony_country</code>, <code>terran_mirrorMirror_colony_system</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

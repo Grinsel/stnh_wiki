@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Second Chance - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Second Chance</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_secondChance_event.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-secondchance-event.html">Events &gt; STH_secondChance_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_secondChance_event&amp;selectedEvent=STH_secondChance_event.1">https://www.stnewhorizons.org/events.html?namespace=STH_secondChance_event&amp;selectedEvent=STH_secondChance_event.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_secondChance_event</code> (faction: generic, category: anomaly, 9 events)</li>
+<li><strong>Title:</strong> Second Chance (text key <code>STH_secondChance_event.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>Root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_secondChances1</code> (<a href="https://www.stnewhorizons.org/pictures/secondChances1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_secondChance.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Eight years ago, Chief Science Officer [transporterClone.GetName] was stationed at this outpost, barely managing to beam off the research station with the last personnel on the ground before an ionic disruption cut off the transporter connection.</p>
+
+<p>The disruption field has finally abated for a few days, allowing the crew of the [Root.GetName] to retrieve a wealth of scientific data left behind in the evacuation.</p>
+
+<p>As the away team searches for a computer terminal, they notice signs that someone has been living here. [transporterClone.GetName] detects life signs on [transporterClone.GetHerHis] tricorder and moves to investigate the signal.</p>
+
+<p>Suddenly, a voice cries out and [transporterClone.GetSheHe] dashes into the room, phaser at ready and comes upon a person that looks exactly like [transporterClone.GetHerHim].</p>
+
+<p>After a few moments of shock, the person explains that [transporterClone.GetSheHe] was trapped on the research station after a failed transport attempt eight years ago.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Owner Species</li>
+    <li>Name:</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Cautious</li>
+      <li>Trait: Trickster</li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"transporterClone"</em></li>
+    <li>Exile leader as: transporterClone</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>This must be some trick, lock [transporterClone.GetHerHim] up in the brig!</li>
+<li>We will not be fooled by a shapeshifter, set phasers to kill!</li>
+<li>Beam [transporterClone.GetHerHim] up to sickbay so we can validate these claims.</li>
+</ol>
+
+<h2>Option 1 of 3: This must be some trick, lock [transporterClone.GetHerHim] up in the brig!</h2>
+
+<p>Button text key: <code>STH_secondChance_event.1.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.2.html">STH_secondChance_event.2</a> after 4 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.2.html">Second Chance</a> (<code>STH_secondChance_event.2</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: We will not be fooled by a shapeshifter, set phasers to kill!</h2>
+
+<p>Button text key: <code>STH_secondChance_event.1.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has <strong>Fanatic Militarist</strong> ethic OR Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Is Changeling Empire: <strong>no</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.3.html">STH_secondChance_event.3</a> after 4 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.3.html">Second Chance</a> (<code>STH_secondChance_event.3</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Beam [transporterClone.GetHerHim] up to sickbay so we can validate these claims.</h2>
+
+<p>Button text key: <code>STH_secondChance_event.1.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.4.html">STH_secondChance_event.4</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.4.html">Second Chance</a> (<code>STH_secondChance_event.4</code>)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.2.html">Second Chance</a> (<code>STH_secondChance_event.2</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.3.html">Second Chance</a> (<code>STH_secondChance_event.3</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.4.html">Second Chance</a> (<code>STH_secondChance_event.4</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 9 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.1.html">Second Chance</a> (<code>STH_secondChance_event.1</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.1.html">Second Chance</a> (<code>STH_secondChance_event.1</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.2.html">Second Chance</a> (<code>STH_secondChance_event.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.3.html">Second Chance</a> (<code>STH_secondChance_event.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.4.html">Second Chance</a> (<code>STH_secondChance_event.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.5.html">Second Chance</a> (<code>STH_secondChance_event.5</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.6.html">Second Chance</a> (<code>STH_secondChance_event.6</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.7.html">Second Chance</a> (<code>STH_secondChance_event.7</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.8.html">Second Chance</a> (<code>STH_secondChance_event.8</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_secondChance_event.9.html">Second Chance</a> (<code>STH_secondChance_event.9</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Distress call received - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_militaryship.175.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Distress call received</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_militaryship.175</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.html">Events &gt; STH_militaryship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.175">https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.175</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_militaryship</code> (faction: generic, category: misc, 92 events)</li>
+<li><strong>Title:</strong> Distress call received (text key <code>STH_militaryship.175.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_fedshipDestroyed</code> (<a href="https://www.stnewhorizons.org/pictures/fedshipDestroyed.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_military_ship_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>It was immediately clear on investigating our damaged ship that this was work of dastardly pirates operating clandestinely within our borders who have attempted to use the distress call as an opportunity to ambush our forces. We must make short work of these pirate vessels and track down their base of operations to end this threat for good. But first we must defend ourselves.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"ship_in_distress"</em> is set</li></ul></li>
+  <li>Set Disabled: <strong>no</strong></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Set Event Locked: <strong>no</strong></li></ul></li>
+  <li>Remove ship flag <em>"ship_in_distress"</em></li></ul></li>
+<li><strong>Random Controlled Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not a colony</li>
+    <li>Planet class is <strong>Class D (Asteroid)</strong></li></ul></li>
+  <li>Remember this as target <em>"pirate_hideout_1"</em></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Pirate Hideout 1</li></ul></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: NAME Pirates</li>
+  <li>Type: Pirate</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li>Species: Event Target:NausicaanSpecies</li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Zoological</li>
+      <li>File: Flag Zoological 8.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: Circle.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>green</li>
+      <li>black</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Fanatic Militarist</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set country flag <em>"sth_event_country"</em></li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Set country flag <em>"militaryMission_pirate_country"</em></li>
+  <li>Remember this as target <em>"militaryMission_pirate_country"</em></li>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li></ul></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: Pirates Fleet 1</li>
+  <li><strong>Settings:</strong><ul>
+    <li>Can Upgrade: <strong>no</strong></li>
+    <li>Can Disband: <strong>no</strong></li>
+    <li>Can Change Composition: <strong>no</strong></li>
+    <li>Can Change Leader: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: Target "militaryMission pirate country"</li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Reaver</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Reaver</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Reaver</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:ship_in_distress</li>
+    <li>+100 Distance</li>
+    <li>Angle:</li></ul></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: Pirates Fleet 2</li>
+  <li><strong>Settings:</strong><ul>
+    <li>Can Upgrade: <strong>no</strong></li>
+    <li>Can Disband: <strong>no</strong></li>
+    <li>Can Change Composition: <strong>no</strong></li>
+    <li>Can Change Leader: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: Target "militaryMission pirate country"</li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Reaver</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Reaver</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Reaver</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Reaver</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: NAME Reaver</li>
+    <li>Graphical Culture: Pirate 01</li></ul></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:pirate_hideout_1</li>
+    <li>+100 Distance</li>
+    <li>Angle:</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate last known location of pirates</li>
+  <li>Location: Event Target:Pirate Hideout 1</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>militaryMission_pirate_country</code>, <code>sth_event_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

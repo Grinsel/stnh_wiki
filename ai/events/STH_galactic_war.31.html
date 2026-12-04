@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Massacre on [bw_massacre_planet.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.31.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Massacre on [bw_massacre_planet.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.31</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.31">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.31</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> Massacre on [bw_massacre_planet.GetName] (text key <code>STH_galactic_war.31.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ufp_card_war_setlik</code> (<a href="https://www.stnewhorizons.org/pictures/setlik_3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Reports are coming in from across the remote world of [bw_massacre_planet.GetName] the Cardassians have launched an unprovoked and savage attack against this planet, claiming it to be a first strike against our forces. We must send aid to [bw_massacre_planet.GetName] as soon as possible and end this massacre against our colonists.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is owned by Target "united federation of planets"</li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 1000</code></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Setlik</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li>Is Ufp Cardassian Border War Planet: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Bw Massacre Planet</li></ul></li>
+  <li>Remember this globally as target <em>"bw_massacre_planet"</em></li>
+  <li><strong>Repeat while:</strong><ul>
+    <li><code>count = 7</code></li>
+    <li><strong>Create a new army:</strong><ul>
+      <li>Name: Cardassian Invasion Force</li>
+      <li>Owner: Event Target:Cardassian Union</li>
+      <li>Species: Event Target:CardassianSpecies</li>
+      <li>Type: Assault Army</li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Orbital Cannon</strong></li>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Nor-Class Station</strong></li></ul></li>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Num Ships: at least 5</li></ul></li>
+    <li>Set Location: Event Target:Bw Massacre Planet</li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Orbital Cannon</strong></li>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Nor-Class Station</strong></li></ul></li>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Num Ships: at least 1</li></ul></li>
+    <li>Set Location: Event Target:Bw Massacre Planet</li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Orbital Cannon</strong></li>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Nor-Class Station</strong></li></ul></li>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Num Ships: at least 1</li></ul></li>
+    <li>Set Location: Event Target:Bw Massacre Planet</li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Orbital Cannon</strong></li>
+        <li>Ship size is <strong>Deep Space Station</strong></li></ul></li>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Num Ships: at least 1</li></ul></li>
+    <li>Set Location: Event Target:Bw Massacre Planet</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>A deplorable act of violence.</li>
+</ol>
+
+<h2>Option 1 of 1: A deplorable act of violence.</h2>
+
+<p>Button text key: <code>STH_galactic_war.31.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: Federation - Cardassian Border Tension.</li></ul></li>
+  <li>Abort Situation: This</li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.27.html">A declaration of War</a> (<code>STH_galactic_war.27</code>) - via option 1 "Prepare for War."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.32.html"><code>STH_galactic_war.32</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 16 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.26.html">The final straw</a> (<code>STH_galactic_war.26</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.26.html">The final straw</a> (<code>STH_galactic_war.26</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.27.html">A declaration of War</a> (<code>STH_galactic_war.27</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.31.html">Massacre on [bw_massacre_planet.GetName]</a> (<code>STH_galactic_war.31</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[mercenary_enclave_country.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/enclave.285.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[mercenary_enclave_country.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>enclave.285</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/enclave.html">Events &gt; enclave</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.285">https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.285</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>enclave</code> (faction: generic, category: misc, 68 events)</li>
+<li><strong>Title:</strong> [mercenary_enclave_country.GetName] (text key <code>enclave.205.name</code>)</li>
+<li><strong>Triggered only:</strong> No (can fire on its own when its trigger conditions are met)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:mercenary_enclave_system</code></li>
+<li><strong>Based on event:</strong> <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>) (inherits its definition)</li>
+<li><strong>Picture:</strong> <code>mercenary_enclave_room</code> (<a href="https://www.stnewhorizons.org/pictures/mercenary_enclave_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>overlord_enclaves_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>You certainly understand that recalling a fleet is a sensitive matter. We have of course prepared the necessary loopholes in all our standard contracts, but we will need at least six months to bring the fleet back, and a... generous compensation to avoid upsetting our current customers.</p>
+
+<p>We believe that this course of action is not in the best interests of our organization, but you are our patron - we'll make it happen if you wish it so.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "loaned mercenary fleet":</strong><ul>
+  <li><strong>The controller:</strong><ul>
+    <li>Remember this as target <em>"current_mercenary_client"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (8)</h2>
+
+<ol>
+<li>It's a deal!</li>
+<li>It's a deal!</li>
+<li>It's a deal!</li>
+<li>It's a deal!</li>
+<li>It's a deal!</li>
+<li>It's a deal!</li>
+<li>We'd like to discuss another matter.</li>
+<li>Goodbye.</li>
+</ol>
+
+<h2>Option 1 of 8: It's a deal!</h2>
+
+<p>Button text key: <code>DEAL</code></p>
+
+<p><strong>Tooltip:</strong> <em>This will displease the Enclave.</em> (key <code>enclave.285.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 1500</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 50</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li><strong>Not:</strong> Has active modifier <strong>Mercenary Fleet Size Upgrade</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -1500</li>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = -15</code></li></ul></li>
+    <li>Set country flag <em>"fleet_commandeered"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.289.html">enclave.289</a> after 90 days</li></ul></li>
+  <li><strong>Target "current mercenary client":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.294.html">enclave.294</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.289.html"><code>enclave.289</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.294.html">Termination Notice</a> (<code>enclave.294</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fleet_commandeered</code></p>
+
+<h2>Option 2 of 8: It's a deal!</h2>
+
+<p>Button text key: <code>DEAL</code></p>
+
+<p><strong>Tooltip:</strong> <em>This will displease the Enclave.</em> (key <code>enclave.285.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 3000</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 75</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li>Has active modifier <strong>Mercenary Fleet Size Upgrade</strong></li>
+  <li><strong>Not:</strong> Has active modifier <strong>Mercenary Fleet Size Upgrade II</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Massive Fixed Energy Cost: <strong>yes</strong></li>
+<li>Gain Influence -75</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = -15</code></li></ul></li>
+    <li>Set country flag <em>"fleet_commandeered"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.289.html">enclave.289</a> after 180 days</li></ul></li>
+  <li><strong>Target "current mercenary client":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.295.html">enclave.295</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.289.html"><code>enclave.289</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.295.html">Termination Notice</a> (<code>enclave.295</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fleet_commandeered</code></p>
+
+<h2>Option 3 of 8: It's a deal!</h2>
+
+<p>Button text key: <code>DEAL</code></p>
+
+<p><strong>Tooltip:</strong> <em>This will displease the Enclave.</em> (key <code>enclave.285.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 6000</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 100</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li>Has active modifier <strong>Mercenary Fleet Size Upgrade II</strong></li>
+  <li><strong>Not:</strong> Has active modifier <strong>Mercenary Fleet Size Upgrade III</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Colossal Fixed Energy Cost: <strong>yes</strong></li>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = -15</code></li></ul></li>
+    <li>Set country flag <em>"fleet_commandeered"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.289.html">enclave.289</a> after 180 days</li></ul></li>
+  <li><strong>Target "current mercenary client":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.296.html">enclave.296</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.289.html"><code>enclave.289</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.296.html">Termination Notice</a> (<code>enclave.296</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fleet_commandeered</code></p>
+
+<h2>Option 4 of 8: It's a deal!</h2>
+
+<p>Button text key: <code>DEAL</code></p>
+
+<p><strong>Tooltip:</strong> <em>This will displease the Enclave.</em> (key <code>enclave.285.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 10000</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 125</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li>Has active modifier <strong>Mercenary Fleet Size Upgrade III</strong></li>
+  <li><strong>Not:</strong> Has active modifier <strong>Mercenary Fleet Size Upgrade IV</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -10000</li>
+<li>Large Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = -15</code></li></ul></li>
+    <li>Set country flag <em>"fleet_commandeered"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.289.html">enclave.289</a> after 180 days</li></ul></li>
+  <li><strong>Target "current mercenary client":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.297.html">enclave.297</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.289.html"><code>enclave.289</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.297.html">Termination Notice</a> (<code>enclave.297</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fleet_commandeered</code></p>
+
+<h2>Option 5 of 8: It's a deal!</h2>
+
+<p>Button text key: <code>DEAL</code></p>
+
+<p><strong>Tooltip:</strong> <em>This will displease the Enclave.</em> (key <code>enclave.285.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 15000</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 150</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li>Has active modifier <strong>Mercenary Fleet Size Upgrade IV</strong></li>
+  <li><strong>Not:</strong> Has active modifier <strong>Mercenary Fleet Size Upgrade V</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -15000</li>
+<li>Large Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = -15</code></li></ul></li>
+    <li>Set country flag <em>"fleet_commandeered"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.289.html">enclave.289</a> after 180 days</li></ul></li>
+  <li><strong>Target "current mercenary client":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.298.html">enclave.298</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.289.html"><code>enclave.289</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.298.html">Termination Notice</a> (<code>enclave.298</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fleet_commandeered</code></p>
+
+<h2>Option 6 of 8: It's a deal!</h2>
+
+<p>Button text key: <code>DEAL</code></p>
+
+<p><strong>Tooltip:</strong> <em>This will displease the Enclave.</em> (key <code>enclave.285.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 22000</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 200</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li>Has active modifier <strong>Mercenary Fleet Size Upgrade V</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -22000</li>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = -15</code></li></ul></li>
+    <li>Set country flag <em>"fleet_commandeered"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.289.html">enclave.289</a> after 180 days</li></ul></li>
+  <li><strong>Target "current mercenary client":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.299.html">enclave.299</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.289.html"><code>enclave.289</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.299.html">Termination Notice</a> (<code>enclave.299</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fleet_commandeered</code></p>
+
+<h2>Option 7 of 8: We'd like to discuss another matter.</h2>
+
+<p>Button text key: <code>enclave.215.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">enclave.205</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>)</li>
+</ul>
+
+<h2>Option 8 of 8: Goodbye.</h2>
+
+<p>Button text key: <code>GOODBYE</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"mercenary_enclave_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.280.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.280</code>) - via option 2 "We want you to recall your fleet."</li>
+</ul>
+
+<h2>Triggers (8)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.289.html"><code>enclave.289</code></a> - from option 1, option 2, option 3, option 4, option 5, option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.294.html">Termination Notice</a> (<code>enclave.294</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.295.html">Termination Notice</a> (<code>enclave.295</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.296.html">Termination Notice</a> (<code>enclave.296</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.297.html">Termination Notice</a> (<code>enclave.297</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.298.html">Termination Notice</a> (<code>enclave.298</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.299.html">Termination Notice</a> (<code>enclave.299</code>) - from option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 36 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_start.14.html"><code>sth_start.14</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_start.14.html"><code>sth_start.14</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.2.html">Mercenary Enclave Foundation</a> (<code>enclave.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/enclave.21.html"><code>enclave.21</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/enclave.285.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.285</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fleet_commandeered</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

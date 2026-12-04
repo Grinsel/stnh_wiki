@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Message from Qo'noS - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3013.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Message from Qo'noS</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_story.3013</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.html">Events &gt; STH_klingon_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.3013">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.3013</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_story</code> (faction: klingon, category: story, 88 events)</li>
+<li><strong>Title:</strong> Incoming Message from Qo'noS (text key <code>STH_klingon_story.3013.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Greetings [Root.GetRulerTitle] [Root.GetRulerName], I bring you thanks and gratitude from your new friends in the Klingon Empire, it is rare that we come across the values that our warriors embody in outsiders, and yet the sacrifice from your crew would be worthy of songs in the halls of our honoured dead.</p>
+
+<p>Perhaps we have miss-judged your species, you have earned our grudging respect for your actions this day.</p>
+
+<p>[klingon_empire.ruler.GetName] out.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Greetings [Root.GetRulerTitle] [Root.GetRulerName], the Empire notes and offers its thanks for the role your ship played in defeating the attack against our colony. Our warriors battling side by side, demonstrate that perhaps you are a more honorable species than we originally thought.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Thank you.</li>
+</ol>
+
+<h2>Option 1 of 1: Thank you.</h2>
+
+<p>Button text key: <code>STH_klingon_story.3013.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Scaling Unity Reward: <strong>yes</strong></li>
+<li>Apply opinion modifier <em>"opinion_large_boost"</em> towards Target "klingon empire"</li>
+<li><strong>Add Trust:</strong><ul>
+  <li><code>amount = 50</code></li>
+  <li>Who: Event Target:Klingon Empire</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3012.html">Colony Saved</a> (<code>STH_klingon_story.3012</code>) - via option 1 "They should be honoured as great warriors.", option 2 "It was a fine act, no more."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 15.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3000.html"><code>STH_klingon_story.3000</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3001.html">Celebration of a Local Hero</a> (<code>STH_klingon_story.3001</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3002.html">Disrespect from the Klingons</a> (<code>STH_klingon_story.3002</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3004.html">[narendra_planet.GetName] is under attack!</a> (<code>STH_klingon_story.3004</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3005.html">[narendra_planet.GetName] is under attack!</a> (<code>STH_klingon_story.3005</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3006.html">Klingons Call for Help</a> (<code>STH_klingon_story.3006</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3008.html">[This.GetName] ready to aid the Klingons</a> (<code>STH_klingon_story.3008</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3009.html">Battle of [narendra_destination.GetName]</a> (<code>STH_klingon_story.3009</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3011.html">Starfleet Intervenes</a> (<code>STH_klingon_story.3011</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3010.html">[FromFrom.GetName] destroyed defending the Klingons</a> (<code>STH_klingon_story.3010</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3012.html">Colony Saved</a> (<code>STH_klingon_story.3012</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3013.html">Incoming Message from Qo'noS</a> (<code>STH_klingon_story.3013</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Federation Doctor arrives - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1017.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Federation Doctor arrives</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.1017</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1017">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1017</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Federation Doctor arrives (text key <code>STH_federation_story.1017.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingon_murder4</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_murder4.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Starfleet captain and their doctor beam over to our Flagship with a set of medical supplies. The doctor immedialy goes to work attempting to save the lives of our injured crew and leadership...</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>It is all in the doctors hands.</li>
+</ol>
+
+<h2>Option 1 of 1: It is all in the doctors hands.</h2>
+
+<p>Button text key: <code>STH_federation_story.1017.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>90:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Global flag <em>"galactic_war_YES"</em> is set</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"chancellor_killed"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Pick a random owned leader:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is the ruler</li></ul></li>
+        <li>Remember this globally as target <em>"klingon_killed_leader"</em></li>
+        <li><strong>Kill leader:</strong><ul>
+          <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Pick a random owned leader:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Leader flag <em>"AzetburLeader"</em> is set</li></ul></li>
+        <li>Remember this as target <em>"AzetburLeader1"</em></li></ul></li>
+      <li>Assign leader: Target "AzetburLeader1"</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"daughter_killed"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Pick a random owned leader:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Leader flag <em>"AzetburLeader"</em> is set</li></ul></li>
+        <li>Remember this globally as target <em>"klingon_killed_leader"</em></li>
+        <li><strong>Kill leader:</strong><ul>
+          <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1024.html">STH_federation_story.1024</a></li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader flag <em>"AzetburLeader"</em> is set</li></ul></li>
+      <li>+150 Add Experience</li></ul></li>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader flag <em>"changLeader"</em> is set</li></ul></li>
+      <li>+150 Add Experience</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1022.html">STH_federation_story.1022</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1022.html">Demand Tribute</a> (<code>STH_federation_story.1022</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1024.html">[klingon_killed_leader.GetName] dies</a> (<code>STH_federation_story.1024</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1016.html">Klingons call for aid</a> (<code>STH_federation_story.1016</code>) - via option 1 "Offer help."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1022.html">Demand Tribute</a> (<code>STH_federation_story.1022</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1024.html">[klingon_killed_leader.GetName] dies</a> (<code>STH_federation_story.1024</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 49 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a>; this event is at depth 11.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.html">A new beginning for the Empire</a> (<code>STH_federation_story.1001</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.html">General Chang</a> (<code>STH_federation_story.1002</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1003.html">A Brave New World</a> (<code>STH_federation_story.1003</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1010.html">The Undiscovered Country</a> (<code>STH_federation_story.1010</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1011.html">Guess who's coming to dinner?</a> (<code>STH_federation_story.1011</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.html">Federation Hospitality</a> (<code>STH_federation_story.1012</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1013.html">The Undiscovered Country</a> (<code>STH_federation_story.1013</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.html"><code>STH_federation_story.1014</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1015.html">Klingon Ship attacked</a> (<code>STH_federation_story.1015</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1016.html">Klingons call for aid</a> (<code>STH_federation_story.1016</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1017.html">Federation Doctor arrives</a> (<code>STH_federation_story.1017</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

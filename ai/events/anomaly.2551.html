@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Special Project Completed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.2551.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Special Project Completed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.2551</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.2551">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.2551</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Special Project Completed (text key <code>PROJECT_COMPLETE</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROMFROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_ship_in_orbit</code> (<a href="https://www.stnewhorizons.org/pictures/ship_in_orbit.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_1.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [Root.GetFleetName] has successfully restored power to the automated shipyard over [From.From.From.GetName]. The facility immediately resumed its interrupted construction order, using what materials it had on hand to build three advanced raiders of an unknown design.</p>
+
+<p>Unfortunately, the ancient facility broke down completely afterwards and has been deemed beyond repair. We have sent crews to the new ships and commissioned them into our fleet.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Remember this as target <em>"owner_country"</em></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: NAME New Ships</li>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: PREV</li>
+      <li><strong>Create Ship Design:</strong><ul>
+        <li>Design: Miradorn Raider</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: NAME Specter</li>
+        <li>Design: Last Created Design</li>
+        <li>Graphical Culture: Pirate 01</li>
+        <li>Upgradable: <strong>no</strong></li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Ghost</li>
+        <li>Design: Last Created Design</li>
+        <li>Graphical Culture: Pirate 01</li>
+        <li>Upgradable: <strong>no</strong></li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Wraith</li>
+        <li>Design: Last Created Design</li>
+        <li>Graphical Culture: Pirate 01</li>
+        <li>Upgradable: <strong>no</strong></li></ul></li>
+      <li>Set Location: FROMFROM</li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

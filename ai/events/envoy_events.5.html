@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A Most Irritating Envoy - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/envoy_events.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A Most Irritating Envoy</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>envoy_events.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/envoy-events.html">Events &gt; envoy_events</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.5">https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>envoy_events</code> (faction: generic, category: misc, 21 events)</li>
+<li><strong>Title:</strong> A Most Irritating Envoy (text key <code>envoy_events.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_assembly_fight</code> (<a href="https://www.stnewhorizons.org/pictures/assembly_fight.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>envoy_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [envoy_source.GetAdj] envoy, [event_envoy.GetName], has been exasperatingly tiresome in [event_envoy.GetHerHis] efforts to represent [envoy_source.GetAdj] interests in [Root.Capital.GetName]. Right from [event_envoy.GetHerHis] first arrival, [event_envoy.GetSheHe] [event_envoy.GetHasHave] shown unremitting hostility towards the [Root.GetGovernmentName], unleashing an almost constant barrage of objections to our policies and actions. So great an irritation [event_envoy.GetHasHave] [event_envoy.GetSheHe] been that few would weep to see the back of [event_envoy.GetHerHim], and we have heard whispers that a group of [Root.GetAdj] loyalists are plotting to expedite [event_envoy.GetHerHis] demise.</p>
+
+<p>Allowing this scheme to succeed would certainly be convenient, but allowing foreign dignitaries to be assassinated in our realm might not be the best of looks.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country type is <strong>Fail text</strong></li>
+<li>Is not an Assimilator</li>
+<li>Is Infester: <strong>no</strong></li>
+<li>Is not a Gestalt Consciousness</li>
+<li><strong>Not:</strong> Has <strong>Fanatic Egalitarian</strong> ethic</li>
+<li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+<li><strong>For any relation where:</strong><ul>
+  <li>Is Harming Relations With: Root</li>
+  <li><strong>For any envoy where:</strong><ul>
+    <li><strong>Has Envoy Task:</strong><ul>
+      <li>Task: Harm Relations</li>
+      <li><strong>Target:</strong> root</li></ul></li></ul></li>
+  <li>Is not a Gestalt Consciousness</li>
+  <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li></ul></li>
+<li><strong>Any Pop Faction:</strong><ul>
+  <li><strong>Not:</strong> Is Pop Faction Type: Progressive</li>
+  <li><strong>Not:</strong> Is Pop Faction Type: Prosperity</li>
+  <li><strong>Not:</strong> Is Pop Faction Type: Xenoist</li>
+  <li>Is Owner Ethic Pop Faction: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"recent_envoy_event"</em> (5400 days)</li>
+<li><strong>Random Relation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Harming Relations With: Root</li>
+    <li><strong>For any envoy where:</strong><ul>
+      <li><strong>Has Envoy Task:</strong><ul>
+        <li>Task: Harm Relations</li>
+        <li><strong>Target:</strong> root</li></ul></li></ul></li>
+    <li>Is not a Gestalt Consciousness</li>
+    <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"envoy_source"</em></li>
+  <li><strong>Pick a random envoy:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Has Envoy Task:</strong><ul>
+        <li>Task: Harm Relations</li>
+        <li><strong>Target:</strong> root</li></ul></li></ul></li>
+    <li>Remember this as target <em>"event_envoy"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>We will not stoop to such measures. Snuff out the plot!</li>
+<li>Let us be rid of this troublesome envoy.</li>
+</ol>
+
+<h2>Option 1 of 2: We will not stoop to such measures. Snuff out the plot!</h2>
+
+<p>Button text key: <code>envoy_events.5.A</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Fixed Influence Cost: <strong>yes</strong></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li>Is Egalitarian OR Is Xenophile OR Is Pacifist</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Let us be rid of this troublesome envoy.</h2>
+
+<p>Button text key: <code>envoy_events.5.B</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Pop Faction:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Not:</strong> Is Pop Faction Type: Progressive</li>
+    <li><strong>Not:</strong> Is Pop Faction Type: Prosperity</li>
+    <li><strong>Not:</strong> Is Pop Faction Type: Xenoist</li>
+    <li>Is Owner Ethic Pop Faction: <strong>yes</strong></li></ul></li>
+  <li>Apply modifier <strong>"Protected Our Interests"</strong> for 3600 days</li></ul></li>
+<li><strong>Target "envoy source":</strong><ul>
+  <li><strong>Tooltip info:</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_kills_envoys"</em> towards The root scope</li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/envoy_events.6.html">envoy_events.6</a> after 5 days</li>
+    <li>Set country flag <em>"recent_envoy_event"</em> (5400 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li>Is Authoritarian OR Is Xenophobe OR Is Militarist</li></ul></li>
+<li><strong>More likely (x2)</strong> if Is Rival: Event Target:Envoy Source</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.6.html">Murder on [From.Capital.GetName]!</a> (<code>envoy_events.6</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>recent_envoy_event</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.6.html">Murder on [From.Capital.GetName]!</a> (<code>envoy_events.6</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.5.html">A Most Irritating Envoy</a> (<code>envoy_events.5</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.5.html">A Most Irritating Envoy</a> (<code>envoy_events.5</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.6.html">Murder on [From.Capital.GetName]!</a> (<code>envoy_events.6</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_envoy_event</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

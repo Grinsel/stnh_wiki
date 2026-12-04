@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>War Mission: Missing Ship Found - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_war.21.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>War Mission: Missing Ship Found</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_war.21</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-war.html">Events &gt; STH_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_war&amp;selectedEvent=STH_war.21">https://www.stnewhorizons.org/events.html?namespace=STH_war&amp;selectedEvent=STH_war.21</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_war</code> (faction: generic, category: war, 79 events)</li>
+<li><strong>Title:</strong> War Mission: Missing Ship Found (text key <code>STH_war.21.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_glennDestroyed</code> (<a href="https://www.stnewhorizons.org/pictures/glennDestroyed.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_war_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"sth_war_crashed_ship_ongoing"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is at war with The root scope</li></ul></li>
+  <li>Set country flag <em>"war_country_enemy"</em></li>
+  <li>Remember this as target <em>"war_country_enemy"</em></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Country flag <em>"war_country_enemy"</em> is set</li></ul></li>
+      <li>Is not a colony</li>
+      <li>Is not the capital</li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Sth War Hero Crashed Ship Planet</li></ul></li>
+    <li>Remember this globally as target <em>"war_country_target_planet_4"</em></li></ul></li></ul></li>
+<li><strong>Create Ambient Object:</strong><ul>
+  <li>Type: Ship Debris</li>
+  <li>Location: Event Target:War Country Target Planet 4</li></ul></li>
+<li><strong>Last Created Ambient Object:</strong><ul>
+  <li>Remember this as target <em>"sth_war_crashed_starship"</em></li>
+  <li>Set Ambient Object Flag: Sth War Crashed Starship</li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Country flag <em>"war_country_enemy"</em> is set</li></ul></li>
+    <li>Is a colony</li>
+    <li>Is not the capital</li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Sth War Hero Crashed Ship Planet 1</li></ul></li>
+  <li>Remember this globally as target <em>"war_country_target_planet_5"</em></li></ul></li>
+<li><strong>Create Ambient Object:</strong><ul>
+  <li>Type: Ship Debris</li>
+  <li>Location: Event Target:War Country Target Planet 5</li></ul></li>
+<li><strong>Last Created Ambient Object:</strong><ul>
+  <li>Remember this as target <em>"sth_war_crashed_starship_2"</em></li>
+  <li>Set Ambient Object Flag: Sth War Crashed Starship 2</li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Send Rescue.</li>
+<li>Send Rescue.</li>
+<li>It is too risky.</li>
+</ol>
+
+<h2>Option 1 of 3: Send Rescue.</h2>
+
+<p>Button text key: <code>STH_war.11.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "war country target planet 4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Rescue Mission</li>
+  <li>Location: Event Target:War Country Target Planet 4</li>
+  <li>Owner: Root</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.22.html">STH_war.22</a></li></ul></li>
+<li>Destroy Ambient Object: Event Target:Sth War Crashed Starship 2</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.22.html">Federation Flagship Ready to Respond</a> (<code>STH_war.22</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Send Rescue.</h2>
+
+<p>Button text key: <code>STH_war.11.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "war country target planet 5" exists</li>
+<li><strong>Not:</strong> Target "war country target planet 4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Rescue Mission</li>
+  <li>Location: Event Target:War Country Target Planet 5</li>
+  <li>Owner: Root</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.22.html">STH_war.22</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.22.html">Federation Flagship Ready to Respond</a> (<code>STH_war.22</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: It is too risky.</h2>
+
+<p>Button text key: <code>STH_expedition.50.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply modifier <strong>"Abandoned Crew"</strong> for 360 days</li>
+<li>Set country flag <em>"sth_war_crashed_starship_reject"</em> (90 days)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_war_crashed_starship_reject</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.10.html">Incoming Distress Call</a> (<code>STH_war.10</code>) - via option 1 "Send the Flagship."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.22.html">Federation Flagship Ready to Respond</a> (<code>STH_war.22</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_war.1.html">Incoming Tactical Information</a> (<code>STH_war.1</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_war.1.html">Incoming Tactical Information</a> (<code>STH_war.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war.0.html"><code>STH_war.0</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_war.10.html">Incoming Distress Call</a> (<code>STH_war.10</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_war.21.html">War Mission: Missing Ship Found</a> (<code>STH_war.21</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_war_crashed_ship_ongoing</code>, <code>sth_war_crashed_starship</code>, <code>sth_war_crashed_starship_2</code>, <code>sth_war_crashed_starship_reject</code>, <code>war_country_enemy</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Children of Tama - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tamarian_flavour.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Children of Tama</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tamarian_flavour.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tamarian-flavour.html">Events &gt; STH_tamarian_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tamarian_flavour&amp;selectedEvent=STH_tamarian_flavour.1">https://www.stnewhorizons.org/events.html?namespace=STH_tamarian_flavour&amp;selectedEvent=STH_tamarian_flavour.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tamarian_flavour</code> (faction: generic, category: misc, 2 events)</li>
+<li><strong>Title:</strong> Children of Tama (text key <code>STH_tamarian_flavour.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_tamarian1</code> (<a href="https://www.stnewhorizons.org/pictures/tamarian1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tamarian_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The dominant Tamarian language appears to be based almost entirely on allegory, referencing mythological and historical people and events from their culture.</p>
+
+<p>Our universal translators are unable to decipher the context behind their communications, and as such we will require an extensive study of their culture in order to understand them.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li>
+  <li>Has Special Project: Tamarian Language Study</li></ul></li>
+<li>Is not an Assimilator</li>
+<li>Is Infester: <strong>no</strong></li>
+<li>The capital planet exists</li>
+<li><strong>For any relation where:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li><strong>Reverse Has Relation Flag:</strong><ul>
+      <li>Who: ROOT</li>
+      <li>Flag: Translated</li></ul></li></ul></li>
+  <li>Species class is <strong>Humanoid</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The capital planet:</strong><ul>
+  <li>Remember this as target <em>"home_planet"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Fund the study.</li>
+<li>This is not a priority.</li>
+</ol>
+
+<h2>Option 1 of 2: Fund the study.</h2>
+
+<p>Button text key: <code>STH_tamarian_flavour.1.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Influence: Amount: at least 200</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Tamarian Language Study</li>
+    <li>Location: Event Target:Home Planet</li>
+    <li>Owner: ROOT</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: This is not a priority.</h2>
+
+<p>Button text key: <code>STH_tamarian_flavour.1.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

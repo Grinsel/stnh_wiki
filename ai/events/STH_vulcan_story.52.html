@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Monastery on P'Jem - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.52.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Monastery on P'Jem</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_vulcan_story.52</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-vulcan-story.html">Events &gt; STH_vulcan_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&amp;selectedEvent=STH_vulcan_story.52">https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&amp;selectedEvent=STH_vulcan_story.52</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_vulcan_story</code> (faction: vulcan, category: story, 70 events)</li>
+<li><strong>Title:</strong> Monastery on P'Jem (text key <code>STH_vulcan_story.52.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_pJem</code> (<a href="https://www.stnewhorizons.org/pictures/pJem.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_vulcan_story_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>The upcoming cultural mission to the [From.GetSpeciesName] holy world of [FromFromFrom.GetName] has been cancelled following shocking news from the [FromFrom.GetName].</p>
+
+<p>An elite [FromFrom.GetSpeciesName] strike team infiltrated the monastery on [FromFromFrom.GetName] and uncovered incontrovertible proof that the [FromFrom.GetSpeciesName]s had located a covert subspace listening post beneath it.</p>
+
+<p>The [FromFrom.GetName]'s reputation across the quadrant has suffered, while sympathy for the [FromFromFrom.GetName] has grown.</p>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>The ongoing cultural mission to the [From.GetSpeciesName] holy world of [FromFromFrom.GetName] has been cut short following shocking news from the [FromFrom.GetName].</p>
+
+<p>An elite [FromFrom.GetSpeciesName] strike team infiltrated the monastery on [FromFromFrom.GetName] and uncovered incontrovertible proof that the [FromFrom.GetSpeciesName]s had located a covert subspace listening post beneath it.</p>
+
+<p>The [FromFrom.GetName]'s reputation across the quadrant has suffered, while sympathy for the [FromFromFrom.GetName] has grown.</p>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Our covert subspace listening post on [FromFromFrom.GetName] has been revealed to the entire quadrant.</p>
+
+<p>An elite [FromFrom.GetSpeciesName] strike team had taken control of the monastery before uncovering evidence of the listening post beneath.</p>
+
+<p>The listening post has been damaged beyond repair in the fighting, and worse our relations with the wider quadrant have suffered.</p>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>News that the [From.GetName] was using its holy sites to hide covert listening posts has spread rapidly after a strike team of [FromFrom.GetSpeciesName] elite forces struck [FromFromFrom.GetName] and a facility beneath the [From.GetSpeciesName] monastery.</p>
+
+<p>The [From.GetName]'s reputation across the quadrant has suffered, while sympathy for the [FromFrom.GetName] has grown.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remove country flag <em>"pjem_crisis"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"andorian_empire"</em> is set</li>
+    <li>Is a Vulcan story empire</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_pjem_exposed_victim"</em> towards ROOT -&gt; FROMFROM</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is not a Vulcan story empire</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_pjem_exposed"</em> towards ROOT -&gt; FROM</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Most unfortunate.</li>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 2: Most unfortunate.</h2>
+
+<p>Button text key: <code>STH_vulcan_story.52.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Exclusive Trigger:</strong><ul>
+  <li>Country flag <em>"vulcan_high_command"</em> is set</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Understood.</h2>
+
+<p>Button text key: <code>STH_vulcan_story.52.b</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.51.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.51</code>) - via option 1 "Excellent!"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.10.html">Rumours from [FromFrom.GetName]</a> (<code>STH_vulcan_story.10</code>); this event is at depth 5.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.10.html">Rumours from [FromFrom.GetName]</a> (<code>STH_vulcan_story.10</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.11.html">Shadows of P'Jem</a> (<code>STH_vulcan_story.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.20.html">Shadows of P'Jem</a> (<code>STH_vulcan_story.20</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.30.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.30</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.50.html"><code>STH_vulcan_story.50</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.51.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.51</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.52.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.52</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

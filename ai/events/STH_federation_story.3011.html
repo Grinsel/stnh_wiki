@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The avatar of V'Ger - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3011.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The avatar of V'Ger</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.3011</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.3011">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.3011</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> The avatar of V'Ger (text key <code>STH_federation_story.3011.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>vger_room</code> (<a href="https://www.stnewhorizons.org/pictures/vger_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>I AM THE AVATAR OF THE V'GER... THE PRIMARY MISSION IS TO LEARN ALL THAT IS LEARNABLE AND RETURN THAT KNOWLEDGE TO CREATOR.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"vger_scientist"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"vger_scientist"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Why have you come to Earth?</li>
+<li>Humanity created you? How can that be?</li>
+<li>Has Voyager 6 returned home after all these years?</li>
+<li>Attempt to convince V'Ger that the quest for knowledge is never complete.</li>
+<li>[vger_scientist.GetName] offers to merge with V'Ger to complete it's mission.</li>
+<li>We must destroy V'Ger now!</li>
+</ol>
+
+<h2>Option 1 of 6: Why have you come to Earth?</h2>
+
+<p>Button text key: <code>STH_federation_story.3011.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I MUST RETURN THE KNOWLEDGE TO CREATOR AND CLEAR IT OF INFESTATION.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Set Timed Fleet Flag:</strong><ul>
+  <li>Flag: Vger Response 1</li>
+  <li><code>days = 5</code></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>vger_response_1</code></p>
+
+<h2>Option 2 of 6: Humanity created you? How can that be?</h2>
+
+<p>Button text key: <code>STH_federation_story.3011.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Fleet flag <em>"vger_response_1"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> The crew notice a plaque attached to the core of the machine. The letters V G E R are all that remain legible. Could this be the lost Voyager 6 probe?</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Set Timed Fleet Flag:</strong><ul>
+  <li>Flag: Vger Response 2</li>
+  <li><code>days = 5</code></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>vger_response_2</code></p>
+
+<h2>Option 3 of 6: Has Voyager 6 returned home after all these years?</h2>
+
+<p>Button text key: <code>STH_federation_story.3011.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Fleet flag <em>"vger_response_1"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> The avatar explains to the crew that Voyager 6 was found by a race of machines who set its primary objective to gather information and return it to its creator. It appears V'Ger is now following that command literally.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Set Timed Fleet Flag:</strong><ul>
+  <li>Flag: Vger Response 3</li>
+  <li><code>days = 5</code></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>vger_response_3</code></p>
+
+<h2>Option 4 of 6: Attempt to convince V'Ger that the quest for knowledge is never complete.</h2>
+
+<p>Button text key: <code>STH_federation_story.3011.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Fleet flag <em>"vger_response_3"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set Event Locked: <strong>no</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li><strong>The leader:</strong><ul>
+          <li><strong>Any one of:</strong><ul>
+            <li>Is Hero: <strong>yes</strong></li>
+            <li>Has Total Skill: at least 4</li>
+            <li>Leader flag <em>"jamesKirk"</em> is set</li></ul></li></ul></li></ul></li>
+      <li><strong>The owner:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3013.html">STH_federation_story.3013</a> after 1 days</li></ul></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li>Fleet flag <em>"vger_no_scientist"</em> is set</li>
+        <li><strong>The leader:</strong><ul>
+          <li>Has Total Skill: at most 2</li></ul></li></ul></li>
+      <li><strong>The owner:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3016.html">STH_federation_story.3016</a> after 2 days</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3013.html">V'Ger departs the Sol System</a> (<code>STH_federation_story.3013</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3016.html">V'Ger turns hostile!</a> (<code>STH_federation_story.3016</code>)</li>
+</ul>
+
+<h2>Option 5 of 6: [vger_scientist.GetName] offers to merge with V'Ger to complete it's mission.</h2>
+
+<p>Button text key: <code>STH_federation_story.3011.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Fleet flag <em>"vger_response_3"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Fleet flag <em>"vger_no_scientist"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set Event Locked: <strong>no</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3017.html">STH_federation_story.3017</a> after 3 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3017.html">V'Ger and [vger_scientist.GetName] vanish!</a> (<code>STH_federation_story.3017</code>)</li>
+</ul>
+
+<h2>Option 6 of 6: We must destroy V'Ger now!</h2>
+
+<p>Button text key: <code>STH_federation_story.3011.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Fleet flag <em>"vger_response_3"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Fleet flag <em>"vger_no_scientist"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set Event Locked: <strong>no</strong></li>
+<li><strong>The owner:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3012.html">STH_federation_story.3012</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3012.html">V'Ger becomes hostile</a> (<code>STH_federation_story.3012</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3010.html">Into the belly of the beast</a> (<code>STH_federation_story.3010</code>) - via option 1 "Head inside the main chamber of V'Ger."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3012.html">V'Ger becomes hostile</a> (<code>STH_federation_story.3012</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3013.html">V'Ger departs the Sol System</a> (<code>STH_federation_story.3013</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3016.html">V'Ger turns hostile!</a> (<code>STH_federation_story.3016</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3017.html">V'Ger and [vger_scientist.GetName] vanish!</a> (<code>STH_federation_story.3017</code>) - from option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 33 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.html"><code>STH_federation_story.2000</code></a>; this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.html"><code>STH_federation_story.2000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3000.html"><code>STH_federation_story.3000</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3001.html">Mysterious Vessel Detected</a> (<code>STH_federation_story.3001</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3003.html"><code>STH_federation_story.3003</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3005.html"><code>STH_federation_story.3005</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3007.html">We have rendezvoused with V'Ger</a> (<code>STH_federation_story.3007</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3008.html">Docked with V'Ger</a> (<code>STH_federation_story.3008</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3010.html">Into the belly of the beast</a> (<code>STH_federation_story.3010</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3011.html">The avatar of V'Ger</a> (<code>STH_federation_story.3011</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>vger_response_1</code>, <code>vger_response_2</code>, <code>vger_response_3</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

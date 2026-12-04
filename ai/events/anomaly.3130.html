@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Debate and Discussion - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.3130.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Debate and Discussion</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.3130</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3130">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3130</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Debate and Discussion (text key <code>anomaly.3130.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_throne_room</code> (<a href="https://www.stnewhorizons.org/pictures/throne_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_4.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Science Officer [Root.GetLeaderName] reports that the [From.GetPlanetMoon] [From.GetName] was indeed once home to a somewhat advanced civilization, although one that brought about its own end before escaping [From.GetPlanetMoon]bound existence. By analyzing the few fragments that could be recovered from the ancient wireless information depots on the surface, the crew of the [Root.GetName] have pieced together the narrative of the civilization's demise.</p>
+
+<p>At some point in the distant past, an ideological schism developed over the definitions of the philosophies we today know as collectivism and individualism. While the relevance of these philosophies seems highly questionable to the people of the [Root.Owner.GetName], this civilization evidently tore itself apart over the question of which moral stances should be attributed to which ideology.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:Owner:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Egalitarian</strong> ethic</li>
+    <li>Has <strong>Fanatic Egalitarian</strong> ethic</li>
+    <li>Has <strong>Authoritarian</strong> ethic</li>
+    <li>Has <strong>Fanatic Authoritarian</strong> ethic</li>
+    <li>Has <strong>Gestalt Consciousness</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Science Officer [Root.GetLeaderName] reports that the [From.GetPlanetMoon] [From.GetName] was indeed once home to a somewhat advanced civilization, although one that brought about its own end before escaping [From.GetPlanetMoon]bound existence. By analyzing the few fragments that could be recovered from the ancient wireless information depots on the surface, the crew of the [Root.GetName] have pieced together the narrative of the civilization's demise.</p>
+
+<p>At some point in the distant past, an ideological schism developed over the definitions of the philosophies we today know as collectivism and individualism. While the nature of collectivism is blindingly obvious to the [Root.Owner.GetSpeciesNamePlural], this civilization evidently tore itself apart over the question of which moral stances should be attributed to which ideology.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:Owner:</strong><ul>
+  <li>Has <strong>Authoritarian</strong> ethic OR Has <strong>Fanatic Authoritarian</strong> ethic OR Has <strong>Gestalt Consciousness</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Science Officer [Root.GetLeaderName] reports that the [From.GetPlanetMoon] [From.GetName] was indeed once home to a somewhat advanced civilization, although one that brought about its own end before escaping [From.GetPlanetMoon]bound existence. By analyzing the few fragments that could be recovered from the ancient wireless information depots on the surface, the crew of the [Root.GetName] have pieced together the narrative of the civilization's demise.</p>
+
+<p>At some point in the distant past, an ideological schism developed over the definitions of the philosophies we today know as collectivism and individualism. While the nature of individualism is blindingly obvious to the people of the [Root.Owner.GetName], this civilization evidently tore itself apart over the question of which moral stances should be attributed to which ideology.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:Owner:</strong><ul>
+  <li>Has <strong>Egalitarian</strong> ethic OR Has <strong>Fanatic Egalitarian</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"SA"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>This truly is something awful.</li>
+<li>Those aren't even real ethics...</li>
+</ol>
+
+<h2>Option 1 of 2: This truly is something awful.</h2>
+
+<p>Button text key: <code>anomaly.3130.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Society Research</li>
+    <li><code>value = 48</code></li>
+    <li><code>min = 1000</code></li>
+    <li><code>max = 1000000</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Those aren't even real ethics...</h2>
+
+<p>Button text key: <code>anomaly.3130.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Society Research</li>
+    <li><code>value = 48</code></li>
+    <li><code>min = 1000</code></li>
+    <li><code>max = 1000000</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>SA</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

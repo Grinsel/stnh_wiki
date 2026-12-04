@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Smear Campaign Exposed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.3020.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Smear Campaign Exposed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.3020</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.3020">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.3020</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Smear Campaign Exposed (text key <code>operation.3020.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:From:</strong><ul>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Country Flag</li>
+    <li><code>smear_campaign_espionage = true</code></li>
+    <li><em>@event_target = true</em></li>
+    <li><strong>Smear Campaign Instigator:</strong><ul>
+      <li>The [smear_campaign_recipient.GetName] have delivered a dossier to us, detailing complex allegations of espionage which were intended to drive a wedge between our two empires. It seems the [smear_campaign_instigator.GetName] wish to sow distrust between us. Although the [smear_campaign_instigator.GetAdj] operation was carried out in secrecy, it was apparently no match for [smear_campaign_recipient.GetAdj] Encryption. Instead of keeping that knowledge to themselves, they have chosen to open their files to us.</li></ul></li>
+    <li><code>smear_campaign_insulted = true</code></li>
+    <li><em>@event_target = true</em></li>
+    <li><strong>Smear Campaign Instigator:</strong><ul>
+      <li>The [smear_campaign_recipient.GetName] have approached us with a delicately-worded dossier on the [smear_campaign_instigator.GetName], who seem to wish us ill. If the [smear_campaign_recipient.GetAdj] files are to be believed, the [smear_campaign_instigator.GetName] intended to damage any relationship between us and the [smear_campaign_recipient.GetName] by seeding slanderous lies in our name. Although the [smear_campaign_instigator.GetAdj] operation was carried out in secrecy, it was apparently no match for [smear_campaign_recipient.GetAdj] Encryption. Instead of keeping that knowledge to themselves, they have chosen to open their files to us.</li></ul></li>
+    <li><code>smear_campaign_deceived = true</code></li>
+    <li><em>@event_target = true</em></li>
+    <li><strong>Smear Campaign Instigator:</strong><ul>
+      <li>The [smear_campaign_recipient.GetName] has delivered a dossier to us, exposing an elaborate plot which was intended to drive a wedge between our two empires. The [smear_campaign_instigator.GetName] are named as its would-be perpetrators. Although the [smear_campaign_instigator.GetAdj] operation was carried out in secrecy, it was apparently no match for [smear_campaign_recipient.GetAdj] Encryption. Instead of keeping that knowledge to themselves, they have chosen to open their files to us.</li></ul></li>
+    <li><strong>Fail text:</strong><ul>
+      <li>The [smear_campaign_recipient.GetName] have delivered a dossier to us, detailing complex allegations of espionage which were intended to drive a wedge between our two empires. It seems the [smear_campaign_instigator.GetName] wish to sow distrust between us. Although the [smear_campaign_instigator.GetAdj] operation was carried out in secrecy, it was apparently no match for [smear_campaign_recipient.GetAdj] Encryption. Instead of keeping that knowledge to themselves, they have chosen to open their files to us.</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "smear campaign instigator" exists</li>
+<li>Target "smear campaign recipient" exists</li>
+<li>Target "smear campaign target" exists</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Or so they claim...</li>
+<li>We owe the [from.GetName] a debt.</li>
+</ol>
+
+<h2>Option 1 of 2: Or so they claim...</h2>
+
+<p>Button text key: <code>operation.3020.a</code></p>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>More likely (x10)</strong> if Has Ai Personality: Xenophobic Isolationists</li>
+</ul>
+
+<h2>Option 2 of 2: We owe the [from.GetName] a debt.</h2>
+
+<p>Button text key: <code>operation.3020.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Add Favors:</strong><ul>
+  <li><strong>Target:</strong> event_target:smear_campaign_recipient</li>
+  <li><code>value = 2</code></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Has Ai Personality: Fanatic Befrienders</li>
+    <li><strong>All of:</strong><ul>
+      <li>Has Federation: <strong>yes</strong></li>
+      <li><strong>Target "smear campaign recipient":</strong><ul>
+        <li>Has Federation: <strong>yes</strong></li>
+        <li><strong>The federation:</strong><ul>
+          <li>Is the same as The root scope -&gt; The federation</li></ul></li></ul></li>
+      <li><strong>Target "smear campaign instigator":</strong><ul>
+        <li><strong>None of these:</strong><ul>
+          <li>Has Federation: <strong>no</strong></li>
+          <li><strong>All of:</strong><ul>
+            <li>Has Federation: <strong>yes</strong></li>
+            <li><strong>The federation:</strong><ul>
+              <li>Is the same as The root scope -&gt; The federation</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Trust:</strong><ul>
+        <li>Who: Event Target:Smear Campaign Recipient</li>
+        <li>Value: more than 50</li></ul></li>
+      <li><strong>Trust:</strong><ul>
+        <li>Who: Event Target:Smear Campaign Instigator</li>
+        <li>Value: fewer than 50</li></ul></li></ul></li>
+    <li><strong>The source's source:</strong><ul>
+      <li>Is Rival: Root</li></ul></li></ul></li></ul></li>
+<li><strong>More likely (x4)</strong> if<ul>
+  <li><strong>Trust:</strong><ul>
+    <li>Who: Event Target:Smear Campaign Recipient</li>
+    <li>Value: more than 80</li></ul></li>
+  <li>Is Rival: Event Target:Smear Campaign Instigator</li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Target "smear campaign recipient":</strong><ul>
+  <li>Remove country flag <em>"smear_campaign_espionage"</em></li>
+  <li><em>@event_target = true</em></li>
+  <li><code>smear_campaign_instigator = true</code></li>
+  <li>Remove country flag <em>"smear_campaign_insulted"</em></li>
+  <li><em>@event_target = true</em></li>
+  <li><code>smear_campaign_instigator = true</code></li>
+  <li>Remove country flag <em>"smear_campaign_deceived"</em></li>
+  <li><em>@event_target = true</em></li>
+  <li><code>smear_campaign_instigator = true</code></li></ul></li>
+</ul>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3010.html">Smear Campaign Detected</a> (<code>operation.3010</code>) - via option 2 "Inform the [smear_campaign_target.GetName]."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3011.html">Smear Campaign Detected</a> (<code>operation.3011</code>) - via option 2 "Inform the [smear_campaign_target.GetName]."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3012.html">Smear Campaign Detected</a> (<code>operation.3012</code>) - via option 2 "Inform the [smear_campaign_target.GetName]."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.3010.html">Smear Campaign Detected</a> (<code>operation.3010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/operation.3020.html">Smear Campaign Exposed</a> (<code>operation.3020</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

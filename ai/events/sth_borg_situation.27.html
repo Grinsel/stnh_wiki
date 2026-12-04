@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_borg_situation.27 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_borg_situation.27.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_borg_situation.27</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_borg_situation.27</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-situation.html">Events &gt; sth_borg_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_borg_situation&amp;selectedEvent=sth_borg_situation.27">https://www.stnewhorizons.org/events.html?namespace=sth_borg_situation&amp;selectedEvent=sth_borg_situation.27</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_borg_situation</code> (faction: borg, category: misc, 15 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_borg_situation_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is an Assimilator empire</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Borg Assimilation Target Planet Situation</li></ul></li></ul></li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Has trait <strong>Assimilated</strong></li>
+        <li>Has trait <strong>Partially Assimilated</strong></li></ul></li>
+      <li><strong>Not:</strong> Has trait <strong>Holographic Lifeform</strong></li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>The species:</strong><ul>
+          <li>Species flag <em>"non_corporeal"</em> is set</li></ul></li></ul></li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>The species:</strong><ul>
+          <li>Species flag <em>"fluidic_upkeep"</em> is set</li></ul></li></ul></li>
+      <li><strong>Not:</strong> Has Pop Group Flag: Assimilation Delay</li></ul></li>
+    <li><strong>Partially Assimilate Pop 1:</strong><ul>
+      <li>Assimilator: Root</li></ul></li>
+    <li><strong>Set Timed Pop Group Flag:</strong><ul>
+      <li>Flag: Assimilation Delay</li>
+      <li><code>days = 3</code></li></ul></li>
+    <li><em>Log: "[THIS.GetName] has been part assimilated"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_borg_situation.26.html"><code>sth_borg_situation.26</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_borg_situation.26.html"><code>sth_borg_situation.26</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_borg_situation.26.html"><code>sth_borg_situation.26</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_borg_situation.27.html"><code>sth_borg_situation.27</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_borg_situation.28.html">Assmilation Drive Complete</a> (<code>sth_borg_situation.28</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_borg_situation.29.html"><code>sth_borg_situation.29</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

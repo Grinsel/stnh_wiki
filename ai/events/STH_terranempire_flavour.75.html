@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Interregnum - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.75.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Interregnum</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_terranempire_flavour.75</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-terranempire-flavour.html">Events &gt; STH_terranempire_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&amp;selectedEvent=STH_terranempire_flavour.75">https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&amp;selectedEvent=STH_terranempire_flavour.75</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_terranempire_flavour</code> (faction: mirror, category: misc, 30 events)</li>
+<li><strong>Title:</strong> The Interregnum (text key <code>STH_terranempire_flavour.75.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_terranMilrebel</code> (<a href="https://www.stnewhorizons.org/pictures/terranMilrebel.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_terranempire_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Terran military is the bastion against alien invasion, however many positions are filled by those who have their own ambitions.</p>
+
+<p>With limited knowledge of military matters, [terranEmperor.GetTitle] [terranEmperor.GetName] has managed to relocate those most dangerous to their position to other roles within the military, however almost immediately the chain of command has assigned them back. This blatant disregard for authority could be a problem for the [terranEmperor.GetTitle].</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"terran_empire"</em> is set</li>
+<li>ruler exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Ruler:</strong><ul>
+  <li>Remember this as target <em>"terranEmperor"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>That could have gone better.</li>
+</ol>
+
+<h2>Option 1 of 1: That could have gone better.</h2>
+
+<p>Button text key: <code>STH_terranempire_flavour.75.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.25.html">STH_terranempire_flavour.25</a> after 30 days (random delay up to 90 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.25.html"><code>STH_terranempire_flavour.25</code></a></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.50.html">The Interregnum</a> (<code>STH_terranempire_flavour.50</code>) - via option 7 "Reform Terran military structure."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.25.html"><code>STH_terranempire_flavour.25</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 27 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.html"><code>STH_terranempire_flavour.45</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.html"><code>STH_terranempire_flavour.45</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.50.html">The Interregnum</a> (<code>STH_terranempire_flavour.50</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.75.html">The Interregnum</a> (<code>STH_terranempire_flavour.75</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

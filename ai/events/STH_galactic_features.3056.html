@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Shore Leave - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3056.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Shore Leave</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3056</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3056">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3056</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Shore Leave (text key <code>STH_galactic_features.3050.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_risa</code> (<a href="https://www.stnewhorizons.org/pictures/risa_paradise.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The pleasure planet of Risa offers a gloriously warm climate, tropical beaches and a host population that will do everything in their power to make a stay on Risa perfect. After a long tour of duty this would be the perfect chance to rest and relax for a leader and crew. What better way to spend a number of acrude vacation days and what better way to spend it then on Risa.</p>
+
+<p>After all, as the Risians say 'All that is ours is yours'...</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Is not an Assimilator</li>
+<li>Is Undine Empire: <strong>no</strong></li>
+<li>Is Robot Empire: <strong>no</strong></li>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"risian_hedony"</em> is set</li></ul></li>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Risa Pleasureworld</li>
+  <li><strong>Not:</strong> Has Carrier Flag: Planet Shoreleave Cooldown</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Risa Pleasureworld</li>
+    <li><strong>Not:</strong> Has Carrier Flag: Planet Shoreleave Cooldown</li></ul></li>
+  <li>Remember this as target <em>"holiday_planet"</em></li>
+  <li>Set planet flag <em>"holiday_planet"</em> (5 days)</li>
+  <li>Set planet flag <em>"planet_shoreleave_cooldown"</em> (2000 days)</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Authorise Shore Leave.</li>
+<li>Deny Shore Leave.</li>
+</ol>
+
+<h2>Option 1 of 2: Authorise Shore Leave.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3050.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Granting Shore leave will potentially provide a short term bonus to your leader, a leader can only go on shore leave every 5 years and a planet can only host a crew every 400 days.</em> (key <code>STH_galactic_features.3050.a.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Shore Leave for a Scientist</li>
+  <li>Location: Event Target:Holiday Planet</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Shore Leave for an Admiral</li>
+  <li>Location: Event Target:Holiday Planet</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Shore Leave for a General</li>
+  <li>Location: Event Target:Holiday Planet</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Shore Leave for a Legend</li>
+  <li>Location: Event Target:Holiday Planet</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Deny Shore Leave.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3050.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "holiday planet":</strong><ul>
+  <li>Remove planet flag <em>"planet_shoreleave_cooldown"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3054.html"><code>STH_galactic_features.3054</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3053.html"><code>STH_galactic_features.3053</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3053.html"><code>STH_galactic_features.3053</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3054.html"><code>STH_galactic_features.3054</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3050.html">Shore Leave</a> (<code>STH_galactic_features.3050</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3056.html">Shore Leave</a> (<code>STH_galactic_features.3056</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>holiday_planet</code>, <code>planet_shoreleave_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_galactic_war.48 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.48.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_galactic_war.48</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.48</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.48">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.48</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is owned by Target "united federation of planets"</li>
+    <li>Is Ufp Cardassian Border War Planet: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Has Carrier Flag: Cardassian Victory World</li></ul></li>
+  <li>Set Carrier Flag: Dmz Selected System</li>
+  <li><strong>The star system:</strong><ul>
+    <li>Set star flag <em>"dmz_selected_system"</em></li></ul></li></ul></li>
+<li>Create Dmz Zone: <strong>yes</strong></li>
+<li><strong>The newly created country:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country type is <strong>Demilitarized Zone</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set variable <em>"demilitarized_zoneDurationYears"</em> = 15</li></ul></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a normal country</li>
+    <li>Has communications with The root scope</li>
+    <li>Has communications with The root scope -&gt; The source</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.35.html">STH_galactic_war.35</a></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.43.html">Proposed DMZ</a> (<code>STH_galactic_war.43</code>) - via option 1 "Accept the proposal."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.35.html">Demilitarised Zone Created</a> (<code>STH_galactic_war.35</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 16 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.26.html">The final straw</a> (<code>STH_galactic_war.26</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.26.html">The final straw</a> (<code>STH_galactic_war.26</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.27.html">A declaration of War</a> (<code>STH_galactic_war.27</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.40.html">Time to set up a demilitarized zone</a> (<code>STH_galactic_war.40</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.43.html">Proposed DMZ</a> (<code>STH_galactic_war.43</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.48.html"><code>STH_galactic_war.48</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>dmz_selected_system</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

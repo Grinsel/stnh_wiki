@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Borg Cube Defeated! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Borg Cube Defeated!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.62</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.62">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.62</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> Borg Cube Defeated! (text key <code>STH_borg_story.62.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgExplosion</code> (<a href="https://www.stnewhorizons.org/pictures/borg_explosion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>In one of the greatest days for [Root.GetName] the mighty Borg Assimilation Cube has been destroyed thanks to the brilliance of our military and the courage of our officers and brave crewmen who risked their lives to defend their home. The wreckage of the Cube spreads across a vast quantity of space and the salvage could prove useful. However right now is a time to celebrate.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"failed_to_stop_borg_cube"</em> is set</li>
+<li>The source exists</li>
+<li><strong>The source:</strong><ul>
+  <li>Country flag <em>"assimilation_cube_country"</em> is set</li></ul></li>
+<li><strong>FromFromFrom:</strong><ul>
+  <li>Fleet flag <em>"borg_assimilation_fleet_1"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remove global flag <em>"borg_359_event"</em></li>
+<li><strong>Target "borg target invasion":</strong><ul>
+  <li>Remove country flag <em>"recent_borg_target"</em></li>
+  <li><strong>Set Closed Borders:</strong><ul>
+    <li>Who: Event Target:BorgCollective</li>
+    <li>Status: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>Target "borg planet target":</strong><ul>
+  <li>Remove planet flag <em>"borg_planet_target"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Neighbor Of: Event Target:Borg Target Invasion</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as The root scope</li>
+      <li>Is the same as The root scope -&gt; The source</li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.59.html">STH_borg_story.59</a></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Is Tng Era: <strong>yes</strong></li>
+      <li>Years passed: more than 70</li></ul></li>
+    <li>Country flag <em>"previous_borg_victim"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.73.html">STH_borg_story.73</a> after 2 days</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>A vital victory.</li>
+</ol>
+
+<h2>Option 1 of 1: A vital victory.</h2>
+
+<p>Button text key: <code>STH_borg_story.62.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Minerals +5000, Energy Credits +5000</li>
+<li><strong>Add Stored Research:</strong><ul>
+  <li>Type: Engineering</li>
+  <li><code>amount = 5000</code></li></ul></li>
+<li>Add Relic: Borg Hull Fragment</li>
+<li>Set country flag <em>"previous_borg_victim"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.59.html">STH_borg_story.59</a></li>
+    <li>End event chain: <em>"borg_invasion_chain"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.59.html">Assimilation Cube Destroyed</a> (<code>STH_borg_story.59</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>previous_borg_victim</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_fleet_destroyed_perp</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.59.html">Assimilation Cube Destroyed</a> (<code>STH_borg_story.59</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.73.html">They went back and assimilated Earth</a> (<code>STH_borg_story.73</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 43 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.59.html">Assimilation Cube Destroyed</a> (<code>STH_borg_story.59</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.73.html">They went back and assimilated Earth</a> (<code>STH_borg_story.73</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.112.html">Borg Invasion successful</a> (<code>STH_borg_story.112</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.107.html">First Contact Failed</a> (<code>STH_borg_story.107</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.108.html">A new history</a> (<code>STH_borg_story.108</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.102.html"><code>STH_borg_story.102</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.95.html">This far, no further!</a> (<code>STH_borg_story.95</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.103.html">First Contact</a> (<code>STH_borg_story.103</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.104.html">First Contact</a> (<code>STH_borg_story.104</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.105.html">First Contact</a> (<code>STH_borg_story.105</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.106.html">First Contact Failed</a> (<code>STH_borg_story.106</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.109.html">A new first contact</a> (<code>STH_borg_story.109</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.100.html">Resistance is Futile</a> (<code>STH_borg_story.100</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.101.html">A noble sacrifice.</a> (<code>STH_borg_story.101</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.98.html">Her reign is over</a> (<code>STH_borg_story.98</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.99.html">Captain and Borg Queen Dead</a> (<code>STH_borg_story.99</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.91.html">Warp speed achieved</a> (<code>STH_borg_story.91</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.96.html">The Queen</a> (<code>STH_borg_story.96</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.93.html">Warp speed achieved</a> (<code>STH_borg_story.93</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.94.html">The Phoenix has been destroyed</a> (<code>STH_borg_story.94</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.110.html">Borg Invasion defeated</a> (<code>STH_borg_story.110</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.111.html">Borg Invasion defeated</a> (<code>STH_borg_story.111</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.113.html">Borg Invasion successful</a> (<code>STH_borg_story.113</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.97.html"><code>STH_borg_story.97</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.90.html">The flight of the Phoenix</a> (<code>STH_borg_story.90</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.92.html">Failed to achieve warp speed</a> (<code>STH_borg_story.92</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.89.html">The flight of the Phoenix</a> (<code>STH_borg_story.89</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.88.html">Unable to destroy the beacon</a> (<code>STH_borg_story.88</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.85.html">The Interplexing Beacon destroyed but ship takes damage</a> (<code>STH_borg_story.85</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.86.html">Starship destroyed</a> (<code>STH_borg_story.86</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.87.html">The Interplexing Beacon destroyed</a> (<code>STH_borg_story.87</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.84.html">The Interplexing Beacon destroyed</a> (<code>STH_borg_story.84</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.83.html">The outer hull</a> (<code>STH_borg_story.83</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.82.html">The Borg advance</a> (<code>STH_borg_story.82</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.81.html">This is no time to argue about time</a> (<code>STH_borg_story.81</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.80.html">Borg on [sth_first_contact_ship.GetName]</a> (<code>STH_borg_story.80</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.79.html">Borg on [sth_first_contact_ship.GetName]</a> (<code>STH_borg_story.79</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.78.html">The voice of the collective</a> (<code>STH_borg_story.78</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.76.html">Bozeman, Montana</a> (<code>STH_borg_story.76</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.77.html">Bozeman, Montana</a> (<code>STH_borg_story.77</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.75.html">April fourth, two thousand sixty-three</a> (<code>STH_borg_story.75</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.74.html"><code>STH_borg_story.74</code></a></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>borg_invasion_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgTMPEra</code></li>
+<li><strong>Source file:</strong> <code>STH_generic_event_chains.txt</code></li>
+<li><strong>Other events referring to it (5):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.53.html">[borg_target_invasion.GetName] Defense Perimeter Breached</a> (<code>STH_borg_story.53</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.65.html">Planetary Assimilation Underway</a> (<code>STH_borg_story.65</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.69.html">Assimilation of [borg_planet_target.GetName] Failed</a> (<code>STH_borg_story.69</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.110.html">Borg Invasion defeated</a> (<code>STH_borg_story.110</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.111.html">Borg Invasion defeated</a> (<code>STH_borg_story.111</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>previous_borg_victim</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

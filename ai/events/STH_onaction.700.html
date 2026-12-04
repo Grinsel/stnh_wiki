@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_onaction.700 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_onaction.700.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_onaction.700</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_onaction.700</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-onaction.html">Events &gt; STH_onaction</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_onaction&amp;selectedEvent=STH_onaction.700">https://www.stnewhorizons.org/events.html?namespace=STH_onaction&amp;selectedEvent=STH_onaction.700</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_onaction</code> (faction: generic, category: misc, 65 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_onaction_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Years passed: more than 1</li>
+<li>FROM exists</li>
+<li>Country flag <em>"the_dominion"</em> is set OR Is Borg Empire:</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has Active Tradition: Coordinated Drone Interlink</li>
+    <li><strong>FROM:</strong><ul>
+      <li>Has trait <strong>Assimilated</strong></li></ul></li></ul></li>
+  <li><strong>FROM:</strong><ul>
+    <li><strong>The species:</strong><ul>
+      <li>Species class is <strong>Morphogenic</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Active Tradition: Coordinated Drone Interlink</li>
+  <li><strong>FROM:</strong><ul>
+    <li>Has trait <strong>Assimilated</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same as FROM</li>
+        <li>Leader flag <em>"xp_sharing_cap"</em> is set</li></ul></li>
+      <li>Has trait <strong>Assimilated</strong></li></ul></li>
+    <li>+100 Add Experience</li>
+    <li>Set variable <em>"shared_xp_received"</em> = 100</li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Set variable <em>"shared_xp_received"</em> = [object Object]</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Set Timed Leader Flag:</strong><ul>
+        <li>Flag: Xp Sharing Cap</li>
+        <li><code>days = 360</code></li></ul></li>
+      <li>Set variable <em>"shared_xp_received"</em> = 0</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>FROM:</strong><ul>
+    <li><strong>The species:</strong><ul>
+      <li>Species class is <strong>Morphogenic</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the ruler</li>
+        <li>Is the same as FROM</li>
+        <li>Leader flag <em>"xp_sharing_cap"</em> is set</li></ul></li>
+      <li><strong>The species:</strong><ul>
+        <li>Species class is <strong>Morphogenic</strong></li></ul></li></ul></li>
+    <li>+100 Add Experience</li>
+    <li>Set variable <em>"shared_xp_received"</em> = 100</li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Set variable <em>"shared_xp_received"</em> = [object Object]</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Set Timed Leader Flag:</strong><ul>
+        <li>Flag: Xp Sharing Cap</li>
+        <li><code>days = 360</code></li></ul></li>
+      <li>Set variable <em>"shared_xp_received"</em> = 0</li></ul></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entries shown above as "[object Object]" (the wiki's readable view cannot display these values):</p>
+
+<pre><code>if = {
+    limit = {
+        has_active_tradition = tr_perfection_3
+        FROM = {
+            has_trait = leader_trait_assimilated
+        }
+    }
+    every_owned_leader = {
+        limit = {
+            NOR = {
+                is_same_value = FROM
+                has_leader_flag = xp_sharing_cap
+            }
+            has_trait = leader_trait_assimilated
+        }
+        add_experience = 100
+        change_variable = {
+            which = shared_xp_received
+            value = 100
+        }
+        if = {
+            limit = {
+                check_variable = {
+                    which = shared_xp_received
+                    value &gt;= 1000
+                }
+            }
+            set_timed_leader_flag = {
+                flag = xp_sharing_cap
+                days = 360
+            }
+            set_variable = {
+                which = shared_xp_received
+                value = 0
+            }
+        }
+    }
+}
+if = {
+    limit = {
+        FROM = {
+            species = {
+                is_species_class = DOM
+            }
+        }
+    }
+    every_owned_leader = {
+        limit = {
+            NOR = {
+                is_ruler = yes
+                is_same_value = FROM
+                has_leader_flag = xp_sharing_cap
+            }
+            species = {
+                is_species_class = DOM
+            }
+        }
+        add_experience = 100
+        change_variable = {
+            which = shared_xp_received
+            value = 100
+        }
+        if = {
+            limit = {
+                check_variable = {
+                    which = shared_xp_received
+                    value &gt;= 1000
+                }
+            }
+            set_timed_leader_flag = {
+                flag = xp_sharing_cap
+                days = 360
+            }
+            set_variable = {
+                which = shared_xp_received
+                value = 0
+            }
+        }
+    }
+}</code></pre>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_leader_level_up</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>xp_sharing_cap</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Auctioning A Relic - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.600.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Auctioning A Relic</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relic_hunters.600</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.html">Events &gt; STH_relic_hunters</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.600">https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.600</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relic_hunters</code> (faction: generic, category: misc, 146 events)</li>
+<li><strong>Title:</strong> Auctioning A Relic (text key <code>STH_relic_hunters.600.title</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_smugglers_in_bar</code> (<a href="https://www.stnewhorizons.org/pictures/smugglers_in_bar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_relic_hunters_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>We are known as skilled and reliable brokers, so hosting our our own auction is no issue. Which Relic shall we auction?</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Target "STH relic hunters broker country" exists</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>We have contracted a skilled and reliable broker, the [STH_relic_hunters_broker_country.GetName], to host the auction. They are only charging a modest commission fee. Which Relic shall we auction?</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "STH relic hunters broker country" exists</li>
+</ul>
+
+<h2>Options (27)</h2>
+
+<ol>
+<li>colAndor Scrolls - Min Bid:</li>
+<li>Orb Of Contemplations - Min Bid:</li>
+<li>Orb Of Memory - Min Bid:</li>
+<li>Orb Of Peace - Min Bid:</li>
+<li>Orb Of Prophecy - Min Bid:</li>
+<li>Orb Of Souls - Min Bid:</li>
+<li>Orb Of Time - Min Bid:</li>
+<li>Orb Of Unity - Min Bid:</li>
+<li>Orb Of Wisdom - Min Bid:</li>
+<li>Sacred Chalice of Rixx - Min Bid:</li>
+<li>Never Ending Sacrifice - Min Bid:</li>
+<li>Enigma Tales - Min Bid:</li>
+<li>Meditations On A Crimson Shadow - Min Bid:</li>
+<li>Rules of Acquisition - Min Bid:</li>
+<li>Sword of Kahless - Min Bid:</li>
+<li>Hand of Kull - Min Bid:</li>
+<li>G'boj Torch - Min Bid:</li>
+<li>Sabak's Armour - Min Bid:</li>
+<li>Order of Basai - Min Bid:</li>
+<li>Order of Bat'leth - Min Bid:</li>
+<li>Yan-Isleth - Min Bid:</li>
+<li>Kir'Shara - Min Bid:</li>
+<li>Stone of Gol - Min Bid:</li>
+<li>Phoenix - Min Bid:</li>
+<li>Sword of Terra - Min Bid:</li>
+<li>Zefram's Shotgun - Min Bid:</li>
+<li>Perhaps another time.</li>
+</ol>
+
+<h2>Option 1 of 27: colAndor Scrolls - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_colAndor_scrolls</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: colAndor Scrolls</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.601.html">STH_relic_hunters.601</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.601.html"><code>STH_relic_hunters.601</code></a></li>
+</ul>
+
+<h2>Option 2 of 27: Orb Of Contemplations - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_orb_of_contemplation</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Orb of Contemplation</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 2</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.603.html">STH_relic_hunters.603</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.603.html"><code>STH_relic_hunters.603</code></a></li>
+</ul>
+
+<h2>Option 3 of 27: Orb Of Memory - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_orb_of_memory</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Orb of Memory</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 3</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.605.html">STH_relic_hunters.605</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.605.html"><code>STH_relic_hunters.605</code></a></li>
+</ul>
+
+<h2>Option 4 of 27: Orb Of Peace - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_orb_of_peace</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Orb of Peace</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 4</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.607.html">STH_relic_hunters.607</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.607.html"><code>STH_relic_hunters.607</code></a></li>
+</ul>
+
+<h2>Option 5 of 27: Orb Of Prophecy - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_orb_of_prophecy</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Orb of Prophecy</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 5</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.609.html">STH_relic_hunters.609</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.609.html"><code>STH_relic_hunters.609</code></a></li>
+</ul>
+
+<h2>Option 6 of 27: Orb Of Souls - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_orb_of_souls</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Orb of Souls</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 6</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.611.html">STH_relic_hunters.611</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.611.html"><code>STH_relic_hunters.611</code></a></li>
+</ul>
+
+<h2>Option 7 of 27: Orb Of Time - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_orb_of_time</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Orb of Time</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 7</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.613.html">STH_relic_hunters.613</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.613.html"><code>STH_relic_hunters.613</code></a></li>
+</ul>
+
+<h2>Option 8 of 27: Orb Of Unity - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_orb_of_unity</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Orb of Unity</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 8</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.615.html">STH_relic_hunters.615</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.615.html"><code>STH_relic_hunters.615</code></a></li>
+</ul>
+
+<h2>Option 9 of 27: Orb Of Wisdom - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_orb_of_wisdom</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Orb of Wisdom</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 9</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.617.html">STH_relic_hunters.617</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.617.html"><code>STH_relic_hunters.617</code></a></li>
+</ul>
+
+<h2>Option 10 of 27: Sacred Chalice of Rixx - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_sacred_chalice_of_rixx</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Sacred Chalice of Rixx</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 10</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.619.html">STH_relic_hunters.619</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.619.html"><code>STH_relic_hunters.619</code></a></li>
+</ul>
+
+<h2>Option 11 of 27: Never Ending Sacrifice - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_never_ending_sacrifice</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: The Never Ending Sacrifice</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 11</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.621.html">STH_relic_hunters.621</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.621.html"><code>STH_relic_hunters.621</code></a></li>
+</ul>
+
+<h2>Option 12 of 27: Enigma Tales - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_enigma_tales</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Enigma Tales</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 12</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.623.html">STH_relic_hunters.623</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.623.html"><code>STH_relic_hunters.623</code></a></li>
+</ul>
+
+<h2>Option 13 of 27: Meditations On A Crimson Shadow - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_meditations_on_a_crimson_shadow</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Meditations on a Crimson Shadow</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 13</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.625.html">STH_relic_hunters.625</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.625.html"><code>STH_relic_hunters.625</code></a></li>
+</ul>
+
+<h2>Option 14 of 27: Rules of Acquisition - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_rules_of_acquisition</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Rules of Acquisition</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 14</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.627.html">STH_relic_hunters.627</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.627.html"><code>STH_relic_hunters.627</code></a></li>
+</ul>
+
+<h2>Option 15 of 27: Sword of Kahless - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_sword_of_kahless</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Sword of Kahless</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 15</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.629.html">STH_relic_hunters.629</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.629.html"><code>STH_relic_hunters.629</code></a></li>
+</ul>
+
+<h2>Option 16 of 27: Hand of Kull - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_hand_of_kull</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Hand of Kull</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 16</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.631.html">STH_relic_hunters.631</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.631.html"><code>STH_relic_hunters.631</code></a></li>
+</ul>
+
+<h2>Option 17 of 27: G'boj Torch - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_gboj_torch</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Torch of G'boj</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 17</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.633.html">STH_relic_hunters.633</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.633.html"><code>STH_relic_hunters.633</code></a></li>
+</ul>
+
+<h2>Option 18 of 27: Sabak's Armour - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_sabaks_armour</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Sabak's Armour</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 18</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.635.html">STH_relic_hunters.635</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.635.html"><code>STH_relic_hunters.635</code></a></li>
+</ul>
+
+<h2>Option 19 of 27: Order of Basai - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_order_of_basai</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Order of the Basai</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 19</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.637.html">STH_relic_hunters.637</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.637.html"><code>STH_relic_hunters.637</code></a></li>
+</ul>
+
+<h2>Option 20 of 27: Order of Bat'leth - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_order_of_batleth</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Order of the Bat'leth</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 20</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.639.html">STH_relic_hunters.639</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.639.html"><code>STH_relic_hunters.639</code></a></li>
+</ul>
+
+<h2>Option 21 of 27: Yan-Isleth - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_yan_isleth</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Yan-Isleth</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 21</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.641.html">STH_relic_hunters.641</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.641.html"><code>STH_relic_hunters.641</code></a></li>
+</ul>
+
+<h2>Option 22 of 27: Kir'Shara - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_kir_shara</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Kir'Shara</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 22</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.643.html">STH_relic_hunters.643</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.643.html"><code>STH_relic_hunters.643</code></a></li>
+</ul>
+
+<h2>Option 23 of 27: Stone of Gol - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_stone_of_gol</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Stone of Gol</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 23</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.645.html">STH_relic_hunters.645</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.645.html"><code>STH_relic_hunters.645</code></a></li>
+</ul>
+
+<h2>Option 24 of 27: Phoenix - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_first_contact_memento</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: A memento from humanity's First Contact</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 24</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.647.html">STH_relic_hunters.647</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.647.html"><code>STH_relic_hunters.647</code></a></li>
+</ul>
+
+<h2>Option 25 of 27: Sword of Terra - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_terran_sword</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Terran Sword of State</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 25</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.649.html">STH_relic_hunters.649</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.649.html"><code>STH_relic_hunters.649</code></a></li>
+</ul>
+
+<h2>Option 26 of 27: Zefram's Shotgun - Min Bid:</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.r_zefram_shotgun</code></p>
+
+<p><strong>Tooltip:</strong> <em>We will hear the outcome of the auction soon.</em> (key <code>artifact_relic_hunters_sell_relic_black_market_auction_in_progress</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Zefram Cochrane's Shotgun</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_auction_relic_id"</em> = 26</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.651.html">STH_relic_hunters.651</a> after 7 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.651.html"><code>STH_relic_hunters.651</code></a></li>
+</ul>
+
+<h2>Option 27 of 27: Perhaps another time.</h2>
+
+<p>Button text key: <code>STH_relic_hunters.600.nope</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Target "STH relic hunters broker country" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Gain Latinum +5</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><em>No Refunds!</em></li></ul></li>
+</ul>
+
+<h2>Triggers (26)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.601.html"><code>STH_relic_hunters.601</code></a> - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.603.html"><code>STH_relic_hunters.603</code></a> - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.605.html"><code>STH_relic_hunters.605</code></a> - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.607.html"><code>STH_relic_hunters.607</code></a> - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.609.html"><code>STH_relic_hunters.609</code></a> - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.611.html"><code>STH_relic_hunters.611</code></a> - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.613.html"><code>STH_relic_hunters.613</code></a> - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.615.html"><code>STH_relic_hunters.615</code></a> - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.617.html"><code>STH_relic_hunters.617</code></a> - from option 9</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.619.html"><code>STH_relic_hunters.619</code></a> - from option 10</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.621.html"><code>STH_relic_hunters.621</code></a> - from option 11</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.623.html"><code>STH_relic_hunters.623</code></a> - from option 12</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.625.html"><code>STH_relic_hunters.625</code></a> - from option 13</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.627.html"><code>STH_relic_hunters.627</code></a> - from option 14</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.629.html"><code>STH_relic_hunters.629</code></a> - from option 15</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.631.html"><code>STH_relic_hunters.631</code></a> - from option 16</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.633.html"><code>STH_relic_hunters.633</code></a> - from option 17</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.635.html"><code>STH_relic_hunters.635</code></a> - from option 18</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.637.html"><code>STH_relic_hunters.637</code></a> - from option 19</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.639.html"><code>STH_relic_hunters.639</code></a> - from option 20</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.641.html"><code>STH_relic_hunters.641</code></a> - from option 21</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.643.html"><code>STH_relic_hunters.643</code></a> - from option 22</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.645.html"><code>STH_relic_hunters.645</code></a> - from option 23</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.647.html"><code>STH_relic_hunters.647</code></a> - from option 24</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.649.html"><code>STH_relic_hunters.649</code></a> - from option 25</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.651.html"><code>STH_relic_hunters.651</code></a> - from option 26</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 54 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.600.html">Auctioning A Relic</a> (<code>STH_relic_hunters.600</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.600.html">Auctioning A Relic</a> (<code>STH_relic_hunters.600</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.601.html"><code>STH_relic_hunters.601</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.603.html"><code>STH_relic_hunters.603</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.605.html"><code>STH_relic_hunters.605</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.607.html"><code>STH_relic_hunters.607</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.609.html"><code>STH_relic_hunters.609</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.611.html"><code>STH_relic_hunters.611</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.613.html"><code>STH_relic_hunters.613</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.615.html"><code>STH_relic_hunters.615</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.617.html"><code>STH_relic_hunters.617</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.619.html"><code>STH_relic_hunters.619</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.621.html"><code>STH_relic_hunters.621</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.623.html"><code>STH_relic_hunters.623</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.625.html"><code>STH_relic_hunters.625</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.627.html"><code>STH_relic_hunters.627</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.629.html"><code>STH_relic_hunters.629</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.631.html"><code>STH_relic_hunters.631</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.633.html"><code>STH_relic_hunters.633</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.635.html"><code>STH_relic_hunters.635</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.637.html"><code>STH_relic_hunters.637</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.639.html"><code>STH_relic_hunters.639</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.641.html"><code>STH_relic_hunters.641</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.643.html"><code>STH_relic_hunters.643</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.645.html"><code>STH_relic_hunters.645</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.647.html"><code>STH_relic_hunters.647</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.649.html"><code>STH_relic_hunters.649</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.651.html"><code>STH_relic_hunters.651</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.6000.html">Auction Failed!</a> (<code>STH_relic_hunters.6000</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.602.html">Auction Concluded</a> (<code>STH_relic_hunters.602</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.604.html">Auction Concluded</a> (<code>STH_relic_hunters.604</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.606.html">Auction Concluded</a> (<code>STH_relic_hunters.606</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.608.html">Auction Concluded</a> (<code>STH_relic_hunters.608</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.610.html">Auction Concluded</a> (<code>STH_relic_hunters.610</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.612.html">Auction Concluded</a> (<code>STH_relic_hunters.612</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.614.html">Auction Concluded</a> (<code>STH_relic_hunters.614</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.616.html">Auction Concluded</a> (<code>STH_relic_hunters.616</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.618.html">Auction Concluded</a> (<code>STH_relic_hunters.618</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.620.html">Auction Concluded</a> (<code>STH_relic_hunters.620</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.622.html">Auction Concluded</a> (<code>STH_relic_hunters.622</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.624.html">Auction Concluded</a> (<code>STH_relic_hunters.624</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.626.html">Auction Concluded</a> (<code>STH_relic_hunters.626</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.628.html">Auction Concluded</a> (<code>STH_relic_hunters.628</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.630.html">Auction Concluded</a> (<code>STH_relic_hunters.630</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.632.html">Auction Concluded</a> (<code>STH_relic_hunters.632</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.634.html">Auction Concluded</a> (<code>STH_relic_hunters.634</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.636.html">Auction Concluded</a> (<code>STH_relic_hunters.636</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.638.html">Auction Concluded</a> (<code>STH_relic_hunters.638</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.640.html">Auction Concluded</a> (<code>STH_relic_hunters.640</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.642.html">Auction Concluded</a> (<code>STH_relic_hunters.642</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.644.html">Auction Concluded</a> (<code>STH_relic_hunters.644</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.646.html">Auction Concluded</a> (<code>STH_relic_hunters.646</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.648.html">Auction Concluded</a> (<code>STH_relic_hunters.648</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.650.html">Auction Concluded</a> (<code>STH_relic_hunters.650</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.652.html">Auction Concluded</a> (<code>STH_relic_hunters.652</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

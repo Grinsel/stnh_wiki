@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_hero_leader1.21 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader1.21.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_hero_leader1.21</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_leader1.21</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader1.html">Events &gt; STH_hero_leader1</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader1&amp;selectedEvent=STH_hero_leader1.21">https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader1&amp;selectedEvent=STH_hero_leader1.21</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_leader1</code> (faction: generic, category: misc, 16 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_hero_leader_events1.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"bajoran_republic"</em> is set</li>
+<li><strong>Any Owned Pop Species:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li></ul></li>
+<li>Target "bajoranSpecies" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 210</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"kiranerys_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:BajoranSpecies</li>
+    <li>Name: Kira Nerys</li>
+    <li>Gender: Female</li>
+    <li>+19 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Ethic: Spiritualist</li>
+    <li>Custom Description: Kira Nerys, born on Bajor, was a major, later a colonel, in the Bajoran militia after years in the Bajoran resistance during the Cardassian occupation.</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Eager</li>
+      <li>Trait: Unyielding</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"kiranerys"</em></li>
+      <li>Change Leader Portrait: Kira Nerys</li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Freedom Fighter</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2343</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"kiranerys_spawned"</em></li>
+  <li><em>Log: "Kira Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 214</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"rolaren_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:BajoranSpecies</li>
+    <li>Name: Ro Laren</li>
+    <li>Gender: Female</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Custom Description: A survivor of the Cardassian occupation of Bajor, Ro had a tumultuous career within Starfleet.</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Aggressive</li>
+      <li>Trait: Squadron Leader</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"rolaren"</em></li>
+      <li>Change Leader Portrait: Ro Laren</li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Freedom Fighter</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2340</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"rolaren_spawned"</em></li>
+  <li><em>Log: "Ro Laren Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 178</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"kaiopaka_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:BajoranSpecies</li>
+    <li>Name: Opaka Sulan</li>
+    <li>Gender: Female</li>
+    <li>+18 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Background Ethic: Fanatic Spiritualist</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Righteous</li>
+      <li>Trait: Decisive Action</li>
+      <li>Trait: Vedek</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Make Vedek: <strong>yes</strong></li>
+      <li>Set leader flag <em>"kaiopaka"</em></li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Bajoran Ranjen</li></ul></li></ul></li>
+  <li>Set country flag <em>"kaiopaka_spawned"</em></li>
+  <li><em>Log: "Opaka Sulan Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 190</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"kaiwinn_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:BajoranSpecies</li>
+    <li>Name: Winn Adami</li>
+    <li>Gender: Female</li>
+    <li>+23 Set Age</li>
+    <li>+3 Skill</li>
+    <li>Background Ethic: Fanatic Spiritualist</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Corrupt</li>
+      <li>Trait: Decisive Action</li>
+      <li>Trait: Stubborn Negotiator</li>
+      <li>Trait: Vedek</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Promote Bajoran Kai: <strong>yes</strong></li>
+      <li>Set leader flag <em>"kaiwinn"</em></li>
+      <li>Change Leader Portrait: Kai Winn</li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Bajoran Ranjen</li></ul></li></ul></li>
+  <li>Set country flag <em>"kaiwinn_spawned"</em></li>
+  <li><em>Log: "Kai Winn Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 197</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"shakaaredon_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:BajoranSpecies</li>
+    <li>Name: Shakaar Edon</li>
+    <li>Gender: Male</li>
+    <li>+23 Set Age</li>
+    <li>+3 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Army Veteran</li>
+      <li>Trait: Agrarian Upbringing</li>
+      <li>Trait: Righteous</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"shakaaredon"</em></li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Freedom Fighter</li>
+      <li>Change Leader Portrait: CharShakaar</li></ul></li></ul></li>
+  <li>Set country flag <em>"shakaaredon_spawned"</em></li>
+  <li><em>Log: "Shakaar Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 205</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"bareilantos_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:BajoranSpecies</li>
+    <li>Name: Bareil Antos</li>
+    <li>Gender: Male</li>
+    <li>+26 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Background Ethic: Fanatic Spiritualist</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Righteous</li>
+      <li>Trait: Vedek</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"bareilantos"</em></li>
+      <li>Make Vedek: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharBareil</li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Bajoran Ranjen</li></ul></li></ul></li>
+  <li>Set country flag <em>"bareilantos_spawned"</em></li>
+  <li><em>Log: "Bareil Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 180</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"bajorkrim_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:BajoranSpecies</li>
+    <li>Name: Krim</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Background Ethic: Fanatic Spiritualist</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Invader</li>
+      <li>Trait: Army Logistician</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"bajorkrim"</em></li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"bajorkrim_spawned"</em></li>
+  <li><em>Log: "Krim Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 22</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"akoremlaan_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:BajoranSpecies</li>
+    <li>Name: Akorem Laan</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Architectural Interest</li>
+      <li>Trait: Intellectual</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"akoremlaan"</em></li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"akoremlaan_spawned"</em></li>
+  <li><em>Log: "Akorem Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 210</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"eligdekon_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:BajoranSpecies</li>
+    <li>Name: Elig Dekon</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Maniacal</li>
+      <li>Trait: Expertise: Biology</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"eligdekon"</em></li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"eligdekon_spawned"</em></li>
+  <li><em>Log: "Elig Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 235</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"lt_shaxs_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:BajoranSpecies</li>
+    <li>Name: Shax</li>
+    <li>Gender: Male</li>
+    <li>+45 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Aggressive</li>
+      <li>Trait: Security Chief</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"lt_shaxs"</em></li>
+      <li>Set leader flag <em>"stengineer"</em></li>
+      <li>Change Leader Portrait: CharShax</li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Freedom Fighter</li></ul></li></ul></li>
+  <li>Set country flag <em>"lt_shaxs_spawned"</em></li>
+  <li><em>Log: "Shax Spawned"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 55 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader1.21.html"><code>STH_hero_leader1.21</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>akoremlaan</code>, <code>akoremlaan_spawned</code>, <code>bajorkrim</code>, <code>bajorkrim_spawned</code>, <code>bareilantos</code>, <code>bareilantos_spawned</code>, <code>eligdekon</code>, <code>eligdekon_spawned</code>, <code>kaiopaka</code>, <code>kaiopaka_spawned</code>, <code>kaiwinn</code>, <code>kaiwinn_spawned</code>, <code>kiranerys</code>, <code>kiranerys_spawned</code>, <code>lt_shaxs</code>, <code>lt_shaxs_spawned</code>, <code>rolaren</code>, <code>rolaren_spawned</code>, <code>shakaaredon</code>, <code>shakaaredon_spawned</code>, <code>stengineer</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

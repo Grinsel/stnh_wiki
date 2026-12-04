@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Murder on [From.Capital.GetName]! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Murder on [From.Capital.GetName]!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_envoy_events.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-envoy-events.html">Events &gt; STH_envoy_events</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_envoy_events&amp;selectedEvent=STH_envoy_events.2">https://www.stnewhorizons.org/events.html?namespace=STH_envoy_events&amp;selectedEvent=STH_envoy_events.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_envoy_events</code> (faction: generic, category: misc, 10 events)</li>
+<li><strong>Title:</strong> Murder on [From.Capital.GetName]! (text key <code>STH_envoy_events.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_leaderDeath</code> (<a href="https://www.stnewhorizons.org/pictures/leaderDeath.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_envoy_flavour.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[event_envoy.GetName] - the envoy we sent to mediate our disagreements with the [From.GetName] - has been found dead, our internal security services believe they have been murdered!</p>
+
+<p>Whilst we do not have conclusive evidence the [From.GetAdj] authorities have not offered convincing evidence that they were not behind the death of our envoy.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is not an Assimilator</li>
+<li>Is Infester: <strong>no</strong></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>They shall pay for this crime.</li>
+<li>We cannot act without evidence.</li>
+</ol>
+
+<h2>Option 1 of 2: They shall pay for this crime.</h2>
+
+<p>Button text key: <code>STH_envoy_events.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Add Casus Belli:</strong><ul>
+    <li>Type: Cb Honour Revenge</li>
+    <li>Who: From</li>
+    <li><code>days = 360</code></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Add Casus Belli:</strong><ul>
+    <li>Type: Cb Revenge</li>
+    <li>Who: From</li>
+    <li><code>days = 360</code></li></ul></li></ul></li>
+<li>Apply opinion modifier <em>"opinion_kills_envoys"</em> towards The source</li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is In Federation With: From</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The federation:</strong><ul>
+    <li>-50 Add Cohesion</li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Apply modifier <strong>"Envoy Disappearances"</strong> for 3600 days</li></ul></li>
+<li><strong>Target "event envoy":</strong><ul>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: We cannot act without evidence.</h2>
+
+<p>Button text key: <code>STH_envoy_events.2.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li>Apply opinion modifier <em>"opinion_concerned"</em> towards The source</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.1.html">Meddling Envoys</a> (<code>STH_envoy_events.1</code>) - via option 2 "The envoy must die.", option 3 "Send in an agent to carry out the task."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.1000.html"><code>STH_envoy_events.1000</code></a>; this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.1000.html"><code>STH_envoy_events.1000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.1001.html"><code>STH_envoy_events.1001</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.1.html">Meddling Envoys</a> (<code>STH_envoy_events.1</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.2.html">Murder on [From.Capital.GetName]!</a> (<code>STH_envoy_events.2</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

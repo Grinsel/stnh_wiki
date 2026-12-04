@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[From.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl.180.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[From.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl.180</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl.html">Events &gt; preftl</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.180">https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.180</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl</code> (faction: generic, category: misc, 111 events)</li>
+<li><strong>Title:</strong> [From.GetName] (text key <code>preftl.180.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>from.capital_scope.solar_system</code></li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_situation_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Greetings. You have no doubt taken note of our ascent from humble beginnings, just as we have taken note of your Starbase orbiting our star. We understand that this $fleet_type_shipclass_starbase$ represents some hypothetical claim on this system.</p>
+
+<p>We ask only that you relinquish this hold on our space, ceding the $fleet_type_shipclass_starbase$ to the beings who have called [From.Capital.GetStarName] home since time immemorial.</p>
+
+<p>It is only just.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"knew_of_aliens"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Hello again, we are now feeling ready to explore the cosmos and wish to do so on our own. We can't help taking note of your very permanent looking Starbase orbiting our star. We understand that this $fleet_type_shipclass_starbase$ represents some hypothetical claim on this system.</p>
+
+<p>We ask only that you relinquish this hold on our space, ceding the $fleet_type_shipclass_starbase$ to the beings who have called [From.Capital.GetStarName] home since time immemorial.</p>
+
+<p>It is only just.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Country flag <em>"knew_of_aliens"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>What?!</p>
+
+<p>To reach the stars, and find you waiting for us... It almost defies belief. Tell us, how is it you freed yourselves? How is it you are here?</p>
+
+<p>But first, we must ask that you cede control of this system to us. After all we have experienced, we have grown suspicious of space-faring societies. Even those with whom we share kinship.</p>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Kin, we greet you warmly. Long have you watched over us, but now we are ready to stand on our own. As we share such deep bonds of kinship, no doubt you will wish to cede control of the system to us.</p>
+
+<p>Hard was the road, and dark, but now let us turn boldly towards the light. The stars await.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Establish Communications No Message: From</li>
+<li><strong>Establish Contact:</strong><ul>
+  <li>Who: From</li>
+  <li>Location: FROM.Capital Scope.Solar System</li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Of course. It is only just.</li>
+<li>A laughable demand from an immature civilization.</li>
+<li>&lt;&lt; Organics identified. Communications terminated. &gt;&gt;</li>
+<li>No</li>
+<li>Xeno scum.</li>
+</ol>
+
+<h2>Option 1 of 5: Of course. It is only just.</h2>
+
+<p>Button text key: <code>preftl.180.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Cede the [From.Capital.GetStarName] Starbase to the [From.GetName] Borders Respected: [From.GetName] will hold a higher Opinion of [Root.GetName]</em> (key <code>preftl.180.a.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophobe</strong> ethic</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Huge Fixed Influence Cost: <strong>yes</strong></li></ul></li>
+<li><strong>The root scope:</strong><ul>
+  <li><strong>Set Truce:</strong><ul>
+    <li><strong>Target:</strong> from</li>
+    <li>Type: Guarantee</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>Set Truce:</strong><ul>
+      <li><strong>Target:</strong> root</li>
+      <li>Type: Guarantee</li></ul></li>
+    <li><strong>The root scope -&gt; The source:</strong><ul>
+      <li>Stnh Achieve Ftl Effect: <strong>yes</strong></li></ul></li>
+    <li><strong>The capital planet -&gt; The star system -&gt; Starbase:</strong><ul>
+      <li>Transfer ownership to: The root scope -&gt; The source</li></ul></li>
+    <li>Apply opinion modifier <em>"opinion_ceded_starbase"</em> towards The root scope</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>More likely (x100)</strong> if Is not homicidal</li>
+</ul>
+
+<h2>Option 2 of 5: A laughable demand from an immature civilization.</h2>
+
+<p>Button text key: <code>preftl.180.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Keep control of the [From.Capital.GetStarName] Starbase Borders Disrespected: [From.GetName] will hold a lower Opinion of [Root.GetName]</em> (key <code>preftl.180.b.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has <strong>Fanatic Xenophile</strong> ethic OR Has <strong>Xenophile</strong> ethic</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Huge Fixed Influence Cost: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>From:</strong><ul>
+    <li>Is a Hive Mind</li></ul></li>
+  <li>Is not a Hive Mind</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>We do not have the capablilties of housing a hivemind, all of their civilization would be extinquished if we were to do this.</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Is not a Hive Mind</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Is a Gestalt Consciousness</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Has valid civic: <strong>Rogue Servitor</strong></li>
+      <li>Has valid civic: <strong>Driven Assimilator</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>We do not have the capablilties to house individuals, all of their people would be enslaved if we were to do this.</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>The root scope -&gt; The source:</strong><ul>
+      <li>Stnh Achieve Ftl Effect: <strong>yes</strong></li></ul></li>
+    <li>Apply opinion modifier <em>"opinion_not_ceded_starbase"</em> towards The root scope</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>More likely (x100)</strong> if Is homicidal</li>
+</ul>
+
+<h2>Option 3 of 5: &lt;&lt; Organics identified. Communications terminated. &gt;&gt;</h2>
+
+<p>Button text key: <code>EXTERMINATE</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has valid civic: <strong>Determined Exterminator</strong> OR Is an Assimilator empire OR Is Undine Empire:</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source -&gt; The capital planet:</strong><ul>
+  <li>Transfer ownership to: The root scope</li>
+  <li>Apply modifier <strong>"Stellar Culture Shock"</strong> for 3600 days</li></ul></li>
+</ul>
+
+<h2>Option 4 of 5: No</h2>
+
+<p>Button text key: <code>NO</code></p>
+
+<h2>Option 5 of 5: Xeno scum.</h2>
+
+<p>Button text key: <code>SCUM</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl.1099.html"><code>preftl.1099</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl.1100.html">The Space Age</a> (<code>preftl.1100</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 30 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/preftl.0.html"><code>preftl.0</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/preftl.0.html"><code>preftl.0</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl.1099.html"><code>preftl.1099</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/preftl.180.html">[From.GetName]</a> (<code>preftl.180</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Distress call received - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_militaryship.174.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Distress call received</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_militaryship.174</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.html">Events &gt; STH_militaryship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.174">https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.174</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_militaryship</code> (faction: generic, category: misc, 92 events)</li>
+<li><strong>Title:</strong> Distress call received (text key <code>STH_militaryship.174.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_Augments1</code> (<a href="https://www.stnewhorizons.org/pictures/augments1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_military_ship_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>It was immediately clear on investigating our damaged ship that this was work of dastardly pirates operating clandestinely within our borders. It is certain that our arrived caused the pirates to flee, but thanks to the quick work by the crew on our crippled ship they were able to scan the Ion trail left behind and determine the destination the pirates fled to. We must dispatch a fleet to that location to put an end to this threat.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"ship_in_distress"</em> is set</li></ul></li>
+  <li>Set Disabled: <strong>no</strong></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Set Event Locked: <strong>no</strong></li></ul></li>
+  <li>Remove ship flag <em>"ship_in_distress"</em></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not a colony</li>
+    <li>Planet class is <strong>Class D (Asteroid)</strong></li></ul></li>
+  <li>Remember this as target <em>"pirate_hideout_1"</em></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Pirate Hideout 1</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate last known location of pirates</li>
+  <li>Location: Event Target:Pirate Hideout 1</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

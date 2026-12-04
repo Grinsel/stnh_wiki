@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Cardassian Citizens Killed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.122.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Cardassian Citizens Killed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_occupation_situation.122</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.html">Events &gt; STH_occupation_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.122">https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.122</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_occupation_situation</code> (faction: dominion, category: misc, 95 events)</li>
+<li><strong>Title:</strong> Cardassian Citizens Killed (text key <code>STH_occupation_situation.122.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_leaderDeathFederation</code> (<a href="https://www.stnewhorizons.org/pictures/leaderDeathFederation.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_occupation_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>One of our leaders [killed_leader.GetName] has been found dead whilst on shore leave, it looks like they were murdered by the terrorist group calling themselves the Bajoran Resistance. They are nothing but criminals and will pay for their actions.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Hero: <strong>no</strong></li></ul></li>
+  <li>Remember this as target <em>"killed_leader"</em></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Kill one of their Vedeks.</li>
+<li>Ignore the attack.</li>
+</ol>
+
+<h2>Option 1 of 2: Kill one of their Vedeks.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.122.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Reward: <strong>yes</strong></li>
+<li>Set country flag <em>"bajoran_punishment_1"</em></li>
+<li><strong>Random Owned Pop Group:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>bajoran_punishment_1</code></p>
+
+<h2>Option 2 of 2: Ignore the attack.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.124.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Reward: <strong>yes</strong></li>
+<li>Set country flag <em>"bajoran_ignore_1"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>bajoran_ignore_1</code></p>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.html"><code>STH_occupation_situation.87</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.88.html"><code>STH_occupation_situation.88</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.120.html"><code>STH_occupation_situation.120</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 29 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.html">Peace conference sabotaged</a> (<code>STH_occupation_situation.115</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.html">Peace conference sabotaged</a> (<code>STH_occupation_situation.115</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.html">Bajoran population pacified</a> (<code>STH_occupation_situation.130</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.html">Subspace Interferences</a> (<code>STH_occupation_situation.82</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.html"><code>STH_occupation_situation.87</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.122.html">Cardassian Citizens Killed</a> (<code>STH_occupation_situation.122</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>bajoran_ignore_1</code>, <code>bajoran_punishment_1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

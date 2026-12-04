@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>NX-01 Enterprise Refit - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>NX-01 Enterprise Refit</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_ship.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship.html">Events &gt; STH_hero_ship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&amp;selectedEvent=STH_hero_ship.2">https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&amp;selectedEvent=STH_hero_ship.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_ship</code> (faction: generic, category: misc, 25 events)</li>
+<li><strong>Title:</strong> NX-01 Enterprise Refit (text key <code>STH_hero_ship.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_nx01Refit1</code> (<a href="https://www.stnewhorizons.org/pictures/nx01Refit1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_ship_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>For years engineers have worked on improvements to the NX-Class of starship, pioneered by the Enterprise.</p>
+
+<p>These enhancements include components sourced from other Federation Member Worlds, with particularly large contributions from the [member_world_1.GetSpeciesName]. If the Enterprise returns to [Owner.Capital.GetName], work on the upgrades can be begin immediately.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>For years engineers have worked on improvements to the NX-Class of starship, pioneered by the Enterprise.</p>
+
+<p>If the Enterprise returns to [Owner.Capital.GetName], work on the upgrades can be begin immediately.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Ship flag <em>"nx_01"</em> is set</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"nx_refit_yes"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the capital world</li></ul></li>
+    <li>Remember this as target <em>"upgrade_location"</em></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Ufp Member World</strong></li></ul></li>
+  <li>Remember this as target <em>"member_world_1"</em></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Begin event chain:</strong><ul>
+    <li>Event Chain: Nx01 Refit Event Chain</li></ul></li></ul></li>
+<li>Set ship flag <em>"refit_planned"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Understood.</li>
+<li>Delay the decision by a year.</li>
+</ol>
+
+<h2>Option 1 of 2: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Minerals: Amount: at least 750</li>
+  <li>Has Alloys: Amount: at least 350</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Minerals -750, Alloys -350</li>
+  <li>Set country flag <em>"nx_refit_yes"</em></li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Enterprise Refit</li>
+  <li>Owner: Root.Owner</li>
+  <li>Location: Event Target:Upgrade Location</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>nx_refit_yes</code></p>
+
+<h2>Option 2 of 2: Delay the decision by a year.</h2>
+
+<p>Button text key: <code>STH_hero_ship.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.html">STH_hero_ship.2</a> after 360 days</li>
+<li><strong>The owner:</strong><ul>
+  <li>End event chain: <em>"nx01_refit_event_chain"</em></li>
+  <li>Set country flag <em>"nx_refit_yes"</em> (300 days)</li></ul></li>
+<li>Remove ship flag <em>"refit_planned"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.html">NX-01 Enterprise Refit</a> (<code>STH_hero_ship.2</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>nx_refit_yes</code></p>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.1.html"><code>STH_hero_ship.1</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.html">NX-01 Enterprise Refit</a> (<code>STH_hero_ship.2</code>) - via option 2 "Delay the decision by a year."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.70.html"><code>STH_hero_ship.70</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.html">NX-01 Enterprise Refit</a> (<code>STH_hero_ship.2</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.1.html"><code>STH_hero_ship.1</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.1.html"><code>STH_hero_ship.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.html">NX-01 Enterprise Refit</a> (<code>STH_hero_ship.2</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.70.html"><code>STH_hero_ship.70</code></a></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>nx01_refit_event_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_nx01Refit1</code></li>
+<li><strong>Source file:</strong> <code>STH_hero_ship_event_chains.txt</code></li>
+<li><strong>Other events referring to it (4):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.3.html"><code>STH_hero_ship.3</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.4.html">NX-01 Enterprise Refit</a> (<code>STH_hero_ship.4</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.68.html">NX-01 Refit</a> (<code>STH_hero_ship.68</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.69.html"><code>STH_hero_ship.69</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>nx_refit_yes</code>, <code>refit_planned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

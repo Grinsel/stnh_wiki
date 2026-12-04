@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Veiled Tunnel - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/enclave.100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Veiled Tunnel</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>enclave.100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/enclave.html">Events &gt; enclave</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.100">https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>enclave</code> (faction: generic, category: misc, 68 events)</li>
+<li><strong>Title:</strong> Veiled Tunnel (text key <code>enclave.100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_shroud_tunnel</code> (<a href="https://www.stnewhorizons.org/pictures/shroud_tunnel.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>overlord_enclaves_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Something waits in the [From.GetName] system: a veiled passage, cut from the fabric of spacetime, its horizon rippling with psionic energy. Sensor data is erratic, and the crew of our science vessel reports strange disturbances: wildly visceral dreamlike visions, a persistent sense of being watched, fitful hallucinations...</p>
+
+<p>Despite the frustrating lack of useful telemetry, it seems clear we have stumbled on a tunnel through uncharted reaches. A dangerous path, yet the rewards may be great; on the tunnel's far side lies a distant corner of the galaxy.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is not a Gestalt Consciousness</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Something waits in the [From.GetName] system: a veiled passage, cut from the fabric of spacetime, its horizon rippling with psionic energy. Sensor data is erratic, but the hive has been disturbed. A persistent feeling of being watched pervades us, the distinct sense that something looms just beyond the tunnel's mouth.</p>
+
+<p>Despite the frustrating lack of useful telemetry, it seems clear we have stumbled on a passage through uncharted reaches. A dangerous path, yet the rewards may be great; on the tunnel's far side lies a distant corner of the galaxy.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Gestalt Consciousness</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has origin <strong>Teachers of the Shroud</strong></li>
+    <li>Country flag <em>"encountered_first_shroud_tunnel"</em> is set</li>
+    <li>Country flag <em>"built_first_shroud_tunnel"</em> is set</li></ul></li></ul></li>
+<li><strong>FROM:</strong><ul>
+  <li>Star flag <em>"shroud_tunnel_nexus"</em> is set OR Star flag <em>"shroud_tunnel_node"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"encountered_first_shroud_tunnel"</em></li>
+  <li>Add Seen Bypass Type: Shroud Tunnel</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>What mysteries lie beyond the veil?</li>
+</ol>
+
+<h2>Option 1 of 1: What mysteries lie beyond the veil?</h2>
+
+<p>Button text key: <code>enclave.100.a</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>encountered_first_shroud_tunnel</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

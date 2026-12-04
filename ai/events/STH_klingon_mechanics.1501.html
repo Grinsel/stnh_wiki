@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_klingon_mechanics.1501 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1501.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_klingon_mechanics.1501</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics.1501</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.html">Events &gt; STH_klingon_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1501">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1501</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics</code> (faction: klingon, category: misc, 58 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li>Last Increased Tech: Borghel-Class Bird-of-Prey</li>
+  <li>Last Increased Tech: Raptor Blueprints</li>
+  <li>Last Increased Tech: Raider Blueprints</li>
+  <li>Last Increased Tech: Advanced Battlecruiser Prototype</li>
+  <li>Last Increased Tech: Advanced B-Series Bird-of-Prey</li>
+  <li>Last Increased Tech: Battlecruiser Blueprints</li>
+  <li>Last Increased Tech: The Vor'Cha Project</li>
+  <li>Last Increased Tech: The Negh'Var Project</li>
+  <li>Last Increased Tech: Main-Stage Flux-Chiller</li>
+  <li>Last Increased Tech: High-Frequency Warp Field Rotation</li>
+  <li>Last Increased Tech: Dicyclic Warp Field Rotation</li>
+  <li>Last Increased Tech: Tricyclic Input Manifold</li>
+  <li>Last Increased Tech: Isodynamic Warp Drive Design</li>
+  <li>Last Increased Tech: Coaxial Exploration Warp Core</li>
+  <li>Last Increased Tech: Dedicated Dilithium Crystal Circuit</li>
+  <li>Last Increased Tech: Graf S-2 Matrix Restoration Coil</li>
+  <li>Last Increased Tech: Theta Matrix Compositor</li>
+  <li>Last Increased Tech: Bi-Polar Flow Junction Array</li>
+  <li>Last Increased Tech: Hyper-Injection Warp Core</li>
+  <li>Last Increased Tech: Coaxial Combat Warp Core</li>
+  <li>Last Increased Tech: Trellium Shielding</li>
+  <li>Last Increased Tech: Structural Integrity Field</li>
+  <li>Last Increased Tech: Ablative Armor</li>
+  <li>Last Increased Tech: Ablative Generator</li>
+  <li>Last Increased Tech: Radial Force Compensator</li>
+  <li>Last Increased Tech: Interphased Shielding Grid</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Raptor Blueprints</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Raptor Blueprints</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Raider Blueprints</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Raider Blueprints</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Advanced Battlecruiser Prototype</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Advanced Battlecruiser Prototype</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Advanced B-Series Bird-of-Prey</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Advanced B-Series Bird-of-Prey</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Battlecruiser Blueprints</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Battlecruiser Blueprints</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: The Vor'Cha Project</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: The Vor'Cha Project</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: The Negh'Var Project</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: The Negh'Var Project</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Main-Stage Flux-Chiller</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Main-Stage Flux-Chiller</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: High-Frequency Warp Field Rotation</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: High-Frequency Warp Field Rotation</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Dicyclic Warp Field Rotation</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Dicyclic Warp Field Rotation</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Tricyclic Input Manifold</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Tricyclic Input Manifold</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Isodynamic Warp Drive Design</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Isodynamic Warp Drive Design</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Coaxial Exploration Warp Core</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Coaxial Exploration Warp Core</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Dedicated Dilithium Crystal Circuit</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Dedicated Dilithium Crystal Circuit</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Graf S-2 Matrix Restoration Coil</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Graf S-2 Matrix Restoration Coil</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Theta Matrix Compositor</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Theta Matrix Compositor</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Bi-Polar Flow Junction Array</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Bi-Polar Flow Junction Array</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Hyper-Injection Warp Core</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Hyper-Injection Warp Core</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Coaxial Combat Warp Core</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Coaxial Combat Warp Core</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Trellium Shielding</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Trellium Shielding</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Structural Integrity Field</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Structural Integrity Field</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Ablative Armor</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Ablative Armor</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Ablative Generator</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Ablative Generator</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Radial Force Compensator</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Radial Force Compensator</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Last Increased Tech: Interphased Shielding Grid</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Interphased Shielding Grid</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_tech_increased</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

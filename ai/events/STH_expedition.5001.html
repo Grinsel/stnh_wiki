@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Recall Expeditions - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition.5001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Recall Expeditions</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition.5001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition.html">Events &gt; STH_expedition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition&amp;selectedEvent=STH_expedition.5001">https://www.stnewhorizons.org/events.html?namespace=STH_expedition&amp;selectedEvent=STH_expedition.5001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition</code> (faction: generic, category: misc, 31 events)</li>
+<li><strong>Title:</strong> Recall Expeditions (text key <code>STH_expedition.5001.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_caretakerHome</code> (<a href="https://www.stnewhorizons.org/pictures/caretakerHome.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>All expeditions have now been recalled back to [Root.Capital.GetName] and the expedition leaders are free to return to active service. They will be able to free to resume future expeditions after a short duration.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"sth_expedition_ship"</em> is set</li></ul></li>
+  <li>Set Location: Root.Capital Scope</li>
+  <li>Set Event Locked: <strong>no</strong></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"sth_expedition_hero_ship"</em> is set</li></ul></li>
+  <li>Remove fleet flag <em>"sth_expedition_hero_ship"</em></li>
+  <li>Set Event Locked: <strong>no</strong></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> owner.capital_scope</li>
+    <li>+300 Distance</li>
+    <li>+100 Angle</li></ul></li>
+  <li>Set Leader: Event Target:Sth Expedition Hero Leader 1</li>
+  <li><strong>The leader:</strong><ul>
+    <li>Lose trait: <strong>On an Expedition</strong></li>
+    <li>Remove leader flag <em>"sth_expedition_hero_Leader_1"</em></li></ul></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_ship_1"</em> is set</li></ul></li>
+  <li>Remove ship flag <em>"sth_expedition_ship_1"</em></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Set Event Locked: <strong>no</strong></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> owner.capital_scope</li>
+      <li>+300 Distance</li>
+      <li>+100 Angle</li></ul></li>
+    <li><strong>The leader:</strong><ul>
+      <li>Lose trait: <strong>On an Expedition</strong></li>
+      <li>Remove leader flag <em>"sth_expedition_leader_1"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_ship_2"</em> is set</li></ul></li>
+  <li>Remove ship flag <em>"sth_expedition_ship_2"</em></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Set Event Locked: <strong>no</strong></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> owner.capital_scope</li>
+      <li>+300 Distance</li>
+      <li>+100 Angle</li></ul></li>
+    <li><strong>The leader:</strong><ul>
+      <li>Lose trait: <strong>On an Expedition</strong></li>
+      <li>Remove leader flag <em>"sth_expedition_leader_2"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_hero_ship"</em> is set</li></ul></li>
+  <li>Remove ship flag <em>"sth_expedition_hero_ship"</em></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"sth_expedition_hero_fleet"</em> is set</li></ul></li>
+  <li>Remove fleet flag <em>"sth_expedition_hero_fleet"</em></li>
+  <li>Set Event Locked: <strong>no</strong></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> owner.capital_scope</li>
+    <li>+300 Distance</li>
+    <li>+100 Angle</li></ul></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"sth_expedition_hero_Leader_1"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"sth_expedition_hero_Leader_1"</em></li>
+  <li>Lose trait: <strong>On an Expedition</strong></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_ship_3"</em> is set</li></ul></li>
+  <li>Remove ship flag <em>"sth_expedition_ship_3"</em></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Set Event Locked: <strong>no</strong></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> owner.capital_scope</li>
+      <li>+300 Distance</li>
+      <li>+100 Angle</li></ul></li>
+    <li><strong>The leader:</strong><ul>
+      <li>Lose trait: <strong>On an Expedition</strong></li>
+      <li>Remove leader flag <em>"sth_expedition_leader_3"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_ship_1"</em> is set</li></ul></li>
+  <li>Remove ship flag <em>"sth_expedition_ship_1"</em></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Set Event Locked: <strong>no</strong></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> owner.capital_scope</li>
+      <li>+300 Distance</li>
+      <li>+100 Angle</li></ul></li>
+    <li><strong>The leader:</strong><ul>
+      <li>Lose trait: <strong>On an Expedition</strong></li>
+      <li>Remove leader flag <em>"sth_expedition_leader_1"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"sth_expedition_flagship"</em> is set</li></ul></li>
+  <li>Remove fleet flag <em>"sth_expedition_flagship"</em></li>
+  <li>Set Event Locked: <strong>no</strong></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> owner.capital_scope</li>
+    <li>+300 Distance</li>
+    <li>+100 Angle</li></ul></li>
+  <li>Set Leader: Event Target:Sth Expedition Hero Leader 1</li>
+  <li><strong>The leader:</strong><ul>
+    <li>Lose trait: <strong>On an Expedition</strong></li>
+    <li>Remove leader flag <em>"sth_expedition_hero_Leader_1"</em></li></ul></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_flagship"</em> is set</li></ul></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Remove fleet flag <em>"sth_expedition_flagship"</em></li>
+    <li>Set Event Locked: <strong>no</strong></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> owner.capital_scope</li>
+      <li>+300 Distance</li>
+      <li>+100 Angle</li></ul></li>
+    <li>Set Leader: Event Target:Sth Expedition Hero Leader 1</li></ul></li>
+  <li>Remove ship flag <em>"sth_expedition_flagship"</em></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_hero_ship"</em> is set</li></ul></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Remove fleet flag <em>"sth_expedition_hero_ship"</em></li>
+    <li>Set Event Locked: <strong>no</strong></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> owner.capital_scope</li>
+      <li>+300 Distance</li>
+      <li>+100 Angle</li></ul></li>
+    <li>Set Leader: Event Target:Sth Expedition Hero Leader 1</li></ul></li>
+  <li>Remove ship flag <em>"sth_expedition_hero_ship"</em></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_ship"</em> is set</li></ul></li>
+  <li>Remove ship flag <em>"sth_expedition_ship"</em></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Remove fleet flag <em>"sth_expedition_ship"</em></li>
+    <li>Set Event Locked: <strong>no</strong></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> owner.capital_scope</li>
+      <li>+300 Distance</li>
+      <li>+100 Angle</li></ul></li>
+    <li>Set Leader: Event Target:Sth Expedition Leader 1</li>
+    <li><strong>The leader:</strong><ul>
+      <li>Lose trait: <strong>On an Expedition</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_ship2"</em> is set</li></ul></li>
+  <li>Remove ship flag <em>"sth_expedition_ship2"</em></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Remove fleet flag <em>"sth_expedition_ship2"</em></li>
+    <li>Set Event Locked: <strong>no</strong></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> owner.capital_scope</li>
+      <li>+300 Distance</li>
+      <li>+100 Angle</li></ul></li>
+    <li>Set Leader: Event Target:Sth Expedition Leader 2</li>
+    <li><strong>The leader:</strong><ul>
+      <li>Lose trait: <strong>On an Expedition</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_ship3"</em> is set</li></ul></li>
+  <li>Remove ship flag <em>"sth_expedition_ship3"</em></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Remove fleet flag <em>"sth_expedition_ship3"</em></li>
+    <li>Set Event Locked: <strong>no</strong></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> owner.capital_scope</li>
+      <li>+300 Distance</li>
+      <li>+100 Angle</li></ul></li>
+    <li>Set Leader: Event Target:Sth Expedition Leader 3</li>
+    <li><strong>The leader:</strong><ul>
+      <li>Lose trait: <strong>On an Expedition</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Congratulations</li>
+</ol>
+
+<h2>Option 1 of 1: Congratulations</h2>
+
+<p>Button text key: <code>sth_congratulations</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_expedition_recalled"</em> (400 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"STH_expedition_hero1_year_1"</em></li>
+  <li>Remove country flag <em>"STH_expedition_hero1_year_2"</em></li>
+  <li>Remove country flag <em>"STH_expedition_hero1_year_3"</em></li>
+  <li>Remove country flag <em>"sth_expedition_hero_1_ongoing"</em></li>
+  <li>Remove country flag <em>"STH_expedition1_year_1"</em></li>
+  <li>Remove country flag <em>"STH_expedition1_year_2"</em></li>
+  <li>Remove country flag <em>"STH_expedition1_year_3"</em></li>
+  <li>Remove country flag <em>"STH_expedition2_year_1"</em></li>
+  <li>Remove country flag <em>"STH_expedition2_year_2"</em></li>
+  <li>Remove country flag <em>"STH_expedition2_year_3"</em></li>
+  <li>Remove country flag <em>"STH_expedition3_year_1"</em></li>
+  <li>Remove country flag <em>"STH_expedition3_year_2"</em></li>
+  <li>Remove country flag <em>"STH_expedition3_year_3"</em></li>
+  <li>Remove country flag <em>"STH_expedition_flag_year_1"</em></li>
+  <li>Remove country flag <em>"STH_expedition_flag_year_2"</em></li>
+  <li>Remove country flag <em>"STH_expedition_flag_year_3"</em></li>
+  <li>Remove country flag <em>"STH_expedition_hero_leader_1_dead"</em></li>
+  <li>Remove country flag <em>"STH_expedition_hero_leader_2_dead"</em></li>
+  <li>Remove country flag <em>"STH_expedition_hero_leader_3_dead"</em></li>
+  <li>Remove country flag <em>"sth_expedition_leader_1_dead"</em></li>
+  <li>Remove country flag <em>"sth_expedition_leader_2_dead"</em></li>
+  <li>Remove country flag <em>"sth_expedition_leader_3_dead"</em></li>
+  <li>Remove country flag <em>"sth_expedition_1_ongoing"</em></li>
+  <li>Remove country flag <em>"sth_expedition_2_ongoing"</em></li>
+  <li>Remove country flag <em>"sth_expedition_3_ongoing"</em></li>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li>
+    <li>Abort Situation: This</li></ul></li>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li>
+    <li>Abort Situation: This</li></ul></li>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li>
+    <li>Abort Situation: This</li></ul></li>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Flagship Expedition: To Boldly Go</li></ul></li>
+    <li>Abort Situation: This</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_expedition_recalled</code></p>
+
+<h2>Triggered By (4)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition.2.html">Send a ship to prepare</a> (<code>STH_expedition.2</code>) - via option 11 "End all Expeditions."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition.4.html">Where no man has gone before</a> (<code>STH_expedition.4</code>) - via option 5 "End all Expeditions."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition.1001.html">Where no man has gone before</a> (<code>STH_expedition.1001</code>) - via option 5 "End all Expeditions."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2000.html">Where no man has gone before</a> (<code>STH_expedition_4.2000</code>) - via option 6 "End all Expeditions."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.0.html"><code>STH_expedition.0</code></a>; this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.0.html"><code>STH_expedition.0</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.1.html">A new 3 year mission awaits</a> (<code>STH_expedition.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.2.html">Send a ship to prepare</a> (<code>STH_expedition.2</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.5001.html">Recall Expeditions</a> (<code>STH_expedition.5001</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2000.html">Where no man has gone before</a> (<code>STH_expedition_4.2000</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.1001.html">Where no man has gone before</a> (<code>STH_expedition.1001</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.4.html">Where no man has gone before</a> (<code>STH_expedition.4</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.5000.html"><code>STH_expedition.5000</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_expedition_recalled</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

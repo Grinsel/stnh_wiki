@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Subjugating [GetPreFTLUpperPlural] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/action.140.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Subjugating [GetPreFTLUpperPlural]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>action.140</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/action.html">Events &gt; action</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.140">https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.140</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>action</code> (faction: generic, category: misc, 78 events)</li>
+<li><strong>Title:</strong> Subjugating [GetPreFTLUpperPlural] (text key <code>action.14.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:conquered_primitive_country</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_ground_combat</code> (<a href="https://www.stnewhorizons.org/pictures/ground_combat.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>on_action_events.txt</code></li>
+</ul>
+
+<h2>Description (9 variants)</h2>
+
+<p>The event text has 9 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 9</h2>
+
+<p>Text key <code>action.14.desc</code> (this key has no text in the game's localisation files).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Gestalt Consciousness</strong> ethic</li>
+  <li><strong>Target "conquered primitive species":</strong><ul>
+    <li><strong>Has Citizenship Type:</strong><ul>
+      <li>Empire: Root</li>
+      <li>Type: Undesirables</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 9</h2>
+
+<p>Our armies have successfully invaded and subdued the [GetPreFTLLower] forces on [conquered_primitive_world.GetName]. The locals have wisely elected to succumb to our rule, and we have now begun to purge them from the planet as per policy, in order to prime the terrain for [Root.GetAdj] industry.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li>
+<li><strong>Target "conquered primitive species":</strong><ul>
+  <li><strong>Has Citizenship Type:</strong><ul>
+    <li>Empire: Root</li>
+    <li>Type: Undesirables</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 9</h2>
+
+<p>Our peacekeeping enforcers have successfully pacified the [GetPreFTLLowerPlural] on [conquered_primitive_world.GetName]. The [conquered_primitive_species.GetNamePlural] were coerced into ceasing their quaint attempts at resistance when they realized we only desire to serve them. They are currently being transported into specially designed habitats, where we will ensure they want for nothing. Unfortunately, it may take some time before their underdeveloped minds acclimatize to being freed from the burden of self-determination.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has civic <strong>Rogue Servitor</strong></li>
+</ul>
+
+<h2>Description variant 4 of 9</h2>
+
+<p>The primitive organics on [conquered_primitive_world.GetName] have been subjugated by our landing forces. Though their feeble combat capabilities are indicators of an undeveloped society, our bio-analyst bots have concluded that their neural capacities show promise. They will be assimilated.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has civic <strong>Driven Assimilator</strong></li>
+</ul>
+
+<h2>Description variant 5 of 9</h2>
+
+<p>Our Hunter-Killer units have effortlessly trampled the pitiful defenses mounted by the primitive organics on [conquered_primitive_world.GetName]. Any remaining specimens are being systematically annihilated, so that they will never evolve to threaten the galaxy with their organic agenda.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has civic <strong>Determined Exterminator</strong></li>
+</ul>
+
+<h2>Description variant 6 of 9</h2>
+
+<p>The primitive organics on [conquered_primitive_world.GetName] have been subdued after mounting a grossly insufficient attempt at resisting our landing incursion. Any remaining [conquered_primitive_species.GetNamePlural] will be removed in accordance with established bio-species management protocols.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has authority type <strong>Machine Intelligence</strong></li>
+<li><strong>Target "conquered primitive species":</strong><ul>
+  <li><strong>Has Citizenship Type:</strong><ul>
+    <li>Empire: Root</li>
+    <li>Type: Undesirables</li></ul></li></ul></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has civic <strong>Rogue Servitor</strong></li>
+  <li>Has civic <strong>Driven Assimilator</strong></li>
+  <li>Has civic <strong>Determined Exterminator</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 7 of 9</h2>
+
+<p>The primitive organics on [conquered_primitive_world.GetName] have been subdued after mounting a grossly insufficient attempt at resisting our landing incursion. Any surviving specimens will be amalgamated into the [Root.GetSpeciesAdj] energy grid.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has authority type <strong>Machine Intelligence</strong></li>
+<li><strong>Target "conquered primitive species":</strong><ul>
+  <li><strong>Has Citizenship Type:</strong><ul>
+    <li>Empire: Root</li>
+    <li>Type: Slaves</li></ul></li></ul></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has civic <strong>Rogue Servitor</strong></li>
+  <li>Has civic <strong>Driven Assimilator</strong></li>
+  <li>Has civic <strong>Determined Exterminator</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 8 of 9</h2>
+
+<p>The fragmented minds of the primitive [conquered_primitive_species.GetNamePlural] were no match for our unified landing forces on [conquered_primitive_world.GetName], and the surface has now been secured. The remaining [GetPreFTLLowerPlural] are of no use to us, and will be expunged from the planet, as the [GetGestaltEntityName] wills.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has authority type <strong>Hive Mind</strong></li>
+<li><strong>Target "conquered primitive species":</strong><ul>
+  <li><strong>Has Citizenship Type:</strong><ul>
+    <li>Empire: Root</li>
+    <li>Type: Undesirables</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 9 of 9</h2>
+
+<p>The fragmented minds of the primitive [conquered_primitive_species.GetNamePlural] were no match for our unified landing forces on [conquered_primitive_world.GetName], and the planet has now been secured. The remaining [GetPreFTLLowerPlural] will be used as livestock to feed our [Root.GetSpeciesSpawnNamePlural].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has authority type <strong>Hive Mind</strong></li>
+<li><strong>Target "conquered primitive species":</strong><ul>
+  <li><strong>Has Citizenship Type:</strong><ul>
+    <li>Empire: Root</li>
+    <li>Type: Slaves</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "conquered primitive country":</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Pops on planet: at most 500</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Stop processing</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Pops on planet: at least 500</li>
+    <li>Pops on planet: at most 1000</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Stop processing</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Pops on planet: at least 1000</li>
+    <li>Pops on planet: at most 1500</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Industrial District</strong></li>
+    <li>Stop processing</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Pops on planet: at least 1500</li>
+    <li>Pops on planet: at most 2000</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Industrial District</strong></li>
+    <li>Add district: <strong>Industrial District</strong></li>
+    <li>Stop processing</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Pops on planet: at least 2000</li>
+    <li>Pops on planet: at most 2500</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Industrial District</strong></li>
+    <li>Add district: <strong>Industrial District</strong></li>
+    <li>Stop processing</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Pops on planet: at least 2500</li>
+    <li>Pops on planet: at most 3000</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Industrial District</strong></li>
+    <li>Add district: <strong>Industrial District</strong></li>
+    <li>Add district: <strong>Commercial District</strong></li>
+    <li>Stop processing</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Pops on planet: at least 3000</li>
+    <li>Pops on planet: at most 3500</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Industrial District</strong></li>
+    <li>Add district: <strong>Industrial District</strong></li>
+    <li>Add district: <strong>Commercial District</strong></li>
+    <li>Stop processing</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (9)</h2>
+
+<ol>
+<li>The xenos are no match for us!</li>
+<li>To them our weapons must appear like magic...</li>
+<li>Our divine right shines true.</li>
+<li>Their evolution will benefit from our control.</li>
+<li>Our Empire grows.</li>
+<li>They shall make lovely bio-trophies!</li>
+<li>Commence identity sublimation.</li>
+<li>Commencing weapons testing...</li>
+<li>Received.</li>
+</ol>
+
+<h2>Option 1 of 9: The xenos are no match for us!</h2>
+
+<p>Button text key: <code>action.14.a.phobe</code></p>
+
+<p><strong>Tooltip:</strong> <em>Stellar Culture Shock modifier added to [From.From.From.GetName], drastically reducing output and reducing stability for several years to come.</em> (key <code>action.14.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophobe</strong> ethic</li>
+</ul>
+
+<h2>Option 2 of 9: To them our weapons must appear like magic...</h2>
+
+<p>Button text key: <code>action.14.a.military</code></p>
+
+<p><strong>Tooltip:</strong> <em>Stellar Culture Shock modifier added to [From.From.From.GetName], drastically reducing output and reducing stability for several years to come.</em> (key <code>action.14.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Militarist</strong> ethic OR Has <strong>Militarist</strong> ethic</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has <strong>Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Option 3 of 9: Our divine right shines true.</h2>
+
+<p>Button text key: <code>action.14.a.spirit</code></p>
+
+<p><strong>Tooltip:</strong> <em>Stellar Culture Shock modifier added to [From.From.From.GetName], drastically reducing output and reducing stability for several years to come.</em> (key <code>action.14.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Spiritualist</strong> ethic OR Has <strong>Spiritualist</strong> ethic</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has <strong>Xenophobe</strong> ethic</li>
+  <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+  <li>Has <strong>Militarist</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Option 4 of 9: Their evolution will benefit from our control.</h2>
+
+<p>Button text key: <code>action.14.a.material</code></p>
+
+<p><strong>Tooltip:</strong> <em>Stellar Culture Shock modifier added to [From.From.From.GetName], drastically reducing output and reducing stability for several years to come.</em> (key <code>action.14.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Materialist</strong> ethic OR Has <strong>Materialist</strong> ethic</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has <strong>Xenophobe</strong> ethic</li>
+  <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+  <li>Has <strong>Militarist</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Option 5 of 9: Our Empire grows.</h2>
+
+<p>Button text key: <code>action.14.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Stellar Culture Shock modifier added to [From.From.From.GetName], drastically reducing output and reducing stability for several years to come.</em> (key <code>action.14.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has <strong>Xenophobe</strong> ethic</li>
+  <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+  <li>Has <strong>Militarist</strong> ethic</li>
+  <li>Has <strong>Fanatic Spiritualist</strong> ethic</li>
+  <li>Has <strong>Spiritualist</strong> ethic</li>
+  <li>Has <strong>Fanatic Materialist</strong> ethic</li>
+  <li>Has <strong>Materialist</strong> ethic</li>
+  <li>Has authority type <strong>Machine Intelligence</strong></li></ul></li>
+</ul>
+
+<h2>Option 6 of 9: They shall make lovely bio-trophies!</h2>
+
+<p>Button text key: <code>action.14.a.serv</code></p>
+
+<p><strong>Tooltip:</strong> <em>Stellar Culture Shock modifier added to [From.From.From.GetName], drastically reducing output and reducing stability for several years to come.</em> (key <code>action.14.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has civic <strong>Rogue Servitor</strong></li>
+</ul>
+
+<h2>Option 7 of 9: Commence identity sublimation.</h2>
+
+<p>Button text key: <code>action.14.a.assim</code></p>
+
+<p><strong>Tooltip:</strong> <em>Stellar Culture Shock modifier added to [From.From.From.GetName], drastically reducing output and reducing stability for several years to come.</em> (key <code>action.14.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has civic <strong>Driven Assimilator</strong></li>
+</ul>
+
+<h2>Option 8 of 9: Commencing weapons testing...</h2>
+
+<p>Button text key: <code>action.14.a.term</code></p>
+
+<p><strong>Tooltip:</strong> <em>Stellar Culture Shock modifier added to [From.From.From.GetName], drastically reducing output and reducing stability for several years to come.</em> (key <code>action.14.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has civic <strong>Determined Exterminator</strong></li>
+</ul>
+
+<h2>Option 9 of 9: Received.</h2>
+
+<p>Button text key: <code>action.14.a.mach</code></p>
+
+<p><strong>Tooltip:</strong> <em>Stellar Culture Shock modifier added to [From.From.From.GetName], drastically reducing output and reducing stability for several years to come.</em> (key <code>action.14.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has authority type <strong>Machine Intelligence</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has civic <strong>Rogue Servitor</strong></li>
+  <li>Has civic <strong>Driven Assimilator</strong></li>
+  <li>Has civic <strong>Determined Exterminator</strong></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/action.14.html">Subjugating [GetPreFTLUpperPlural]</a> (<code>action.14</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/action.14.html">Subjugating [GetPreFTLUpperPlural]</a> (<code>action.14</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/action.14.html">Subjugating [GetPreFTLUpperPlural]</a> (<code>action.14</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/action.140.html">Subjugating [GetPreFTLUpperPlural]</a> (<code>action.140</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

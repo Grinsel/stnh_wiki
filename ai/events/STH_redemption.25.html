@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Investigate the Bombing - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_redemption.25.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Investigate the Bombing</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_redemption.25</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-redemption.html">Events &gt; STH_redemption</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.25">https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.25</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_redemption</code> (faction: klingon, category: misc, 74 events)</li>
+<li><strong>Title:</strong> Investigate the Bombing (text key <code>STH_redemption.25.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>starfleettng_room</code> (<a href="https://www.stnewhorizons.org/pictures/starfleettng_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_redemption_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Captain, this is K'Ehleyr the Federation Ambassador to the Klingon Empire, the Federation Council has tasked me with aiding you in this investigation into this attack given my knowledge of the current state of Klingon affairs.</p>
+
+<p>I need not warn you that the Empire stands on the edge of a civil war that could drag in powers from across the quadrant, I have my suspicions on who is responsible here, but we cannot act without evidence and a wrong move could easily turn the average Klingon warrior against us.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"kehleyr"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"kehleyr"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Galaxy Planet:</strong><ul>
+    <li>Has Carrier Flag: Kdf Conference Location</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Kdf Conference Location</li></ul></li>
+    <li>Remember this as target <em>"conference_location"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li></ul></li>
+    <li>Remember this as target <em>"conference_location"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Off the record... what do you think?</li>
+<li>Investigate the Bombing.</li>
+</ol>
+
+<h2>Option 1 of 2: Off the record... what do you think?</h2>
+
+<p>Button text key: <code>STH_redemption.25.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> I believe that Duras has been working with the Romulan Star Empire for many months now, tell me this does not smell like a Romulan plot to you?</li>
+</ul>
+
+<h2>Option 2 of 2: Investigate the Bombing.</h2>
+
+<p>Button text key: <code>STH_redemption.25.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate the Bombing</li>
+  <li>Location: Event Target:Conference Location</li></ul></li>
+<li><strong>Target "klingon empire":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.36.html">STH_redemption.36</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.36.html">Duras Dead</a> (<code>STH_redemption.36</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.22.html">The Klingon Succession Crisis</a> (<code>STH_redemption.22</code>) - via option 2 "Do not fail us Sela."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.24.html">Explosion Rocks the Chamber!</a> (<code>STH_redemption.24</code>) - via option 1 "We must investigate this attack."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.36.html">Duras Dead</a> (<code>STH_redemption.36</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 26 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.266.html"><code>STH_fix.266</code></a>; this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.266.html"><code>STH_fix.266</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.37.html">Time to Decide</a> (<code>STH_redemption.37</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.24.html">Explosion Rocks the Chamber!</a> (<code>STH_redemption.24</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.25.html">Investigate the Bombing</a> (<code>STH_redemption.25</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

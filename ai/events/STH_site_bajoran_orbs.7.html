@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Orb of the Emissary - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.7.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Orb of the Emissary</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_site_bajoran_orbs.7</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-site-iconia-probe.html">Events &gt; STH_site_iconia_probe</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&amp;selectedEvent=STH_site_bajoran_orbs.7">https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&amp;selectedEvent=STH_site_bajoran_orbs.7</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_site_iconia_probe</code> (faction: generic, category: misc, 52 events)</li>
+<li><strong>Title:</strong> The Orb of the Emissary (text key <code>STH_site_bajoran_orbs.7.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_generic_dig_sites.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>My Child, let me introduce myself I am [bajoran_ruler.GetName] the Kai of the Bajoran people. Word has reached us of your amazing rediscovery of the Orb of the Emissary and joy has spread across Bajor.</p>
+
+<p>As you can imagine we are eager to see the Orb returned to it's rightful place on Bajor, following the sacking of our religious history in the past you can imagine why this is such an emotive issue for us.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"orb_owner_country"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"bajoran_country"</em></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Name: Winn Adami</li>
+    <li>Species: Event Target:BajoranSpecies</li>
+    <li>+60 Set Age</li>
+    <li>Gender: Female</li>
+    <li>+4 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Vedek</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Promote Bajoran Kai: <strong>yes</strong></li>
+      <li>Change Leader Portrait: Kai Winn</li>
+      <li>Remember this as target <em>"bajoran_ruler"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Return the Orb.</li>
+<li>Keep the Orb.</li>
+</ol>
+
+<h2>Option 1 of 2: Return the Orb.</h2>
+
+<p>Button text key: <code>STH_site_bajoran_orbs.7.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove Relic: Orb of the Emissary</li>
+<li>Medium Fixed Unity Reward: <strong>yes</strong></li>
+<li><strong>Response text:</strong> The Bajoran people thank you my child. Walk with the Prophets.</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+  <li>Add Relic: Orb of the Emissary</li>
+  <li>Apply opinion modifier <em>"opinion_allowed_heritage_recovery"</em> towards Target "orb owner country"</li>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Apply modifier <strong>"Orb of Prophecy"</strong> for 900 days</li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has active modifier <strong>Bajoran Resistance Cells</strong> OR Has active modifier <strong>Heavily Armed Bajoran Resistance Cells</strong> OR Has active modifier <strong>Jammed Subspace Communications</strong> OR Has active modifier <strong>Militarism is growing on this world, and citizens shun our governance. Governing Attraction: -30%</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Remove modifier <strong>"Bajoran Resistance Cells"</strong></li>
+      <li>Remove modifier <strong>"Heavily Armed Bajoran Resistance Cells"</strong></li>
+      <li>Remove modifier <strong>"Jammed Subspace Communications"</strong></li>
+      <li>Remove modifier <strong>"Militarism is growing on this world, and citizens shun our governance. Governing Attraction: -30%"</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Keep the Orb.</h2>
+
+<p>Button text key: <code>STH_site_bajoran_orbs.7.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Response text:</strong> May the Prophets curse you for this act!</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_outraged"</em> towards Target "orb owner country"</li>
+  <li>Apply opinion modifier <em>"opinion_relic_steal_attempt"</em> towards Target "orb owner country"</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.6.html">The Orb of the Emissary</a> (<code>STH_site_bajoran_orbs.6</code>) - via option 1 "The Orb has been rediscovered."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.6.html">The Orb of the Emissary</a> (<code>STH_site_bajoran_orbs.6</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.6.html">The Orb of the Emissary</a> (<code>STH_site_bajoran_orbs.6</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.7.html">The Orb of the Emissary</a> (<code>STH_site_bajoran_orbs.7</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

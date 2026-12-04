@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Never let them take you off the bridge of that ship - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3043.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Never let them take you off the bridge of that ship</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3043</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3043">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3043</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Never let them take you off the bridge of that ship (text key <code>STH_galactic_features.3043.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_nexus_hero_dies</code> (<a href="https://www.stnewhorizons.org/pictures/nexus_hero_dies.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>As the dust settles on the battle, the torpedo remains locked in the firing chamber, Soran lies defeated, [veridian_ship_leader.GetName] looks around to celebrate with [leader_stuck_in_nexus.GetName]. Unable to find the returning hero, [veridian_ship_leader.GetName] calls out and to their horror finds them lying injured, having given their life to once again save the lives of the innocent. uttering a final 'oh my' as they pass, having once again proven to be a hero.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>As the dust settles on the battle, the torpedo remains locked in the firing chamber, Soran lies defeated and many innocent lives have been saved. All but one, [veridian_ship_leader.GetName] looks down at their injuries knowing that they did their part [veridian_ship_leader.GetName] weakly sits down against the cliff top and watches one last sunset knowing they died a hero.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"guinan"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:ElaurianSpecies</li>
+    <li>Name: Guinan</li>
+    <li>Gender: Female</li>
+    <li>+240 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Meticulous</li>
+      <li>Trait: Spark of Genius</li>
+      <li>Trait: Decisive Action</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Change Leader Portrait: Guinan</li>
+      <li>Set leader flag <em>"guinan"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Set leader flag <em>"sthero1"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>They died, as they lived, a hero.</li>
+<li>They died, as they lived, a hero.</li>
+</ol>
+
+<h2>Option 1 of 2: They died, as they lived, a hero.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3043.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"generations_nexus_partner"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Scaling Unity Reward: <strong>yes</strong></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"old_hero_back_from_nexus"</em> is set</li></ul></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"veridian_ship_leader"</em> is set</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has trait <strong>Legendary Admiral</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>+200 Add Experience</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has trait <strong>Elite Admiral</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Lose trait: <strong>Elite Admiral</strong></li>
+    <li>Gain trait: <strong>Elite Admiral</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Has trait <strong>Hero</strong></li>
+      <li>Has trait <strong>Elite Admiral</strong></li>
+      <li>Has trait <strong>Legendary Admiral</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Gain trait: <strong>Hero</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"enterpriseD_crash"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3046.html">STH_galactic_features.3046</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3046.html">Crash Landing</a> (<code>STH_galactic_features.3046</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: They died, as they lived, a hero.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3043.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"generations_nexus_solo"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Scaling Unity Reward: <strong>yes</strong></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"veridian_ship_leader"</em> is set</li></ul></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"enterpriseD_crash"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3046.html">STH_galactic_features.3046</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3046.html">Crash Landing</a> (<code>STH_galactic_features.3046</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3042.html">Sometimes it takes courage to try</a> (<code>STH_galactic_features.3042</code>) - via option 1 "Take the Doctor on together.", option 2 "Attempt to stop the Doctor."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3046.html">Crash Landing</a> (<code>STH_galactic_features.3046</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3033.html">Duras Sisters Defeated</a> (<code>STH_galactic_features.3033</code>); this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3033.html">Duras Sisters Defeated</a> (<code>STH_galactic_features.3033</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.html">Time is the fire in which we burn</a> (<code>STH_galactic_features.3036</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3037.html">So many things unfinished in our lives</a> (<code>STH_galactic_features.3037</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3038.html">Time has no meaning there</a> (<code>STH_galactic_features.3038</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3039.html">Time has no meaning there</a> (<code>STH_galactic_features.3039</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3040.html">You could stay forever...</a> (<code>STH_galactic_features.3040</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3042.html">Sometimes it takes courage to try</a> (<code>STH_galactic_features.3042</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3043.html">Never let them take you off the bridge of that ship</a> (<code>STH_galactic_features.3043</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fixPortrait</code>, <code>guinan</code>, <code>sthero1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

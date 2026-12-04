@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_species.2 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_species.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_species.2</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_species.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-species.html">Events &gt; sth_species</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_species&amp;selectedEvent=sth_species.2">https://www.stnewhorizons.org/events.html?namespace=sth_species&amp;selectedEvent=sth_species.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_species</code> (faction: generic, category: misc, 15 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_species_mechanics.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+  <li>Is AI-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Remember this as target <em>"RomSpecies"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "RomSpecies" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Change Dominant Species:</strong><ul>
+      <li>Species: Event Target:RomSpecies</li></ul></li>
+    <li><strong>Target "RomSpecies":</strong><ul>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:Romulan Star Empire</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Is AI-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Remember this as target <em>"klingSpecies"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "klingSpecies" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Change Dominant Species:</strong><ul>
+      <li>Species: Event Target:KlingSpecies</li></ul></li>
+    <li><strong>Target "klingSpecies":</strong><ul>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:Klingon Empire</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"united_earth"</em> is set</li>
+  <li>Is AI-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Remember this as target <em>"feddSpecies"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "feddSpecies" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Change Dominant Species:</strong><ul>
+      <li>Species: Event Target:FeddSpecies</li></ul></li>
+    <li><strong>Target "feddSpecies":</strong><ul>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:United Earth</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+  <li>Is AI-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Remember this as target <em>"ferengSpecies"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "ferengSpecies" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Change Dominant Species:</strong><ul>
+      <li>Species: Event Target:FerengSpecies</li></ul></li>
+    <li><strong>Target "ferengSpecies":</strong><ul>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:Ferengi Alliance</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"the_borg_collective"</em> is set</li>
+  <li>Is AI-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Cybernetic</strong></li></ul></li>
+    <li>Remember this as target <em>"borgieSpecies"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "borgieSpecies" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Change Dominant Species:</strong><ul>
+      <li>Species: Event Target:BorgieSpecies</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"kessok_heliolatry"</em> is set</li>
+  <li>Is AI-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Siliconoid</strong></li></ul></li>
+    <li>Remember this as target <em>"kesSpecies"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "kesSpecies" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Change Dominant Species:</strong><ul>
+      <li>Species: Event Target:KesSpecies</li></ul></li>
+    <li><strong>Target "kesSpecies":</strong><ul>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:Kessok Heliolatry</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"denobulan_unity"</em> is set</li>
+  <li>Is AI-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Remember this as target <em>"denSpecies"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "denSpecies" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Change Dominant Species:</strong><ul>
+      <li>Species: Event Target:DenSpecies</li></ul></li>
+    <li><strong>Target "denSpecies":</strong><ul>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:Denobulan Unity</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"tamarian_unity"</em> is set</li>
+  <li>Is AI-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Remember this as target <em>"tamSpecies"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "tamSpecies" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Change Dominant Species:</strong><ul>
+      <li>Species: Event Target:TamSpecies</li></ul></li>
+    <li><strong>Target "tamSpecies":</strong><ul>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:Tamarian Unity</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"united_congress_of_banea"</em> is set</li>
+  <li>Is AI-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Remember this as target <em>"banSpecies"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "banSpecies" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Change Dominant Species:</strong><ul>
+      <li>Species: Event Target:BanSpecies</li></ul></li>
+    <li><strong>Target "banSpecies":</strong><ul>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:United Congress Of Banea</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"vau_nakat_order"</em> is set</li>
+  <li>Is AI-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Remember this as target <em>"vauSpecies"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "vauSpecies" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Change Dominant Species:</strong><ul>
+      <li>Species: Event Target:VauSpecies</li></ul></li>
+    <li><strong>Target "vauSpecies":</strong><ul>
+      <li><strong>Set Citizenship Type:</strong><ul>
+        <li>Empire: Event Target:Vau Nakat Order</li>
+        <li>Type: Full Citizenship</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_species.1.html"><code>sth_species.1</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_species.999.html"><code>sth_species.999</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_species.1.html"><code>sth_species.1</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_species.1.html"><code>sth_species.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_species.2.html"><code>sth_species.2</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_species.3.html"><code>sth_species.3</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_species.4.html"><code>sth_species.4</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_species.5.html"><code>sth_species.5</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_species.6.html"><code>sth_species.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_species.7.html"><code>sth_species.7</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_species.8.html"><code>sth_species.8</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_species.9.html"><code>sth_species.9</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_species.999.html"><code>sth_species.999</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Wrong Choice of Planet - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3029.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Wrong Choice of Planet</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3029</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3029">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3029</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Wrong Choice of Planet (text key <code>STH_galactic_features.3029.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_nexus</code> (<a href="https://www.stnewhorizons.org/pictures/nexus_1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Arriving at the planet and running a full scan it is clear to the crew that they have made the wrong choice and Soran and his weapon are not on the planet. Judging by the amount of time remaining we will have one final chance to pick the right location and stop the Doctor.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Generations Crash 1</li></ul></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash Selected</li></ul></li></ul></li></ul></li>
+  <li>Remember this as target <em>"generations_crash_1"</em></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Generations Crash 2</li></ul></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash Selected</li></ul></li></ul></li></ul></li>
+  <li>Remember this as target <em>"generations_crash_2"</em></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Generations Crash 3</li></ul></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash Selected</li></ul></li></ul></li></ul></li>
+  <li>Remember this as target <em>"generations_crash_3"</em></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Generations Crash 4</li></ul></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash Selected</li></ul></li></ul></li></ul></li>
+  <li>Remember this as target <em>"generations_crash_4"</em></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Set course for [generations_crash_1.GetName].</li>
+<li>Set course for [generations_crash_2.GetName].</li>
+<li>Set course for [generations_crash_3.GetName].</li>
+<li>Set course for [generations_crash_4.GetName].</li>
+</ol>
+
+<h2>Option 1 of 4: Set course for [generations_crash_1.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_features.3029.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "generations crash 1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Possible location of Star Destruction</li>
+  <li>Location: Event Target:Generations Crash 1</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash 1</li></ul></li></ul></li>
+    <li>Set Carrier Flag: Generations Crash Selected</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: Set course for [generations_crash_2.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_features.3029.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "generations crash 2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Possible location of Star Destruction</li>
+  <li>Location: Event Target:Generations Crash 2</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash 1</li></ul></li></ul></li>
+    <li>Set Carrier Flag: Generations Crash Selected</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: Set course for [generations_crash_3.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_features.3029.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "generations crash 3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Possible location of Star Destruction</li>
+  <li>Location: Event Target:Generations Crash 3</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash 3</li></ul></li></ul></li>
+    <li>Set Carrier Flag: Generations Crash Selected</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: Set course for [generations_crash_4.GetName].</h2>
+
+<p>Button text key: <code>STH_galactic_features.3029.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "generations crash 4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Possible location of Star Destruction</li>
+  <li>Location: Event Target:Generations Crash 4</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Generations Crash 4</li></ul></li></ul></li>
+    <li>Set Carrier Flag: Generations Crash Selected</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3027.html"><code>STH_galactic_features.3027</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3027.html"><code>STH_galactic_features.3027</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3027.html"><code>STH_galactic_features.3027</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3028.html">Failed to Reach Soran in Time</a> (<code>STH_galactic_features.3028</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3029.html">Wrong Choice of Planet</a> (<code>STH_galactic_features.3029</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

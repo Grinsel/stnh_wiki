@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Mass Extinction: Study Complete - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/country.1155.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Mass Extinction: Study Complete</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>country.1155</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/country.html">Events &gt; country</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1155">https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1155</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>country</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Mass Extinction: Study Complete (text key <code>country.1155.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_metropolis</code> (<a href="https://www.stnewhorizons.org/pictures/metropolis.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>country_events_2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>While the research expedition often yielded unexpected results, [Root.GetSpeciesAdj] scientists now have access to an unprecedented wealth of data with which to accurately model the future of [Root.Capital.GetName].</p>
+
+<p>Initial reports suggest that [Root.Capital.GetName] will be in no real danger for at least a dozen generations, save from freak cosmic events or the violent collapse of the [Root.GetName].</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remove country flag <em>"massex_1_found"</em></li>
+<li>Remove country flag <em>"massex_2_found"</em></li>
+<li>Remove country flag <em>"massex_3_found"</em></li>
+<li>Remove country flag <em>"massex_4_found"</em></li>
+<li>Remove country flag <em>"massex_5_found"</em></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Massex 1 Planet</li></ul></li>
+  <li>Remove planet flag <em>"massex_1_planet"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Massex 2 Planet</li></ul></li>
+  <li>Remove planet flag <em>"massex_2_planet"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Massex 3 Planet</li></ul></li>
+  <li>Remove planet flag <em>"massex_3_planet"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Massex 4 Planet</li></ul></li>
+  <li>Remove planet flag <em>"massex_4_planet"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Massex 5 Planet</li></ul></li>
+  <li>Remove planet flag <em>"massex_5_planet"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>What else can we learn from these planets?</li>
+<li>The [Root.GetSpeciesName] people should be put at ease.</li>
+</ol>
+
+<h2>Option 1 of 2: What else can we learn from these planets?</h2>
+
+<p>Button text key: <code>country.1155.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>End event chain: <em>"mass_extinction_chain"</em></li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Physics Research</li>
+  <li><code>value = 24</code></li>
+  <li><code>min = 500</code></li>
+  <li><code>max = 1000000</code></li></ul></li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Society Research</li>
+  <li><code>value = 24</code></li>
+  <li><code>min = 500</code></li>
+  <li><code>max = 1000000</code></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: The [Root.GetSpeciesName] people should be put at ease.</h2>
+
+<p>Button text key: <code>country.1155.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>End event chain: <em>"mass_extinction_chain"</em></li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Influence</li>
+  <li><code>value = 12</code></li>
+  <li><code>min = 80</code></li>
+  <li><code>max = 175</code></li></ul></li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 18</code></li></ul></li>
+</ul>
+
+<h2>Triggered By (5)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1130.html">Mass Extinction: Asteroid</a> (<code>country.1130</code>) - via option 1 "OK"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1135.html">Mass Extinction: Molten</a> (<code>country.1135</code>) - via option 1 "OK"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1140.html">Mass Extinction: Barren</a> (<code>country.1140</code>) - via option 1 "OK"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1145.html">Mass Extinction: Toxic</a> (<code>country.1145</code>) - via option 1 "OK"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1150.html">Mass Extinction: Frozen</a> (<code>country.1150</code>) - via option 1 "OK"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/country.1130.html">Mass Extinction: Asteroid</a> (<code>country.1130</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/country.1130.html">Mass Extinction: Asteroid</a> (<code>country.1130</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.1155.html">Mass Extinction: Study Complete</a> (<code>country.1155</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/country.1135.html">Mass Extinction: Molten</a> (<code>country.1135</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/country.1140.html">Mass Extinction: Barren</a> (<code>country.1140</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/country.1145.html">Mass Extinction: Toxic</a> (<code>country.1145</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/country.1150.html">Mass Extinction: Frozen</a> (<code>country.1150</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

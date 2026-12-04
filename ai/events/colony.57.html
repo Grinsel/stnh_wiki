@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Defeat on [From.From.GetName]! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/colony.57.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Defeat on [From.From.GetName]!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>colony.57</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/colony.html">Events &gt; colony</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=colony&amp;selectedEvent=colony.57">https://www.stnewhorizons.org/events.html?namespace=colony&amp;selectedEvent=colony.57</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>colony</code> (faction: generic, category: colony, 16 events)</li>
+<li><strong>Title:</strong> Defeat on [From.From.GetName]! (text key <code>colony.57.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROMFROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_burning_settlement</code> (<a href="https://www.stnewhorizons.org/pictures/burning_settlement.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>colony_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our forces have been decimated on [From.From.GetName], and the [Root.Owner.GetSubMantleLower] aliens have taken full control over all of our settlements! They are using one of our own satellites to send a message to us.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"subterranean_invasion_country"</em> is set</li>
+<li><strong>FROMFROM:</strong><ul>
+  <li>Has Carrier Flag: Subterranean Invasion Planet</li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Country type is <strong>Adversary</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remove country flag <em>"subterranean_invasion_country"</em></li>
+<li>Remember this as target <em>"subterranean_former_planet_owner"</em></li>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"subterranean_nation"</em></li>
+  <li><strong>Owner Species:</strong><ul>
+    <li>Remember this as target <em>"subterranean_species"</em></li></ul></li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: NAME Subterranean Empire</li>
+    <li>Species: Event Target:Subterranean Species</li>
+    <li>Type: Fail text</li>
+    <li>Auto Delete: <strong>yes</strong></li>
+    <li><strong>Ethos:</strong><ul>
+      <li>Ethic: Fanatic Militarist</li>
+      <li>Ethic: Authoritarian</li></ul></li>
+    <li>Authority:</li>
+    <li>Civics:</li>
+    <li><strong>Flag:</strong><ul>
+      <li><strong>Icon:</strong><ul>
+        <li>Category: Zoological</li>
+        <li>File: Flag Zoological 10.Dds</li></ul></li>
+      <li><strong>Background:</strong><ul>
+        <li>Category: Backgrounds</li>
+        <li>File: New Dawn.Dds</li></ul></li>
+      <li><strong>Colors:</strong><ul>
+        <li>red</li>
+        <li>black</li>
+        <li>null</li>
+        <li>null</li></ul></li></ul></li></ul></li>
+  <li><strong>The newly created country:</strong><ul>
+    <li><strong>Set Relation Flag:</strong><ul>
+      <li>Who: Event Target:Subterranean Former Planet Owner</li>
+      <li>Flag: Subwar</li></ul></li>
+    <li>Set country flag <em>"subterranean_empire"</em></li>
+    <li>Establish Communications No Message: Event Target:Subterranean Former Planet Owner</li>
+    <li>Remember this as target <em>"subterranean_empire"</em></li>
+    <li><strong>Owner Species:</strong><ul>
+      <li>Remember this as target <em>"subterranean_species"</em></li></ul></li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Destroy country: yes</li></ul></li>
+<li><strong>FROMFROM:</strong><ul>
+  <li>Remove planet flag <em>"subterranean_invasion_planet"</em></li>
+  <li>Remember this as target <em>"conquered_planet"</em></li>
+  <li>Transfer ownership to: Target "subterranean empire"</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Pops on planet: more than 200</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Random Owned Pop Group:</strong><ul>
+      <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Pops on planet: more than 100</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Random Owned Pop Group:</strong><ul>
+      <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:Subterranean Species</li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:Subterranean Species</li></ul></li>
+  <li><strong>Create a new army:</strong><ul>
+    <li>Name: NAME Loot-Equipped Army</li>
+    <li>Owner: Event Target:Subterranean Empire</li>
+    <li>Species: Event Target:Subterranean Species</li>
+    <li>Type: Defense Army</li></ul></li>
+  <li><strong>Create a new army:</strong><ul>
+    <li>Name: NAME Loot-Equipped Army</li>
+    <li>Owner: Event Target:Subterranean Empire</li>
+    <li>Species: Event Target:Subterranean Species</li>
+    <li>Type: Defense Army</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>starbase exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "subterranean empire"</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>On screen.</li>
+</ol>
+
+<h2>Option 1 of 1: On screen.</h2>
+
+<p>Button text key: <code>ONSCREEN</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>End event chain: <em>"subterranean_civilization_chain"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/colony.58.html">colony.58</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/colony.58.html">Incoming Transmission</a> (<code>colony.58</code>)</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_colony_defenders_lose</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/colony.58.html">Incoming Transmission</a> (<code>colony.58</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/colony.57.html">Defeat on [From.From.GetName]!</a> (<code>colony.57</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/colony.57.html">Defeat on [From.From.GetName]!</a> (<code>colony.57</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/colony.58.html">Incoming Transmission</a> (<code>colony.58</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>subterranean_empire</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

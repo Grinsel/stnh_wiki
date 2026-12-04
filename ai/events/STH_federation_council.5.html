@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Federation War Council Emergency Session - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_council.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Federation War Council Emergency Session</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_council.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-council.html">Events &gt; STH_federation_council</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&amp;selectedEvent=STH_federation_council.5">https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&amp;selectedEvent=STH_federation_council.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_council</code> (faction: federation, category: misc, 38 events)</li>
+<li><strong>Title:</strong> Federation War Council Emergency Session (text key <code>STH_federation_council.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>event_target:council_member.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>federation_council_room</code></li>
+<li><strong>Source file:</strong> <code>STH_federation_council_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Hello [Root.GetRulerName] we have considered the message given in the last Federation council meeting and whilst we understand the reasoning on why you feel you must lead this Federation into a war, we must stand firm behind our pacifist views and lodge an official protest against this war.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Is at war</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"fed_council_request_war_bad"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"ufp_member_war_concerns"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>We regret this stance.</li>
+<li>Send a diplomatic team to discuss the war.</li>
+<li>Your cowardice has been noted.</li>
+</ol>
+
+<h2>Option 1 of 3: We regret this stance.</h2>
+
+<p>Button text key: <code>STH_federation_council.5.a</code></p>
+
+<h2>Option 2 of 3: Send a diplomatic team to discuss the war.</h2>
+
+<p>Button text key: <code>STH_federation_council.5.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.6.html">STH_federation_council.6</a> after 5 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.6.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.6</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Your cowardice has been noted.</h2>
+
+<p>Button text key: <code>STH_federation_council.5.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply modifier <strong>"UFP War Morale Boost"</strong> for 360 days</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"fed_council_request_war_bad"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"fed_council_request_war_bad"</em></li>
+  <li>Apply opinion modifier <em>"opinion_ufp_war_concerns_2"</em> towards The root scope</li></ul></li>
+<li><strong>Add Trust:</strong><ul>
+  <li><code>amount = -50</code></li>
+  <li>Who: Event Target:Ufp Member War Concerns</li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.1.html">United Federation of Planets Council Session</a> (<code>STH_federation_council.1</code>) - via option 1 "We wage this war to defend the ideals of the Federation.", option 2 "Give a passionate speach in favour of unity."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.3.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.3</code>) - via option 1 "We will arrange a council session."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.6.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.6</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.1.html">United Federation of Planets Council Session</a> (<code>STH_federation_council.1</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.1.html">United Federation of Planets Council Session</a> (<code>STH_federation_council.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.4.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.5.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.5</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.8.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.8</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.9.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.9</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.6.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.6</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.3.html">Federation War Council Emergency Session</a> (<code>STH_federation_council.3</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.2.html"><code>STH_federation_council.2</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

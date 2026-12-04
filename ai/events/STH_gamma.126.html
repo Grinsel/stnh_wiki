@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Transmission from the Dominion - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gamma.126.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Transmission from the Dominion</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gamma.126</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gamma.html">Events &gt; STH_gamma</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.126">https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.126</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gamma</code> (faction: generic, category: misc, 73 events)</li>
+<li><strong>Title:</strong> Incoming Transmission from the Dominion (text key <code>STH_gamma.126.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>dominion_room</code> (<a href="https://www.stnewhorizons.org/pictures/dominion_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_gamma_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>This is a message for [Root.GetRulerName] of [Root.GetName], your interference in curing the Teplan Blight has not gone un-noticed by the forces within the Dominion. Your actions will not be allowed to continue and there will be retribution for your acts against the Dominion, just as the punishment for the Teplans was severe.</p>
+
+<p>You have been warned.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"cured_the_quickening"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>This is a message for [Root.GetRulerName] of [Root.GetName], your failed attempt to cure Teplan Blight demonstrates the solids ignorance, repeated interference in our affairs will lead to your destruction.</p>
+
+<p>You have been warned.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"not_cured_the_quickening"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Changeling Empire: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"changeling_empire"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>We stand by our actions.</li>
+<li>We apologise for our actions.</li>
+<li>It wasn't us!</li>
+</ol>
+
+<h2>Option 1 of 3: We stand by our actions.</h2>
+
+<p>Button text key: <code>STH_gamma.126.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We have warned you solid, and we will not hesitate in destroying the next ship that crosses us.</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+  <li>Set country flag <em>"teplan_stand_by"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.127.html">STH_gamma.127</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.127.html">Response to our message</a> (<code>STH_gamma.127</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>teplan_stand_by</code></p>
+
+<h2>Option 2 of 3: We apologise for our actions.</h2>
+
+<p>Button text key: <code>STH_gamma.126.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Do not repeat them and stay clear of our space.</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+  <li>Set country flag <em>"teplan_apologise"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.127.html">STH_gamma.127</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.127.html">Response to our message</a> (<code>STH_gamma.127</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>teplan_apologise</code></p>
+
+<h2>Option 3 of 3: It wasn't us!</h2>
+
+<p>Button text key: <code>STH_gamma.126.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Your denial only makes you look weak.</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+  <li>Set country flag <em>"teplan_deny"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.127.html">STH_gamma.127</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.127.html">Response to our message</a> (<code>STH_gamma.127</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>teplan_deny</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.125.html">Interference detected on Teplan</a> (<code>STH_gamma.125</code>) - via option 2 "Take no action."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.127.html">Response to our message</a> (<code>STH_gamma.127</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 66 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.102.html"><code>STH_gamma.102</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.110.html">Gamma Quadrant... Intresting Planet on sensors</a> (<code>STH_gamma.110</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.124.html">Unable to find a cure for the Quickening</a> (<code>STH_gamma.124</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.125.html">Interference detected on Teplan</a> (<code>STH_gamma.125</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.126.html">Incoming Transmission from the Dominion</a> (<code>STH_gamma.126</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>teplan_apologise</code>, <code>teplan_deny</code>, <code>teplan_stand_by</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

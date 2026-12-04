@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Advance Diplomacy Menu - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Advance Diplomacy Menu</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_policy.999</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-policy.html">Events &gt; STH_policy</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_policy&amp;selectedEvent=STH_policy.999">https://www.stnewhorizons.org/events.html?namespace=STH_policy&amp;selectedEvent=STH_policy.999</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_policy</code> (faction: generic, category: misc, 61 events)</li>
+<li><strong>Title:</strong> Advance Diplomacy Menu (text key <code>STH_policy.999.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>conference_room</code> (<a href="https://www.stnewhorizons.org/pictures/conference_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_policy_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Welcome to the Advance Diplomacy Menu, from here you can interact with your agencies, and special contacts and engage in the galactic policy options from a single screen.</p>
+
+<p>As you establish new agencies or special vassals they will be added to this menu.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>Not:</strong> Country flag <em>"advanced_diplomacy_engaged"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the ruler</li></ul></li>
+  <li>Remember this as target <em>"adv_dip_envoy_leader"</em></li></ul></li>
+<li>Set country flag <em>"advanced_diplomacy_engaged"</em></li>
+</ul>
+
+<h2>Options (22)</h2>
+
+<ol>
+<li>Access the knowledge of the Q.</li>
+<li>Galactic Politics Menu.</li>
+<li>Speak to the Q.</li>
+<li>Federation Council Menu.</li>
+<li>Starfleet Naval Museum Menu.</li>
+<li>Terran Naval Museum Menu.</li>
+<li>Confederation Naval Museum Menu.</li>
+<li>Klingon War Museum Menu.</li>
+<li>Romulan Navy Museum Menu.</li>
+<li>Trill Symbiosis Commission Menu.</li>
+<li>Science Institute Menu.</li>
+<li>Klingon Science Institute Menu.</li>
+<li>Romulan Science Institute Menu.</li>
+<li>Dominion Science Institute Menu.</li>
+<li>Utopia Planitia Menu.</li>
+<li>32nd Century Starfleet.</li>
+<li>Interspecies Medical Exchange Menu.</li>
+<li>Expeditions Menu.</li>
+<li>De-Assimilation Menu.</li>
+<li>Advanced country data logging options.</li>
+<li>Coalition Outreach.</li>
+<li>Exit</li>
+</ol>
+
+<h2>Option 1 of 22: Access the knowledge of the Q.</h2>
+
+<p>Button text key: <code>sth_start.1001.qpedia</code></p>
+
+<p><strong>Tooltip:</strong> <em>Access the mod Q-tips and specifically created guide articles to help you navigate the STNH experience. Dev Note: These guides are a continued WIP, for more information join us in our Discord server or check our FAQs. Are we missing something, feel free to have a go at writing it and send it to us.</em> (key <code>sth_start.1001.qpedia.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.1.html">STH_qpedia.1</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.1.html">The Q Continuum</a> (<code>STH_qpedia.1</code>)</li>
+</ul>
+
+<h2>Option 2 of 22: Galactic Politics Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.10.html">STH_policy.10</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.10.html">Galactic Politics</a> (<code>STH_policy.10</code>)</li>
+</ul>
+
+<h2>Option 3 of 22: Speak to the Q.</h2>
+
+<p>Button text key: <code>STH_policy.999.q</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h2>Option 4 of 22: Federation Council Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"federation_council_country"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">STH_federation_council.102</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+</ul>
+
+<h2>Option 5 of 22: Starfleet Naval Museum Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"starfleet_naval_museum_country"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">STH_naval_museum.1000</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">Naval Museum</a> (<code>STH_naval_museum.1000</code>)</li>
+</ul>
+
+<h2>Option 6 of 22: Terran Naval Museum Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"terran_naval_museum_country"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">STH_naval_museum.1000</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">Naval Museum</a> (<code>STH_naval_museum.1000</code>)</li>
+</ul>
+
+<h2>Option 7 of 22: Confederation Naval Museum Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"confederation_naval_museum_country"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">STH_naval_museum.1000</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">Naval Museum</a> (<code>STH_naval_museum.1000</code>)</li>
+</ul>
+
+<h2>Option 8 of 22: Klingon War Museum Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"klingon_war_museum_country"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.html">STH_naval_museum.1100</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1100</code>)</li>
+</ul>
+
+<h2>Option 9 of 22: Romulan Navy Museum Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.g</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"praetorian_naval_museum_country"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1200.html">STH_naval_museum.1200</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1200.html">Praetorian Naval Museum</a> (<code>STH_naval_museum.1200</code>)</li>
+</ul>
+
+<h2>Option 10 of 22: Trill Symbiosis Commission Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.trill</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any relation where:</strong><ul>
+  <li>Country flag <em>"trill_symbiosis_commission"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.9.html">STH_trill_mechanics.9</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.9.html">Trill Symbiosis Commission</a> (<code>STH_trill_mechanics.9</code>)</li>
+</ul>
+
+<h2>Option 11 of 22: Science Institute Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.fsci</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"starfleet_science_country"</em> is set OR Country flag <em>"terran_science_country"</em> is set OR Country flag <em>"confederation_science_country"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_science.10.html">STH_science.10</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_science.10.html">Starfleet Science and Engineering</a> (<code>STH_science.10</code>)</li>
+</ul>
+
+<h2>Option 12 of 22: Klingon Science Institute Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.ksci</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"klingon_science_country"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_science.1010.html">STH_science.1010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_science.1010.html">Klingon War and Science Facility</a> (<code>STH_science.1010</code>)</li>
+</ul>
+
+<h2>Option 13 of 22: Romulan Science Institute Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.rsci</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"romulan_science_country"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_science.1010.html">STH_science.1010</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_science.1010.html">Klingon War and Science Facility</a> (<code>STH_science.1010</code>)</li>
+</ul>
+
+<h2>Option 14 of 22: Dominion Science Institute Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.dsci</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"dominion_science_country"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_science.3020.html">STH_science.3020</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_science.3020.html">Dominion Sciences</a> (<code>STH_science.3020</code>)</li>
+</ul>
+
+<h2>Option 15 of 22: Utopia Planitia Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.futopia</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"confederation_utopia_planitia"</em> is set OR Country flag <em>"starfleet_utopia_planetia_country"</em> is set OR Country flag <em>"terran_utopia_planetia_country"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">STH_shipyards.10</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+</ul>
+
+<h2>Option 16 of 22: 32nd Century Starfleet.</h2>
+
+<p>Button text key: <code>STH_policy.999.fdisco</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"32"</em> is set</li>
+  <li><code>_united_federation_of_planets = true</code></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.201.html">STH_agency.201</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.201.html">32nd Century Starfleet Outpost</a> (<code>STH_agency.201</code>)</li>
+</ul>
+
+<h2>Option 17 of 22: Interspecies Medical Exchange Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.ime</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"IME_member"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.50.html">STH_agency.50</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.50.html">Interspecies Medical Exchange</a> (<code>STH_agency.50</code>)</li>
+</ul>
+
+<h2>Option 18 of 22: Expeditions Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.exp</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Expedition Events: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.80.html">STH_policy.80</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.80.html">Expedition Menu</a> (<code>STH_policy.80</code>)</li>
+</ul>
+
+<h2>Option 19 of 22: De-Assimilation Menu.</h2>
+
+<p>Button text key: <code>STH_policy.999.deassim</code></p>
+
+<p><strong>Tooltip:</strong> <em>Check and manage any assimilated pops within your empire.</em> (key <code>STH_policy.999.deassim.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is not an Assimilator</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.80.html">STH_policy.80</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.80.html">Expedition Menu</a> (<code>STH_policy.80</code>)</li>
+</ul>
+
+<h2>Option 20 of 22: Advanced country data logging options.</h2>
+
+<p>Button text key: <code>STH_policy.999.gamelogging</code></p>
+
+<p><strong>Tooltip:</strong> <em>Allows developers and testers to select and deselect extra country data logging on and off for game.log.</em> (key <code>STH_policy.999.gamelogging.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Is Multiplayer: <strong>no</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.100.html">STH_policy.100</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.100.html">Country game stats logging options</a> (<code>STH_policy.100</code>)</li>
+</ul>
+
+<h2>Option 21 of 22: Coalition Outreach.</h2>
+
+<p>Button text key: <code>STH_policy.999.coalition_outreach</code></p>
+
+<p><strong>Tooltip:</strong> <em>Review known Coalition members and attempt to draw one away from their current bloc.</em> (key <code>STH_policy.999.coalition_outreach.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is a normal country</li>
+  <li>Is not an Assimilator</li>
+  <li>Is independent</li>
+  <li>Has communications with The root scope</li>
+  <li>Has Federation: <strong>yes</strong></li>
+  <li>Is not federation leader</li>
+  <li>Is at peace</li>
+  <li><strong>Not:</strong> Is the same as The root scope</li>
+  <li><strong>Not:</strong> Is In Federation With: Root</li>
+  <li><strong>Not:</strong> Country flag <em>"coalition_outreach_recent_offer:@Root"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Politicking</strong></li>
+<li>Is not an Assimilator</li>
+<li>Is independent</li>
+<li>Is at peace</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.110.html">STH_policy.110</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.110.html">Coalition Realignment</a> (<code>STH_policy.110</code>)</li>
+</ul>
+
+<h2>Option 22 of 22: Exit</h2>
+
+<p>Button text key: <code>EXIT</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"advanced_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (4)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.80.html">Expedition Menu</a> (<code>STH_policy.80</code>) - via option 9 "Back"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.90.html">Assimilated Pops</a> (<code>STH_policy.90</code>) - via option 2 "Back"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.100.html">Country game stats logging options</a> (<code>STH_policy.100</code>) - via option 6 "Back"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.110.html">Coalition Realignment</a> (<code>STH_policy.110</code>) - via option 7 "Back."</li>
+</ul>
+
+<h2>Triggers (17)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.50.html">Interspecies Medical Exchange</a> (<code>STH_agency.50</code>) - from option 17</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.201.html">32nd Century Starfleet Outpost</a> (<code>STH_agency.201</code>) - from option 16</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">Naval Museum</a> (<code>STH_naval_museum.1000</code>) - from option 5, option 6, option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1100</code>) - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1200.html">Praetorian Naval Museum</a> (<code>STH_naval_museum.1200</code>) - from option 9</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.10.html">Galactic Politics</a> (<code>STH_policy.10</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.80.html">Expedition Menu</a> (<code>STH_policy.80</code>) - from option 18, option 19</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.100.html">Country game stats logging options</a> (<code>STH_policy.100</code>) - from option 20</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.110.html">Coalition Realignment</a> (<code>STH_policy.110</code>) - from option 21</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.1.html">The Q Continuum</a> (<code>STH_qpedia.1</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_science.10.html">Starfleet Science and Engineering</a> (<code>STH_science.10</code>) - from option 11</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_science.1010.html">Klingon War and Science Facility</a> (<code>STH_science.1010</code>) - from option 12, option 13</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_science.3020.html">Dominion Sciences</a> (<code>STH_science.3020</code>) - from option 14</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>) - from option 15</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.9.html">Trill Symbiosis Commission</a> (<code>STH_trill_mechanics.9</code>) - from option 10</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>advanced_diplomacy_engaged</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

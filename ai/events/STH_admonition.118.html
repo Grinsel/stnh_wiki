@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Romulan Sun Supernova - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.118.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Romulan Sun Supernova</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.118</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.118">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.118</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Romulan Sun Supernova (text key <code>STH_admonition.118.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_androids</code> (<a href="https://www.stnewhorizons.org/pictures/androids.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[admonition_scientist.GetName] has assembled their workforce of androids and is ready to deploy them to the taskforce, the Androids will work alongside the rest of the workers in a historical undertaking.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_nova_rescue_country"</em> is set</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Set the androids to work.</li>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 2: Set the androids to work.</h2>
+
+<p>Button text key: <code>STH_admonition.118.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Use Synthetics Work force to boost production</li>
+  <li>Location: Event Target:Romulan Nova Rescue Planet</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.115.html">STH_admonition.115</a> after 300 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.115.html">Romulan Sun Supernova</a> (<code>STH_admonition.115</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.115.html">STH_admonition.115</a> after 35 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.115.html">Romulan Sun Supernova</a> (<code>STH_admonition.115</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.117.html">Romulan Sun Supernova</a> (<code>STH_admonition.117</code>) - via option 1 "Opt for Synthetic expert.", option 2 "Stand by our own experts.", option 3 "Use a nominated leader."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.115.html">Romulan Sun Supernova</a> (<code>STH_admonition.115</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 27 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.107.html">The Romulan Empire requires aid</a> (<code>STH_admonition.107</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.107.html">The Romulan Empire requires aid</a> (<code>STH_admonition.107</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.108.html">Romulan Sun Supernova</a> (<code>STH_admonition.108</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.112.html"><code>STH_admonition.112</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.113.html">Romulan Sun Supernova</a> (<code>STH_admonition.113</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.114.html">Romulan Sun Supernova</a> (<code>STH_admonition.114</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.117.html">Romulan Sun Supernova</a> (<code>STH_admonition.117</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.118.html">Romulan Sun Supernova</a> (<code>STH_admonition.118</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

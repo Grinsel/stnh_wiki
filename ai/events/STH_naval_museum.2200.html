@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_naval_museum.2200 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2200.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_naval_museum.2200</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_naval_museum.2200</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.html">Events &gt; STH_naval_museum</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&amp;selectedEvent=STH_naval_museum.2200">https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&amp;selectedEvent=STH_naval_museum.2200</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_naval_museum</code> (faction: generic, category: misc, 115 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_naval_museum_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Years passed: more than 1</li>
+<li>Romulan Graphical Culture: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country type is <strong>Pirate</strong></li>
+  <li>Country type is <strong>Enclave</strong></li>
+  <li>Country type is <strong>Agency</strong></li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li>Last Increased Tech: Advanced Warbird Prototype</li>
+  <li>Last Increased Tech: Advanced Interceptor Prototype</li>
+  <li>Last Increased Tech: Advanced Starbird Prototype</li>
+  <li>Last Increased Tech: Battleship Blueprints</li>
+  <li>Last Increased Tech: Advanced Romulan Ship Design</li>
+  <li>Last Increased Tech: Heavy Bird-of-Prey Design</li>
+  <li>Last Increased Tech: The D'Deridex Project</li>
+  <li>Last Increased Tech: Reman Design Principles Incorporation</li>
+  <li>Last Increased Tech: Ultimate Interceptor Design</li>
+  <li>Last Increased Tech: Ultimate Warbird Design</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: Advanced Warbird Prototype</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"temp_drydock_rom_warbird_tellus"</em> (1 days)</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"switched_to_rom_gfx_culture"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2201.html">STH_naval_museum.2201</a></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2201.html">STH_naval_museum.2201</a> after 1 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: Advanced Interceptor Prototype</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"temp_drydock_rom_interceptor_tvaro"</em> (1 days)</li>
+  <li>Set country flag <em>"temp_drydock_rom_interceptor_arrenhe"</em> (1 days)</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"switched_to_rom_gfx_culture"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2202.html">STH_naval_museum.2202</a></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2202.html">STH_naval_museum.2202</a> after 1 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: Advanced Starbird Prototype</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"temp_drydock_rom_bop_rea"</em> (1 days)</li>
+  <li>Set country flag <em>"temp_drydock_rom_starbird_tshen"</em> (1 days)</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"switched_to_rom_gfx_culture"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2203.html">STH_naval_museum.2203</a></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2203.html">STH_naval_museum.2203</a> after 1 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: Battleship Blueprints</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"temp_drydock_rom_warbird_stasek"</em> (1 days)</li>
+  <li>Set country flag <em>"temp_drydock_rom_battleship_praetor"</em> (1 days)</li>
+  <li>Set country flag <em>"temp_drydock_rom_battleship_gallant"</em> (1 days)</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"switched_to_rom_gfx_culture"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2204.html">STH_naval_museum.2204</a></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2204.html">STH_naval_museum.2204</a> after 1 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: Advanced Romulan Ship Design</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"temp_drydock_rom_warbird_sharien"</em> (1 days)</li>
+  <li>Set country flag <em>"temp_drydock_rom_starbird_debrune"</em> (1 days)</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"switched_to_rom_gfx_culture"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2205.html">STH_naval_museum.2205</a></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2205.html">STH_naval_museum.2205</a> after 1 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: Heavy Bird-of-Prey Design</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"temp_drydock_rom_interceptor_tliss"</em> (1 days)</li>
+  <li>Set country flag <em>"temp_drydock_rom_bop_stanet"</em> (1 days)</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"switched_to_rom_gfx_culture"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2206.html">STH_naval_museum.2206</a></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2206.html">STH_naval_museum.2206</a> after 1 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: The D'Deridex Project</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"temp_drydock_rom_battleship_pontilus"</em> (1 days)</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"switched_to_rom_gfx_culture"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2207.html">STH_naval_museum.2207</a></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2207.html">STH_naval_museum.2207</a> after 1 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: Reman Design Principles Incorporation</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"temp_drydock_rom_bop_jorek"</em> (1 days)</li>
+  <li>Set country flag <em>"temp_drydock_rom_shrike_cruiser_decius"</em> (1 days)</li>
+  <li>Set country flag <em>"temp_drydock_rom_warbird_kanassarum"</em> (1 days)</li>
+  <li>Set country flag <em>"temp_drydock_rom_starbird_valkis"</em> (1 days)</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"switched_to_rom_gfx_culture"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2208.html">STH_naval_museum.2208</a></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2208.html">STH_naval_museum.2208</a> after 1 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: Ultimate Interceptor Design</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"temp_drydock_rom_interceptor_tmara"</em> (1 days)</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"switched_to_rom_gfx_culture"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2209.html">STH_naval_museum.2209</a></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2209.html">STH_naval_museum.2209</a> after 1 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Last Increased Tech: Ultimate Warbird Design</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"temp_drydock_rom_warbird_valdore"</em> (1 days)</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"switched_to_rom_gfx_culture"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2210.html">STH_naval_museum.2210</a></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2210.html">STH_naval_museum.2210</a> after 1 days</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_tech_increased</code></li>
+</ul>
+
+<h2>Triggers (10)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2201.html"><code>STH_naval_museum.2201</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2202.html"><code>STH_naval_museum.2202</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2203.html"><code>STH_naval_museum.2203</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2204.html"><code>STH_naval_museum.2204</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2205.html"><code>STH_naval_museum.2205</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2206.html"><code>STH_naval_museum.2206</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2207.html"><code>STH_naval_museum.2207</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2208.html"><code>STH_naval_museum.2208</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2209.html"><code>STH_naval_museum.2209</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2210.html"><code>STH_naval_museum.2210</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 23.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.11.html">An invitation to join the peace summit at Babel One</a> (<code>STH_babel.11</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.30.html"><code>STH_babel.30</code></a></li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.31.html"><code>STH_babel.31</code></a></li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.32.html"><code>STH_babel.32</code></a></li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.13.html">The Coalition of Planets Formed</a> (<code>STH_babel.13</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1.html">The United Federation of Planets</a> (<code>theFederation.1</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1004.html"><code>theFederation.1004</code></a></li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/theFederation.10.html">The United Federation of Planets</a> (<code>theFederation.10</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/theFederation.6.html">The United Federation of Planets</a> (<code>theFederation.6</code>)</li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/sth_q_events.6000.html">Federation? Whoop-ti-doo!</a> (<code>sth_q_events.6000</code>)</li>
+<li>depth 20: <a href="https://www.stnewhorizons.org/ai/events/sth_q_events.11.html">Oh, come now...</a> (<code>sth_q_events.11</code>)</li>
+<li>depth 21: <a href="https://www.stnewhorizons.org/ai/events/sth_q_events.6020.html">Retiring ships</a> (<code>sth_q_events.6020</code>)</li>
+<li>depth 22: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2201.html"><code>STH_naval_museum.2201</code></a></li>
+<li>depth 23: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.2200.html"><code>STH_naval_museum.2200</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>temp_drydock_rom_battleship_gallant</code>, <code>temp_drydock_rom_battleship_pontilus</code>, <code>temp_drydock_rom_battleship_praetor</code>, <code>temp_drydock_rom_bop_jorek</code>, <code>temp_drydock_rom_bop_rea</code>, <code>temp_drydock_rom_bop_stanet</code>, <code>temp_drydock_rom_interceptor_arrenhe</code>, <code>temp_drydock_rom_interceptor_tliss</code>, <code>temp_drydock_rom_interceptor_tmara</code>, <code>temp_drydock_rom_interceptor_tvaro</code>, <code>temp_drydock_rom_shrike_cruiser_decius</code>, <code>temp_drydock_rom_starbird_debrune</code>, <code>temp_drydock_rom_starbird_tshen</code>, <code>temp_drydock_rom_starbird_valkis</code>, <code>temp_drydock_rom_warbird_kanassarum</code>, <code>temp_drydock_rom_warbird_sharien</code>, <code>temp_drydock_rom_warbird_stasek</code>, <code>temp_drydock_rom_warbird_tellus</code>, <code>temp_drydock_rom_warbird_valdore</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

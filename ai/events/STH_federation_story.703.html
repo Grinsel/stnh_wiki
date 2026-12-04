@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Mycelial Network - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.703.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Mycelial Network</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.703</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.703">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.703</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> The Mycelial Network (text key <code>STH_federation_story.800.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ussGlenn</code> (<a href="https://www.stnewhorizons.org/pictures/ussGlenn.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Efforts to research the transportation potential of the Mycelial Network have proven somewhat successful. Three ships have been designed and built to exploit the system. The Crossfield, Glenn and Discovery.</p>
+
+<p>While the Crossfield has been consigned to storage following early indications that the flaws in the construction process would result in catastrophic failure on activation of what the Starfleet Corps of Engineering have named the 'Spore Drive', the Discovery and Glenn have been approved for limited deployment and ongoing testing.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: Michael Burnham</li>
+  <li>Gender: Female</li>
+  <li>+21 Set Age</li>
+  <li>+2 Skill</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Hero</li>
+    <li>Trait: Aggressive</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set leader flag <em>"mburnham"</em></li>
+    <li>Set leader flag <em>"sthero"</em></li>
+    <li>Change Leader Portrait: Michael Burnham</li>
+    <li>Hero Recruit Message: <strong>yes</strong></li>
+    <li>Hero Recruit Message: <strong>yes</strong></li>
+    <li><strong>Change Leader Birthday:</strong><ul>
+      <li>BIRTHDAY: 2226</li></ul></li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Remember this globally as target <em>"leader_burnham"</em></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: CSS Discovery</li>
+  <li><strong>Settings:</strong><ul>
+    <li>Can Change Composition: <strong>yes</strong></li>
+    <li>Can Change Leader: <strong>yes</strong></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: ROOT</li>
+    <li>Set Fleet Stance: Passive</li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name: Discovery NCC-1031</li>
+      <li>Design: Crossfield</li>
+      <li>Graphical Culture: Confederation</li>
+      <li>Prefix: <strong>no</strong></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set ship flag <em>"USS_discovery"</em></li>
+        <li>Apply modifier <strong>"Dedicated Named Vessel"</strong> for -1 days</li>
+        <li>Apply modifier <strong>"TOS"</strong> for -1 days</li>
+        <li>Set ship flag <em>"legend_discovery"</em></li>
+        <li>Set ship flag <em>"legend_ship"</em></li>
+        <li>Set Ship Registry: <strong>no</strong></li>
+        <li>Set ship flag <em>"preset_reg"</em></li></ul></li></ul></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> root.capital_scope</li>
+      <li>+5 Distance</li>
+      <li>+0 Angle</li></ul></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Assign leader: Target "leader burnham"</li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: CSS Glenn</li>
+  <li><strong>Settings:</strong><ul>
+    <li>Can Change Composition: <strong>no</strong></li>
+    <li>Can Change Leader: <strong>yes</strong></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: ROOT</li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name: Glenn NCC-1030</li>
+      <li>Design: Crossfield</li>
+      <li>Graphical Culture: Confederation</li>
+      <li>Prefix: <strong>no</strong></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set ship flag <em>"USS_glenn"</em></li>
+        <li>Apply modifier <strong>"Hero Vessel"</strong> for -1 days</li>
+        <li>Set Ship Registry: <strong>no</strong></li>
+        <li>Set ship flag <em>"preset_reg"</em></li></ul></li></ul></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> root.capital_scope</li>
+      <li>+10 Distance</li>
+      <li>+60 Angle</li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"USS_glenn"</em> is set</li></ul></li>
+  <li>Apply modifier <strong>"Spore Drive Navigator"</strong> for -1 days</li>
+  <li>Set ship flag <em>"sh_spore_drive_navigator"</em></li>
+  <li>Remember this globally as target <em>"spore_drive_ship_tardigrade"</em></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"USS_discovery"</em> is set</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Has active modifier <strong>Spore Drive Navigator</strong></li>
+      <li>Ship flag <em>"sh_spore_drive_navigator"</em> is set</li></ul></li></ul></li>
+  <li>Remember this globally as target <em>"spore_drive_ship_no_tardigrade"</em></li>
+  <li>Set ship flag <em>"spore_drive_ship_no_tardigrade"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>STH_federation_story.800.a</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.702.html">The Mycelial Network</a> (<code>STH_federation_story.702</code>) - via option 2 "Research the drive system. (Military Version)"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 9.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.701.html">The Mycelial Network</a> (<code>STH_federation_story.701</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.700.html">Desperate Times</a> (<code>STH_federation_story.700</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.702.html">The Mycelial Network</a> (<code>STH_federation_story.702</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.703.html">The Mycelial Network</a> (<code>STH_federation_story.703</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>legend_discovery</code>, <code>legend_ship</code>, <code>mburnham</code>, <code>preset_reg</code>, <code>sh_spore_drive_navigator</code>, <code>spore_drive_ship_no_tardigrade</code>, <code>sthero</code>, <code>USS_discovery</code>, <code>USS_glenn</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Upgrade Orbital Research Starbase - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/megastructures/STH_research_starbase_upgrade.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Upgrade Orbital Research Starbase</h1>
+
+<ul>
+<li><strong>Type:</strong> Megastructure</li>
+<li><strong>ID:</strong> <code>STH_research_starbase_upgrade</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures &gt; STNH megastructures</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_research_starbase_upgrade">https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_research_starbase_upgrade</a></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Upgrades a dedicated Scientific Starbase in orbit of this planetary body to conduct and produce research.</p>
+
+<h2>Stats</h2>
+
+<ul>
+<li><strong>Origin:</strong> STNH (shown on the wiki page by default)</li>
+<li><strong>Build Time:</strong> 360 days</li>
+<li><strong>Entity:</strong> <code>research_station_frame_entity</code></li>
+<li><strong>Construction entity:</strong> <code>research_station_frame_entity</code></li>
+<li><strong>Upgrade From:</strong> none in the data</li>
+<li><strong>Portrait:</strong> <code>GFX_megastructure_orbital_battery_background</code></li>
+<li><strong>File:</strong> <code>STH_science.txt</code></li>
+</ul>
+
+<h2>Prerequisites</h2>
+
+<p>No technology prerequisites in the data.</p>
+
+<h2>Resources (cost, upkeep, production)</h2>
+
+<ul>
+<li>Category: Megastructures</li>
+<li><strong>Cost:</strong><ul>
+  <li>+350 Energy Credits</li>
+  <li>+200 Duranium Plates</li>
+  <li>+500 Alloys</li>
+  <li>+25 Trained Officers</li>
+  <li>+75 Unity</li></ul></li>
+</ul>
+
+<h2>Potential (when it appears as an option)</h2>
+
+<ul>
+<li>Is Medium Country: <strong>no</strong></li>
+<li>Has researched <strong>Large Scale Space Manufacturing</strong></li>
+</ul>
+
+<h2>On Build Complete (what happens when finished)</h2>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"research_starbase_upgrade_cooldown"</em> (10 years)</li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Set country flag <em>"research_starbase_upgrade_cooldown"</em> (5 years)</li></ul></li>
+  <li>Remove country flag <em>"research_starbase_upgrade_in_progress"</em></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"research_starbase_owner"</em></li></ul></li>
+<li><strong>The source's source -&gt; The planet:</strong><ul>
+  <li>Remember this as target <em>"research_starbase_location"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "research starbase location":</strong><ul>
+    <li>Is Inside Border: Event Target:Research Starbase Owner</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "research starbase location":</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>Random Fleet In System:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li>Is the same as Target "research starbase owner"</li></ul></li>
+          <li>Fleet flag <em>"research_starbase_station"</em> is set</li>
+          <li><em>@event_target = true</em></li>
+          <li><code>research_starbase_location = true</code></li></ul></li>
+        <li><strong>Pick a random owned ship:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Ship size is <strong>Science Station</strong></li></ul></li>
+          <li>Remember this as target <em>"research_starbase_upgrade_ship"</em></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "research starbase upgrade ship" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Research Starbase</li>
+      <li><strong>Settings:</strong><ul>
+        <li>Spawn Debris: <strong>no</strong></li>
+        <li>Uses Naval Capacity: <strong>no</strong></li>
+        <li>Can Change Composition: <strong>no</strong></li>
+        <li>Can Change Leader: <strong>yes</strong></li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Transfer ownership to: Target "research starbase owner"</li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: Event Target:Research Starbase Upgrade Ship</li>
+          <li>Random Existing Design: Science Station</li>
+          <li>Graphical Culture: Event Target:Research Starbase Owner</li>
+          <li>Prefix: <strong>yes</strong></li>
+          <li><strong>Effect:</strong><ul>
+            <li>+0.005 Set Disable At Health</li></ul></li></ul></li>
+        <li><strong>Set Location:</strong><ul>
+          <li><strong>Target:</strong> event_target:research_starbase_upgrade_ship</li>
+          <li>+0 Distance</li></ul></li>
+        <li>Set fleet flag <em>"reearch_starbase_fleet"</em></li>
+        <li>Set fleet flag <em>"research_starbase_station"</em></li>
+        <li><em>@event_target = true</em></li>
+        <li><code>research_starbase_location = true</code></li></ul></li></ul></li>
+    <li><strong>Target "research starbase upgrade ship":</strong><ul>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li>The leader exists</li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Unassign leader</li></ul></li>
+        <li>Delete Fleet: This</li></ul></li></ul></li></ul></li></ul></li>
+<li>Remove Megastructure: Fromfrom</li>
+</ul>
+
+<h2>Flags set</h2>
+
+<p>Flags that this megastructure's scripts set (useful to find events that check them):</p>
+
+<ul>
+<li><code>reearch_starbase_fleet</code></li>
+<li><code>research_starbase_station</code></li>
+<li><code>research_starbase_upgrade_cooldown</code></li>
+<li><code>research_starbase_upgrade_in_progress</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

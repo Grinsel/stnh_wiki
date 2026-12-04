@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Borg Threat - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg.1024.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Borg Threat</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg.1024</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg.html">Events &gt; STH_borg</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.1024">https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.1024</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg</code> (faction: borg, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Borg Threat (text key <code>STH_borg.1024.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgBattle</code> (<a href="https://www.stnewhorizons.org/pictures/borgBattle.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_mechanics_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Long-range sensors have detected a marked increase in Borg intelligence activity directed at our territory. The Collective has not yet committed an invasion force, but it is systematically assessing our military, technology, and population.</p>
+
+<p>The window to prepare is limited. Reinforce our defences, coordinate with our neighbours, and make use of anti-adaptation measures before the Borg decide that resistance is futile.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+<li><strong>The source:</strong><ul>
+  <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Prepare our defences.</li>
+</ol>
+
+<h2>Option 1 of 1: Prepare our defences.</h2>
+
+<p>Button text key: <code>STH_borg.1024.a</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.50.html">Assimilation Target Identified</a> (<code>STH_borg_story.50</code>) - via option 1 "Assimilate [borg_target_name_1.owner_species.GetBorgSpecies] homeworld, designation [borg_target_name_1.capital_scope.GetName]. (Player Empire)", option 2 "Assimilate [borg_target_name_2.owner_species.GetBorgSpecies] homeworld, designation [borg_target_name_2.capital_scope.GetName].", option 3 "Assimilate [borg_target_name_3.owner_species.GetBorgSpecies] homeworld, designation [borg_target_name_3.capital_scope.GetName].", option 4 "Assimilate [borg_target_name_4.owner_species.GetBorgSpecies] homeworld, designation [borg_target_name_4.capital_scope.GetName]."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 24 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1022.html"><code>STH_borg.1022</code></a>; this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1022.html"><code>STH_borg.1022</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1023.html"><code>STH_borg.1023</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.50.html">Assimilation Target Identified</a> (<code>STH_borg_story.50</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1024.html">Borg Threat</a> (<code>STH_borg.1024</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

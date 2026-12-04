@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Cardassia withdraws from Bajor - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.108.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Cardassia withdraws from Bajor</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_occupation_situation.108</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.html">Events &gt; STH_occupation_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.108">https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.108</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_occupation_situation</code> (faction: dominion, category: misc, 95 events)</li>
+<li><strong>Title:</strong> Cardassia withdraws from Bajor (text key <code>STH_occupation_situation.108.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_bajor_occupation</code> (<a href="https://www.stnewhorizons.org/pictures/bajor_occupation.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_occupation_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>In a shock decision we have been notified by the Cardassian civilian government that their 'assistance' and 'friendship 'will no longer be offered to the Bajoran people. Their forces have begun to evacuate, destroying any and all equipment that they can get their hands on, including vast the vast fields of the Dahkur Province and the slaughter at Gallitep. The former ore-processing station Terok Nor now belongs to us despite the massive damage done to it as the Cardassians left.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Bajoran Under Cardassian Occupation: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Sth Bajoran Occupation Release Cleanup: <strong>yes</strong></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+  <li><strong>Set Subject Of:</strong><ul>
+    <li>Who: None</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+  <li>Rename to <strong>"Bajoran Provisional Government"</strong></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.111.html">STH_occupation_situation.111</a> after 1200 days</li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Name: Kalem Apren</li>
+    <li>Species: Event Target:BajoranSpecies</li>
+    <li>Gender: Male</li>
+    <li>+60 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Army Veteran</li>
+      <li>Trait: Agrarian Upbringing</li>
+      <li>Trait: Resistance Fighter</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set leader flag <em>"kalemapren"</em></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Remember this as target <em>"bajoran_leader_temp"</em></li></ul></li></ul></li>
+  <li>Assign leader: Target "bajoran leader temp"</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Withdraw from Bajor.</li>
+</ol>
+
+<h2>Option 1 of 1: Withdraw from Bajor.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.108.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has communications with Target "cardassian union"</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as Target "bajoran republic"</li>
+      <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.109.html">STH_occupation_situation.109</a> after 1 days</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"world_occupier"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.110.html">STH_occupation_situation.110</a> after 3 days</li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+  <li>Remove planet flag <em>"occupation_target"</em></li>
+  <li>Remove modifier <strong>"Heavily Armed Bajoran Resistance Cells"</strong></li>
+  <li>Remove modifier <strong>"Occupation"</strong></li>
+  <li>Apply modifier <strong>"Liberation Fever"</strong> for 1000 days</li>
+  <li>+35 Add Planet Devastation</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.109.html">Cardassia withdraws from Bajor</a> (<code>STH_occupation_situation.109</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.110.html">Cardassia withdraws from Bajor</a> (<code>STH_occupation_situation.110</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.html">Bajoran Freedom</a> (<code>STH_occupation_situation.106</code>) - via option 2 "Bajor is no longer worth the effort."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.109.html">Cardassia withdraws from Bajor</a> (<code>STH_occupation_situation.109</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.110.html">Cardassia withdraws from Bajor</a> (<code>STH_occupation_situation.110</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.111.html"><code>STH_occupation_situation.111</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 29 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.html">Peace conference sabotaged</a> (<code>STH_occupation_situation.115</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.html">Peace conference sabotaged</a> (<code>STH_occupation_situation.115</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.html">Bajoran Freedom</a> (<code>STH_occupation_situation.106</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.108.html">Cardassia withdraws from Bajor</a> (<code>STH_occupation_situation.108</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>kalemapren</code>, <code>stnh_hero_leader</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

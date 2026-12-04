@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Diplomatic Outreach - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Diplomatic Outreach</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mission.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mission.html">Events &gt; STH_hero_mission</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&amp;selectedEvent=STH_hero_mission.5">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&amp;selectedEvent=STH_hero_mission.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mission</code> (faction: generic, category: misc, 26 events)</li>
+<li><strong>Title:</strong> Diplomatic Outreach (text key <code>STH_hero_mission.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mission_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The conference on [diplomatic_target1.GetName] has ended in failure, leaving relations between the [Root.Owner.GetName] and the [diplomatic_target1.Owner.GetName] strained.</p>
+
+<p>The first week was productive and seemed to hint at a mutually beneficial agreement between the two powers. However, by the end of the second week the lead negotiator on [diplomatic_target1.Owner.GetRulerTitle] [diplomatic_target1.Owner.GetRulerName]'s diplomatic team refused to work in the same room as Captain [diplomacyHeroLeader1.GetName] after apparently misinterpreting a joke [diplomacyHeroLeader1.GetSheHe] made at the negotiator's expense.</p>
+
+<p>With the [Root.Owner.GetName] negotiating team unwilling to exclude the Captain, the conference ended early with few of it's objectives met.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"diplomacyHeroLeader1"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>The mission is a failure.</li>
+<li>Offer the [diplomatic_target1.Owner.GetName] compensation.</li>
+</ol>
+
+<h2>Option 1 of 2: The mission is a failure.</h2>
+
+<p>Button text key: <code>STH_hero_mission.5.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><strong>The leader:</strong><ul>
+  <li>+50 Add Experience</li></ul></li>
+<li><strong>Target "diplomatic target1.owner":</strong><ul>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.6.html">STH_hero_mission.6</a></li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_concerned"</em> towards The root scope -&gt; The owner</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.6.html">Diplomatic Outreach</a> (<code>STH_hero_mission.6</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Offer the [diplomatic_target1.Owner.GetName] compensation.</h2>
+
+<p>Button text key: <code>STH_hero_mission.5.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Has Country Resource:</strong><ul>
+    <li>Type: Energy Credits</li>
+    <li>Amount: more than 74</li></ul></li>
+  <li><strong>Has Country Resource:</strong><ul>
+    <li>Type: Unity</li>
+    <li>Amount: more than 14</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Blue Option</li>
+<li><strong>The leader:</strong><ul>
+  <li>+50 Add Experience</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Energy Credits -75, Unity -15</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "diplomatic target1.owner":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.7.html">STH_hero_mission.7</a></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong></li>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.20.html">STH_hero_mission.20</a> after 1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.7.html">Diplomatic Outreach</a> (<code>STH_hero_mission.7</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.20.html">Rebels attack!</a> (<code>STH_hero_mission.20</code>)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.6.html">Diplomatic Outreach</a> (<code>STH_hero_mission.6</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.7.html">Diplomatic Outreach</a> (<code>STH_hero_mission.7</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.20.html">Rebels attack!</a> (<code>STH_hero_mission.20</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 12 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.2.html">Diplomatic Outreach</a> (<code>STH_hero_mission.2</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.2.html">Diplomatic Outreach</a> (<code>STH_hero_mission.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.20.html">Rebels attack!</a> (<code>STH_hero_mission.20</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.3.html">Diplomatic Outreach</a> (<code>STH_hero_mission.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.4.html">Diplomatic Outreach</a> (<code>STH_hero_mission.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.22.html">Rebels attack!</a> (<code>STH_hero_mission.22</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.10.html">Diplomatic Outreach</a> (<code>STH_hero_mission.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.5.html">Diplomatic Outreach</a> (<code>STH_hero_mission.5</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.8.html">Diplomatic Outreach</a> (<code>STH_hero_mission.8</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.11.html">Diplomatic Outreach</a> (<code>STH_hero_mission.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.6.html">Diplomatic Outreach</a> (<code>STH_hero_mission.6</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.7.html">Diplomatic Outreach</a> (<code>STH_hero_mission.7</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.9.html">Diplomatic Outreach</a> (<code>STH_hero_mission.9</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

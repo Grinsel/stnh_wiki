@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Excelsior-Class Starship - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_shipyards.130.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Excelsior-Class Starship</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_shipyards.130</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-shipyards.html">Events &gt; STH_shipyards</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&amp;selectedEvent=STH_shipyards.130">https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&amp;selectedEvent=STH_shipyards.130</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_shipyards</code> (faction: generic, category: misc, 125 events)</li>
+<li><strong>Title:</strong> Excelsior-Class Starship (text key <code>STH_shipyards.130.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_utopiaPlanitia</code> (<a href="https://www.stnewhorizons.org/pictures/utopiaPlanitia.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_naval_shipyards_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Excelsior-class is a type of Federation starship, designed with advanced modular technologies allowing for regular upgrades as technology advances, making it one of the longest serving starship designs and one of the most recognizable ships in the fleet.</p>
+
+<p>Starfleet had high hopes for the first ship of this class, the prototype was equipped with a transwarp drive, and was regarded as that century's 'Great Experiment'.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"flag_ship_excelsior"</em> is set</li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"exc_science_NO"</em> (3 days)</li></ul></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseB"</em> is set</li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"exc_military_NO"</em> (3 days)</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Science Flagship</li>
+<li>Military Flagship</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 3: Science Flagship</h2>
+
+<p>Button text key: <code>STH_science_flagship</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"con_science_NO"</em> is set</li>
+  <li>Country flag <em>"naval_shipyards_constructing"</em> is set</li>
+  <li>Country flag <em>"fed_exploration_cruiser_exc_decom"</em> is set</li>
+  <li>Country flag <em>"enterpriseB_comissioned"</em> is set</li>
+  <li>Country flag <em>"enterpriseC_comissioned"</em> is set</li>
+  <li>Country flag <em>"enterpriseD_comissioned"</em> is set</li>
+  <li>Country flag <em>"enterpriseE_comissioned"</em> is set</li>
+  <li>Country flag <em>"enterprise_building"</em> is set</li>
+  <li>Country flag <em>"drydock_fed_hero_ship_excelsior"</em> is set</li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_constitution"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_constitutionA"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_excelsior"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_ambassador"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterprise"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseA"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseB"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseC"</em> is set</li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 200</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 80</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Tallonian Crystal</li>
+    <li>Value: at least 5</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 10</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Magnesite</li>
+    <li>Value: at least 5</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.131.html">STH_shipyards.131</a> after 450 days</li>
+<li>Large Fixed Alloys Reward: <strong>yes</strong></li>
+<li>Set country flag <em>"fed_exploration_cruiser_con_decom"</em></li>
+<li>Set country flag <em>"fed_exploration_cruiser_cona_decom"</em></li>
+<li>Set country flag <em>"flag_ship_owned"</em></li>
+<li>Set country flag <em>"enterprise_building"</em> (455 days)</li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+451 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.131.html">USS Enterprise NCC-1701-B Commissioned</a> (<code>STH_shipyards.131</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>enterprise_building</code>, <code>fed_exploration_cruiser_con_decom</code>, <code>fed_exploration_cruiser_cona_decom</code>, <code>flag_ship_owned</code></p>
+
+<h2>Option 2 of 3: Military Flagship</h2>
+
+<p>Button text key: <code>STH_military_flagship</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>No existing Excelsior Class Hero Ships.</li>
+<li>Has researched <strong>The Grand Experiment</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"con_military_NO"</em> is set</li>
+  <li>Country flag <em>"naval_shipyards_constructing"</em> is set</li>
+  <li>Country flag <em>"fed_exploration_cruiser_exc_decom"</em> is set</li>
+  <li>Country flag <em>"enterpriseB_comissioned"</em> is set</li>
+  <li>Country flag <em>"enterpriseC_comissioned"</em> is set</li>
+  <li>Country flag <em>"enterpriseD_comissioned"</em> is set</li>
+  <li>Country flag <em>"enterpriseE_comissioned"</em> is set</li>
+  <li>Country flag <em>"enterprise_building"</em> is set</li>
+  <li>Country flag <em>"drydock_fed_advanced_cruiser_excelsior"</em> is set</li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_constitution"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_constitutionA"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_excelsior"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"flag_ship_ambassador"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterprise"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseA"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseB"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"hero_ship_enterpriseC"</em> is set</li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 200</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 80</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Tallonian Crystal</li>
+    <li>Value: at least 5</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 10</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Magnesite</li>
+    <li>Value: at least 5</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.132.html">STH_shipyards.132</a> after 450 days</li>
+<li>Large Fixed Alloys Reward: <strong>yes</strong></li>
+<li>Set country flag <em>"fed_exploration_cruiser_con_decom"</em></li>
+<li>Set country flag <em>"fed_exploration_cruiser_cona_decom"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+451 days</li></ul></li>
+<li>Set country flag <em>"enterprise_building"</em> (455 days)</li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.132.html">USS Enterprise NCC-1701-B Commissioned</a> (<code>STH_shipyards.132</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>enterprise_building</code>, <code>fed_exploration_cruiser_con_decom</code>, <code>fed_exploration_cruiser_cona_decom</code></p>
+
+<h2>Option 3 of 3: Back.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1001.y</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">STH_shipyards.10</a></li>
+  <li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+  <li>Set country flag <em>"flag_ship_owned"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>flag_ship_owned</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.100.html">Flagship Designs</a> (<code>STH_shipyards.100</code>) - via option 4 "Excelsior-Class."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.131.html">USS Enterprise NCC-1701-B Commissioned</a> (<code>STH_shipyards.131</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.132.html">USS Enterprise NCC-1701-B Commissioned</a> (<code>STH_shipyards.132</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.50.html">The Enterprise-B</a> (<code>STH_tng.50</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.131.html">USS Enterprise NCC-1701-B Commissioned</a> (<code>STH_shipyards.131</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.130.html">Excelsior-Class Starship</a> (<code>STH_shipyards.130</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>enterprise_building</code>, <code>exc_military_NO</code>, <code>exc_science_NO</code>, <code>fed_exploration_cruiser_con_decom</code>, <code>fed_exploration_cruiser_cona_decom</code>, <code>flag_ship_owned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

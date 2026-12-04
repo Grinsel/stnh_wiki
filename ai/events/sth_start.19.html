@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_start.19 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_start.19.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_start.19</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_start.19</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-start.html">Events &gt; sth_start</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.19">https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.19</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_start</code> (faction: generic, category: misc, 67 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_start.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country type is <strong>Global Event</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "sth_start.19"</em></li>
+<li>Add Appropriate Start Techs: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Tng Era: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"tng_techs_added"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Grant All Tier 4 5: <strong>yes</strong></li>
+  <li><em>Log: "sth_start.19 TNG - [THIS.GetName]"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"undine_vanguard"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Add Undine Start Tech: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Add Tng Cardassian Tech: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"vau_nakat_order"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Add Appropriate Start Techs: <strong>yes</strong></li></ul></li>
+<li>Set country flag <em>"starting_techs_added_via_start"</em></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Has active modifier <strong>AI Bonuses</strong></li></ul></li></ul></li>
+  <li>Apply modifier <strong>"AI Bonuses"</strong> for -1 days</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.10002.html"><code>sth_start.10002</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_start.999.html">What's new in ST Horizons</a> (<code>sth_start.999</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_start.999.html">What's new in ST Horizons</a> (<code>sth_start.999</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_start.10002.html"><code>sth_start.10002</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.139.html"><code>STH_fix.139</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.11.html"><code>sth_start.11</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.19.html"><code>sth_start.19</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>starting_techs_added_via_start</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

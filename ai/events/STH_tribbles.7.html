@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Tribbles on the loose! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tribbles.7.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Tribbles on the loose!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tribbles.7</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tribbles.html">Events &gt; STH_tribbles</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&amp;selectedEvent=STH_tribbles.7">https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&amp;selectedEvent=STH_tribbles.7</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tribbles</code> (faction: generic, category: anomaly, 17 events)</li>
+<li><strong>Title:</strong> Tribbles on the loose! (text key <code>STH_tribbles.7.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_tribbleShip</code> (<a href="https://www.stnewhorizons.org/pictures/shipTribbles.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_TroubleWithTribbles.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Captain! It appears that one of our crew members had a moment of madness and brought a single Tribble back aboard the [tribble_ship.GetName] and now the ship is over run by the little demons.</p>
+
+<p>Crew members are desperately pulling Tribbles out of the replicators, the warp core matrix and even the waste services. It won't be long before the whole ship has been tribbled!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>+0.25 Reduce Hp Percent</li>
+<li>Remember this as target <em>"tribble_ship"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Actively remove the Tribbles.</li>
+<li>Wait the situation out.</li>
+</ol>
+
+<h2>Option 1 of 2: Actively remove the Tribbles.</h2>
+
+<p>Button text key: <code>STH_tribbles.7.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Influence: Amount: at least 150</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Large Fixed Influence Cost: <strong>yes</strong></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>50:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.12.html">STH_tribbles.12</a> after 1 days</li></ul></li>
+  <li><strong>30:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.8.html">STH_tribbles.8</a> after 1 days</li></ul></li>
+  <li><strong>19:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.11.html">STH_tribbles.11</a> after 1 days</li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.10.html">STH_tribbles.10</a> after 1 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.8.html">Vessel under attack!</a> (<code>STH_tribbles.8</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.10.html">Ship destroyed!</a> (<code>STH_tribbles.10</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.11.html">Ship damaged</a> (<code>STH_tribbles.11</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.12.html">A Tribble free zone</a> (<code>STH_tribbles.12</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Wait the situation out.</h2>
+
+<p>Button text key: <code>STH_tribbles.7.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply modifier <strong>"Tribbles on the ship"</strong> for 90 days</li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>60:</strong></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>The leader exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Gain trait: <strong>Tribble Companion</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>The leader exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Gain trait: <strong>The Evil Tribble</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>20:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.11.html">STH_tribbles.11</a> after 1 days</li></ul></li>
+  <li><strong>5:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.10.html">STH_tribbles.10</a> after 1 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.10.html">Ship destroyed!</a> (<code>STH_tribbles.10</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.11.html">Ship damaged</a> (<code>STH_tribbles.11</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.30.html"><code>STH_tribbles.30</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.8.html">Vessel under attack!</a> (<code>STH_tribbles.8</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.10.html">Ship destroyed!</a> (<code>STH_tribbles.10</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.11.html">Ship damaged</a> (<code>STH_tribbles.11</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.12.html">A Tribble free zone</a> (<code>STH_tribbles.12</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.30.html"><code>STH_tribbles.30</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.30.html"><code>STH_tribbles.30</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.7.html">Tribbles on the loose!</a> (<code>STH_tribbles.7</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.10.html">Ship destroyed!</a> (<code>STH_tribbles.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.11.html">Ship damaged</a> (<code>STH_tribbles.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.12.html">A Tribble free zone</a> (<code>STH_tribbles.12</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.8.html">Vessel under attack!</a> (<code>STH_tribbles.8</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.9.html">Victory!</a> (<code>STH_tribbles.9</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

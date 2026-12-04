@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Khitomer System under attack - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Khitomer System under attack</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_story.2000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.html">Events &gt; STH_klingon_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.2000">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.2000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_story</code> (faction: klingon, category: story, 88 events)</li>
+<li><strong>Title:</strong> Khitomer System under attack (text key <code>STH_klingon_story.2000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_khitomer1</code> (<a href="https://www.stnewhorizons.org/pictures/KhitomerPlanet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Reports are coming in from the Khitomer system, hostile ships have been sighted at the edge of the system with weapons active. The planetary defences around Khitomer do not seem to be responding and there is a thriving colony of Klingons living on the planet. This could become a massacre.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>An armada of attack ships have been reported heading deep into the Khitomer system, our outer system defences appear ineffectual, leaving the planet open to attack. Many in the high council fear that this could become a massacre.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Are Story Events Allowed: <strong>yes</strong></li>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"khitomer_attack"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"romulan_star_empire"</em> is set</li>
+<li>Sth Random Maps: <strong>no</strong></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>no</strong></li>
+    <li>Years passed: at least 195</li>
+    <li>Years passed: fewer than 225</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>yes</strong></li>
+    <li>Years passed: at least 43</li></ul></li></ul></li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li><strong>The planet:</strong><ul>
+    <li>Has Carrier Flag: Khitomer Planet</li></ul></li></ul></li>
+<li>Is independent</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Khitomer Planet</li></ul></li></ul></li>
+  <li>Remember this as target <em>"khitomer_planet"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Khitomer V</li></ul></li>
+  <li>Remember this as target <em>"khitomer_system"</em></li></ul></li>
+<li>Set country flag <em>"khitomer_attack"</em></li>
+<li>Set country flag <em>"khitomer_crisis"</em> (5000 days)</li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Request help from the UFP.</li>
+<li>Request help from the Son'a.</li>
+<li>Request help from the Gorn.</li>
+<li>Request help from the Suliban.</li>
+<li>Request help from the Suliban.</li>
+</ol>
+
+<h2>Option 1 of 5: Request help from the UFP.</h2>
+
+<p>Button text key: <code>STH_klingon_story.2000.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+  <li><strong>Not:</strong> Is at war with The root scope</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Log: "ufp"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"rescueCountry"</em></li>
+  <li>Set country flag <em>"khitomer_attack_rescuer"</em></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.html">STH_klingon_story.2001</a> after 2 days (random delay up to 3 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 70</code></li>
+<li><strong>More likely (x200)</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+    <li>Is player-controlled</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.html">Khitomer System under attack</a> (<code>STH_klingon_story.2001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>khitomer_attack_rescuer</code></p>
+
+<h2>Option 2 of 5: Request help from the Son'a.</h2>
+
+<p>Button text key: <code>STH_klingon_story.2000.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"sona_command"</em> is set</li>
+  <li><strong>Not:</strong> Is at war with The root scope</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Log: "sona"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"sona_command"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"rescueCountry"</em></li>
+  <li>Set country flag <em>"khitomer_attack_rescuer"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.html">STH_klingon_story.2001</a> after 2 days (random delay up to 3 days)</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li><strong>More likely (x200)</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"sona_command"</em> is set</li>
+    <li>Is player-controlled</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.html">Khitomer System under attack</a> (<code>STH_klingon_story.2001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>khitomer_attack_rescuer</code></p>
+
+<h2>Option 3 of 5: Request help from the Gorn.</h2>
+
+<p>Button text key: <code>STH_klingon_story.2000.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"gorn_empire"</em> is set</li>
+  <li><strong>Not:</strong> Is at war with The root scope</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Log: "gorn"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"gorn_empire"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"rescueCountry"</em></li>
+  <li>Set country flag <em>"khitomer_attack_rescuer"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.html">STH_klingon_story.2001</a> after 2 days (random delay up to 3 days)</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 15</code></li>
+<li><strong>More likely (x200)</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"gorn_empire"</em> is set</li>
+    <li>Is player-controlled</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.html">Khitomer System under attack</a> (<code>STH_klingon_story.2001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>khitomer_attack_rescuer</code></p>
+
+<h2>Option 4 of 5: Request help from the Suliban.</h2>
+
+<p>Button text key: <code>STH_klingon_story.2000.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"suliban_cabal"</em> is set</li>
+  <li><strong>Not:</strong> Is at war with The root scope</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Log: "suliban"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"suliban_cabal"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"rescueCountry"</em></li>
+  <li>Set country flag <em>"khitomer_attack_rescuer"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.html">STH_klingon_story.2001</a> after 2 days (random delay up to 3 days)</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>More likely (x200)</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"suliban_cabal"</em> is set</li>
+    <li>Is player-controlled</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.html">Khitomer System under attack</a> (<code>STH_klingon_story.2001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>khitomer_attack_rescuer</code></p>
+
+<h2>Option 5 of 5: Request help from the Suliban.</h2>
+
+<p>Button text key: <code>STH_klingon_story.2000.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"khitomer_attack_no_options"</em></li>
+<li><em>Log: "STH_klingon_story.2000 - no available options"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>khitomer_attack_no_options</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Every Relation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as Target "rescueCountry"</li>
+      <li>Is the same as The root scope</li></ul></li>
+    <li><strong>Not:</strong> Country flag <em>"khitomer_attack_rescuer"</em> is set</li>
+    <li>Has communications with The root scope</li>
+    <li>Has communications with Target "klingon empire"</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2002.html">STH_klingon_story.2002</a> after 2 days (random delay up to 3 days)</li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_five_year_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.html">Khitomer System under attack</a> (<code>STH_klingon_story.2001</code>) - from option 1, option 2, option 3, option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2002.html">Khitomer System under attack</a> (<code>STH_klingon_story.2002</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2000.html">Khitomer System under attack</a> (<code>STH_klingon_story.2000</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2000.html">Khitomer System under attack</a> (<code>STH_klingon_story.2000</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.html">Khitomer System under attack</a> (<code>STH_klingon_story.2001</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2002.html">Khitomer System under attack</a> (<code>STH_klingon_story.2002</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2003.html">Devastating Attack in Khitomer System</a> (<code>STH_klingon_story.2003</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2004.html">Klingons call for aid</a> (<code>STH_klingon_story.2004</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2007.html">Khitomer: Arrived too late</a> (<code>STH_klingon_story.2007</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2005.html">Khitomer: Arrived too late</a> (<code>STH_klingon_story.2005</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2006.html">Khitomer: Arrived too late</a> (<code>STH_klingon_story.2006</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>khitomer_attack</code>, <code>khitomer_attack_no_options</code>, <code>khitomer_attack_rescuer</code>, <code>khitomer_crisis</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

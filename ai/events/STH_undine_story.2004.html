@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Gomtuu Found - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2004.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Gomtuu Found</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.2004</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.2004">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.2004</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Gomtuu Found (text key <code>STH_undine_story.2004.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_gomtuu</code> (<a href="https://www.stnewhorizons.org/pictures/gomtuu.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>This strange creature pocesses much knowledge and power, power which could rightlyfully be ours. If it cannot hold onto its power, then it must be considered weak. We should attack it and take its gifts for the Undine.</p>
+
+<p>Letting it go would be a sign of weakness on our part.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Attack the Gomtuu.</li>
+<li>It is not worth our interest.</li>
+</ol>
+
+<h2>Option 1 of 2: Attack the Gomtuu.</h2>
+
+<p>Button text key: <code>STH_undine_story.2004.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "undine gomtuu country":</strong><ul>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li></ul></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"undine_gomtuu_fleet"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2007.html">STH_undine_story.2007</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2007.html"><code>STH_undine_story.2007</code></a></li>
+</ul>
+
+<h2>Option 2 of 2: It is not worth our interest.</h2>
+
+<p>Button text key: <code>STH_undine_story.2004.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"undine_gomtuu_fleet"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2005.html">STH_undine_story.2005</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2005.html">Gomtuu Departs</a> (<code>STH_undine_story.2005</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2003.html">Communication from Gomtuu</a> (<code>STH_undine_story.2003</code>) - via option 4 "Close communications."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2005.html">Gomtuu Departs</a> (<code>STH_undine_story.2005</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2007.html"><code>STH_undine_story.2007</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2002.html">Gomtuu Found</a> (<code>STH_undine_story.2002</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2002.html">Gomtuu Found</a> (<code>STH_undine_story.2002</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2003.html">Communication from Gomtuu</a> (<code>STH_undine_story.2003</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2004.html">Gomtuu Found</a> (<code>STH_undine_story.2004</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2005.html">Gomtuu Departs</a> (<code>STH_undine_story.2005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2007.html"><code>STH_undine_story.2007</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

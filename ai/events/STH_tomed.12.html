@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Tomed Incident - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Tomed Incident</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tomed.12</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tomed.html">Events &gt; STH_tomed</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tomed&amp;selectedEvent=STH_tomed.12">https://www.stnewhorizons.org/events.html?namespace=STH_tomed&amp;selectedEvent=STH_tomed.12</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tomed</code> (faction: romulan, category: misc, 45 events)</li>
+<li><strong>Title:</strong> The Tomed Incident (text key <code>STH_tomed.12.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulan_attack</code> (<a href="https://www.stnewhorizons.org/pictures/romulan_attack.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tomed_incident_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Reports are coming in from our outposts on [tomed_incident_planet2.GetName] it appears an unknown force has launched an unprovoked attack on the planet. Starfleet Command has every reason to believe this is an attack from the Romulan Star Empire and has the intention of destroying the colony and all Federation citizens who live there.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Is at war with Target "romulan star empire"</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Planet flag <em>"tomed_incident_planet2"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"tomed_incident_planet2"</em></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: 'Romulan Empire</li>
+  <li>Ship Prefix: IRW</li>
+  <li>Type: Enclave</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li>Species: Event Target:RomulanSpecies</li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Romulan2.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: Circle.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>green</li>
+      <li>black</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Militarist</li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Set country flag <em>"romulan_tomed_country"</em></li>
+  <li>Set country flag <em>"stnh_can_build_romulan_hulls"</em></li>
+  <li>Set country flag <em>"sth_has_unique_ship_techs"</em></li>
+  <li>Set country flag <em>"stnh_romulan_build_access_bootstrapped"</em></li>
+  <li>Remember this as target <em>"romulan_tomed_country"</em></li>
+  <li><strong>For every country:</strong><ul>
+    <li>Establish Communications No Message: Prev</li></ul></li>
+  <li>Set Graphical Culture: Romulan</li>
+  <li><strong>Copy Techs From:</strong><ul>
+    <li><strong>Target:</strong> event_target:romulan_star_empire</li></ul></li>
+  <li><strong>Create Ship Design:</strong><ul>
+    <li>Design: Tomed Praetor</li></ul></li>
+  <li>Add Ship Design: Last Created Design</li>
+  <li><strong>Create Ship Design:</strong><ul>
+    <li>Design: Tomed Pontilus</li></ul></li>
+  <li>Add Ship Design: Last Created Design</li>
+  <li><strong>Create Ship Design:</strong><ul>
+    <li>Design: Tomed Sharien</li></ul></li>
+  <li>Add Ship Design: Last Created Design</li>
+  <li><strong>Create Ship Design:</strong><ul>
+    <li>Design: Tomed T'Liss</li></ul></li>
+  <li>Add Ship Design: Last Created Design</li>
+  <li><strong>Create Ship Design:</strong><ul>
+    <li>Design: Tomed S'Tanet</li></ul></li>
+  <li>Add Ship Design: Last Created Design</li>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li></ul></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: Romulan Blockade</li>
+  <li><strong>Settings:</strong><ul>
+    <li>Can Upgrade: <strong>no</strong></li>
+    <li>Can Disband: <strong>no</strong></li>
+    <li>Can Change Composition: <strong>no</strong></li>
+    <li>Can Change Leader: <strong>no</strong></li>
+    <li>Uses Naval Capacity: <strong>no</strong></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set fleet flag <em>"tomed_incident_planet2_fleet"</em></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: Target "romulan tomed country"</li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed Praetor</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed Praetor</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed Praetor</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed Praetor</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed Pontilus</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed Pontilus</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed Sharien</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed Sharien</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed Sharien</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed Sharien</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed T'Liss</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed T'Liss</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed T'Liss</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed S'Tanet</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed S'Tanet</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed S'Tanet</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed S'Tanet</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed S'Tanet</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Tomed S'Tanet</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:tomed_incident_planet2</li>
+    <li>+500 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li><strong>Every Owned Ship:</strong><ul>
+    <li>Apply modifier <strong>"No Retreat"</strong> for -1 days</li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Species: Event Target:RomulanSpecies</li>
+      <li>Name: Tales Vreenak</li>
+      <li>Gender: Female</li>
+      <li>+5 Skill</li></ul></li></ul></li>
+  <li>Assign leader: last_created_leader</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.13.html">STH_tomed.13</a></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"romulan_tomed_country"</em> is set</li></ul></li>
+  <li><strong>Target "united federation of planets":</strong><ul>
+    <li>Remember this as target <em>"fleetPowerSource"</em></li></ul></li>
+  <li>Remember this as target <em>"fleetPowerTarget"</em></li>
+  <li>Grab Fleet Power To Variable: <strong>yes</strong></li>
+  <li>Scale Fleet Power To Variable: <strong>yes</strong></li>
+  <li><strong>Multiply Variable:</strong><ul>
+    <li>Which: TempFleetValue</li>
+    <li><code>value = 1.2</code></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html">STH_utility_events.100</a> after 3 days</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Scramble our forces now!</li>
+</ol>
+
+<h2>Option 1 of 1: Scramble our forces now!</h2>
+
+<p>Button text key: <code>STH_tomed.12.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set global flag <em>"tomed_attack_ongoing"</em></li>
+<li><strong>Target "romulan star empire":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.14.html">STH_tomed.14</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.14.html">The Tomed Incident</a> (<code>STH_tomed.14</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>tomed_attack_ongoing</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>) - via option 1 "Prepare an attack!"</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.13.html"><code>STH_tomed.13</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.14.html">The Tomed Incident</a> (<code>STH_tomed.14</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>romulan_tomed_country</code>, <code>sth_has_unique_ship_techs</code>, <code>stnh_can_build_romulan_hulls</code>, <code>stnh_romulan_build_access_bootstrapped</code>, <code>tomed_attack_ongoing</code>, <code>tomed_incident_planet2_fleet</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

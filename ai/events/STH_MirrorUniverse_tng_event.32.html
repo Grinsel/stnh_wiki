@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Mudd Attempts to flee! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.32.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Mudd Attempts to flee!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_tng_event.32</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-tng-event.html">Events &gt; STH_MirrorUniverse_tng_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&amp;selectedEvent=STH_MirrorUniverse_tng_event.32">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&amp;selectedEvent=STH_MirrorUniverse_tng_event.32</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_tng_event</code> (faction: mirror, category: misc, 44 events)</li>
+<li><strong>Title:</strong> Mudd Attempts to flee! (text key <code>STH_MirrorUniverse_tng_event.32.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulan_sun</code> (<a href="https://www.stnewhorizons.org/pictures/romulan_sun.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_tng_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>That dastardly pirate is attempting to escape from us, his small fleet is powering up its engines. We must stop them and obtain those plans before they can escape!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Is Star: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Remember this globally as target <em>"terran_crossover_location"</em></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the capital world</li></ul></li>
+  <li>Remember this globally as target <em>"harry_mudd_location"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Don't let them escape!</li>
+</ol>
+
+<h2>Option 1 of 1: Don't let them escape!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_tng_event.32.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set global flag <em>"terran_crossover_mudd"</em></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: Harry Mudd</li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: Target "terran empire"</li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Battleship</li>
+    <li>Graphical Culture: Mercenary 01</li>
+    <li>Prefix: <strong>no</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Destroyer</li>
+    <li>Graphical Culture: Mercenary 01</li>
+    <li>Prefix: <strong>no</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Destroyer</li>
+    <li>Graphical Culture: Mercenary 01</li>
+    <li>Prefix: <strong>no</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Patrol Frigate</li>
+    <li>Graphical Culture: Mercenary 01</li>
+    <li>Prefix: <strong>no</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Patrol Frigate</li>
+    <li>Graphical Culture: Mercenary 01</li>
+    <li>Prefix: <strong>no</strong></li></ul></li>
+  <li>Transfer ownership to: Target "event mudds country"</li>
+  <li>Assign leader: Target "harry mudd"</li>
+  <li>Set Location: Event Target:Harry Mudd Location</li>
+  <li>Set fleet flag <em>"harry_mudd_fleet"</em></li>
+  <li>Set Fleet Stance: Aggressive</li>
+  <li>Set Aggro Range Measure From: Self</li>
+  <li>+150 Set Aggro Range</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>harry_mudd_fleet</code>, <code>terran_crossover_mudd</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.30.html">Message from notorious pirate</a> (<code>STH_MirrorUniverse_tng_event.30</code>) - via option 2 "We will take it by force."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.30.html">Message from notorious pirate</a> (<code>STH_MirrorUniverse_tng_event.30</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.30.html">Message from notorious pirate</a> (<code>STH_MirrorUniverse_tng_event.30</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.31.html">Shattered Mirror</a> (<code>STH_MirrorUniverse_tng_event.31</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.32.html">Mudd Attempts to flee!</a> (<code>STH_MirrorUniverse_tng_event.32</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.33.html">Mudd Destroyed</a> (<code>STH_MirrorUniverse_tng_event.33</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>harry_mudd_fleet</code>, <code>terran_crossover_mudd</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Charismatic Fathers of Profit and Loss - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.200.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Charismatic Fathers of Profit and Loss</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_ferengi_flavour.200</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-flavour.html">Events &gt; STH_ferengi_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_flavour&amp;selectedEvent=STH_ferengi_flavour.200">https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_flavour&amp;selectedEvent=STH_ferengi_flavour.200</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_ferengi_flavour</code> (faction: ferengi, category: misc, 13 events)</li>
+<li><strong>Title:</strong> Charismatic Fathers of Profit and Loss (text key <code>STH_ferengi_flavour.200.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ferenginar</code> (<a href="https://www.stnewhorizons.org/pictures/ferenginar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_ferengi_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetSpeciesName] religious belief has long been centred around the concepts of Profit and Loss, divine and diabolical in nature respectively. While most choose to express their belief traditionally through business, there are those who take a more proactive approach.</p>
+
+<p>The Charismatic Fathers of Profit and Loss are a religious order based on [Root.Capital.GetName] who travel across the [Root.GetName] spreading their faith in the market to the masses. A visit from the Charismatic Fathers to a world is often followed by a surge in productivity.</p>
+
+<p>The Charismatic Fathers have selected [targetPlanet.GetName] in the [targetPlanet.Solar_System.GetName] system as their next target, and request a small donation to cover their travel expenses.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Species class is <strong>Humanoid</strong></li>
+<li>Years passed: more than 40</li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li>Is not the capital</li>
+  <li>Is a colony</li>
+  <li>Is Under Colonization: <strong>no</strong></li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"charismatic_fathers_event"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not the capital</li>
+    <li>Is a colony</li>
+    <li>Is Under Colonization: <strong>no</strong></li></ul></li>
+  <li>Remember this as target <em>"targetPlanet"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Fund the Charismatic Fathers expenses.</li>
+<li>Extortion!</li>
+</ol>
+
+<h2>Option 1 of 2: Fund the Charismatic Fathers expenses.</h2>
+
+<p>Button text key: <code>STH_ferengi_flavour.200.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Latinum: Amount: at least 200</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum -200</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"charismatic_fathers_event"</em> (7200 days)</li>
+  <li><strong>Target "targetPlanet":</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>75:</strong><ul>
+        <li><strong>Carrier Event:</strong><ul>
+          <li>Id: STH Ferengi Flavour.201</li>
+          <li><code>days = 62</code></li></ul></li></ul></li>
+      <li><strong>25:</strong><ul>
+        <li><strong>Carrier Event:</strong><ul>
+          <li>Id: STH Ferengi Flavour.202</li>
+          <li><code>days = 62</code></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>charismatic_fathers_event</code></p>
+
+<h2>Option 2 of 2: Extortion!</h2>
+
+<p>Button text key: <code>STH_ferengi_flavour.200.b</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_five_year_random_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>charismatic_fathers_event</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

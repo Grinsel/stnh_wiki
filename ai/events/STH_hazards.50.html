@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The edge of the Galaxy - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hazards.50.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The edge of the Galaxy</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hazards.50</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hazards.html">Events &gt; STH_hazards</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hazards&amp;selectedEvent=STH_hazards.50">https://www.stnewhorizons.org/events.html?namespace=STH_hazards&amp;selectedEvent=STH_hazards.50</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hazards</code> (faction: generic, category: misc, 8 events)</li>
+<li><strong>Title:</strong> The edge of the Galaxy (text key <code>STH_hazards.50.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_galactic_edge</code> (<a href="https://www.stnewhorizons.org/pictures/galactic_edge.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hazard_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [This.GetName] has reached a galactic barrier, this signifies a tremendous distance across a vast stretch of space, and through the dangerous galactic barrier.</p>
+
+<p>Before [This.GetName] begins the journey do you wish to abandon the venture across this void.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Star flag <em>"deep_space_system"</em> is set OR Star flag <em>"galactic_barrier"</em> is set</li></ul></li>
+<li><strong>Not:</strong> Global flag <em>"sth_galactic_warning_ignore"</em> is set</li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Return to the capital.</li>
+<li>Abandon the journey.</li>
+<li>Continue the journey.</li>
+<li>Continue with no further warnings.</li>
+</ol>
+
+<h2>Option 1 of 4: Return to the capital.</h2>
+
+<p>Button text key: <code>STH_hazards.50.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Influence: Amount: more than 500</li>
+  <li>Has Dilithium: Amount: more than 100</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Influence -500, Dilithium -100</li></ul></li>
+<li>Set Location: Root.Owner.Capital Scope</li>
+</ul>
+
+<h2>Option 2 of 4: Abandon the journey.</h2>
+
+<p>Button text key: <code>STH_hazards.50.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set Mia: Mia Return Home</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+</ul>
+
+<h2>Option 3 of 4: Continue the journey.</h2>
+
+<p>Button text key: <code>STH_hazards.50.c</code></p>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is at war</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: Continue with no further warnings.</h2>
+
+<p>Button text key: <code>STH_hazards.50.d</code></p>
+
+<p><strong>Tooltip:</strong> <em>You will not receive any further chances to avoid this system or others like it. You know what you are doing after all.</em> (key <code>STH_hazards.50.d.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set global flag <em>"sth_galactic_warning_ignore"</em></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_galactic_warning_ignore</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_entering_system_fleet</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_galactic_warning_ignore</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

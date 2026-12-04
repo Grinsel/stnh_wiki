@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Contact Report: Enigmatic Spacefarers - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/story.7.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Contact Report: Enigmatic Spacefarers</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>story.7</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/story.html">Events &gt; story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.7">https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.7</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>story</code> (faction: generic, category: story, 28 events)</li>
+<li><strong>Title:</strong> Contact Report: Enigmatic Spacefarers (text key <code>story.7.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_news_room</code> (<a href="https://www.stnewhorizons.org/pictures/news_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>story_events.txt</code></li>
+</ul>
+
+<h2>Description (7 variants)</h2>
+
+<p>The event text has 7 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 7</h2>
+
+<p>It did not take long for the [Root.GetName] to come across intelligent alien life.</p>
+
+<p>The fleet's report to the [Root.GetSpeciesAdj] capital somewhat understates just how alien these forces appear, and only in passing mentions the failure to open comms.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"StoryFirst"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 7</h2>
+
+<p>We have encountered advanced alien life. Contact seems inevitable.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Gestalt Consciousness</strong> ethic</li>
+</ul>
+
+<h2>Description variant 3 of 7</h2>
+
+<p>[Root.Capital.GetName] is in an uproar following the news of unidentified ships sighted in the void.</p>
+
+<p>Their intentions unknown, it would be prudent to assume the worst.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophobe</strong> ethic</li>
+</ul>
+
+<h2>Description variant 4 of 7</h2>
+
+<p>The [Root.GetName] has finally encountered fellow wanderers among the stars.</p>
+
+<p>Whatever the intentions of these aliens, the atmosphere on [Root.Capital.GetName] can best be described as rapturous. At last, someone to bear witness!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophile</strong> ethic OR Has <strong>Xenophile</strong> ethic</li>
+</ul>
+
+<h2>Description variant 5 of 7</h2>
+
+<p>We have now encountered intelligent life capable of space-flight.</p>
+
+<p>In sharp contrast to the [GetPreFTLLowerPlural] previously observed by the [Root.GetName], we have yet to get a good look at the beings piloting the crafts that move through the dark with purpose unknown.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"Story6"</em> is set</li>
+</ul>
+
+<h2>Description variant 6 of 7</h2>
+
+<p>News of alien ships humming through the ether has reached [Root.Capital.GetName], in many ways ending the first chapter of the [Root.GetName]'s bid for a stellar empire.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Has authority type <strong>Machine Intelligence</strong></li>
+<li>Country flag <em>"Story1"</em> is set OR Country flag <em>"Story2"</em> is set OR Country flag <em>"Story3"</em> is set OR Country flag <em>"Story4"</em> is set OR Country flag <em>"Story5"</em> is set</li>
+</ul>
+
+<h2>Description variant 7 of 7</h2>
+
+<p>We have observed the passage of alien vessels capable of advanced spaceflight. While communications have not yet been established, we can confirm that we [Root.GetSpeciesNamePlural] are not the only empire in the galaxy capable of stellar exploration.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has authority type <strong>Machine Intelligence</strong></li>
+<li>Country flag <em>"Story1"</em> is set OR Country flag <em>"Story2"</em> is set OR Country flag <em>"Story3"</em> is set OR Country flag <em>"Story4"</em> is set OR Country flag <em>"Story5"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Normal Events: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"Story7"</em> is set</li>
+  <li>Country flag <em>"first_contact_event"</em> is set</li></ul></li>
+<li><strong>FROM:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"radical_cult"</em> is set</li>
+    <li>Country flag <em>"first_contact_event"</em> is set</li>
+    <li>Country type is <strong>Unaffected Race</strong></li>
+    <li>Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+    <li>Country type is <strong>Primitive</strong></li>
+    <li><strong>Has Relation Flag:</strong><ul>
+      <li>Flag: No Coms</li>
+      <li>Who: Root</li></ul></li>
+    <li>Country flag <em>"day_0"</em> is set</li></ul></li></ul></li>
+<li>Global flag <em>"game_started"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"Story7"</em></li>
+<li>Set country flag <em>"has_encountered_other_empire"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"StoryFirst"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"StoryFirst"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"first_alien_life"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"first_alien_life"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Intriguing.</li>
+<li>Worrying.</li>
+</ol>
+
+<h2>Option 1 of 2: Intriguing.</h2>
+
+<p>Button text key: <code>INTRIGUING</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has <strong>Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Worrying.</h2>
+
+<p>Button text key: <code>WORRYING</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophobe</strong> ethic</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>first_alien_life</code>, <code>has_encountered_other_empire</code>, <code>Story7</code>, <code>StoryFirst</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

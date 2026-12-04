@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Diplomatic Outreach - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Diplomatic Outreach</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mission.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mission.html">Events &gt; STH_hero_mission</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&amp;selectedEvent=STH_hero_mission.1">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&amp;selectedEvent=STH_hero_mission.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mission</code> (faction: generic, category: misc, 26 events)</li>
+<li><strong>Title:</strong> Diplomatic Outreach (text key <code>STH_hero_mission.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mission_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [Root.GetName]'s Diplomatic Service has arranged a high level conference with [diplomatic_target1.Owner.GetRulerTitle] [diplomatic_target1.Owner.GetRulerName]'s administration on [diplomatic_target1.GetName].</p>
+
+<p>[diplomacyHeroLeader1.GetName] has been selected to transport the [Root.GetName] delegation and offer full support while the conference is in progress.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>no</strong></li>
+    <li>Years passed: at least 40</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>yes</strong></li>
+    <li>Years passed: more than 14</li></ul></li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"STH_hero_mission.1.cooldown"</em> is set</li>
+<li>Diplomacy Missions: <strong>yes</strong></li>
+<li>Is not an Assimilator</li>
+<li>Is Infester: <strong>no</strong></li>
+<li>Is player-controlled</li>
+<li><strong>For any owned fleet where:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Ship size is <strong>Orbital Cannon</strong></li>
+    <li>Ship size is <strong>Deep Space Station</strong></li>
+    <li>Ship size is <strong>Nor-Class Station</strong></li></ul></li>
+  <li>The leader exists</li>
+  <li><strong>The leader:</strong><ul>
+    <li>Is Stnh Commander: OR Leader Class: Scientist</li>
+    <li>Is Hero: <strong>yes</strong></li>
+    <li>Is Expedition Leader: <strong>no</strong></li>
+    <li><strong>Not:</strong> Leader flag <em>"recentDiplomaticMission"</em> is set</li></ul></li></ul></li>
+<li><strong>For any neighboring country where:</strong><ul>
+  <li>Country type is <strong>Fail text</strong> OR Is Minor Country:</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Is at war with The root scope</li>
+    <li>Is an Assimilator empire</li></ul></li>
+  <li>Is Neighbor Of: Root.Owner</li>
+  <li><strong>The capital planet:</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li>Has Access Fleet: Root</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Ship size is <strong>Orbital Cannon</strong></li>
+      <li>Ship size is <strong>Deep Space Station</strong></li>
+      <li>Ship size is <strong>Nor-Class Station</strong></li></ul></li>
+    <li>The leader exists</li>
+    <li><strong>The leader:</strong><ul>
+      <li>Is Stnh Commander: OR Leader Class: Scientist</li>
+      <li>Is Hero: <strong>yes</strong></li>
+      <li>Is Expedition Leader: <strong>no</strong></li>
+      <li><strong>Not:</strong> Leader flag <em>"recentDiplomaticMission"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"diplomacyHeroFleet1"</em></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Remember this as target <em>"diplomacyHeroLeader1"</em></li></ul></li></ul></li>
+<li><strong>Random Neighbor Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Neighbor Of: Root.Owner</li>
+    <li>Is not an Assimilator</li>
+    <li>Is Infester: <strong>no</strong></li>
+    <li>Has communications with The root scope</li>
+    <li>Country type is <strong>Fail text</strong> OR Is Minor Country:</li>
+    <li><strong>Not:</strong> Is at war with The root scope</li>
+    <li>The capital planet exists</li>
+    <li><strong>The capital planet:</strong><ul>
+      <li><strong>The star system:</strong><ul>
+        <li>Has Access Fleet: Root.Owner</li></ul></li></ul></li></ul></li>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Remember this as target <em>"diplomatic_target1"</em></li></ul></li>
+  <li>End Rivalry: Root.Owner</li>
+  <li><strong>Set Closed Borders:</strong><ul>
+    <li>Who: Root.Owner</li>
+    <li>Status: <strong>no</strong></li>
+    <li>+800 Forced</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Set a course for [diplomatic_target1.GetName].</li>
+<li>We cannot spare a ship for this mission.</li>
+<li>Target a Typhon Pact partner instead.</li>
+</ol>
+
+<h2>Option 1 of 3: Set a course for [diplomatic_target1.GetName].</h2>
+
+<p>Button text key: <code>STH_hero_mission.1.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Diplomatic Conference on [diplomatic_target1.GetName]</li>
+  <li>Location: Event Target:Diplomatic Target1</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Diplomatic Conference on [diplomatic_target1.GetName]</li>
+  <li>Location: Event Target:Diplomatic Target1</li>
+  <li>Owner: Root</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "diplomacyHeroLeader1":</strong><ul>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: RecentDiplomaticMission</li>
+      <li><code>days = 2000</code></li></ul></li></ul></li></ul></li>
+<li>Set country flag <em>"STH_hero_mission.1.cooldown"</em> (2000 days)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>recentDiplomaticMission</code>, <code>STH_hero_mission.1.cooldown</code></p>
+
+<h2>Option 2 of 3: We cannot spare a ship for this mission.</h2>
+
+<p>Button text key: <code>STH_hero_mission.1.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Tiny Fixed Unity Cost: <strong>yes</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "diplomacyHeroLeader1":</strong><ul>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: RecentDiplomaticMission</li>
+      <li><code>days = 2000</code></li></ul></li></ul></li>
+  <li>Set country flag <em>"STH_hero_mission.1.cooldown"</em> (2000 days)</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>recentDiplomaticMission</code>, <code>STH_hero_mission.1.cooldown</code></p>
+
+<h2>Option 3 of 3: Target a Typhon Pact partner instead.</h2>
+
+<p>Button text key: <code>STH_hero_mission.1.rom</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has First Contact Dlc: <strong>yes</strong></li>
+<li>Country flag <em>"romulan_star_empire"</em> is set AND Country flag <em>"typhon_option_enabled_rom"</em> is set AND Has researched <strong>Holographic Chameleon Projection</strong></li>
+<li>Target "kinshayaHolyOrder" exists OR Target "breen confederacy" exists OR Target "tzenkethi coalition" exists OR Target "tholian assembly" exists OR Target "gorn empire" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"STH_hero_mission.1.cooldown"</em> (2000 days)</li>
+<li><strong>Target "diplomacyHeroLeader1":</strong><ul>
+  <li><strong>Set Timed Leader Flag:</strong><ul>
+    <li>Flag: RecentDiplomaticMission</li>
+    <li><code>days = 2000</code></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.100.html">STH_hero_mission.100</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.100.html">Organize a diplomatic conference to Typhon Pact partner capital</a> (<code>STH_hero_mission.100</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>recentDiplomaticMission</code>, <code>STH_hero_mission.1.cooldown</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.0.html"><code>STH_hero_mission.0</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.100.html">Organize a diplomatic conference to Typhon Pact partner capital</a> (<code>STH_hero_mission.100</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.0.html"><code>STH_hero_mission.0</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.0.html"><code>STH_hero_mission.0</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.1.html">Diplomatic Outreach</a> (<code>STH_hero_mission.1</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.100.html">Organize a diplomatic conference to Typhon Pact partner capital</a> (<code>STH_hero_mission.100</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recentDiplomaticMission</code>, <code>STH_hero_mission.1.cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Upgrade Orbital Defenses - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/megastructures/STH_orbital_battery_upgrade.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Upgrade Orbital Defenses</h1>
+
+<ul>
+<li><strong>Type:</strong> Megastructure</li>
+<li><strong>ID:</strong> <code>STH_orbital_battery_upgrade</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures &gt; STNH megastructures</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_orbital_battery_upgrade">https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_orbital_battery_upgrade</a></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Upgrade the Orbital Defense grid to the latest design in the ship designer.</p>
+
+<h2>Stats</h2>
+
+<ul>
+<li><strong>Origin:</strong> STNH (shown on the wiki page by default)</li>
+<li><strong>Build Time:</strong> 360 days</li>
+<li><strong>Entity:</strong> <code>fed_ent_naval_museum_entity</code></li>
+<li><strong>Construction entity:</strong> <code>fed_ent_naval_museum_entity</code></li>
+<li><strong>Upgrade From:</strong> none in the data</li>
+<li><strong>Portrait:</strong> <code>GFX_megastructure_orbital_battery_background</code></li>
+<li><strong>File:</strong> <code>STH_orbital_batteries.txt</code></li>
+</ul>
+
+<h2>Prerequisites</h2>
+
+<p>No technology prerequisites in the data.</p>
+
+<h2>Resources (cost, upkeep, production)</h2>
+
+<ul>
+<li>Category: Megastructures</li>
+<li><strong>Cost:</strong><ul>
+  <li>+350 Energy Credits</li>
+  <li>+200 Duranium Plates</li>
+  <li>+500 Alloys</li>
+  <li>+25 Trained Officers</li>
+  <li>+75 Unity</li></ul></li>
+</ul>
+
+<h2>Potential (when it appears as an option)</h2>
+
+<ul>
+<li>Is Medium Country: <strong>no</strong></li>
+<li>Has researched <strong>Large Scale Space Manufacturing</strong></li>
+</ul>
+
+<h2>Possible (conditions to build)</h2>
+
+<ul>
+<li><strong>The star system:</strong><ul>
+  <li>Is owned by The source</li></ul></li>
+</ul>
+
+<h2>On Build Complete (what happens when finished)</h2>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"orbital_battery_owner"</em></li></ul></li>
+<li><strong>The source's source -&gt; The planet:</strong><ul>
+  <li>Remember this as target <em>"orbital_battery_location"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "orbital battery location":</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li>Is owned by Target "orbital battery owner"</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is AI-controlled</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Set country flag <em>"orbital_battery_upgrade_cooldown"</em> (10 years)</li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li>Set country flag <em>"orbital_battery_upgrade_cooldown"</em> (5 years)</li></ul></li></ul></li>
+  <li><strong>Target "orbital battery location":</strong><ul>
+    <li>Set planet flag <em>"orbital_battery_location_upgrade"</em> (2 days)</li>
+    <li>Set Carrier Flag: Orbital Battery Protection</li>
+    <li>Set Carrier Flag: Orbital Battery Fleet</li>
+    <li><em>@this = true</em></li>
+    <li><strong>Every Fleet In Orbit:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as Target "orbital battery owner"</li></ul></li>
+        <li><strong>Any one of:</strong><ul>
+          <li>Fleet flag <em>"orbital_battery_fleet"</em> is set</li>
+          <li><strong>For any owned ship where:</strong><ul>
+            <li>Ship size is <strong>Orbital Cannon</strong></li></ul></li></ul></li></ul></li>
+      <li>Set fleet flag <em>"orbital_battery_fleet"</em></li>
+      <li>Set fleet flag <em>"orbital_battery_fleet"</em></li>
+      <li><em>@event_target = true</em></li>
+      <li><code>orbital_battery_location = true</code></li></ul></li>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>Every Fleet In System:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li>Is the same as Target "orbital battery owner"</li></ul></li>
+          <li>Fleet flag <em>"orbital_battery_fleet"</em> is set</li>
+          <li><em>@event_target = true</em></li>
+          <li><code>orbital_battery_location = true</code></li></ul></li>
+        <li><strong>If the following is true:</strong><ul>
+          <li>The leader exists</li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Unassign leader</li></ul></li>
+        <li><strong>Every Owned Ship:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Ship size is <strong>Orbital Cannon</strong></li></ul></li>
+          <li>Delete Ship: This</li></ul></li>
+        <li>Delete Fleet: This</li></ul></li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Orbital Defense Grid</li>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Uses Naval Capacity: <strong>no</strong></li>
+      <li>Can Change Composition: <strong>no</strong></li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "orbital battery owner"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Orbital Cannon</li>
+        <li>Graphical Culture: Event Target:Orbital Battery Owner</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Orbital Cannon</li>
+        <li>Graphical Culture: Event Target:Orbital Battery Owner</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Orbital Cannon</li>
+        <li>Graphical Culture: Event Target:Orbital Battery Owner</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Orbital Cannon</li>
+        <li>Graphical Culture: Event Target:Orbital Battery Owner</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:orbital_battery_location</li>
+        <li>+10 Distance</li></ul></li>
+      <li>Set fleet flag <em>"orbital_battery_fleet"</em></li>
+      <li>Set fleet flag <em>"orbital_battery_fleet"</em></li>
+      <li><em>@event_target = true</em></li>
+      <li><code>orbital_battery_location = true</code></li></ul></li></ul></li></ul></li>
+<li>Remove Megastructure: Fromfrom</li>
+</ul>
+
+<h2>Flags set</h2>
+
+<p>Flags that this megastructure's scripts set (useful to find events that check them):</p>
+
+<ul>
+<li><code>orbital_battery_fleet</code></li>
+<li><code>orbital_battery_location_upgrade</code></li>
+<li><code>orbital_battery_upgrade_cooldown</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

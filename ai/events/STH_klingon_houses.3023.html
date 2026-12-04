@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Combat ends in statemate - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3023.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Combat ends in statemate</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_houses.3023</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.html">Events &gt; STH_klingon_houses</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.3023">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.3023</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_houses</code> (faction: klingon, category: misc, 88 events)</li>
+<li><strong>Title:</strong> Combat ends in statemate (text key <code>STH_klingon_houses.3023.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingon_warrior_fight</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_warrior_fight.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_houses.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Following fierce combat, with both warriors giving their all there was no clear winner in the battle between both Houses. As such the Empire rules that neither House can stand victorious and the matter between both Houses should be considered resolved. Victory can only go to the victor!</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This matter stands closed.</li>
+</ol>
+
+<h2>Option 1 of 1: This matter stands closed.</h2>
+
+<p>Button text key: <code>STH_klingon_houses.3023.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"great_house_defender"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li>+300 Add Experience</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_honour_satisfied"</em> towards Target "great house accuser"</li>
+  <li>Apply opinion modifier <em>"opinion_honour_satisfied"</em> towards Target "klingon empire"</li>
+  <li><strong>Remove Relation Flag:</strong><ul>
+    <li>Who: Event Target:Great House Accuser</li>
+    <li>Flag: HouseFeud</li></ul></li>
+  <li><strong>Random Agreement:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as Target "klingon empire"</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as Target "great house defender"</li></ul></li></ul></li>
+    <li>+7 Add Loyalty</li></ul></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"great_house_accuser"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li>+300 Add Experience</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_honour_satisfied"</em> towards Target "great house defender"</li>
+  <li>Apply opinion modifier <em>"opinion_honour_satisfied"</em> towards Target "klingon empire"</li>
+  <li><strong>Remove Relation Flag:</strong><ul>
+    <li>Who: Event Target:Great House Defender</li>
+    <li>Flag: HouseFeud</li></ul></li>
+  <li><strong>Random Agreement:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as Target "klingon empire"</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as Target "great house defender"</li></ul></li></ul></li>
+    <li>+7 Add Loyalty</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3020.html">Klingon House Politics</a> (<code>STH_klingon_houses.3020</code>) - via option 1 "This will be settled via combat."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 46 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3025.html">Klingon House Politics</a> (<code>STH_klingon_houses.3025</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3000.html"><code>STH_klingon_houses.3000</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3020.html">Klingon House Politics</a> (<code>STH_klingon_houses.3020</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3023.html">Combat ends in statemate</a> (<code>STH_klingon_houses.3023</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

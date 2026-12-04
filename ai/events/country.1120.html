@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Mass Extinction: Noxious Planet - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/country.1120.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Mass Extinction: Noxious Planet</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>country.1120</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/country.html">Events &gt; country</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1120">https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1120</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>country</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Mass Extinction: Noxious Planet (text key <code>country.1120.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_alien_nature</code> (<a href="https://www.stnewhorizons.org/pictures/alien_nature.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>country_events_2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Allegedly this planet's flora and fauna choked on their own poisonous emissions, likely helped along by the release of reactive gases from beneath the planet's crust.</p>
+
+<p>A Special Project has been issued to investigate the matter.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"massex_4_found"</em> is set</li>
+  <li>Country flag <em>"massex_4_pending"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"massex_4_pending"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Has Carrier Flag: Massex 4 Planet</li></ul></li>
+    <li>Has Access Fleet: Root</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"massex_4_found"</em></li>
+  <li>Remove country flag <em>"massex_4_pending"</em></li>
+  <li><strong>The source's source:</strong><ul>
+    <li><strong>Random System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Carrier Flag: Massex 4 Planet</li></ul></li>
+      <li>Prevent Anomaly: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>It lies within foreign territory. Find another subject.</li>
+<li>OK</li>
+</ol>
+
+<h2>Option 1 of 2: It lies within foreign territory. Find another subject.</h2>
+
+<p>Button text key: <code>country.1100.owned</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"massex_4_found"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"massex_4_pending"</em></li>
+  <li>Remove Point Of Interest: Massex Poi.4</li>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Massex 4 Planet</li></ul></li>
+    <li>Remove planet flag <em>"massex_4_planet"</em></li></ul></li>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Remember this as target <em>"capital_location"</em></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>space_owner exists</li>
+        <li>Star flag <em>"hostile_system"</em> is set</li>
+        <li>Star class is <strong>Black Hole</strong></li>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Has Carrier Flag: Massex 1 Planet</li>
+          <li>Has Carrier Flag: Massex 2 Planet</li>
+          <li>Has Carrier Flag: Massex 3 Planet</li>
+          <li>Has Carrier Flag: Massex 4 Planet</li>
+          <li>Has Carrier Flag: Massex 5 Planet</li></ul></li></ul></li>
+      <li>Is Pirate System: <strong>no</strong></li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Planet class is <strong>Class N (Hot Reducing)</strong></li></ul></li>
+      <li><strong>Distance:</strong><ul>
+        <li>Source: Event Target:Capital Location</li>
+        <li>Use Bypasses: <strong>no</strong></li>
+        <li>+1 Min Jumps</li>
+        <li>+8 Max Jumps</li></ul></li></ul></li>
+    <li><strong>Random System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Planet class is <strong>Class N (Hot Reducing)</strong></li>
+        <li>Has no owner</li></ul></li>
+      <li>Set Carrier Flag: Massex 4 Planet</li>
+      <li>Prevent Anomaly: <strong>yes</strong></li>
+      <li><strong>The root scope:</strong><ul>
+        <li><strong>Create a point of interest:</strong><ul>
+          <li>Id: Massex Poi.4</li>
+          <li>Name: Noxious Planet</li>
+          <li>Desc: The toxic fumes that now dominate this planet's atmosphere appear to have originated fairly recently and suddenly.</li>
+          <li>Event Chain: Mass Extinction Chain</li>
+          <li>Location: Prev</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: OK</h2>
+
+<p>Button text key: <code>OK</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"massex_4_found"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Massex 4 Planet</li></ul></li>
+    <li><strong>The root scope:</strong><ul>
+      <li><strong>Enable special project:</strong><ul>
+        <li>Name: Analysis: Noxious</li>
+        <li>Location: Prev</li>
+        <li>Owner: Root</li></ul></li>
+      <li><em><strong>Behind the scenes:</strong></em><ul>
+        <li>Remove Point Of Interest: Massex Poi.4</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1102.html"><code>country.1102</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/country.1102.html"><code>country.1102</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/country.1102.html"><code>country.1102</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.1105.html">Mass Extinction: Broken Planet</a> (<code>country.1105</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.1110.html">Mass Extinction: Burned Planet</a> (<code>country.1110</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.1115.html">Mass Extinction: Desolate Planet</a> (<code>country.1115</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.1120.html">Mass Extinction: Noxious Planet</a> (<code>country.1120</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.1125.html">Mass Extinction: Chilly Planet</a> (<code>country.1125</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>massex_4_found</code>, <code>massex_4_pending</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

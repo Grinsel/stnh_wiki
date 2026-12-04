@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_synthetics.2 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_synthetics.2</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.2">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "STH_synthetics.2"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"synthetic_revolution_country"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"synthetic_revolution_country"</em></li></ul></li>
+<li><strong>Create a new species:</strong><ul>
+  <li>Name: Organic Android</li>
+  <li>Class: Android</li>
+  <li>Portrait: Organic Android</li>
+  <li>Namelist: Organic Android</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Android</li>
+    <li>Trait: Custom-Made</li>
+    <li>Trait: Biosynthetic</li>
+    <li>Ideal Planet Class: Class M-H (Torrid)</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set species flag <em>"organic_android_species"</em></li>
+    <li>Set species flag <em>"cybernetic_species"</em></li>
+    <li>Set species flag <em>"organic_species"</em></li></ul></li></ul></li>
+<li><strong>Last Created Species:</strong><ul>
+  <li>Remember this globally as target <em>"organic_android"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.1.html"><code>STH_synthetics.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>); this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.136.html">Romulan star goes Supernova</a> (<code>STH_admonition.136</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.122.html">Romulan Sun Supernova</a> (<code>STH_admonition.122</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.124</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.125.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.125</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.126.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.126</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.1.html"><code>STH_synthetics.1</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.2.html"><code>STH_synthetics.2</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>cybernetic_species</code>, <code>organic_android_species</code>, <code>organic_species</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

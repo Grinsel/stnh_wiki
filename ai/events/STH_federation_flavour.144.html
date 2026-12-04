@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Transfer Leaders to Starfleet - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.144.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Transfer Leaders to Starfleet</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_flavour.144</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.html">Events &gt; STH_federation_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.144">https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.144</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_flavour</code> (faction: federation, category: misc, 80 events)</li>
+<li><strong>Title:</strong> Transfer Leaders to Starfleet (text key <code>STH_federation_flavour.144.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>federation_council_room</code></li>
+<li><strong>Source file:</strong> <code>STH_federation_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As part of the integration process into the Federation, there is an opportunity for many of the leaders who have served [From.GetName] to request a transfer to Starfleet once [From.GetName] has completed the membership process.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>From:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"federation_membership_leader_transfer"</em> is set</li></ul></li>
+<li><strong>FromFrom:</strong><ul>
+  <li>Has Ufp Membership Situation Stage 2: OR Has Ufp Membership Situation Stage 3:</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has Situation Flag: Situation Federation Membership Event Cooldown</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li>Remember this as target <em>"accessionStateLeader"</em></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li>Is Hero: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 5</code></li>
+      <li>Is Named Leader: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 3</code></li>
+      <li>Leader Class: Official</li></ul></li></ul></li></ul></li>
+<li><strong>FromFrom:</strong><ul>
+  <li><strong>Set Timed Situation Flag:</strong><ul>
+    <li>Flag: Situation Federation Membership Event Cooldown</li>
+    <li><code>days = 60</code></li></ul></li>
+  <li>Set Situation Locked: <strong>yes</strong></li></ul></li>
+<li><strong>From:</strong><ul>
+  <li>Set country flag <em>"federation_membership_leader_transfer"</em></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Stnh Commander: <strong>yes</strong></li>
+      <li><strong>Not:</strong> Leader flag <em>"federation_membership_transfer_candidate"</em> is set</li></ul></li>
+    <li><strong>Weights:</strong><ul>
+      <li><code>base = 1</code></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Is Hero: <strong>yes</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li>Is Named Leader: <strong>yes</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li>Has Total Skill: more than 3</li></ul></li></ul></li>
+    <li>Remember this as target <em>"transferLeader1"</em></li>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: Federation Membership Transfer Candidate</li>
+      <li><code>days = 1</code></li></ul></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader Class: Scientist</li>
+      <li><strong>Not:</strong> Leader flag <em>"federation_membership_transfer_candidate"</em> is set</li></ul></li>
+    <li><strong>Weights:</strong><ul>
+      <li><code>base = 1</code></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Is Hero: <strong>yes</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li>Is Named Leader: <strong>yes</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li>Has Total Skill: more than 3</li></ul></li></ul></li>
+    <li>Remember this as target <em>"transferLeader2"</em></li>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: Federation Membership Transfer Candidate</li>
+      <li><code>days = 1</code></li></ul></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader Class: Official</li>
+      <li><strong>Not:</strong> Leader flag <em>"federation_membership_transfer_candidate"</em> is set</li></ul></li>
+    <li><strong>Weights:</strong><ul>
+      <li><code>base = 1</code></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Is Hero: <strong>yes</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li>Is Named Leader: <strong>yes</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li>Has Total Skill: more than 3</li></ul></li></ul></li>
+    <li>Remember this as target <em>"transferLeader3"</em></li>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: Federation Membership Transfer Candidate</li>
+      <li><code>days = 1</code></li></ul></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Leader flag <em>"federation_membership_transfer_candidate"</em> is set</li></ul></li>
+    <li><strong>Weights:</strong><ul>
+      <li><code>base = 1</code></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Is Hero: <strong>yes</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li>Is Named Leader: <strong>yes</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li>Has Total Skill: more than 3</li></ul></li></ul></li>
+    <li>Remember this as target <em>"transferLeader4"</em></li>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: Federation Membership Transfer Candidate</li>
+      <li><code>days = 1</code></li></ul></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Leader flag <em>"federation_membership_transfer_candidate"</em> is set</li></ul></li>
+    <li><strong>Weights:</strong><ul>
+      <li><code>base = 1</code></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Is Hero: <strong>yes</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li>Is Named Leader: <strong>yes</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li>Has Total Skill: more than 3</li></ul></li></ul></li>
+    <li>Remember this as target <em>"transferLeader5"</em></li>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: Federation Membership Transfer Candidate</li>
+      <li><code>days = 1</code></li></ul></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Leader flag <em>"federation_membership_transfer_candidate"</em> is set</li></ul></li>
+    <li><strong>Weights:</strong><ul>
+      <li><code>base = 1</code></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Is Hero: <strong>yes</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li>Is Named Leader: <strong>yes</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li>Has Total Skill: more than 3</li></ul></li></ul></li>
+    <li>Remember this as target <em>"transferLeader6"</em></li>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: Federation Membership Transfer Candidate</li>
+      <li><code>days = 1</code></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>[transferLeader1.GetName].</li>
+<li>[transferLeader2.GetName].</li>
+<li>[transferLeader3.GetName].</li>
+<li>[transferLeader4.GetName].</li>
+<li>[transferLeader5.GetName].</li>
+<li>[transferLeader6.GetName].</li>
+<li>Continue.</li>
+</ol>
+
+<h2>Option 1 of 7: [transferLeader1.GetName].</h2>
+
+<p>Button text key: <code>STH_federation_flavour.144.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Unity</li>
+  <li>Amount: more than 50</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "transferLeader1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Target "transferLeader1":</strong><ul>
+  <li>Set leader flag <em>"leader_joining_the_ufp"</em></li></ul></li>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Leader will transfer to Starfleet.</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_joining_the_ufp</code></p>
+
+<h2>Option 2 of 7: [transferLeader2.GetName].</h2>
+
+<p>Button text key: <code>STH_federation_flavour.144.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Unity</li>
+  <li>Amount: more than 50</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "transferLeader2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Target "transferLeader2":</strong><ul>
+  <li>Set leader flag <em>"leader_joining_the_ufp"</em></li></ul></li>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Leader will transfer to Starfleet.</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_joining_the_ufp</code></p>
+
+<h2>Option 3 of 7: [transferLeader3.GetName].</h2>
+
+<p>Button text key: <code>STH_federation_flavour.144.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Unity</li>
+  <li>Amount: more than 50</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "transferLeader3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Target "transferLeader3":</strong><ul>
+  <li>Set leader flag <em>"leader_joining_the_ufp"</em></li></ul></li>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Leader will transfer to Starfleet.</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_joining_the_ufp</code></p>
+
+<h2>Option 4 of 7: [transferLeader4.GetName].</h2>
+
+<p>Button text key: <code>STH_federation_flavour.144.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Unity</li>
+  <li>Amount: more than 50</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "transferLeader4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Target "transferLeader4":</strong><ul>
+  <li>Set leader flag <em>"leader_joining_the_ufp"</em></li></ul></li>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Leader will transfer to Starfleet.</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_joining_the_ufp</code></p>
+
+<h2>Option 5 of 7: [transferLeader5.GetName].</h2>
+
+<p>Button text key: <code>STH_federation_flavour.144.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Unity</li>
+  <li>Amount: more than 50</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "transferLeader5" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Target "transferLeader5":</strong><ul>
+  <li>Set leader flag <em>"leader_joining_the_ufp"</em></li></ul></li>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Leader will transfer to Starfleet.</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_joining_the_ufp</code></p>
+
+<h2>Option 6 of 7: [transferLeader6.GetName].</h2>
+
+<p>Button text key: <code>STH_federation_flavour.144.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Unity</li>
+  <li>Amount: more than 50</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "transferLeader6" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Target "transferLeader6":</strong><ul>
+  <li>Set leader flag <em>"leader_joining_the_ufp"</em></li></ul></li>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Leader will transfer to Starfleet.</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_joining_the_ufp</code></p>
+
+<h2>Option 7 of 7: Continue.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.144.g</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>FromFrom:</strong><ul>
+  <li>Set Situation Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>federation_membership_leader_transfer</code>, <code>federation_membership_transfer_candidate</code>, <code>leader_joining_the_ufp</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

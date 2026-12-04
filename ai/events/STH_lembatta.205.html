@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_lembatta.205 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_lembatta.205.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_lembatta.205</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_lembatta.205</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.html">Events &gt; STH_lembatta</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&amp;selectedEvent=STH_lembatta.205">https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&amp;selectedEvent=STH_lembatta.205</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_lembatta</code> (faction: generic, category: misc, 59 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_lembatta_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"lembatta_renao_country"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Lembatta Onferin</li></ul></li>
+    <li>Remember this globally as target <em>"lembatta_onferin_planet"</em></li>
+    <li>Change Pc: Class M-O (Temperate)</li>
+    <li><strong>Create a new species:</strong><ul>
+      <li>Name: Renao</li>
+      <li>Plural: Renaos</li>
+      <li>Class: Humanoid</li>
+      <li>Portrait:</li>
+      <li>Homeworld: THIS</li>
+      <li>Namelist: Renao</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Random Traits</li>
+        <li>Trait: Organic</li>
+        <li>Trait: Intelligent</li>
+        <li>Ideal Planet Class: Class M-O (Temperate)</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Remember this globally as target <em>"lembatta_renao_species"</em></li>
+        <li>Set species flag <em>"organic_species"</em></li></ul></li></ul></li>
+    <li><strong>Last Created Species:</strong><ul>
+      <li>Remember this globally as target <em>"lembatta_renao_species"</em></li></ul></li>
+    <li><strong>Create a new country:</strong><ul>
+      <li>Name: NAME Lembatta Renao</li>
+      <li>Adjective: Renao</li>
+      <li>Ship Prefix: RCSC</li>
+      <li>Type: Fail text</li>
+      <li>Authority: Oligarchic</li>
+      <li><strong>Civics:</strong><ul>
+        <li>Civic: Functional Architecture</li>
+        <li>Civic: Environmentalist</li></ul></li>
+      <li>Origin: Habitual Origins</li>
+      <li>Name List: Renao</li>
+      <li><strong>Ethos:</strong><ul>
+        <li>Ethic: Spiritualist</li>
+        <li>Ethic: Xenophile</li></ul></li>
+      <li>Species: Event Target:Lembatta Renao Species</li>
+      <li><strong>Flag:</strong><ul>
+        <li><strong>Icon:</strong><ul>
+          <li>Category: Zoological</li>
+          <li>File: Flag Zoological 15.Dds</li></ul></li>
+        <li><strong>Background:</strong><ul>
+          <li>Category: Backgrounds</li>
+          <li>File: Horizontal Stripe.Dds</li></ul></li>
+        <li><strong>Colors:</strong><ul>
+          <li>orange</li>
+          <li>dark_blue</li>
+          <li>null</li>
+          <li>null</li></ul></li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set Graphical Culture: Generic 03</li>
+        <li>Set City Graphical Culture: Generic 03</li>
+        <li>Set country flag <em>"lembatta_renao_country"</em></li>
+        <li>Set country flag <em>"renao_concordium"</em></li>
+        <li>Remember this globally as target <em>"lembatta_renao_country"</em></li>
+        <li>Remember this globally as target <em>"renao_concordium"</em></li>
+        <li>Set Starting Resources: <strong>yes</strong></li>
+        <li><strong>Copy Techs From:</strong><ul>
+          <li><strong>Target:</strong> root</li></ul></li>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Country flag <em>"lembatta_resolution_quarantine"</em> is set OR Country flag <em>"lembatta_resolution_archive"</em> is set</li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>Set Subject Of:</strong><ul>
+            <li>Who: Root</li>
+            <li>Preset: Protectorate</li></ul></li>
+          <li>Set country flag <em>"lembatta_renao_protectorate"</em></li></ul></li></ul></li></ul></li>
+    <li><strong>Create Colony:</strong><ul>
+      <li>Owner: Last Created Country</li>
+      <li>Species: Event Target:Lembatta Renao Species</li></ul></li>
+    <li>Set Capital: <strong>yes</strong></li>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li>starbase exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Starbase:</strong><ul>
+          <li>Transfer ownership to: last_created_country</li>
+          <li><strong>If the following is true:</strong><ul>
+            <li>Has Starbase Size: Outpost</li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li>Set starbase size: <strong>Starbase (Level I)</strong></li>
+            <li><strong>Set starbase module:</strong><ul>
+              <li>+1 Slot</li>
+              <li>Module: Shipyard</li></ul></li>
+            <li><strong>Set starbase module:</strong><ul>
+              <li>+2 Slot</li>
+              <li>Module: Shipyard</li></ul></li></ul></li>
+          <li><strong>Otherwise, if:</strong><ul>
+            <li><strong>Not:</strong> Has Starbase Module: Shipyard</li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li><strong>Set starbase module:</strong><ul>
+              <li>+1 Slot</li>
+              <li>Module: Shipyard</li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>Otherwise:</strong><ul>
+        <li><strong>Create Starbase:</strong><ul>
+          <li>Size: Starbase (Level I)</li>
+          <li>Owner: Last Created Country</li>
+          <li>Module: Shipyard</li>
+          <li>Building: Crew Quarters</li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>starbase exists</li>
+        <li><strong>The root scope:</strong><ul>
+          <li>Country flag <em>"lembatta_resolution_quarantine"</em> is set OR Country flag <em>"lembatta_resolution_archive"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Starbase:</strong><ul>
+          <li>Transfer ownership to: The root scope</li></ul></li>
+        <li>Remove star flag <em>"lembatta_cluster"</em></li></ul></li></ul></li>
+    <li><strong>Generate Starting Pops:</strong><ul>
+      <li>+1800 Pops Species 1</li>
+      <li>Pops Ethic 1: Spiritualist</li></ul></li>
+    <li>Build: <strong>Administration Complex</strong></li>
+    <li>Build: <strong>Regional Academy</strong></li>
+    <li>Build: <strong>Alloy Foundries</strong></li>
+    <li><strong>The newly created country:</strong><ul>
+      <li>Generate Minor Empire Start Fleets: <strong>yes</strong></li>
+      <li><strong>For every owned planet:</strong><ul>
+        <li>Create Correct Spaceport: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Lembatta Onferin</li></ul></li>
+  <li>Remember this globally as target <em>"lembatta_onferin_planet"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"renao_concordium"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"renao_concordium"</em></li>
+  <li>Establish Communications No Message: Root</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.200.html">The Judgment of Lembatta</a> (<code>STH_lembatta.200</code>) - via option 1 "Renew the quarantine and preserve their sacrifice.", option 2 "Open the archives and extract what can be learned.", option 3 "Reforge the Veil into a strategic instrument.", option 4 "Assimilate the Veil and all knowledge within it."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 11 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.106.html">The Citadel Node</a> (<code>STH_lembatta.106</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.106.html">The Citadel Node</a> (<code>STH_lembatta.106</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.200.html">The Judgment of Lembatta</a> (<code>STH_lembatta.200</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.205.html"><code>STH_lembatta.205</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.210.html">The Renao Emerge</a> (<code>STH_lembatta.210</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.220.html">A Cautious Opening</a> (<code>STH_lembatta.220</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.230.html">War in the Red Lanes</a> (<code>STH_lembatta.230</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.240.html">Resistance on Onferin</a> (<code>STH_lembatta.240</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.300.html">The Acheron Record</a> (<code>STH_lembatta.300</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.301.html">The Renao Delegation</a> (<code>STH_lembatta.301</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.302.html">The Lembatta Accord</a> (<code>STH_lembatta.302</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.164.html">Opportunity: Establish the Lembatta Accord Field Office</a> (<code>STH_lembatta.164</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>lembatta_renao_country</code>, <code>lembatta_renao_protectorate</code>, <code>organic_species</code>, <code>renao_concordium</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

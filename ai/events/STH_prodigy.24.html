@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Lost and Found Part 2 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_prodigy.24.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Lost and Found Part 2</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_prodigy.24</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.html">Events &gt; STH_prodigy</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.24">https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.24</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_prodigy</code> (faction: generic, category: story, 89 events)</li>
+<li><strong>Title:</strong> Lost and Found Part 2 (text key <code>STH_prodigy.24.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_prodigy_crashed_bridge</code> (<a href="https://www.stnewhorizons.org/pictures/prodigy_crashed_bridge.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_prodigy_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Dal, Jankom &amp; the Brikar, who identify themselves as Rok-Tahk, the moment that they enter the bridge of the strange alien vessel, look around in excitement as interior lighting and control panels come to life. Dal looks around at his new crew, this is our chance to escape he yells.</p>
+
+<p>The crew looks to Gwyn, the young Vau N'Akat jumps to one of the consoles and powers up the ship's engines.</p>
+
+<p>It seems like we are in this together.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Let's get out of here.</li>
+</ol>
+
+<h2>Option 1 of 1: Let's get out of here.</h2>
+
+<p>Button text key: <code>STH_prodigy.24.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>95:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10000</code></li>
+        <li>Global flag <em>"STH_canon_mode_on"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.30.html">STH_prodigy.30</a> after 3 days</li></ul></li>
+    <li><strong>5:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.31.html">STH_prodigy.31</a> after 3 days</li></ul></li></ul></li></ul></li>
+<li>Set country flag <em>"prodigy_lostfound_escapes"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.30.html">Prodigy Begins!</a> (<code>STH_prodigy.30</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.31.html">Prodigy Ends!</a> (<code>STH_prodigy.31</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>prodigy_lostfound_escapes</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.23.html">Rok-Tahk and Jankom Pog</a> (<code>STH_prodigy.23</code>) - via option 1 "The more the merrier!"</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.30.html">Prodigy Begins!</a> (<code>STH_prodigy.30</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.31.html">Prodigy Ends!</a> (<code>STH_prodigy.31</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 58 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>); this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/action.1.html">First Contact</a> (<code>action.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.10.html">The Protostar arrives</a> (<code>STH_prodigy.10</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.9.html">Protostar sent back to [Root.GetName]</a> (<code>STH_prodigy.9</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.6.html">Message from the Vau N'Akat</a> (<code>STH_prodigy.6</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.7.html">Protostar Escapes to far off Asteroid</a> (<code>STH_prodigy.7</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.20.html">Lost and Found</a> (<code>STH_prodigy.20</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.21.html">Lost and Found</a> (<code>STH_prodigy.21</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.22.html">Fugitive Zero</a> (<code>STH_prodigy.22</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.23.html">Rok-Tahk and Jankom Pog</a> (<code>STH_prodigy.23</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.24.html">Lost and Found Part 2</a> (<code>STH_prodigy.24</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>prodigy_lostfound_escapes</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

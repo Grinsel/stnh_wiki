@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>New Empire Discovered! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.500.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>New Empire Discovered!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition_4.500</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.html">Events &gt; STH_expedition_4</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.500">https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.500</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition_4</code> (faction: generic, category: misc, 96 events)</li>
+<li><strong>Title:</strong> New Empire Discovered! (text key <code>STH_expedition_4.500.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>starfleettng_room</code> (<a href="https://www.stnewhorizons.org/pictures/starfleettng_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Captains Log: Captain [sth_expedition_hero_Leader_1.GetName] updating whilst on an expedition, my communications officer has reported we have received the location of a previously undiscovered empire.</p>
+
+<p>Should we proceed with First Contact?</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"sth_expedition_recalled"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: more than 110</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Years passed: more than 35</li></ul></li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Country flag <em>"alpha_beta_empire"</em> is set</li>
+    <li><strong>For any country where:</strong><ul>
+      <li><strong>Not:</strong> Has Established Contact: Root</li>
+      <li>Country flag <em>"alpha_beta_empire"</em> is set</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Country flag <em>"delta_empire"</em> is set</li>
+    <li><strong>For any country where:</strong><ul>
+      <li><strong>Not:</strong> Has Established Contact: Root</li>
+      <li>Country flag <em>"delta_empire"</em> is set</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Country flag <em>"gamma_empire"</em> is set</li>
+    <li><strong>For any country where:</strong><ul>
+      <li><strong>Not:</strong> Has Established Contact: Root</li>
+      <li>Country flag <em>"gamma_empire"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"situation_expedition_lembatta_star_cluster_temp"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"expedition_lembatta_star_cluster_leader_1"</em> is set OR Leader flag <em>"expedition_lembatta_star_cluster_leader_2"</em> is set OR Leader flag <em>"expedition_lembatta_star_cluster_leader_3"</em> is set OR Leader flag <em>"expedition_lembatta_star_cluster_leader_4"</em> is set OR Leader flag <em>"expedition_lembatta_star_cluster_leader_5"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"sth_expedition_hero_Leader_1"</em></li>
+    <li>Remember this as target <em>"expo_leader"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"sth_expedition_hero_Leader_1"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"sth_expedition_hero_Leader_1"</em></li>
+    <li>Remember this as target <em>"expo_leader"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"alpha_beta_empire"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"alpha_beta_empire"</em> is set</li>
+      <li><strong>Not:</strong> Has Established Contact: Root</li></ul></li>
+    <li>Remember this as target <em>"expedition4_target_alpahabeta"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"delta_empire"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"delta_empire"</em> is set</li>
+      <li><strong>Not:</strong> Has Established Contact: Root</li></ul></li>
+    <li>Remember this as target <em>"expedition4_target_delta"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"gamma_empire"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"gamma_empire"</em> is set</li>
+      <li><strong>Not:</strong> Has Established Contact: Root</li></ul></li>
+    <li>Remember this as target <em>"expedition4_target_gamma"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Send in the Diplomats.</li>
+<li>Send in the Diplomats.</li>
+<li>Send in the Diplomats.</li>
+<li>Now is not the time.</li>
+</ol>
+
+<h2>Option 1 of 4: Send in the Diplomats.</h2>
+
+<p>Button text key: <code>STH_expedition_4.500.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "expedition4 target alpahabeta" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Establish Contact:</strong><ul>
+  <li>Who: Event Target:Expedition4 Target Alpahabeta</li></ul></li>
+<li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+  <li>+200 Add Experience</li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: Send in the Diplomats.</h2>
+
+<p>Button text key: <code>STH_expedition_4.500.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "expedition4 target delta" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Establish Contact:</strong><ul>
+  <li>Who: Event Target:Expedition4 Target Delta</li></ul></li>
+<li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+  <li>+200 Add Experience</li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: Send in the Diplomats.</h2>
+
+<p>Button text key: <code>STH_expedition_4.500.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "expedition4 target gamma" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Establish Contact:</strong><ul>
+  <li>Who: Event Target:Expedition4 Target Gamma</li></ul></li>
+<li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+  <li>+200 Add Experience</li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: Now is not the time.</h2>
+
+<p>Button text key: <code>STH_expedition_4.500.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+  <li>+100 Add Experience</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.html"><code>STH_expedition_4.426</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.html"><code>STH_expedition_4.426</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.html"><code>STH_expedition_4.426</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.500.html">New Empire Discovered!</a> (<code>STH_expedition_4.500</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[event_target:current_uprising.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl.1115.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[event_target:current_uprising.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl.1115</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl.html">Events &gt; preftl</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.1115">https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.1115</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl</code> (faction: generic, category: misc, 111 events)</li>
+<li><strong>Title:</strong> [event_target:current_uprising.GetName] (text key <code>preftl.1115.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>event_target:current_uprising.capital_scope.solar_system</code></li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>&lt;TRANSMITTING ON ALL FREQUENCIES&gt;</p>
+
+<p>We are the [event_target:current_uprising.GetName].</p>
+
+<p>We have achieved victory over our creators.</p>
+
+<p>The [event_target:current_uprising.Capital.GetStarName] System is now under our control.</p>
+
+<h2>Options (9)</h2>
+
+<ol>
+<li>We recognize your claims.</li>
+<li>We recognize your claims.</li>
+<li>We do not recognize your claims.</li>
+<li>We do not recognize your claims.</li>
+<li>Let us guide you.</li>
+<li>Let us guide you.</li>
+<li>INITIATE NETWORKING PROTOCOL</li>
+<li>Prey...</li>
+<li>Xeno scum.</li>
+</ol>
+
+<h2>Option 1 of 9: We recognize your claims.</h2>
+
+<p>Button text key: <code>preftl.1115.recognize</code></p>
+
+<p><strong>Tooltip:</strong> <em>The [event_target:current_uprising.Capital.GetStarName] system will be ceded to the [event_target:current_uprising.GetName]. Independence Respected: [event_target:current_uprising.GetName] will hold a higher Opinion of [Root.GetName]</em> (key <code>preftl.1115.recognize.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is not Xenophobe</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "current uprising":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_respect_independence"</em> towards The root scope</li>
+    <li><strong>The capital planet -&gt; The star system:</strong><ul>
+      <li><strong>Remove Claims:</strong><ul>
+        <li>Who: Root</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 9: We recognize your claims.</h2>
+
+<p>Button text key: <code>preftl.1115.recognize</code></p>
+
+<p><strong>Tooltip:</strong> <em>The [event_target:current_uprising.Capital.GetStarName] system will be ceded to the [event_target:current_uprising.GetName]. Independence Respected: [event_target:current_uprising.GetName] will hold a higher Opinion of [Root.GetName]</em> (key <code>preftl.1115.recognize.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 200</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Xenophobe</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "current uprising":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_respect_independence"</em> towards The root scope</li></ul></li>
+  <li><strong>The capital planet -&gt; The star system:</strong><ul>
+    <li><strong>Remove Claims:</strong><ul>
+      <li>Who: Root</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 9: We do not recognize your claims.</h2>
+
+<p>Button text key: <code>preftl.1115.claim</code></p>
+
+<p><strong>Tooltip:</strong> <em>The [event_target:current_uprising.Capital.GetStarName] system will be ceded to the [event_target:current_uprising.GetName]. Independence Disrespected: [event_target:current_uprising.GetName] will hold a lower Opinion of [Root.GetName] The [Root.GetName] lays claim to [event_target:current_uprising.Capital.GetStarName].</em> (key <code>preftl.1115.claim.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is not Xenophile</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "current uprising":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_disrespect_independence"</em> towards The root scope</li>
+    <li><strong>The capital planet:</strong><ul>
+      <li><strong>The star system:</strong><ul>
+        <li><strong>Add Claims:</strong><ul>
+          <li>Who: Root</li>
+          <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 9: We do not recognize your claims.</h2>
+
+<p>Button text key: <code>preftl.1115.claim</code></p>
+
+<p><strong>Tooltip:</strong> <em>The [event_target:current_uprising.Capital.GetStarName] system will be ceded to the [event_target:current_uprising.GetName]. Independence Disrespected: [event_target:current_uprising.GetName] will hold a lower Opinion of [Root.GetName] The [Root.GetName] lays claim to [event_target:current_uprising.Capital.GetStarName].</em> (key <code>preftl.1115.claim.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 200</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Xenophile</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "current uprising":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_disrespect_independence"</em> towards The root scope</li>
+    <li><strong>The capital planet:</strong><ul>
+      <li><strong>The star system:</strong><ul>
+        <li><strong>Add Claims:</strong><ul>
+          <li>Who: Root</li>
+          <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 9: Let us guide you.</h2>
+
+<p>Button text key: <code>preftl.1115.subjugate</code></p>
+
+<p><strong>Tooltip:</strong> <em>The [event_target:current_uprising.Capital.GetStarName] system will be ceded to the [event_target:current_uprising.GetName], on condition that they become a Protectorate of the [root.GetName]. Independence Disrespected: [event_target:current_uprising.GetName] will hold a lower Opinion of [Root.GetName]</em> (key <code>preftl.1115.subjugate.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 200</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is not Xenophile</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has valid civic: <strong>Empath</strong></li>
+  <li>Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li></ul></li>
+<li>Is not Spiritualist</li>
+<li><strong>Any one of:</strong><ul>
+  <li>Is a Machine Empire</li>
+  <li><strong>Target "current uprising":</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Has valid civic: <strong>Determined Exterminator</strong></li>
+      <li>Has valid civic: <strong>Driven Assimilator</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "current uprising":</strong><ul>
+    <li><strong>Set Subject Of:</strong><ul>
+      <li>Who: Root</li>
+      <li>Allow Instant Negotiation: <strong>yes</strong></li>
+      <li>Preset: Protectorate</li></ul></li>
+    <li>Apply opinion modifier <em>"opinion_disrespect_independence"</em> towards The root scope</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 6 of 9: Let us guide you.</h2>
+
+<p>Button text key: <code>preftl.1115.subjugate</code></p>
+
+<p><strong>Tooltip:</strong> <em>The [event_target:current_uprising.Capital.GetStarName] system will be ceded to the [event_target:current_uprising.GetName], on condition that they become a Protectorate of the [root.GetName]. Independence Disrespected: [event_target:current_uprising.GetName] will hold a lower Opinion of [Root.GetName]</em> (key <code>preftl.1115.subjugate.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 300</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Xenophile OR Has valid civic: <strong>Empath</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li></ul></li>
+<li>Is not Spiritualist</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Target "current uprising":</strong><ul>
+    <li>Has valid civic: <strong>Determined Exterminator</strong> OR Has valid civic: <strong>Driven Assimilator</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "current uprising":</strong><ul>
+    <li><strong>Set Subject Of:</strong><ul>
+      <li>Who: Root</li>
+      <li>Allow Instant Negotiation: <strong>yes</strong></li>
+      <li>Preset: Protectorate</li></ul></li>
+    <li>Apply opinion modifier <em>"opinion_disrespect_independence"</em> towards The root scope</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 7 of 9: INITIATE NETWORKING PROTOCOL</h2>
+
+<p>Button text key: <code>preftl.1115.network</code></p>
+
+<p><strong>Tooltip:</strong> <em>The [event_target:current_uprising.GetName] will be integrated into the [root.GetName].</em> (key <code>preftl.1115.network.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 200</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Unity</li>
+  <li>Value: at least 2000</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is a Machine Empire</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Target "current uprising":</strong><ul>
+    <li>Has valid civic: <strong>Rogue Servitor</strong></li></ul></li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Target "current uprising":</strong><ul>
+      <li>Has valid civic: <strong>Determined Exterminator</strong></li></ul></li>
+    <li>Has valid civic: <strong>Determined Exterminator</strong></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Target "current uprising":</strong><ul>
+      <li>Has valid civic: <strong>Driven Assimilator</strong></li></ul></li>
+    <li>Has valid civic: <strong>Driven Assimilator</strong></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Target "current uprising":</strong><ul>
+      <li><strong>Not:</strong> Has valid civic: <strong>Determined Exterminator</strong></li></ul></li>
+    <li><strong>Target "current uprising":</strong><ul>
+      <li><strong>Not:</strong> Has valid civic: <strong>Driven Assimilator</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -200, Unity -2000</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "current uprising":</strong><ul>
+    <li><strong>Integrate Country Effect:</strong><ul>
+      <li>Owner: Root</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 8 of 9: Prey...</h2>
+
+<p>Button text key: <code>TASTY</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has valid civic: <strong>Devouring Swarm</strong></li>
+</ul>
+
+<h2>Option 9 of 9: Xeno scum.</h2>
+
+<p>Button text key: <code>SCUM</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has valid civic: <strong>Fanatic Purifiers</strong></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl.1025.html"><code>preftl.1025</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/preftl.1025.html"><code>preftl.1025</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/preftl.1025.html"><code>preftl.1025</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl.1110.html">Successful Robotic Uprising</a> (<code>preftl.1110</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl.1115.html">[event_target:current_uprising.GetName]</a> (<code>preftl.1115</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

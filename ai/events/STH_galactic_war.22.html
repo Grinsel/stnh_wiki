@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[cardassia_ufp_border_ship_violation.GetName] destroyed whilst on humanitarian mission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.22.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[cardassia_ufp_border_ship_violation.GetName] destroyed whilst on humanitarian mission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.22</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.22">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.22</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> [cardassia_ufp_border_ship_violation.GetName] destroyed whilst on humanitarian mission (text key <code>STH_galactic_war.22.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starshipExplosion</code> (<a href="https://www.stnewhorizons.org/pictures/starshipExplosion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Description (6 variants)</h2>
+
+<p>The event text has 6 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 6</h2>
+
+<p>Reports are coming in that one of our ships, the [cardassia_ufp_border_ship_violation.GetName] has been shot down whilst on route to deliver crucial medical supplies to the colony on [border_war_plague_planet.GetName], the ship managed to send out a distress call before it was destroyed and named their attackers as the Cardassians!</p>
+
+<h2>Description variant 2 of 6</h2>
+
+<p>Reports are coming in that one of our ships, the [cardassia_ufp_border_ship_violation.GetName] has been shot down whilst on route to deliver crucial medical supplies to the colony on [border_war_plague_planet.GetName], the ship was lost with all hands along with its lifesaving cargo, there is circumstantial evidence at the scene pointing to an attack from across the Cardassian border, but no hard evidence to substantiate these claims.</p>
+
+<h2>Description variant 3 of 6</h2>
+
+<p>Reports are coming in that one of our ships, the [cardassia_ufp_border_ship_violation.GetName] has been shot down whilst on route to deliver crucial medical supplies to the colony on [border_war_plague_planet.GetName], the ship managed to launch several escape pods, the surviving crew members all confirmed that their attackers were clearly Cardassian.</p>
+
+<h2>Description variant 4 of 6</h2>
+
+<p>Reports are coming in that one of our ships, the [cardassia_ufp_border_ship_violation.GetName] has been shot down whilst on route to deliver crucial medical supplies to the colony on [border_war_plague_planet.GetName], the ship managed to launch several escape pods, the surviving crew members all share the same story of a swift, deadly and precise attack that was over before their attackers could be identified, however the strong suspicion remains that this was the work of a Cardassian attack fleet.</p>
+
+<h2>Description variant 5 of 6</h2>
+
+<p>Reports are coming in that the [cardassia_ufp_border_ship_violation.GetName] came under heavy fire whilst attempting to deliver crucial medical supplies to the colony on [border_war_plague_planet.GetName], the ship whilst heavily damaged is salvagable along with its precious cargo. It appears their attackers were Cardassian in origin and were forced to retreat when a Vulcan trading vessel picked up the distress call.</p>
+
+<h2>Description variant 6 of 6</h2>
+
+<p>Reports are coming in that the [cardassia_ufp_border_ship_violation.GetName] came under heavy fire whilst attempting to deliver crucial medical supplies to the colony on [border_war_plague_planet.GetName], the ship whilst heavily damaged is salvagable along with its precious cargo.</p>
+
+<p>The attackers appear to have retreated when they picked up the long range scans from a Tellarite convoy on route. The Tellarites were unable to confirm for certain, but they believe the attackers were from the Cardassian military.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Global flag <em>"galactic_war_YES"</em> is set</li>
+<li><strong>Any Situation:</strong><ul>
+  <li>Is Situation Type: Federation - Cardassian Border Tension.</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is AI-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Hero Ship: <strong>no</strong></li>
+      <li>Ship class is <strong>Science Ship</strong></li></ul></li>
+    <li>Set ship flag <em>"cardassia_ufp_border_ship_violation"</em></li>
+    <li>Remember this as target <em>"cardassia_ufp_border_ship_violation"</em></li></ul></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>33:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.3</code></li>
+      <li>Country flag <em>"cardassians_discovered"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Country flag <em>"cardassians_not_discovered"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 4</code></li>
+      <li>Country flag <em>"cardassian_federation_border_war_bombing_large"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Country flag <em>"cardassian_federation_border_war_bombing_medium"</em> is set</li></ul></li>
+    <li>Set country flag <em>"cardassia_ufp_border_ship_destoyed"</em></li></ul></li>
+  <li><strong>33:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.5</code></li>
+      <li>Country flag <em>"cardassians_discovered"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 3</code></li>
+      <li>Country flag <em>"cardassians_not_discovered"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 4</code></li>
+      <li>Country flag <em>"cardassian_federation_border_war_bombing_large"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 4</code></li>
+      <li>Country flag <em>"cardassian_federation_border_war_bombing_medium"</em> is set</li></ul></li>
+    <li>Set country flag <em>"cardassia_ufp_border_ship_leader"</em></li></ul></li>
+  <li><strong>33:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Country flag <em>"cardassians_discovered"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.3</code></li>
+      <li>Country flag <em>"cardassians_not_discovered"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 4</code></li>
+      <li>Country flag <em>"cardassian_federation_border_war_bombing_large"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 3</code></li>
+      <li>Country flag <em>"cardassian_federation_border_war_bombing_medium"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Country flag <em>"cardassian_federation_border_war_bombing_small"</em> is set</li></ul></li>
+    <li>Set country flag <em>"cardassia_ufp_border_ship_damaged"</em></li></ul></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has communications with Target "united federation of planets"</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as Target "united federation of planets"</li>
+      <li>Is the same as Target "cardassian union"</li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.24.html">STH_galactic_war.24</a></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Cardassia will attone for this.</li>
+<li>Suspect Cardassian involvement.</li>
+<li>Cardassia will attone for this.</li>
+<li>Suspect Cardassian involvement.</li>
+</ol>
+
+<h2>Option 1 of 4: Cardassia will attone for this.</h2>
+
+<p>Button text key: <code>STH_galactic_war.22.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"cardassians_discovered"</em> is set</li>
+<li>Country flag <em>"cardassia_ufp_border_ship_destoyed"</em> is set OR Country flag <em>"cardassia_ufp_border_ship_leader"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li>Set country flag <em>"ufp_border_threat"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.html">STH_galactic_war.25</a> after 3 days</li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"cardassia_ufp_border_ship_violation"</em> is set</li></ul></li>
+  <li>Destroy Ship: THIS</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.html">Transmission from Starfleet</a> (<code>STH_galactic_war.25</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ufp_border_threat</code></p>
+
+<h2>Option 2 of 4: Suspect Cardassian involvement.</h2>
+
+<p>Button text key: <code>STH_galactic_war.22.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"cardassians_not_discovered"</em> is set</li>
+<li>Country flag <em>"cardassia_ufp_border_ship_destoyed"</em> is set OR Country flag <em>"cardassia_ufp_border_ship_leader"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li>Set country flag <em>"ufp_border_no_threat"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.html">STH_galactic_war.25</a> after 3 days</li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"cardassia_ufp_border_ship_violation"</em> is set</li></ul></li>
+  <li>Destroy Ship: THIS</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.html">Transmission from Starfleet</a> (<code>STH_galactic_war.25</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ufp_border_no_threat</code></p>
+
+<h2>Option 3 of 4: Cardassia will attone for this.</h2>
+
+<p>Button text key: <code>STH_galactic_war.22.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"cardassians_discovered"</em> is set</li>
+<li>Country flag <em>"cardassia_ufp_border_ship_damaged"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"cardassia_ufp_border_ship_violation"</em> is set</li></ul></li>
+  <li>+0.75 Reduce Hp Percent</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li>Set country flag <em>"ufp_border_threat"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.html">STH_galactic_war.25</a> after 3 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.html">Transmission from Starfleet</a> (<code>STH_galactic_war.25</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ufp_border_threat</code></p>
+
+<h2>Option 4 of 4: Suspect Cardassian involvement.</h2>
+
+<p>Button text key: <code>STH_galactic_war.22.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"cardassians_not_discovered"</em> is set</li>
+<li>Country flag <em>"cardassia_ufp_border_ship_damaged"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"cardassia_ufp_border_ship_violation"</em> is set</li></ul></li>
+  <li>+0.85 Reduce Hp Percent</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li>Set country flag <em>"ufp_border_no_threat"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.html">STH_galactic_war.25</a> after 3 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.html">Transmission from Starfleet</a> (<code>STH_galactic_war.25</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ufp_border_no_threat</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: Federation - Cardassian Border Tension.</li></ul></li>
+  <li>Set Situation Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.20.html">Healthcare Emergency declared on [border_war_plague_planet.GetName]</a> (<code>STH_galactic_war.20</code>) - via option 2 "Send aid."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.24.html">Tension rises between the UFP and Cardassia Prime</a> (<code>STH_galactic_war.24</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.html">Transmission from Starfleet</a> (<code>STH_galactic_war.25</code>) - from option 1, option 2, option 3, option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.html"><code>STH_galactic_war.10</code></a>; this event is at depth 9.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.html"><code>STH_galactic_war.10</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.html">Federation War Conference</a> (<code>STH_galactic_war.12</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.html"><code>STH_galactic_war.13</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.14.html">Federation-[cardassian_federation_border_war_neighbour.GetName] Peace Summit</a> (<code>STH_galactic_war.14</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.17.html">Embassy Bombing</a> (<code>STH_galactic_war.17</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.18.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.18</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.19.html">Incoming Transmission from Cardassia Prime</a> (<code>STH_galactic_war.19</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.20.html">Healthcare Emergency declared on [border_war_plague_planet.GetName]</a> (<code>STH_galactic_war.20</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.22.html">[cardassia_ufp_border_ship_violation.GetName] destroyed whilst on humanitarian mission</a> (<code>STH_galactic_war.22</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>cardassia_ufp_border_ship_damaged</code>, <code>cardassia_ufp_border_ship_destoyed</code>, <code>cardassia_ufp_border_ship_leader</code>, <code>cardassia_ufp_border_ship_violation</code>, <code>ufp_border_no_threat</code>, <code>ufp_border_threat</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

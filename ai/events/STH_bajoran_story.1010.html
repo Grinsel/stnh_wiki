@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Explore the Denorios Belt - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1010.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Explore the Denorios Belt</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_bajoran_story.1010</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-story.html">Events &gt; STH_bajoran_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_story&amp;selectedEvent=STH_bajoran_story.1010">https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_story&amp;selectedEvent=STH_bajoran_story.1010</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_bajoran_story</code> (faction: bajoran, category: story, 44 events)</li>
+<li><strong>Title:</strong> Explore the Denorios Belt (text key <code>STH_bajoran_story.1010.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_bajoranWormhole_2</code> (<a href="https://www.stnewhorizons.org/pictures/bajoranWormhole2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The source of the neutrino disturbances has been discovered, a stable wormhole linking [bajoran_system.GetName] with the Gamma Quadrant! Many believe this to be the Celestial Temple of prophecy.</p>
+
+<p>Regardless of the nature of the phenomenon, the wormhole will change the strategic balance of the entire sector.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Species class is <strong>Humanoid</strong></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The source of the neutrino disturbances has been discovered, a stable wormhole linking [bajoran_system.GetName] with the Gamma Quadrant! The wormhole will almost certainly change the strategic balance of the entire sector.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Species class is <strong>Humanoid</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"bajoran_wormhole_discovered"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.3.html">STH_quadrant_isolation.3</a></li>
+<li>Add Seen Bypass Type: Wormhole</li>
+<li>Set country flag <em>"encountered_first_wormhole"</em></li>
+<li>Set country flag <em>"wormhole_discoverer"</em></li>
+<li>Remember this as target <em>"wormhole_discoverer"</em></li>
+<li><strong>Target "bajoran system":</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Natural Wormhole: <strong>no</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Spawn Natural Wormhole:</strong><ul>
+      <li>Bypass Type: Wormhole</li>
+      <li>Random Pos: <strong>no</strong></li>
+      <li>+100 Orbit Angle</li>
+      <li>-150 Orbit Distance</li></ul></li></ul></li></ul></li>
+<li><strong>Target "idran system":</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Natural Wormhole: <strong>no</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Spawn Natural Wormhole:</strong><ul>
+      <li>Bypass Type: Wormhole</li>
+      <li>Random Pos: <strong>no</strong></li>
+      <li>+360 Orbit Angle</li>
+      <li>+20 Orbit Distance</li></ul></li>
+    <li>Link Wormholes: Event Target:Bajoran System</li>
+    <li>Remove star flag <em>"idran_system_restricted"</em></li>
+    <li>Remove modifier <strong>"Sealed System"</strong></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"triggered_alpha_invaders"</em> towards Target "wormhole discoverer"</li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a normal country</li>
+    <li><strong>Not:</strong> Is the same as ROOT</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has communications with ROOT</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1011.html">STH_bajoran_story.1011</a> after 28 days (random delay up to 7 days)</li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>Any Owned Starbase:</strong><ul>
+      <li><strong>The star system:</strong><ul>
+        <li><strong>Distance:</strong><ul>
+          <li>Source: Event Target:Idran System</li>
+          <li>Min Distance: at least 0</li>
+          <li>Max Distance: at most 150</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1012.html">STH_bajoran_story.1012</a> after 28 days (random delay up to 7 days)</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent!</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent!</h2>
+
+<p>Button text key: <code>STH_bajoran_story.1010.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"idran_system"</em> is set</li></ul></li>
+  <li>Remove star flag <em>"idran_system_restricted"</em></li>
+  <li>Remove modifier <strong>"Sealed System"</strong></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"idran_system_restricted"</em> is set</li></ul></li>
+  <li>Remove star flag <em>"idran_system_restricted"</em></li>
+  <li>Remove modifier <strong>"Sealed System"</strong></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em>Log: "STH_bajoran_story.1010 ended"</em></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1017.html">The Emissary</a> (<code>STH_bajoran_story.1017</code>) - via option 1 "The Wormhole is open."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1011.html">Bajoran Wormhole</a> (<code>STH_bajoran_story.1011</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1012.html">Idran Wormhole</a> (<code>STH_bajoran_story.1012</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.3.html"><code>STH_quadrant_isolation.3</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 12.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.1.html"><code>STH_quadrant_isolation.1</code></a></li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.3.html"><code>STH_quadrant_isolation.3</code></a></li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1010.html">Explore the Denorios Belt</a> (<code>STH_bajoran_story.1010</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>bajoran_wormhole_discovered</code>, <code>encountered_first_wormhole</code>, <code>wormhole_discoverer</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

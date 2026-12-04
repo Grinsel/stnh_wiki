@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Tin Man found injured - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.9.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Tin Man found injured</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gomtuu.9</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.html">Events &gt; STH_gomtuu</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&amp;selectedEvent=STH_gomtuu.9">https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&amp;selectedEvent=STH_gomtuu.9</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gomtuu</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Tin Man found injured (text key <code>STH_gomtuu.9.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:gomtuu_final_location</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_gomtuu</code> (<a href="https://www.stnewhorizons.org/pictures/gomtuu.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_gomtuu_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have managed to track down the creature, which appears to be a living ship. The entity seems to have suffered damage from its encounter with the pirates.</p>
+
+<p>The creature moves cautiously closer, when suddenly the commanding officer can feel the creature reaching out telepathically.</p>
+
+<p>We can either respond and talk to the creature or use this weakness as our moment to attack.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"sth_gomtuu_injured"</em></li>
+<li>Create Gomtuu Country: <strong>yes</strong></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Set country flag <em>"gomtuu_country"</em></li>
+  <li><strong>For every country:</strong><ul>
+    <li>Establish Communications No Message: Prev</li></ul></li></ul></li>
+<li><strong>Target "gomtuu country":</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Is Boss: <strong>yes</strong></li></ul></li>
+    <li>Name: Gomtuu - The Tin Man</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "gomtuu country"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Gomtuu</li>
+        <li>Design: Gomtuu</li></ul></li>
+      <li>Set Location: Event Target:Gomtuu Final Location</li></ul></li></ul></li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Set fleet flag <em>"gomtuu_fleet"</em></li>
+    <li>Set Fleet Stance: Passive</li>
+    <li>Remember this globally as target <em>"gomtuu_fleet"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Make contact with the creature.</li>
+<li>Attack whilst it is injured!</li>
+<li>It does not deserve to live.</li>
+</ol>
+
+<h2>Option 1 of 3: Make contact with the creature.</h2>
+
+<p>Button text key: <code>STH_gomtuu.9.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.10.html">STH_gomtuu.10</a> after 4 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.10.html">Communication from Gomtuu</a> (<code>STH_gomtuu.10</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Attack whilst it is injured!</h2>
+
+<p>Button text key: <code>STH_gomtuu.9.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Influence: Amount: at least 100</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -50, Unity -50</li>
+<li><strong>Target "gomtuu fleet":</strong><ul>
+  <li>+25 Reduce Hp Percent</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.html">STH_gomtuu.19</a> after 4 days</li>
+<li><strong>The owner:</strong><ul>
+  <li>Large Fixed Unity Cost: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.html">Gomtuu seeks revenge</a> (<code>STH_gomtuu.19</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: It does not deserve to live.</h2>
+
+<p>Button text key: <code>STH_gomtuu.9.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Xenophobe</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "gomtuu fleet":</strong><ul>
+  <li>+25 Reduce Hp Percent</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.html">STH_gomtuu.19</a> after 4 days</li>
+<li><strong>The owner:</strong><ul>
+  <li>Large Fixed Unity Cost: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.html">Gomtuu seeks revenge</a> (<code>STH_gomtuu.19</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.html"><code>STH_gomtuu.7</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.10.html">Communication from Gomtuu</a> (<code>STH_gomtuu.10</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.html">Gomtuu seeks revenge</a> (<code>STH_gomtuu.19</code>) - from option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 22 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.html"><code>STH_gomtuu.7</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.html"><code>STH_gomtuu.7</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.9.html">Tin Man found injured</a> (<code>STH_gomtuu.9</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>gomtuu_country</code>, <code>gomtuu_fleet</code>, <code>sth_gomtuu_injured</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Blue World - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Blue World</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_voth_distant_origin.100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.html">Events &gt; sth_voth_distant_origin</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.100">https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_voth_distant_origin</code> (faction: generic, category: misc, 41 events)</li>
+<li><strong>Title:</strong> The Blue World (text key <code>sth_voth_distant_origin.100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_voth_origin</code> (<a href="https://www.stnewhorizons.org/pictures/voth_origin.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_voth_distant_origin_events.txt</code></li>
+</ul>
+
+<h2>Description (5 variants)</h2>
+
+<p>The event text has 5 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 5</h2>
+
+<p>The final triangulations are complete, and the conclusion is more disturbing than any doctrine-minister anticipated. Every surviving model still converges on a lost blue world, yet no living planetary record remains for us to verify. Either the cradle has been obliterated, or it has slipped beyond the reach of every archive we possess.</p>
+
+<p>Even so, the chain of memory is broken no longer. We know now that our beginning was real.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"sth_voth_distant_origin_earth_missing"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 5</h2>
+
+<p>The final triangulations have resolved onto a living blue world: [From.GetName]. Its atmosphere, biosphere, and fossil cadence align with the suppressed cradle models. Yet no sovereign authority claims it. A world of origin still endures, but it does so without a recognized guardian.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"sth_voth_distant_origin_earth_unowned"</em> is set</li>
+<li>The source exists</li>
+</ul>
+
+<h2>Description variant 3 of 5</h2>
+
+<p>The final triangulations have resolved onto a living blue world: [From.GetName]. Its atmospheric and fossil signatures align too closely with the forbidden cradle models to dismiss. More unsettling still, the world is presently administered by [FromFrom.GetName], a power with no evident place in our oldest remembered strata.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"sth_voth_distant_origin_earth_owner_nonhuman"</em> is set</li>
+<li>The source exists</li>
+<li>The source's source exists</li>
+</ul>
+
+<h2>Description variant 4 of 5</h2>
+
+<p>The final triangulations have resolved onto a living blue world: [From.GetName]. The atmospheric profile, fossil cadence, and ancient divergence models all align. Our long-buried cradle was real, and it now lies within the jurisdiction of [FromFrom.GetName].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>The source exists</li>
+<li>The source's source exists</li>
+</ul>
+
+<h2>Description variant 5 of 5</h2>
+
+<p>The final triangulations have resolved onto a living blue world: [From.GetName]. Its atmospheric and fossil signatures align with the most suppressed cradle hypotheses. We have found the world, even if much of its present history remains uncertain.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>The source exists</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Voth Distant Origin Country: <strong>yes</strong></li>
+<li>Voth Distant Origin Earth Is Revealed: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Preserve every shard of evidence.</li>
+<li>Confine this knowledge to the Ministry.</li>
+<li>Begin long-range reclamation assessments.</li>
+</ol>
+
+<h2>Option 1 of 3: Preserve every shard of evidence.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.100.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set variable <em>"sth_voth_origin_truth_progress"</em> = 1</li>
+<li>Set variable <em>"sth_voth_remembrance_pressure"</em> = 2</li>
+<li>Gain Society Research +300, Unity +50</li>
+</ul>
+
+<h2>Option 2 of 3: Confine this knowledge to the Ministry.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.100.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set variable <em>"sth_voth_doctrine_pressure"</em> = 1</li>
+<li>Gain Unity +150</li>
+<li>Apply modifier <strong>"Clerical edict"</strong> for 2400 days</li>
+</ul>
+
+<h2>Option 3 of 3: Begin long-range reclamation assessments.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.100.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set variable <em>"sth_voth_reclamation_pressure"</em> = 2</li>
+<li>Gain Influence +100, Alloys +500</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>enclave.21 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/enclave.21.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>enclave.21</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>enclave.21</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/enclave.html">Events &gt; enclave</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.21">https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.21</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>enclave</code> (faction: generic, category: misc, 68 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>overlord_enclaves_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Remember this as target <em>"mercenary_enclave_creator"</em></li></ul></li>
+<li><strong>The leader:</strong><ul>
+  <li><strong>The species:</strong><ul>
+    <li>Remember this as target <em>"mercenary_enclave_species"</em></li></ul></li>
+  <li>Exile leader as: mercenary_enclave_leader</li>
+  <li>Remember this as target <em>"mercenary_enclave_leader"</em></li></ul></li>
+<li><strong>The star system:</strong><ul>
+  <li>Set star flag <em>"enclave"</em></li>
+  <li>Set star flag <em>"mercenary_enclave_system"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Count System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Asteroid: <strong>yes</strong></li></ul></li>
+      <li>Count: fewer than 1</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Random System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Moon: <strong>yes</strong></li></ul></li>
+      <li>Remember this as target <em>"mercenary_enclave_planet"</em></li>
+      <li>Set Carrier Flag: Mercenary Enclave Planet</li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Random System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Asteroid: <strong>yes</strong></li></ul></li>
+      <li>Remember this as target <em>"mercenary_enclave_planet"</em></li>
+      <li>Set Carrier Flag: Mercenary Enclave Planet</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"orion_free_states"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create Orion Enclave Country:</strong><ul>
+    <li>INHERITED ETHIC: Materialist</li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is Materialist</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create Mercenary Enclave Country:</strong><ul>
+    <li>INHERITED ETHIC: Materialist</li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is Xenophobe</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create Mercenary Enclave Country:</strong><ul>
+    <li>INHERITED ETHIC: Xenophobe</li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is Authoritarian</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create Mercenary Enclave Country:</strong><ul>
+    <li>INHERITED ETHIC: Authoritarian</li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is Egalitarian</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create Mercenary Enclave Country:</strong><ul>
+    <li>INHERITED ETHIC: Egalitarian</li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Create Mercenary Enclave Country:</strong><ul>
+    <li>INHERITED ETHIC: Xenophile</li></ul></li></ul></li>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li><strong>Copy Techs From:</strong><ul>
+    <li><strong>Target:</strong> event_target:mercenary_enclave_creator</li></ul></li>
+  <li><strong>Start Situation:</strong><ul>
+    <li>Type: Mercenary Dividends</li>
+    <li><strong>Target:</strong> root</li></ul></li>
+  <li>Set country flag <em>"created_by"</em></li>
+  <li><em>@event_target = true</em></li>
+  <li><code>mercenary_enclave_creator = true</code></li>
+  <li><strong>Add Trust:</strong><ul>
+    <li>Who: Event Target:Mercenary Enclave Creator</li>
+    <li><code>amount = 30</code></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Active Resolution: Security Contractors</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Apply modifier <strong>"Naval Capacity from Resolutions"</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Active Resolution: High Consequence Protection</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Apply modifier <strong>"Naval Capacity from Resolutions"</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Active Resolution: Neutral Defenders</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Apply modifier <strong>"Naval Capacity from Resolutions"</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Active Resolution: Galactic Risk Management</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Apply modifier <strong>"Naval Capacity from Resolutions"</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Active Resolution: Corporate Peacekeeping</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Apply modifier <strong>"Naval Capacity from Resolutions"</strong></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Apply modifier <strong>"Enclaves Created"</strong> for multiplier: value:created_merc_number</li></ul></li>
+<li>Transfer ownership to: Target "mercenary enclave country"</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Target "mercenary enclave creator":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">enclave.205</a></li></ul></li>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.22.html">enclave.22</a> after 1 days</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.2.html">Mercenary Enclave Foundation</a> (<code>enclave.2</code>) - via option 1 "It's a deal!", option 2 "It's a deal!", option 4 "It's a deal!"</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.22.html"><code>enclave.22</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 36 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_start.14.html"><code>sth_start.14</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_start.14.html"><code>sth_start.14</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.2.html">Mercenary Enclave Foundation</a> (<code>enclave.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/enclave.21.html"><code>enclave.21</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>created_by</code>, <code>enclave</code>, <code>mercenary_enclave_system</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

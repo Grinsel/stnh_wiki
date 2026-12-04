@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_dominion_story.323 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_dominion_story.323</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.323</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.323">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.323</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Cardassia</li></ul></li>
+  <li>Remember this globally as target <em>"cardassia_prime"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li>
+    <li>Is AI-controlled</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Capital System: <strong>no</strong></li>
+      <li><strong>All of:</strong><ul>
+        <li>Is owned by Target "cardassian union"</li>
+        <li><strong>Any Neighbor System:</strong><ul>
+          <li>Is owned by Target "united federation of planets"</li></ul></li></ul></li></ul></li>
+    <li><strong>Starbase:</strong><ul>
+      <li>Transfer ownership to: Target "the dominion"</li></ul></li>
+    <li>Set star flag <em>"former_cardassian_union_system"</em></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "cardassian union"</li>
+      <li>Is Capital System: <strong>no</strong></li></ul></li>
+    <li><strong>Starbase:</strong><ul>
+      <li>Transfer ownership to: Target "the dominion"</li>
+      <li>Remember this globally as target <em>"dominion_war_home_base"</em></li></ul></li>
+    <li><em>Log: "[THIS.GetName] now owned by the Dominion"</em></li>
+    <li>Remember this as target <em>"dominion_war_spawn_01"</em></li>
+    <li>Dominion Ai Invasion Fleet 04: <strong>yes</strong></li>
+    <li>Dominion Ai Invasion Fleet 05: <strong>yes</strong></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "cardassian union"</li>
+      <li>Is Capital System: <strong>no</strong></li></ul></li>
+    <li>Remember this as target <em>"dominion_war_spawn_02"</em></li>
+    <li><strong>Starbase:</strong><ul>
+      <li>Transfer ownership to: Target "the dominion"</li></ul></li>
+    <li><em>Log: "[THIS.GetName] now owned by the Dominion"</em></li>
+    <li>Dominion Ai Invasion Fleet 02: <strong>yes</strong></li>
+    <li>Dominion Ai Invasion Fleet 03: <strong>yes</strong></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "cardassian union"</li>
+      <li>Is Capital System: <strong>no</strong></li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is a colony</li></ul></li></ul></li>
+    <li>Create Dominion Invasion War Country: <strong>yes</strong></li>
+    <li>Remember this as target <em>"dominion_war_spawn_03"</em></li>
+    <li>Set star flag <em>"former_cardassian_union_system"</em></li>
+    <li><strong>Starbase:</strong><ul>
+      <li>Transfer ownership to: Target "dominion war country"</li></ul></li>
+    <li><em>Log: "[THIS.GetName] now owned by the Dominion 2"</em></li>
+    <li>Dominion Ai Invasion Fleet 06: <strong>yes</strong></li>
+    <li>Dominion Ai Invasion Fleet 07: <strong>yes</strong></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "cardassian union"</li>
+      <li>Is Capital System: <strong>no</strong></li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is a colony</li></ul></li></ul></li>
+    <li>Remember this as target <em>"dominion_war_spawn_04"</em></li>
+    <li><strong>Starbase:</strong><ul>
+      <li>Transfer ownership to: Target "dominion war country"</li></ul></li>
+    <li><em>Log: "[THIS.GetName] now owned by the Dominion 2"</em></li>
+    <li>Dominion Ai Invasion Fleet 08: <strong>yes</strong></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Global flag <em>"dominion_war_free_passage"</em> is set OR Global flag <em>"dominion_war_stall"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Dominion Ai Invasion Fleet 09: <strong>yes</strong></li>
+      <li>Dominion Ai Invasion Fleet 10: <strong>yes</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Global flag <em>"dominion_war_free_passage"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Dominion Ai Invasion Fleet 10: <strong>yes</strong></li>
+      <li>Dominion Ai Invasion Fleet 11: <strong>yes</strong></li>
+      <li>Dominion Ai Invasion Fleet 12: <strong>yes</strong></li></ul></li>
+    <li><strong>Random System Planet Colony:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is a colony</li></ul></li>
+      <li>Transfer ownership to: Target "dominion war country"</li>
+      <li><strong>Create Pop Group:</strong><ul>
+        <li>Species: Event Target:VortaSpecies</li></ul></li>
+      <li><strong>Create Pop Group:</strong><ul>
+        <li>Species: Event Target:VortaSpecies</li></ul></li>
+      <li><strong>Create Pop Group:</strong><ul>
+        <li>Species: Event Target:VortaSpecies</li></ul></li>
+      <li><strong>Create Pop Group:</strong><ul>
+        <li>Species: Event Target:JemHadarSpecies</li></ul></li>
+      <li><strong>Create Pop Group:</strong><ul>
+        <li>Species: Event Target:JemHadarSpecies</li></ul></li></ul></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "cardassian union"</li>
+      <li>Is Capital System: <strong>no</strong></li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is not a colony</li></ul></li></ul></li>
+    <li>Remember this as target <em>"dominion_war_spawn_05"</em></li>
+    <li>Set star flag <em>"former_cardassian_union_system"</em></li>
+    <li><strong>Starbase:</strong><ul>
+      <li>Transfer ownership to: Target "dominion war country"</li></ul></li>
+    <li><em>Log: "[THIS.GetName] now owned by the Dominion"</em></li>
+    <li>Dominion Ai Invasion Fleet 13: <strong>yes</strong></li>
+    <li>Dominion Ai Invasion Fleet 14: <strong>yes</strong></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "cardassian union"</li>
+      <li>Is Capital System: <strong>no</strong></li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is not a colony</li></ul></li></ul></li>
+    <li>Remember this as target <em>"dominion_war_spawn_06"</em></li>
+    <li>Set star flag <em>"former_cardassian_union_system"</em></li>
+    <li><strong>Starbase:</strong><ul>
+      <li>Transfer ownership to: Target "dominion war country"</li></ul></li>
+    <li><em>Log: "[THIS.GetName] now owned by the Dominion"</em></li>
+    <li>Dominion Ai Invasion Fleet 15: <strong>yes</strong></li>
+    <li>Dominion Ai Invasion Fleet 16: <strong>yes</strong></li></ul></li>
+  <li><strong>Set Closed Borders:</strong><ul>
+    <li>Who: Event Target:The Dominion</li>
+    <li>Status: <strong>no</strong></li>
+    <li>+10000 Forced</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"dominion_war_country"</em> is set</li></ul></li>
+  <li><strong>Target "united federation of planets":</strong><ul>
+    <li>Remember this as target <em>"fleetPowerSource"</em></li></ul></li>
+  <li>Remember this as target <em>"fleetPowerTarget"</em></li>
+  <li>Grab Fleet Power To Variable: <strong>yes</strong></li>
+  <li>Scale Fleet Power To Variable: <strong>yes</strong></li>
+  <li><strong>Multiply Variable:</strong><ul>
+    <li>Which: TempFleetValue</li>
+    <li><code>value = 2</code></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html">STH_utility_events.100</a> after 3 days</li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.html">Passage through the wormhole granted</a> (<code>STH_dominion_story.305</code>) - via option 1 "Proceed with the invasion."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.308</code>) - via option 1 "Time for war."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 9.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.html"><code>STH_dominion_story.323</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>former_cardassian_union_system</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

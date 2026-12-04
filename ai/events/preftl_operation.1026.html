@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Is There Life Out There? - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl_operation.1026.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Is There Life Out There?</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl_operation.1026</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl-operation.html">Events &gt; preftl_operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl_operation&amp;selectedEvent=preftl_operation.1026">https://www.stnewhorizons.org/events.html?namespace=preftl_operation&amp;selectedEvent=preftl_operation.1026</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl_operation</code> (faction: generic, category: misc, 25 events)</li>
+<li><strong>Title:</strong> Is There Life Out There? (text key <code>preftl_operation.1026.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from.target.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_diplomatic_visit</code> (<a href="https://www.stnewhorizons.org/pictures/diplomatic_visit.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_operations_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:From -&gt; Target:</strong><ul>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Current Awareness Level</li>
+    <li><strong>Full:</strong><ul>
+      <li>Due to our efforts, the inhabitants of [this.capital_scope.GetName] now know without a doubt that they are not alone in the universe. They are ready to be contacted without risk of extreme shock to their way of life.</li></ul></li>
+    <li><strong>High:</strong><ul>
+      <li>Thanks to the actions of our operatives, the [this.GetSpeciesNamePlural] are looking at the night sky with renewed interest. Considering the facts which now lie before them, many are convinced they're not alone in the universe. They believe proof is within their reach, and that finding it is only a matter of time.</li></ul></li>
+    <li><strong>Medium:</strong><ul>
+      <li>Thanks to the actions of our operatives, the [this.GetSpeciesNamePlural] are looking at the night sky with renewed interest. They whisper stories few believe, of mysterious lights in the sky and visitors from worlds beyond the stars... Stories with a grain of truth.</li></ul></li>
+    <li><strong>Low:</strong><ul>
+      <li>Inspired by the stories we spread, the [this.GetSpeciesNamePlural] are turning their gaze to the sky. They have begun to ask themselves if there might be other sentient life in the universe, bathing in the light of other stars.</li></ul></li>
+    <li><strong>Fail text:</strong><ul>
+      <li>Thanks to the actions of our operatives, the [this.GetSpeciesNamePlural] are looking at the night sky with renewed interest. They whisper stories few believe, of mysterious lights in the sky and visitors from worlds beyond the stars... Stories with a grain of truth.</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>+20 Add Awareness</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Excellent.</li>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 2: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Current Awareness Level: Full</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/first_contact.6000.html">first_contact.6000</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/first_contact.6000.html"><code>first_contact.6000</code></a></li>
+</ul>
+
+<h2>Option 2 of 2: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li><strong>Not:</strong> Current Awareness Level: Full</li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Spynetwork:</strong><ul>
+    <li><strong>Add Spy Network Level On Success Effect:</strong><ul>
+      <li>-15 VALUE</li></ul></li></ul></li>
+  <li>Destroy Espionage Operation: This</li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/first_contact.6000.html"><code>first_contact.6000</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 9 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/preftl_operation.1026.html">Is There Life Out There?</a> (<code>preftl_operation.1026</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/preftl_operation.1026.html">Is There Life Out There?</a> (<code>preftl_operation.1026</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/first_contact.6000.html"><code>first_contact.6000</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/action.2.html">First Contact</a> (<code>action.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/preftl_operation.1027.html">Is There Life Out There?</a> (<code>preftl_operation.1027</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/preftl_operation.1028.html">Is There Life Out There?</a> (<code>preftl_operation.1028</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/awareness.920.html">Who Watches the Watchers?</a> (<code>awareness.920</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/awareness.910.html">Exposed!</a> (<code>awareness.910</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/preftl.41.html"><code>preftl.41</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/awareness.900.html"><code>awareness.900</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

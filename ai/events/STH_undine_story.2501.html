@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fluidic Parasites detected - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2501.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fluidic Parasites detected</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.2501</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.2501">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.2501</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Fluidic Parasites detected (text key <code>STH_undine_story.2501.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undinePlanetKiller</code> (<a href="https://www.stnewhorizons.org/pictures/undinePlanetKiller.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our scans of the Fluidic Space have picked up several packs of parasitic life making their way across our space.</p>
+
+<p>They represent a challenge to our dominance and must be destroyed before they can cause too much harm.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"undine_vanguard"</em> is set</li>
+<li>Is player-controlled</li>
+<li><strong>Not:</strong> Country flag <em>"fluidic_critters_stopped"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Fluid Critter 1</li></ul></li>
+  <li>Remember this as target <em>"dwellers_1"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Fluid Critter 2</li></ul></li>
+  <li>Remember this as target <em>"dwellers_2"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Aundine</li></ul></li>
+  <li>Remember this as target <em>"dwellers_3"</em></li>
+  <li>Set Carrier Flag: Dwellers 3</li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Undine Planet</li></ul></li>
+  <li>Remember this as target <em>"undine_home_target"</em></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Fluidic Critters</li>
+  <li>Type: Pirate</li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Zoological</li>
+      <li>File: Flag Zoological 1.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: 00 Solid.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>black</li>
+      <li>black</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Remember this globally as target <em>"fluidic_critters"</em></li>
+    <li>Set country flag <em>"fluidic_critters"</em></li>
+    <li>Set country flag <em>"sth_event_country"</em></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Target "undine vanguard" exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Set Faction Hostility:</strong><ul>
+        <li>Become hostile towards yes</li>
+        <li><strong>Target:</strong> event_target:undine_vanguard</li></ul></li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Fluidic Dwellers</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Transfer ownership to: Target "fluidic critters"</li>
+        <li>Set fleet flag <em>"undine_critters_1"</em></li>
+        <li><strong>Repeat while:</strong><ul>
+          <li><code>count = 3</code></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Design: NAME Small Space Organism Zebra</li></ul></li></ul></li>
+        <li><strong>Repeat while:</strong><ul>
+          <li><code>count = 10</code></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Design: NAME Large Space Organism Zebra</li></ul></li></ul></li>
+        <li>+3 Set Formation Scale</li>
+        <li>Set Location: Event Target:Dwellers 1</li>
+        <li>Set Fleet Stance: Aggressive</li>
+        <li>Set Aggro Range Measure From: Self</li>
+        <li>+100 Set Aggro Range</li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2503.html">STH_undine_story.2503</a></li></ul></li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Fluidic Dwellers</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Transfer ownership to: Target "fluidic critters"</li>
+        <li>Set fleet flag <em>"undine_critters_2"</em></li>
+        <li><strong>Repeat while:</strong><ul>
+          <li><code>count = 3</code></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Design: NAME Small Space Organism Zebra</li></ul></li></ul></li>
+        <li><strong>Repeat while:</strong><ul>
+          <li><code>count = 5</code></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Design: NAME Large Space Organism Zebra</li></ul></li></ul></li>
+        <li>+3 Set Formation Scale</li>
+        <li>Set Location: Event Target:Dwellers 2</li>
+        <li>Set Fleet Stance: Aggressive</li>
+        <li>Set Aggro Range Measure From: Self</li>
+        <li>+100 Set Aggro Range</li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2503.html">STH_undine_story.2503</a></li></ul></li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Fluidic Dwellers</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Transfer ownership to: Target "fluidic critters"</li>
+        <li>Set fleet flag <em>"undine_critters_3"</em></li>
+        <li><strong>Repeat while:</strong><ul>
+          <li><code>count = 3</code></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Design: NAME Small Space Organism Zebra</li></ul></li></ul></li>
+        <li><strong>Repeat while:</strong><ul>
+          <li><code>count = 10</code></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Design: NAME Large Space Organism Zebra</li></ul></li></ul></li>
+        <li>+3 Set Formation Scale</li>
+        <li>Set Location: Event Target:Dwellers 3</li>
+        <li>Set Fleet Stance: Aggressive</li>
+        <li>Set Aggro Range Measure From: Self</li>
+        <li>+100 Set Aggro Range</li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2503.html">STH_undine_story.2503</a></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This insult cannot stand.</li>
+</ol>
+
+<h2>Option 1 of 1: This insult cannot stand.</h2>
+
+<p>Button text key: <code>STH_undine_story.2501.a</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2500.html"><code>STH_undine_story.2500</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2503.html"><code>STH_undine_story.2503</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2500.html"><code>STH_undine_story.2500</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2500.html"><code>STH_undine_story.2500</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2501.html">Fluidic Parasites detected</a> (<code>STH_undine_story.2501</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2503.html"><code>STH_undine_story.2503</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fluidic_critters</code>, <code>sth_event_country</code>, <code>undine_critters_1</code>, <code>undine_critters_2</code>, <code>undine_critters_3</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

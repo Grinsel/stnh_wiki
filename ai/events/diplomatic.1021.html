@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Transmission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/diplomatic.1021.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Transmission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>diplomatic.1021</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/diplomatic.html">Events &gt; diplomatic</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=diplomatic&amp;selectedEvent=diplomatic.1021">https://www.stnewhorizons.org/events.html?namespace=diplomatic&amp;selectedEvent=diplomatic.1021</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>diplomatic</code> (faction: generic, category: diplomacy, 34 events)</li>
+<li><strong>Title:</strong> Incoming Transmission (text key <code>TRANSMISSION</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>diplomatic_events_2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [From.GetName] objects in the strongest possible terms to the provocative military exercise currently being held in the [exercise_system.GetName] system by [Root.GetSpeciesName] naval units.</p>
+
+<p>To stage fleet maneuvers on such an unprecedented scale so close to our borders can only be construed as a thinly veiled threat. Our own forces have been placed on maximum alert, and our fleet commanders have been instructed to respond to any border violations with overwhelming force.</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Tell the [From.GetSpeciesNamePlural] to stay out of our affairs!</li>
+<li>We can't afford an incident... cancel the exercise.</li>
+<li>Our diplomats will smooth things over.</li>
+</ol>
+
+<h2>Option 1 of 3: Tell the [From.GetSpeciesNamePlural] to stay out of our affairs!</h2>
+
+<p>Button text key: <code>diplomatic.1021.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>We make a hard-line diplomatic response to their obnoxious little protest.</em> (key <code>exercise_diplomatic_hardline</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1022.html">diplomatic.1022</a> after 3 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+<li><strong>More likely (x10)</strong> if<ul>
+  <li>Relative power: [{"who":"from"},{"category":"fleet"},{"value":"overwhelming"}]</li></ul></li>
+<li><strong>More likely (x10)</strong> if<ul>
+  <li>Is Domineering To: From OR Is Unfriendly To: From OR Is Patronizing To: From OR Is Dismissive To: From OR Is hostile to The source</li></ul></li>
+<li><strong>More likely (x10)</strong> if Is Rival: From</li>
+<li><strong>More likely (x5)</strong> if<ul>
+  <li>Relative power: [{"who":"from"},{"category":"fleet"},{"value":"superior"}]</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.1022.html">Incoming Transmission</a> (<code>diplomatic.1022</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: We can't afford an incident... cancel the exercise.</h2>
+
+<p>Button text key: <code>diplomatic.1021.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>We cancel our ongoing fleet maneuvers to improve relations with the [From.GetName]. The military will not be pleased.</em> (key <code>exercise_diplomatic_canceled</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply modifier <strong>"Canceled Fleet Maneuvers"</strong> for 1800 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1023.html">diplomatic.1023</a> after 3 days</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Special Project: Conduct Fleet Maneuvers</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Abort Special Project:</strong><ul>
+      <li>Type: Conduct Fleet Maneuvers</li></ul></li>
+    <li>Stop processing</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Special Project: Conduct Fleet Maneuvers</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Abort Special Project:</strong><ul>
+      <li>Type: Conduct Fleet Maneuvers</li></ul></li>
+    <li>Stop processing</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Special Project: Conduct Fleet Maneuvers</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Abort Special Project:</strong><ul>
+      <li>Type: Conduct Fleet Maneuvers</li></ul></li>
+    <li>Stop processing</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+<li><strong>More likely (x10)</strong> if<ul>
+  <li>Relative power: [{"who":"from"},{"category":"fleet"},{"value":"pathetic"}]</li></ul></li>
+<li><strong>More likely (x10)</strong> if Has <strong>Fanatic Pacifist</strong> ethic</li>
+<li><strong>More likely (x10)</strong> if Is Threatened To: From</li>
+<li><strong>More likely (x5)</strong> if<ul>
+  <li>Relative power: [{"who":"from"},{"category":"fleet"},{"value":"inferior"}]</li></ul></li>
+<li><strong>More likely (x5)</strong> if Has <strong>Pacifist</strong> ethic</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.1023.html">Incoming Transmission</a> (<code>diplomatic.1023</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Our diplomats will smooth things over.</h2>
+
+<p>Button text key: <code>diplomatic.1021.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>We make a conciliatory response to lessen the diplomatic damage, but the exercise continues.</em> (key <code>exercise_diplomatic_conciliatory</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1024.html">diplomatic.1024</a> after 3 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+<li><strong>More likely (x10)</strong> if Is Cordial To: From</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.1024.html">Incoming Transmission</a> (<code>diplomatic.1024</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.1020.html">Intelligence on [From.Owner.GetSpeciesName] Maneuvers</a> (<code>diplomatic.1020</code>) - via option 1 "Lodge a diplomatic protest!"</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.1022.html">Incoming Transmission</a> (<code>diplomatic.1022</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.1023.html">Incoming Transmission</a> (<code>diplomatic.1023</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.1024.html">Incoming Transmission</a> (<code>diplomatic.1024</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1010.html"><code>diplomatic.1010</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1010.html"><code>diplomatic.1010</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1011.html">Fleet Maneuvers: Collisions</a> (<code>diplomatic.1011</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1012.html">Fleet Maneuvers: Ships Lost</a> (<code>diplomatic.1012</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1013.html">Fleet Maneuvers: Promising Officer</a> (<code>diplomatic.1013</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1014.html">Fleet Maneuvers: Public Interest</a> (<code>diplomatic.1014</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1020.html">Intelligence on [From.Owner.GetSpeciesName] Maneuvers</a> (<code>diplomatic.1020</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1021.html">Incoming Transmission</a> (<code>diplomatic.1021</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1022.html">Incoming Transmission</a> (<code>diplomatic.1022</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1023.html">Incoming Transmission</a> (<code>diplomatic.1023</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1024.html">Incoming Transmission</a> (<code>diplomatic.1024</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

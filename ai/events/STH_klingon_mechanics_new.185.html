@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_klingon_mechanics_new.185 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.185.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_klingon_mechanics_new.185</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics_new.185</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.html">Events &gt; STH_klingon_mechanics_new</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.185">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.185</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics_new</code> (faction: klingon, category: misc, 54 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics2.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has valid civic: <strong>Great Houses</strong></li>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_klingon_house_war_humiliation_recent"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"sth_klingon_house_war_humiliation_recent"</em> (180 days)</li>
+<li><strong>Every Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li><strong>Any one of:</strong><ul>
+      <li>Country flag <em>"great_house_refused_muster"</em> is set</li>
+      <li>Is Disloyal Great House Country: <strong>yes</strong></li>
+      <li>Set variable <em>"houseWarContribution"</em> = [object Object]</li></ul></li></ul></li>
+  <li>Sth Klingon House War Humiliation Effect: <strong>yes</strong></li></ul></li>
+<li><strong>Every Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Country flag <em>"great_house_answered_muster"</em> is set</li></ul></li>
+  <li>Set variable <em>"houseDisloyalty"</em> = -25</li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>every_subject = {
+    limit = {
+        is_great_house_country = yes
+        OR = {
+            has_country_flag = great_house_refused_muster
+            is_disloyal_great_house_country = yes
+            check_variable = {
+                which = houseWarContribution
+                value &lt;= 0
+            }
+        }
+    }
+    sth_klingon_house_war_humiliation_effect = yes
+}</code></pre>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.184.html"><code>STH_klingon_mechanics_new.184</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.184.html"><code>STH_klingon_mechanics_new.184</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.184.html"><code>STH_klingon_mechanics_new.184</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.185.html"><code>STH_klingon_mechanics_new.185</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_klingon_house_war_humiliation_recent</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

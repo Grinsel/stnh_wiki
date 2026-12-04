@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Major scientific breakthrough - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_terran_story.202.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Major scientific breakthrough</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_terran_story.202</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.html">Events &gt; STH_terran_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.202">https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.202</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_terran_story</code> (faction: mirror, category: story, 29 events)</li>
+<li><strong>Title:</strong> Major scientific breakthrough (text key <code>STH_terran_story.202.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_industry</code> (<a href="https://www.stnewhorizons.org/pictures/industry.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_terran_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Scientist [terran_scientist.GetName] has provided their first report following the ongoing experiments that we sanctioned. The investigation into the Red Matter has produced significant research breakthroughs and given another couple of months should produce more reward.</p>
+
+<p>The Lead Scientist has noted that there are some strange emissions coming from the site of the experiment, often citing seeing strange 'lightning in space' around the location... very strange.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"terran_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"terran_vengeance_success_1"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Keep up the experiment.</li>
+</ol>
+
+<h2>Option 1 of 1: Keep up the experiment.</h2>
+
+<p>Button text key: <code>STH_terran_story.202.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Add Stored Research:</strong><ul>
+  <li>Type: Engineering</li>
+  <li><code>amount = 450</code></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader Class: Scientist</li>
+    <li>Leader flag <em>"terran_scientist"</em> is set</li></ul></li>
+  <li>+450 Add Experience</li>
+  <li>Remember this as target <em>"terran_scientist"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.205.html">STH_terran_story.205</a> after 30 days</li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.207.html">STH_terran_story.207</a> after 30 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.205.html">Incoming Transmission from experiment site</a> (<code>STH_terran_story.205</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.207.html">Experiment Complete</a> (<code>STH_terran_story.207</code>)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.205.html">Incoming Transmission from experiment site</a> (<code>STH_terran_story.205</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.207.html">Experiment Complete</a> (<code>STH_terran_story.207</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.202.html">Major scientific breakthrough</a> (<code>STH_terran_story.202</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.202.html">Major scientific breakthrough</a> (<code>STH_terran_story.202</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.205.html">Incoming Transmission from experiment site</a> (<code>STH_terran_story.205</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.207.html">Experiment Complete</a> (<code>STH_terran_story.207</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.206.html">Terran Empire under attack!</a> (<code>STH_terran_story.206</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.210.html">Khan Noonien Singh Takes over the Empire</a> (<code>STH_terran_story.210</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.203.html">Disappointing results</a> (<code>STH_terran_story.203</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>terran_vengeance_success_1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

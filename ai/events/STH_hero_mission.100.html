@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Organize a diplomatic conference to Typhon Pact partner capital - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Organize a diplomatic conference to Typhon Pact partner capital</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mission.100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mission.html">Events &gt; STH_hero_mission</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&amp;selectedEvent=STH_hero_mission.100">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&amp;selectedEvent=STH_hero_mission.100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mission</code> (faction: generic, category: misc, 26 events)</li>
+<li><strong>Title:</strong> Organize a diplomatic conference to Typhon Pact partner capital (text key <code>STH_hero_mission.100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mission_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [Root.GetName]'s Diplomatic Service can arrange a secret high level conference with one of our Typhon Pact partners. The conference will be held on the capital planet of said partner and as such may require a cloaked ship to bypass unfriendly empires on the way.</p>
+
+<p>[diplomacyHeroLeader1.GetName] has been selected to transport the [Root.GetName] delegation and offer full support while the conference is in progress.</p>
+
+<p>Which partner should we target?</p>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Target the Tholian Assembly.</li>
+<li>Target the Breen Confederacy.</li>
+<li>Target the Tzenkethi Coalition.</li>
+<li>Target the Gorn.</li>
+<li>Target the Kinshayan Holy Order.</li>
+<li>We cannot spare a ship for this mission.</li>
+</ol>
+
+<h2>Option 1 of 6: Target the Tholian Assembly.</h2>
+
+<p>Button text key: <code>STH_hero_mission.100.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "tholian assembly" exists</li>
+<li><strong>Not:</strong> Is at war with The root scope</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"tholian_assembly"</em> is set</li>
+      <li>The capital planet exists</li></ul></li>
+    <li><strong>The capital planet:</strong><ul>
+      <li>Remember this as target <em>"diplomatic_target1"</em></li></ul></li>
+    <li>End Rivalry: Root.Owner</li></ul></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: HERO DIPLOMATIC MISSION 1 ROM PROJECT</li>
+    <li>Location: Event Target:Diplomatic Target1</li>
+    <li>Owner: Root</li></ul></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: HERO DIPLOMATIC MISSION 2 ROM PROJECT</li>
+    <li>Location: Event Target:Diplomatic Target1</li>
+    <li>Owner: Root</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 6: Target the Breen Confederacy.</h2>
+
+<p>Button text key: <code>STH_hero_mission.100.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "breen confederacy" exists</li>
+<li><strong>Not:</strong> Is at war with The root scope</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"breen_confederacy"</em> is set</li>
+      <li>The capital planet exists</li></ul></li>
+    <li><strong>The capital planet:</strong><ul>
+      <li>Remember this as target <em>"diplomatic_target1"</em></li></ul></li>
+    <li>End Rivalry: Root.Owner</li></ul></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: HERO DIPLOMATIC MISSION 1 ROM PROJECT</li>
+    <li>Location: Event Target:Diplomatic Target1</li>
+    <li>Owner: Root</li></ul></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: HERO DIPLOMATIC MISSION 2 ROM PROJECT</li>
+    <li>Location: Event Target:Diplomatic Target1</li>
+    <li>Owner: Root</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 6: Target the Tzenkethi Coalition.</h2>
+
+<p>Button text key: <code>STH_hero_mission.100.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "tzenkethi coalition" exists</li>
+<li><strong>Not:</strong> Is at war with The root scope</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"tzenkethi_coalition"</em> is set</li>
+      <li>The capital planet exists</li></ul></li>
+    <li><strong>The capital planet:</strong><ul>
+      <li>Remember this as target <em>"diplomatic_target1"</em></li></ul></li>
+    <li>End Rivalry: Root.Owner</li></ul></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: HERO DIPLOMATIC MISSION 1 ROM PROJECT</li>
+    <li>Location: Event Target:Diplomatic Target1</li>
+    <li>Owner: Root</li></ul></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: HERO DIPLOMATIC MISSION 2 ROM PROJECT</li>
+    <li>Location: Event Target:Diplomatic Target1</li>
+    <li>Owner: Root</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 6: Target the Gorn.</h2>
+
+<p>Button text key: <code>STH_hero_mission.100.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "gorn empire" exists</li>
+<li><strong>Not:</strong> Is at war with The root scope</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"gorn_empire"</em> is set</li>
+      <li>The capital planet exists</li></ul></li>
+    <li><strong>The capital planet:</strong><ul>
+      <li>Remember this as target <em>"diplomatic_target1"</em></li></ul></li>
+    <li>End Rivalry: Root.Owner</li></ul></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: HERO DIPLOMATIC MISSION 1 ROM PROJECT</li>
+    <li>Location: Event Target:Diplomatic Target1</li>
+    <li>Owner: Root</li></ul></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: HERO DIPLOMATIC MISSION 2 ROM PROJECT</li>
+    <li>Location: Event Target:Diplomatic Target1</li>
+    <li>Owner: Root</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 6: Target the Kinshayan Holy Order.</h2>
+
+<p>Button text key: <code>STH_hero_mission.100.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "kinshaya holy order" exists</li>
+<li><strong>Not:</strong> Is at war with The root scope</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"kinshaya_holy_order"</em> is set</li>
+      <li>The capital planet exists</li></ul></li>
+    <li><strong>The capital planet:</strong><ul>
+      <li>Remember this as target <em>"diplomatic_target1"</em></li></ul></li>
+    <li>End Rivalry: Root.Owner</li></ul></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: HERO DIPLOMATIC MISSION 1 ROM PROJECT</li>
+    <li>Location: Event Target:Diplomatic Target1</li>
+    <li>Owner: Root</li></ul></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: HERO DIPLOMATIC MISSION 2 ROM PROJECT</li>
+    <li>Location: Event Target:Diplomatic Target1</li>
+    <li>Owner: Root</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 6 of 6: We cannot spare a ship for this mission.</h2>
+
+<p>Button text key: <code>STH_hero_mission.1.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Tiny Fixed Unity Cost: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.1.html">Diplomatic Outreach</a> (<code>STH_hero_mission.1</code>) - via option 3 "Target a Typhon Pact partner instead."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.0.html"><code>STH_hero_mission.0</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.0.html"><code>STH_hero_mission.0</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.1.html">Diplomatic Outreach</a> (<code>STH_hero_mission.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.100.html">Organize a diplomatic conference to Typhon Pact partner capital</a> (<code>STH_hero_mission.100</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

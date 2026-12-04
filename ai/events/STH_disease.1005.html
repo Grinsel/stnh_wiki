@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Death rate increases! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_disease.1005.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Death rate increases!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_disease.1005</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-disease.html">Events &gt; STH_disease</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_disease&amp;selectedEvent=STH_disease.1005">https://www.stnewhorizons.org/events.html?namespace=STH_disease&amp;selectedEvent=STH_disease.1005</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_disease</code> (faction: generic, category: misc, 46 events)</li>
+<li><strong>Title:</strong> Death rate increases! (text key <code>STH_disease.1005.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>target</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_virus1</code> (<a href="https://www.stnewhorizons.org/pictures/virus1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_disease_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our medical experts have reported that the death toll on [Target.GetName] have started to take an alarming rise over the last few days.</p>
+
+<p>With the situation deteriorating rapidly we can only hope the experts are able to resolve the situation</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Current Stage: Stage 1 Outbreak</li>
+  <li>Has Situation Flag: Situation Disease Lucky Escape</li></ul></li>
+<li><strong>Target:</strong><ul>
+  <li>Pops on planet: at least 100</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Alarming!</li>
+</ol>
+
+<h2>Option 1 of 1: Alarming!</h2>
+
+<p>Button text key: <code>STH_disease.1005.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>50:</strong><ul>
+    <li><strong>Target:</strong><ul>
+      <li><strong>Random Owned Pop Group:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>Any one of:</strong><ul>
+            <li><strong>All of:</strong><ul>
+              <li><strong>The root scope:</strong><ul>
+                <li>Has Situation Flag: Has Tanerian Plague</li></ul></li>
+              <li>Has active modifier <strong>Tanerian Plague</strong></li></ul></li>
+            <li><strong>All of:</strong><ul>
+              <li><strong>The root scope:</strong><ul>
+                <li>Has Situation Flag: Has Laurentian Plague</li></ul></li>
+              <li>Has active modifier <strong>Laurentian Plague</strong></li></ul></li>
+            <li><strong>All of:</strong><ul>
+              <li><strong>The root scope:</strong><ul>
+                <li>Has Situation Flag: Has Seripian Flu</li></ul></li>
+              <li>Has active modifier <strong>Seripian Flu</strong></li></ul></li>
+            <li><strong>All of:</strong><ul>
+              <li><strong>The root scope:</strong><ul>
+                <li>Has Situation Flag: Has Centauran Flu</li></ul></li>
+              <li>Has active modifier <strong>Centauran Flu</strong></li></ul></li>
+            <li><strong>All of:</strong><ul>
+              <li><strong>The root scope:</strong><ul>
+                <li>Has Situation Flag: Has Ynorian Pox</li></ul></li>
+              <li>Has active modifier <strong>Ynorian Pox</strong></li></ul></li>
+            <li><strong>All of:</strong><ul>
+              <li><strong>The root scope:</strong><ul>
+                <li>Has Situation Flag: Has Kentaran Pox</li></ul></li>
+              <li>Has active modifier <strong>Kentaran Pox</strong></li></ul></li>
+            <li><strong>All of:</strong><ul>
+              <li><strong>The root scope:</strong><ul>
+                <li>Has Situation Flag: Has Rhombic Paguphage</li></ul></li>
+              <li>Has active modifier <strong>Rhombic Paguphage</strong></li></ul></li>
+            <li><strong>All of:</strong><ul>
+              <li><strong>The root scope:</strong><ul>
+                <li>Has Situation Flag: Has Monoclinic Paguphage</li></ul></li>
+              <li>Has active modifier <strong>Monoclinic Paguphage</strong></li></ul></li>
+            <li><strong>All of:</strong><ul>
+              <li><strong>The root scope:</strong><ul>
+                <li>Has Situation Flag: Has Arxolite Corruption</li></ul></li>
+              <li>Has active modifier <strong>Arxolite Corruption</strong></li></ul></li>
+            <li><strong>All of:</strong><ul>
+              <li><strong>The root scope:</strong><ul>
+                <li>Has Situation Flag: Has Manxilite Corruption</li></ul></li>
+              <li>Has active modifier <strong>Manxilite Corruption</strong></li></ul></li></ul></li></ul></li>
+        <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>50:</strong><ul>
+    <li><strong>Set Timed Situation Flag:</strong><ul>
+      <li>Flag: Situation Disease Lucky Escape</li>
+      <li><code>days = 45</code></li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

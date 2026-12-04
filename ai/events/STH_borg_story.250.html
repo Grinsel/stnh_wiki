@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Anomalous Chronometric Signal - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.250.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Anomalous Chronometric Signal</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.250</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.250">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.250</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> Anomalous Chronometric Signal (text key <code>STH_borg_story.250.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgSphere1</code> (<a href="https://www.stnewhorizons.org/pictures/borgSphere1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>An anomalous signal has been detected from [mysterious_borg_drone_star.solar_system.GetBorgCoordinates]. Source: Borg proximity transceiver. Chronometric node synchronization offset: +[Root.future_year_offset] solar cycles. Conclusion: Temporal displacement. Attempting to establish interlink. Error. Failure. Link terminated by target.</p>
+
+<p>Override current subcommand task. New priority: Acquire future technological distinctiveness. Standby paradox correction algorithms. Activate tactical asset. Dispatch to signal source and assimilate. Comply.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"the_borg_collective"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random System Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Capital System: <strong>no</strong></li>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>Any Neighbor System:</strong><ul>
+        <li><strong>Not:</strong> Is owned by The root scope</li></ul></li>
+      <li><strong>Distance:</strong><ul>
+        <li>Source: Root.Capital Scope</li>
+        <li>+5 Min Jumps</li></ul></li></ul></li></ul></li>
+  <li><strong>The star:</strong><ul>
+    <li>Remember this as target <em>"mysterious_borg_drone_star"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Target "mysterious borg drone star" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Capital System: <strong>no</strong></li>
+      <li><strong>Distance:</strong><ul>
+        <li>Source: Root.Capital Scope</li>
+        <li>+5 Min Jumps</li>
+        <li>+6 Max Jumps</li></ul></li></ul></li>
+    <li><strong>The star:</strong><ul>
+      <li>Remember this as target <em>"mysterious_borg_drone_star"</em></li></ul></li></ul></li></ul></li>
+<li>Generate Stored Random Number: <strong>yes</strong></li>
+<li>Set variable <em>"random_year_offset"</em> = stored_random_number</li>
+<li><strong>Modulo Variable:</strong><ul>
+  <li>Which: Random Year Offset</li>
+  <li><code>value = 100</code></li></ul></li>
+<li><strong>Export Trigger Value To Variable:</strong><ul>
+  <li>Trigger: Years Passed</li>
+  <li>Variable: Years Since Start</li></ul></li>
+<li>Set variable <em>"future_year_offset"</em> = 650</li>
+<li>Set variable <em>"future_year_offset"</em> = random_year_offset</li>
+<li><strong>Subtract Variable:</strong><ul>
+  <li>Which: Future Year Offset</li>
+  <li>Value: Years Since Start</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Our future will adapt to serve our present.</li>
+</ol>
+
+<h2>Option 1 of 1: Our future will adapt to serve our present.</h2>
+
+<p>Button text key: <code>STH_borg_story.250.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Assimilate Displaced Technology</li>
+  <li>Location: Event Target:Mysterious Borg Drone Star</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.2.html"><code>STH_technology.2</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.2.html"><code>STH_technology.2</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.2.html"><code>STH_technology.2</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.200.html">Bombardment Protocol Enhancement</a> (<code>STH_borg_story.200</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.250.html">Anomalous Chronometric Signal</a> (<code>STH_borg_story.250</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1021.html">Anti-Proton Technology Breakthrough</a> (<code>STH_technology.1021</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1022.html">Plasma Torpedo Technology Breakthrough</a> (<code>STH_technology.1022</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1023.html">Weapons Technology Breakthrough</a> (<code>STH_technology.1023</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6.html"><code>STH_borg.6</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

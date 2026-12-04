@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The End is Nigh - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/crisis.4135.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The End is Nigh</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>crisis.4135</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/crisis.html">Events &gt; crisis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=crisis&amp;selectedEvent=crisis.4135">https://www.stnewhorizons.org/events.html?namespace=crisis&amp;selectedEvent=crisis.4135</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>crisis</code> (faction: generic, category: crisis, 23 events)</li>
+<li><strong>Title:</strong> The End is Nigh (text key <code>crisis.4135.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_dyson_sphere</code> (<a href="https://www.stnewhorizons.org/pictures/dyson_sphere.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_crisis_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>This day marks the beginning of the final chapter. We now have a plan on how to tear open the barrier between worlds and let the energies of the Shroud become one with our universe, ultimately granting [From.GetName] powers beyond reckoning.</p>
+
+<p>Using our own sun as the focal point, we will gather sufficient quantities of energy in this reality to power a surge that will pierce the barrier to the Shroud, effectively merging it with ours.</p>
+
+<p>We need to harvest the power of multiple suns using new mobile space fortresses called Star-Eaters.</p>
+
+<p>The only little side-effect of the sun harvest process is that the surrounding celestial bodies may suffer compromised structural integrity - and complete obliteration. But that is a small price to pay for the powers that will be ours.</p>
+
+<p>The end of the beginning is upon us.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Priority message.</p>
+
+<p>Scientific theory subroutines have established an algorithm for how [Root.GetName] can access and harness 99.9% of the energy output of ID: 'the Shroud'.</p>
+
+<p>Using the star in one of our solar systems as a nexus, operations will commence to harvest energy using a newly developed technology (ID: 'Star-Eater') - an offensive, mobile space fortress capable of siphoning all the energy out of stars and redirecting it to the nexus. When sufficient energy has been accrued, the nexus facility can disrupt and pierce the dimensional barrier - effectively merging this reality with ID: 'the Shroud' and allowing the [Root.GetName] full control to access and direct its energies.</p>
+
+<p>Note: Side-effects of utilizing Star-Eaters technology include near-complete breakdown of physical material in targeted solar systems. Optimization subroutines confirm a net gain for the initiative despite potential resource losses.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has authority type <strong>Machine Intelligence</strong></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Our best [root.GetResearcherPlural] have reached an answer for our final question. The path is now clear. Using our own star of origin, we shall break down the barriers between this universe and the Shroud. The material demands can only be met by utilizing our new Star-Eaters in a cascading chain reaction of extreme solar devastation. Destroy one to create another.</p>
+
+<p>The lesser, smaller minds of this galaxy may cry out against this, but they lack vision and purpose. We do not. And now, we are nearly complete.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has authority type <strong>Hive Mind</strong></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Our time has come.</li>
+<li>Execute.</li>
+<li>All will be one.</li>
+</ol>
+
+<h2>Option 1 of 3: Our time has come.</h2>
+
+<p>Button text key: <code>crisis.4135.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li>
+</ul>
+
+<h2>Option 2 of 3: Execute.</h2>
+
+<p>Button text key: <code>crisis.4135.mach.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has authority type <strong>Machine Intelligence</strong></li>
+</ul>
+
+<h2>Option 3 of 3: All will be one.</h2>
+
+<p>Button text key: <code>crisis.4135.hive.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has authority type <strong>Hive Mind</strong></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em>We are progressing towards unlocking the final level of our Ambition Progression</em></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Romulans Declare War - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_war_story.44.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Romulans Declare War</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_war_story.44</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-war-story.html">Events &gt; STH_war_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_war_story&amp;selectedEvent=STH_war_story.44">https://www.stnewhorizons.org/events.html?namespace=STH_war_story&amp;selectedEvent=STH_war_story.44</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_war_story</code> (faction: generic, category: story, 88 events)</li>
+<li><strong>Title:</strong> Romulans Declare War (text key <code>STH_war_story.44.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_war_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>For too long now you have expanded into territory that rightfully belongs to the Romulan Star Empire. we have threatened and warned you, attacked and harmed your people and yet you continue your goal of federating this quadrant. It ends here and now, Consider this a declaration of war from your betters.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>We have watched from afar as you united our enemies against us, you move into territory that rightfully belongs to the Romulan Star Empire. We will stand for this disrespect no longer and you will know the wrath of the Raptor.</p>
+
+<p>Consider this a declaration of war!</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Is at war with Target "romulan star empire"</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>We will defend ourselves.</li>
+</ol>
+
+<h2>Option 1 of 1: We will defend ourselves.</h2>
+
+<p>Button text key: <code>STH_war_story.44.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Add Casus Belli:</strong><ul>
+  <li>Type: Cb Event</li>
+  <li>Who: Event Target:Romulan Star Empire</li>
+  <li><code>days = 360</code></li></ul></li>
+<li>Remove global flag <em>"romulan_earth_war_peace_settlement_triggered"</em></li>
+<li><strong>Declare War:</strong><ul>
+  <li><strong>Target:</strong> event_target:romulan_star_empire</li>
+  <li>Attacker War Goal: Earth - Romulan War</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is player-controlled</li>
+    <li><strong>Not:</strong> Global flag <em>"battle_of_cheron_started"</em> is set</li>
+    <li><strong>Not:</strong> Global flag <em>"battle_of_cheron_finished"</em> is set</li>
+    <li><strong>Not:</strong> Global flag <em>"battle_of_cheron_resolved"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.110.html">STH_war_story.110</a> after 60 days (random delay up to 30 days)</li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li><strong>Not:</strong> Global flag <em>"battle_of_cheron_finished"</em> is set</li>
+    <li><strong>Not:</strong> Global flag <em>"battle_of_cheron_resolved"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.118.html">STH_war_story.118</a> after 75 days (random delay up to 25 days)</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is player-controlled</li>
+      <li>Country flag <em>"romulan_star_empire"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.52.html">STH_war_story.52</a> after 2 days</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is AI-controlled</li>
+      <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+      <li><strong>Not:</strong> Global flag <em>"battle_of_cheron_finished"</em> is set</li>
+      <li><strong>Not:</strong> Global flag <em>"battle_of_cheron_resolved"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.119.html">STH_war_story.119</a> after 45 days (random delay up to 20 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.52.html">Message from Earth</a> (<code>STH_war_story.52</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.110.html">Federation War Council</a> (<code>STH_war_story.110</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.118.html"><code>STH_war_story.118</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.119.html"><code>STH_war_story.119</code></a></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.43.html">Weak Federation</a> (<code>STH_war_story.43</code>) - via option 2 "Declare War."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.50.html">Attack Averted</a> (<code>STH_war_story.50</code>) - via option 2 "Who is behind this?", option 3 "Who is behind this?"</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.52.html">Message from Earth</a> (<code>STH_war_story.52</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.110.html">Federation War Council</a> (<code>STH_war_story.110</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.118.html"><code>STH_war_story.118</code></a> - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.119.html"><code>STH_war_story.119</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 34 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.41.html">Failed to Defend our Planet</a> (<code>STH_war_story.41</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.41.html">Failed to Defend our Planet</a> (<code>STH_war_story.41</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.43.html">Weak Federation</a> (<code>STH_war_story.43</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.44.html">Romulans Declare War</a> (<code>STH_war_story.44</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

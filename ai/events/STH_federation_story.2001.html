@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_federation_story.2001 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_federation_story.2001</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.2001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.2001">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.2001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"whale_probe_crisis_triggered"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Sol Earth</li></ul></li></ul></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"whale_probe_crisis"</em> is set</li>
+    <li>Country flag <em>"wrath_of_khan_era_crisis_ongoing"</em> is set</li></ul></li>
+  <li>Country type is <strong>Fail text</strong></li>
+  <li>Wrath Of Khan Era: <strong>yes</strong></li>
+  <li>Set variable <em>"wrath_of_khan_era_crisis"</em> = [object Object]</li>
+  <li><strong>Any System:</strong><ul>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>The owner exists</li>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li></ul></li>
+    <li><strong>Distance:</strong><ul>
+      <li>Source: Root.Capital Scope.Solar System</li>
+      <li>Min Distance: at least 25</li>
+      <li>Max Distance: at most 500</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2200.html">STH_federation_story.2200</a> after 10 days</li>
+    <li>Set country flag <em>"whale_probe_crisis_triggered"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2001.html">STH_federation_story.2001</a> after 360 days</li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>if = {
+    limit = {
+        has_country_flag = united_federation_of_planets
+        any_owned_planet = {
+            planet = {
+                has_carrier_flag = sol_earth
+            }
+        }
+        NOR = {
+            has_country_flag = whale_probe_crisis
+            has_country_flag = wrath_of_khan_era_crisis_ongoing
+        }
+        is_country_type = default
+        wrath_of_khan_era = yes
+        check_variable = {
+            which = wrath_of_khan_era_crisis
+            value &lt; 2
+        }
+        any_system = {
+            any_system_planet = {
+                exists = owner
+                owner = {
+                    is_same_value = root
+                }
+            }
+            distance = {
+                source = root.capital_scope.solar_system
+                min_distance &gt;= 25
+                max_distance &lt;= 500
+            }
+        }
+    }
+    random_country = {
+        limit = {
+            has_country_flag = united_federation_of_planets
+        }
+        country_event = {
+            id = STH_federation_story.2200
+            days = 10
+        }
+        set_country_flag = whale_probe_crisis_triggered
+    }
+}</code></pre>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.html"><code>STH_federation_story.2000</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2001.html"><code>STH_federation_story.2001</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2001.html"><code>STH_federation_story.2001</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2200.html">Unknown Probe</a> (<code>STH_federation_story.2200</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 33 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.html"><code>STH_federation_story.2000</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.html"><code>STH_federation_story.2000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2001.html"><code>STH_federation_story.2001</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>whale_probe_crisis_triggered</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

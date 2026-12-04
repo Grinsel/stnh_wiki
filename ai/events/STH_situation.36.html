@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Transmission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_situation.36.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Transmission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_situation.36</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-situation.html">Events &gt; STH_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_situation&amp;selectedEvent=STH_situation.36">https://www.stnewhorizons.org/events.html?namespace=STH_situation&amp;selectedEvent=STH_situation.36</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_situation</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Incoming Transmission (text key <code>STH_situation.36.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings, I am [unhappy_member_world.GetRulerName] the representative of [unhappy_member_world.GetName]. Our citizens are urging us to seek further support from the Federation Council to take action on rising situations within the Gamma Quadrant. We have taken a number of reports of our ships being stopped, seized, or going missing whilst traveling beyond the Wormhole.</p>
+
+<p>We were promised protection from Starfleet and we expect this to be delivered.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Situation Flag: Situation Dominion War Dispute</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Random Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Country type is <strong>Agency</strong></li>
+        <li>Country type is <strong>Shipyard</strong></li>
+        <li>Country type is <strong>Science Ship</strong></li>
+        <li>Country type is <strong>Naval Museum</strong></li></ul></li></ul></li>
+    <li>Set country flag <em>"dominion_war_situation_mw"</em></li>
+    <li>Remember this as target <em>"unhappy_member_world"</em></li>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is the ruler</li></ul></li>
+      <li>Remember this as target <em>"unhappy_member_world_ruler"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Promise Support.</li>
+<li>Reject Support.</li>
+<li>Send a Ship.</li>
+</ol>
+
+<h2>Option 1 of 3: Promise Support.</h2>
+
+<p>Button text key: <code>STH_situation.36.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>+25 Add Situation Progress</li>
+<li><strong>The owner:</strong><ul>
+  <li>Large Fixed Unity Reward: <strong>yes</strong></li>
+  <li><strong>Target "unhappy member world":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_small_boost"</em> towards Target "united federation of planets"</li>
+    <li><strong>Random Subject:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"dominion_war_situation_mw"</em> is set</li></ul></li>
+      <li>Remove country flag <em>"dominion_war_situation_mw"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Reject Support.</h2>
+
+<p>Button text key: <code>STH_situation.36.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>-25 Add Situation Progress</li>
+<li><strong>The owner:</strong><ul>
+  <li>Medium Fixed Unity Cost: <strong>yes</strong></li>
+  <li><strong>Target "unhappy member world":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "united federation of planets"</li>
+    <li><strong>Add Trust:</strong><ul>
+      <li><code>amount = -75</code></li>
+      <li>Who: Event Target:United Federation Of Planets</li></ul></li>
+    <li><strong>Random Subject:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"dominion_war_situation_mw"</em> is set</li></ul></li>
+      <li>Remove country flag <em>"dominion_war_situation_mw"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Send a Ship.</h2>
+
+<p>Button text key: <code>STH_situation.36.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>+5 Add Situation Progress</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Discuss Concerns</li>
+    <li>Location: Event Target:Unhappy Member World.Capital Scope</li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>dominion_war_situation_mw</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

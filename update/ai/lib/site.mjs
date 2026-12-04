@@ -1,22 +1,28 @@
 // Site planning, index layout and page assembly for the /ai/ mirror.
 //
 // Paths in this module are POSIX paths relative to the ai/ root
-// (e.g. "tech/tech_lasers_1.md", "tech/groups/physics.particles.md"). Links between pages are
-// written as absolute URLs (pageHref -> config.mirrorUrl), never relative.
-import { INDEX_TARGET_BYTES, ITEM_SPLIT_BYTES, SITE_URL, mirrorUrl } from './config.mjs';
+// (e.g. "tech/tech_lasers_1.html", "tech/groups/physics.particles.html"). Pages are built as
+// Markdown and written as HTML (lib/htmlpage.mjs); every size decision here is measured on that
+// final HTML. Links between pages are written as absolute URLs (pageHref -> config.mirrorUrl),
+// never relative.
+import { INDEX_TARGET_BYTES, ITEM_SPLIT_BYTES, SITE_URL, PAGE_EXT, mirrorUrl } from './config.mjs';
 import { escapeMd, escapeLineStart, code, compareKeys, formatInt } from './markdown.mjs';
 import { htmlToMarkdown } from './html2md.mjs';
+import { finalPageBytes } from './htmlpage.mjs';
+import { inlineToHtml } from './mdhtml.mjs';
+import { asciiTypography } from './typography.mjs';
 import { renderRemainingFields } from './fallback.mjs';
 import { objectFallback } from './objectfallback.mjs';
 import { assignStems, itemKey, groupSlug } from './naming.mjs';
 
 const bytes = (s) => Buffer.byteLength(s, 'utf8');
+/** Bytes one "- item" line adds to the written HTML (<li>...</li> plus newline). */
+const liBytes = (mdLine) => bytes(`<li>${inlineToHtml(asciiTypography(mdLine.replace(/^- /, '')))}</li>\n`);
 const entries = (n) => `${formatInt(n)} ${n === 1 ? 'entry' : 'entries'}`;
 
 /**
  * Href of a link to another mirror page: always the ABSOLUTE URL (mirrorUrl), never a relative
- * path. Chat tools (e.g. ChatGPT web browsing) only open URLs that appear verbatim in fetched
- * text; a relative target in a text/markdown response is not followable for them.
+ * path; written as a real <a href> in the HTML page.
  */
 export function pageHref(toPath) {
     return mirrorUrl(toPath);
@@ -46,7 +52,7 @@ export class Registry {
             const key = itemKey(it.m, it.t, it.id);
             if (this.byKey.has(key)) throw new Error(`duplicate item ${key} (area ${areaName}, already in ${this.byKey.get(key).area})`);
             const stem = stems.get(key);
-            this.byKey.set(key, { area: areaName, m: it.m, t: it.t, id: it.id, name: it.name, path: `${areaName}/${stem}.md` });
+            this.byKey.set(key, { area: areaName, m: it.m, t: it.t, id: it.id, name: it.name, path: `${areaName}/${stem}${PAGE_EXT}` });
         }
     }
 
@@ -109,7 +115,7 @@ export function buildAreaIndex(mod, items, registry) {
     const area = mod.area;
     const pages = [];
     const listedOn = new Map();
-    const indexPath = `${area}/index.md`;
+    const indexPath = `${area}/index${PAGE_EXT}`;
     const tree = buildTree(items);
 
     const itemLine = (it, fromPath) => {
@@ -129,14 +135,14 @@ export function buildAreaIndex(mod, items, registry) {
             if (mod.description) lines.push(escapeLineStart(escapeMd(mod.description)), '');
             lines.push(`${entries(count)}. Each entry has its own page; follow the links below.`);
             if (mod.indexNote) lines.push('', escapeLineStart(escapeMd(mod.indexNote)));
-            lines.push('', `Up: [All areas](${pageHref('index.md')})`);
+            lines.push('', `Up: [All areas](${pageHref(`index${PAGE_EXT}`)})`);
         } else {
             lines.push(`# ${crumbMd(labels)}${extra ? ' ' + escapeMd(extra) : ''}`, '');
             lines.push(`${entries(count)}.`);
             if (mod.indexNote) lines.push('', escapeLineStart(escapeMd(mod.indexNote)));
             const up = [`[${parentPath.labelMd}](${pageHref(parentPath.path)})`];
             if (parentPath.path !== indexPath) up.push(`[${escapeMd(mod.title)} index](${pageHref(indexPath)})`);
-            up.push(`[All areas](${pageHref('index.md')})`);
+            up.push(`[All areas](${pageHref(`index${PAGE_EXT}`)})`);
             lines.push('', 'Up: ' + up.join(' | '));
         }
         return lines.join('\n');
@@ -159,12 +165,12 @@ export function buildAreaIndex(mod, items, registry) {
         for (const c of node.children.values()) markListed(c, pagePath, [...labels, c.label]);
     }
 
-    /** Split a sorted item list into chunks whose rendered lines fit the target. */
+    /** Split a sorted item list into chunks whose rendered lines (as HTML) fit the budget. */
     function chunk(its, pagePathFor, budget) {
         const chunks = [];
         let cur = [], size = 0;
         for (const it of its) {
-            const l = bytes(itemLine(it, pagePathFor(chunks.length + 1))) + 1;
+            const l = liBytes(itemLine(it, pagePathFor(chunks.length + 1)));
             if (cur.length && size + l > budget) { chunks.push(cur); cur = []; size = 0; }
             cur.push(it); size += l;
         }
@@ -176,7 +182,7 @@ export function buildAreaIndex(mod, items, registry) {
         const count = subtreeCount(node);
         const head = header(pagePath, labels, parent, count);
         const full = `${head}\n\n${inlineListing(node, pagePath, 2)}\n`;
-        if (bytes(full) <= INDEX_TARGET_BYTES) {
+        if (finalPageBytes(pagePath, full) <= INDEX_TARGET_BYTES) {
             pages.push({ path: pagePath, content: full, kind: 'index' });
             markListed(node, pagePath, labels);
             return;
@@ -185,15 +191,18 @@ export function buildAreaIndex(mod, items, registry) {
         const its = sortItems(node.items);
         const me = { labelMd: crumbMd(labels), path: pagePath };
         if (its.length) {
-            const directBudget = INDEX_TARGET_BYTES - bytes(head) - 1024 - 200 * node.children.size;
-            const fits = its.reduce((s, it) => s + bytes(itemLine(it, pagePath)) + 1, 0) <= directBudget;
+            const directBudget = INDEX_TARGET_BYTES - finalPageBytes(pagePath, head) - 1024 - 300 * node.children.size;
+            const fits = its.reduce((s, it) => s + liBytes(itemLine(it, pagePath)), 0) <= directBudget;
             if (fits) {
                 body.push((node.children.size ? '## Entries\n\n' : '') + its.map(it => itemLine(it, pagePath)).join('\n'));
                 for (const it of its) listedOn.set(itemKey(it.m, it.t, it.id), { path: pagePath, crumbMd: crumbMd(labels) });
             } else {
                 const base = slugPath.length ? `${area}/groups/${slugPath.join('.')}` : `${area}/groups/_all`;
-                const partPath = (n) => `${base}.part-${n}.md`;
-                const chunks = chunk(its, partPath, INDEX_TARGET_BYTES - 1024);
+                const partPath = (n) => `${base}.part-${n}${PAGE_EXT}`;
+                // Budget for the item lines: target minus the page around them (template,
+                // heading, "Up:" line; measured on an empty part page) minus a reserve.
+                const frame = finalPageBytes(partPath(1), header(partPath(1), labels.length ? labels : ['Entries'], me, 0, '(part 99 of 99)'));
+                const chunks = chunk(its, partPath, INDEX_TARGET_BYTES - frame - 512);
                 const partLinks = [];
                 chunks.forEach((c, i) => {
                     const p = partPath(i + 1);
@@ -211,7 +220,7 @@ export function buildAreaIndex(mod, items, registry) {
             const groupLines = [];
             for (const c of sortedChildren(node)) {
                 const sp = [...slugPath, slugs.get(c)];
-                const cp = `${area}/groups/${sp.join('.')}.md`;
+                const cp = `${area}/groups/${sp.join('.')}${PAGE_EXT}`;
                 groupLines.push(`- [${escapeMd(c.label)}](${pageHref(cp)}) (${entries(subtreeCount(c))})`);
                 layout(c, cp, [...labels, c.label], me, sp);
             }
@@ -376,8 +385,14 @@ function splitSection(sec, budget) {
     return pieces.filter(Boolean);
 }
 
+/**
+ * Title, header list, body and footer of an item page; split into parts when the written HTML
+ * would exceed ITEM_SPLIT_BYTES. The split works on Markdown lines with a Markdown byte budget;
+ * the budget starts at the HTML target and is lowered (deterministically) until every part,
+ * measured as the final HTML file (finalPageBytes), fits.
+ */
 export function assembleItemPages(mod, item, body, plannedPath, listed) {
-    const indexPath = `${mod.area}/index.md`;
+    const indexPath = `${mod.area}/index${PAGE_EXT}`;
     const head = [];
     head.push(`- **Type:** ${escapeMd(item.typeLabel || mod.typeLabel || item.t)}`);
     head.push(`- **ID:** ${code(item.id)}`);
@@ -386,35 +401,56 @@ export function assembleItemPages(mod, item, body, plannedPath, listed) {
         const u = siteUrl(item.humanUrl);
         head.push(`- **Interactive wiki page:** [${escapeMd(u)}](${u})`);
     }
-    const footer = `---\n\n[${escapeMd(mod.title)} index](${pageHref(indexPath)}) | [All areas](${pageHref('index.md')})`;
+    const footer = `---\n\n[${escapeMd(mod.title)} index](${pageHref(indexPath)}) | [All areas](${pageHref(`index${PAGE_EXT}`)})`;
     const title = `# ${escapeMd(item.name)}`;
     const trimmedBody = String(body || '').trim();
     const single = `${title}\n\n${head.join('\n')}\n\n${trimmedBody ? trimmedBody + '\n\n' : ''}${footer}\n`;
-    if (bytes(single) <= ITEM_SPLIT_BYTES) return [{ path: plannedPath, content: single, kind: 'item' }];
+    if (finalPageBytes(plannedPath, single) <= ITEM_SPLIT_BYTES) return [{ path: plannedPath, content: single, kind: 'item' }];
 
-    // Split at "## " section borders; an oversize section is split further (splitSection).
     const sections = trimmedBody.split(/\n(?=## )/).map(x => x.trim()).filter(Boolean);
-    const budget = ITEM_SPLIT_BYTES - 2048;
-    const pieces = [];
-    for (const sec of sections) {
-        if (bytes(sec) <= budget) pieces.push(sec);
-        else pieces.push(...splitSection(sec, budget));
+    const stemPath = plannedPath.slice(0, -PAGE_EXT.length);
+    const partPath = (i) => (i === 0 ? plannedPath : `${stemPath}.part-${i + 1}${PAGE_EXT}`);
+
+    /** Split at "## " section borders with a Markdown byte budget; an oversize section is split further (splitSection). */
+    const splitWith = (budget) => {
+        const pieces = [];
+        for (const sec of sections) {
+            if (bytes(sec) <= budget) pieces.push(sec);
+            else pieces.push(...splitSection(sec, budget));
+        }
+        const chunks = [];
+        let cur = '';
+        for (const p of pieces) {
+            if (cur && bytes(cur) + bytes(p) + 2 > budget) { chunks.push(cur); cur = ''; }
+            cur += (cur ? '\n\n' : '') + p;
+        }
+        if (cur) chunks.push(cur);
+        const n = chunks.length;
+        const nav = 'Parts: ' + chunks.map((_, i) => `[${i + 1}](${pageHref(partPath(i))})`).join(' | ');
+        return chunks.map((c, i) => {
+            const p = partPath(i);
+            const t = i === 0 ? `${title}` : `${title} (part ${i + 1} of ${n})`;
+            const h = i === 0 ? `${head.join('\n')}\n\nThis entry is split into ${n} parts. ${nav}` : `Continuation of [${escapeMd(item.name)}](${pageHref(plannedPath)}). ${nav}`;
+            return { path: p, content: `${t}\n\n${h}\n\n${c}\n\n${nav}\n\n${footer}\n`, kind: 'item' };
+        });
+    };
+
+    // HTML is larger than its Markdown (tags, escaped "&", absolute hrefs; about 1.2-1.4x). The
+    // Markdown budget starts at the HTML target minus a reserve; while a part's written HTML is
+    // too large, the budget becomes the HTML target divided by the worst HTML/Markdown ratio
+    // seen (and at least 512 bytes less than before). At most 8 rounds; a single line that is
+    // too large on its own is left to check (b).
+    let budget = ITEM_SPLIT_BYTES - 2048;
+    let parts = splitWith(budget);
+    for (let round = 0; round < 8; round++) {
+        let worst = 0;
+        for (const p of parts) {
+            const h = finalPageBytes(p.path, p.content);
+            if (h > ITEM_SPLIT_BYTES) worst = Math.max(worst, h / bytes(p.content));
+        }
+        if (!worst) break;
+        budget = Math.min(budget - 512, Math.floor((ITEM_SPLIT_BYTES - 2048) / worst));
+        parts = splitWith(budget);
     }
-    const chunks = [];
-    let cur = '';
-    for (const p of pieces) {
-        if (cur && bytes(cur) + bytes(p) + 2 > budget) { chunks.push(cur); cur = ''; }
-        cur += (cur ? '\n\n' : '') + p;
-    }
-    if (cur) chunks.push(cur);
-    const stemPath = plannedPath.replace(/\.md$/, '');
-    const partPath = (i) => (i === 0 ? plannedPath : `${stemPath}.part-${i + 1}.md`);
-    const n = chunks.length;
-    const nav = 'Parts: ' + chunks.map((_, i) => `[${i + 1}](${pageHref(partPath(i))})`).join(' | ');
-    return chunks.map((c, i) => {
-        const p = partPath(i);
-        const t = i === 0 ? `${title}` : `${title} (part ${i + 1} of ${n})`;
-        const h = i === 0 ? `${head.join('\n')}\n\nThis entry is split into ${n} parts. ${nav}` : `Continuation of [${escapeMd(item.name)}](${pageHref(plannedPath)}). ${nav}`;
-        return { path: p, content: `${t}\n\n${h}\n\n${c}\n\n${nav}\n\n${footer}\n`, kind: 'item' };
-    });
+    return parts;
 }

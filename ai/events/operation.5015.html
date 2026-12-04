@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Multi-Phasic Force Fields - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.5015.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Multi-Phasic Force Fields</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.5015</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5015">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5015</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Multi-Phasic Force Fields (text key <code>operation.5015.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We are losing contact with our operatives as they enter steadily more secure areas in the [from.target.GetName]. There is a chance we could lose our presence there altogether. These interruptions are likely caused by sloppy [from.target.GetAdj] shielding technology putting out noisy interference.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>yes</strong></li></ul></li>
+<li>Set country flag <em>"recent_op_multiphasic_interference"</em> (600 days)</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>We shall have to try and adapt.</li>
+<li>Turn their own hardware against them.</li>
+</ol>
+
+<h2>Option 1 of 2: We shall have to try and adapt.</h2>
+
+<p>Button text key: <code>operation.5015.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>We may succeed or suffer operational setbacks, depending somewhat on our relative technology level.</em> (key <code>operation.5015.a.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>2:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Relative power: [{"who":"from.target"},{"category":"technology"},{"value":{"&gt;":"equivalent"}}]</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li><strong>Relative Encryption Decryption:</strong><ul>
+            <li><strong>Target:</strong> from</li>
+            <li>Value: at most 0.8</li></ul></li></ul></li></ul></li>
+      <li><strong>The source:</strong><ul>
+        <li>Set Espionage Operation Progress Locked: <strong>no</strong></li></ul></li></ul></li>
+    <li><strong>2:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li>Relative power: [{"who":"from.target"},{"category":"technology"},{"value":{"&gt;":"superior"}}]</li></ul></li>
+      <li><strong>The source:</strong><ul>
+        <li>Set Espionage Operation Progress Locked: <strong>no</strong></li>
+        <li>Apply modifier <strong>"Multi-Phasic Interference"</strong> for -1 days</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.5016.html">operation.5016</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5016.html">Multi-Phasic Force Fields</a> (<code>operation.5016</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Turn their own hardware against them.</h2>
+
+<p>Button text key: <code>operation.5015.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Expending our Spy Network Asset will allow progress to resume.</em> (key <code>tooltip_espionage_asset_guaranteed_resume</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Has Espionage Category: Manipulation AND Has Espionage Asset Manipulation:</li>
+    <li>Has Espionage Category: Sabotage AND Has Espionage Asset Sabotage:</li>
+    <li>Has Espionage Category: Subterfuge AND Has Espionage Asset Subterfuge:</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Espionage Category: Manipulation</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Spynetwork:</strong><ul>
+      <li>Destroy Espionage Asset Manipulation: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Has Espionage Category: Sabotage</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Spynetwork:</strong><ul>
+      <li>Destroy Espionage Asset Sabotage: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Has Espionage Category: Subterfuge</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Spynetwork:</strong><ul>
+      <li>Destroy Espionage Asset Subterfuge: <strong>yes</strong></li></ul></li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Set Espionage Operation Progress Locked: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 50</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5016.html">Multi-Phasic Force Fields</a> (<code>operation.5016</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/operation.5016.html">Multi-Phasic Force Fields</a> (<code>operation.5016</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/operation.5015.html">Multi-Phasic Force Fields</a> (<code>operation.5015</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_op_multiphasic_interference</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

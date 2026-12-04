@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Decision to be made for [hero_retire.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.13.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Decision to be made for [hero_retire.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mechanics.13</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.html">Events &gt; STH_hero_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.13">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.13</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mechanics</code> (faction: generic, category: misc, 60 events)</li>
+<li><strong>Title:</strong> Decision to be made for [hero_retire.GetName] (text key <code>STH_hero_mechanics.11.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_enterprise_legacy</code> (<a href="https://www.stnewhorizons.org/pictures/enterprise_legacy.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>After a long and impressive career in service of [Root.Owner.GetName], [hero_retire.GetName]'s thoughts turn to [hero_retire.GetHerHis] future. Even though others may advise to never leave the bridge of your ship. Sometimes other opportunities to serve present themselves.</p>
+
+<p>Some leaders are suited to being Ambassadors, governors or serving as Fleet Admirals. Alternatively returning to the Academy as a lecturer maybe the right decision.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"leader_retirement_cooldown"</em> is set</li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader flag <em>"jamesKirk"</em> is set</li>
+  <li>Has Total Skill: at least 5</li>
+  <li>Leader Age: more than 50</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has trait <strong>Career Leader</strong></li></ul></li>
+  <li><strong>Not:</strong> Leader flag <em>"career_decision_complete"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"jamesKirk"</em> is set</li></ul></li>
+  <li><strong>Set Timed Leader Flag:</strong><ul>
+    <li>Flag: Considering Retirement</li>
+    <li><code>days = 10</code></li></ul></li>
+  <li><strong>Set Timed Leader Flag:</strong><ul>
+    <li>Flag: Kirk Considering Retirement</li>
+    <li><code>days = 10</code></li></ul></li>
+  <li>Remember this as target <em>"hero_retire"</em></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Remain in the Command Chair.</li>
+<li>Promote to Fleet Admiral.</li>
+<li>Become a desk based Admiral.</li>
+<li>Become a Teacher.</li>
+</ol>
+
+<h2>Option 1 of 4: Remain in the Command Chair.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.11.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"kirk_considering_retirement"</em> is set</li></ul></li>
+  <li>+100 Add Experience</li>
+  <li>Gain trait: <strong>Career Leader</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: Promote to Fleet Admiral.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.11.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Fleet Admiral trait is a unique trait for high ranking Admirals granting them perks to better manage the our fleets.</em> (key <code>STH_hero_mechanics.11.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -150</li>
+<li>Set country flag <em>"leader_retirement_cooldown"</em> (1000 days)</li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"kirk_considering_retirement"</em> is set</li></ul></li>
+  <li>+100 Add Experience</li>
+  <li>Gain trait: <strong>Rear Admiral</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_retirement_cooldown</code></p>
+
+<h2>Option 3 of 4: Become a desk based Admiral.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.11.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -150</li>
+<li>Set country flag <em>"leader_retirement_cooldown"</em> (1000 days)</li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"kirk_considering_retirement"</em> is set</li></ul></li>
+  <li>Remove All Traits: <strong>yes</strong></li>
+  <li>Change Leader Class: Official</li>
+  <li>Gain trait: <strong>Retired Fleet Officer</strong></li>
+  <li>Gain trait: <strong>Retired Hero</strong></li>
+  <li>Gain trait: <strong>Fleet Admiral</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_retirement_cooldown</code></p>
+
+<h2>Option 4 of 4: Become a Teacher.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.11.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Unity Cost: <strong>yes</strong></li>
+<li>Set country flag <em>"leader_retirement_cooldown"</em> (1000 days)</li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"kirk_considering_retirement"</em> is set</li></ul></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+<li>Apply modifier <strong>"Hero Teaching at the Academy"</strong> for 3600 days</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_retirement_cooldown</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>considering_retirement</code>, <code>kirk_considering_retirement</code>, <code>leader_retirement_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

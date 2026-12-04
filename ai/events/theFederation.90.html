@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[Root.GetSpecialCountryAdjective] Council - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[Root.GetSpecialCountryAdjective] Council</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>theFederation.90</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/thefederation.html">Events &gt; theFederation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.90">https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.90</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>theFederation</code> (faction: federation, category: misc, 119 events)</li>
+<li><strong>Title:</strong> [Root.GetSpecialCountryAdjective] Council (text key <code>theFederation.90.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationCouncil</code> (<a href="https://www.stnewhorizons.org/pictures/federationCouncil.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Legislators from across the [Root.GetName], from [member_world_1.Capital.GetName] to [member_world_2.Capital.GetName] have converged on [Root.Capital.GetName] for the Federation Council Agenda session, which is hosted every two years.</p>
+
+<p>[Root.GetRulerTitle] [federationRuler.GetName] opens the session welcoming the gathered Council Members before passing the floor to [member_world_2.GetRulerTitle] [member_world_2.GetRulerName] of [member_world_2.Capital.GetName].</p>
+
+<p>Several hours of policy debate ensue, leaving [Root.GetRulerTitle] [federationRuler.GetName] to ponder [federationRuler.GetHerHis] recommendation for the next two years.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Legislators from across the [Root.GetName], from [Root.Capital.GetName] to [member_world_1.Capital.GetName] have converged on [Root.Capital.GetName] for the Union Council Agenda session every two years.</p>
+
+<p>[Root.GetRulerTitle] [Root.Leader.GetName] opens the session welcoming the gathered Council Members before passing the floor to [member_world_1.GetRulerTitle] [member_world_1.GetRulerName] of [member_world_1.Capital.GetName].</p>
+
+<p>Several hours of policy debate ensue, leaving [Root.GetRulerTitle] [Root.Leader.GetName] to ponder [Root.Leader.GetHerHis] recommendation for the next two years.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"interstellar_union"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"federation_council_effect"</em> (600 days)</li>
+<li>Remember this as target <em>"ufp_owner"</em></li>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"federationRuler"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Ufp Member World: OR Is Isu Member World:</li></ul></li>
+  <li>Remember this as target <em>"member_world_1"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Ufp Member World: OR Is Isu Member World:</li>
+    <li><strong>Not:</strong> Is the same as Target "member world 1"</li></ul></li>
+  <li>Remember this as target <em>"member_world_2"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li>Valid Federation Candidate: <strong>yes</strong></li>
+      <li>Is a subject/vassal</li></ul></li>
+    <li>Country flag <em>"federationAccessionState"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"federationAccessionState"</em></li>
+  <li>Set variable <em>"accession_progress"</em> = 0</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a subject/vassal OR Valid Federation Candidate:</li>
+    <li>Country flag <em>"federationAccessionState"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"accession_state"</em></li></ul></li>
+</ul>
+
+<h2>Options (12)</h2>
+
+<ol>
+<li>Begin accession talks with potential member worlds.</li>
+<li>Begin accession talks with potential member worlds.</li>
+<li>Begin accession talks with potential member worlds.</li>
+<li>Expand diplomatic outreach to neighbouring worlds.</li>
+<li>Offer to mediate a dispute.</li>
+<li>React to a galactic conflict.</li>
+<li>Establish a Neutral Zone.</li>
+<li>Renew a Neutral Zone.</li>
+<li>Re-Negotiate a Neutral Zone.</li>
+<li>Address the Federation Council directly.</li>
+<li>Contact our Embassies.</li>
+<li>Call the Council session to a close.</li>
+</ol>
+
+<h2>Option 1 of 12: Begin accession talks with potential member worlds.</h2>
+
+<p>Button text key: <code>theFederation.90.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li><strong>Country Has Situation:</strong><ul>
+    <li>SITUATION: [Target.GetAdjective] Integration into the [Owner.GetAdjective]</li></ul></li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Valid Federation Candidate: <strong>yes</strong></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li>Is federation leader</li>
+    <li>The federation exists</li>
+    <li><strong>The federation:</strong><ul>
+      <li>Has Federation Type: Galactic Union OR Has Federation Type: Coalition of Planets</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>For any country where:</strong><ul>
+  <li>Valid Federation Candidate: OR Is a subject/vassal OR Is Agency Country:</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.112.html">theFederation.112</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 50</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.112.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.112</code>)</li>
+</ul>
+
+<h2>Option 2 of 12: Begin accession talks with potential member worlds.</h2>
+
+<p>Button text key: <code>theFederation.90.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"federationAccessionState"</em> is set</li></ul></li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Valid Federation Candidate: <strong>yes</strong></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li>Is federation leader</li>
+    <li>The federation exists</li>
+    <li><strong>The federation:</strong><ul>
+      <li>Has Federation Type: Galactic Union OR Has Federation Type: Coalition of Planets</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"interstellar_union"</em> is set</li>
+<li><strong>For any country where:</strong><ul>
+  <li>Valid Federation Candidate: OR Is a subject/vassal OR Is Agency Country:</li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"federationAccessionState"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.91.html">theFederation.91</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 40</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.91.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.91</code>)</li>
+</ul>
+
+<h2>Option 3 of 12: Begin accession talks with potential member worlds.</h2>
+
+<p>Button text key: <code>theFederation.90.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "accession state" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "accession state" exists</li>
+<li>Country flag <em>"interstellar_union"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.93.html">theFederation.93</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 80</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.93.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.93</code>)</li>
+</ul>
+
+<h2>Option 4 of 12: Expand diplomatic outreach to neighbouring worlds.</h2>
+
+<p>Button text key: <code>theFederation.90.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Hidden Trigger:</strong><ul>
+  <li><strong>For any neighboring country where:</strong><ul>
+    <li>Has communications with Root</li>
+    <li>Is AI-controlled</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is at war with Root</li>
+      <li>Is the same as Root</li></ul></li>
+    <li>Is a normal country</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"interstellar_union"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.95.html">theFederation.95</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.95.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.95</code>)</li>
+</ul>
+
+<h2>Option 5 of 12: Offer to mediate a dispute.</h2>
+
+<p>Button text key: <code>theFederation.90.h</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Hidden Trigger:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has Special Project: Facilitate [fedCouncilMediateA.GetName] - [fedCouncilMediateB.GetName] Talks</li>
+    <li>Has Special Project: Facilitate [fedCouncilMediateA.GetName] - [fedCouncilMediateB.GetName] Talks</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Is a normal country</li>
+    <li>Is not an Assimilator</li>
+    <li>Has communications with ROOT</li>
+    <li><strong>Not:</strong> Is the same as ROOT</li>
+    <li><strong>Opinion:</strong><ul>
+      <li>Who: ROOT</li>
+      <li>Value: more than 20</li></ul></li>
+    <li><strong>For any country where:</strong><ul>
+      <li>Is a normal country</li>
+      <li>Is not an Assimilator</li>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same as ROOT</li>
+        <li>Is the same as PREV</li></ul></li>
+      <li><strong>Opinion:</strong><ul>
+        <li>Who: Previous</li>
+        <li>Value: fewer than -20</li></ul></li>
+      <li>Has communications with ROOT</li>
+      <li>Has communications with PREV</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.120.html">theFederation.120</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.120.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.120</code>)</li>
+</ul>
+
+<h2>Option 6 of 12: React to a galactic conflict.</h2>
+
+<p>Button text key: <code>theFederation.90.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Has communications with Root</li>
+  <li>Is AI-controlled</li>
+  <li>Is the war leader</li>
+  <li><strong>Not:</strong> Is the same as Root</li>
+  <li>Is a normal country</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.96.html">theFederation.96</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.96.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.96</code>)</li>
+</ul>
+
+<h2>Option 7 of 12: Establish a Neutral Zone.</h2>
+
+<p>Button text key: <code>theFederation.90.i</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>For any neighboring country where:</strong><ul>
+  <li>Is a normal country</li>
+  <li>Num Starbases: more than 8</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Opinion:</strong><ul>
+      <li>Who: Root</li>
+      <li>Value: more than -50</li></ul></li></ul></li>
+  <li><strong>Not:</strong> Is at war with The root scope</li>
+  <li><strong>Any one of:</strong><ul>
+    <li>Is independent</li>
+    <li><strong>All of:</strong><ul>
+      <li>Is a subject/vassal</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>The overlord:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Is not an Assimilator</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"neutralZoneFor:@Root"</em> is set</li>
+      <li>Country flag <em>"neutralZoneFor:@Prev"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.150.html">theFederation.150</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.150.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.150</code>)</li>
+</ul>
+
+<h2>Option 8 of 12: Renew a Neutral Zone.</h2>
+
+<p>Button text key: <code>theFederation.90.j</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"neutralZoneFor:@Root"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"neutralZoneFor:@Root"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.170.html">theFederation.170</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.170.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.170</code>)</li>
+</ul>
+
+<h2>Option 9 of 12: Re-Negotiate a Neutral Zone.</h2>
+
+<p>Button text key: <code>theFederation.90.q</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"neutralZoneFor:@Root"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"dmZoneFor:@Root"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"tngNeutralZoneFor:@Root"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"neutralZoneFor:@Root"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"dmZoneFor:@Root"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"tngNeutralZoneFor:@Root"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.190.html">theFederation.190</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 3</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.190.html">Re-negotiate a Neutral Zone</a> (<code>theFederation.190</code>)</li>
+</ul>
+
+<h2>Option 10 of 12: Address the Federation Council directly.</h2>
+
+<p>Button text key: <code>theFederation.90.u</code></p>
+
+<p><strong>Tooltip:</strong> <em>Open the menu to manage Federation member worlds and make requests to the assembled UFP Members.</em> (key <code>theFederation.90.u.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"federation_council_country"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"theFederation_came_from_90"</em> (30 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">STH_federation_council.102</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 3</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>theFederation_came_from_90</code></p>
+
+<h2>Option 11 of 12: Contact our Embassies.</h2>
+
+<p>Button text key: <code>theFederation.90.s</code></p>
+
+<p><strong>Tooltip:</strong> <em>Open the Galactic Diplomacy menu to engage in advanced diplomatic options.</em> (key <code>theFederation.90.s.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Politics Traditions</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"theFederation_came_from_90"</em> (30 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.10.html">STH_policy.10</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 3</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.10.html">Galactic Politics</a> (<code>STH_policy.10</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>theFederation_came_from_90</code></p>
+
+<h2>Option 12 of 12: Call the Council session to a close.</h2>
+
+<p>Button text key: <code>theFederation.90.g</code></p>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h2>Triggered By (11)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>) - via option 12 "Return to Previous Menu."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.10.html">Galactic Politics</a> (<code>STH_policy.10</code>) - via option 12 "Return to Previous Menu."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.91.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.91</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.93.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.93</code>) - via option 5 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.95.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.95</code>) - via option 6 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.96.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.96</code>) - via option 6 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.112.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.112</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.120.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.120</code>) - via option 6 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.150.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.150</code>) - via option 5 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.170.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.170</code>) - via option 5 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.190.html">Re-negotiate a Neutral Zone</a> (<code>theFederation.190</code>) - via option 5 "Back."</li>
+</ul>
+
+<h2>Triggers (11)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>) - from option 10</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.10.html">Galactic Politics</a> (<code>STH_policy.10</code>) - from option 11</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.91.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.91</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.93.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.93</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.95.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.95</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.96.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.96</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.112.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.112</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.120.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.120</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.150.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.150</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.170.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.170</code>) - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.190.html">Re-negotiate a Neutral Zone</a> (<code>theFederation.190</code>) - from option 9</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>federation_council_effect</code>, <code>theFederation_came_from_90</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

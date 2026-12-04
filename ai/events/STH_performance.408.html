@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_performance.408 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_performance.408.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_performance.408</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_performance.408</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-performance.html">Events &gt; STH_performance</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_performance&amp;selectedEvent=STH_performance.408">https://www.stnewhorizons.org/events.html?namespace=STH_performance&amp;selectedEvent=STH_performance.408</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_performance</code> (faction: generic, category: misc, 25 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_performance.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"sth_perf_pop_status_refresh_cooldown"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li>Country flag <em>"sth_pop_status_dirty"</em> is set</li>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li>Is a colony</li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set variable <em>"sth_planet_pop_status_dirty"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li>Is a colony</li>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"sth_perf_pop_status_verify_cooldown"</em> is set</li>
+    <li><strong>For any owned planet where:</strong><ul>
+      <li>Is a colony</li>
+      <li><strong>Any Owned Pop Group:</strong><ul>
+        <li><strong>Any one of:</strong><ul>
+          <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Specialist Checked</li>
+          <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Worker Checked</li>
+          <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Drone Checked</li>
+          <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Ruler Checked</li>
+          <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Can Vote Checked</li>
+          <li>Is being purged</li>
+          <li>Is being assimilated</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>OR = {
+    has_country_flag = sth_pop_status_dirty
+    any_owned_planet = {
+        is_colony = yes
+        planet = {
+            check_variable = {
+                which = sth_planet_pop_status_dirty
+                value &gt; 0
+            }
+        }
+    }
+    any_owned_planet = {
+        is_colony = yes
+        planet = {
+            has_carrier_flag = sth_planet_pop_status_watch
+        }
+    }
+    AND = {
+        NOT = {
+            has_country_flag = sth_perf_pop_status_verify_cooldown
+        }
+        any_owned_planet = {
+            is_colony = yes
+            any_owned_pop_group = {
+                OR = {
+                    NOT = {
+                        has_pop_group_flag = pop_group_specialist_checked
+                    }
+                    NOT = {
+                        has_pop_group_flag = pop_group_worker_checked
+                    }
+                    NOT = {
+                        has_pop_group_flag = pop_group_drone_checked
+                    }
+                    NOT = {
+                        has_pop_group_flag = pop_group_ruler_checked
+                    }
+                    NOT = {
+                        has_pop_group_flag = pop_group_can_vote_checked
+                    }
+                    is_being_purged = yes
+                    is_being_assimilated = yes
+                }
+            }
+        }
+    }
+}</code></pre>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"sth_perf_pop_status_refresh_cooldown"</em> (60 days)</li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"sth_pop_status_dirty"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Set variable <em>"sth_planet_pop_status_dirty"</em> = [object Object]</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Clear Variable: Sth Planet Pop Status Dirty</li></ul></li></ul></li>
+    <li><strong>Every Owned Pop Group:</strong><ul>
+      <li>Sth Refresh Pop Group Status Cache: <strong>yes</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Any Owned Pop Group:</strong><ul>
+        <li>Is being purged OR Is being assimilated</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>The planet:</strong><ul>
+            <li>Has Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Set Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Remove Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Remove country flag <em>"sth_pop_status_dirty"</em></li>
+  <li>Set country flag <em>"sth_perf_pop_status_verify_cooldown"</em> (720 days)</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>For any owned planet where:</strong><ul>
+      <li>Is a colony</li>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Set variable <em>"sth_planet_pop_status_dirty"</em> = [object Object]</li></ul></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>For every owned planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is a colony</li>
+        <li><strong>Any one of:</strong><ul>
+          <li><strong>The planet:</strong><ul>
+            <li>Set variable <em>"sth_planet_pop_status_dirty"</em> = [object Object]</li></ul></li>
+          <li><strong>The planet:</strong><ul>
+            <li>Has Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Set variable <em>"sth_planet_pop_status_dirty"</em> = [object Object]</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Clear Variable: Sth Planet Pop Status Dirty</li></ul></li></ul></li>
+      <li><strong>Every Owned Pop Group:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>Any one of:</strong><ul>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Specialist Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Worker Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Drone Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Ruler Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Can Vote Checked</li>
+            <li>Is being purged</li>
+            <li>Is being assimilated</li></ul></li></ul></li>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>Any one of:</strong><ul>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Specialist Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Worker Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Drone Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Ruler Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Can Vote Checked</li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Sth Refresh Pop Group Status Cache: <strong>yes</strong></li></ul></li>
+        <li><strong>Otherwise:</strong><ul>
+          <li>Sth Refresh Pop Group Lifecycle Status Cache: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li>Is being purged OR Is being assimilated</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The planet:</strong><ul>
+              <li>Has Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>The planet:</strong><ul>
+            <li>Set Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li></ul></li>
+      <li><strong>Otherwise:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>The planet:</strong><ul>
+            <li>Has Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>The planet:</strong><ul>
+            <li>Remove Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Set country flag <em>"sth_perf_pop_status_verify_cooldown"</em> (720 days)</li>
+    <li><strong>For every owned planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is a colony</li>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li><strong>Any one of:</strong><ul>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Specialist Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Worker Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Drone Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Ruler Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Can Vote Checked</li>
+            <li>Is being purged</li>
+            <li>Is being assimilated</li></ul></li></ul></li></ul></li>
+      <li><strong>Every Owned Pop Group:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>Any one of:</strong><ul>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Specialist Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Worker Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Drone Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Ruler Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Can Vote Checked</li>
+            <li>Is being purged</li>
+            <li>Is being assimilated</li></ul></li></ul></li>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>Any one of:</strong><ul>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Specialist Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Worker Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Drone Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Ruler Checked</li>
+            <li><strong>Not:</strong> Has Pop Group Flag: Pop Group Can Vote Checked</li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Sth Refresh Pop Group Status Cache: <strong>yes</strong></li></ul></li>
+        <li><strong>Otherwise:</strong><ul>
+          <li>Sth Refresh Pop Group Lifecycle Status Cache: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li>Is being purged OR Is being assimilated</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The planet:</strong><ul>
+              <li>Has Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>The planet:</strong><ul>
+            <li>Set Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li></ul></li>
+      <li><strong>Otherwise:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>The planet:</strong><ul>
+            <li>Has Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>The planet:</strong><ul>
+            <li>Remove Carrier Flag: Sth Planet Pop Status Watch</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entries shown above as "[object Object]" (the wiki's readable view cannot display these values):</p>
+
+<pre><code>if = {
+    limit = {
+        has_country_flag = sth_pop_status_dirty
+    }
+    every_owned_planet = {
+        limit = {
+            is_colony = yes
+        }
+        if = {
+            limit = {
+                planet = {
+                    check_variable = {
+                        which = sth_planet_pop_status_dirty
+                        value &gt; 0
+                    }
+                }
+            }
+            planet = {
+                clear_variable = sth_planet_pop_status_dirty
+            }
+        }
+        every_owned_pop_group = {
+            sth_refresh_pop_group_status_cache = yes
+        }
+        if = {
+            limit = {
+                any_owned_pop_group = {
+                    OR = {
+                        is_being_purged = yes
+                        is_being_assimilated = yes
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    NOT = {
+                        planet = {
+                            has_carrier_flag = sth_planet_pop_status_watch
+                        }
+                    }
+                }
+                planet = {
+                    set_carrier_flag = sth_planet_pop_status_watch
+                }
+            }
+        }
+        else = {
+            if = {
+                limit = {
+                    planet = {
+                        has_carrier_flag = sth_planet_pop_status_watch
+                    }
+                }
+                planet = {
+                    remove_carrier_flag = sth_planet_pop_status_watch
+                }
+            }
+        }
+    }
+    remove_country_flag = sth_pop_status_dirty
+    set_timed_country_flag = {
+        flag = sth_perf_pop_status_verify_cooldown
+        days = 720
+    }
+}
+else = {
+    if = {
+        limit = {
+            any_owned_planet = {
+                is_colony = yes
+                OR = {
+                    planet = {
+                        check_variable = {
+                            which = sth_planet_pop_status_dirty
+                            value &gt; 0
+                        }
+                    }
+                    planet = {
+                        has_carrier_flag = sth_planet_pop_status_watch
+                    }
+                }
+            }
+        }
+        every_owned_planet = {
+            limit = {
+                is_colony = yes
+                OR = {
+                    planet = {
+                        check_variable = {
+                            which = sth_planet_pop_status_dirty
+                            value &gt; 0
+                        }
+                    }
+                    planet = {
+                        has_carrier_flag = sth_planet_pop_status_watch
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    planet = {
+                        check_variable = {
+                            which = sth_planet_pop_status_dirty
+                            value &gt; 0
+                        }
+                    }
+                }
+                planet = {
+                    clear_variable = sth_planet_pop_status_dirty
+                }
+            }
+            every_owned_pop_group = {
+                limit = {
+                    OR = {
+                        NOT = {
+                            has_pop_group_flag = pop_group_specialist_checked
+                        }
+                        NOT = {
+                            has_pop_group_flag = pop_group_worker_checked
+                        }
+                        NOT = {
+                            has_pop_group_flag = pop_group_drone_checked
+                        }
+                        NOT = {
+                            has_pop_group_flag = pop_group_ruler_checked
+                        }
+                        NOT = {
+                            has_pop_group_flag = pop_group_can_vote_checked
+                        }
+                        is_being_purged = yes
+                        is_being_assimilated = yes
+                    }
+                }
+                if = {
+                    limit = {
+                        OR = {
+                            NOT = {
+                                has_pop_group_flag = pop_group_specialist_checked
+                            }
+                            NOT = {
+                                has_pop_group_flag = pop_group_worker_checked
+                            }
+                            NOT = {
+                                has_pop_group_flag = pop_group_drone_checked
+                            }
+                            NOT = {
+                                has_pop_group_flag = pop_group_ruler_checked
+                            }
+                            NOT = {
+                                has_pop_group_flag = pop_group_can_vote_checked
+                            }
+                        }
+                    }
+                    sth_refresh_pop_group_status_cache = yes
+                }
+                else = {
+                    sth_refresh_pop_group_lifecycle_status_cache = yes
+                }
+            }
+            if = {
+                limit = {
+                    any_owned_pop_group = {
+                        OR = {
+                            is_being_purged = yes
+                            is_being_assimilated = yes
+                        }
+                    }
+                }
+                if = {
+                    limit = {
+                        NOT = {
+                            planet = {
+                                has_carrier_flag = sth_planet_pop_status_watch
+                            }
+                        }
+                    }
+                    planet = {
+                        set_carrier_flag = sth_planet_pop_status_watch
+                    }
+                }
+            }
+            else = {
+                if = {
+                    limit = {
+                        planet = {
+                            has_carrier_flag = sth_planet_pop_status_watch
+                        }
+                    }
+                    planet = {
+                        remove_carrier_flag = sth_planet_pop_status_watch
+                    }
+                }
+            }
+        }
+    }
+    else = {
+        set_timed_country_flag = {
+            flag = sth_perf_pop_status_verify_cooldown
+            days = 720
+        }
+        every_owned_planet = {
+            limit = {
+                is_colony = yes
+                any_owned_pop_group = {
+                    OR = {
+                        NOT = {
+                            has_pop_group_flag = pop_group_specialist_checked
+                        }
+                        NOT = {
+                            has_pop_group_flag = pop_group_worker_checked
+                        }
+                        NOT = {
+                            has_pop_group_flag = pop_group_drone_checked
+                        }
+                        NOT = {
+                            has_pop_group_flag = pop_group_ruler_checked
+                        }
+                        NOT = {
+                            has_pop_group_flag = pop_group_can_vote_checked
+                        }
+                        is_being_purged = yes
+                        is_being_assimilated = yes
+                    }
+                }
+            }
+            every_owned_pop_group = {
+                limit = {
+                    OR = {
+                        NOT = {
+                            has_pop_group_flag = pop_group_specialist_checked
+                        }
+                        NOT = {
+                            has_pop_group_flag = pop_group_worker_checked
+                        }
+                        NOT = {
+                            has_pop_group_flag = pop_group_drone_checked
+                        }
+                        NOT = {
+                            has_pop_group_flag = pop_group_ruler_checked
+                        }
+                        NOT = {
+                            has_pop_group_flag = pop_group_can_vote_checked
+                        }
+                        is_being_purged = yes
+                        is_being_assimilated = yes
+                    }
+                }
+                if = {
+                    limit = {
+                        OR = {
+                            NOT = {
+                                has_pop_group_flag = pop_group_specialist_checked
+                            }
+                            NOT = {
+                                has_pop_group_flag = pop_group_worker_checked
+                            }
+                            NOT = {
+                                has_pop_group_flag = pop_group_drone_checked
+                            }
+                            NOT = {
+                                has_pop_group_flag = pop_group_ruler_checked
+                            }
+                            NOT = {
+                                has_pop_group_flag = pop_group_can_vote_checked
+                            }
+                        }
+                    }
+                    sth_refresh_pop_group_status_cache = yes
+                }
+                else = {
+                    sth_refresh_pop_group_lifecycle_status_cache = yes
+                }
+            }
+            if = {
+                limit = {
+                    any_owned_pop_group = {
+                        OR = {
+                            is_being_purged = yes
+                            is_being_assimilated = yes
+                        }
+                    }
+                }
+                if = {
+                    limit = {
+                        NOT = {
+                            planet = {
+                                has_carrier_flag = sth_planet_pop_status_watch
+                            }
+                        }
+                    }
+                    planet = {
+                        set_carrier_flag = sth_planet_pop_status_watch
+                    }
+                }
+            }
+            else = {
+                if = {
+                    limit = {
+                        planet = {
+                            has_carrier_flag = sth_planet_pop_status_watch
+                        }
+                    }
+                    planet = {
+                        remove_carrier_flag = sth_planet_pop_status_watch
+                    }
+                }
+            }
+        }
+    }
+}</code></pre>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_monthly_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_perf_pop_status_refresh_cooldown</code>, <code>sth_perf_pop_status_verify_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Hostile ships detected and not responding to hails - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_control.11.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Hostile ships detected and not responding to hails</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_control.11</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-control.html">Events &gt; STH_control</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_control&amp;selectedEvent=STH_control.11">https://www.stnewhorizons.org/events.html?namespace=STH_control&amp;selectedEvent=STH_control.11</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_control</code> (faction: generic, category: misc, 22 events)</li>
+<li><strong>Title:</strong> Hostile ships detected and not responding to hails (text key <code>STH_control.11.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_sabotaged_ship</code> (<a href="https://www.stnewhorizons.org/pictures/sabotaged_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_control_ai_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Several vessels that were working at one of our secure facilities have gone rogue and stopped responding, they have raised shields and powered weapons.</p>
+
+<p>Reports suggest they were trialling a new threat detection algorithm and have a number of experimental weapons on board. Strangely our intel suggests that there are no life signs on board.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"ai_crisis_target_planet"</em></li>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"ai_crisis_target_country"</em></li>
+  <li>Remember this globally as target <em>"ai_crisis_target_country"</em></li>
+  <li>Set country flag <em>"ai_crisis_under_attack"</em></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Rogue AI</li>
+  <li>Type: Ai Empire</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Cybernetic Consensus</li></ul></li>
+  <li>Flag:</li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Establish Communications No Message: Root.Owner</li>
+  <li>Set country flag <em>"ai_crisis_target_country"</em></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>yes</strong></li>
+      <li>Is Boss: <strong>yes</strong></li></ul></li>
+    <li>Name: Rogue AI</li>
+    <li><strong>Effect:</strong><ul>
+      <li>+900 Set Aggro Range</li>
+      <li>Set Fleet Stance: Aggressive</li>
+      <li>Set Aggro Range Measure From: Self</li>
+      <li>Transfer ownership to: PREV</li>
+      <li>Set fleet flag <em>"AI_attack_fleet"</em></li>
+      <li>Remember this as target <em>"AI_attack_fleet"</em></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: NCIA-93</li>
+        <li>Design: Modi'in Class</li>
+        <li>Graphical Culture: In Federation</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: NCIA-94</li>
+        <li>Design: Modi'in Class</li>
+        <li>Graphical Culture: In Federation</li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:ai_starbase_destroyed</li>
+        <li>+100 Distance</li>
+        <li>+100 Angle</li></ul></li></ul></li></ul></li>
+  <li><strong>Set Relation Flag:</strong><ul>
+    <li>Who: Root.Owner</li>
+    <li>Flag: Ai Crisis Enemy</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Send a team and start the investigation.</li>
+</ol>
+
+<h2>Option 1 of 1: Send a team and start the investigation.</h2>
+
+<p>Button text key: <code>STH_control.11.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate strange computer readings</li>
+  <li>Owner: Root</li>
+  <li>Location: Root.Capital Scope</li></ul></li>
+<li>Set country flag <em>"ai_fear"</em> (360 days)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ai_fear</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_control.4.html"><code>STH_control.4</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_control.4.html"><code>STH_control.4</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_control.4.html"><code>STH_control.4</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_control.10.html">Starbase destroyed!</a> (<code>STH_control.10</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_control.11.html">Hostile ships detected and not responding to hails</a> (<code>STH_control.11</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_control.13.html">Explosion detected!</a> (<code>STH_control.13</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>AI_attack_fleet</code>, <code>ai_crisis_target_country</code>, <code>ai_crisis_under_attack</code>, <code>ai_fear</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

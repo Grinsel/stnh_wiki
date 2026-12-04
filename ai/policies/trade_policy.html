@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Trade Policy - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/trade_policy.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Trade Policy</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>trade_policy</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=trade_policy">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=trade_policy</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 6</li>
+<li><strong>File:</strong> <code>00_policies.txt</code></li>
+<li><strong>Name key:</strong> <code>policy_trade_policy</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Trade is an important source of prosperity and brings in a great deal of resources for our empire. We must decide where these resources are best directed.</p>
+
+<p>(Text from localisation key <code>policy_trade_policy_desc</code>; the interactive page looks up <code>trade_policy_desc</code> and shows no description for this entry.)</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li>Country flag <em>"economic_policy_unlocked"</em> is set</li>
+<li>Has researched <strong>Planetary Economic Forum</strong></li>
+<li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li>
+<li>Is not an Assimilator</li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: Wealth Creation</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>trade_policy_default</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>The purpose of trade is to generate profits for individuals and revenue for the state. We should focus our trade efforts fully on this creation of wealth. Every 20 Trade Value collected earns us 1 Latinum.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Wealth Creation</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Has Federation: <strong>no</strong></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li><strong>The federation:</strong><ul>
+      <li><strong>Not:</strong> Has Federation Perk: Trade League</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h4>AI weight of Wealth Creation</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h3>Option 2: Consumer Benefits</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>trade_policy_consumer_goods</code></li>
+<li><strong>Policy flags:</strong> <code>trade_conversion_consumer_goods</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Profits and taxes must take second place to improving the lives of our citizens. We should focus our trade efforts towards the manufacture and distribution of everyday necessities. Every 20 Trade Value collected earns us 0.6 Latinum and 4 Consumer Goods.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Consumer Benefits</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Has Federation: <strong>no</strong></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li><strong>The federation:</strong><ul>
+      <li><strong>Not:</strong> Has Federation Perk: Trade League</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h4>AI weight of Consumer Benefits</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Option 3: Marketplace of Ideas</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>trade_policy_unity</code></li>
+<li><strong>Policy flags:</strong> <code>trade_conversion_unity</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Trade can be used not only to move goods around, but also to facilitate the spread of ideas. We should focus our trade efforts towards ensuring that the message of our government is heard on all planets where we do business. Every 20 Trade Value collected earns us 0.6 Latinum and 2 Unity.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Marketplace of Ideas</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Has Federation: <strong>no</strong></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li><strong>The federation:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Has Federation Perk: Trade League</li>
+        <li>Has Federation Perk: Ecclesiastical Funding</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h4>AI weight of Marketplace of Ideas</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Option 4: Trade League</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>trade_policy_trade_league</code></li>
+<li><strong>Policy flags:</strong> <code>trade_conversion_trade_league</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>By banding together in a trade league, we are able to prosper and secure profits on a whole new level. 50% of our collected Trade earns us Energy Credits, Unity, and Supplies. Every 1 earns us 0.3, 0.15, and 0.3.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Trade League</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Has Federation: <strong>yes</strong></li>
+<li><strong>The federation:</strong><ul>
+  <li>Has Federation Perk: Trade League</li></ul></li>
+</ul>
+
+<h4>AI weight of Trade League</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 1000</code></li>
+</ul>
+
+<h3>Option 5: Holy Covenant</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>trade_policy_holy_covenant</code></li>
+<li><strong>Policy flags:</strong> <code>trade_conversion_holy_covenant</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>By banding together in a holy covenant, we may bask in the collective glory of our divine purpose. 50% of our collected Trade earns us Unity. Every 1 earns us 0.375.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Holy Covenant</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Has Federation: <strong>yes</strong></li>
+<li><strong>The federation:</strong><ul>
+  <li>Has Federation Perk: Ecclesiastical Funding</li></ul></li>
+</ul>
+
+<h4>AI weight of Holy Covenant</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 1000</code></li>
+</ul>
+
+<h3>Option 6: Mutual Aid</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>trade_policy_mutual_aid</code></li>
+<li><strong>Policy flags:</strong> <code>trade_conversion_mutual_aid</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>By reinvesting our surplus back into the cooperative, we ensure that all our members may thrive according to their needs and shared aspirations. 75% each of our collected Trade earns us Energy Credits, Minerals, Food, and Unity. Every 1 earns us 0.27, 0.27, 0.27, and 0.1.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Mutual Aid</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Is Worker Coop Empire: <strong>yes</strong></li>
+</ul>
+
+<h4>AI weight of Mutual Aid</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 1000</code></li>
+</ul>
+
+<h2>Mentioned in this entry (1)</h2>
+
+<p>Other wiki entries whose IDs appear in this entry's conditions, effects or weights:</p>
+
+<h3>Technologies (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/tech/tech_society_12457.html">Planetary Economic Forum</a> (<code>tech_society_12457</code>) - in: potential</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

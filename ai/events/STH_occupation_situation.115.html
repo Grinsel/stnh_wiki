@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Peace conference sabotaged - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Peace conference sabotaged</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_occupation_situation.115</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.html">Events &gt; STH_occupation_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.115">https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.115</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_occupation_situation</code> (faction: dominion, category: misc, 95 events)</li>
+<li><strong>Title:</strong> Peace conference sabotaged (text key <code>STH_occupation_situation.115.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starshipExplosion</code> (<a href="https://www.stnewhorizons.org/pictures/starshipExplosion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_occupation_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle] those treacherous Bajoran fools have betrayed the gracious offer of peace and reconciliation we have offered them.</p>
+
+<p>An explosive planted on the [assassinated_ship.GetName] destroyed the ship and our delegate [assassinated_cardassian.GetName]. There are strong calls from Cardassia that we have been too lenient and must react with Cardassian vengeance.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"assassinated_cardassian"</em></li></ul></li>
+<li>Remember this as target <em>"assassinated_ship"</em></li>
+<li>Destroy Ship: THIS</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Punish the Bajoran people.</li>
+<li>Attempt to root out the terrorists.</li>
+</ol>
+
+<h2>Option 1 of 2: Punish the Bajoran people.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.115.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Bajor</li></ul></li></ul></li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+  <li>+3 Add Planet Devastation</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>90:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.html">STH_occupation_situation.106</a> after 100 days (random delay up to 100 days)</li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.html">STH_occupation_situation.130</a> after 30 days (random delay up to 100 days)</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.html">Bajoran Freedom</a> (<code>STH_occupation_situation.106</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.html">Bajoran population pacified</a> (<code>STH_occupation_situation.130</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Attempt to root out the terrorists.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.115.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>60:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.html">STH_occupation_situation.106</a> after 360 days (random delay up to 30 days)</li></ul></li>
+      <li><strong>40:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.html">STH_occupation_situation.130</a> after 30 days (random delay up to 30 days)</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.html">Bajoran Freedom</a> (<code>STH_occupation_situation.106</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.html">Bajoran population pacified</a> (<code>STH_occupation_situation.130</code>)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.html">Bajoran Freedom</a> (<code>STH_occupation_situation.106</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.html">Bajoran population pacified</a> (<code>STH_occupation_situation.130</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 29 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.html">Peace conference sabotaged</a> (<code>STH_occupation_situation.115</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.html">Peace conference sabotaged</a> (<code>STH_occupation_situation.115</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.html">Bajoran Freedom</a> (<code>STH_occupation_situation.106</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.html">Bajoran population pacified</a> (<code>STH_occupation_situation.130</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.1000.html"><code>STH_bajoran_mechanics.1000</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.107.html">Cardassia Denies us Liberation</a> (<code>STH_occupation_situation.107</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.108.html">Cardassia withdraws from Bajor</a> (<code>STH_occupation_situation.108</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.111.html"><code>STH_occupation_situation.111</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.113.html">Bajor Breaks from Cardassia</a> (<code>STH_occupation_situation.113</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.109.html">Cardassia withdraws from Bajor</a> (<code>STH_occupation_situation.109</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.110.html">Cardassia withdraws from Bajor</a> (<code>STH_occupation_situation.110</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.105.html">The Occupation must end</a> (<code>STH_occupation_situation.105</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.71.html">Bajoran Freedom</a> (<code>STH_occupation_situation.71</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.102.html">The Bajoran Occupation</a> (<code>STH_occupation_situation.102</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.70.html">Bajoran Freedom</a> (<code>STH_occupation_situation.70</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.72.html">Bajoran Freedom Granted</a> (<code>STH_occupation_situation.72</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.73.html">Bajoran Freedom Rejected</a> (<code>STH_occupation_situation.73</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.html">Subspace Interferences</a> (<code>STH_occupation_situation.82</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.83.html">The Occupation must end</a> (<code>STH_occupation_situation.83</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.80.html">Subspace Interferences</a> (<code>STH_occupation_situation.80</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.html"><code>STH_occupation_situation.87</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.81.html">Bajoran Resistance</a> (<code>STH_occupation_situation.81</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.85.html">Trouble brewing on Bajor</a> (<code>STH_occupation_situation.85</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.79.html">A further oppertunity</a> (<code>STH_occupation_situation.79</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.121.html">Ship Sabotaged</a> (<code>STH_occupation_situation.121</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.122.html">Cardassian Citizens Killed</a> (<code>STH_occupation_situation.122</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.123.html">Ship Sabotaged</a> (<code>STH_occupation_situation.123</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.124.html">Transport Vanishes</a> (<code>STH_occupation_situation.124</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.120.html"><code>STH_occupation_situation.120</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.88.html"><code>STH_occupation_situation.88</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

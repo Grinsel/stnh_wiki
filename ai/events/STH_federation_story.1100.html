@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Soul of Alar - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Soul of Alar</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.1100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1100">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Soul of Alar (text key <code>STH_federation_story.1100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_skorrJihad1</code> (<a href="https://www.stnewhorizons.org/pictures/skorrJihad1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Rumours of civil unrest have reached us from the highly advanced yet reclusive Kingdom of Skorr.</p>
+
+<p>So far no further information is available, though given the technological superiority the Kingdom demonstrates over the more involved powers in the galaxy we must remain cautious to all possibilities.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Are Story Events Allowed: <strong>yes</strong></li>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"skorr_jihad_crisis"</em> is set</li>
+  <li>Country flag <em>"original_series_era_crisis_ongoing"</em> is set</li></ul></li>
+<li>Country type is <strong>Fail text</strong></li>
+<li>Original Series Era: <strong>yes</strong></li>
+<li>Set variable <em>"original_series_era_crisis"</em> = [object Object]</li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>check_variable = {
+    which = original_series_era_crisis
+    value &lt; 2
+}</code></pre>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"skorr_jihad_crisis"</em></li>
+<li>Set country flag <em>"original_series_era_crisis_ongoing"</em> (2400 days)</li>
+<li><strong>Create a new species:</strong><ul>
+  <li>Name: Skorr</li>
+  <li>Class: Avian</li>
+  <li>Portrait: Skorr</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Ideal Planet Class: Class M (Arid)</li></ul></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Kingdom Of Skorr</li>
+  <li>Ship Prefix: SV</li>
+  <li>Type: Skorr</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li>Species: Last Created Species</li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Zoological</li>
+      <li>File: Flag Zoological 8.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: Circle.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>customcolor1658</li>
+      <li>customcolor611</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Pacifist</li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Set country flag <em>"kingdom_of_skorr"</em></li>
+  <li>Remember this as target <em>"kingdom_of_skorr"</em></li>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards no</li></ul></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>75:</strong><ul>
+    <li>Set variable <em>"original_series_era_crisis"</em> = 2</li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li>Set variable <em>"original_series_era_crisis"</em> = 1</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>STH_federation_story.1100.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1101.html">STH_federation_story.1101</a> after 28 days (random delay up to 7 days)</li></ul></li>
+<li>Set global flag <em>"skorr_jihad_crisis_start"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1101.html">Soul of Alar</a> (<code>STH_federation_story.1101</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>skorr_jihad_crisis_start</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1101.html">Soul of Alar</a> (<code>STH_federation_story.1101</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 47 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.html">Soul of Alar</a> (<code>STH_federation_story.1100</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.html">Soul of Alar</a> (<code>STH_federation_story.1100</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1101.html">Soul of Alar</a> (<code>STH_federation_story.1101</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1144.html">TChar's Jihad</a> (<code>STH_federation_story.1144</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1145.html"><code>STH_federation_story.1145</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1134.html">Soul of Alar</a> (<code>STH_federation_story.1134</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1139.html">Soul of Alar</a> (<code>STH_federation_story.1139</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1142.html">Soul of Alar</a> (<code>STH_federation_story.1142</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1146.html"><code>STH_federation_story.1146</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1130.html">Soul of Alar</a> (<code>STH_federation_story.1130</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1135.html">Soul of Alar</a> (<code>STH_federation_story.1135</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1140.html">Soul of Alar</a> (<code>STH_federation_story.1140</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1123.html">Soul of Alar</a> (<code>STH_federation_story.1123</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1126.html">Soul of Alar</a> (<code>STH_federation_story.1126</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1124.html">Soul of Alar</a> (<code>STH_federation_story.1124</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1127.html">Soul of Alar</a> (<code>STH_federation_story.1127</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1125.html">Soul of Alar</a> (<code>STH_federation_story.1125</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1129.html">Soul of Alar</a> (<code>STH_federation_story.1129</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1128.html">Soul of Alar</a> (<code>STH_federation_story.1128</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1131.html">Soul of Alar</a> (<code>STH_federation_story.1131</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1132.html">Soul of Alar</a> (<code>STH_federation_story.1132</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1133.html">Soul of Alar</a> (<code>STH_federation_story.1133</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1136.html">Soul of Alar</a> (<code>STH_federation_story.1136</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1137.html">Soul of Alar</a> (<code>STH_federation_story.1137</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1138.html">Soul of Alar</a> (<code>STH_federation_story.1138</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1141.html">Soul of Alar</a> (<code>STH_federation_story.1141</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1122.html">Soul of Alar</a> (<code>STH_federation_story.1122</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1143.html">Soul of Alar</a> (<code>STH_federation_story.1143</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1118.html">Soul of Alar</a> (<code>STH_federation_story.1118</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1120.html">Soul of Alar</a> (<code>STH_federation_story.1120</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1119.html">Soul of Alar</a> (<code>STH_federation_story.1119</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1121.html">Soul of Alar</a> (<code>STH_federation_story.1121</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1117.html">Soul of Alar</a> (<code>STH_federation_story.1117</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1115.html">Soul of Alar</a> (<code>STH_federation_story.1115</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1110.html">Soul of Alar</a> (<code>STH_federation_story.1110</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1111.html">Soul of Alar</a> (<code>STH_federation_story.1111</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1116.html">Soul of Alar</a> (<code>STH_federation_story.1116</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1112.html">Soul of Alar</a> (<code>STH_federation_story.1112</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1114.html">Soul of Alar</a> (<code>STH_federation_story.1114</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1113.html">Soul of Alar</a> (<code>STH_federation_story.1113</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1109.html">Soul of Alar</a> (<code>STH_federation_story.1109</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1107.html">Soul of Alar</a> (<code>STH_federation_story.1107</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1108.html">Soul of Alar</a> (<code>STH_federation_story.1108</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1104.html">Soul of Alar</a> (<code>STH_federation_story.1104</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1105.html">Soul of Alar</a> (<code>STH_federation_story.1105</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1106.html">Soul of Alar</a> (<code>STH_federation_story.1106</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1103.html">Soul of Alar</a> (<code>STH_federation_story.1103</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1102.html">Soul of Alar</a> (<code>STH_federation_story.1102</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>kingdom_of_skorr</code>, <code>original_series_era_crisis_ongoing</code>, <code>skorr_jihad_crisis</code>, <code>skorr_jihad_crisis_start</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

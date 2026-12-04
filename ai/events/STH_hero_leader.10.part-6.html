@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_hero_leader.10 (part 6 of 6) - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-6.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_hero_leader.10 (part 6 of 6)</h1>
+
+<p>Continuation of <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.html">STH_hero_leader.10</a>. Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-2.html">2</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-3.html">3</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-4.html">4</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-5.html">5</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-6.html">6</a></p>
+
+<h2>Immediate Effects (continued)</h2>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 218</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"grinsel_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Grinsel</li>
+    <li>Gender: Male</li>
+    <li>+39 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Army Logistician</li>
+      <li>Trait: Inspiring</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"grinsel"</em></li>
+      <li>Change Leader Portrait: Grinsel</li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Change Background Job: Starfleet Captain</li></ul></li></ul></li>
+  <li>Set country flag <em>"grinsel_spawned"</em></li>
+  <li><em>Log: "Grinsel Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 220</li>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_human_remnant"</em> is set</li>
+  <li>Target "humanSpecies" exists</li>
+  <li>Country flag <em>"sth_hero_has_fed_pops"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"russ_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Russ</li>
+    <li>Gender: Male</li>
+    <li>+38 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:EarthPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Retired Fleet Officer</li>
+      <li>Trait: Army Veteran</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"russ"</em></li>
+      <li>Change Leader Portrait: Russ</li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Change Background Job: Starfleet Admiral</li></ul></li></ul></li>
+  <li>Set country flag <em>"russ_spawned"</em></li>
+  <li><em>Log: "Russ Spawned"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (9)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.102.html">Mysterious Signal Detected</a> (<code>STH_cause_effect.102</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.20.html">Career decision to be made</a> (<code>STH_hero_leader.20</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.21.html">Career decision to be made</a> (<code>STH_hero_leader.21</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.22.html">Career decision to be made</a> (<code>STH_hero_leader.22</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.23.html">Career decision to be made</a> (<code>STH_hero_leader.23</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.25.html">Career decision to be made</a> (<code>STH_hero_leader.25</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.43.html">A new role for a decorated Military Hero</a> (<code>STH_hero_leader.43</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.47.html">Robert April</a> (<code>STH_hero_leader.47</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.30.html">Android Research</a> (<code>STH_hero_mission.30</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 55 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.html"><code>STH_hero_leader.10</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>admiralBlack</code>, <code>alandra_la_forge_spawned</code>, <code>alandralaforge</code>, <code>AlonzoFreeman</code>, <code>AlonzoFreeman_spawned</code>, <code>amanijoula</code>, <code>amanijoula_spawned</code>, <code>anton_chekov</code>, <code>anton_chekov_spawned</code>, <code>april</code>, <code>april_spawned</code>, <code>arex_spawned</code>, <code>ariksoong</code>, <code>ariksoong_spawned</code>, <code>ash_tyler_s31</code>, <code>ash_tyler_s31_recruited</code>, <code>augmented</code>, <code>bacco</code>, <code>bacco_spawned</code>, <code>balthazar_edison_spawned</code>, <code>barclay</code>, <code>barclay_spawned</code>, <code>bareilantos</code>, <code>bareilantos_spawned</code>, <code>beckettmariner</code>, <code>beckettmariner_spawned</code>, <code>benjaminsisko</code>, <code>benjaminsisko_spawned</code>, <code>bradboimler</code>, <code>bradboimler_spawned</code>, <code>brettanderson</code>, <code>brettanderson_spawned</code>, <code>carolfreeman</code>, <code>carolfreeman_spawned</code>, <code>carolmarcus</code>, <code>carolmarcus_spawned</code>, <code>cartwright</code>, <code>cartwright_spawned</code>, <code>chell</code>, <code>chell_spawned</code>, <code>chrisRios</code>, <code>chrisRios_spawned</code>, <code>crime_family_known</code>, <code>cyl</code>, <code>d_troi_spawned</code>, <code>danielgreaves</code>, <code>darzenodan</code>, <code>darzenodan_spawned</code>, <code>dax</code>, <code>daystrom</code>, <code>daystrom_spawned</code>, <code>deannatroi</code>, <code>decker</code>, <code>decker_spawned</code>, <code>demora_sulu</code>, <code>demora_sulu_spawned</code>, <code>disco_po</code>, <code>disco_po_spawned</code>, <code>doctor_ohk_spawned</code>, <code>dougherty</code>, <code>drcrusher</code>, <code>drcrusher_spawned</code>, <code>drMbenga</code>, <code>drMbenga_spawned</code>, <code>drmccoy</code>, <code>drmccoy_spawned</code>, <code>drOhk</code>, <code>drPulaski</code>, <code>drPulaski_spawned</code>, <code>edwardjellico</code>, <code>elbrun_spawned</code>, <code>elizabethshelby</code>, <code>elizabethshelby_spawned</code>, <code>emonydax</code>, <code>emonydax_spawned</code>, <code>erik_pressman</code>, <code>erikahernandez</code>, <code>erikahernandez_spawned</code>, <code>erikpressman_spawned</code>, <code>fixPortrait</code>, <code>galen</code>, <code>galen_spawned</code>, <code>gard</code>, <code>gardner_spawned</code>, <code>garrett_spawned</code>, <code>garth</code>, <code>garth_spawned</code>, <code>georgiou_spawned</code>, <code>gregoryblack_spawned</code>, <code>grinsel</code>, <code>grinsel_spawned</code>, <code>guinan</code>, <code>guinan_spawned</code>, <code>harris_31</code>, <code>harris_31_spawned</code>, <code>hemmer</code>, <code>hemmer_spawned</code>, <code>hoshiSato</code>, <code>hoya</code>, <code>hoya_spawned</code>, <code>hughculber</code>, <code>hughculber_spawned</code>, <code>icheb</code>, <code>icheb_spawned</code>, <code>ishka</code>, <code>ishka_spawned</code>, <code>jack_crusher</code>, <code>jack_crusher_spawned</code>, <code>jara_rydek</code>, <code>jara_rydek_spawned</code>, <code>jaresh-inyo</code>, <code>jaresh_inyo_spawned</code>, <code>jellico_spawned</code>, <code>jettreno</code>, <code>jettreno_spawned</code>, <code>johnharriman</code>, <code>johnharriman_spawned</code>, <code>julianbashir</code>, <code>julianbashir_spawned</code>, <code>kahn</code>, <code>kaiopaka</code>, <code>kaiopaka_spawned</code>, <code>kaiwinn</code>, <code>kaiwinn_spawned</code>, <code>kashatal</code>, <code>kashatal_spawned</code>, <code>katrinacornwell</code>, <code>katrinacornwell_spawned</code>, <code>kayshon</code>, <code>kayshon_spawned</code>, <code>kehleyr</code>, <code>kehleyr_spawned</code>, <code>kiranerys</code>, <code>kiranerys_spawned</code>, <code>kirk_spawned</code>, <code>klimdokachin</code>, <code>klimdokachin_spawned</code>, <code>l_troi_spawned</code>, <code>laforge</code>, <code>laforge_spawned</code>, <code>leader_boost</code>, <code>leahbrahms</code>, <code>leahbrahms_spawned</code>, <code>leladax</code>, <code>leladax_spawned</code>, <code>leyton</code>, <code>leyton_spawned</code>, <code>lhstyles</code>, <code>liamshaw</code>, <code>liamShaw_spawned</code>, <code>linus</code>, <code>linus_spawned</code>, <code>lt_arex</code>, <code>lwaxanatroi</code>, <code>majorhayes</code>, <code>majorhayes_spawned</code>, <code>malcolmReed</code>, <code>mariebatel</code>, <code>mariebatel_spawned</code>, <code>marouk</code>, <code>marouk_spawned</code>, <code>matthewdougherty_spawned</code>, <code>mayweather_spawned</code>, <code>mendon</code>, <code>mendon_spawned</code>, <code>migleemo</code>, <code>migleemo_spawned</code>, <code>milesobrien</code>, <code>milesobrien_spawned</code>, <code>minzife</code>, <code>minzife_spawned</code>, <code>mirrorlorca</code>, <code>mirrorlorca_recruited</code>, <code>mordock</code>, <code>mordock_spawned</code>, <code>morgan_bateson</code>, <code>morgan_bateson_spawned</code>, <code>nakamura</code>, <code>nakamura_spawned</code>, <code>nathanSamuels</code>, <code>nechayev</code>, <code>nechayev_spawned</code>, <code>nilanikahn</code>, <code>nilanikahn_spawned</code>, <code>nog</code>, <code>nog_spawned</code>, <code>nooniensoong</code>, <code>nooniensoong_spawned</code>, <code>nyotauhura</code>, <code>nyotauhura_spawned</code>, <code>odan</code>, <code>orion88</code>, <code>orion88_spawned</code>, <code>orionegard</code>, <code>orionegard_spawned</code>, <code>owenparis</code>, <code>owenparis_spawned</code>, <code>paulstahmets</code>, <code>paulstahmets_spawned</code>, <code>picard_spawned</code>, <code>pike_spawned</code>, <code>quark</code>, <code>quark_spawned</code>, <code>Ra-ghoratreii</code>, <code>ra_ghoratreii_spawned</code>, <code>reed_spawned</code>, <code>riker_spawned</code>, <code>rikerdad</code>, <code>rikerdad_spawned</code>, <code>rixx</code>, <code>rixx_spawned</code>, <code>robertwesley</code>, <code>robertwesley_spawned</code>, <code>rom</code>, <code>rom_spawned</code>, <code>ross_spawned</code>, <code>rudolphransom</code>, <code>rudolphransom_spawned</code>, <code>russ</code>, <code>russ_spawned</code>, <code>rutherford</code>, <code>rutherford_spawned</code>, <code>saavik</code>, <code>saavik_spawned</code>, <code>samuels_spawned</code>, <code>sarek</code>, <code>sarek_spawned</code>, <code>sato_spawned</code>, <code>scientist</code>, <code>scotty</code>, <code>scotty_spawned</code>, <code>selencyl</code>, <code>shaggo</code>, <code>shaggo_spawned</code>, <code>shakaaredon</code>, <code>shakaaredon_spawned</code>, <code>shibolenemress</code>, <code>shibolenemress_spawned</code>, <code>shras</code>, <code>shras_spawned</code>, <code>shukar</code>, <code>shukar_spawned</code>, <code>sidney_la_forge_spawned</code>, <code>sidneylaforge</code>, <code>sirnakolrami_spawned</code>, <code>solok</code>, <code>solok_spawned</code>, <code>soniagomez</code>, <code>soniagomez_spawned</code>, <code>spock</code>, <code>spock_spawned</code>, <code>stengineer</code>, <code>sthero</code>, <code>sthero1</code>, <code>stnh_hero_leader</code>, <code>styles_spawned</code>, <code>sulu</code>, <code>sulu_spawned</code>, <code>sylviatilly</code>, <code>sylviatilly_spawned</code>, <code>tal</code>, <code>tamelbrun</code>, <code>tellargav</code>, <code>tellargav_spawned</code>, <code>tellargorch</code>, <code>tellargorch_spawned</code>, <code>tellargral</code>, <code>tendi</code>, <code>tendi_spawned</code>, <code>terral</code>, <code>terral_spawned</code>, <code>thelin</code>, <code>thelin_spawned</code>, <code>tobindax</code>, <code>tobindax_spawned</code>, <code>tpol</code>, <code>tpol_spawned</code>, <code>tpring</code>, <code>tpring_spawned</code>, <code>travis_mayweather</code>, <code>trip_spawned</code>, <code>tripTucker</code>, <code>tristanadams</code>, <code>tristanadams_spawned</code>, <code>tuvok</code>, <code>tuvok_spawned</code>, <code>vendome</code>, <code>vendome_spawned</code>, <code>williamGardner</code>, <code>williamross</code>, <code>willriker</code>, <code>zek</code>, <code>zek_spawned</code>, <code>zimmerman</code>, <code>zimmerman_spawned</code>, <code>zoom</code>, <code>zoom_spawned</code></p>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-2.html">2</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-3.html">3</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-4.html">4</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-5.html">5</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-6.html">6</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

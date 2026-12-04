@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Romulan Sun Supernova - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.116.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Romulan Sun Supernova</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.116</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.116">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.116</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Romulan Sun Supernova (text key <code>STH_admonition.116.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_utopiaPlanitia</code> (<a href="https://www.stnewhorizons.org/pictures/utopiaPlanitia.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our next checkpoint review has been completed and thanks to the hard work by [admonition_scientist.GetName] and their team we are on course to produce the biggest fleet produced in the history of [romulan_nova_rescue_country.GetName]. Our thoughts should start to turn towards preparing the fleet for inspection by the Admiral in charge of leading this undertaking.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_nova_rescue_country"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"romulan_nova_rescue_raising_fleet"</em></li>
+<li><strong>Create Ambient Object:</strong><ul>
+  <li>Type: Rescue Transport</li></ul></li>
+<li><strong>Last Created Ambient Object:</strong><ul>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:romulan_nova_rescue_planet</li>
+    <li>+10 Distance</li>
+    <li>+180 Angle</li></ul></li>
+  <li>Set Ambient Object Flag: Sth Rescue Transport 7</li></ul></li>
+<li><strong>Create Ambient Object:</strong><ul>
+  <li>Type: Rescue Transport</li></ul></li>
+<li><strong>Last Created Ambient Object:</strong><ul>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:romulan_nova_rescue_planet</li>
+    <li>+11 Distance</li>
+    <li>+180 Angle</li></ul></li>
+  <li>Set Ambient Object Flag: Sth Rescue Transport 8</li></ul></li>
+<li><strong>Create Ambient Object:</strong><ul>
+  <li>Type: Rescue Transport</li></ul></li>
+<li><strong>Last Created Ambient Object:</strong><ul>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:romulan_nova_rescue_planet</li>
+    <li>+12 Distance</li>
+    <li>+180 Angle</li></ul></li>
+  <li>Set Ambient Object Flag: Sth Rescue Transport 9</li></ul></li>
+<li><strong>Create Ambient Object:</strong><ul>
+  <li>Type: Rescue Transport</li></ul></li>
+<li><strong>Last Created Ambient Object:</strong><ul>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:romulan_nova_rescue_planet</li>
+    <li>+15 Distance</li>
+    <li>+180 Angle</li></ul></li>
+  <li>Set Ambient Object Flag: Sth Rescue Transport 10</li></ul></li>
+<li><strong>Create Ambient Object:</strong><ul>
+  <li>Type: Rescue Transport</li></ul></li>
+<li><strong>Last Created Ambient Object:</strong><ul>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:romulan_nova_rescue_planet</li>
+    <li>+20 Distance</li>
+    <li>+180 Angle</li></ul></li>
+  <li>Set Ambient Object Flag: Sth Rescue Transport 11</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.119.html">STH_admonition.119</a> after 10 days (random delay up to 5 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.119.html"><code>STH_admonition.119</code></a></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.115.html">Romulan Sun Supernova</a> (<code>STH_admonition.115</code>) - via option 1 "Understood."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.119.html"><code>STH_admonition.119</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 27 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.107.html">The Romulan Empire requires aid</a> (<code>STH_admonition.107</code>); this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.107.html">The Romulan Empire requires aid</a> (<code>STH_admonition.107</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.108.html">Romulan Sun Supernova</a> (<code>STH_admonition.108</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.112.html"><code>STH_admonition.112</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.113.html">Romulan Sun Supernova</a> (<code>STH_admonition.113</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.114.html">Romulan Sun Supernova</a> (<code>STH_admonition.114</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.117.html">Romulan Sun Supernova</a> (<code>STH_admonition.117</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.118.html">Romulan Sun Supernova</a> (<code>STH_admonition.118</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.115.html">Romulan Sun Supernova</a> (<code>STH_admonition.115</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.116.html">Romulan Sun Supernova</a> (<code>STH_admonition.116</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>romulan_nova_rescue_raising_fleet</code>, <code>sth_rescue_transport_10</code>, <code>sth_rescue_transport_11</code>, <code>sth_rescue_transport_7</code>, <code>sth_rescue_transport_8</code>, <code>sth_rescue_transport_9</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

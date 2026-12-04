@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Important to Someone Else - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.95.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Important to Someone Else</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.95</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.95">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.95</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Important to Someone Else (text key <code>anomaly.95.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_mining_station</code> (<a href="https://www.stnewhorizons.org/pictures/mining_station.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_3.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>An aluminum plaque is found drifting among the detritus around [From.GetName], its anodized surface standing out from the metal debris surrounding it. It depicts two ridiculous-looking mammalian figures and some rather tasteless geometric shapes.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/story.5.html">story.5</a> after 30 days</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"found_pioneer"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>It might make a good coaster for my drink.</li>
+<li>Decipher the plaque.</li>
+<li>I'm sure someone would be willing to pay for it.</li>
+</ol>
+
+<h2>Option 1 of 3: It might make a good coaster for my drink.</h2>
+
+<p>Button text key: <code>anomaly.95.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Influence</li>
+    <li><code>value = 6</code></li>
+    <li><code>min = 40</code></li>
+    <li><code>max = 100</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Decipher the plaque.</h2>
+
+<p>Button text key: <code>anomaly.95.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Adds the coordinates of the Sol system to the Situation Log.</em> (key <code>anomaly.95.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any System:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Star flag <em>"com_sol"</em> is set</li>
+    <li>Star flag <em>"nuked_sol"</em> is set</li>
+    <li><strong>All of:</strong><ul>
+      <li>Star flag <em>"primitive_sol"</em> is set</li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>The owner exists</li>
+        <li><strong>The owner:</strong><ul>
+          <li>Country flag <em>"humans_early_space_age"</em> is set</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+200 Add Experience</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Engineering Research</li>
+    <li><code>value = 24</code></li>
+    <li><code>min = 500</code></li>
+    <li><code>max = 1000000</code></li></ul></li>
+  <li><strong>Begin event chain:</strong><ul>
+    <li>Event Chain: Find Sol Chain</li>
+    <li><strong>Target:</strong> this</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li>Star flag <em>"com_sol"</em> is set</li>
+        <li>Star flag <em>"nuked_sol"</em> is set</li>
+        <li><strong>All of:</strong><ul>
+          <li>Star flag <em>"primitive_sol"</em> is set</li>
+          <li><strong>Any System Planet:</strong><ul>
+            <li>The owner exists</li>
+            <li><strong>The owner:</strong><ul>
+              <li>Country flag <em>"humans_early_space_age"</em> is set</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li>Remember this as target <em>"earf"</em></li>
+    <li>Set star flag <em>"sol_target"</em></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"sol_search"</em></li>
+    <li><strong>Create a point of interest:</strong><ul>
+      <li>Id: Sol.1</li>
+      <li>Name: The Sun</li>
+      <li>Desc: Whatever beings sent the artifact into space seem to have originated here. It would be prudent to investigate.</li>
+      <li>Event Chain: Find Sol Chain</li>
+      <li>Location: Event Target:Earf</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sol_search</code>, <code>sol_target</code></p>
+
+<h2>Option 3 of 3: I'm sure someone would be willing to pay for it.</h2>
+
+<p>Button text key: <code>anomaly.95.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Engineering Research</li>
+    <li><code>value = 24</code></li>
+    <li><code>min = 500</code></li>
+    <li><code>max = 1000000</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 79 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.95.html">Important to Someone Else</a> (<code>anomaly.95</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>found_pioneer</code>, <code>sol_search</code>, <code>sol_target</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

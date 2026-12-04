@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Encroaching Threat from the Solids - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.232.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Encroaching Threat from the Solids</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.232</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.232">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.232</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> Encroaching Threat from the Solids (text key <code>STH_dominion_story.232.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>dominion_room</code> (<a href="https://www.stnewhorizons.org/pictures/dominion_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Reports are coming into the Link that there have been more incursions into our space from the solids on the far side of the Idran anomaly. It is now increasingly clear that they do not respect our borders or fear our threats.</p>
+
+<p>It is time we lured them into a situation they cannot refuse and demonstrate the true power of the Dominion.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Global flag <em>"bajoran_wormhole_discovered"</em> is set</li>
+<li>Target "the dominion" exists</li>
+<li>Country flag <em>"the_dominion"</em> is set</li>
+<li><strong>For any country where:</strong><ul>
+  <li>Is player-controlled</li>
+  <li>Is at peace</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"1"</em> is set</li>
+    <li><code>st_wormhole_trip_cooldown = true</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"dominionTarget"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"dominionTarget"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The species:</strong><ul>
+      <li>Is Species: Morphogenic</li></ul></li></ul></li>
+  <li>Remember this as target <em>"founder_gamma_leader"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Plan the trap.</li>
+<li>Refuse the plan.</li>
+</ol>
+
+<h2>Option 1 of 2: Plan the trap.</h2>
+
+<p>Button text key: <code>STH_dominion_story.232.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"dominionTarget"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.233.html">STH_dominion_story.233</a> after 10 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li><strong>More likely (x2000)</strong> if Global flag <em>"galactic_war_YES"</em> is set</li>
+<li><strong>More likely (x10000)</strong> if Global flag <em>"STH_canon_mode_on"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.233.html">New data from the Gamma Quadrant</a> (<code>STH_dominion_story.233</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Refuse the plan.</h2>
+
+<p>Button text key: <code>STH_dominion_story.232.b</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.201.html">Incursion into the Gamma Quadrant</a> (<code>STH_dominion_story.201</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.203.html"><code>STH_dominion_story.203</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.233.html">New data from the Gamma Quadrant</a> (<code>STH_dominion_story.233</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.html"><code>STH_dominion_story.200</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.html"><code>STH_dominion_story.200</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.201.html">Incursion into the Gamma Quadrant</a> (<code>STH_dominion_story.201</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.232.html">Encroaching Threat from the Solids</a> (<code>STH_dominion_story.232</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

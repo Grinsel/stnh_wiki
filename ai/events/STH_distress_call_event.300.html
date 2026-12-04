@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Distress Call - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.300.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Distress Call</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_distress_call_event.300</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.html">Events &gt; STH_distress_call_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&amp;selectedEvent=STH_distress_call_event.300">https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&amp;selectedEvent=STH_distress_call_event.300</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_distress_call_event</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Distress Call (text key <code>STH_distress_call_event.300.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:distressLocation</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_spaceBackground</code> (<a href="https://www.stnewhorizons.org/pictures/spaceBackground.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_distress_call_event.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Arriving at the source of the distress call near [From.GetName], the [Root.GetFleetName] has come across a freighter in the [Root.Owner.Capital.GetName] Cargo Service.</p>
+
+<p>Answering the hail, the [Root.Owner.GetCaptainTitle] of the freighter appears disheveled and injured.</p>
+
+<p>'Thank you for answering our distress call, [Root.Owner.GetCaptainTitle]. We're carrying ore from [freighterOrigin.GetName] and it looks to have been contaminated with unrefined kemocite. It destroyed our secondary cargo bay and damaged our engines.'</p>
+
+<p>An engineering team dispatched to the vessel is quickly able to repair the freighter's engines.</p>
+
+<p>Before leaving the freighter [Root.Owner.GetCaptainTitle] offers the contents of the damaged cargo bay as thanks for being rescued. While civilian refineries would find it difficult to process the remaining ore, the [Root.Owner.GetName] itself has a number of facilities that could handle it.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not the capital</li>
+      <li>Is a colony</li></ul></li>
+    <li>Remember this as target <em>"freighterOrigin"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>The [Root.Owner.Capital.GetName] Cargo Service is grateful.</li>
+<li>No reward is necessary.</li>
+</ol>
+
+<h2>Option 1 of 2: The [Root.Owner.Capital.GetName] Cargo Service is grateful.</h2>
+
+<p>Button text key: <code>STH_distress_call_event.300.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Minerals</li>
+    <li><code>value = 6</code></li>
+    <li><code>min = 100</code></li>
+    <li><code>max = 1000</code></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Medium Plus Fixed Alloys Reward: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: No reward is necessary.</h2>
+
+<p>Button text key: <code>STH_distress_call_event.300.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Massive Fixed Influence Reward: <strong>yes</strong></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Earth, Destroyed ! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.56.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Earth, Destroyed !</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_united_earth_story.56</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.html">Events &gt; STH_united_earth_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&amp;selectedEvent=STH_united_earth_story.56">https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&amp;selectedEvent=STH_united_earth_story.56</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_united_earth_story</code> (faction: federation, category: story, 97 events)</li>
+<li><strong>Title:</strong> Earth, Destroyed ! (text key <code>STH_united_earth_story.56.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_expanseXindiWeaponSuccess1</code> (<a href="https://www.stnewhorizons.org/pictures/expanseXindiWeaponSuccess1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_united_earth_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[united_human_remnant.GetSpeciesNamePlural] and other sympathetic beings across the galaxy are reacting with shock and disbelief, as news of the destruction of their homeworld spreads.</p>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName]'s administration has expressed alarm.</p>
+
+<p>[united_human_remnant.GetRulerTitle] [united_human_remnant.GetName] has rallied the [united_human_remnant.GetSpeciesName] survivors to form the [united_human_remnant.GetName]. Understandably this new state lacks the xenophile outlook of its predecessor...</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"united_human_remnant"</em> is set</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"united_human_remnant"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"donatingCountry"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_human_remnant"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"united_human_remnant"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Sol Earth</li></ul></li>
+  <li>Remember this as target <em>"solEarth"</em></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"nx_01"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"nx_01"</em></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>This does not concern us.</li>
+<li>Donate 50 energy.</li>
+<li>Donate 50 minerals.</li>
+<li>Donate 50 energy and minerals.</li>
+</ol>
+
+<h2>Option 1 of 4: This does not concern us.</h2>
+
+<p>Button text key: <code>STH_united_earth_story.56.a</code></p>
+
+<h2>Option 2 of 4: Donate 50 energy.</h2>
+
+<p>Button text key: <code>STH_united_earth_story.56.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: more than 49</li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li>Is player-controlled</li>
+  <li><strong>Opinion:</strong><ul>
+    <li>Who: Event Target:United Human Remnant</li>
+    <li>Value: more than 100</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "united human remnant":</strong><ul>
+  <li>Tiny Fixed Energy Reward: <strong>yes</strong></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.57.html">STH_united_earth_story.57</a> after 2 days</li></ul></li>
+<li>Tiny Fixed Energy Cost: <strong>yes</strong></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.57.html">Generous Donations</a> (<code>STH_united_earth_story.57</code>)</li>
+</ul>
+
+<h2>Option 3 of 4: Donate 50 minerals.</h2>
+
+<p>Button text key: <code>STH_united_earth_story.56.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Minerals</li>
+  <li>Value: more than 49</li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li>Is player-controlled</li>
+  <li><strong>Opinion:</strong><ul>
+    <li>Who: Event Target:United Human Remnant</li>
+    <li>Value: more than 100</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "united human remnant":</strong><ul>
+  <li>Tiny Fixed Minerals Reward: <strong>yes</strong></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.58.html">STH_united_earth_story.58</a> after 2 days</li></ul></li>
+<li>Small Fixed Minerals Cost: <strong>yes</strong></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.58.html">Generous Donations</a> (<code>STH_united_earth_story.58</code>)</li>
+</ul>
+
+<h2>Option 4 of 4: Donate 50 energy and minerals.</h2>
+
+<p>Button text key: <code>STH_united_earth_story.56.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: more than 49</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Minerals</li>
+  <li>Value: more than 49</li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li>Is player-controlled</li>
+  <li><strong>Opinion:</strong><ul>
+    <li>Who: Event Target:United Human Remnant</li>
+    <li>Value: more than 150</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "united human remnant":</strong><ul>
+  <li>Gain Energy Credits +50, Minerals +50</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.59.html">STH_united_earth_story.59</a> after 2 days</li></ul></li>
+<li>Gain Energy Credits -50, Minerals -50</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.59.html">Generous Donations</a> (<code>STH_united_earth_story.59</code>)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.57.html">Generous Donations</a> (<code>STH_united_earth_story.57</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.58.html">Generous Donations</a> (<code>STH_united_earth_story.58</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.59.html">Generous Donations</a> (<code>STH_united_earth_story.59</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.56.html">Earth, Destroyed !</a> (<code>STH_united_earth_story.56</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.56.html">Earth, Destroyed !</a> (<code>STH_united_earth_story.56</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.57.html">Generous Donations</a> (<code>STH_united_earth_story.57</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.58.html">Generous Donations</a> (<code>STH_united_earth_story.58</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.59.html">Generous Donations</a> (<code>STH_united_earth_story.59</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

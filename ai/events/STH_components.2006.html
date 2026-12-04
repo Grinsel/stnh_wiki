@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ship Sabotaged! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_components.2006.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ship Sabotaged!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_components.2006</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-components.html">Events &gt; STH_components</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.2006">https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.2006</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_components</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Ship Sabotaged! (text key <code>STH_components.2006.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ship_defence_fed</code> (<a href="https://www.stnewhorizons.org/pictures/starship_defence_fed.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_component_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The intruders have successfully sabotaged [sabotaged_ship.GetName] one of our ships in [From.GetName] by gaining access to key systems and damaging them with spacial charges before exiting the ship.</p>
+
+<p>Our engineers believe it may be some time before we can get the ship fully operational once again.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Remember this as target <em>"sabotaged_ship"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Bring the systems back online.</li>
+</ol>
+
+<h2>Option 1 of 1: Bring the systems back online.</h2>
+
+<p>Button text key: <code>STH_components.2006.a</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2002.html"><code>STH_components.2002</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2000.html"><code>STH_components.2000</code></a>; this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2000.html"><code>STH_components.2000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2001.html"><code>STH_components.2001</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2002.html"><code>STH_components.2002</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2006.html">Ship Sabotaged!</a> (<code>STH_components.2006</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

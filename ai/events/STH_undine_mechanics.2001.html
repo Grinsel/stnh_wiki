@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Pop Converted on [infested_planet.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.2001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Pop Converted on [infested_planet.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_mechanics.2001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-mechanics.html">Events &gt; STH_undine_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_mechanics&amp;selectedEvent=STH_undine_mechanics.2001">https://www.stnewhorizons.org/events.html?namespace=STH_undine_mechanics&amp;selectedEvent=STH_undine_mechanics.2001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_mechanics</code> (faction: species_8472, category: misc, 14 events)</li>
+<li><strong>Title:</strong> Pop Converted on [infested_planet.GetName] (text key <code>STH_undine_mechanics.2001.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineCells</code> (<a href="https://www.stnewhorizons.org/pictures/undineCells.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_mechanics_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Undine infestation has spread and converted another part of the population on [infested_planet.GetName] after they were infected with the Undine infestation virus.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Any Planet Within Border:</strong><ul>
+  <li>Colony Age: more than 8</li>
+  <li>Has building <strong>Biomatter Harvesting Centre</strong></li>
+  <li><strong>Num Assigned Jobs:</strong><ul>
+    <li>Job: Undine Livestock</li>
+    <li>Value: at least 1</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has building <strong>Biomatter Harvesting Centre</strong></li></ul></li>
+  <li>Remember this as target <em>"infested_planet"</em></li>
+  <li><strong>Random Owned Species:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species Can Be Infested: <strong>yes</strong></li></ul></li>
+    <li>Remember this as target <em>"infested_species"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

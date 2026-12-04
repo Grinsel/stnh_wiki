@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Diplomatic Convoy under siege - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_militaryship.250.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Diplomatic Convoy under siege</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_militaryship.250</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.html">Events &gt; STH_militaryship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.250">https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.250</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_militaryship</code> (faction: generic, category: misc, 92 events)</li>
+<li><strong>Title:</strong> Diplomatic Convoy under siege (text key <code>STH_militaryship.250.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:diplomatic_target1</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_maquisValJean</code> (<a href="https://www.stnewhorizons.org/pictures/maquisValJean.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_military_ship_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our fleet carrying our diplomatic envoys has been ambushed by mercenaries intent on capturing or destroying our ships and taking our diplomats hostage for some unknown group. We must defend our envoys.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"distress_call_ambushed"</em></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Mercenaries</li>
+  <li>Type: Pirate</li>
+  <li>Name List: PRT1</li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set country flag <em>"sth_event_country"</em></li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Set country flag <em>"mercs_rebel_country"</em></li>
+  <li>Remember this as target <em>"mercs_rebel_country"</em></li>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li></ul></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li><strong>Settings:</strong><ul>
+    <li>Spawn Debris: <strong>yes</strong></li>
+    <li>Is Boss: <strong>yes</strong></li></ul></li>
+  <li>Name: Mercenary Fleet</li>
+  <li><strong>Effect:</strong><ul>
+    <li>+100 Set Aggro Range</li>
+    <li>Set Fleet Stance: Aggressive</li>
+    <li>Set Aggro Range Measure From: Self</li>
+    <li>Transfer ownership to: Target "mercs rebel country"</li>
+    <li>Set fleet flag <em>"mercs_rebel_fleet"</em></li>
+    <li>Remember this as target <em>"mercs_rebel_pirates"</em></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Black Earl</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Reaver</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Reaver</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Yridian Destroyer</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Yridian Destroyer</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Yridian Destroyer</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Yridian Destroyer</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Miradorn Raider</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Miradorn Raider</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Miradorn Raider</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Miradorn Raider</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Miradorn Raider</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Miradorn Raider</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Amarie Cruiser</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Amarie Cruiser</li></ul></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:militarymission_escort_target1</li>
+    <li>+100 Distance</li>
+    <li>Angle:</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Battle Stations.</li>
+</ol>
+
+<h2>Option 1 of 1: Battle Stations.</h2>
+
+<p>Button text key: <code>STH_distress_call_event.4000.a</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.107.html">Diplomat Escort</a> (<code>STH_militaryship.107</code>) - via option 1 "Set a course for [militarymission_escort_country2.Capital.GetName]."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.102.html">Diplomat Escort</a> (<code>STH_militaryship.102</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.102.html">Diplomat Escort</a> (<code>STH_militaryship.102</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.105.html"><code>STH_militaryship.105</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.106.html">Diplomat Escort - Success</a> (<code>STH_militaryship.106</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.107.html">Diplomat Escort</a> (<code>STH_militaryship.107</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.250.html">Diplomatic Convoy under siege</a> (<code>STH_militaryship.250</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>distress_call_ambushed</code>, <code>mercs_rebel_country</code>, <code>mercs_rebel_fleet</code>, <code>sth_event_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

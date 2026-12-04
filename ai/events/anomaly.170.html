@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Exile - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.170.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Exile</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.170</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.170">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.170</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> The Exile (text key <code>anomaly.170.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_outpost</code> (<a href="https://www.stnewhorizons.org/pictures/outpost.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_3.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The readings originate from a small research outpost - which the [Root.Owner.GetName] has no records of establishing or indeed authorizing - on the surface of [FromFrom.GetName]. It is staffed by one [Root.Owner.GetSpeciesAdj] scientist, a fairly talented and industrious one if their research on [FromFrom.GetName] is anything to go by. There is a problem with regards to their identity however; we have been unable to match them against official state records, and they refuse to identify themselves save for stating that they are "an exile."</p>
+
+<p>They have expressed an interest in returning to [Root.Owner.Capital.GetName] and serving the [Root.Owner.GetName] directly, on the condition that the [Root.GetName] immediately depart [FromFrom.GetName] and no [Root.Owner.GetSpeciesAdj] ships ever return there.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Planet class is <strong>Class D (Dwarf Planet)</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"FROZ_BASE_FLAG"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Out of the question. Search every nook and cranny of that outpost.</li>
+<li>The [Root.Owner.GetRulerTitle] welcomes the exile back into the fold.</li>
+</ol>
+
+<h2>Option 1 of 2: Out of the question. Search every nook and cranny of that outpost.</h2>
+
+<p>Button text key: <code>anomaly.170.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Physics Research</li>
+    <li><code>value = 24</code></li>
+    <li><code>min = 500</code></li>
+    <li><code>max = 1000000</code></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.172.html">anomaly.172</a> after 5 days</li></ul></li>
+    <li><strong>80:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.171.html">anomaly.171</a> after 5 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.171.html">Cold and Empty</a> (<code>anomaly.171</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.172.html">Down Below</a> (<code>anomaly.172</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: The [Root.Owner.GetRulerTitle] welcomes the exile back into the fold.</h2>
+
+<p>Button text key: <code>anomaly.170.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Exile, a Level 3 Scientist, joins our empire.</em> (key <code>anomaly.170.b.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Scientist</li>
+      <li>Species: Owner Species</li>
+      <li>Name: NAME The Exile</li>
+      <li>+3 Skill</li>
+      <li>+30 Set Age</li>
+      <li>Event Leader: <strong>yes</strong></li>
+      <li><strong>Traits:</strong><ul>
+        <li>Gain trait: <strong>Resilient</strong></li></ul></li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li>+500 Add Experience</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.171.html">Cold and Empty</a> (<code>anomaly.171</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.172.html">Down Below</a> (<code>anomaly.172</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/anomaly.170.html">The Exile</a> (<code>anomaly.170</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/anomaly.170.html">The Exile</a> (<code>anomaly.170</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.171.html">Cold and Empty</a> (<code>anomaly.171</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.172.html">Down Below</a> (<code>anomaly.172</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>FROZ_BASE_FLAG</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

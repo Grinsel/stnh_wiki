@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Influence - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/resources/influence.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Influence</h1>
+
+<ul>
+<li><strong>Type:</strong> Resource</li>
+<li><strong>ID:</strong> <code>influence</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/resources/index.html">Resources &gt; Economic</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=resources&amp;select=influence">https://www.stnewhorizons.org/economy.html?tab=resources&amp;select=influence</a></li>
+</ul>
+
+<h2>Info</h2>
+
+<ul>
+<li><strong>Category:</strong> STNH</li>
+<li><strong>Wiki group:</strong> Economic</li>
+<li><strong>Shown by default on the wiki:</strong> Yes</li>
+<li><strong>Tradable:</strong> No</li>
+<li><strong>Max Stockpile:</strong> 5000</li>
+<li><strong>AI Weight:</strong> 1</li>
+<li><strong>Deficit modifier:</strong> Influence Shortage (<code>influence_deficit</code>)</li>
+<li><strong>Data category:</strong> <code>other</code></li>
+<li><strong>Icon:</strong> <code>influence</code></li>
+<li><strong>File:</strong> <code>00_strategic_resources.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[GetConceptInfluence] Click Influence to open the Databank Click in the menu to open Claims View</p>
+
+<h2>Prerequisites</h2>
+
+<p>No technology required.</p>
+
+<h2>Producers (5)</h2>
+
+<p>Entries whose output (<code>produces</code>) includes this resource, with the flat amount:</p>
+
+<h3>Buildings (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_tribute_humanity.html">Tribute to Humankind</a> (<code>building_tribute_humanity</code>) +2</li>
+</ul>
+
+<h3>Jobs (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/jobs/gorn_infant.html">Gorn Infant</a> (<code>gorn_infant</code>) +1</li>
+</ul>
+
+<h3>Deposits (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/deposits/d_romulus_tal_shiar.html">Citadel Var'Theldun</a> (<code>d_romulus_tal_shiar</code>) +5</li>
+</ul>
+
+<h3>Megastructures (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/megastructures/STH_watchtower_station.html">Watchtower-Class Station</a> (<code>STH_watchtower_station</code>) +3</li>
+</ul>
+
+<h3>Relics (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/relics/r_colAndor_scrolls.html">colAndor Scrolls</a> (<code>r_colAndor_scrolls</code>) +5</li>
+</ul>
+
+<h2>Consumers (2)</h2>
+
+<p>Entries whose upkeep includes this resource, with the flat amount:</p>
+
+<h3>Megastructures (2)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/megastructures/daystrom_build_stage.html">Daystrom Foundation</a> (<code>daystrom_build_stage</code>) -2</li>
+<li><a href="https://www.stnewhorizons.org/ai/megastructures/daystrom_build_complete.html">Daystrom Station</a> (<code>daystrom_build_complete</code>) -5</li>
+</ul>
+
+<h2>Modifiers Affecting This Resource (33)</h2>
+
+<p>Boosts and penalties to output, upkeep or cost of this resource, and where they come from. Each line is a separate source with its own value; the lines are not one combined bonus:</p>
+
+<ul>
+<li>+6 Output from <a href="https://www.stnewhorizons.org/ai/civics/civic_galactic_sovereign_megacorp.html">Corporate Sovereign</a> (<code>civic_galactic_sovereign_megacorp</code>) (<code>country_base_influence_produces_add</code>)</li>
+<li>+1 Output from <a href="https://www.stnewhorizons.org/ai/traditions/tr_honour_finish.html">Honour Traditions Finished</a> (<code>tr_honour_finish</code>) (<code>country_base_influence_produces_add</code>)</li>
+<li>+1 Output from <a href="https://www.stnewhorizons.org/ai/traditions/tr_glory_finish.html">Glory Traditions Finished</a> (<code>tr_glory_finish</code>) (<code>country_base_influence_produces_add</code>)</li>
+<li>+1 Output from <a href="https://www.stnewhorizons.org/ai/traditions/tr_harmony_finish.html">Harmony Traditions Finished</a> (<code>tr_harmony_finish</code>) (<code>country_base_influence_produces_add</code>)</li>
+<li>-1 Output from <a href="https://www.stnewhorizons.org/ai/civics/civic_lethargic_democracy.html">Lethargic Leadership</a> (<code>civic_lethargic_democracy</code>) (<code>country_influence_produces_add</code>)</li>
+<li>-1 Output from <a href="https://www.stnewhorizons.org/ai/civics/civic_superior_democracy.html">Superiority Complex</a> (<code>civic_superior_democracy</code>) (<code>country_influence_produces_add</code>)</li>
+<li>+1 Output from <a href="https://www.stnewhorizons.org/ai/authorities/auth_kdf_high_council.html">Klingon High Council</a> (<code>auth_kdf_high_council</code>) (<code>country_power_projection_influence_produces_add</code>)</li>
+<li>+0.5 Output from <a href="https://www.stnewhorizons.org/ai/traditions/tr_domination_colonial_viceroys.html">Colonial Viceroys</a> (<code>tr_domination_colonial_viceroys</code>) (<code>country_traditions_influence_produces_add</code>)</li>
+<li>+0.25 Output from <a href="https://www.stnewhorizons.org/ai/edicts/edict_grand_fleet.html">The Grand Fleet</a> (<code>edict_grand_fleet</code>) (<code>country_power_projection_influence_produces_add</code>)</li>
+<li>+0.02 Output from <a href="https://www.stnewhorizons.org/ai/buildings/building_government_1_federation.html">Embassy Complex</a> (<code>building_government_1_federation</code>) (<code>country_influence_produces_add</code>)</li>
+<li>+100% Output from <a href="https://www.stnewhorizons.org/ai/ascension_perks/ap_grasp_the_void.html">Grasp the Void</a> (<code>ap_grasp_the_void</code>) (<code>country_power_projection_influence_produces_mult</code>)</li>
+<li>+15% Output from <a href="https://www.stnewhorizons.org/ai/relics/r_tantalus_device.html">Tantalus Device</a> (<code>r_tantalus_device</code>) (<code>rivalries_influence_produces_mult</code>)</li>
+<li>+10% Output from <a href="https://www.stnewhorizons.org/ai/civics/civic_relentless_conquest.html">Relentless Conquest</a> (<code>civic_relentless_conquest</code>) (<code>country_influence_produces_mult</code>)</li>
+<li>+5% Output from <a href="https://www.stnewhorizons.org/ai/relics/r_saurian_trophy.html">Better than Saurian Brandy</a> (<code>r_saurian_trophy</code>) (<code>country_influence_produces_mult</code>)</li>
+<li>+5% Output from <a href="https://www.stnewhorizons.org/ai/traditions/tr_cardassian_2_2.html">Confiscation Protocols</a> (<code>tr_cardassian_2_2</code>) (<code>rivalries_influence_produces_mult</code>)</li>
+<li>+5% Output from <a href="https://www.stnewhorizons.org/ai/traditions/tr_dominion_2_3.html">The will of the Dominion</a> (<code>tr_dominion_2_3</code>) (<code>country_influence_produces_mult</code>)</li>
+<li>+1% Output from <a href="https://www.stnewhorizons.org/ai/jobs/synapse_drone_borg.html">Primary Adjunct</a> (<code>synapse_drone_borg</code>) (<code>country_power_projection_influence_produces_mult</code>)</li>
+<li>-50% Cost from <a href="https://www.stnewhorizons.org/ai/ascension_perks/ap_shared_destiny.html">Shared Destiny</a> (<code>ap_shared_destiny</code>) (<code>subject_integration_influence_cost_mult</code>)</li>
+<li>-50% Cost from <a href="https://www.stnewhorizons.org/ai/civics/civic_hive_devouring_swarm.html">Devouring Swarm</a> (<code>civic_hive_devouring_swarm</code>) (<code>country_starbase_influence_cost_mult</code>)</li>
+<li>+33% Cost from <a href="https://www.stnewhorizons.org/ai/traditions/tr_might_finish.html">Force of Will Traditions Finished</a> (<code>tr_might_finish</code>) (<code>country_hostile_claim_influence_cost_mult</code>)</li>
+<li>-30% Cost from <a href="https://www.stnewhorizons.org/ai/ascension_perks/ap_interstellar_dominion.html">Interstellar Dominion</a> (<code>ap_interstellar_dominion</code>) (<code>country_starbase_influence_cost_mult</code>)</li>
+<li>-30% Cost from <a href="https://www.stnewhorizons.org/ai/ascension_perks/ap_interstellar_dominion.html">Interstellar Dominion</a> (<code>ap_interstellar_dominion</code>) (<code>country_claim_influence_cost_mult</code>)</li>
+<li>-30% Cost from <a href="https://www.stnewhorizons.org/ai/civics/civic_machine_terminator.html">Determined Exterminator</a> (<code>civic_machine_terminator</code>) (<code>country_starbase_influence_cost_mult</code>)</li>
+<li>+25% Cost from <a href="https://www.stnewhorizons.org/ai/traditions/tr_unyielding_never_surrender.html">Never Surrender</a> (<code>tr_unyielding_never_surrender</code>) (<code>country_hostile_claim_influence_cost_mult</code>)</li>
+<li>-20% Cost from <a href="https://www.stnewhorizons.org/ai/traditions/tr_victory_adopt.html">Victory Traditions</a> (<code>tr_victory_adopt</code>) (<code>country_claim_influence_cost_mult</code>)</li>
+<li>-15% Cost from <a href="https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.html">Nationalistic Zeal</a> (<code>civic_nationalistic_zeal</code>) (<code>country_claim_influence_cost_mult</code>)</li>
+<li>-10% Cost from <a href="https://www.stnewhorizons.org/ai/relics/r_colAndor_scrolls.html">colAndor Scrolls</a> (<code>r_colAndor_scrolls</code>) (<code>country_claim_influence_cost_mult</code>)</li>
+<li>-10% Cost from <a href="https://www.stnewhorizons.org/ai/traditions/tr_expansion_reach_for_the_stars.html">Reach for the Stars</a> (<code>tr_expansion_reach_for_the_stars</code>) (<code>country_starbase_influence_cost_mult</code>)</li>
+<li>-10% Cost from <a href="https://www.stnewhorizons.org/ai/traditions/tr_supremacy_overwhelming_force.html">Overwhelming Force</a> (<code>tr_supremacy_overwhelming_force</code>) (<code>subject_integration_influence_cost_mult</code>)</li>
+<li>-10% Cost from <a href="https://www.stnewhorizons.org/ai/civics/civic_sona_2.html">Nomadic Acquisition</a> (<code>civic_sona_2</code>) (<code>country_claim_influence_cost_mult</code>)</li>
+<li>-10% Cost from <a href="https://www.stnewhorizons.org/ai/civics/civic_great_houses.html">Great Houses</a> (<code>civic_great_houses</code>) (<code>country_claim_influence_cost_mult</code>)</li>
+<li>-10% Cost from <a href="https://www.stnewhorizons.org/ai/civics/civic_predatory_nature.html">Predatory Nature</a> (<code>civic_predatory_nature</code>) (<code>country_claim_influence_cost_mult</code>)</li>
+<li>-10% Cost from <a href="https://www.stnewhorizons.org/ai/civics/civic_barbaric_society.html">Barbaric Society</a> (<code>civic_barbaric_society</code>) (<code>country_claim_influence_cost_mult</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/resources/index.html">Resources index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

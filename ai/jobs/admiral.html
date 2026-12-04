@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Admiral - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/jobs/admiral.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Admiral</h1>
+
+<ul>
+<li><strong>Type:</strong> Job</li>
+<li><strong>ID:</strong> <code>admiral</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/jobs/groups/ruler.html">Jobs &gt; ruler</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=admiral">https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=admiral</a></li>
+</ul>
+
+<h2>Info</h2>
+
+<ul>
+<li><strong>Category:</strong> <code>ruler</code></li>
+<li><strong>Capped by Modifier:</strong> No</li>
+<li><strong>Icon:</strong> <code>job_soldier</code></li>
+<li><strong>File:</strong> <code>STH_jobs.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The admiralty ensures the fleet is well supplied and crewed.</p>
+
+<h2>Resources</h2>
+
+<p>What this job produces and consumes:</p>
+
+<ul>
+<li>Category: Soldier Jobs</li>
+<li><strong>Produces:</strong><ul>
+  <li><strong>Trigger:</strong><ul>
+    <li>Job Is Cardassian: <strong>no</strong></li></ul></li>
+  <li>+10 Trained Officers</li>
+  <li>+2 Unity</li></ul></li>
+</ul>
+
+<h2>Resource links</h2>
+
+<p>How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):</p>
+
+<ul>
+<li><strong>Produces:</strong> <a href="https://www.stnewhorizons.org/ai/resources/sr_crew.html">Trained Officers</a> (<code>sr_crew</code>) +10, <a href="https://www.stnewhorizons.org/ai/resources/unity.html">Unity</a> (<code>unity</code>) +2</li>
+</ul>
+
+<h2>Modifiers</h2>
+
+<ul>
+<li><strong>Planet Modifier:</strong><ul>
+  <li>-5 Crime</li></ul></li>
+<li><strong>Country Modifier:</strong><ul>
+  <li>+0.11 Naval Capacity</li></ul></li>
+<li><strong>Triggered Planet Modifier:</strong><ul>
+  <li><strong>Potential:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Job Is Ufp Earth: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Modifier:</strong><ul>
+    <li>+5 Stability</li></ul></li></ul></li>
+<li><strong>Triggered Country Modifier:</strong><ul>
+  <li><strong>Potential:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>The owner exists</li>
+      <li><strong>The owner:</strong><ul>
+        <li>Country flag <em>"sth_job_bonus_order_4"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>Modifier:</strong><ul>
+    <li>+0% Empire Size from Districts</li>
+    <li>+0.25 Leader Capacity</li></ul></li></ul></li>
+</ul>
+
+<h2>Possible (pre-triggers)</h2>
+
+<p>Basic conditions a pop must meet to take this job (<code>possible_pre_triggers</code>):</p>
+
+<ul>
+<li>Has an owner</li>
+<li>Is free</li>
+<li>Is not being purged</li>
+<li>Is not being assimilated</li>
+<li>Is sapient</li>
+</ul>
+
+<h2>Possible</h2>
+
+<p>Further conditions for a pop to work this job (<code>possible</code>):</p>
+
+<ul>
+<li>Is Shackled Holo: <strong>no</strong></li>
+</ul>
+
+<h2>Weight</h2>
+
+<p>How strongly pops are drawn to this job (<code>weight</code>):</p>
+
+<ul>
+<li>Base priority: 1000</li>
+<li><strong>Less likely (x0.01)</strong> if Has Citizenship Rights:</li>
+<li><strong>More likely (x1.5)</strong> if Is Ruler Material:</li>
+<li><strong>Less likely (x0.5)</strong> if Poor Ruler Material:</li>
+<li><strong>More likely (x2)</strong> if Is Strong Species:</li>
+<li><strong>Less likely (x0.1)</strong> if Is Weak Species:</li>
+</ul>
+
+<h2>Provided by (23)</h2>
+
+<p>Buildings, districts and deposits whose modifiers add this job (<code>job_admiral_add</code>):</p>
+
+<h3>Buildings (22)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_capital_confederacy_3.html">Presidential Palace</a> (<code>building_capital_confederacy_3</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_capital_confederacy_4.html">Presidential Complex</a> (<code>building_capital_confederacy_4</code>): +300 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_capital_confederacy_5.html">Presidential Mega-Complex</a> (<code>building_capital_confederacy_5</code>): +400 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_capital_terran_3.html">Imperial Palace</a> (<code>building_capital_terran_3</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_capital_terran_4.html">Imperial Complex</a> (<code>building_capital_terran_4</code>): +300 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_capital_terran_5.html">Imperial Mega-Complex</a> (<code>building_capital_terran_5</code>): +400 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_harvesting_gorn_1.html">Gorn Harvesting Compounds</a> (<code>building_harvesting_gorn_1</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_high_command_1.html">Detapa Council Chambers</a> (<code>building_high_command_1</code>): +300 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_mars_utopia_planitia.html">Utopia Planitia Fleet Yards</a> (<code>building_mars_utopia_planitia</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_breen.html">Confederate Command</a> (<code>building_naval_HQ_1_breen</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_cardassian.html">Central Command HQ</a> (<code>building_naval_HQ_1_cardassian</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_confederacy.html">Confederation Corp Command</a> (<code>building_naval_HQ_1_confederacy</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_klingon.html">Order of the Bat'leth HQ</a> (<code>building_naval_HQ_1_klingon</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_romulan.html">Romulan Navy HQ</a> (<code>building_naval_HQ_1_romulan</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_sona.html">Son'a Command</a> (<code>building_naval_HQ_1_sona</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_starfleet.html">Starfleet HQ</a> (<code>building_naval_HQ_1_starfleet</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_terran.html">Imperial Starfleet HQ</a> (<code>building_naval_HQ_1_terran</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_vulcan.html">Vulcan High Command</a> (<code>building_naval_HQ_1_vulcan</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_secret_1_terran.html">Imperial Intelligence HQ</a> (<code>building_secret_1_terran</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_secret_2_terran.html">Renovated Imperial Intelligence HQ</a> (<code>building_secret_2_terran</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_secret_3_terran.html">Enhanced Imperial Intelligence HQ</a> (<code>building_secret_3_terran</code>): +300 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_tribute_humanity.html">Tribute to Humankind</a> (<code>building_tribute_humanity</code>): +200 (planet modifier)</li>
+</ul>
+
+<h3>Deposits (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/deposits/d_starfleet_hq_ruins.html">Starfleet Command Ruins</a> (<code>d_starfleet_hq_ruins</code>): -100 (planet modifier)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/jobs/index.html">Jobs index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Special Project Completed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4106.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Special Project Completed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4106</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4106">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4106</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Special Project Completed (text key <code>PROJECT_COMPLETE</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>fromfromfrom</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_toxic</code> (<a href="https://www.stnewhorizons.org/pictures/toxic_planet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The facility on [From.From.From.GetName] lights up as Science Officer [Root.GetLeaderName]'s plan finally comes to fruition.</p>
+
+<p>The robots activate and immediately move with purpose. The crew of the [From.GetName] stare in shock, but warrantedly so, as the machines move out across the world, starting to cleanse the toxicity from it.</p>
+
+<p>One could assume that the previous inhabitants were too wrapped up in conflict to save themselves.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source (3rd level):</strong><ul>
+    <li>Change Pc: Class M-O (Temperate)</li>
+    <li>Reset Planet: <strong>yes</strong></li>
+    <li>Apply modifier <strong>"Robotic Remains"</strong> for -1 days</li>
+    <li>Add deposit: <strong>Ancient Wreckage</strong></li>
+    <li>Add deposit: <strong>Bomb Crater</strong></li>
+    <li>Add deposit: <strong>City Ruins</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Amazing.</li>
+<li>Amazing.</li>
+</ol>
+
+<h2>Option 1 of 2: Amazing.</h2>
+
+<p>Button text key: <code>AMAZING</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Planet Class of [From.From.From.GetName] changes to Continental. Adds the Fallen Robotic Society modifier to [From.From.From.GetName]: +3 Robotic Assembly Plant +1 Craters +2 City Ruins +3</em> (key <code>anomaly.4106.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"edict_renewable_energy"</em> is set</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Amazing.</h2>
+
+<p>Button text key: <code>AMAZING</code></p>
+
+<p><strong>Tooltip:</strong> <em>Gives access to the Improved Energy Initiative Empire Edict. The Planet Class of [From.From.From.GetName] changes to Continental. Adds the Fallen Robotic Society modifier to [From.From.From.GetName]: +3 Robotic Assembly Plant +1 Craters +2 City Ruins +3</em> (key <code>anomaly.4106.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"edict_renewable_energy"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"edict_renewable_energy"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>edict_renewable_energy</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>edict_renewable_energy</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

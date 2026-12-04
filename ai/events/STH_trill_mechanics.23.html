@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A new lifetime of memories begins - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.23.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A new lifetime of memories begins</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_trill_mechanics.23</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-trill-mechanics.html">Events &gt; STH_trill_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&amp;selectedEvent=STH_trill_mechanics.23">https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&amp;selectedEvent=STH_trill_mechanics.23</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_trill_mechanics</code> (faction: generic, category: misc, 32 events)</li>
+<li><strong>Title:</strong> A new lifetime of memories begins (text key <code>STH_trill_mechanics.23.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_trillSymbiosis</code> (<a href="https://www.stnewhorizons.org/pictures/trillSymbiosis.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_trill_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A day to celebrate, the joining of the Trill Host [trill_host.GetFirstName] and Trill Symbiont [trill_symbiont.GetName] has been a success, the new indiviual will now be known as [fromfrom.GetFirstName] [Root.From.GetName] and they will continue the legacy of the previous hosts.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"host_ready_to_join"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"joining_host"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>The joining is complete.</li>
+</ol>
+
+<h2>Option 1 of 1: The joining is complete.</h2>
+
+<p>Button text key: <code>STH_trill_mechanics.23.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Set leader flag <em>"joinedWith@Root.From"</em></li>
+  <li>Set leader flag <em>"joinedWith@event_target:joining_host"</em></li>
+  <li>Set leader flag <em>"trill_host_joined"</em></li>
+  <li>Gain trait: <strong>Joined Trill</strong></li>
+  <li><strong>Rename:</strong><ul>
+    <li>Key: [This.GetFirstName] [Root.From.GetName]</li>
+    <li>Variable String: [This.GetFirstName]</li>
+    <li>Variable String: [Root.From.GetName]</li></ul></li>
+  <li>Remember this as target <em>"trill_host"</em></li></ul></li>
+<li><strong>Target "joining host":</strong><ul>
+  <li>Set leader flag <em>"symbiont_host_joined"</em></li>
+  <li>Set leader flag <em>"joinedTo@Root.FromFrom"</em></li>
+  <li>Remember this as target <em>"trill_symbiont"</em></li>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Total Skill</li>
+    <li><strong>1:</strong><ul>
+      <li><strong>The root scope -&gt; The source's source:</strong><ul>
+        <li>+1 Add Skill</li></ul></li></ul></li>
+    <li><strong>2:</strong><ul>
+      <li><strong>The root scope -&gt; The source's source:</strong><ul>
+        <li>+2 Add Skill</li></ul></li></ul></li>
+    <li><strong>3:</strong><ul>
+      <li><strong>The root scope -&gt; The source's source:</strong><ul>
+        <li>+3 Add Skill</li></ul></li></ul></li>
+    <li><strong>4:</strong><ul>
+      <li><strong>The root scope -&gt; The source's source:</strong><ul>
+        <li>+4 Add Skill</li></ul></li></ul></li>
+    <li><strong>5:</strong><ul>
+      <li><strong>The root scope -&gt; The source's source:</strong><ul>
+        <li>+5 Add Skill</li></ul></li></ul></li>
+    <li><strong>6:</strong><ul>
+      <li><strong>The root scope -&gt; The source's source:</strong><ul>
+        <li>+6 Add Skill</li></ul></li></ul></li>
+    <li><strong>7:</strong><ul>
+      <li><strong>The root scope -&gt; The source's source:</strong><ul>
+        <li>+7 Add Skill</li></ul></li></ul></li>
+    <li><strong>8:</strong><ul>
+      <li><strong>The root scope -&gt; The source's source:</strong><ul>
+        <li>+8 Add Skill</li></ul></li></ul></li>
+    <li><strong>9:</strong><ul>
+      <li><strong>The root scope -&gt; The source's source:</strong><ul>
+        <li>+9 Add Skill</li></ul></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>The root scope -&gt; The source's source:</strong><ul>
+        <li>+10 Add Skill</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>joinedTo@Root.FromFrom</code>, <code>joinedWith@event_target:joining_host</code>, <code>joinedWith@Root.From</code>, <code>symbiont_host_joined</code>, <code>trill_host_joined</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.21.html">The Trill Joining</a> (<code>STH_trill_mechanics.21</code>) - via option 1 "[trill_host_recruit_1.GetName].", option 2 "[trill_host_recruit_2.GetName].", option 3 "[trill_host_recruit_3.GetName].", option 4 "[trill_host_recruit_4.GetName].", option 5 "[trill_host_recruit_5.GetName]."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 12.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.9.html">Trill Symbiosis Commission</a> (<code>STH_trill_mechanics.9</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.20.html">The Trill Joining</a> (<code>STH_trill_mechanics.20</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.21.html">The Trill Joining</a> (<code>STH_trill_mechanics.21</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.23.html">A new lifetime of memories begins</a> (<code>STH_trill_mechanics.23</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>joinedTo@Root.FromFrom</code>, <code>joinedWith@event_target:joining_host</code>, <code>joinedWith@Root.From</code>, <code>symbiont_host_joined</code>, <code>trill_host_joined</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Let Sleeping Borg Lie - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_prodigy.87.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Let Sleeping Borg Lie</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_prodigy.87</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.html">Events &gt; STH_prodigy</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.87">https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.87</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_prodigy</code> (faction: generic, category: story, 89 events)</li>
+<li><strong>Title:</strong> Let Sleeping Borg Lie (text key <code>STH_prodigy.87.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgTMPEra</code> (<a href="https://www.stnewhorizons.org/pictures/borgTMPEra.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_prodigy_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As the crew of the Protostar await for the return of Zero, they receive a communication from the Cube.</p>
+
+<p>The assimilated form of Zero appears on screen and utters the chilling phrase 'You will be assimilated'.</p>
+
+<p>As the Borg collective add other crew to their collective, Starfleet once again becomes of interest to the Collective.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Abort Situation: This</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"the_borg_have_noticed_us"</em> (600 days)</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.50.html">STH_borg_story.50</a> after 30 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.50.html">Assimilation Target Identified</a> (<code>STH_borg_story.50</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>the_borg_have_noticed_us</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.50.html">Assimilation Target Identified</a> (<code>STH_borg_story.50</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 24 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1022.html"><code>STH_borg.1022</code></a>; this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1022.html"><code>STH_borg.1022</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1023.html"><code>STH_borg.1023</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.50.html">Assimilation Target Identified</a> (<code>STH_borg_story.50</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.87.html">Let Sleeping Borg Lie</a> (<code>STH_prodigy.87</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>the_borg_have_noticed_us</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_espionage.2 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_espionage.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_espionage.2</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_espionage.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-espionage.html">Events &gt; STH_espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_espionage&amp;selectedEvent=STH_espionage.2">https://www.stnewhorizons.org/events.html?namespace=STH_espionage&amp;selectedEvent=STH_espionage.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_espionage</code> (faction: generic, category: misc, 10 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_espionage.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Is Stnh Primative: <strong>yes</strong></li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"first_preftl_spynetwork"</em> is set</li>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li><strong>Not:</strong> Has origin <strong>Fear of the Dark</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Espionage Mechanics: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Has policy: <em>"fed_section_31_policy"</em></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.10.html">STH_espionage.10</a> after 5 days</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Has Generic Espionage: <strong>yes</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.11.html">STH_espionage.11</a> after 5 days</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Has policy: <em>"fed_section_31_policy"</em></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.14.html">STH_espionage.14</a> after 5 days</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.12.html">STH_espionage.12</a> after 5 days</li></ul></li>
+<li>Set country flag <em>"first_preftl_spynetwork"</em></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_spynetwork_formed</code></li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage.10.html">Covert Report: Undercover Operation in place</a> (<code>STH_espionage.10</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage.11.html">Spy Network Installed</a> (<code>STH_espionage.11</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage.12.html">espionage.12.name</a> (<code>STH_espionage.12</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage.14.html">Section 31 Report</a> (<code>STH_espionage.14</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.2.html"><code>STH_espionage.2</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.2.html"><code>STH_espionage.2</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.10.html">Covert Report: Undercover Operation in place</a> (<code>STH_espionage.10</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.11.html">Spy Network Installed</a> (<code>STH_espionage.11</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.12.html">espionage.12.name</a> (<code>STH_espionage.12</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.14.html">Section 31 Report</a> (<code>STH_espionage.14</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>first_preftl_spynetwork</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

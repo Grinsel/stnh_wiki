@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>unrest.100 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/unrest.100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>unrest.100</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>unrest.100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/unrest.html">Events &gt; unrest</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=unrest&amp;selectedEvent=unrest.100">https://www.stnewhorizons.org/events.html?namespace=unrest&amp;selectedEvent=unrest.100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>unrest</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>unrest_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Situation Progress: more than 25</li>
+<li><strong>None of the following:</strong><ul>
+  <li>+25 Has Situation Flag</li>
+  <li><code>_percent_event = true</code></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>+25 Set Situation Flag</li>
+<li><code>_percent_event = true</code></li>
+<li><strong>Target:</strong><ul>
+  <li>Set planet flag <em>"recent_unrest_event"</em> (360 days)</li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Carrier Event:</strong><ul>
+        <li>Id: Unrest.115</li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Set Situation Flag: Spiritualist</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Any Owned Pop Group:</strong><ul>
+            <li>Has <strong>Spiritualist</strong> ethic</li></ul></li></ul></li></ul></li>
+      <li><strong>Complex Trigger Modifier:</strong><ul>
+        <li>Trigger: Count Owned Pop Amount</li>
+        <li><strong>Parameters:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Has <strong>Spiritualist</strong> ethic</li></ul></li></ul></li>
+        <li>Mode: Add</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is Spiritualist</li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Carrier Event:</strong><ul>
+        <li>Id: Unrest.120</li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Set Situation Flag: Authoritarian</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Any Owned Pop Group:</strong><ul>
+            <li>Has <strong>Authoritarian</strong> ethic</li></ul></li></ul></li></ul></li>
+      <li><strong>Complex Trigger Modifier:</strong><ul>
+        <li>Trigger: Count Owned Pop Amount</li>
+        <li><strong>Parameters:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Has <strong>Authoritarian</strong> ethic</li></ul></li></ul></li>
+        <li>Mode: Add</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is Authoritarian</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has authority type <strong>Imperial</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has authority type <strong>Democratic</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Carrier Event:</strong><ul>
+        <li>Id: Unrest.125</li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Set Situation Flag: Xenophobe</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Any Owned Pop Group:</strong><ul>
+            <li>Has <strong>Xenophobe</strong> ethic</li></ul></li></ul></li></ul></li>
+      <li><strong>Complex Trigger Modifier:</strong><ul>
+        <li>Trigger: Count Owned Pop Amount</li>
+        <li><strong>Parameters:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Has <strong>Xenophobe</strong> ethic</li></ul></li></ul></li>
+        <li>Mode: Add</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has Comms With Alien Empire: <strong>no</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.25</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Any Owned Pop Group:</strong><ul>
+            <li><strong>Not:</strong> Is the same species as The owner</li>
+            <li>Pop Has Happiness: <strong>no</strong></li></ul></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is Xenophobe</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li>Is Majority Species: Owner</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>Not:</strong> Is Majority Species: Owner</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Carrier Event:</strong><ul>
+        <li>Id: Unrest.130</li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Set Situation Flag: Spiritualist</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Any Owned Pop Group:</strong><ul>
+            <li>Has <strong>Materialist</strong> ethic</li></ul></li></ul></li></ul></li>
+      <li><strong>Complex Trigger Modifier:</strong><ul>
+        <li>Trigger: Count Owned Pop Amount</li>
+        <li><strong>Parameters:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Has <strong>Materialist</strong> ethic</li></ul></li></ul></li>
+        <li>Mode: Add</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is Materialist</li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Carrier Event:</strong><ul>
+        <li>Id: Unrest.135</li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Set Situation Flag: Xenophile</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has Comms With Alien Empire: <strong>no</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Any Owned Pop Group:</strong><ul>
+            <li>Has <strong>Xenophile</strong> ethic</li></ul></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.25</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Any Owned Pop Group:</strong><ul>
+            <li><strong>Not:</strong> Is the same species as The owner</li>
+            <li>Pop Has Happiness: <strong>no</strong></li></ul></li></ul></li></ul></li>
+      <li><strong>Complex Trigger Modifier:</strong><ul>
+        <li>Trigger: Count Owned Pop Amount</li>
+        <li><strong>Parameters:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Has <strong>Xenophile</strong> ethic</li></ul></li></ul></li>
+        <li>Mode: Add</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is Xenophile</li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Carrier Event:</strong><ul>
+        <li>Id: Unrest.140</li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Set Situation Flag: Egalitarian</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Any Owned Pop Group:</strong><ul>
+            <li>Has <strong>Egalitarian</strong> ethic</li></ul></li></ul></li></ul></li>
+      <li><strong>Complex Trigger Modifier:</strong><ul>
+        <li>Trigger: Count Owned Pop Amount</li>
+        <li><strong>Parameters:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Has <strong>Egalitarian</strong> ethic</li></ul></li></ul></li>
+        <li>Mode: Add</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is Egalitarian</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has authority type <strong>Democratic</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Has authority type <strong>Imperial</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Carrier Event:</strong><ul>
+        <li>Id: Unrest.145</li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Set Situation Flag: Pacifist</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Any Owned Pop Group:</strong><ul>
+            <li>Has <strong>Pacifist</strong> ethic</li></ul></li></ul></li></ul></li>
+      <li><strong>Complex Trigger Modifier:</strong><ul>
+        <li>Trigger: Count Owned Pop Amount</li>
+        <li><strong>Parameters:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Has <strong>Pacifist</strong> ethic</li></ul></li></ul></li>
+        <li>Mode: Add</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is Pacifist</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is at war</li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Carrier Event:</strong><ul>
+        <li>Id: Unrest.150</li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Set Situation Flag: Militarist</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Any Owned Pop Group:</strong><ul>
+            <li>Has <strong>Militarist</strong> ethic</li></ul></li></ul></li></ul></li>
+      <li><strong>Complex Trigger Modifier:</strong><ul>
+        <li>Trigger: Count Owned Pop Amount</li>
+        <li><strong>Parameters:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Has <strong>Militarist</strong> ethic</li></ul></li></ul></li>
+        <li>Mode: Add</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is Militarist</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.75</code></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is at war</li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is a Hive Mind</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The root scope:</strong><ul>
+          <li>Set Situation Flag: Hive</li></ul></li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is a Machine Empire</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The root scope:</strong><ul>
+          <li>Set Situation Flag: Machine</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Any one of:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li>Is not a Gestalt Consciousness</li></ul></li>
+          <li><strong>Count Owned Pop Amount:</strong><ul>
+            <li><strong>Where:</strong><ul>
+              <li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li></ul></li>
+            <li><code>count = 0</code></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_unrest_event</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

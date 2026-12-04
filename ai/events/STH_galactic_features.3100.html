@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Wild Mugato! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Wild Mugato!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3100">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Wild Mugato! (text key <code>STH_galactic_features.3100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_mugato</code> (<a href="https://www.stnewhorizons.org/pictures/mugato.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>One of our research teams on the planet [mugato_world_planet.GetName] has failed to check in, they were investigating deep within the jungles of that planet. There last report indicated there were wild Mugato loose within the jungles. The planetary authorities are calling in [Root.GetName] to assist and deal with the situation.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Is not an Assimilator</li>
+<li>Is Undine Empire: <strong>no</strong></li>
+<li>Is Robot Empire: <strong>no</strong></li>
+<li>Are Story Events Allowed: <strong>yes</strong></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: more than 220</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Years passed: more than 45</li></ul></li></ul></li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Is not the capital</li>
+    <li>Has deposit <strong>Herding Grounds</strong></li>
+    <li>Has deposit <strong>Isolated Valley</strong></li>
+    <li>Has deposit <strong>Dangerous Wildlife</strong></li>
+    <li>Has deposit <strong>Dense Jungle</strong></li>
+    <li>Has deposit <strong>Savage Wildlands</strong></li>
+    <li>Has active modifier <strong>Class M (Subtropical)</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li>Is not the capital</li>
+      <li>Has deposit <strong>Mugato</strong></li>
+      <li>Has deposit <strong>Herding Grounds</strong></li>
+      <li>Has deposit <strong>Isolated Valley</strong></li>
+      <li>Has deposit <strong>Dangerous Wildlife</strong></li>
+      <li>Has deposit <strong>Dense Jungle</strong></li>
+      <li>Has deposit <strong>Savage Wildlands</strong></li>
+      <li>Has active modifier <strong>Class M (Subtropical)</strong></li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Mugato World Planet</li></ul></li>
+  <li>Remember this as target <em>"mugato_world_planet"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Send a Science Team.</li>
+<li>Send in an Admiral.</li>
+<li>Tell them to handle it themselves.</li>
+</ol>
+
+<h2>Option 1 of 3: Send a Science Team.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3100.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Influence</li>
+    <li>Value: at least 150</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Mugato, Gumatu</li>
+  <li>Location: Event Target:Mugato World Planet</li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Send in an Admiral.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3100.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Influence</li>
+    <li>Value: at least 150</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Mugato, Gumatu</li>
+  <li>Location: Event Target:Mugato World Planet</li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Tell them to handle it themselves.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3100.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Mugato World Planet</li></ul></li></ul></li>
+  <li>Add deposit: <strong>Mugato</strong></li>
+  <li>Apply modifier <strong>"Wild Mugato"</strong> for 2000 days</li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

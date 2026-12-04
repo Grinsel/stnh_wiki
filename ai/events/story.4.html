@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Contact Report: Pre-Sapient Beings - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/story.4.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Contact Report: Pre-Sapient Beings</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>story.4</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/story.html">Events &gt; story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.4">https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.4</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>story</code> (faction: generic, category: story, 28 events)</li>
+<li><strong>Title:</strong> Contact Report: Pre-Sapient Beings (text key <code>story.4.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_news_room</code> (<a href="https://www.stnewhorizons.org/pictures/news_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>story_events.txt</code></li>
+</ul>
+
+<h2>Description (6 variants)</h2>
+
+<p>The event text has 6 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 6</h2>
+
+<p>The [Root.GetName] is abuzz with news of the alien beings encountered some time ago.</p>
+
+<p>Their near-intelligence is fascinating, and it is sobering to realize that while the [Root.GetName] may only just have made its entrance on the galactic stage, we have already come a long way.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"StoryFirst"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 6</h2>
+
+<p>We have confirmed the existence of alien lifeforms on the evolutionary brink of consciousness.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Gestalt Consciousness</strong> ethic</li>
+</ul>
+
+<h2>Description variant 3 of 6</h2>
+
+<p>[Root.GetSpeciesAdj] congregations are buzzing with activity following news of the alien beings encountered some time ago.</p>
+
+<p>The creatures' intelligence is fascinating, and it is sobering to realize that while the [Root.GetName] may only just have made its entrance on the galactic stage, we have already come a long way. There is heated debate on [Root.Capital.GetName] whether it would be our place to shepherd these creatures, should they ever achieve sapience and reach for the stars.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Fanatic Spiritualist</strong> ethic OR Has <strong>Spiritualist</strong> ethic</li>
+</ul>
+
+<h2>Description variant 4 of 6</h2>
+
+<p>The alien animals that were observed are cause for some consternation on [Root.Capital.GetName]. There is something in the video feeds - of their plodding gait and blank stares - that deeply disturbs the [Root.GetSpeciesAdj] populace.</p>
+
+<p>Perhaps it is not their alien nature that concerns, but the xeno-biologists' insistence that they are very much like us. A warped mirror image of a shambling evolutionary past that the [Root.GetName] would rather forget.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophobe</strong> ethic</li>
+</ul>
+
+<h2>Description variant 5 of 6</h2>
+
+<p>The [Root.GetSpeciesAdj] newsnets are ablaze with discussion and debate over the alien beings encountered some time ago.</p>
+
+<p>The creatures' intelligence is fascinating, and it is sobering to realize that while the [Root.GetName] may only just have made its entrance on the galactic stage, we have already come a long way. Most [Root.GetSpeciesNamePlural] agree that it is an obligation and our moral duty to help other races make the same journey, when they are ready.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophile</strong> ethic OR Has <strong>Xenophile</strong> ethic</li>
+</ul>
+
+<h2>Description variant 6 of 6</h2>
+
+<p>Following previous discoveries of lower forms of life, the [Root.GetSpeciesAdj] capital receives news of the observation of beings with impressive, if latent, cognitive capabilities and great evolutionary potential.</p>
+
+<p>The report is received with marked enthusiasm.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"Story1"</em> is set OR Country flag <em>"Story2"</em> is set OR Country flag <em>"Story3"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Normal Events: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"has_uplifted_species"</em> is set</li>
+  <li>Country flag <em>"Story4"</em> is set</li>
+  <li>Country flag <em>"Story41"</em> is set</li>
+  <li>Country flag <em>"Story5"</em> is set</li>
+  <li>Country flag <em>"Story6"</em> is set</li>
+  <li>Country flag <em>"Story7"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"StoryFirst"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"StoryFirst"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"first_alien_life"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"first_alien_life"</em></li></ul></li>
+<li>Set country flag <em>"Story4"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Fascinating.</li>
+<li>Disconcerting.</li>
+</ol>
+
+<h2>Option 1 of 2: Fascinating.</h2>
+
+<p>Button text key: <code>FASCINATING</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has <strong>Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Disconcerting.</h2>
+
+<p>Button text key: <code>DISCONCERTING</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophobe</strong> ethic</li>
+</ul>
+
+<h2>Triggered By (4)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4046.html">Echoes from the Deep</a> (<code>anomaly.4046</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4049.html">Echoes from the Deep</a> (<code>anomaly.4049</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4052.html">Echoes from the Deep</a> (<code>anomaly.4052</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/uplift.6000.html">uplift.6000.name.1</a> (<code>uplift.6000</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4045.html">Echoes from the Deep</a> (<code>anomaly.4045</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4045.html">Echoes from the Deep</a> (<code>anomaly.4045</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4046.html">Echoes from the Deep</a> (<code>anomaly.4046</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4049.html">Echoes from the Deep</a> (<code>anomaly.4049</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4051.html">Echoes from the Deep</a> (<code>anomaly.4051</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4052.html">Echoes from the Deep</a> (<code>anomaly.4052</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4047.html">Echoes from the Deep</a> (<code>anomaly.4047</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4048.html">Echoes from the Deep</a> (<code>anomaly.4048</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/story.4.html">Contact Report: Pre-Sapient Beings</a> (<code>story.4</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4050.html">Echoes from the Deep</a> (<code>anomaly.4050</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/uplift.6000.html">uplift.6000.name.1</a> (<code>uplift.6000</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>first_alien_life</code>, <code>Story4</code>, <code>StoryFirst</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

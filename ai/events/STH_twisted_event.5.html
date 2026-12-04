@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ship breaks free - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_twisted_event.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ship breaks free</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_twisted_event.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-twisted-event.html">Events &gt; STH_twisted_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_twisted_event&amp;selectedEvent=STH_twisted_event.5">https://www.stnewhorizons.org/events.html?namespace=STH_twisted_event&amp;selectedEvent=STH_twisted_event.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_twisted_event</code> (faction: generic, category: anomaly, 6 events)</li>
+<li><strong>Title:</strong> Ship breaks free (text key <code>STH_twisted_event.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_kaminar1</code> (<a href="https://www.stnewhorizons.org/pictures/kaminar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_twisted.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Pushing the engines to their maximum causes severe stress to the ship's hull and it starts to break in areas mostly affected by the phenomenon, but finally the ship is able to break free and continue its journey in open space.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The fleet:</strong><ul>
+  <li>Set Event Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>That was a close call.</li>
+</ol>
+
+<h2>Option 1 of 1: That was a close call.</h2>
+
+<p>Button text key: <code>STH_twisted_event.5.a</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_twisted_event.2.html">We are stuck!</a> (<code>STH_twisted_event.2</code>) - via option 1 "Transfer all available power to the engines!"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_twisted_event.3.html">We are stuck!</a> (<code>STH_twisted_event.3</code>) - via option 1 "While the odds of escaping aren`t good, transfer all power to the engines!"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_twisted_event.1.html">A mysterious phenomenon appears</a> (<code>STH_twisted_event.1</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_twisted_event.1.html">A mysterious phenomenon appears</a> (<code>STH_twisted_event.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_twisted_event.2.html">We are stuck!</a> (<code>STH_twisted_event.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_twisted_event.3.html">We are stuck!</a> (<code>STH_twisted_event.3</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_twisted_event.4.html">Ship lost</a> (<code>STH_twisted_event.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_twisted_event.5.html">Ship breaks free</a> (<code>STH_twisted_event.5</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_twisted_event.6.html">The phenomenon is gone</a> (<code>STH_twisted_event.6</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

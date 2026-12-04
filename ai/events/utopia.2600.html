@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Mind Over Matter - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/utopia.2600.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Mind Over Matter</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>utopia.2600</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/utopia.html">Events &gt; utopia</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=utopia&amp;selectedEvent=utopia.2600">https://www.stnewhorizons.org/events.html?namespace=utopia&amp;selectedEvent=utopia.2600</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>utopia</code> (faction: generic, category: misc, 102 events)</li>
+<li><strong>Title:</strong> Mind Over Matter (text key <code>utopia.2600.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_psionics</code> (<a href="https://www.stnewhorizons.org/pictures/psionics.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>utopia_on_action_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Since the dawn of our civilization, tales have flourished of mighty sorcerers wielding powers that can only be described as supernatural in nature. These rare [Root.GetSpeciesNamePlural] could supposedly invade the minds of their fellows, lift heavy objects with merely a thought, or perform any number of other "magical" feats. Until recently, these stories were just that - stories.</p>
+
+<p>Now, however, our scientists have finally obtained conclusive evidence that proves the psionic potential inherent in certain [Root.GetSpeciesName] individuals. Although only a very small minority of our species as a whole seems to be gifted with psionic powers, their numbers relative to the total population have grown steadily over just the last few centuries.</p>
+
+<p>Whether this is due to some kind of sudden evolutionary growth-spurt or because something has triggered latent psionic abilities that were always present in our genetic code, scientists cannot say.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Every Owned Pop Group:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the same species as The root scope</li>
+    <li><strong>The species:</strong><ul>
+      <li>Has Psionic Species Trait: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>Modify Species:</strong><ul>
+    <li>Species: This</li>
+    <li>Gain trait: <strong>Latent Psionic</strong></li></ul></li>
+  <li><strong>The species:</strong><ul>
+    <li>Remember this as target <em>"psionic_species"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "psionic species" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Change Dominant Species:</strong><ul>
+    <li>Species: Event Target:Psionic Species</li>
+    <li>Change All: <strong>yes</strong></li></ul></li></ul></li>
+<li>Remove country flag <em>"shroudwalker_enclave_diplomacy_engaged"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>A glimpse, perhaps, of the future that awaits us.</li>
+<li>A glimpse, perhaps, of the future that awaits us.</li>
+</ol>
+
+<h2>Option 1 of 2: A glimpse, perhaps, of the future that awaits us.</h2>
+
+<p>Button text key: <code>utopia.2600.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has origin <strong>Teachers of the Shroud</strong></li>
+</ul>
+
+<h2>Option 2 of 2: A glimpse, perhaps, of the future that awaits us.</h2>
+
+<p>Button text key: <code>utopia.2600.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has origin <strong>Teachers of the Shroud</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

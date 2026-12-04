@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Phaser Technology Breakthrough - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_technology.1003.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Phaser Technology Breakthrough</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_technology.1003</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-technology.html">Events &gt; STH_technology</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.1003">https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.1003</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_technology</code> (faction: generic, category: misc, 97 events)</li>
+<li><strong>Title:</strong> Phaser Technology Breakthrough (text key <code>STH_technology.1003.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>generic_science_room</code> (<a href="https://www.stnewhorizons.org/pictures/generic_science_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_technology_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName], my name is [scientist.GetName], and I've been leading a team researching advanced phaser weapons technologies. I'm pleased to announce that we've made a substantial breakthrough, offering us a number of potential applications to pursue.</p>
+
+<p>Please let us know which of the following avenues you wish us to develop.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Last Increased Tech: Phaser Weaponry Breakthrough</li>
+<li>Uses Phaser Weapons Any: <strong>yes</strong></li>
+<li><strong>Not:</strong> Country flag <em>"tech_specialization_phaser_decision"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Save Physics Scientist: <strong>yes</strong></li>
+<li>Set country flag <em>"tech_specialization_phaser_decision"</em></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Can you provide more information?</li>
+<li>Modulated Phasers</li>
+<li>Tunnelling Phasers</li>
+<li>Multiphased Phasers</li>
+<li>Graviton Phasers</li>
+</ol>
+
+<h2>Option 1 of 5: Can you provide more information?</h2>
+
+<p>Button text key: <code>STH_technology.1000.q</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Certainly, [Root.GetRulerTitle]. As you know, following a breakthrough in space-to-space phaser weaponry, we must decide between 4 technological paths. Modulated Phasers: Modulated phasers are capable of matching shield frequencies, ensuring more damage is applied to the shields. This option is only available to Humans or Federation. Tunneling Phasers: Tunneling Phasers are capable of piercing armour, ensuring some damage is applied directly to the hull. This option is not available to Cardassians. Multiphased Phasers: Multiphased Phasers are highly efficient at piercing enemy shields. This option is not available to Humans. Graviton Phasers: Graviton phasers utilise gravitons to disrupt the armour of hardened targets. This option is only available to the Cardassians.</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h2>Option 2 of 5: Modulated Phasers</h2>
+
+<p>Button text key: <code>STH_technology.1003.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Human This option is only available to the Human species.Country flag <em>"united_federation_of_planets"</em> is set OR Species class is <strong>Humanoid</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Modulated Phaser Weaponry</li>
+    <li>Message: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 5: Tunnelling Phasers</h2>
+
+<p>Button text key: <code>STH_technology.1003.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Non-Cardassian This option is not available to the Cardassian species.<strong>Not:</strong> Species class is <strong>Humanoid</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Tunneling Phaser Weaponry</li>
+    <li>Message: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 5: Multiphased Phasers</h2>
+
+<p>Button text key: <code>STH_technology.1003.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Non-Human This option is not available to the Human species.<strong>Not:</strong> Species class is <strong>Humanoid</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Multiphased Phaser Weaponry</li>
+    <li>Message: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 5: Graviton Phasers</h2>
+
+<p>Button text key: <code>STH_technology.1003.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Cardassian This option is only available to the Cardassian species.Species class is <strong>Humanoid</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Graviton-Phaser Weaponry</li>
+    <li>Message: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_tech_increased</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.6.html"><code>STH_technology.6</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 15 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.6.html"><code>STH_technology.6</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.6.html"><code>STH_technology.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1003.html">Phaser Technology Breakthrough</a> (<code>STH_technology.1003</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>tech_specialization_phaser_decision</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

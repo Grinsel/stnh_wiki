@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Pre-Sapients - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/pre_sapients.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Pre-Sapients</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>pre_sapients</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=pre_sapients">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=pre_sapients</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 4</li>
+<li><strong>File:</strong> <code>00_policies.txt</code></li>
+<li><strong>Name key:</strong> <code>policy_pre_sapients</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We can decide whether or not we want pre-sapient species living on our colonies.</p>
+
+<p>(Text from localisation key <code>policy_pre_sapients_desc</code>; the interactive page looks up <code>pre_sapients_desc</code> and shows no description for this entry.)</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Has <strong>Merged Awareness</strong> ethic</li>
+  <li>Country flag <em>"found_presapients"</em> is set</li>
+  <li><strong>Any Planet Within Border:</strong><ul>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Is not sapient</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: Protected</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>pre_sapients_protect</code></li>
+<li><strong>Policy flags:</strong> <code>pre_sapients_protect</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Though still only simple animals, these beings are no less than what we ourselves once were. We should ensure their preservation. Pre-sapients cannot be selectively purged, and planets containing pre-sapients cannot be terraformed. Alien Zoos may be constructed on planets with pre-sapients. Changing away from this policy will remove any Alien Zoos on planets without an Isolated Valley deposit or any livestock present!</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Protected</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has valid civic: <strong>Determined Exterminator</strong></li>
+  <li>Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li></ul></li>
+<li>Is not an Assimilator</li>
+</ul>
+
+<h4>AI weight of Protected</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>Blocked</strong> if Values Others:</li>
+</ul>
+
+<h3>Option 2: Tolerated</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>pre_sapients_allow</code></li>
+<li><strong>Policy flags:</strong> <code>pre_sapients_allow</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Intelligent animals are still just animals. They can safely be ignored.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Tolerated</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Country flag <em>"the_dominion"</em> is set</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has valid civic: <strong>Determined Exterminator</strong></li>
+  <li>Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li></ul></li>
+<li>Is not an Assimilator</li>
+</ul>
+
+<h4>AI weight of Tolerated</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x100)</strong> if Species class is <strong>Morphogenic</strong></li>
+</ul>
+
+<h3>Option 3: Hunted</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>pre_sapients_eat</code></li>
+<li><strong>Policy flags:</strong> <code>pre_sapients_eat</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>An animal without sapience can hardly be considered to be part of our empire, but perhaps they can help our growth in other ways... Pre-sapients living on our colonies will be used for food, slowly depleting their population.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Hunted</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li><em>Never</em></li>
+</ul>
+
+<h4>AI weight of Hunted</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Not:</strong> Has authority type <strong>Hive Mind</strong></li></ul></li>
+</ul>
+
+<h3>Option 4: Extermination</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>pre_sapients_purge</code></li>
+<li><strong>Policy flags:</strong> <code>pre_sapients_purge</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>All rights spring from the capacity for reason. An animal is just an animal, and an animal that stands in our way is just a pest. Pre-sapients living on our colonies will be purged</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Extermination</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Is a normal country</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li><strong>All of:</strong><ul>
+      <li>Has authority type <strong>Machine Intelligence</strong></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Has valid civic: <strong>Rogue Servitor</strong></li>
+        <li>Has valid civic: <strong>Driven Assimilator</strong></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Mentioned in this entry (7)</h2>
+
+<p>Other wiki entries whose IDs appear in this entry's conditions, effects or weights:</p>
+
+<h3>Civics (5)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_machine_terminator.html">Determined Exterminator</a> (<code>civic_machine_terminator</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_hive_devouring_swarm.html">Devouring Swarm</a> (<code>civic_hive_devouring_swarm</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_machine_assimilator.html">Driven Assimilator</a> (<code>civic_machine_assimilator</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.html">Fanatic Purifiers</a> (<code>civic_fanatic_purifiers</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_machine_servitor.html">Rogue Servitor</a> (<code>civic_machine_servitor</code>) - in: policy options</li>
+</ul>
+
+<h3>Authorities (2)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/authorities/auth_hive_mind.html">Hive Mind</a> (<code>auth_hive_mind</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.html">Machine Intelligence</a> (<code>auth_machine_intelligence</code>) - in: policy options</li>
+</ul>
+
+<h2>Set flags</h2>
+
+<ul>
+<li>found_presapients</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

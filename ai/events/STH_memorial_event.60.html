@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Memorial - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.60.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Memorial</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_memorial_event.60</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-memorial-event.html">Events &gt; STH_memorial_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_memorial_event&amp;selectedEvent=STH_memorial_event.60">https://www.stnewhorizons.org/events.html?namespace=STH_memorial_event&amp;selectedEvent=STH_memorial_event.60</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_memorial_event</code> (faction: generic, category: anomaly, 14 events)</li>
+<li><strong>Title:</strong> Memorial (text key <code>STH_memorial_event.60.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_memorial2</code> (<a href="https://www.stnewhorizons.org/pictures/memorial2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_memorial.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>More detailed scans of [From.GetName] have revealed the presence of what appears to be a memorial obelisk emitting neurogenic radiation.</p>
+
+<p>The device appears to be designed to impart memories from remorseful alien soldiers who participated in a massacre of civilians on the world several centuries prior. The following is inscribed across its base:</p>
+
+<p>'Words alone cannot convey the suffering.</p>
+
+<p>Words alone cannot prevent what happened here from happening again.</p>
+
+<p>Beyond words lies experience.</p>
+
+<p>Beyond experience lies truth.</p>
+
+<p>Make this truth your own.'</p>
+
+<p>The monument appears to be partially malfunctioning.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Add deposit: <strong>Faulty Tarakis Monument</strong></li>
+  <li>Remove modifier <strong>"Unexplained Nightmares"</strong></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Leave the monument alone.</li>
+<li>Repair the monument.</li>
+<li>Destroy the monument.</li>
+</ol>
+
+<h2>Option 1 of 3: Leave the monument alone.</h2>
+
+<p>Button text key: <code>STH_memorial_event.60.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Small Scaling Unity Reward: <strong>yes</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.70.html">STH_memorial_event.70</a> after 36000 days (random delay up to 18000 days)</li></ul></li>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.71.html">STH_memorial_event.71</a> after 36000 days (random delay up to 18000 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.70.html">Memorial</a> (<code>STH_memorial_event.70</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.71.html">Memorial</a> (<code>STH_memorial_event.71</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Repair the monument.</h2>
+
+<p>Button text key: <code>STH_memorial_event.60.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Energy Credits: Amount: at least 100</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Small Fixed Energy Cost: <strong>yes</strong></li>
+  <li>Medium Scaling Unity Reward: <strong>yes</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>85:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.80.html">STH_memorial_event.80</a> after 14 days (random delay up to 3 days)</li></ul></li>
+    <li><strong>15:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.81.html">STH_memorial_event.81</a> after 14 days (random delay up to 3 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.80.html">Memorial</a> (<code>STH_memorial_event.80</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.81.html">Memorial</a> (<code>STH_memorial_event.81</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Destroy the monument.</h2>
+
+<p>Button text key: <code>STH_memorial_event.60.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Energy Credits: Amount: at least 300</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Energy Credits -300</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>75:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.90.html">STH_memorial_event.90</a> after 14 days (random delay up to 3 days)</li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.91.html">STH_memorial_event.91</a> after 14 days (random delay up to 3 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.90.html">Memorial</a> (<code>STH_memorial_event.90</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.91.html">Memorial</a> (<code>STH_memorial_event.91</code>)</li>
+</ul>
+
+<h2>Triggers (6)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.70.html">Memorial</a> (<code>STH_memorial_event.70</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.71.html">Memorial</a> (<code>STH_memorial_event.71</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.80.html">Memorial</a> (<code>STH_memorial_event.80</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.81.html">Memorial</a> (<code>STH_memorial_event.81</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.90.html">Memorial</a> (<code>STH_memorial_event.90</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.91.html">Memorial</a> (<code>STH_memorial_event.91</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.60.html">Memorial</a> (<code>STH_memorial_event.60</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.60.html">Memorial</a> (<code>STH_memorial_event.60</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.70.html">Memorial</a> (<code>STH_memorial_event.70</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.71.html">Memorial</a> (<code>STH_memorial_event.71</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.80.html">Memorial</a> (<code>STH_memorial_event.80</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.81.html">Memorial</a> (<code>STH_memorial_event.81</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.90.html">Memorial</a> (<code>STH_memorial_event.90</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.91.html">Memorial</a> (<code>STH_memorial_event.91</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_memorial_event.100.html">Memorial</a> (<code>STH_memorial_event.100</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

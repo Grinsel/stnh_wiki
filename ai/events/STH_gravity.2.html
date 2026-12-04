@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Crashed ships detected - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gravity.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Crashed ships detected</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gravity.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gravity.html">Events &gt; STH_gravity</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gravity&amp;selectedEvent=STH_gravity.2">https://www.stnewhorizons.org/events.html?namespace=STH_gravity&amp;selectedEvent=STH_gravity.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gravity</code> (faction: generic, category: anomaly, 6 events)</li>
+<li><strong>Title:</strong> Crashed ships detected (text key <code>STH_gravity.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_gravity1</code> (<a href="https://www.stnewhorizons.org/pictures/gravity1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_gravity.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Arriving at the scene all of sudden a gravity well opens up directly below the [Root.GetName] pulling the ship violently towards it. By quickly venting plasma from the engines while at the same time increasing power to the impulse engines [Root.GetName] narrowly avoids getting sucked into the well.</p>
+
+<p>After escaping the pull of the gravity well [Root.GetName]'s sensors are able to detect a planet located in a pocket of subspace inside the gravity well. Sending a probe in to further explore the planet it is discovered that on its surface there are several alien vessels that most likely fell victim to the well and crashed there. However no life signs are detected coming from the vessels.</p>
+
+<p>We could explore the option of trying to lift the crashed alien ships up from the surface of the planet and exploit their resources and possible new technologies.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Let's explore lifting them.</li>
+<li>We should leave the dead in peace.</li>
+</ol>
+
+<h2>Option 1 of 2: Let's explore lifting them.</h2>
+
+<p>Button text key: <code>STH_gravity.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Crashed alien ships in gravity well</li>
+  <li>Owner: Root</li>
+  <li>Location: FROM</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: We should leave the dead in peace.</h2>
+
+<p>Button text key: <code>STH_gravity.2.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Small Scaling Unity Reward: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gravity.1.html"><code>STH_gravity.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gravity.1.html"><code>STH_gravity.1</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gravity.1.html"><code>STH_gravity.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gravity.2.html">Crashed ships detected</a> (<code>STH_gravity.2</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gravity.3.html">Our ship has crashed</a> (<code>STH_gravity.3</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

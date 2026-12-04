@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Zhat Vash - Mission Successful - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.14.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Zhat Vash - Mission Successful</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.14</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.14">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.14</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Zhat Vash - Mission Successful (text key <code>STH_admonition.14.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_androids</code> (<a href="https://www.stnewhorizons.org/pictures/androids.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Council, our operatives within [zhat_vash_sci_target_leader2_country.GetName] arranged a private 'meeting' with [zhat_vash_sci_target_leader2.GetName] where by they were successfully convinced that the this field of research is no longer healthy for them to continue with. Thanks to our advanced processes they will not remember the encounter and as an added bonus we managed to obtain useful intelligence and research from their databases.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"zhat_vash_sci_target_leader2"</em> is set</li></ul></li>
+  <li>Lose trait: <strong>Expertise: Synthetics</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Good News.</li>
+</ol>
+
+<h2>Option 1 of 1: Good News.</h2>
+
+<p>Button text key: <code>sth_good_news</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Add Stored Research:</strong><ul>
+  <li>Type: Society</li>
+  <li><code>amount = 100</code></li></ul></li>
+<li><strong>Target "zhat vash sci target country":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.15.html">STH_admonition.15</a> after 3 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.15.html">Scientist no longer interested in synthetic research</a> (<code>STH_admonition.15</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.13.html">Zhat Vash - Intelligence Report</a> (<code>STH_admonition.13</code>) - via option 1 "Send an operative.", option 2 "Send an operative.", option 3 "Send an operative."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.15.html">Scientist no longer interested in synthetic research</a> (<code>STH_admonition.15</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 22 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1.html"><code>STH_admonition.1</code></a>; this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1.html"><code>STH_admonition.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.2.html">The Admonition</a> (<code>STH_admonition.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.3.html">The Admonition</a> (<code>STH_admonition.3</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.4.html">The Admonition</a> (<code>STH_admonition.4</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.20.html">Zhat Vash - Intelligence Report</a> (<code>STH_admonition.20</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.10.html"><code>STH_admonition.10</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.11.html">Zhat Vash - Intelligence Report</a> (<code>STH_admonition.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.13.html">Zhat Vash - Intelligence Report</a> (<code>STH_admonition.13</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.14.html">Zhat Vash - Mission Successful</a> (<code>STH_admonition.14</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

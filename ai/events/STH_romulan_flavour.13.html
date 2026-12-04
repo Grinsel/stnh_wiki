@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Tal Shiar Trial - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.13.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Tal Shiar Trial</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_romulan_flavour.13</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-romulan-flavour.html">Events &gt; STH_romulan_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&amp;selectedEvent=STH_romulan_flavour.13">https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&amp;selectedEvent=STH_romulan_flavour.13</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_romulan_flavour</code> (faction: romulan, category: misc, 37 events)</li>
+<li><strong>Title:</strong> Tal Shiar Trial (text key <code>STH_romulan_flavour.13.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCourt</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCourt.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_romulan_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Captain [Root.GetLeaderName] is led swiftly into the briefing room. The room has been configured for a standard military tribunal, though the Tal Shiar operative on the raised central chair has no official military status.</p>
+
+<p>The operative gives her opening statement before an assembly of the senior crew, listing a range of apparently contradictory charges.</p>
+
+<p>Captain [Root.GetLeaderName] listens in silence for several minutes before finally being afforded the opportunity to reply.</p>
+
+<p>[officer.GetSheHeCap] methodically deconstructs the operative's accusations, but when asked to corroborate the information the crew offer conflicting reports. Taking a long look at [officer.GetHerHis] crew, Captain [Root.GetLeaderName]'s face draws tighter as [officer.GetSheHe] realises that [officer.GetSheHe] has been outmaneuvered. The Tal Shiar operative dismisses the audience and comes to speak to the Captain.</p>
+
+<p>'If this becomes public your career is over,' she declares. 'From now on, you report to us.'</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"officer"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>There is no other choice.</li>
+</ol>
+
+<h2>Option 1 of 1: There is no other choice.</h2>
+
+<p>Button text key: <code>STH_romulan_flavour.13.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Gain trait: <strong>Arrested Development</strong></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Tiny Fixed Unity Cost: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.11.html">Tal Shiar Investigation</a> (<code>STH_romulan_flavour.11</code>) - via option 1 "This is preposterous!"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.10.html"><code>STH_romulan_flavour.10</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.10.html"><code>STH_romulan_flavour.10</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.11.html">Tal Shiar Investigation</a> (<code>STH_romulan_flavour.11</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.14.html">Tal Shiar Investigation</a> (<code>STH_romulan_flavour.14</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.12.html">Tal Shiar Trial</a> (<code>STH_romulan_flavour.12</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.13.html">Tal Shiar Trial</a> (<code>STH_romulan_flavour.13</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.15.html">Tal Shiar Trial</a> (<code>STH_romulan_flavour.15</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.16.html">Tal Shiar Trial</a> (<code>STH_romulan_flavour.16</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

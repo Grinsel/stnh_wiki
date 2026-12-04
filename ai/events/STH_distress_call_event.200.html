@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Distress Call - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.200.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Distress Call</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_distress_call_event.200</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.html">Events &gt; STH_distress_call_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&amp;selectedEvent=STH_distress_call_event.200">https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&amp;selectedEvent=STH_distress_call_event.200</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_distress_call_event</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Distress Call (text key <code>STH_distress_call_event.200.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:distressLocation</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_spaceBackground</code> (<a href="https://www.stnewhorizons.org/pictures/spaceBackground.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_distress_call_event.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Arriving at the source of the distress call near [From.GetName], the [Root.GetFleetName] has come across a freighter in the [Root.Owner.Capital.GetName] Cargo Service.</p>
+
+<p>Answering the hail, the [Root.Owner.GetCaptainTitle] of the freighter apologises for the inconvenience and clarifies that the distress call was accidentally triggered by a crewman performing a diagnostic on the ship's communications array.</p>
+
+<p>While [Root.Owner.GetName] protocol is clear that such events should be followed up with an open channel 'all clear' broadcast, it is up to the discretion of individual [Root.Owner.GetCaptainTitle]s to decide how to administer such protocol breaches.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>It was an honest mistake.</li>
+<li>Impose a fine for violation of protocol.</li>
+</ol>
+
+<h2>Option 1 of 2: It was an honest mistake.</h2>
+
+<p>Button text key: <code>STH_distress_call_event.200.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Massive Fixed Influence Reward: <strong>yes</strong></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Unity</li>
+    <li><code>value = 6</code></li>
+    <li><code>min = 100</code></li>
+    <li><code>max = 500</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Impose a fine for violation of protocol.</h2>
+
+<p>Button text key: <code>STH_distress_call_event.200.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Medium Plus Fixed Energy Reward: <strong>yes</strong></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li><code>value = 6</code></li>
+    <li><code>min = 100</code></li>
+    <li><code>max = 1000</code></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

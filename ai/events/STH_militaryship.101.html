@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Diplomat Escort - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_militaryship.101.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Diplomat Escort</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_militaryship.101</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.html">Events &gt; STH_militaryship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.101">https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.101</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_militaryship</code> (faction: generic, category: misc, 92 events)</li>
+<li><strong>Title:</strong> Diplomat Escort (text key <code>STH_militaryship.101.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_military_ship_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have been contacted by our diplomatic contacts within the [militarymission_escort_country1.GetName] and [militarymission_escort_country2.GetName] who wish to meet to improve their relationship. They have asked us to mediate the event and expressed an interest in [militarymissionLeader1.GetName]'s assistance as a mediator, although they will accept another recommendation if we prefer. One of our diplomatic envoys [militarymissionEnvoy1.GetName] will represent our envoys during the mission. We must first report to [militarymission_escort_country1.GetName]'s homeworld to begin the discussions.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"militaryMission_diplomaticEscort_cooldown"</em> is set</li>
+<li>Diplomacy Missions: <strong>yes</strong></li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Hero: <strong>yes</strong></li>
+  <li>Is Stnh Commander: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Leader flag <em>"recentMilitaryMission"</em> is set</li></ul></li>
+<li><strong>For any owned ship where:</strong><ul>
+  <li>The leader exists</li>
+  <li><strong>The leader:</strong><ul>
+    <li>Is Hero: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Leader flag <em>"recentDiplomaticMission"</em> is set</li></ul></li></ul></li>
+<li><strong>For any neighboring country where:</strong><ul>
+  <li>Is a normal country OR Is Minor Country:</li>
+  <li><strong>Not:</strong> Is at war with The root scope</li>
+  <li><strong>The capital planet:</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li>Has Access Fleet: Root</li></ul></li></ul></li></ul></li>
+<li><strong>For any neighboring country where:</strong><ul>
+  <li>Country type is <strong>Fail text</strong> OR Is Minor Country:</li>
+  <li><strong>Not:</strong> Is at war with The root scope</li>
+  <li><strong>Not:</strong> Country flag <em>"temp_militarymission1"</em> is set</li>
+  <li><strong>The capital planet:</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li>Has Access Fleet: Root</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "STH_militaryship.101 - test"</em></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li>Is Hero: <strong>yes</strong></li>
+      <li>Has Total Skill: at least 1</li></ul></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the ruler</li>
+      <li>Leader Class: Official</li></ul></li></ul></li>
+  <li>Remember this as target <em>"militarymissionLeader1"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader Class: Envoy</li></ul></li>
+  <li>Remember this as target <em>"militarymissionEnvoy1"</em></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>The leader exists</li>
+    <li><strong>The leader:</strong><ul>
+      <li>Is the same as Target "militarymissionLeader1"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"militarymissionFleet1"</em></li></ul></li>
+<li><strong>Random Neighbor Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has communications with The root scope</li>
+    <li>Country type is <strong>Fail text</strong> OR Is Minor Country:</li>
+    <li>Is not an Assimilator</li>
+    <li>Is Infester: <strong>no</strong></li>
+    <li><strong>Not:</strong> Is at war with The root scope</li>
+    <li>The capital planet exists</li>
+    <li><strong>The capital planet:</strong><ul>
+      <li><strong>The star system:</strong><ul>
+        <li>Has Access Fleet: Root</li></ul></li></ul></li></ul></li>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Remember this as target <em>"militarymission_escort_target1"</em></li></ul></li>
+  <li>Remember this as target <em>"militarymission_escort_country1"</em></li>
+  <li>Set country flag <em>"temp_militarymission1"</em> (10 days)</li>
+  <li>Set country flag <em>"militarymission_escort_country1"</em> (800 days)</li></ul></li>
+<li><strong>Random Neighbor Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has communications with The root scope</li>
+    <li>Country type is <strong>Fail text</strong> OR Is Minor Country:</li>
+    <li><strong>Not:</strong> Is at war with The root scope</li>
+    <li>Is not an Assimilator</li>
+    <li>Is Infester: <strong>no</strong></li>
+    <li><strong>Not:</strong> Country flag <em>"temp_militarymission1"</em> is set</li>
+    <li>The capital planet exists</li>
+    <li><strong>The capital planet:</strong><ul>
+      <li><strong>The star system:</strong><ul>
+        <li>Has Access Fleet: Root</li></ul></li></ul></li></ul></li>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Remember this as target <em>"militarymission_escort_target2"</em></li></ul></li>
+  <li>Remember this as target <em>"militarymission_escort_country2"</em></li>
+  <li>Set country flag <em>"militarymission_escort_country2"</em> (800 days)</li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Accept the mission.</li>
+<li>Send the Flagship.</li>
+<li>Send the Flagship.</li>
+<li>Send the Flagship.</li>
+<li>Reject the mission.</li>
+</ol>
+
+<h2>Option 1 of 5: Accept the mission.</h2>
+
+<p>Button text key: <code>STH_hero_mission.101.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Diplomatic Conference</li>
+  <li>Location: Event Target:Militarymission Escort Target1</li>
+  <li>Owner: Root</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "militarymissionLeader1":</strong><ul>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: RecentMilitaryMission</li>
+      <li><code>days = 720</code></li></ul></li></ul></li></ul></li>
+<li>Set country flag <em>"militaryMission_diplomaticEscort_cooldown"</em> (720 days)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>militaryMission_diplomaticEscort_cooldown</code>, <code>recentMilitaryMission</code></p>
+
+<h2>Option 2 of 5: Send the Flagship.</h2>
+
+<p>Button text key: <code>STH_hero_mission.101.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Has trait <strong>Hero</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Diplomatic Conference</li>
+  <li>Location: Event Target:Militarymission Escort Target1</li>
+  <li>Owner: Root</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "militarymissionLeader1":</strong><ul>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: RecentMilitaryMission</li>
+      <li><code>days = 720</code></li></ul></li></ul></li></ul></li>
+<li>Set country flag <em>"militaryMission_diplomaticEscort_cooldown"</em> (720 days)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>militaryMission_diplomaticEscort_cooldown</code>, <code>recentMilitaryMission</code></p>
+
+<h2>Option 3 of 5: Send the Flagship.</h2>
+
+<p>Button text key: <code>STH_hero_mission.101.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Has trait <strong>Elite Admiral</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Diplomatic Conference</li>
+  <li>Location: Event Target:Militarymission Escort Target1</li>
+  <li>Owner: Root</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "militarymissionLeader1":</strong><ul>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: RecentMilitaryMission</li>
+      <li><code>days = 720</code></li></ul></li></ul></li></ul></li>
+<li>Set country flag <em>"militaryMission_diplomaticEscort_cooldown"</em> (720 days)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>militaryMission_diplomaticEscort_cooldown</code>, <code>recentMilitaryMission</code></p>
+
+<h2>Option 4 of 5: Send the Flagship.</h2>
+
+<p>Button text key: <code>STH_hero_mission.101.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Has trait <strong>Legendary Admiral</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Diplomatic Conference</li>
+  <li>Location: Event Target:Militarymission Escort Target1</li>
+  <li>Owner: Root</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "militarymissionLeader1":</strong><ul>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: RecentMilitaryMission</li>
+      <li><code>days = 720</code></li></ul></li></ul></li></ul></li>
+<li>Set country flag <em>"militaryMission_diplomaticEscort_cooldown"</em> (720 days)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>militaryMission_diplomaticEscort_cooldown</code>, <code>recentMilitaryMission</code></p>
+
+<h2>Option 5 of 5: Reject the mission.</h2>
+
+<p>Button text key: <code>STH_hero_mission.101.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Tiny Fixed Influence Cost: <strong>yes</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"militaryMission_diplomaticEscort_cooldown"</em> (900 days)</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>militaryMission_diplomaticEscort_cooldown</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.100.html"><code>STH_militaryship.100</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 16 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.100.html"><code>STH_militaryship.100</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.100.html"><code>STH_militaryship.100</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.101.html">Diplomat Escort</a> (<code>STH_militaryship.101</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>militaryMission_diplomaticEscort_cooldown</code>, <code>militarymission_escort_country1</code>, <code>militarymission_escort_country2</code>, <code>recentMilitaryMission</code>, <code>temp_militarymission1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

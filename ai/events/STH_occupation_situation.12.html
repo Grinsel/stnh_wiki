@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Occupation - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.12.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Occupation</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_occupation_situation.12</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.html">Events &gt; STH_occupation_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.12">https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.12</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_occupation_situation</code> (faction: dominion, category: misc, 95 events)</li>
+<li><strong>Title:</strong> The Occupation (text key <code>STH_occupation_situation.12.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>dominion_room</code> (<a href="https://www.stnewhorizons.org/pictures/dominion_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_occupation_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our acquisition of the Bajoran world has opened up new possibilities and new opportunities for us, but I put it to you that we cannot achieve these goals unless we fully occupy the planet with a fully armed military presence.</p>
+
+<p>This occupation will help ensure that the Bajorans continue to serve the needs of our people, and of course our troops will play their part in aiding our Bajoran friends.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Cardassian Bajoran Occupation Available: <strong>yes</strong></li>
+<li>Bajoran Occupation Can Start Situation: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+  <li>Remember this as target <em>"bajor_target"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has trait <strong>Cardassian Prefect</strong></li></ul></li>
+  <li>Remember this as target <em>"bajoran_occupation_prefect"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Order the Occupation of Bajor.</li>
+<li>Reject the Plan.</li>
+</ol>
+
+<h2>Option 1 of 2: Order the Occupation of Bajor.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.12.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Target "bajoran republic" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.2003.html">STH_occupation_situation.2003</a> after 2 days</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.13.html">STH_occupation_situation.13</a> after 5 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 25</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.13.html">Cardassian Occupation Begins</a> (<code>STH_occupation_situation.13</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.2003.html"><code>STH_occupation_situation.2003</code></a></li>
+</ul>
+
+<h2>Option 2 of 2: Reject the Plan.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.12.b</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.html">A Prefect for Bajor</a> (<code>STH_occupation_situation.11</code>) - via option 1 "Appoint [prefect_candidate_01.GetName].", option 2 "Appoint [prefect_candidate_02.GetName].", option 3 "Appoint [prefect_candidate_03.GetName].", option 4 "Appoint [prefect_candidate_04.GetName]."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.13.html">Cardassian Occupation Begins</a> (<code>STH_occupation_situation.13</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.2003.html"><code>STH_occupation_situation.2003</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 65 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.html">Time to put the Bajoran's to Work</a> (<code>STH_occupation_situation.3</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.html">Time to put the Bajoran's to Work</a> (<code>STH_occupation_situation.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.html">A Prefect for Bajor</a> (<code>STH_occupation_situation.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.12.html">The Occupation</a> (<code>STH_occupation_situation.12</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

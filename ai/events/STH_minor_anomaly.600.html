@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>One Small Step - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.600.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>One Small Step</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_minor_anomaly.600</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-minor-anomaly.html">Events &gt; STH_minor_anomaly</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&amp;selectedEvent=STH_minor_anomaly.600">https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&amp;selectedEvent=STH_minor_anomaly.600</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_minor_anomaly</code> (faction: generic, category: anomaly, 43 events)</li>
+<li><strong>Title:</strong> One Small Step (text key <code>STH_minor_anomaly.600.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_planet_landing</code> (<a href="https://www.stnewhorizons.org/pictures/planet_landing.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_minor_events.txt</code></li>
+</ul>
+
+<h2>Description (6 variants)</h2>
+
+<p>The event text has 6 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 6</h2>
+
+<p>When the first explorers from Earth reached the red planet, Mars, efforts focused on the seemingly impossible task of taming the planet, with little time to reflect on the achievement of reaching Mars.</p>
+
+<p>Our scientists have now uncovered the potential location for one of those early, if not the earliest location of humanity's first touchdown on Mars.</p>
+
+<h2>Description variant 2 of 6</h2>
+
+<p>The moon has long hung bright and clear over the night skies of Earth's inhabitants. Ancient and full of mystery and promise, it has been a test of all humanity could accomplish. Today it looks very different, as much a hub for humanity as Earth itself, but our scientists have uncovered a potential site great historical importance, the location of one of the earliest Apollo missions.</p>
+
+<h2>Description variant 3 of 6</h2>
+
+<p>When early astronomers first saw clear pictures of the surface of Titan, its potential as an off-world colony became clear. Warp flight and the prospects of colonising planets in Alpha Centauri and Terra Nova meant that Titan was reduced to small colony research and training facility. Yet the memory of the journey to Titan and the efforts of Shango X-2 remain a key part of humanity's legend. Our Science Institute now believes it has found the location of one of these early landing sites.</p>
+
+<h2>Description variant 4 of 6</h2>
+
+<p>Our dark twin has hung over the skies of Romulus since our ancestors first landed on the shores of Romulus after traveling across the stars since then we have conquered and mastered the harsh nature of Remus, bending it and its population to the Empire's mighty will.</p>
+
+<p>Our historians have discovered the location of our first landing on Remus and have asked us to investigate as a reminder of how far the Star Empire has come and the site of our first triumph.</p>
+
+<h2>Description variant 5 of 6</h2>
+
+<p>Praxis, the great challenge, a new battleground for warriors to prove themselves whilst the ancient Great Houses raced for the glory of being the first house to put a Klingon on the surface of another world.</p>
+
+<p>Now is the time to uncover the glory of that momentous moment for the honour of all Klingons.</p>
+
+<h2>Description variant 6 of 6</h2>
+
+<p>From the earliest days of space flight for our empire, our ancient explorers set their eyes on landing on [From.GetName], hoovering tantalizingly close to our homeworld, just within touching distance. It became a goal for our early ventures off the surface of [From.Owner.capital_scope.GetName].</p>
+
+<p>Now are scientists have found a site of historical importance, the location where the first of our species landed on an offworld site.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this globally as target <em>"landing_flag_planet"</em></li></ul></li>
+<li><strong>The leader:</strong><ul>
+  <li>+200 Add Experience</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Send in a dig team.</li>
+<li>Leave the past, in the past.</li>
+</ol>
+
+<h2>Option 1 of 2: Send in a dig team.</h2>
+
+<p>Button text key: <code>STH_minor_anomaly.600.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Create Archaeological Site: First Landing Site</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Leave the past, in the past.</h2>
+
+<p>Button text key: <code>STH_minor_anomaly.600.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Very Small Scaling Research Reward:</strong><ul>
+    <li>Research Type: Physics Research</li></ul></li>
+  <li><strong>Very Small Scaling Research Reward:</strong><ul>
+    <li>Research Type: Society Research</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

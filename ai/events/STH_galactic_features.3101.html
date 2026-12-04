@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Leader injured by Mugato - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3101.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Leader injured by Mugato</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3101</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3101">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3101</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Leader injured by Mugato (text key <code>STH_galactic_features.3101.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_mugato</code> (<a href="https://www.stnewhorizons.org/pictures/mugato.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The plan to round up the wild Mugato has gone terribly wrong, the beasts were not willing to go quietly and an effort to capture the animals [mugato_leader.GetName] was struck by one of them and severly wounded. Medical teams were able to save their life.</p>
+
+<p>Our only remaining option is to send in the army to secure the area.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is player-controlled</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"mugato_leader"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Mugato World Planet</li></ul></li>
+  <li>Remember this as target <em>"mugato_world_planet"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Send in the military.</li>
+<li>Leave the Mugato.</li>
+</ol>
+
+<h2>Option 1 of 2: Send in the military.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3101.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 500</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>-150 Add Experience</li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong></li>
+    <li><strong>25:</strong><ul>
+      <li>Gain trait: <strong>Maimed</strong></li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li>Gain trait: <strong>Post-traumatic Stress</strong></li></ul></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Large Fixed Energy Cost: <strong>yes</strong></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Mugato, Gumatu</li>
+    <li>Location: Event Target:Mugato World Planet</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Leave the Mugato.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3101.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>-150 Add Experience</li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong></li>
+    <li><strong>25:</strong><ul>
+      <li>Gain trait: <strong>Maimed</strong></li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li>Gain trait: <strong>Post-traumatic Stress</strong></li></ul></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Mugato World Planet</li></ul></li></ul></li>
+    <li>Add deposit: <strong>Mugato</strong></li>
+    <li>Apply modifier <strong>"Wild Mugato"</strong> for 2000 days</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_fix.266 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_fix.266.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_fix.266</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_fix.266</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-fix.html">Events &gt; STH_fix</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_fix&amp;selectedEvent=STH_fix.266">https://www.stnewhorizons.org/events.html?namespace=STH_fix&amp;selectedEvent=STH_fix.266</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_fix</code> (faction: generic, category: misc, 241 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_fixes.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Any Situation:</strong><ul>
+  <li>Is Situation Type: Klingon Civil War.</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: Klingon Civil War.</li></ul></li>
+  <li>Set Situation Locked: <strong>no</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"redemption_event_gowron_suggestion"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"redemption_event_duras_suggestion"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.37.html">STH_redemption.37</a> after 1 days</li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.37.html">Time to Decide</a> (<code>STH_redemption.37</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 26 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.266.html"><code>STH_fix.266</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.266.html"><code>STH_fix.266</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.37.html">Time to Decide</a> (<code>STH_redemption.37</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.39.html">The Arbiter Has Spoken</a> (<code>STH_redemption.39</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.40.html">Gowron the Heir to the Empire</a> (<code>STH_redemption.40</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.41.html">Duras Heir to the Empire</a> (<code>STH_redemption.41</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.24.html">Explosion Rocks the Chamber!</a> (<code>STH_redemption.24</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.26.html">No Evidence Found</a> (<code>STH_redemption.26</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.29.html">Duras finds K'Ehleyr alone</a> (<code>STH_redemption.29</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.30.html">Right of Vengance</a> (<code>STH_redemption.30</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.32.html">Duras Emerges Victorious</a> (<code>STH_redemption.32</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.38.html">Time to Decide</a> (<code>STH_redemption.38</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.22.html">The Klingon Succession Crisis</a> (<code>STH_redemption.22</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.25.html">Investigate the Bombing</a> (<code>STH_redemption.25</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.34.html">Bomb Explodes</a> (<code>STH_redemption.34</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.35.html">Bomb Explodes at UFP-Klingon Conference</a> (<code>STH_redemption.35</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.28.html">Evidence against Duras</a> (<code>STH_redemption.28</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.31.html">Worf Emerges Victorious</a> (<code>STH_redemption.31</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.33.html">Discommendation</a> (<code>STH_redemption.33</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.20.html">The Klingon Succession Crisis</a> (<code>STH_redemption.20</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.21.html">The Klingon Succession Crisis</a> (<code>STH_redemption.21</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.36.html">Duras Dead</a> (<code>STH_redemption.36</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.27.html">Evidence Found</a> (<code>STH_redemption.27</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.42.html">Duras Heir to the Empire</a> (<code>STH_redemption.42</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.56.html">Klingon Civil War</a> (<code>STH_redemption.56</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.57.html">Klingon Empire Decends into Civil War</a> (<code>STH_redemption.57</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.58.html">Klingon Empire Decends into Civil War</a> (<code>STH_redemption.58</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_united_earth_story.1000 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_united_earth_story.1000</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_united_earth_story.1000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.html">Events &gt; STH_united_earth_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&amp;selectedEvent=STH_united_earth_story.1000">https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&amp;selectedEvent=STH_united_earth_story.1000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_united_earth_story</code> (faction: federation, category: story, 97 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Source file:</strong> <code>STH_united_earth_story_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Sth Lore Map: <strong>yes</strong></li>
+  <li><strong>Any Galaxy Planet:</strong><ul>
+    <li>Has Carrier Flag: North Star</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Star flag <em>"north_star_system"</em> is set</li></ul></li>
+    <li>Remove star flag <em>"event_sealed"</em></li>
+    <li>Remove modifier <strong>"Sealed System"</strong></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1002.html">STH_united_earth_story.1002</a> after 3 days</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Set Spawn System Batch: Begin</li>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Xindus Azati</li></ul></li>
+    <li><strong>Spawn System:</strong><ul>
+      <li>Min Distance: at least 10</li>
+      <li>Max Distance: at most 15</li>
+      <li>Initializer: Northstar System Event Spawn</li></ul></li></ul></li>
+  <li>Set Spawn System Batch: End</li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1002.html"><code>STH_united_earth_story.1002</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1000.html"><code>STH_united_earth_story.1000</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1000.html"><code>STH_united_earth_story.1000</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1002.html"><code>STH_united_earth_story.1002</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.88.html">The Expanse</a> (<code>STH_united_earth_story.88</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.96.html"><code>STH_united_earth_story.96</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

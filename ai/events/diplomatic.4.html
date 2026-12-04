@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Commander Insults the [From.GetSpeciesNamePlural] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/diplomatic.4.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Commander Insults the [From.GetSpeciesNamePlural]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>diplomatic.4</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/diplomatic.html">Events &gt; diplomatic</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=diplomatic&amp;selectedEvent=diplomatic.4">https://www.stnewhorizons.org/events.html?namespace=diplomatic&amp;selectedEvent=diplomatic.4</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>diplomatic</code> (faction: generic, category: diplomacy, 34 events)</li>
+<li><strong>Title:</strong> Commander Insults the [From.GetSpeciesNamePlural] (text key <code>diplomatic.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:broadcasted_insult_fleet</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_throne_room</code> (<a href="https://www.stnewhorizons.org/pictures/throne_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>diplomatic_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Although few among us enjoy spending time around [From.GetSpeciesNamePluralInsult], or xenos in general, most of us try to avoid announcing our distaste at inopportune times. Commander [broadcasted_insult_leader.GetName] has apparently discarded all such concerns when broadcasting a vicious diatribe about the [From.GetSpeciesName] people while traveling [From.GetAdj] space. The list of claims about their inferior nature had made for acceptable small talk on [Root.GetHomeWorldName], but has caused a diplomatic incident with the locals.</p>
+
+<p>[broadcasted_insult_leader.GetName] has apologized privately, claiming to have been annoyed listening to a local radio channel. The [From.GetAdj] government are calling for the offender to be executed and want [broadcasted_insult_leader.GetHimHer] extracted to [From.GetHomeWorldName].</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>One life is a small price to settle a dispute among millions.</li>
+<li>We won't hand over one of our own for the xenos to slaughter!</li>
+</ol>
+
+<h2>Option 1 of 2: One life is a small price to settle a dispute among millions.</h2>
+
+<p>Button text key: <code>diplomatic.4.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/diplomatic.6.html">diplomatic.6</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.6.html">[From.GetName] Extradites Commander</a> (<code>diplomatic.6</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: We won't hand over one of our own for the xenos to slaughter!</h2>
+
+<p>Button text key: <code>diplomatic.4.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_insult"</em> towards FROM</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/diplomatic.7.html">diplomatic.7</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.7.html">[From.GetName] Defends Commander</a> (<code>diplomatic.7</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.2.html">[From.From.Owner.GetAdj] Commander Insults Us</a> (<code>diplomatic.2</code>) - via option 2 "[broadcasted_insult_leader.GetName] must be brought to us and put to death!"</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.6.html">[From.GetName] Extradites Commander</a> (<code>diplomatic.6</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/diplomatic.7.html">[From.GetName] Defends Commander</a> (<code>diplomatic.7</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1.html"><code>diplomatic.1</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.1.html"><code>diplomatic.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.2.html">[From.From.Owner.GetAdj] Commander Insults Us</a> (<code>diplomatic.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.3.html">Commander Insults the [From.GetSpeciesNamePlural]</a> (<code>diplomatic.3</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.4.html">Commander Insults the [From.GetSpeciesNamePlural]</a> (<code>diplomatic.4</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.5.html">[From.GetName] Retires Commander</a> (<code>diplomatic.5</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.7.html">[From.GetName] Defends Commander</a> (<code>diplomatic.7</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/diplomatic.6.html">[From.GetName] Extradites Commander</a> (<code>diplomatic.6</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

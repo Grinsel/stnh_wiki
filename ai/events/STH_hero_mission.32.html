@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Lost Contact with Colony - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Lost Contact with Colony</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mission.32</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mission.html">Events &gt; STH_hero_mission</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&amp;selectedEvent=STH_hero_mission.32">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&amp;selectedEvent=STH_hero_mission.32</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mission</code> (faction: generic, category: misc, 26 events)</li>
+<li><strong>Title:</strong> Lost Contact with Colony (text key <code>STH_hero_mission.32.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Location scope:</strong> <code>event_target:nooniensoong_planet_selected</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_crystalline_entity</code> (<a href="https://www.stnewhorizons.org/pictures/crystalline_entity.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mission_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our colony world of [nooniensoong_planet_selected.GetName] has gone dark, but the last comms from them was concerning, with reports of a mysterious object in the sky attacking the colony and laying waste to the people on the planet.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader flag <em>"nooniensoong"</em> is set</li></ul></li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li><strong>The planet:</strong><ul>
+    <li>Has Carrier Flag: Nooniensoong Planet Selected</li></ul></li>
+  <li>The leader exists</li>
+  <li><strong>The leader:</strong><ul>
+    <li>Leader flag <em>"nooniensoong"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"nooniensoong"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"nooniensoong"</em></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Nooniensoong Planet Selected</li></ul></li></ul></li>
+  <li>Remember this globally as target <em>"nooniensoong_planet_selected"</em></li>
+  <li>+90 Add Planet Devastation</li>
+  <li><strong>Every Owned Pop Group:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>80:</strong><ul>
+        <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+      <li><strong>20:</strong></li></ul></li></ul></li>
+  <li>Create Crystal Country: <strong>yes</strong></li>
+  <li><strong>Target "crystal country":</strong><ul>
+    <li>Set country flag <em>"omicron_theta_entity"</em></li>
+    <li><strong>Set Faction Hostility:</strong><ul>
+      <li>Become hostile towards yes</li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Crystalline Entity</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Transfer ownership to: Target "crystal country"</li>
+        <li>Set fleet flag <em>"omicron_theta_entity"</em></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: NAME Crystal Nidus</li>
+          <li>Design: NAME Crystal Nidus</li></ul></li>
+        <li><strong>Set Location:</strong><ul>
+          <li><strong>Target:</strong> event_target:nooniensoong_planet_selected</li>
+          <li>+40 Distance</li>
+          <li>+0 Angle</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Investigate Colony.</li>
+<li>Soong brought this on himself.</li>
+</ol>
+
+<h2>Option 1 of 2: Investigate Colony.</h2>
+
+<p>Button text key: <code>STH_hero_mission.32.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"nooniensoong"</em> is set</li></ul></li>
+  <li>Exile leader as: nooniensoong</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate Dr Soong's Work</li>
+  <li>Location: Event Target:Nooniensoong Planet Selected</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>Blocked</strong> if Is Evil Earth Empire:</li>
+<li><strong>More likely (x1000)</strong> if Canon Mode Activated:</li>
+</ul>
+
+<h2>Option 2 of 2: Soong brought this on himself.</h2>
+
+<p>Button text key: <code>STH_hero_mission.32.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"nooniensoong"</em> is set</li></ul></li>
+  <li>Exile leader as: nooniensoong</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.31.html">Android Research</a> (<code>STH_hero_mission.31</code>) - via option 1 "Focus on incorporating Emotions.", option 2 "Focus on imbuing with wonder for humanity.", option 3 "Focus on creating a basic model."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.31.html">Android Research</a> (<code>STH_hero_mission.31</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.31.html">Android Research</a> (<code>STH_hero_mission.31</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.html">Lost Contact with Colony</a> (<code>STH_hero_mission.32</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>omicron_theta_entity</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

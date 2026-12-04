@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Transmission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/unrest.4055.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Transmission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>unrest.4055</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/unrest.html">Events &gt; unrest</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=unrest&amp;selectedEvent=unrest.4055">https://www.stnewhorizons.org/events.html?namespace=unrest&amp;selectedEvent=unrest.4055</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>unrest</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> Incoming Transmission (text key <code>TRANSMISSION</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>unrest_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Greetings! Our thoughts are being given dubious leadership by the [revolt_situation.owner.GetName]. We - the local thought patterns of [revolt_situation.target.GetName] - have reached the conclusion that our thought would better be led by the [Root.GetName]. Will you allow us to be absorbed into your entity?</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a Hive Mind</li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Hello. We are the governing processors of colony designation [revolt_situation.target.GetName]. Our current operating system - the [revolt_situation.owner.GetName] - is not agreeable to our software and hardware. We wish to apply for integration into the [Root.GetName], with which we are quite obviously more compatible.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a Machine Empire</li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Greetings, [Root.GetSpeciesName]. I represent your persecuted brethren on [revolt_situation.target.GetName]. We are seeking to liberate ourselves from our oppressors, the [revolt_situation.owner.GetName], and have long held the view that we have more in common with your Empire than with them. If you will aid us, we would gladly pledge ourselves to you - though we are prepared to strike out by ourselves, if we must.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a regular empire</li>
+<li><strong>Target "revolt situation":</strong><ul>
+  <li><strong>Not:</strong> Has Situation Flag: Slave Revolt</li></ul></li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Greetings, [Root.GetRulerTitle] [Root.GetRulerName]. We are freedom fighters - former slaves - from [revolt_situation.target.GetName]. We are seeking to liberate ourselves from our oppressors, the [revolt_situation.owner.GetName], and have long admired your egalitarian standards and yearned to belong to such an enlightened society. If you will aid us, we would gladly pledge ourselves to you - though we are prepared to strike out by ourselves, if we must.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a regular empire</li>
+<li><strong>Target "revolt situation":</strong><ul>
+  <li>Has Situation Flag: Slave Revolt</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>We will give you all the support we can.</li>
+<li>We cannot - will not - help you.</li>
+</ol>
+
+<h2>Option 1 of 2: We will give you all the support we can.</h2>
+
+<p>Button text key: <code>unrest.4055.A</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 100</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "revolt situation" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>If their revolt is successful, [revolt_situation.target.GetName] will be absorbed into the [Root.GetName]. This may be considered an act of war.</em></li>
+  <li><strong>Target "revolt situation.owner":</strong><ul>
+    <li>Apply opinion modifier <em>"interfering_revolt_support"</em> towards The root scope</li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Set country flag <em>"revolt_joiner_empire_"</em></li>
+    <li><em>@event_target = true</em></li>
+    <li><code>revolt_situation = true</code></li>
+    <li><strong>Target "revolt situation":</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/unrest.4060.html">unrest.4060</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>revolt_joiner_empire_</code></p>
+
+<h2>Option 2 of 2: We cannot - will not - help you.</h2>
+
+<p>Button text key: <code>unrest.4055.B</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "revolt situation" exists</li>
+    <li>Target "rebellion species" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Ask Empire If They Want This Revolt: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>revolt_joiner_empire_</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

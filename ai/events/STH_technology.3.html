@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_technology.3 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_technology.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_technology.3</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_technology.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-technology.html">Events &gt; STH_technology</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.3">https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_technology</code> (faction: generic, category: misc, 97 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_technology_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Earth Or Ufp Story Empire: <strong>yes</strong></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"decision_tech_engineering_03507"</em> is set</li>
+  <li>Country flag <em>"decision_tech_engineering_03505"</em> is set</li>
+  <li>Country flag <em>"decision_tech_engineering_03508"</em> is set</li>
+  <li>Country flag <em>"decision_tech_engineering_12508"</em> is set</li>
+  <li>Country flag <em>"decision_tech_engineering_22321"</em> is set</li>
+  <li>Country flag <em>"decision_tech_engineering_03525"</em> is set</li>
+  <li>Country flag <em>"decision_tech_engineering_03526"</em> is set</li>
+  <li>Country flag <em>"decision_tech_physics_holodeck_26"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Light Cruiser Advanced Prototype</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_engineering_03507"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1200.html">STH_technology.1200</a> after 2 days</li>
+  <li>Set country flag <em>"decision_tech_engineering_03507"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Long-Range Explorer Advanced Prototype</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_engineering_03505"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1201.html">STH_technology.1201</a> after 2 days</li>
+  <li>Set country flag <em>"decision_tech_engineering_03505"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Multi-Mission Cruiser Advanced Prototype</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_engineering_03508"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1202.html">STH_technology.1202</a> after 2 days</li>
+  <li>Set country flag <em>"decision_tech_engineering_03508"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Ares Project</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_engineering_12508"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1203.html">STH_technology.1203</a> after 2 days</li>
+  <li>Set country flag <em>"decision_tech_engineering_12508"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Advanced Cruiser Prototype</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_engineering_22321"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1204.html">STH_technology.1204</a> after 2 days</li>
+  <li>Set country flag <em>"decision_tech_engineering_22321"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Advanced Exploration Cruiser Prototype</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_engineering_03525"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1205.html">STH_technology.1205</a> after 2 days</li>
+  <li>Set country flag <em>"decision_tech_engineering_03525"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Advanced Heavy Escort Prototype</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_engineering_03526"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1206.html">STH_technology.1206</a> after 2 days</li>
+  <li>Set country flag <em>"decision_tech_engineering_03526"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Holodeck</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_physics_holodeck_26"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1500.html">STH_technology.1500</a> after 2 days</li>
+  <li>Set country flag <em>"decision_tech_physics_holodeck_26"</em></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_three_month_tech_check</code></li>
+</ul>
+
+<h2>Triggers (8)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1200.html">Light Cruiser Prototype</a> (<code>STH_technology.1200</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1201.html">Long-Range Explorer Prototype</a> (<code>STH_technology.1201</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1202.html">Multi-Mission Vessel Prototype</a> (<code>STH_technology.1202</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1203.html">Heavy Cruiser Prototype</a> (<code>STH_technology.1203</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1204.html">Advanced Cruiser Prototype</a> (<code>STH_technology.1204</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1205.html">Exploration Cruiser Prototype</a> (<code>STH_technology.1205</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1206.html">Heavy Escort Prototype</a> (<code>STH_technology.1206</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1500.html"><code>STH_technology.1500</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.3.html"><code>STH_technology.3</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.3.html"><code>STH_technology.3</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1200.html">Light Cruiser Prototype</a> (<code>STH_technology.1200</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1201.html">Long-Range Explorer Prototype</a> (<code>STH_technology.1201</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1202.html">Multi-Mission Vessel Prototype</a> (<code>STH_technology.1202</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1203.html">Heavy Cruiser Prototype</a> (<code>STH_technology.1203</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1204.html">Advanced Cruiser Prototype</a> (<code>STH_technology.1204</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1205.html">Exploration Cruiser Prototype</a> (<code>STH_technology.1205</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1206.html">Heavy Escort Prototype</a> (<code>STH_technology.1206</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1500.html"><code>STH_technology.1500</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1501.html">Virtuoso</a> (<code>STH_technology.1501</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>decision_tech_engineering_03505</code>, <code>decision_tech_engineering_03507</code>, <code>decision_tech_engineering_03508</code>, <code>decision_tech_engineering_03525</code>, <code>decision_tech_engineering_03526</code>, <code>decision_tech_engineering_12508</code>, <code>decision_tech_engineering_22321</code>, <code>decision_tech_physics_holodeck_26</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

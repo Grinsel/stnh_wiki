@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_tng_mu.12 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.12.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_tng_mu.12</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tng_mu.12</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tng-mu.html">Events &gt; STH_tng_mu</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tng_mu&amp;selectedEvent=STH_tng_mu.12">https://www.stnewhorizons.org/events.html?namespace=STH_tng_mu&amp;selectedEvent=STH_tng_mu.12</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tng_mu</code> (faction: generic, category: misc, 12 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_tng_mu_scenario_mechanics.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Tng Era Mirror Scenario: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set Tng Mu Era Contacts: <strong>yes</strong></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"terran_empire"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Te Starting Planets: <strong>yes</strong></li>
+    <li>Set Terran Starting Fleet: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"romulan_republic"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Rom Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"coalition_of_hope"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Coh Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Kdf Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Mu Cardassian Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"vidiian_sodality"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Vid Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Dominion Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Borg Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"krenim_imperium"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Krenim Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"tholian_assembly"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Tholian Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"ferengi_alliance"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Ferengi Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Bajoran Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"talarian_republic"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Talar Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"kazon_sects"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Kazon Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"trabe_alliance"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Trabe Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"breen_confederacy"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Breen Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"malon_sanctity"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Malon Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"hirogen_hunters"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Hirogen Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"sona_command"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Sona Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"nyberrite_alliance"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Nyberon Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"pralor_auxiliary"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Pralor Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"cravic_imperative"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Cravic Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"tzenkethi_coalition"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Tzen Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Country flag <em>"kzinti_empire"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Create Kzin Starting Planets: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Name:</li>
+    <li>Species: Owner Species</li>
+    <li>Class: Scientist</li>
+    <li>Skill:</li></ul></li>
+  <li><em>Log: "countries updated to MU TNG"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.9.html">sth_start.9</a></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Significant Country: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Apply modifier <strong>"TNG Era Major Empire"</strong> for -1 days</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Top Tier Country: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Apply modifier <strong>"TNG Era Major Empire"</strong> for -1 days</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Medium Country: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Apply modifier <strong>"TNG Era Medium Empire"</strong> for -1 days</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Minor Country: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Apply modifier <strong>"TNG Era Minor Empire"</strong> for -1 days</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_fix.138.html">STH_fix.138</a> after 5 days</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>) - via option 5 "Create all Minors and Warp-Capables."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fix.138.html"><code>STH_fix.138</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.9.html"><code>sth_start.9</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.138.html"><code>STH_fix.138</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.12.html"><code>STH_tng_mu.12</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

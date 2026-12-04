@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Tantalus Field - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2105.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Tantalus Field</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relics_flavour.2105</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.html">Events &gt; STH_relics_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&amp;selectedEvent=STH_relics_flavour.2105">https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&amp;selectedEvent=STH_relics_flavour.2105</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relics_flavour</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Tantalus Field (text key <code>STH_relics_flavour.2105.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_tantalusDevice</code> (<a href="https://www.stnewhorizons.org/pictures/tantalusDevice.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_relics_flavour.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>'A target has been acquired within the [From.GetName]. Shall I activate the Tantalus field?' asks one of your consorts.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Proceed.</li>
+<li>Select a new target.</li>
+</ol>
+
+<h2>Option 1 of 2: Proceed.</h2>
+
+<p>Button text key: <code>STH_relics_flavour.2105.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>The source exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"leaderKill"</em> (600 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2103.html">STH_relics_flavour.2103</a> after 90 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2103.html">Leader Killed!</a> (<code>STH_relics_flavour.2103</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leaderKill</code></p>
+
+<h2>Option 2 of 2: Select a new target.</h2>
+
+<p>Button text key: <code>STH_relics_flavour.2105.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2101.html">STH_relics_flavour.2101</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2101.html">Tantalus Device</a> (<code>STH_relics_flavour.2101</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2101.html">Tantalus Device</a> (<code>STH_relics_flavour.2101</code>) - via option 1 "Target the [leaderKillCandidatePrior.GetName].", option 2 "Target the [leaderKillCandidate1.GetName].", option 3 "Target the [leaderKillCandidate2.GetName].", option 4 "Target the [leaderKillCandidate3.GetName].", option 5 "Target the [leaderKillCandidate4.GetName]."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2101.html">Tantalus Device</a> (<code>STH_relics_flavour.2101</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2103.html">Leader Killed!</a> (<code>STH_relics_flavour.2103</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2105.html">Tantalus Field</a> (<code>STH_relics_flavour.2105</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2105.html">Tantalus Field</a> (<code>STH_relics_flavour.2105</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2101.html">Tantalus Device</a> (<code>STH_relics_flavour.2101</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2103.html">Leader Killed!</a> (<code>STH_relics_flavour.2103</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2104.html">Tantalus Field</a> (<code>STH_relics_flavour.2104</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>leaderKill</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

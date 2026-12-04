@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Supernova Part II - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_prodigy.119.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Supernova Part II</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_prodigy.119</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.html">Events &gt; STH_prodigy</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.119">https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.119</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_prodigy</code> (faction: generic, category: story, 89 events)</li>
+<li><strong>Title:</strong> Supernova Part II (text key <code>STH_prodigy.119.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_prodigy_crew</code> (<a href="https://www.stnewhorizons.org/pictures/prodigy_crew.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_prodigy_story_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>As Dal guides the Protostar clear of the battle zone, knowing that at least the outbound communications from the Protostar will not be able to impact any of the inbound ships.</p>
+
+<p>The compromised fleet begins to power up its weapons ready to target the new fleet.</p>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>As the Protostar begins its final auto-destruct sequence the young crew climbs into the escape pods, at least the destruction of their ship will help safeguard the lives on the ships heading towards them.</p>
+
+<p>The compromised fleet begins to power up its weapons ready to target the new fleet.</p>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>As the Protostar limps away from the battle site, its comm channel still broadcasting the Living Constructs dangerous virus, Dal can only hope that the damage will be limited by the distance the Protostar has now traveled from the battlezone.</p>
+
+<p>On the viewscreen he can see the compromised fleet begins to power up its weapons ready to target the new fleet.</p>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Failure to prevent the communications from leaving the Protostar risks infecting further ships with the Constructs Virus, but the untimely destruction of the Protostar might at the very least restrict the impact of the Living Construct.</p>
+
+<p>The compromised fleet begins to power up its weapons ready to target the new fleet.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Prodigy Return Location</li></ul></li>
+  <li>Remember this globally as target <em>"prodigy_return_location"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Battle Stations.</li>
+</ol>
+
+<h2>Option 1 of 1: Battle Stations.</h2>
+
+<p>Button text key: <code>STH_prodigy.119.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Prodigy Return Location</li></ul></li>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: The Diviners War</li>
+    <li>Type: Faction</li>
+    <li>Auto Delete: <strong>no</strong></li>
+    <li>Species: Event Target:Vau NakatSpecies</li>
+    <li><strong>Flag:</strong><ul>
+      <li><strong>Icon:</strong><ul>
+        <li>Category: Trek</li>
+        <li>File: Vau Nakat.Dds</li></ul></li>
+      <li><strong>Background:</strong><ul>
+        <li>Category: Backgrounds</li>
+        <li>File: Horizontal Stripe.Dds</li></ul></li>
+      <li><strong>Colors:</strong><ul>
+        <li>customcolor1972</li>
+        <li>customcolor1942</li>
+        <li>null</li>
+        <li>null</li></ul></li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set country flag <em>"sth_event_country"</em></li>
+      <li>Set country flag <em>"the_diviners_country"</em></li>
+      <li>Remember this globally as target <em>"the_diviners_country"</em></li>
+      <li><strong>Set Faction Hostility:</strong><ul>
+        <li>Become hostile towards yes</li></ul></li>
+      <li>Establish Communications No Message: Root.Owner</li>
+      <li>Establish Communications No Message: Event Target:Vau Nakat Order</li>
+      <li><strong>Copy Techs From:</strong><ul>
+        <li><strong>Target:</strong> root</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_diviners_country"</em> is set</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"prodigy_situation_comms_broke"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Compromised Fleet</li>
+      <li><strong>Settings:</strong><ul>
+        <li>Can Disband: <strong>no</strong></li>
+        <li>Can Change Composition: <strong>no</strong></li>
+        <li>Can Change Leader: <strong>no</strong></li>
+        <li>Uses Naval Capacity: <strong>no</strong></li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Transfer ownership to: Target "the diviners country"</li>
+        <li>Set fleet flag <em>"the_diviners_country_fleet"</em></li>
+        <li>Remember this as target <em>"the_diviners_country_fleet"</em></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Constitution-Class Refit</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Excelsior Class</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Excelsior Class</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Sovereign Class</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Galaxy Class</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Reliant</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Reliant</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Voyager-Class Refit</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Intrepid-Class Special Mission</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Set Location:</strong><ul>
+          <li><strong>Target:</strong> event_target:prodigy_return_location</li>
+          <li>+5 Distance</li>
+          <li>+100 Angle</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Compromised Fleet</li>
+      <li><strong>Settings:</strong><ul>
+        <li>Can Disband: <strong>no</strong></li>
+        <li>Can Change Composition: <strong>no</strong></li>
+        <li>Can Change Leader: <strong>no</strong></li>
+        <li>Uses Naval Capacity: <strong>no</strong></li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Transfer ownership to: Target "the diviners country"</li>
+        <li>Set fleet flag <em>"the_diviners_country_fleet"</em></li>
+        <li>Remember this as target <em>"the_diviners_country_fleet"</em></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Constitution-Class Refit</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Excelsior Class</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Excelsior Class</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Sovereign Class</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Sovereign Class</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Galaxy Class</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Reliant</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Reliant</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Voyager-Class Refit</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Constitution-Class Refit</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Excelsior Class</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Excelsior Class</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Sovereign Class</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Sovereign Class</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Galaxy Class</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Reliant</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Reliant</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>yes</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Voyager-Class Refit</li>
+          <li>Graphical Culture: In Federation</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li><strong>Set Location:</strong><ul>
+          <li><strong>Target:</strong> event_target:prodigy_return_location</li>
+          <li>+5 Distance</li>
+          <li>+100 Angle</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"prodigy_situation_diviner_alive"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Every Owned Ship:</strong><ul>
+      <li>Apply modifier <strong>"No Retreat"</strong> for -1 days</li></ul></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"the_diviners_country"</em> is set</li></ul></li>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Commander</li>
+        <li>Species: Event Target:Vau NakatSpecies</li>
+        <li>Name: The Diviner</li>
+        <li>+10 Skill</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Remember this as target <em>"the_diviner"</em></li></ul></li></ul></li></ul></li>
+    <li>Assign leader: Target "the diviner"</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_event_country</code>, <code>the_diviners_country</code>, <code>the_diviners_country_fleet</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.118.html">Supernova Part II</a> (<code>STH_prodigy.118</code>) - via option 1 "The fleets are on a collision course."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 19 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.101.html">Supernova</a> (<code>STH_prodigy.101</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.101.html">Supernova</a> (<code>STH_prodigy.101</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.117.html">Supernova Part II</a> (<code>STH_prodigy.117</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.118.html">Supernova Part II</a> (<code>STH_prodigy.118</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.119.html">Supernova Part II</a> (<code>STH_prodigy.119</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_event_country</code>, <code>the_diviners_country</code>, <code>the_diviners_country_fleet</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

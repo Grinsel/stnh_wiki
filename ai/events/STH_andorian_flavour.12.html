@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Message from Andorian Empire - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.12.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Message from Andorian Empire</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_andorian_flavour.12</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-andorian-flavour.html">Events &gt; STH_andorian_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&amp;selectedEvent=STH_andorian_flavour.12">https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&amp;selectedEvent=STH_andorian_flavour.12</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_andorian_flavour</code> (faction: andorian, category: misc, 31 events)</li>
+<li><strong>Title:</strong> Incoming Message from Andorian Empire (text key <code>STH_andorian_flavour.12.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>andorian_room</code> (<a href="https://www.stnewhorizons.org/pictures/andorian_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_andorian_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Attention Vulcan High Command, this is General [andorian_empire_leader.GetName] of the Andorian Imperial Navy, for too long now you have held onto our property and enforce this agreement with the laughable 2050s Territorial Compromise. This world is ours by rights and we once again press our claim for this world in which Andorian citizens gave their lives to build.</p>
+
+<p>Return it to us, or we take it by force.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Weytahn</li></ul></li></ul></li>
+  <li>Remember this as target <em>"planet_weytahn"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+    <li><strong>Weights:</strong><ul>
+      <li><code>base = 1</code></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Leader flag <em>"thylekShran"</em> is set</li></ul></li></ul></li>
+    <li>Remember this as target <em>"andorian_empire_leader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Your emotional threats do not concern us.</li>
+<li>Paan Mokar shall be yours.</li>
+</ol>
+
+<h2>Option 1 of 2: Your emotional threats do not concern us.</h2>
+
+<p>Button text key: <code>STH_andorian_flavour.12.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "andorian empire"</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.13.html">STH_andorian_flavour.13</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.13.html">Weytahn request rejected</a> (<code>STH_andorian_flavour.13</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Paan Mokar shall be yours.</h2>
+
+<p>Button text key: <code>STH_andorian_flavour.12.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.32.html">STH_andorian_flavour.32</a> after 1 days</li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Weytahn</li></ul></li></ul></li>
+  <li>Transfer ownership to: Target "andorian empire"</li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Starbase:</strong><ul>
+      <li>Transfer ownership to: Target "andorian empire"</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0.3</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.32.html">Vulcan hands Weytahn to Andoria</a> (<code>STH_andorian_flavour.32</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.11.html">Weytahn</a> (<code>STH_andorian_flavour.11</code>) - via option 1 "Demand the return of Weytahn."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.13.html">Weytahn request rejected</a> (<code>STH_andorian_flavour.13</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.32.html">Vulcan hands Weytahn to Andoria</a> (<code>STH_andorian_flavour.32</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 25 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.html"><code>STH_andorian_flavour.10</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.html"><code>STH_andorian_flavour.10</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.11.html">Weytahn</a> (<code>STH_andorian_flavour.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.12.html">Incoming Message from Andorian Empire</a> (<code>STH_andorian_flavour.12</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

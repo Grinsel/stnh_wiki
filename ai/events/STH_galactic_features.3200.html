@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Command Level Social - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3200.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Command Level Social</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3200</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3200">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3200</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Command Level Social (text key <code>STH_galactic_features.3200.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starbase74</code> (<a href="https://www.stnewhorizons.org/pictures/starbase74.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A command officer's life is normally all work and little play, however there are sometimes odd occassions following a tough assignment or conference that there is a small window for officers to get together and let their hair down.</p>
+
+<p>It just so happens that such a window has opened at [starbase_meeting_point.GetName].</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: more than 200</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Years passed: more than 55</li></ul></li></ul></li>
+<li>Is player-controlled</li>
+<li>Is a normal country</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"social_event_cooldown"</em> is set</li>
+  <li>Country flag <em>"undine_vanguard"</em> is set</li>
+  <li>Country flag <em>"pralor_auxiliary"</em> is set</li>
+  <li>Country flag <em>"cravic_imperative"</em> is set</li>
+  <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Owned Starbase:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Starbase Size: at least starbase_starport</li></ul></li>
+  <li>Remember this as target <em>"starbase_meeting_point"</em></li>
+  <li>Set Starbase Flag: Starbase Meeting Point</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>You can't beat a good party.</li>
+<li>There is no time for such frivolity.</li>
+</ol>
+
+<h2>Option 1 of 2: You can't beat a good party.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3200.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Time to relax</li>
+  <li>Location: Event Target:Starbase Meeting Point</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: There is no time for such frivolity.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3200.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"social_event_cooldown"</em> (15 years)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>social_event_cooldown</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_five_year_pulse_country</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3212.html"><code>STH_galactic_features.3212</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3212.html"><code>STH_galactic_features.3212</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3212.html"><code>STH_galactic_features.3212</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3200.html">Command Level Social</a> (<code>STH_galactic_features.3200</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>social_event_cooldown</code>, <code>starbase_meeting_point</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

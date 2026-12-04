@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The [FromFrom.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.31.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The [FromFrom.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_maquis_dmz_story.31</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-maquis-dmz-story.html">Events &gt; STH_maquis_dmz_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&amp;selectedEvent=STH_maquis_dmz_story.31">https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&amp;selectedEvent=STH_maquis_dmz_story.31</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_maquis_dmz_story</code> (faction: generic, category: story, 17 events)</li>
+<li><strong>Title:</strong> The [FromFrom.GetName] (text key <code>STH_maquis_story.31.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_maquisValJean</code> (<a href="https://www.stnewhorizons.org/pictures/maquisValJean.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_maquis_dmz_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Almost unthinkably [From.GetSpeciesName] terrorists in the [FromFromFrom.GetName] have declared their independence and established a new state, the [FromFrom.GetName].</p>
+
+<p>They have vowed to defend their homes no matter the cost to innocent lives.</p>
+
+<p>Many on [Root.Capital.GetName] urge support for our own colonists in the region, whether by granting them independence to fight the [FromFrom.GetName] aggressors, or by demonstrating the full might of the [Root.GetName] and crushing them.</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Understood.</li>
+<li>Establish a client state for a proxy war.</li>
+<li>Crush the [FromFrom.GetName].</li>
+</ol>
+
+<h2>Option 1 of 3: Understood.</h2>
+
+<p>Button text key: <code>STH_maquis_story.31.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source (3rd level):</strong><ul>
+    <li><strong>Every System Within Border:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Star flag <em>"dmzFrom:@Root"</em> is set</li></ul></li>
+      <li>Remove star flag <em>"dmzFrom:@Root"</em></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>starbase exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Starbase:</strong><ul>
+          <li>Transfer ownership to: The root scope</li></ul></li></ul></li>
+      <li><strong>Every System Planet:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is a colony</li></ul></li>
+        <li>Transfer ownership to: The root scope</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Establish a client state for a proxy war.</h2>
+
+<p>Button text key: <code>STH_maquis_story.31.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source (3rd level):</strong><ul>
+    <li><strong>Random System Within Border:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Is a colony</li></ul></li></ul></li>
+      <li><strong>Random System Planet:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is a colony</li></ul></li>
+        <li><strong>Create Rebels:</strong><ul>
+          <li>Name:</li>
+          <li>Authority: Root</li>
+          <li>Species: Root</li>
+          <li>Ethos: Root</li>
+          <li>Flag:</li>
+          <li><strong>Effect:</strong><ul>
+            <li><strong>Create a new leader:</strong><ul>
+              <li>Class: Random Ruler</li>
+              <li>Species: Owner Species</li>
+              <li>Name:</li>
+              <li>Skill:</li></ul></li>
+            <li>Set Rebel Flag: <strong>yes</strong></li>
+            <li>Rename to <strong>"[This.GetSpeciesName] Colonies"</strong></li>
+            <li>Set Country Type: Fail text</li>
+            <li>Set Graphical Culture: Generic 02</li>
+            <li>Set country flag <em>"antagonistColonyCountry"</em></li>
+            <li>Remember this globally as target <em>"antagonistColonyCountry"</em></li>
+            <li>Add Appropriate Start Techs: <strong>yes</strong></li>
+            <li><strong>Copy Techs From:</strong><ul>
+              <li><strong>Target:</strong> event_target:united_federation_of_planets</li></ul></li>
+            <li><strong>Copy Techs From:</strong><ul>
+              <li><strong>Target:</strong> event_target:cardassian_union</li></ul></li>
+            <li>Add Appropriate Start Techs: <strong>yes</strong></li>
+            <li>Remember this as target <em>"antagonistProxy"</em></li>
+            <li>Apply opinion modifier <em>"opinion_proxy_state"</em> towards The root scope -&gt; The source</li>
+            <li>Set Starting Resources: <strong>yes</strong></li>
+            <li><strong>The root scope -&gt; The source:</strong><ul>
+              <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.32.html">STH_maquis_dmz_story.32</a> after 4 days</li></ul></li>
+            <li>Apply modifier <strong>"Rebellion Advantage Naval Capacity Bonus"</strong> for -1 days</li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Every System Within Border:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Star flag <em>"dmzFrom:@Root"</em> is set</li></ul></li>
+      <li>Remove star flag <em>"dmzFrom:@Root"</em></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>starbase exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Starbase:</strong><ul>
+          <li>Transfer ownership to: Target "antagonistColonyCountry"</li></ul></li></ul></li>
+      <li><strong>Every System Planet:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is a colony</li></ul></li>
+        <li>Transfer ownership to: Target "antagonistColonyCountry"</li></ul></li></ul></li>
+    <li><strong>Target "antagonistColonyCountry":</strong><ul>
+      <li><strong>Add Casus Belli:</strong><ul>
+        <li>Type: Cb Total Conquest</li>
+        <li>Who: Fromfrom</li>
+        <li><code>days = 10000</code></li></ul></li>
+      <li><strong>Declare War:</strong><ul>
+        <li><strong>Target:</strong> fromfrom</li>
+        <li>Attacker War Goal: Wg Total Conquest</li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Remember this as target <em>"originalCountry"</em></li></ul></li>
+      <li>Remember this as target <em>"rebelCountry"</em></li>
+      <li>Generate Nz Rebel Fleet: <strong>yes</strong></li></ul></li>
+    <li><strong>The newly created fleet:</strong><ul>
+      <li>Transfer ownership to: Target "antagonistColonyCountry"</li>
+      <li>Set Location: Event Target:AntagonistColonyCountry.Capital Scope</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.32.html">The [FromFrom.GetName]</a> (<code>STH_maquis_dmz_story.32</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>antagonistColonyCountry</code></p>
+
+<h2>Option 3 of 3: Crush the [FromFrom.GetName].</h2>
+
+<p>Button text key: <code>STH_maquis_story.31.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source (3rd level):</strong><ul>
+    <li><strong>Every System Within Border:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Star flag <em>"dmzFrom:@Root"</em> is set</li></ul></li>
+      <li>Remove star flag <em>"dmzFrom:@Root"</em></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>starbase exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Starbase:</strong><ul>
+          <li>Transfer ownership to: The root scope</li></ul></li></ul></li>
+      <li><strong>Every System Planet:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is a colony</li></ul></li>
+        <li>Transfer ownership to: The root scope</li></ul></li></ul></li></ul></li>
+  <li><strong>Add Casus Belli:</strong><ul>
+    <li>Type: Cb Total Conquest</li>
+    <li>Who: Fromfrom</li>
+    <li><code>days = 10000</code></li></ul></li>
+  <li><strong>Declare War:</strong><ul>
+    <li><strong>Target:</strong> fromfrom</li>
+    <li>Attacker War Goal: Wg Total Conquest</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.33.html">STH_maquis_dmz_story.33</a> after 4 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.33.html">The [FromFrom.GetName]</a> (<code>STH_maquis_dmz_story.33</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.html"><code>STH_maquis_dmz_story.4</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.32.html">The [FromFrom.GetName]</a> (<code>STH_maquis_dmz_story.32</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.33.html">The [FromFrom.GetName]</a> (<code>STH_maquis_dmz_story.33</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 16 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.html"><code>STH_maquis_dmz_story.1</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.html"><code>STH_maquis_dmz_story.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.html"><code>STH_maquis_dmz_story.4</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.31.html">The [FromFrom.GetName]</a> (<code>STH_maquis_dmz_story.31</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>antagonistColonyCountry</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

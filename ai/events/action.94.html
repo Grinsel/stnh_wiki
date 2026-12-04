@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[Root.GetName]: New Resource Discovered - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/action.94.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[Root.GetName]: New Resource Discovered</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>action.94</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/action.html">Events &gt; action</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.94">https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.94</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>action</code> (faction: generic, category: misc, 78 events)</li>
+<li><strong>Title:</strong> [Root.GetName]: New Resource Discovered (text key <code>action.92.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_surreal_visions</code> (<a href="https://www.stnewhorizons.org/pictures/surreal_visions.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>on_action_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Success Text:</strong><ul>
+  <li>The [Root.GetName] discovered a previously unknown strategic resource dubbed Rare Crystals in the [Root.Fleet.GetStarName] system. They have properties that help focus laser beams, and are also a critical component in most advanced electronics.</li>
+  <li><strong>Hidden:From:</strong><ul>
+    <li>Has Rare Crystals: Amount: more than 0</li></ul></li></ul></li>
+<li><strong>Success Text:</strong><ul>
+  <li>The [Root.GetName] discovered a previously unknown strategic resource dubbed Exotic Gases in the [Root.Fleet.GetStarName] system. They have various potential applications, including advanced energy-based weaponry, force fields, starship fuel, and even recreational drugs.</li>
+  <li><strong>Hidden:From:</strong><ul>
+    <li>Has Exotic Gases: Amount: more than 0</li></ul></li></ul></li>
+<li><strong>Success Text:</strong><ul>
+  <li>The [Root.GetName] discovered a previously unknown strategic resource dubbed Volatile Motes in the [Root.Fleet.GetStarName] system. They contain immense energy, with applications ranging from energy production and fuel to explosives.</li>
+  <li><strong>Hidden:From:</strong><ul>
+    <li>Has Volatile Motes: Amount: more than 0</li></ul></li></ul></li>
+<li><strong>Success Text:</strong><ul>
+  <li>The [Root.GetName] has discovered a previously unknown strategic resource dubbed Zro in the [Root.Fleet.GetStarName] system. It is a rare aerosol of unknown origin, and when [Root.Owner.GetIngestedLoc], it enhances the abilities of psionically-gifted [Root.Owner.GetIndividualNamePlural].$action.92.part3$</li>
+  <li><strong>Hidden:From:</strong><ul>
+    <li>Has Zro: Amount: more than 0</li></ul></li></ul></li>
+<li><strong>Success Text:</strong><ul>
+  <li>The [Root.GetName] has discovered a previously unknown strategic resource dubbed Dark Matter in the [Root.Fleet.GetStarName] system. It seemingly defying several natural laws, and could potentially revolutionize the sciences.</li>
+  <li><strong>Hidden:From:</strong><ul>
+    <li>Has Dark Matter: Amount: more than 0</li></ul></li></ul></li>
+<li><strong>Success Text:</strong><ul>
+  <li>The [Root.GetName] has discovered a previously unknown strategic resource dubbed Living Metal in the [Root.Fleet.GetStarName] system. It has characteristics usually seen only in biological life forms, and will always attempt to regenerate back into the shape it was stabilized into.</li>
+  <li><strong>Hidden:From:</strong><ul>
+    <li>Has Living Metal: Amount: more than 0</li></ul></li></ul></li>
+<li><strong>Success Text:</strong><ul>
+  <li>We have the technology - if we control this system, we can extract this resource. We are sure to find more of these types of resources as we continue to explore the galaxy, each with unique properties and applications.</li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Hidden:From:</strong><ul>
+      <li>Has Alloys: Amount: more than 0</li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Hidden:From:</strong><ul>
+        <li>Has Rare Crystals: Amount: more than 0</li></ul></li>
+      <li><strong>Hidden:Owner:</strong><ul>
+        <li>Has researched <strong>Rare Crystal Manufacturing</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Hidden:From:</strong><ul>
+        <li>Has Exotic Gases: Amount: more than 0</li></ul></li>
+      <li><strong>Hidden:Owner:</strong><ul>
+        <li>Has researched <strong>Exotic Gas Refining</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Hidden:From:</strong><ul>
+        <li>Has Volatile Motes: Amount: more than 0</li></ul></li>
+      <li><strong>Hidden:Owner:</strong><ul>
+        <li>Has researched <strong>Volatile Material Plants</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Hidden:From:</strong><ul>
+        <li>Has Zro: Amount: more than 0</li></ul></li>
+      <li><strong>Hidden:Owner:</strong><ul>
+        <li>Has researched <strong>Zro Distillation</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Hidden:From:</strong><ul>
+        <li>Has Dark Matter: Amount: more than 0</li></ul></li>
+      <li><strong>Hidden:Owner:</strong><ul>
+        <li>Has researched <strong>Dark Matter Drawing</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Hidden:From:</strong><ul>
+        <li>Has Living Metal: Amount: more than 0</li></ul></li>
+      <li><strong>Hidden:Owner:</strong><ul>
+        <li>Has researched <strong>Living Metal</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Success Text:</strong><ul>
+  <li>We cannot extract this resource yet, but we could establish control over the system for future exploitation. We are sure to find more of these types of resources as we continue to explore the galaxy, each with unique properties and applications.</li>
+  <li><strong>None of these:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Hidden:From:</strong><ul>
+        <li>Has Rare Crystals: Amount: more than 0</li></ul></li>
+      <li><strong>Hidden:Owner:</strong><ul>
+        <li>Has researched <strong>Rare Crystal Manufacturing</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Hidden:From:</strong><ul>
+        <li>Has Exotic Gases: Amount: more than 0</li></ul></li>
+      <li><strong>Hidden:Owner:</strong><ul>
+        <li>Has researched <strong>Exotic Gas Refining</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Hidden:From:</strong><ul>
+        <li>Has Volatile Motes: Amount: more than 0</li></ul></li>
+      <li><strong>Hidden:Owner:</strong><ul>
+        <li>Has researched <strong>Volatile Material Plants</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Hidden:From:</strong><ul>
+        <li>Has Zro: Amount: more than 0</li></ul></li>
+      <li><strong>Hidden:Owner:</strong><ul>
+        <li>Has researched <strong>Zro Distillation</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Hidden:From:</strong><ul>
+        <li>Has Dark Matter: Amount: more than 0</li></ul></li>
+      <li><strong>Hidden:Owner:</strong><ul>
+        <li>Has researched <strong>Dark Matter Drawing</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Hidden:From:</strong><ul>
+        <li>Has Living Metal: Amount: more than 0</li></ul></li>
+      <li><strong>Hidden:Owner:</strong><ul>
+        <li>Has researched <strong>Living Metal</strong></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Has Strategic Resource: <strong>yes</strong></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li><strong>The root scope -&gt; The source:</strong><ul>
+        <li>Has Volatile Motes: Amount: more than 0</li></ul></li>
+      <li><strong>Not:</strong> Country flag <em>"volatile_motes_found"</em> is set</li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>The root scope -&gt; The source:</strong><ul>
+        <li>Has Exotic Gases: Amount: more than 0</li></ul></li>
+      <li><strong>Not:</strong> Country flag <em>"exotic_gases_found"</em> is set</li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>The root scope -&gt; The source:</strong><ul>
+        <li>Has Rare Crystals: Amount: more than 0</li></ul></li>
+      <li><strong>Not:</strong> Country flag <em>"rare_crystals_found"</em> is set</li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>The root scope -&gt; The source:</strong><ul>
+        <li>Has Living Metal: Amount: more than 0</li></ul></li>
+      <li><strong>Not:</strong> Country flag <em>"living_metal_found"</em> is set</li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>The root scope -&gt; The source:</strong><ul>
+        <li>Has Zro: Amount: more than 0</li></ul></li>
+      <li><strong>Not:</strong> Country flag <em>"zro_found"</em> is set</li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>The root scope -&gt; The source:</strong><ul>
+        <li>Has Dark Matter: Amount: more than 0</li></ul></li>
+      <li><strong>Not:</strong> Country flag <em>"dark_matter_found"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Rare Crystals: Amount: more than 0</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The root scope -&gt; The owner:</strong><ul>
+      <li>Set country flag <em>"rare_crystals_found"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Has Exotic Gases: Amount: more than 0</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The root scope -&gt; The owner:</strong><ul>
+      <li>Set country flag <em>"exotic_gases_found"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Has Volatile Motes: Amount: more than 0</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The root scope -&gt; The owner:</strong><ul>
+      <li>Set country flag <em>"volatile_motes_found"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Has Zro: Amount: more than 0</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The root scope -&gt; The owner:</strong><ul>
+      <li>Set country flag <em>"zro_found"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Has Dark Matter: Amount: more than 0</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The root scope -&gt; The owner:</strong><ul>
+      <li>Set country flag <em>"dark_matter_found"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Has Living Metal: Amount: more than 0</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The root scope -&gt; The owner:</strong><ul>
+      <li>Set country flag <em>"living_metal_found"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>OK</li>
+</ol>
+
+<h2>Option 1 of 1: OK</h2>
+
+<p>Button text key: <code>OK</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has Rare Crystals: Amount: more than 0</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><em>Rare Crystals These crystals have properties that make them extremely effective at focusing laser beams, and they are also a critical component in most advanced electronics. In addition, many cultures treasure them as decorations and adornments.</em></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li>Has Exotic Gases: Amount: more than 0</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><em>Exotic Gases Rare and exotic gases with a variety of different uses, particularly in the operation of advanced energy-based weaponry and force fields. Some of the gases can also be used as starship fuel or even as recreational drugs.</em></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li>Has Volatile Motes: Amount: more than 0</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><em>Volatile Motes These preternatural particles contain a tremendous amount of energy which could be exploited in energy production, as fuel or even as explosives.</em></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li>Has Zro: Amount: more than 0</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><em>Zro An extremely rare aerosol of exotic particles. It has been deposited on a number of worlds through meteor impacts, but its true origin is a mystery. If [GetIngestedLoc] by psionically-gifted [GetIndividualNamePlural], zro acts as a very potent (and addictive) [GetDrugLoc] that enhances psionic abilities.</em></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li>Has Dark Matter: Amount: more than 0</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><em>Dark Matter This exotic substance has many properties that seemingly defy several natural laws. Harvestable concentrations can only be found near Black Holes or in certain nebulas.</em></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li>Has Living Metal: Amount: more than 0</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><em>Living Metal This inorganic metal shows characteristics usually seen only in biological life forms. It will always attempt to regenerate back into the shape it was stabilized into.</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>dark_matter_found</code>, <code>exotic_gases_found</code>, <code>living_metal_found</code>, <code>rare_crystals_found</code>, <code>volatile_motes_found</code>, <code>zro_found</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

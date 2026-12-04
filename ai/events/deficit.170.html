@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Spiralling Deficits - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/deficit.170.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Spiralling Deficits</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>deficit.170</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/deficit.html">Events &gt; deficit</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=deficit&amp;selectedEvent=deficit.170">https://www.stnewhorizons.org/events.html?namespace=deficit&amp;selectedEvent=deficit.170</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>deficit</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> Spiralling Deficits (text key <code>deficit.170.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_deficit</code> (<a href="https://www.stnewhorizons.org/pictures/bankruptcy.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>situation_deficit_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>[Owner.GetFinancialAdvisorAgencyCap] is getting increasingly concerned about the alloy shortage befalling our empire. Failure to recoup our expenses will bring widespread disruptions to our industry sector.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is not a Machine Empire</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Budget warning: alloy expenditures surpassing expenditures for multiple subsequent months. Failure to resolve the shortage will bring widespread disruptions to our industry sector.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Machine Empire</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is not a Machine Empire</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Ordered Owned Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li>Sth Is Shackled Synthetic: OR Is Non Sapient Robot:</li></ul></li></ul></li>
+      <li>Order By: Value:Num Non Sapient Robots On Planet</li>
+      <li>+0 Position</li>
+      <li>Remember this as target <em>"robots_planet"</em></li>
+      <li><strong>Target "robots planet":</strong><ul>
+        <li><strong>Count Robots To Recycle:</strong><ul>
+          <li>+100 ALLOYS</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Ordered Owned Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li>Is Robot Pop Group: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Order By: Trigger:Pop Amount</li>
+      <li>+0 Position</li>
+      <li>Remember this as target <em>"robots_planet"</em></li>
+      <li><strong>Target "robots planet":</strong><ul>
+        <li><strong>Count Robots To Recycle:</strong><ul>
+          <li>+100 ALLOYS</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Scrap robots on [robots_planet.GetName] for parts.</li>
+<li>Consolidate. Recycle. Dismantle droids on [robots_planet.GetName].</li>
+<li>Everything is going according to plan.</li>
+</ol>
+
+<h2>Option 1 of 3: Scrap robots on [robots_planet.GetName] for parts.</h2>
+
+<p>Button text key: <code>deficit.170.A</code></p>
+
+<p><strong>Tooltip:</strong> <em>Dismantle all robots on [robots_planet.GetName] ( [robots_planet.recycled_robots] Drones) to gain [robots_planet.total_alloys_gained] Alloys</em> (key <code>deficit.170.A.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is not a Machine Empire</li></ul></li>
+<li>Target "robots planet" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "robots planet":</strong><ul>
+    <li><strong>Every Owned Pop Group:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Sth Is Shackled Synthetic: OR Is Non Sapient Robot:</li></ul></li>
+      <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Gain Alloys +1, Mult event_target:robots_planet.total_alloys_gained</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Consolidate. Recycle. Dismantle droids on [robots_planet.GetName].</h2>
+
+<p>Button text key: <code>deficit.170.B</code></p>
+
+<p><strong>Tooltip:</strong> <em>Dismantle half of the population on [robots_planet.GetName] ( [robots_planet.recycled_robots] Drones) to gain [robots_planet.total_alloys_gained] Alloys</em> (key <code>deficit.170.B.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Machine Empire</li></ul></li>
+<li>Target "robots planet" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "robots planet":</strong><ul>
+    <li><strong>Repeat while:</strong><ul>
+      <li>Count: Recycled Robots 100</li>
+      <li><strong>Random Owned Pop Group:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is Robot Pop Group: <strong>yes</strong></li></ul></li>
+        <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Gain Alloys +1, Mult event_target:robots_planet.total_alloys_gained</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Everything is going according to plan.</h2>
+
+<p>Button text key: <code>deficit.100.C</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Unusual Radiation Surge - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1002.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Unusual Radiation Surge</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_mirror_invasion.1002</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirror-invasion.html">Events &gt; STH_mirror_invasion</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&amp;selectedEvent=STH_mirror_invasion.1002">https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&amp;selectedEvent=STH_mirror_invasion.1002</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_mirror_invasion</code> (faction: mirror, category: misc, 44 events)</li>
+<li><strong>Title:</strong> Unusual Radiation Surge (text key <code>STH_mirror_invasion.0.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_MirrorUniverse1</code> (<a href="https://www.stnewhorizons.org/pictures/mirrorCrisis1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_mirror_invasion_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Subspace telescopes across the [Root.GetName] have detected a massive surge in zeta radiation localised around a region of space which appears to have recently generated a number of large plasma storms. This has been designated as the [mirror_universe_portal_system_1.GetName].</p>
+
+<p>The Central Command has ordered the dispatch a vessel to the anomaly.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>no</strong></li>
+    <li>Years passed: more than 200</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>yes</strong></li>
+    <li>Years passed: more than 65</li></ul></li></ul></li>
+<li>Set variable <em>"first_contact_era_crisis"</em> = [object Object]</li>
+<li><strong>Not:</strong> Global flag <em>"mirror_universe_crisis"</em> is set</li>
+<li>Is United Or UFP Earth: OR Country flag <em>"klingon_empire"</em> is set OR Country flag <em>"tholian_assembly"</em> is set OR Is Cardassia Story Empire:</li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>check_variable = {
+    which = first_contact_era_crisis
+    value &lt; 2
+}</code></pre>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this globally as target <em>"mirror_universe_target"</em></li>
+<li>Set country flag <em>"mirror_universe_crisis"</em></li>
+<li>Set global flag <em>"mirror_universe_crisis"</em></li>
+<li>Set country flag <em>"mirror_universe_target"</em></li>
+<li>Set country flag <em>"first_contact_era_crisis_ongoing"</em> (2400 days)</li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>75:</strong><ul>
+    <li>Set variable <em>"first_contact_era_crisis"</em> = 2</li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li>Set variable <em>"first_contact_era_crisis"</em> = 1</li></ul></li></ul></li>
+<li><strong>Random System Within Border:</strong><ul>
+  <li><strong>Spawn System:</strong><ul>
+    <li>Min Distance: at least 20</li>
+    <li>Max Distance: at most 50</li>
+    <li>Initializer: Mirror Universe Kca Portal System 1</li></ul></li></ul></li>
+<li><strong>Begin event chain:</strong><ul>
+  <li>Event Chain: Mirror Invasion Kca Chain</li>
+  <li><strong>Target:</strong> THIS</li></ul></li>
+<li><strong>Create a point of interest:</strong><ul>
+  <li>Id: Mirror Universe Kca Spawn 1</li>
+  <li>Name: Investigate [mirror_universe_portal_system_1.GetName]</li>
+  <li>Desc: Recent zeta radiation bursts in this system warrant investigation.</li>
+  <li>Event Chain: Mirror Invasion Kca Chain</li>
+  <li>Location: Event Target:Mirror Universe Portal System 1</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.30.html">STH_mirror_invasion.30</a> after 1440 days (random delay up to 90 days)</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Understood.</li>
+<li>Skip.</li>
+</ol>
+
+<h2>Option 1 of 2: Understood.</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.0.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.2.html">STH_mirror_invasion.2</a> after 360 days (random delay up to 90 days)</li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Target "mirror universe portal system 1" exists</li>
+      <li><strong>For any owned planet where:</strong><ul>
+        <li><strong>Distance:</strong><ul>
+          <li>Source: Event Target:Mirror Universe Portal System 1</li>
+          <li>Max Distance: at most 150</li></ul></li></ul></li>
+      <li><strong>Not:</strong> Is the same as Root</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1.html">STH_mirror_invasion.1</a> after 28 days (random delay up to 7 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.1</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.2.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.2</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Skip.</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.0.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Select this option if your stellaris is crashing whilst setting up this old event. Dev team are working to optimise it for future patches.</em> (key <code>STH_mirror_invasion.0.b.tooltip</code>)</p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.999.html"><code>STH_mirror_invasion.999</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.1</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.2.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.2</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.30.html">Broken Mirror</a> (<code>STH_mirror_invasion.30</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 11.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1000.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.1000</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.1</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1002.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.1002</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>mirror_invasion_kca_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_MirrorUniverse1b</code></li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_event_chains.txt</code></li>
+<li><strong>Other events referring to it (4):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.0.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.0</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.19.html">Broken Mirror</a> (<code>STH_mirror_invasion.19</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.30.html">Broken Mirror</a> (<code>STH_mirror_invasion.30</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1001.html">Unusual Radiation Surge</a> (<code>STH_mirror_invasion.1001</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>first_contact_era_crisis_ongoing</code>, <code>mirror_universe_crisis</code>, <code>mirror_universe_target</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

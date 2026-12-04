@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>To Boldly Conquer - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_terran_story.123.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>To Boldly Conquer</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_terran_story.123</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.html">Events &gt; STH_terran_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.123">https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.123</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_terran_story</code> (faction: mirror, category: story, 29 events)</li>
+<li><strong>Title:</strong> To Boldly Conquer (text key <code>STH_terran_story.123.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>STH_GFX_terran_nx_02_retaken</code> (<a href="https://www.stnewhorizons.org/pictures/terran_nx_02_retaken.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_terran_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The MACO strike group beams over to the Avenger, materialising in front of the intruders who were preparing to storm the bridge. A rapid volley of shots makes quick work of the traitors.</p>
+
+<p>The MACOs continue to move together, methodically clearing the ship deck by deck. Soon enough there are no aliens left on board. Nobody was spared and nobody escaped.</p>
+
+<p>The Imperial Intelligence agents arriving at the site a few hours later managed to identify several suspected rebel operatives among the alien traitors, which confirms that this mutiny was masterminded by the Coalition.</p>
+
+<p>With the disaster averted, the Avenger receives new crew members to replace those who perished in the mutiny.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"chose_MACO"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>ISS Enterprise's weapons are active and set to minimal power - her sistership needs only to be disabled, not destroyed. Several shots from plasma cannons with precise targeting by the tactical officer render impulse engines and weapons targeting arrays inoperable.</p>
+
+<p>When the MACO strike group beams over to the Avenger they discover that disabling the vessel was the right decision, as the traitors have already taken over the bridge.</p>
+
+<p>The MACOs make short work of the aliens, and then continue to move together, methodically clearing the ship deck by deck. Soon enough, there are no aliens left on board. Nobody was spared, and nobody escaped.</p>
+
+<p>The Imperial Intelligence agents arriving at the site just a few hours later managed to identify several suspected rebel operatives among the alien traitors, which confirms that this mutiny was masterminded by the Coalition.</p>
+
+<p>With the disaster averted, the Avenger receives new crew members to replace those who perished in the mutiny.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"chose_disable"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"builtNXterran"</em> is set</li>
+<li>Country flag <em>"terran_empire"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"terran_nx_destroyed"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"builtNX2terran"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.130.html">STH_terran_story.130</a></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Long live the [Root.GetName]!</li>
+</ol>
+
+<h2>Option 1 of 1: Long live the [Root.GetName]!</h2>
+
+<p>Button text key: <code>STH_terran_story.123.a</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.116.html">Mutiny!</a> (<code>STH_terran_story.116</code>) - via option 1 "Send in the MACO's.", option 2 "Disable the Avenger."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.130.html"><code>STH_terran_story.130</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 24 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.7</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.7</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.html">New Intelligence</a> (<code>STH_MirrorUniverse_event.35</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.html">Last Hope</a> (<code>STH_MirrorUniverse_event.5</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.130.html"><code>STH_terran_story.130</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.123.html">To Boldly Conquer</a> (<code>STH_terran_story.123</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>builtNX2terran</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Overseer - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/jobs/slave_overseer.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Overseer</h1>
+
+<ul>
+<li><strong>Type:</strong> Job</li>
+<li><strong>ID:</strong> <code>slave_overseer</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/jobs/groups/worker.html">Jobs &gt; worker</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=slave_overseer">https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=slave_overseer</a></li>
+</ul>
+
+<h2>Info</h2>
+
+<ul>
+<li><strong>Category:</strong> <code>worker</code></li>
+<li><strong>Capped by Modifier:</strong> Yes</li>
+<li><strong>Icon:</strong> <code>job_enforcer</code></li>
+<li><strong>File:</strong> <code>00_other_jobs.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>These relatively privileged slaves keep their less fortunate brethren in line.</p>
+
+<h2>Resources</h2>
+
+<p>What this job produces and consumes:</p>
+
+<ul>
+<li>Category: Enforcer Jobs</li>
+</ul>
+
+<h2>Modifiers</h2>
+
+<ul>
+<li><strong>Planet Modifier:</strong><ul>
+  <li>-25 Crime</li>
+  <li>+2 Defense Armies</li></ul></li>
+<li><strong>Triggered Planet Modifier:</strong><ul>
+  <li><strong>Potential:</strong><ul>
+    <li>The owner exists</li>
+    <li><strong>The owner:</strong><ul>
+      <li>Is Pleasure Seeker: <strong>yes</strong></li></ul></li></ul></li>
+  <li>+500 Amenities</li>
+  <li>Mult: Value:Scripted Modifier Mult</li>
+  <li><code>MODIFIER = true</code></li>
+  <li><code>pop_job_amenities_mult = true</code></li></ul></li>
+</ul>
+
+<h2>Possible (pre-triggers)</h2>
+
+<p>Basic conditions a pop must meet to take this job (<code>possible_pre_triggers</code>):</p>
+
+<ul>
+<li>Is enslaved</li>
+<li>Has Planet: <strong>yes</strong></li>
+<li>Is sapient</li>
+</ul>
+
+<h2>Possible</h2>
+
+<p>Further conditions for a pop to work this job (<code>possible</code>):</p>
+
+<ul>
+<li><strong>The planet:</strong><ul>
+  <li>Has active modifier <strong>Thrall-World</strong></li></ul></li>
+</ul>
+
+<h2>Weight</h2>
+
+<p>How strongly pops are drawn to this job (<code>weight</code>):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li>Mult: Value:Scripted Modifier Job Weight Mult</li>
+<li><code>MODIFIER = true</code></li>
+<li><code>pop_job_amenities_mult = true</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/jobs/index.html">Jobs index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

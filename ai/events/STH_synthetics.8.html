@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The La Sirena - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.8.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The La Sirena</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.8</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.8">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.8</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> The La Sirena (text key <code>STH_synthetics.8.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_LaSirena</code> (<a href="https://www.stnewhorizons.org/pictures/la_sirena.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The negotiations to obtain a ship went well, and the Captain was presented with a fine vessel, La Sirena, an unregistered, warp-capable Kaplan F17 Speed Freighter operated by a crew of holographic eccentric replicas. The ship has been heavily modified with advanced weapons and a state of the art military warp reactor. This ship will be perfect for the mission.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Negotiations can always be a struggle, and so this one had proven to be, the only available unregistered vessel was the La Sirena, a rundown warp-capable Kaplan F17 Speed Freighter. The ship would get the crew to where they needed to be, but any major conflict would be a huge risk and to add insult to injury the ship dealer is asking for additional Latinum to complete the transaction.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"the_la_sirena_ongoing"</em></li>
+<li>Set country flag <em>"la_sirena_recruited"</em></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"la_sirena_crew_leader_fleet"</em> is set</li></ul></li>
+  <li>Set Event Locked: <strong>no</strong></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"la_sirena_crew_leader"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"la_sirena_crew_leader"</em></li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Pay a bit extra to ensure we get the best.</li>
+<li>Pay the dealer the money.</li>
+<li>Obtain La Sirena.</li>
+<li>Pay the fee.</li>
+<li>Come back when we have the Latinum.</li>
+</ol>
+
+<h2>Option 1 of 5: Pay a bit extra to ensure we get the best.</h2>
+
+<p>Button text key: <code>STH_synthetics.8.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"la_sirena_good"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity +30, Latinum -10</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.9.html">STH_synthetics.9</a> after 2 days</li>
+<li>Set country flag <em>"la_sirena_unlocked"</em></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: La Sirena</li>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: The root scope</li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name: La Sirena</li>
+    <li>Design: La Sirena</li></ul></li>
+  <li>Set fleet flag <em>"the_la_sirena"</em></li>
+  <li>Apply modifier <strong>"Dedicated Named Vessel"</strong></li>
+  <li>Apply modifier <strong>"TNG2"</strong></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> root.capital_scope</li>
+    <li>+50 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Set Leader: Event Target:La Sirena Crew Leader</li></ul></li>
+<li><strong>The newly created ship:</strong><ul>
+  <li>Set ship flag <em>"the_la_sirena"</em></li>
+  <li>Remember this globally as target <em>"the_la_sirena"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.9.html"><code>STH_synthetics.9</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>la_sirena_unlocked</code>, <code>the_la_sirena</code></p>
+
+<h2>Option 2 of 5: Pay the dealer the money.</h2>
+
+<p>Button text key: <code>STH_synthetics.8.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"la_sirena_bad"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum -50</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.9.html">STH_synthetics.9</a> after 2 days</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: La Sirena</li>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: The root scope</li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name: La Sirena</li>
+    <li>Design: La Sirena</li></ul></li>
+  <li>Set fleet flag <em>"the_la_sirena"</em></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> root.capital_scope</li>
+    <li>+50 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Set Leader: Event Target:La Sirena Crew Leader</li></ul></li>
+<li><strong>The newly created ship:</strong><ul>
+  <li>Set ship flag <em>"the_la_sirena"</em></li>
+  <li>Remember this globally as target <em>"the_la_sirena"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.9.html"><code>STH_synthetics.9</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>the_la_sirena</code></p>
+
+<h2>Option 3 of 5: Obtain La Sirena.</h2>
+
+<p>Button text key: <code>STH_synthetics.8.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"la_sirena_good"</em> is set</li>
+<li>Country flag <em>"la_sirena_shipyard"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.9.html">STH_synthetics.9</a> after 2 days</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: La Sirena</li>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: The root scope</li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name: La Sirena</li>
+    <li>Design: La Sirena</li></ul></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> root.capital_scope</li>
+    <li>+50 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Set fleet flag <em>"the_la_sirena"</em></li>
+  <li>Apply modifier <strong>"Dedicated Named Vessel"</strong></li>
+  <li>Apply modifier <strong>"TNG2"</strong></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> root.capital_scope</li>
+    <li>+50 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Set Leader: Event Target:La Sirena Crew Leader</li></ul></li>
+<li><strong>The newly created ship:</strong><ul>
+  <li>Set ship flag <em>"the_la_sirena"</em></li>
+  <li>Remember this globally as target <em>"the_la_sirena"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.9.html"><code>STH_synthetics.9</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>the_la_sirena</code></p>
+
+<h2>Option 4 of 5: Pay the fee.</h2>
+
+<p>Button text key: <code>STH_synthetics.8.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"la_sirena_bad"</em> is set</li>
+<li>Country flag <em>"la_sirena_shipyard"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Latinum Cost: <strong>yes</strong></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.9.html">STH_synthetics.9</a> after 2 days</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: La Sirena</li>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: The root scope</li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name: La Sirena</li>
+    <li>Design: La Sirena</li></ul></li>
+  <li>Set fleet flag <em>"the_la_sirena"</em></li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> root.capital_scope</li>
+    <li>+50 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Set Leader: Event Target:La Sirena Crew Leader</li></ul></li>
+<li><strong>The newly created ship:</strong><ul>
+  <li>Set ship flag <em>"the_la_sirena"</em></li>
+  <li>Remember this globally as target <em>"the_la_sirena"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.9.html"><code>STH_synthetics.9</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>the_la_sirena</code></p>
+
+<h2>Option 5 of 5: Come back when we have the Latinum.</h2>
+
+<p>Button text key: <code>STH_synthetics.8.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.8.html">STH_synthetics.8</a> after 2 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.8.html">The La Sirena</a> (<code>STH_synthetics.8</code>)</li>
+</ul>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.6.html">Dahj Asha Recruited</a> (<code>STH_synthetics.6</code>) - via option 1 "Welcome to the team Doctor Asha."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.7.html">Dahj Asha Dies!</a> (<code>STH_synthetics.7</code>) - via option 1 "The mission must continue."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.8.html">The La Sirena</a> (<code>STH_synthetics.8</code>) - via option 5 "Come back when we have the Latinum."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.8.html">The La Sirena</a> (<code>STH_synthetics.8</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.9.html"><code>STH_synthetics.9</code></a> - from option 1, option 2, option 3, option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.5.html">Remembrance</a> (<code>STH_synthetics.5</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.5.html">Remembrance</a> (<code>STH_synthetics.5</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.6.html">Dahj Asha Recruited</a> (<code>STH_synthetics.6</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.7.html">Dahj Asha Dies!</a> (<code>STH_synthetics.7</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.8.html">The La Sirena</a> (<code>STH_synthetics.8</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.9.html"><code>STH_synthetics.9</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.10.html">Stardust City Rag</a> (<code>STH_synthetics.10</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.11.html">Stardust City Rag</a> (<code>STH_synthetics.11</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>la_sirena_recruited</code>, <code>la_sirena_unlocked</code>, <code>the_la_sirena</code>, <code>the_la_sirena_ongoing</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

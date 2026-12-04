@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Veil Relay - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_lembatta.104.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Veil Relay</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_lembatta.104</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.html">Events &gt; STH_lembatta</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&amp;selectedEvent=STH_lembatta.104">https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&amp;selectedEvent=STH_lembatta.104</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_lembatta</code> (faction: generic, category: misc, 59 events)</li>
+<li><strong>Title:</strong> The Veil Relay (text key <code>STH_lembatta.104.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_lembatta_cluster2</code> (<a href="https://www.stnewhorizons.org/pictures/Lembatta_Cluster2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_lembatta_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The object at [From.GetName] is no natural phenomenon. It is a surviving node in a vast subspace relay lattice, still whispering across the red giant lanes in tightly folded bursts of encrypted data. The node has been shaping signal paths, suppressing outgoing transmissions and masking interior pockets of the cluster for decades.</p>
+
+<p>Whatever the Acheron mission uncovered, it lies behind a deliberate curtain. The expedition has now moved beyond salvage and into the heart of the mystery.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"lembatta_site_veil_relay_complete"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.162.html">STH_lembatta.162</a> after 1 days</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"lembatta_stage_8_reached"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.140.html">STH_lembatta.140</a></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Map the relay's subspace harmonics.</li>
+<li>Honor the relay team with field citations.</li>
+</ol>
+
+<h2>Option 1 of 2: Map the relay's subspace harmonics.</h2>
+
+<p>Button text key: <code>STH_lembatta.104.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Small Scaling Research Reward:</strong><ul>
+  <li>Research Type: Physics Research</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Honor the relay team with field citations.</h2>
+
+<p>Button text key: <code>STH_lembatta.104.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>The leader exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>+250 Add Experience</li></ul></li></ul></li>
+<li>Small Scaling Unity Reward: <strong>yes</strong></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.140.html"><code>STH_lembatta.140</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.162.html">Opportunity: Stabilize the Veil Relay</a> (<code>STH_lembatta.162</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.101.html">The Beacon Speaks</a> (<code>STH_lembatta.101</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.101.html">The Beacon Speaks</a> (<code>STH_lembatta.101</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.161.html">Opportunity: Acheron Relay Observatory</a> (<code>STH_lembatta.161</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.160.html">Lembatta Expedition Log</a> (<code>STH_lembatta.160</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.162.html">Opportunity: Stabilize the Veil Relay</a> (<code>STH_lembatta.162</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.104.html">The Veil Relay</a> (<code>STH_lembatta.104</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>lembatta_site_veil_relay_complete</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

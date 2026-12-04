@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Locutus Recovered - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.126.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Locutus Recovered</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.126</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.126">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.126</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> Locutus Recovered (text key <code>STH_borg_story.126.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_leaderAssimilation2</code> (<a href="https://www.stnewhorizons.org/pictures/leaderAssimilation2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Great news! By cleverly using an antimatter spread to blind the Borg sensors, the team was able to beam aboard the Borg Cube undetected. Though they met with resistance inside, the team successfully located and recovered Locutus. Better yet, an analysis of Locutus' connection to the Collective has yielded a tactical advantage: we have set the Cube to engage its regeneration cycle, preventing it from fighting back against our forces.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"assimilation_cube_has_locutus"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "borgCollective":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.128.html">STH_borg_story.128</a> after 1 days</li></ul></li>
+<li><strong>The source (3rd level):</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Remove leader flag <em>"wolf359_locutus"</em></li>
+    <li>Remove leader flag <em>"borg_counterpart"</em></li>
+    <li><em>@ROOT = true</em></li>
+    <li>Unassign leader</li>
+    <li>Lose trait: <strong>Assimilated</strong></li>
+    <li>Lose trait: <strong>Species Counterpart</strong></li>
+    <li>Gain trait: <strong>Partially Assimilated</strong></li>
+    <li>Transfer ownership to: ROOT</li></ul></li>
+  <li><strong>Every Owned Ship:</strong><ul>
+    <li>Apply modifier <strong>"The Borg Sleep command has been engaged"</strong> for 180 days</li></ul></li>
+  <li><strong>Set Timed Fleet Flag:</strong><ul>
+    <li>Flag: Adaptation Lockout</li>
+    <li><code>days = 180</code></li></ul></li>
+  <li>Set Event Locked: <strong>no</strong></li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li>Set Event Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Brilliantly unorthodox!</li>
+</ol>
+
+<h2>Option 1 of 1: Brilliantly unorthodox!</h2>
+
+<p>Button text key: <code>STH_borg_story.126.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove country flag <em>"locutus_rescue_in_progress"</em></li>
+<li>Remove country flag <em>"assimilation_cube_has_locutus"</em></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.123.html">Rescue Attempt</a> (<code>STH_borg_story.123</code>) - via option 2 "Send the science team."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.128.html">Locutus Captured</a> (<code>STH_borg_story.128</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.123.html">Rescue Attempt</a> (<code>STH_borg_story.123</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.123.html">Rescue Attempt</a> (<code>STH_borg_story.123</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.124.html">Locutus Killed</a> (<code>STH_borg_story.124</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.125.html">Lost Contact</a> (<code>STH_borg_story.125</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.126.html">Locutus Recovered</a> (<code>STH_borg_story.126</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.127.html">Locutus Killed</a> (<code>STH_borg_story.127</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.128.html">Locutus Captured</a> (<code>STH_borg_story.128</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>adaptation_lockout</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

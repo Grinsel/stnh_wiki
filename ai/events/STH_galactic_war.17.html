@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Embassy Bombing - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.17.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Embassy Bombing</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.17</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.17">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.17</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> Embassy Bombing (text key <code>STH_galactic_war.17.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_earthEmbassyBomb1</code> (<a href="https://www.stnewhorizons.org/pictures/earthEmbassyBomb1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>There has been a devastating attack on our Embassy on [cardassian_federation_border_war_bombing_planet.GetName] a bomb detonated in one of the side conference rooms and whilst the casualties reports are still coming in, they are expected to be high.</p>
+
+<p>Starfleet Security are continuing to investigate the brutal attack however they have identified several key pieces of evidence that would suggest the attack was orchestrated by Obsidian Order on behalf of the Cardassian Union.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>There has been a devastating attack on our Embassy on [cardassian_federation_border_war_bombing_planet.GetName] a bomb detonated in one of the side conference rooms and whilst the casualties reports are still coming in, they are expected to be high.</p>
+
+<p>Starfleet Security are continuing to investigate the brutal attack but so far they are struggling to find any evidence to point them towards any culprit.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Has policy: <em>"internal_security_2"</em></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 5</code></li>
+      <li>Has policy: <em>"internal_security_3"</em></li></ul></li>
+    <li>Set country flag <em>"cardassians_discovered"</em></li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li>Set country flag <em>"cardassians_not_discovered"</em></li></ul></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Cardassian Federation Border War Bombing Planet</li></ul></li></ul></li>
+  <li>+0.25 Add Planet Devastation</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Condem the attack.</li>
+<li>Condem the attack.</li>
+</ol>
+
+<h2>Option 1 of 2: Condem the attack.</h2>
+
+<p>Button text key: <code>STH_galactic_war.17.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"cardassians_discovered"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply opinion modifier <em>"opinion_took_station"</em> towards Target "cardassian union"</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.18.html">STH_galactic_war.18</a> after 10 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.18.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.18</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Condem the attack.</h2>
+
+<p>Button text key: <code>STH_galactic_war.17.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"cardassians_not_discovered"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.18.html">STH_galactic_war.18</a> after 10 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.18.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.18</code>)</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: Federation - Cardassian Border Tension.</li></ul></li>
+  <li>Set Situation Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.14.html">Federation-[cardassian_federation_border_war_neighbour.GetName] Peace Summit</a> (<code>STH_galactic_war.14</code>) - via option 2 "Proceed with the plans."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.18.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.18</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.html"><code>STH_galactic_war.10</code></a>; this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.html"><code>STH_galactic_war.10</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.html">Federation War Conference</a> (<code>STH_galactic_war.12</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.html"><code>STH_galactic_war.13</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.14.html">Federation-[cardassian_federation_border_war_neighbour.GetName] Peace Summit</a> (<code>STH_galactic_war.14</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.17.html">Embassy Bombing</a> (<code>STH_galactic_war.17</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>cardassians_discovered</code>, <code>cardassians_not_discovered</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

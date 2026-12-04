@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Branch Office Closed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/theFederation.1217.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Branch Office Closed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>theFederation.1217</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/thefederation.html">Events &gt; theFederation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.1217">https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.1217</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>theFederation</code> (faction: federation, category: misc, 119 events)</li>
+<li><strong>Title:</strong> Branch Office Closed (text key <code>theFederation.1217.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_branch_office_orion</code> (<a href="https://www.stnewhorizons.org/pictures/branch_office_orion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[delivering_aid_leader.GeName] has completed the special operation and closed the branch office down, allowing the citizens of the world to once again go about their lives in peace.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"delivering_aid_leader"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"delivering_aid_leader"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Target Branch Office World</li></ul></li>
+  <li>Remember this as target <em>"target_branch_office_world"</em></li>
+  <li><strong>Branch Office Owner:</strong><ul>
+    <li>Remember this as target <em>"target_branch_office_world_owner"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Success.</li>
+</ol>
+
+<h2>Option 1 of 1: Success.</h2>
+
+<p>Button text key: <code>theFederation.1217.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Remember this as target <em>"target_branch_office_world"</em></li>
+  <li>Apply modifier <strong>"Federation Aid Provided"</strong> for 800 days</li>
+  <li>Close Branch Office: <strong>yes</strong></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has active modifier <strong>Gang Wars</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove modifier <strong>"Gang Wars"</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has active modifier <strong>Travel Advisory</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove modifier <strong>"Travel Advisory"</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has active modifier <strong>Travel Advisory</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove modifier <strong>"Substance Abuse"</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has active modifier <strong>Mob Rule</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove modifier <strong>"Mob Rule"</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has active modifier <strong>Center of Drug Trade</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove modifier <strong>"Center of Drug Trade"</strong></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1218.html">theFederation.1218</a> after 1 days</li>
+      <li><strong>FROM:</strong><ul>
+        <li>Set planet flag <em>"ambush_planet"</em> (5 days)</li></ul></li></ul></li>
+    <li><strong>30:</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1218.html">Ambush</a> (<code>theFederation.1218</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ambush_planet</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1218.html">Ambush</a> (<code>theFederation.1218</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1217.html">Branch Office Closed</a> (<code>theFederation.1217</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1217.html">Branch Office Closed</a> (<code>theFederation.1217</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1218.html">Ambush</a> (<code>theFederation.1218</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ambush_planet</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

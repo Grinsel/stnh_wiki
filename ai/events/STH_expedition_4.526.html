@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Diplomatic Conference Accepted - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.526.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Diplomatic Conference Accepted</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition_4.526</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.html">Events &gt; STH_expedition_4</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.526">https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.526</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition_4</code> (faction: generic, category: misc, 96 events)</li>
+<li><strong>Title:</strong> Diplomatic Conference Accepted (text key <code>STH_expedition_4.526.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_diplomacy_good</code> (<a href="https://www.stnewhorizons.org/pictures/diplomacy_good.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>It appears that both [STH_expedition_4_rival_1.GetName] and [STH_expedition_4_rival_2.GetName] have been persuaded by [sth_expedition_hero_Leader_1.GetName] to come together for peace talks hosted onboard [sth_expedition_hero_Leader_1.GetName]'s ship.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"STH_expedition_4_rival_1"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"STH_expedition_4_rival_1"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"STH_expedition_4_rival_2"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"STH_expedition_4_rival_2"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"sth_expedition_hero_Leader_1"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"sth_expedition_hero_Leader_1"</em></li>
+  <li>+50 Add Experience</li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Apply maximum effort.</li>
+<li>Host the conference.</li>
+<li>Sabotage the conference.</li>
+</ol>
+
+<h2>Option 1 of 3: Apply maximum effort.</h2>
+
+<p>Button text key: <code>STH_expedition_4.526.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -250</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>80:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.528.html">STH_expedition_4.528</a> after 1 days</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.html">STH_expedition_4.529</a> after 1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.528.html">Diplomatic Success</a> (<code>STH_expedition_4.528</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.html">Diplomatic Failure</a> (<code>STH_expedition_4.529</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Host the conference.</h2>
+
+<p>Button text key: <code>STH_expedition_4.526.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Unity Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.528.html">STH_expedition_4.528</a> after 1 days</li></ul></li>
+    <li><strong>40:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.html">STH_expedition_4.529</a> after 1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.528.html">Diplomatic Success</a> (<code>STH_expedition_4.528</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.html">Diplomatic Failure</a> (<code>STH_expedition_4.529</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Sabotage the conference.</h2>
+
+<p>Button text key: <code>STH_expedition_4.526.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li>Set country flag <em>"STH_expedition_4_sabotage"</em> (15 days)</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.html">STH_expedition_4.529</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.html">Diplomatic Failure</a> (<code>STH_expedition_4.529</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_expedition_4_sabotage</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.522.html">Diplomatic Conference.</a> (<code>STH_expedition_4.522</code>) - via option 1 "Accept."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.528.html">Diplomatic Success</a> (<code>STH_expedition_4.528</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.html">Diplomatic Failure</a> (<code>STH_expedition_4.529</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.html"><code>STH_expedition_4.426</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.html"><code>STH_expedition_4.426</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.520.html">Diplomatic Conference</a> (<code>STH_expedition_4.520</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.521.html">Diplomatic Conference</a> (<code>STH_expedition_4.521</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.522.html">Diplomatic Conference.</a> (<code>STH_expedition_4.522</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.526.html">Diplomatic Conference Accepted</a> (<code>STH_expedition_4.526</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>STH_expedition_4_sabotage</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

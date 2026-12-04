@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Orbital Bombardment - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/orbital_bombardment.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Orbital Bombardment</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>orbital_bombardment</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=orbital_bombardment">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=orbital_bombardment</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 4</li>
+<li><strong>File:</strong> <code>00_policies.txt</code></li>
+<li><strong>Name key:</strong> <code>policy_orbital_bombardment</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Orbital Bombardment allows us to destroy armies on a planet from space. More punitive orbital bombardment stances can also destroy buildings and kill population.</p>
+
+<p>(Text from localisation key <code>policy_orbital_bombardment_desc</code>; the interactive page looks up <code>orbital_bombardment_desc</code> and shows no description for this entry.)</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li>Is a normal country</li>
+<li>Is not an Assimilator</li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: Precision Orbital Strikes</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>orbital_bombardment_selective</code></li>
+<li><strong>Policy flags:</strong> <code>orbital_bombardment_selective</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Allows only the bombardment of identified military targets, while keeping civilian casualties to a minimum. Can only use the Selective orbital bombardment stance.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Precision Orbital Strikes</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Pacifist</strong> ethic</li>
+    <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<h3>Option 2: Widespread Bombardment</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>orbital_bombardment_indiscriminate</code></li>
+<li><strong>Policy flags:</strong> <code>orbital_bombardment_indiscriminate</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Allows widespread use of orbital weaponry, with little regards to the civilian infrastructure or the local eco-system. Allows the Indiscriminate orbital bombardment stance.</p>
+
+<p>No modifiers listed.</p>
+
+<h3>Option 3: Full-Scale Bombardment</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>orbital_bombardment_armageddon</code></li>
+<li><strong>Policy flags:</strong> <code>orbital_bombardment_armageddon</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Allows the full use of all orbital weaponry, with no regards to life on the planet itself. Utter annihilation is the goal. Allows the Indiscriminate and Full-Scale Bombardment orbital bombardment stances. Eventually additional, technologically advanced bombardment stances can also be unlocked - those will also require the Full-Scale Bombardment policy.</p>
+
+<p>No modifiers listed.</p>
+
+<h3>Option 4: Devastation</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>orbital_bombardment_devastation</code></li>
+<li><strong>Policy flags:</strong> <code>orbital_bombardment_devastation</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Allows the full use of all orbital weaponry, with the express aim of devastating the landscape. Allows 'Devastation' orbital bombardment stance.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Devastation</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Has valid civic: <strong>Scorched World Heralds</strong> OR Has valid civic: <strong>Search for Perfection</strong></li>
+</ul>
+
+<h4>AI weight of Devastation</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><strong>More likely (x10)</strong> if<ul>
+  <li>Has valid civic: <strong>Scorched World Heralds</strong> OR Has valid civic: <strong>Search for Perfection</strong></li></ul></li>
+<li><strong>More likely (x10)</strong> if Has ascension perk <strong>The Weak will Perish</strong></li>
+</ul>
+
+<h2>Mentioned in this entry (3)</h2>
+
+<p>Other wiki entries whose IDs appear in this entry's conditions, effects or weights:</p>
+
+<h3>Civics (2)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_scorched_earth.html">Scorched World Heralds</a> (<code>civic_scorched_earth</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_perfect_memory.html">Search for Perfection</a> (<code>civic_perfect_memory</code>) - in: policy options</li>
+</ul>
+
+<h3>Ascension perks (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/ascension_perks/ap_become_the_crisis.html">The Weak will Perish</a> (<code>ap_become_the_crisis</code>) - in: policy options</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

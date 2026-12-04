@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_MirrorUniverse_event.1001 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.1001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_MirrorUniverse_event.1001</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_event.1001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.html">Events &gt; STH_MirrorUniverse_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.1001">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.1001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_event</code> (faction: mirror, category: misc, 98 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Sth Mirror Maps: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Sth Mirror Maps: <strong>yes</strong></li>
+    <li>Is a normal country</li></ul></li>
+  <li>Remember this as target <em>"tempCountry"</em></li>
+  <li><strong>The capital planet:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>The star system:</strong><ul>
+          <li>starbase exists</li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The star system:</strong><ul>
+        <li><strong>Create Starbase:</strong><ul>
+          <li>Size: Outpost</li>
+          <li>Owner: Event Target:TempCountry</li></ul></li></ul></li></ul></li>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li>Has Starbase Size: fewer than starbase_starport</li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Set starbase size: <strong>Starbase (Level I)</strong></li>
+          <li><strong>Target "tempCountry":</strong><ul>
+            <li><strong>The capital planet:</strong><ul>
+              <li><strong>Starbase:</strong><ul>
+                <li><strong>Set starbase module:</strong><ul>
+                  <li>+1 Slot</li>
+                  <li>Module: Shipyard</li></ul></li>
+                <li><strong>Set Starbase Building:</strong><ul>
+                  <li>+1 Slot</li>
+                  <li>Building: Crew Quarters</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>The star system:</strong><ul>
+          <li>starbase exists</li></ul></li></ul></li></ul></li>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>Create Starbase:</strong><ul>
+        <li>Size: Outpost</li>
+        <li>Owner: Event Target:TempCountry</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

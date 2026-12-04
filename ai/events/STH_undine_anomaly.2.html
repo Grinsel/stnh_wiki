@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A disturbance in the Fluidic Realm - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A disturbance in the Fluidic Realm</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_anomaly.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-anomaly.html">Events &gt; STH_undine_anomaly</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_anomaly&amp;selectedEvent=STH_undine_anomaly.2">https://www.stnewhorizons.org/events.html?namespace=STH_undine_anomaly&amp;selectedEvent=STH_undine_anomaly.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_anomaly</code> (faction: species_8472, category: anomaly, 7 events)</li>
+<li><strong>Title:</strong> A disturbance in the Fluidic Realm (text key <code>STH_undine_anomaly.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_twisteddistortions1</code> (<a href="https://www.stnewhorizons.org/pictures/twisteddistortions1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_undine_variants.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>All attempts to use the engines to break free of the fields grip have proved ineffective. Our crews are reporting that the field has breached our ships outer membranes and is encroaching on the ships interior warping and distorting everything in touches.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>All power to the bio-drives!</li>
+<li>All stop, we shall wait this out!</li>
+</ol>
+
+<h2>Option 1 of 2: All power to the bio-drives!</h2>
+
+<p>Button text key: <code>STH_undine_anomaly.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.4.html">STH_undine_anomaly.4</a> after 5 days (random delay up to 3 days)</li></ul></li>
+    <li><strong>40:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.5.html">STH_undine_anomaly.5</a> after 5 days (random delay up to 3 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.4.html">Bio Ship Lost!</a> (<code>STH_undine_anomaly.4</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.5.html">Ship breaks free</a> (<code>STH_undine_anomaly.5</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: All stop, we shall wait this out!</h2>
+
+<p>Button text key: <code>STH_undine_anomaly.2.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.6.html">STH_undine_anomaly.6</a> after 5 days (random delay up to 3 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.6.html">The phenomenon vanishes</a> (<code>STH_undine_anomaly.6</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.1.html">A disturbance in the Fluidic Realm</a> (<code>STH_undine_anomaly.1</code>) - via option 1 "Attempt to break free of the field."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.4.html">Bio Ship Lost!</a> (<code>STH_undine_anomaly.4</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.5.html">Ship breaks free</a> (<code>STH_undine_anomaly.5</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.6.html">The phenomenon vanishes</a> (<code>STH_undine_anomaly.6</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.0.html"><code>STH_undine_anomaly.0</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.0.html"><code>STH_undine_anomaly.0</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.1.html">A disturbance in the Fluidic Realm</a> (<code>STH_undine_anomaly.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.2.html">A disturbance in the Fluidic Realm</a> (<code>STH_undine_anomaly.2</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.3.html">A disturbance in the Fluidic Realm</a> (<code>STH_undine_anomaly.3</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.4.html">Bio Ship Lost!</a> (<code>STH_undine_anomaly.4</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.5.html">Ship breaks free</a> (<code>STH_undine_anomaly.5</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.6.html">The phenomenon vanishes</a> (<code>STH_undine_anomaly.6</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

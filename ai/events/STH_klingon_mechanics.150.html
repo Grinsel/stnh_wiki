@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_klingon_mechanics.150 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.150.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_klingon_mechanics.150</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics.150</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.html">Events &gt; STH_klingon_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.150">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.150</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics</code> (faction: klingon, category: misc, 58 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has valid civic: <strong>Great Houses</strong></li></ul></li>
+  <li><strong>Random Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Great House Country: <strong>yes</strong></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.153.html">STH_klingon_mechanics.153</a> after 180 days (random delay up to 170 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.154.html">STH_klingon_mechanics.154</a> after 30 days</li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Set variable <em>"houseDisloyalty"</em> = [object Object]</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Set variable <em>"houseDisloyalty"</em> = -300</li></ul></li></ul></li>
+  <li><strong>Random Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Great House Country: <strong>yes</strong></li></ul></li>
+    <li>Remember this as target <em>"great_house_faction_1"</em></li>
+    <li><strong>Get Kdf Gh Country:</strong><ul>
+      <li><strong>Target:</strong> great_house_country_1</li></ul></li></ul></li>
+  <li><strong>Random Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Great House Country: <strong>yes</strong></li>
+      <li><strong>Not:</strong> Is the same as Target "great house faction 1"</li></ul></li>
+    <li>Remember this as target <em>"great_house_faction_2"</em></li>
+    <li><strong>Get Kdf Gh Country:</strong><ul>
+      <li><strong>Target:</strong> great_house_country_2</li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has valid civic: <strong>Great Houses</strong></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Great House Country: <strong>yes</strong></li></ul></li>
+    <li>Remember this as target <em>"factionTemp"</em></li>
+    <li><strong>Target "factionTemp":</strong><ul>
+      <li>Get Faction Country Temp: <strong>yes</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Target "factionCountryTemp" exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>Target "factionTemp":</strong><ul>
+          <li>Is Loyal To: Event Target:Klingon Empire</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Target "factionCountryTemp":</strong><ul>
+          <li><strong>If the following is true:</strong><ul>
+            <li><strong>Has Opinion Modifier:</strong><ul>
+              <li>Who: Event Target:Klingon Empire</li>
+              <li>Modifier: House Dishonour</li></ul></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li><strong>Remove Opinion Modifier:</strong><ul>
+              <li>Who: Event Target:Klingon Empire</li>
+              <li>Modifier: House Dishonour</li></ul></li></ul></li>
+          <li>Apply opinion modifier <em>"opinion_house_loyalty"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>Target "factionTemp":</strong><ul>
+          <li>Is Disloyal To: Event Target:Klingon Empire</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Target "factionCountryTemp":</strong><ul>
+          <li><strong>If the following is true:</strong><ul>
+            <li><strong>Has Opinion Modifier:</strong><ul>
+              <li>Who: Event Target:Klingon Empire</li>
+              <li>Modifier: House Loyalty</li></ul></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li><strong>Remove Opinion Modifier:</strong><ul>
+              <li>Who: Event Target:Klingon Empire</li>
+              <li>Modifier: House Loyalty</li></ul></li></ul></li>
+          <li>Apply opinion modifier <em>"opinion_house_disloyalty"</em> towards Target "klingon empire"</li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>Target "factionTemp":</strong><ul>
+          <li>Country flag <em>"klingon_ruling_house"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Target "factionCountryTemp":</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_we_serve_the_empire"</em> towards Target "klingon empire"</li></ul></li></ul></li></ul></li>
+    <li><strong>Otherwise:</strong></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>random_country = {
+    limit = {
+        has_valid_civic = civic_great_houses
+    }
+    random_subject = {
+        limit = {
+            is_great_house_country = yes
+        }
+        country_event = {
+            id = STH_klingon_mechanics.153
+            days = 180
+            random = 170
+        }
+        country_event = {
+            id = STH_klingon_mechanics.154
+            days = 30
+        }
+        if = {
+            limit = {
+                check_variable = {
+                    which = houseDisloyalty
+                    value &lt;= -301
+                }
+            }
+            set_variable = {
+                which = houseDisloyalty
+                value = -300
+            }
+        }
+    }
+    random_subject = {
+        limit = {
+            is_great_house_country = yes
+        }
+        save_event_target_as = great_house_faction_1
+        get_kdf_gh_country = {
+            target = great_house_country_1
+        }
+    }
+    random_subject = {
+        limit = {
+            is_great_house_country = yes
+            NOT = {
+                is_same_value = event_target:great_house_faction_1
+            }
+        }
+        save_event_target_as = great_house_faction_2
+        get_kdf_gh_country = {
+            target = great_house_country_2
+        }
+    }
+}</code></pre>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.153.html"><code>STH_klingon_mechanics.153</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.154.html"><code>STH_klingon_mechanics.154</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.150.html"><code>STH_klingon_mechanics.150</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.150.html"><code>STH_klingon_mechanics.150</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.153.html"><code>STH_klingon_mechanics.153</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.154.html"><code>STH_klingon_mechanics.154</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

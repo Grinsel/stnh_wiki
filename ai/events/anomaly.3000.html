@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Careless Pawing - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.3000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Careless Pawing</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.3000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3000">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Careless Pawing (text key <code>anomaly.3000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_atmospheric_entry</code> (<a href="https://www.stnewhorizons.org/pictures/atmospheric_entry.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>According to a report from the crew of the [Root.GetName], their mission was a failure. Science Officer [Root.GetLeaderName] allegedly took manual control of the probe sent to retrieve a sample from the cluster, resulting in a collision between drone and mineral cluster that, while mild, resulted in the mineral cluster breaking apart completely.</p>
+
+<p>The crew is careful to note that the experience has left Science Officer [Root.GetLeaderName] somewhat shaken, and the mineral shards should still be of some value.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Its parts are equal to the sum of its parts.</li>
+<li>The [Root.Owner.GetName] finds such carelessness unacceptable.</li>
+</ol>
+
+<h2>Option 1 of 2: Its parts are equal to the sum of its parts.</h2>
+
+<p>Button text key: <code>anomaly.3000.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Gain trait: <strong>Carefree</strong></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Minerals</li>
+    <li><code>value = 18</code></li>
+    <li><code>min = 250</code></li>
+    <li><code>max = 5000</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: The [Root.Owner.GetName] finds such carelessness unacceptable.</h2>
+
+<p>Button text key: <code>anomaly.3000.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+50 Add Experience</li>
+  <li>Gain trait: <strong>Stubborn</strong></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

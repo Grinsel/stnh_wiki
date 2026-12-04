@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Doctrine Eternal - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.600.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Doctrine Eternal</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_voth_distant_origin.600</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.html">Events &gt; sth_voth_distant_origin</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.600">https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.600</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_voth_distant_origin</code> (faction: generic, category: misc, 41 events)</li>
+<li><strong>Title:</strong> Doctrine Eternal (text key <code>sth_voth_distant_origin.600.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_voth_city_ship_2</code> (<a href="https://www.stnewhorizons.org/pictures/voth_city_ship_2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_voth_distant_origin_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Ministry has reached its final conclusion. Truth without order is dissolution. The evidence of the Distant Origin will not be allowed to reorder Voth civilisation. It will be sealed, recast, or used to destroy those who would elevate memory above doctrine.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Voth Distant Origin Country: <strong>yes</strong></li>
+<li>Country flag <em>"sth_voth_path_doctrine_eternal"</em> is set</li>
+<li>Country flag <em>"sth_voth_doctrine_arc_started"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_doctrine_eternal_completed"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_distant_origin_evidence_sealed"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_origin_recast_as_doctrine"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_origin_heretics_discredited"</em> is set</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Seal away the evidence.</li>
+<li>Rewrite the truth.</li>
+<li>Discredit the heretics.</li>
+</ol>
+
+<h2>Option 1 of 3: Seal away the evidence.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.600.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove modifier <strong>"Evidence Sealed"</strong></li>
+<li>Remove modifier <strong>"Origin Recast as Doctrine"</strong></li>
+<li>Remove modifier <strong>"Heretics Discredited"</strong></li>
+<li>Set country flag <em>"sth_voth_distant_origin_evidence_sealed"</em></li>
+<li>Apply modifier <strong>"Evidence Sealed"</strong> for 3600 days</li>
+<li>Gain Unity +200</li>
+<li>Set variable <em>"sth_voth_doctrine_pressure"</em> = 1</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.html">sth_voth_distant_origin.610</a> after 180 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.html">The Silence of the Archives</a> (<code>sth_voth_distant_origin.610</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_distant_origin_evidence_sealed</code></p>
+
+<h2>Option 2 of 3: Rewrite the truth.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.600.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove modifier <strong>"Evidence Sealed"</strong></li>
+<li>Remove modifier <strong>"Origin Recast as Doctrine"</strong></li>
+<li>Remove modifier <strong>"Heretics Discredited"</strong></li>
+<li>Set country flag <em>"sth_voth_origin_recast_as_doctrine"</em></li>
+<li>Apply modifier <strong>"Origin Recast as Doctrine"</strong> for 3600 days</li>
+<li>Gain Unity +175, Society Research +100</li>
+<li>Set variable <em>"sth_voth_doctrine_pressure"</em> = 1</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.html">sth_voth_distant_origin.610</a> after 180 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.html">The Silence of the Archives</a> (<code>sth_voth_distant_origin.610</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_origin_recast_as_doctrine</code></p>
+
+<h2>Option 3 of 3: Discredit the heretics.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.600.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove modifier <strong>"Evidence Sealed"</strong></li>
+<li>Remove modifier <strong>"Origin Recast as Doctrine"</strong></li>
+<li>Remove modifier <strong>"Heretics Discredited"</strong></li>
+<li>Set country flag <em>"sth_voth_origin_heretics_discredited"</em></li>
+<li>Apply modifier <strong>"Heretics Discredited"</strong> for 3600 days</li>
+<li>Gain Unity +150</li>
+<li>Set variable <em>"sth_voth_doctrine_pressure"</em> = 2</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.html">sth_voth_distant_origin.610</a> after 180 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.html">The Silence of the Archives</a> (<code>sth_voth_distant_origin.610</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_origin_heretics_discredited</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.html">The Silence of the Archives</a> (<code>sth_voth_distant_origin.610</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.600.html">Doctrine Eternal</a> (<code>sth_voth_distant_origin.600</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.600.html">Doctrine Eternal</a> (<code>sth_voth_distant_origin.600</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.html">The Silence of the Archives</a> (<code>sth_voth_distant_origin.610</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.620.html">A Stable Lie</a> (<code>sth_voth_distant_origin.620</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.621.html">The Voth Withdraw</a> (<code>sth_voth_distant_origin.621</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_voth_distant_origin_evidence_sealed</code>, <code>sth_voth_origin_heretics_discredited</code>, <code>sth_voth_origin_recast_as_doctrine</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

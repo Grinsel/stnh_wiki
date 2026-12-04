@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fleet Operations Successful - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.109.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fleet Operations Successful</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_flavour.109</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.html">Events &gt; STH_federation_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.109">https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.109</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_flavour</code> (faction: federation, category: misc, 80 events)</li>
+<li><strong>Title:</strong> Fleet Operations Successful (text key <code>STH_federation_flavour.109.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federation_fleet</code> (<a href="https://www.stnewhorizons.org/pictures/federation_fleet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>After a fine demonstration of the skill and abilities of [diplomacy_leader.GetName] onboard [This.GetName], the integration of our potential member world can now continue with both sides pleased with the outcome of the fleet activity.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"diplomacy_leader"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>An excellent operation.</li>
+</ol>
+
+<h2>Option 1 of 1: An excellent operation.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.109.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+150 Add Experience</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Has trait <strong>Fleet Logistician</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>70:</strong></li>
+      <li><strong>30:</strong><ul>
+        <li>Gain trait: <strong>Fleet Logistician</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: [Target.GetAdjective] Integration into the [Owner.GetAdjective]</li></ul></li>
+    <li>Set Situation Locked: <strong>no</strong></li>
+    <li>+125 Add Situation Progress</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

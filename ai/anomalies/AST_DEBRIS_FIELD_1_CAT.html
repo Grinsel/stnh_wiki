@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Debris Field - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/anomalies/AST_DEBRIS_FIELD_1_CAT.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Debris Field</h1>
+
+<ul>
+<li><strong>Type:</strong> Anomaly</li>
+<li><strong>ID:</strong> <code>AST_DEBRIS_FIELD_1_CAT</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/anomalies/index.html">Anomalies &gt; Level 3</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/exploration.html?tab=anomalies&amp;select=AST_DEBRIS_FIELD_1_CAT">https://www.stnewhorizons.org/exploration.html?tab=anomalies&amp;select=AST_DEBRIS_FIELD_1_CAT</a></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Sensors report a number of possible points of interest within the dense debris field surrounding [Root.GetName].</p>
+
+<h2>Stats</h2>
+
+<ul>
+<li><strong>Level:</strong> 3 (difficulty level of the anomaly)</li>
+<li><strong>Max Once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_mining_station</code></li>
+<li><strong>File:</strong> <code>01_anomaly_categories.txt</code></li>
+</ul>
+
+<h2>Success Outcomes (4)</h2>
+
+<p>When the anomaly is researched successfully, one of these events fires (chosen by weight; some weights depend on conditions). Direct follow-up events are listed after "leads to":</p>
+
+<h3>Outcome 1</h3>
+
+<ul>
+<li>Event: <a href="https://www.stnewhorizons.org/ai/events/anomaly.95.html">Important to Someone Else</a> (<code>anomaly.95</code>) - leads to: <a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>)</li>
+<li>Base weight: 0</li>
+</ul>
+
+<h4>Weight changes</h4>
+
+<ul>
+<li><strong>+1 priority</strong></li>
+</ul>
+
+<p>Full definition (the summary above omits the conditions of some entries):</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li><code>add = 1</code></li>
+  <li><strong>Any System:</strong><ul>
+    <li>Star flag <em>"com_sol"</em> is set OR Star flag <em>"nuked_sol"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Is Stnh Primative: <strong>yes</strong></li>
+    <li>Country flag <em>"humans_early_space_age"</em> is set</li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Species Portrait: Human</li>
+      <li>Country flag <em>"human_1"</em> is set</li>
+      <li>Country flag <em>"human_2"</em> is set</li>
+      <li>Country flag <em>"found_pioneer"</em> is set</li>
+      <li>Country flag <em>"found_voyager"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Outcome 2</h3>
+
+<ul>
+<li>Event: <a href="https://www.stnewhorizons.org/ai/events/anomaly.100.html">Catching up with a Pioneer</a> (<code>anomaly.100</code>)</li>
+<li>Base weight: 0</li>
+</ul>
+
+<h4>Weight changes</h4>
+
+<ul>
+<li><strong>+1 priority</strong></li>
+</ul>
+
+<p>Full definition (the summary above omits the conditions of some entries):</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li><code>add = 1</code></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"human_1"</em> is set OR Country flag <em>"human_2"</em> is set OR Species Portrait: Human</li>
+    <li><strong>Not:</strong> Country flag <em>"found_pioneer"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Outcome 3</h3>
+
+<ul>
+<li>Event: <a href="https://www.stnewhorizons.org/ai/events/anomaly.105.html">Old-Timey Tunes</a> (<code>anomaly.105</code>) - leads to: <a href="https://www.stnewhorizons.org/ai/events/story.1.html">Contact Report: Simple Forms of Life</a> (<code>story.1</code>)</li>
+<li>Base weight: 0</li>
+</ul>
+
+<h4>Weight changes</h4>
+
+<ul>
+<li><strong>+1 priority</strong></li>
+</ul>
+
+<p>Full definition (the summary above omits the conditions of some entries):</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li><code>add = 1</code></li>
+  <li><strong>Any System:</strong><ul>
+    <li>Star flag <em>"com_sol"</em> is set OR Star flag <em>"nuked_sol"</em> is set</li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Species Portrait: Human</li>
+      <li>Country flag <em>"human_1"</em> is set</li>
+      <li>Country flag <em>"human_2"</em> is set</li>
+      <li>Country flag <em>"found_pioneer"</em> is set</li>
+      <li>Country flag <em>"found_voyager"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Outcome 4</h3>
+
+<ul>
+<li>Event: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3040.html">Pirate Exiles</a> (<code>anomaly.3040</code>)</li>
+<li>Base weight: 1</li>
+</ul>
+
+<h2>Spawn Chance (where and how often it appears)</h2>
+
+<ul>
+<li><strong>+3 priority</strong></li>
+</ul>
+
+<p>Full definition (the summary above omits the conditions of some entries):</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li><code>add = 3</code></li>
+  <li>Is Asteroid: <strong>yes</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Any System:</strong><ul>
+      <li>Star flag <em>"com_sol"</em> is set OR Star flag <em>"nuked_sol"</em> is set</li></ul></li>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"human_1"</em> is set OR Country flag <em>"humans_early_space_age"</em> is set</li></ul></li></ul></li>
+  <li><strong>FROM:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Country flag <em>"found_voyager"</em> is set</li>
+        <li>Country flag <em>"found_pioneer"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>The source:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Has Normal Anomalies: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/anomalies/index.html">Anomalies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

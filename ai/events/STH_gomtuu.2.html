@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Race to find the Tin Man - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Race to find the Tin Man</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gomtuu.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.html">Events &gt; STH_gomtuu</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&amp;selectedEvent=STH_gomtuu.2">https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&amp;selectedEvent=STH_gomtuu.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gomtuu</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Race to find the Tin Man (text key <code>STH_gomtuu.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_gomtuu</code> (<a href="https://www.stnewhorizons.org/pictures/gomtuu.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_gomtuu_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our scientists have been scouring the last known coordinates of the location of the creature known as Tin Man.</p>
+
+<p>Worryingly it looks like we are not the only people tracking the creature - the race is on...</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not the capital</li>
+    <li>Is owned by The root scope</li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Sth Gomtuu Planet3 Flag 1</li></ul></li>
+  <li>Remember this globally as target <em>"sth_gomtuu_planet3_flag_1"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Send a starship.</li>
+<li>Send the flagship.</li>
+</ol>
+
+<h2>Option 1 of 2: Send a starship.</h2>
+
+<p>Button text key: <code>STH_gomtuu.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: On the trail of Gomtuu</li>
+  <li>Location: Event Target:Sth Gomtuu Planet3 Flag 1</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Send the flagship.</h2>
+
+<p>Button text key: <code>STH_gomtuu.2.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned fleet where:</strong><ul>
+  <li>Fleet flag <em>"flag_ship"</em> is set</li></ul></li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Heroic Leader: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: On the trail of Gomtuu</li>
+  <li>Location: Event Target:Sth Gomtuu Planet3 Flag 1</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: On the trail of Gomtuu</li>
+  <li>Location: Event Target:Sth Gomtuu Planet3 Flag 1</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: On the trail of Gomtuu</li>
+  <li>Location: Event Target:Sth Gomtuu Planet3 Flag 1</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.1.html">The Tin Man Found</a> (<code>STH_gomtuu.1</code>) - via option 1 "Exciting!"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.1000.html"><code>STH_gomtuu.1000</code></a>; this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.1000.html"><code>STH_gomtuu.1000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.1001.html"><code>STH_gomtuu.1001</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.1.html">The Tin Man Found</a> (<code>STH_gomtuu.1</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.2.html">Race to find the Tin Man</a> (<code>STH_gomtuu.2</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

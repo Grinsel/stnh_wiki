@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ancient Manufactory - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.3125.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ancient Manufactory</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.3125</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3125">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3125</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Ancient Manufactory (text key <code>anomaly.3125.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_mining_station</code> (<a href="https://www.stnewhorizons.org/pictures/mining_station.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The orbital station appears to have once functioned as a mineral extraction and processing center for the asteroid, not wholly dissimilar from our own mining station designs.</p>
+
+<p>Science Officer [Root.GetLeaderName] expects that a handful of engineers - ideally [Root.Owner.GetSpeciesNamePlural] already stationed on military vessels - just might be able to restore the station to working order.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is player-controlled</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Remember this as target <em>"shipowner"</em></li></ul></li>
+<li><strong>The star system:</strong><ul>
+  <li>Remember this as target <em>"manufactory_system"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>We have no interest in xeno wreckage.</li>
+<li>Let us restore this station.</li>
+<li>Better leave it alone.</li>
+</ol>
+
+<h2>Option 1 of 3: We have no interest in xeno wreckage.</h2>
+
+<p>Button text key: <code>anomaly.3125.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Large Fixed Influence Reward: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Let us restore this station.</h2>
+
+<p>Button text key: <code>anomaly.3125.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Mining Restoration</li>
+    <li>Location: This</li>
+    <li>Owner: Root.Owner</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Better leave it alone.</h2>
+
+<p>Button text key: <code>anomaly.3125.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophobe</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[target_country.GetAdj] Operations Disrupted - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_operation.2575.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[target_country.GetAdj] Operations Disrupted</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_operation.2575</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-operation.html">Events &gt; STH_operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_operation&amp;selectedEvent=STH_operation.2575">https://www.stnewhorizons.org/events.html?namespace=STH_operation&amp;selectedEvent=STH_operation.2575</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_operation</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> [target_country.GetAdj] Operations Disrupted (text key <code>STH_operation.2575.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_operation_events.txt</code></li>
+</ul>
+
+<h2>Description (6 variants)</h2>
+
+<p>The event text has 6 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 6</h2>
+
+<p>Our counter-intelligence operation against the [target_country.GetName] was a huge success! Spymaster [fromfrom.spynetwork.leader.GetName] was able to arrest many of the identified agents in a series of coordinated operations across the [Root.GetName]. Their operations have been significantly disrupted as a result of our efforts.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Counter Spy Security</li>
+  <li>Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 6</h2>
+
+<p>Spymaster [fromfrom.spynetwork.leader.GetName] was able to arrest many of the identified agents in a series of staged operations, disrupting the [target_country.GetAdj] spy network within our borders. Unfortunately, despite the efforts of our intelligence agents, a number of [target_country.GetAdj] spies managed to evade our capture and have fled our reach.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Counter Spy Security</li>
+  <li><strong>Not:</strong> Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 6</h2>
+
+<p>Our operation against the [target_country.GetName] was a huge success! Spymaster [fromfrom.spynetwork.leader.GetName] was able to identify a key asset and was able to flip it to our purposes, compromising a key portion of the [target_country.GetAdj] spy network.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Counter Spy Asset</li>
+  <li>Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h2>Description variant 4 of 6</h2>
+
+<p>Spymaster [fromfrom.spynetwork.leader.GetName] was able to identify a key asset in the [target_country.GetAdj] spy network. Unfortunately the [target_country.GetName] detected our plans and the asset vanished before we could acquire it for ourselves.</p>
+
+<p>While the operation did not go as planned, the loss of this asset will still result in a major setback in their efforts against us.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Counter Spy Asset</li>
+  <li><strong>Not:</strong> Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h2>Description variant 5 of 6</h2>
+
+<p>Our operation against the [target_country.GetName] was a huge success! Our agents have begun feeding the [target_country.GetAdj] spy network false information, allowing our operatives to manipulate their network and disrupt their operations against us, setting them back years.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Counter Spy Feed</li>
+  <li>Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h2>Description variant 6 of 6</h2>
+
+<p>Our agents have begun feeding the [target_country.GetAdj] spy network false information, allowing our operatives to manipulate their network. Unfortunately, the [target_country.GetName] have begun to suspect that some of their informants have been compromised.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Counter Spy Feed</li>
+  <li><strong>Not:</strong> Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source's source exists</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Excellent.</li>
+<li>Keep at it.</li>
+<li>OK</li>
+</ol>
+
+<h2>Option 1 of 3: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Has adopted tradition <strong>Information Security</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source's source -&gt; Spynetwork:</strong><ul>
+    <li><strong>Add Spy Network Level On Success Effect:</strong><ul>
+      <li>-10 VALUE</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Has Espionage Operation Flag: Counter Spy Security</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "target spynetwork":</strong><ul>
+    <li>Apply modifier <strong>"Recent Arrests"</strong> for 3600 days</li>
+    <li>-40 Add Spy Network Level</li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Has Espionage Operation Flag: Counter Spy Asset</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Espionage Sabotage Random Asset: <strong>yes</strong></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Has authority type <strong>Hive Mind</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Espionage Create Asset Hive: <strong>yes</strong></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Has authority type <strong>Machine Intelligence</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Espionage Create Asset Machine: <strong>yes</strong></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li>Espionage Create Asset Regular: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Target "target spynetwork":</strong><ul>
+    <li>Apply modifier <strong>"Compromised Operative"</strong> for 3600 days</li>
+    <li>-10 Add Spy Network Level</li></ul></li>
+  <li><strong>Target "target country":</strong><ul>
+    <li>Set country flag <em>"asset_destroyed"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Has Espionage Operation Flag: Counter Spy Feed</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "target spynetwork":</strong><ul>
+    <li>Apply modifier <strong>"Compromised Informant"</strong> for 3600 days</li>
+    <li>-10 Add Spy Network Level</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>asset_destroyed</code></p>
+
+<h2>Option 2 of 3: Keep at it.</h2>
+
+<p>Button text key: <code>STH_operation.2575.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Smooth Exit</li>
+  <li>Has Espionage Asset Subterfuge: <strong>yes</strong></li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>Any Espionage Operation:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "target country"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as ROOT</li></ul></li></ul></li>
+  <li><strong>Target "target country":</strong><ul>
+    <li><strong>Any Spynetwork:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as Target "target country"</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li>
+      <li>Has active modifier <strong>Sleeper Cells</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Has adopted tradition <strong>Information Security</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source's source -&gt; Spynetwork:</strong><ul>
+    <li><strong>Add Spy Network Level On Success Effect:</strong><ul>
+      <li>-10 VALUE</li></ul></li></ul></li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li>Destroy Espionage Asset Subterfuge: <strong>yes</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Any Espionage Operation:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as Target "target country"</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as ROOT</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Our agents have discovered an operation in progress.</em></li>
+    <li><strong>Random Espionage Operation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as Target "target country"</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as ROOT</li></ul></li></ul></li>
+      <li>Remember this as target <em>"target_operation"</em></li>
+      <li>Set Espionage Operation Progress Locked: <strong>yes</strong></li></ul></li>
+    <li><strong>Target "target country":</strong><ul>
+      <li>Set country flag <em>"operation_compromised"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><em>Our operatives have discovered [target_country.GetAdj] sleeper agents.</em></li>
+    <li><strong>Target "target country":</strong><ul>
+      <li><strong>Pick a random spy network:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li>Is the same as Target "target country"</li></ul></li>
+          <li><strong>Target:</strong><ul>
+            <li>Is the same as The root scope</li></ul></li>
+          <li>Has active modifier <strong>Sleeper Cells</strong></li></ul></li>
+        <li>Remove modifier <strong>"Sleeper Cells"</strong></li></ul></li></ul></li>
+    <li><strong>Target "target country":</strong><ul>
+      <li>Set country flag <em>"sleeper_cell_compromised"</em></li></ul></li></ul></li>
+  <li><strong>Target "target country":</strong><ul>
+    <li>Set country flag <em>"espionage_caught_spies"</em> (20 days)</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Any Spynetwork:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as Target "target country"</li></ul></li>
+      <li>Is Spynetwork Level: more than 5</li></ul></li>
+    <li><strong>Not:</strong> Country flag <em>"recently_received_espionage_asset"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">espionage.1040</a> after 15 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Has Espionage Operation Flag: Counter Spy Security</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "target spynetwork":</strong><ul>
+    <li>Apply modifier <strong>"Recent Arrests"</strong> for 3600 days</li>
+    <li>-40 Add Spy Network Level</li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Has Espionage Operation Flag: Counter Spy Asset</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Espionage Sabotage Random Asset: <strong>yes</strong></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Has authority type <strong>Hive Mind</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Espionage Create Asset Hive: <strong>yes</strong></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Has authority type <strong>Machine Intelligence</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Espionage Create Asset Machine: <strong>yes</strong></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li>Espionage Create Asset Regular: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Target "target spynetwork":</strong><ul>
+    <li>Apply modifier <strong>"Compromised Operative"</strong> for 3600 days</li>
+    <li>-10 Add Spy Network Level</li></ul></li>
+  <li><strong>Target "target country":</strong><ul>
+    <li>Set country flag <em>"asset_destroyed"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Has Espionage Operation Flag: Counter Spy Feed</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "target spynetwork":</strong><ul>
+    <li>Apply modifier <strong>"Compromised Informant"</strong> for 3600 days</li>
+    <li>-10 Add Spy Network Level</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>asset_destroyed</code>, <code>espionage_caught_spies</code>, <code>operation_compromised</code>, <code>sleeper_cell_compromised</code></p>
+
+<h2>Option 3 of 3: OK</h2>
+
+<p>Button text key: <code>OK</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Not:</strong> Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source's source -&gt; Spynetwork:</strong><ul>
+  <li><strong>Add Spy Network Level On Success Effect:</strong><ul>
+    <li>-15 VALUE</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Has Espionage Operation Flag: Counter Spy Security</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "target spynetwork":</strong><ul>
+    <li>Apply modifier <strong>"Recent Arrests"</strong> for 3600 days</li>
+    <li>-20 Add Spy Network Level</li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Has Espionage Operation Flag: Counter Spy Asset</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Espionage Sabotage Random Asset: <strong>yes</strong></li></ul></li>
+  <li><strong>Target "target spynetwork":</strong><ul>
+    <li>Apply modifier <strong>"Compromised Operative"</strong> for 3600 days</li></ul></li>
+  <li><strong>Target "target country":</strong><ul>
+    <li>Set country flag <em>"asset_destroyed"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Has Espionage Operation Flag: Counter Spy Feed</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "target spynetwork":</strong><ul>
+    <li>Apply modifier <strong>"Compromised Informant"</strong> for 3600 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>asset_destroyed</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em>We must wait at least 6 years before attempting another operation against the [target_country.GetName].</em></li>
+<li>Set country flag <em>"recent_counter_spy"</em> (2160 days)</li>
+<li><strong>The source's source -&gt; Spynetwork:</strong><ul>
+  <li><strong>Set Saved Date:</strong><ul>
+    <li>Key: Recent Counter Spy</li>
+    <li>+2160 Days From Present</li>
+    <li>+2160 Expires</li></ul></li></ul></li>
+<li><strong>Target "target country":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2576.html">STH_operation.2576</a></li></ul></li>
+<li>Destroy Espionage Operation: Fromfrom</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.2574.html"><code>STH_operation.2574</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.2576.html">Operations Disrupted</a> (<code>STH_operation.2576</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2575.html">[target_country.GetAdj] Operations Disrupted</a> (<code>STH_operation.2575</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>asset_destroyed</code>, <code>espionage_caught_spies</code>, <code>operation_compromised</code>, <code>recent_counter_spy</code>, <code>sleeper_cell_compromised</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

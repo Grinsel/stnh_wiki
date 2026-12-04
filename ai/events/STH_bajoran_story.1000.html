@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Explore the Denorios Belt - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Explore the Denorios Belt</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_bajoran_story.1000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-story.html">Events &gt; STH_bajoran_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_story&amp;selectedEvent=STH_bajoran_story.1000">https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_story&amp;selectedEvent=STH_bajoran_story.1000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_bajoran_story</code> (faction: bajoran, category: story, 44 events)</li>
+<li><strong>Title:</strong> Explore the Denorios Belt (text key <code>STH_bajoran_story.1000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_bajoranWormhole_1</code> (<a href="https://www.stnewhorizons.org/pictures/bajoranWormhole1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Severe neutrino disturbances have been detected in the region of the [bajoran_system.GetName]'s Denorios Belt. [Root.GetName] scientists urge the dispatch of a scientific mission to study the anomalies.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is not an Assimilator</li>
+<li>Global flag <em>"bajoran_wormhole"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li><strong>Not:</strong> Global flag <em>"STH_canon_mode_on"</em> is set</li>
+    <li>Years passed: more than 130</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Global flag <em>"STH_canon_mode_on"</em> is set</li>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: at least 212</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>yes</strong></li>
+    <li>Years passed: more than 68</li></ul></li></ul></li>
+<li>Target "bajoran system" exists</li>
+<li>Target "idran system" exists</li>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li><strong>The star system:</strong><ul>
+    <li>Is the same as Target "bajoran system"</li></ul></li></ul></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has Special Project: Explore the Denorios Belt</li>
+  <li>Has Special Project: Explore the Denorios Belt</li></ul></li>
+<li><strong>Target "bajoran system":</strong><ul>
+  <li><strong>Not:</strong> Has Natural Wormhole:</li>
+  <li><strong>Any System Ambient Object:</strong><ul>
+    <li>Has Ambient Object Flag: Denorios Belt</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"bajoran_homeworld"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"bajoran_system"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Dispatch a shuttle.</li>
+<li>Sensor ghosts are not our concern.</li>
+</ol>
+
+<h2>Option 1 of 2: Dispatch a shuttle.</h2>
+
+<p>Button text key: <code>STH_bajoran_story.1000.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"bajoran_homeworld"</em> is set</li></ul></li>
+  <li><strong>Random System Ambient Object:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Ambient Object Flag: Denorios Belt Target</li></ul></li>
+    <li>Remember this as target <em>"denorios_belt_object"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+    <li>Is player-controlled</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader Class: Legendary Leader</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Explore the Denorios Belt</li>
+    <li>Owner: Root</li>
+    <li>Location: Event Target:Denorios Belt Object</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+    <li>Is player-controlled</li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader Class: Legendary Leader</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Explore the Denorios Belt</li>
+    <li>Owner: Root</li>
+    <li>Location: Event Target:Denorios Belt Object</li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Explore the Denorios Belt</li>
+    <li>Owner: Root</li>
+    <li>Location: Event Target:Denorios Belt Object</li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is AI-controlled</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Scientist</li>
+        <li>Species: Event Target:BajoranSpecies</li>
+        <li>Name: Kira Nerys</li>
+        <li>+3 Skill</li>
+        <li><strong>Traits:</strong><ul>
+          <li>Trait: Spark of Genius</li>
+          <li>Trait: Expertise: Materials</li></ul></li></ul></li>
+      <li><strong>The newly created leader:</strong><ul>
+        <li>Set Gender: Female</li></ul></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li>Name: Bajoran Scout</li></ul></li>
+      <li><strong>The newly created fleet:</strong><ul>
+        <li>Transfer ownership to: The root scope</li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: Bajoran Scout</li>
+          <li>Random Existing Design: Science Ship</li>
+          <li>Graphical Culture: Root</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li>Assign leader: last_created_leader</li>
+        <li>Set Location: Event Target:Denorios Belt Object</li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+      <li>Is AI-controlled</li></ul></li>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"bajoran_republic"</em> is set</li>
+      <li>Is AI-controlled</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+        <li>Is AI-controlled</li></ul></li>
+      <li><strong>Pick a random owned fleet:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Ship class is <strong>Science Ship</strong></li></ul></li>
+        <li><strong>Fleet Action Research Special Project:</strong><ul>
+          <li>Special Project: Explore the Denorios Belt</li>
+          <li><strong>Target:</strong> event_target:denorios_belt_object</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Sensor ghosts are not our concern.</h2>
+
+<p>Button text key: <code>STH_bajoran_story.1000.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em>Log: "STH_bajoran_story.1000 ended"</em></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_decade_pulse_country</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

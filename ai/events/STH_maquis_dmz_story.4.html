@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_maquis_dmz_story.4 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_maquis_dmz_story.4</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_maquis_dmz_story.4</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-maquis-dmz-story.html">Events &gt; STH_maquis_dmz_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&amp;selectedEvent=STH_maquis_dmz_story.4">https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&amp;selectedEvent=STH_maquis_dmz_story.4</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_maquis_dmz_story</code> (faction: generic, category: story, 17 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_maquis_dmz_story_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source (3rd level):</strong><ul>
+  <li><strong>Create Rebels:</strong><ul>
+    <li>Name:</li>
+    <li>Authority: Root.From</li>
+    <li><strong>Civics:</strong><ul>
+      <li>Civic: Guerrilla Economics</li>
+      <li>Civic: Freedom Fighters</li></ul></li>
+    <li>Species: Root.From</li>
+    <li><strong>Ethos:</strong><ul>
+      <li>Ethic: Militarist</li></ul></li>
+    <li><strong>Flag:</strong><ul>
+      <li><strong>Icon:</strong><ul>
+        <li>Category: Trek</li>
+        <li>File: Maquis.Dds</li></ul></li>
+      <li><strong>Background:</strong><ul>
+        <li>Category: Backgrounds</li>
+        <li>File: 00 Solid.Dds</li></ul></li>
+      <li><strong>Colors:</strong><ul>
+        <li>customcolor1001</li>
+        <li>customcolor2001</li>
+        <li>null</li>
+        <li>null</li></ul></li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Country Type: Fail text</li>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Random Ruler</li>
+        <li>Species: Owner Species</li>
+        <li>Name:</li>
+        <li>Skill:</li></ul></li>
+      <li>Set Maquis Name: <strong>yes</strong></li>
+      <li>Set country flag <em>"maquisRebelsDMZ"</em></li>
+      <li>Remember this as target <em>"maquisCountryDMZ"</em></li>
+      <li>Set Graphical Culture: Maquis 01</li>
+      <li>Remember this globally as target <em>"maquisCountryDMZ"</em></li>
+      <li>Add Appropriate Start Techs: <strong>yes</strong></li>
+      <li><strong>Copy Techs From:</strong><ul>
+        <li><strong>Target:</strong> event_target:united_federation_of_planets</li></ul></li>
+      <li><strong>Copy Techs From:</strong><ul>
+        <li><strong>Target:</strong> event_target:cardassian_union</li></ul></li>
+      <li>Apply opinion modifier <em>"opinion_unsupported_colonists"</em> towards The root scope</li>
+      <li>Set Starting Resources: <strong>yes</strong></li>
+      <li>Apply modifier <strong>"Rebellion Advantage Naval Capacity Bonus"</strong> for -1 days</li></ul></li></ul></li>
+  <li>Transfer ownership to: Target "maquisCountryDMZ"</li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>starbase exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "maquisCountryDMZ"</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Every System Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"dmzFrom:@From"</em> is set</li></ul></li>
+  <li>Remove star flag <em>"dmzFrom:@From"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>starbase exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Starbase:</strong><ul>
+      <li>Transfer ownership to: Target "maquisCountryDMZ"</li></ul></li></ul></li>
+  <li><strong>Every System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li></ul></li>
+    <li>Transfer ownership to: Target "maquisCountryDMZ"</li></ul></li></ul></li>
+<li><strong>Target "maquisCountryDMZ":</strong><ul>
+  <li><strong>The root scope -&gt; The source:</strong><ul>
+    <li>Remember this as target <em>"originalCountry"</em></li></ul></li>
+  <li>Remember this as target <em>"rebelCountry"</em></li>
+  <li>Generate Nz Rebel Fleet: <strong>yes</strong></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong></li>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.40.html">STH_maquis_dmz_story.40</a> after 360 days (random delay up to 10 days)</li></ul></li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_demanded_subjectization"</em> towards Target "cardassian union"</li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: Target "maquisCountryDMZ"</li>
+  <li>Set Location: Event Target:MaquisCountryDMZ.Capital Scope</li></ul></li>
+<li><strong>Target "cardassian union":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "maquisCountryDMZ"</li>
+  <li>Apply opinion modifier <em>"opinion_cardassians_disdain"</em> towards Target "maquisCountryDMZ"</li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.30.html">STH_maquis_dmz_story.30</a> after 2 days</li></ul></li>
+<li><strong>Target "cardassian union":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.31.html">STH_maquis_dmz_story.31</a> after 2 days</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.html"><code>STH_maquis_dmz_story.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.30.html">The Maquis</a> (<code>STH_maquis_dmz_story.30</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.31.html">The [FromFrom.GetName]</a> (<code>STH_maquis_dmz_story.31</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.40.html"><code>STH_maquis_dmz_story.40</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 16 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.html"><code>STH_maquis_dmz_story.1</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.html"><code>STH_maquis_dmz_story.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.html"><code>STH_maquis_dmz_story.4</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>maquisRebelsDMZ</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

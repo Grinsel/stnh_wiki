@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[Root.GetSpecialCountryAdjective] Council - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/theFederation.98.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[Root.GetSpecialCountryAdjective] Council</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>theFederation.98</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/thefederation.html">Events &gt; theFederation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.98">https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.98</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>theFederation</code> (faction: federation, category: misc, 119 events)</li>
+<li><strong>Title:</strong> [Root.GetSpecialCountryAdjective] Council (text key <code>theFederation.98.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationCouncil</code> (<a href="https://www.stnewhorizons.org/pictures/federationCouncil.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Council Members are broadly supportive of improving relations with the [From.GetName], and the initial response from [From.GetRulerTitle] [From.GetRulerName] on [From.Capital.GetName] is positive.</p>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName] is presented with a range of options for the level of time and resources to be expended through the programme.</p>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Low-intensity diplomacy.</li>
+<li>Medium-intensity diplomacy.</li>
+<li>High-intensity diplomacy.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 4: Low-intensity diplomacy.</h2>
+
+<p>Button text key: <code>theFederation.98.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>The [From.GetName] receives limited diplomatic overtures and concessions which improves relations between the two empires by +25 for a time.</em> (key <code>theFederation.98.a.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>The source exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>The source exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.142.html">theFederation.142</a> after 7 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.142.html">[From.GetName] Diplomacy</a> (<code>theFederation.142</code>)</li>
+</ul>
+
+<h2>Option 2 of 4: Medium-intensity diplomacy.</h2>
+
+<p>Button text key: <code>theFederation.98.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>At the cost of -150, the [From.GetName] receives moderate diplomatic overtures and concessions which improves relations between the two empires by +50 for a time. It also increase their influence by +90.</em> (key <code>theFederation.98.b.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>The source exists</li>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Influence</li>
+  <li>Amount: more than 149</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>The source exists</li>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Influence</li>
+  <li>Amount: more than 149</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Large Fixed Influence Cost: <strong>yes</strong></li>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.143.html">theFederation.143</a> after 7 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.143.html">[From.GetName] Diplomacy</a> (<code>theFederation.143</code>)</li>
+</ul>
+
+<h2>Option 3 of 4: High-intensity diplomacy.</h2>
+
+<p>Button text key: <code>theFederation.98.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>At the cost of -300, the [From.GetName] receives large diplomatic overtures and concessions which improves relations between the two empires by +75 for a time. It also increase their influence by +200.</em> (key <code>theFederation.98.c.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>The source exists</li>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Influence</li>
+  <li>Amount: more than 299</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>The source exists</li>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Influence</li>
+  <li>Amount: more than 299</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.144.html">theFederation.144</a> after 7 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.144.html">[From.GetName] Diplomacy</a> (<code>theFederation.144</code>)</li>
+</ul>
+
+<h2>Option 4 of 4: Back.</h2>
+
+<p>Button text key: <code>theFederation.98.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.95.html">theFederation.95</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.95.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.95</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.95.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.95</code>) - via option 1 "Improve relations with [diplomacy1.GetName].", option 2 "Improve relations with [diplomacy2.GetName].", option 3 "Improve relations with [diplomacy3.GetName].", option 4 "Improve relations with [diplomacy4.GetName]."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.95.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.95</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.142.html">[From.GetName] Diplomacy</a> (<code>theFederation.142</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.143.html">[From.GetName] Diplomacy</a> (<code>theFederation.143</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.144.html">[From.GetName] Diplomacy</a> (<code>theFederation.144</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 12.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/theFederation.95.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.95</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/theFederation.98.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.98</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

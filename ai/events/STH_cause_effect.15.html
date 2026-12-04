@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Back to the future - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.15.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Back to the future</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_cause_effect.15</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-cause-effect.html">Events &gt; STH_cause_effect</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&amp;selectedEvent=STH_cause_effect.15">https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&amp;selectedEvent=STH_cause_effect.15</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_cause_effect</code> (faction: generic, category: anomaly, 23 events)</li>
+<li><strong>Title:</strong> Back to the future (text key <code>STH_cause_effect.15.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>Root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_fedshipDestroyed</code> (<a href="https://www.stnewhorizons.org/pictures/fedshipDestroyed.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_causeEffect.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The bay door opens with gas violently rushing out, successfully pushing the ship out of the path of the other ship and saving it, the Captain's belief in the power of the number three paid off. Power is restored and [cause_effect_leader.GetName] asks what happened, it looks like the ship had been stuck in the time loop for over a month. The [cause_effect_ship.GetName] is then hailed by the other ship, which explains that they have been stuck in the time loop for almost 100 years and are amazed to learn how much time they have lost. The Captain of the vessel lost in time is prepared to rejoin the fleet and provide a valuable and experienced asset. The data pulled from the ships computers will provide a wealth of research points for our scientists.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Any Galaxy Planet:</strong><ul>
+      <li>Has Carrier Flag: Investigation Target C E</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Random Galaxy Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Carrier Flag: Investigation Target C E</li></ul></li>
+      <li>Remember this as target <em>"investigation_target_c_e"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Pick a random owned planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is the capital world</li></ul></li>
+      <li>Remember this as target <em>"investigation_target_c_e"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Scrap the ship for the resources.</li>
+</ol>
+
+<h2>Option 1 of 1: Scrap the ship for the resources.</h2>
+
+<p>Button text key: <code>STH_cause_effect.15.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Morgan Bateson</li>
+    <li>+42 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Gender: Male</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:EarthPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Logician</li>
+      <li>Trait: Adaptable</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Background Job: Starfleet Commander</li>
+      <li>Set leader flag <em>"morgan_bateson"</em></li>
+      <li>Change Leader Portrait: CharBateson</li>
+      <li>Legend Hero Recruit Message: <strong>yes</strong></li>
+      <li>Set leader flag <em>"sthero"</em></li>
+      <li>Remember this as target <em>"bozemanAdmiral"</em></li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Ship Trapped In Time</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Root -&gt; Owner</li>
+      <li><strong>Create Ship Design:</strong><ul>
+        <li>Design: Bozeman</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: USS Bozeman NCC-1941</li>
+        <li>Design: Last Created Design</li>
+        <li>Graphical Culture: In Federation</li></ul></li>
+      <li>Set Location: Event Target:Investigation Target C E</li>
+      <li>Set Fleet Stance: Aggressive</li>
+      <li>Assign leader: Target "bozemanAdmiral"</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>morgan_bateson</code>, <code>sthero</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.14.html">The law of three</a> (<code>STH_cause_effect.14</code>) - via option 1 "Blow the shuttle bay doors.", option 2 "Blow the shuttle bay doors."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 17 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.html">Cause and Effect</a> (<code>STH_cause_effect.4</code>); this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.html">Cause and Effect</a> (<code>STH_cause_effect.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.5.html">Cause and Effect</a> (<code>STH_cause_effect.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.6.html">Deja Vu</a> (<code>STH_cause_effect.6</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.7.html">Deja Vu</a> (<code>STH_cause_effect.7</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.8.html">Deja Vu</a> (<code>STH_cause_effect.8</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.9.html">Caught in a time loop</a> (<code>STH_cause_effect.9</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.10.html">Caught in a time loop</a> (<code>STH_cause_effect.10</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.11.html">Caught in a time loop</a> (<code>STH_cause_effect.11</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.html">Caught in a time loop</a> (<code>STH_cause_effect.12</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.14.html">The law of three</a> (<code>STH_cause_effect.14</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.15.html">Back to the future</a> (<code>STH_cause_effect.15</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>morgan_bateson</code>, <code>sthero</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

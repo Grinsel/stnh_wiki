@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_performance.3 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_performance.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_performance.3</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_performance.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-performance.html">Events &gt; STH_performance</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_performance&amp;selectedEvent=STH_performance.3">https://www.stnewhorizons.org/events.html?namespace=STH_performance&amp;selectedEvent=STH_performance.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_performance</code> (faction: generic, category: misc, 25 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_performance.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country type is <strong>Fail text</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country type is <strong>Fail text</strong></li>
+    <li>Has Established Contact: Root</li>
+    <li>Has policy: <em>"unrestricted_wars"</em> OR Has policy: <em>"ideological_wars"</em></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Has <strong>Gestalt Consciousness</strong> ethic</li>
+      <li>Has <strong>Ancient Machine Consciousness</strong> ethic</li>
+      <li>Is In Federation With: Root</li></ul></li>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>All of:</strong><ul>
+        <li>Is Xenophile</li>
+        <li><strong>The root scope:</strong><ul>
+          <li>Is not Xenophile</li></ul></li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li>Is Xenophobe</li>
+        <li><strong>The root scope:</strong><ul>
+          <li>Is not Xenophobe</li></ul></li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li>Is Authoritarian</li>
+        <li><strong>The root scope:</strong><ul>
+          <li>Is not Authoritarian</li></ul></li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li>Is Egalitarian</li>
+        <li><strong>The root scope:</strong><ul>
+          <li>Is not Egalitarian</li></ul></li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li>Is Spiritualist</li>
+        <li><strong>The root scope:</strong><ul>
+          <li>Is not Spiritualist</li></ul></li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li>Is Materialist</li>
+        <li><strong>The root scope:</strong><ul>
+          <li>Is not Materialist</li></ul></li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li>Is Militarist</li>
+        <li><strong>The root scope:</strong><ul>
+          <li>Is not Militarist</li></ul></li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li>Is Pacifist</li>
+        <li><strong>The root scope:</strong><ul>
+          <li>Is not Pacifist</li></ul></li></ul></li></ul></li>
+    <li><strong>Not:</strong> Is Overlord To: Root</li>
+    <li><strong>Any one of:</strong><ul>
+      <li>Is independent</li>
+      <li><strong>The overlord:</strong><ul>
+        <li><strong>Not:</strong> Is the same as The root scope</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"perf_cb_ideology"</em></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Remove country flag <em>"perf_cb_ideology"</em></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>perf_cb_ideology</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

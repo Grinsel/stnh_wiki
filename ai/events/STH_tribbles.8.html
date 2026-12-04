@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Vessel under attack! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tribbles.8.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Vessel under attack!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tribbles.8</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tribbles.html">Events &gt; STH_tribbles</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&amp;selectedEvent=STH_tribbles.8">https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&amp;selectedEvent=STH_tribbles.8</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tribbles</code> (faction: generic, category: anomaly, 17 events)</li>
+<li><strong>Title:</strong> Vessel under attack! (text key <code>STH_tribbles.8.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_tribbleShip</code> (<a href="https://www.stnewhorizons.org/pictures/shipTribbles.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_TroubleWithTribbles.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Just as the situation could not get worse for [leader_tribble.GetName] and the crew of [tribble_ship.GetName] scans picked up an inbound raiding party from a gang of mercenaries looking for an easy target. With main weapons at reduced power and shields offline due to 'Tribbles in the wiring' the odds of defending the ship are severely impacted.</p>
+
+<p>[leader_tribble.GetName] calls for an emergency meeting, one crazy suggestion that just might work is attaching explosives to the dead Tribbles and firing them at the incoming ships, effectively creating a barrage of Tribble Missles.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"tribble_missles"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Just as the situation could not get worse for [leader_tribble.GetName] and the crew of [tribble_ship.GetName] scans picked up an inbound raiding party from a gang of mercenaries looking for an easy target. With main weapons at reduced power and shields offline due to 'Tribbles in the wiring' the odds of defending the ship are severely impacted</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"tribble_missles"</em> is set</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has active modifier <strong>Tribbles on the ship</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>The leader exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Remember this as target <em>"leader_tribble"</em></li></ul></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>30:</strong></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 5</code></li>
+      <li>The leader exists</li>
+      <li><strong>The leader:</strong><ul>
+        <li><strong>Any one of:</strong><ul>
+          <li>Is Hero: <strong>yes</strong></li>
+          <li>Has Total Skill: at least 4</li></ul></li></ul></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Set country flag <em>"tribble_missles"</em> (10 days)</li></ul></li></ul></li></ul></li>
+<li>+0.25 Reduce Hp Percent</li>
+<li>Remember this as target <em>"tribble_ship"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Fire Tribble Missiles.</li>
+<li>Battle Stations.</li>
+</ol>
+
+<h2>Option 1 of 2: Fire Tribble Missiles.</h2>
+
+<p>Button text key: <code>STH_tribbles.8.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"tribble_missles"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Set Timed Ship Flag:</strong><ul>
+  <li>Flag: Tribble Missles Fired</li>
+  <li><code>days = 5</code></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.8.html">STH_tribbles.8</a> after 1 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.8.html">Vessel under attack!</a> (<code>STH_tribbles.8</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>tribble_missles_fired</code></p>
+
+<h2>Option 2 of 2: Battle Stations.</h2>
+
+<p>Button text key: <code>STH_tribbles.8.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li>The leader exists</li>
+        <li><strong>The leader:</strong><ul>
+          <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.9.html">STH_tribbles.9</a> after 1 days</li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.10.html">STH_tribbles.10</a> after 1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.9.html">Victory!</a> (<code>STH_tribbles.9</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.10.html">Ship destroyed!</a> (<code>STH_tribbles.10</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.7.html">Tribbles on the loose!</a> (<code>STH_tribbles.7</code>) - via option 1 "Actively remove the Tribbles."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.8.html">Vessel under attack!</a> (<code>STH_tribbles.8</code>) - via option 1 "Fire Tribble Missiles."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.8.html">Vessel under attack!</a> (<code>STH_tribbles.8</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.9.html">Victory!</a> (<code>STH_tribbles.9</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.10.html">Ship destroyed!</a> (<code>STH_tribbles.10</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.30.html"><code>STH_tribbles.30</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.30.html"><code>STH_tribbles.30</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.7.html">Tribbles on the loose!</a> (<code>STH_tribbles.7</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.10.html">Ship destroyed!</a> (<code>STH_tribbles.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.11.html">Ship damaged</a> (<code>STH_tribbles.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.12.html">A Tribble free zone</a> (<code>STH_tribbles.12</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.8.html">Vessel under attack!</a> (<code>STH_tribbles.8</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.9.html">Victory!</a> (<code>STH_tribbles.9</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>tribble_missles</code>, <code>tribble_missles_fired</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

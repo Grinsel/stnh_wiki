@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Failure! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.729.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Failure!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relic_hunters.729</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.html">Events &gt; STH_relic_hunters</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.729">https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.729</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relic_hunters</code> (faction: generic, category: misc, 146 events)</li>
+<li><strong>Title:</strong> Failure! (text key <code>STH_relic_hunters.steal_event.title_failure</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:STH_relic_hunters_mark_country.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_ground_combat</code> (<a href="https://www.stnewhorizons.org/pictures/ground_combat.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_relic_hunters_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>[Root.GetTeamDescription] [Root.GetTeamShip] [Root.GetTeamSupplies]</p>
+
+<p>Disaster! The team had just started talking with their prospective employer when a team of [STH_relic_hunters_mark_country.GetInternalSecurityName] agents stormed the building! The job was a sting operation to flush out petty criminals, and the team has gotten caught up in it! Fortunatly, the team was able to shoot their way out, but now they are being hunted by [STH_relic_hunters_mark_country.GetInternalSecurityName] agents.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"STH_relic_hunters_team_fail"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"STH_relic_hunters_team_detected"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>[Root.GetTeamDescription] [Root.GetTeamShip] [Root.GetTeamSupplies]</p>
+
+<p>Disaster! The team had just started talking with their prospective employer when a team of [STH_relic_hunters_mark_country.GetInternalSecurityName] agents stormed the building! The job was a sting operation to flush out petty criminals, and the team has gotten caught up in it! The team was unable to shoot their way out, and were captured! The team lead told the interrogators about our involvement!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"STH_relic_hunters_team_fail"</em> is set</li>
+<li>Country flag <em>"STH_relic_hunters_team_detected"</em> is set</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>They may try again using a different approach...</li>
+<li>This does not bode well...</li>
+<li>They may have recovered some of our technologies from the ship...</li>
+</ol>
+
+<h2>Option 1 of 3: They may try again using a different approach...</h2>
+
+<p>Button text key: <code>STH_relic_hunters.steal_event.tryagain</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"STH_relic_hunters_team_fail"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"STH_relic_hunters_team_detected"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"STH_relic_hunters_team_second_chance"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove country flag <em>"STH_relic_hunters_team_fail"</em></li>
+<li>Remove country flag <em>"STH_relic_hunters_team_bribes"</em></li>
+<li>Set country flag <em>"STH_relic_hunters_team_second_chance"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"STH_relic_hunters_team_detection"</em> = 15</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.721.html">STH_relic_hunters.721</a> after 3 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.721.html">They have landed on [STH_relic_hunters_mark_country.Capital.GetName]...</a> (<code>STH_relic_hunters.721</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_relic_hunters_team_second_chance</code></p>
+
+<h2>Option 2 of 3: This does not bode well...</h2>
+
+<p>Button text key: <code>STH_relic_hunters.steal_event.fail_detected</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"STH_relic_hunters_team_fail"</em> is set</li>
+<li>Country flag <em>"STH_relic_hunters_team_detected"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"STH_relic_hunters_team_ship"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Relic Hunters Cleanup: <strong>yes</strong></li>
+<li><strong>Target "STH relic hunters mark country":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_relic_steal_attempt"</em> towards Target "STH relic hunters hiring country"</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.html">STH_relic_hunters.7000</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.html">Attemted theft stopped!</a> (<code>STH_relic_hunters.7000</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: They may have recovered some of our technologies from the ship...</h2>
+
+<p>Button text key: <code>STH_relic_hunters.steal_event.fail_detected_ship</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"STH_relic_hunters_team_fail"</em> is set</li>
+<li>Country flag <em>"STH_relic_hunters_team_detected"</em> is set</li>
+<li>Country flag <em>"STH_relic_hunters_team_ship"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Relic Hunters Cleanup: <strong>yes</strong></li>
+<li><strong>Target "STH relic hunters mark country":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_relic_steal_attempt"</em> towards Target "STH relic hunters hiring country"</li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Physics Research</li>
+    <li><code>value = 24</code></li></ul></li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Society Research</li>
+    <li><code>value = 24</code></li></ul></li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Engineering Research</li>
+    <li><code>value = 24</code></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.html">STH_relic_hunters.7000</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.html">Attemted theft stopped!</a> (<code>STH_relic_hunters.7000</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.722.html">They have landed on [STH_relic_hunters_mark_country.Capital.GetName]...</a> (<code>STH_relic_hunters.722</code>) - via option 1 "This should be successful..."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.721.html">They have landed on [STH_relic_hunters_mark_country.Capital.GetName]...</a> (<code>STH_relic_hunters.721</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.html">Attemted theft stopped!</a> (<code>STH_relic_hunters.7000</code>) - from option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 62 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.html">Select an Empire</a> (<code>STH_relic_hunters.700</code>); this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.html">Select an Empire</a> (<code>STH_relic_hunters.700</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">Select a group of specialists</a> (<code>STH_relic_hunters.701</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">Select an Amount of Support</a> (<code>STH_relic_hunters.702</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.html">They have set course for the [STH_relic_hunters_mark_country.GetName]...</a> (<code>STH_relic_hunters.703</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.704.html">Success!</a> (<code>STH_relic_hunters.704</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.719.html">Insertion Phase Successful!</a> (<code>STH_relic_hunters.719</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.721.html">They have landed on [STH_relic_hunters_mark_country.Capital.GetName]...</a> (<code>STH_relic_hunters.721</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.729.html">Failure!</a> (<code>STH_relic_hunters.729</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>STH_relic_hunters_team_second_chance</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

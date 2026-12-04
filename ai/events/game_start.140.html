@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>game_start.140 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/game_start.140.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>game_start.140</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>game_start.140</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/game-start.html">Events &gt; game_start</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=game_start&amp;selectedEvent=game_start.140">https://www.stnewhorizons.org/events.html?namespace=game_start&amp;selectedEvent=game_start.140</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>game_start</code> (faction: generic, category: misc, 12 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>game_start.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country type is <strong>Fail text</strong></li>
+<li>Global flag <em>"game_started"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"sth_initializing_policy_preferences"</em></li>
+<li>Clear Ship Preference Overrides: <strong>yes</strong></li>
+<li>Clear Starbase Preference Overrides: <strong>yes</strong></li>
+<li>Clear Platform Preference Overrides: <strong>yes</strong></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 20</code></li>
+      <li>Has Spearhead Doctrine Personality: <strong>yes</strong></li></ul></li>
+    <li><strong>Set Policy:</strong><ul>
+      <li>Policy: Fleet Doctrine</li>
+      <li>Option: Spearhead Doctrine</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 5</code></li>
+      <li><em>Always</em></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 20</code></li>
+      <li>Has Battleline Doctrine Personality: <strong>yes</strong></li></ul></li>
+    <li><strong>Set Policy:</strong><ul>
+      <li>Policy: Fleet Doctrine</li>
+      <li>Option: Battle Line Doctrine</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 20</code></li>
+      <li>Has Barrage Doctrine Personality: <strong>yes</strong></li></ul></li>
+    <li><strong>Set Policy:</strong><ul>
+      <li>Policy: Fleet Doctrine</li>
+      <li>Option: Barrage Doctrine</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 20</code></li>
+      <li>Has Strike Wing Doctrine Personality: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 125</code></li>
+      <li>Is Flight Schools Empire: <strong>yes</strong></li></ul></li>
+    <li><strong>Set Policy:</strong><ul>
+      <li>Policy: Fleet Doctrine</li>
+      <li>Option: Strike Wing Doctrine</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 20</code></li>
+      <li>Has Ambush Doctrine Personality: <strong>yes</strong></li></ul></li>
+    <li><strong>Set Policy:</strong><ul>
+      <li>Policy: Fleet Doctrine</li>
+      <li>Option: Ambush Doctrine</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 20</code></li>
+      <li>Has Phalanx Doctrine Personality: <strong>yes</strong></li></ul></li>
+    <li><strong>Set Policy:</strong><ul>
+      <li>Policy: Fleet Doctrine</li>
+      <li>Option: Phalanx Doctrine</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li>Is Preferred Weapons: Beam</li></ul></li>
+    <li><strong>Set Policy:</strong><ul>
+      <li>Policy: Weapon Preference</li>
+      <li>Option: Energy Weapons</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li>
+    <li>Set Ai Weapon Preference: Beam</li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li>Is Preferred Weapons: Cannon</li></ul></li>
+    <li><strong>Set Policy:</strong><ul>
+      <li>Policy: Weapon Preference</li>
+      <li>Option: Kinetic Weapons</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li>
+    <li>Set Ai Weapon Preference: Cannon</li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li>Is Preferred Weapons: Torpedo</li></ul></li>
+    <li><strong>Set Policy:</strong><ul>
+      <li>Policy: Weapon Preference</li>
+      <li>Option: Explosive Weapons</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li>
+    <li>Set Ai Weapon Preference: Torpedo</li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li>Is Preferred Weapons: Strike Craft</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 50</code></li>
+      <li>Is Flight Schools Empire: <strong>yes</strong></li></ul></li>
+    <li><strong>Set Policy:</strong><ul>
+      <li>Policy: Weapon Preference</li>
+      <li>Option: Strike Craft</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li>
+    <li>Set Ai Weapon Preference: Strike Craft</li></ul></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 5</code></li>
+      <li>Ai Shields Ratio: at least 0.6</li></ul></li>
+    <li><strong>Set Policy:</strong><ul>
+      <li>Policy: Defense Preference</li>
+      <li>Option: Shield Priority</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li>
+    <li>+0.2 Set Ai Armor Ratio</li>
+    <li>+0.7 Set Ai Shields Ratio</li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><em>Always</em></li></ul></li>
+    <li><strong>Set Policy:</strong><ul>
+      <li>Policy: Defense Preference</li>
+      <li>Option: Balanced Defenses</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li>
+    <li>+0.4 Set Ai Armor Ratio</li>
+    <li>+0.4 Set Ai Shields Ratio</li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 5</code></li>
+      <li>Ai Armor Ratio: at least 0.5</li></ul></li>
+    <li><strong>Set Policy:</strong><ul>
+      <li>Policy: Defense Preference</li>
+      <li>Option: Armor Priority</li>
+      <li>Cooldown: <strong>no</strong></li></ul></li>
+    <li>+0.7 Set Ai Armor Ratio</li>
+    <li>+0.2 Set Ai Shields Ratio</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is player-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>20:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li>Is Nomadic: <strong>no</strong></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Is Nomadic: <strong>yes</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Set Policy:</strong><ul>
+          <li>Policy: Arkship Weapon Preference</li>
+          <li>Option: Match Fleet</li>
+          <li>Cooldown: <strong>no</strong></li></ul></li>
+        <li>Clear Ai Starbase Weapon Preference: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Is Preferred Weapons: Beam</li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Is Nomadic: <strong>no</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Set Policy:</strong><ul>
+          <li>Policy: Starbase Weapon Preference</li>
+          <li>Option: Energy Weapons</li>
+          <li>Cooldown: <strong>no</strong></li></ul></li>
+        <li>Set Ai Starbase Weapon Preference: Beam</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li>Is Nomadic: <strong>yes</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Set Policy:</strong><ul>
+          <li>Policy: Arkship Weapon Preference</li>
+          <li>Option: Energy Weapons</li>
+          <li>Cooldown: <strong>no</strong></li></ul></li>
+        <li>Set Ai Starbase Weapon Preference: Beam</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Is Preferred Weapons: Cannon</li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Is Nomadic: <strong>no</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Set Policy:</strong><ul>
+          <li>Policy: Starbase Weapon Preference</li>
+          <li>Option: Kinetic Weapons</li>
+          <li>Cooldown: <strong>no</strong></li></ul></li>
+        <li>Set Ai Starbase Weapon Preference: Cannon</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li>Is Nomadic: <strong>yes</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Set Policy:</strong><ul>
+          <li>Policy: Arkship Weapon Preference</li>
+          <li>Option: Kinetic Weapons</li>
+          <li>Cooldown: <strong>no</strong></li></ul></li>
+        <li>Set Ai Starbase Weapon Preference: Cannon</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Is Preferred Weapons: Torpedo</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li>Is Nomadic: <strong>yes</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>None of these:</strong><ul>
+          <li>Has researched <strong>Swarmer Missiles</strong></li>
+          <li>Has researched <strong>Whirlwind Missiles</strong></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Is Nomadic: <strong>no</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Set Policy:</strong><ul>
+          <li>Policy: Starbase Weapon Preference</li>
+          <li>Option: Explosive Weapons</li>
+          <li>Cooldown: <strong>no</strong></li></ul></li>
+        <li>Set Ai Starbase Weapon Preference: Torpedo</li></ul></li></ul></li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li>Ai Shields Ratio: at least 0.6</li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Is Nomadic: <strong>no</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Set Policy:</strong><ul>
+          <li>Policy: Starbase Defense Preference</li>
+          <li>Option: Shield Priority</li>
+          <li>Cooldown: <strong>no</strong></li></ul></li>
+        <li>+0.2 Set Ai Starbase Armor Ratio</li>
+        <li>+0.7 Set Ai Starbase Shields Ratio</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li>Is Nomadic: <strong>yes</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Set Policy:</strong><ul>
+          <li>Policy: Waystation Defense Preference</li>
+          <li>Option: Shield Priority</li>
+          <li>Cooldown: <strong>no</strong></li></ul></li>
+        <li>+0.2 Set Ai Starbase Armor Ratio</li>
+        <li>+0.7 Set Ai Starbase Shields Ratio</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><em>Always</em></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Is Nomadic: <strong>no</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Set Policy:</strong><ul>
+          <li>Policy: Starbase Defense Preference</li>
+          <li>Option: Balanced Defenses</li>
+          <li>Cooldown: <strong>no</strong></li></ul></li>
+        <li>+0.4 Set Ai Starbase Armor Ratio</li>
+        <li>+0.4 Set Ai Starbase Shields Ratio</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li>Is Nomadic: <strong>yes</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Set Policy:</strong><ul>
+          <li>Policy: Waystation Defense Preference</li>
+          <li>Option: Balanced Defenses</li>
+          <li>Cooldown: <strong>no</strong></li></ul></li>
+        <li>+0.4 Set Ai Starbase Armor Ratio</li>
+        <li>+0.4 Set Ai Starbase Shields Ratio</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li>Ai Armor Ratio: at least 0.5</li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Is Nomadic: <strong>no</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Set Policy:</strong><ul>
+          <li>Policy: Starbase Defense Preference</li>
+          <li>Option: Armor Priority</li>
+          <li>Cooldown: <strong>no</strong></li></ul></li>
+        <li>+0.7 Set Ai Starbase Armor Ratio</li>
+        <li>+0.2 Set Ai Starbase Shields Ratio</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li>Is Nomadic: <strong>yes</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Set Policy:</strong><ul>
+          <li>Policy: Waystation Defense Preference</li>
+          <li>Option: Armor Priority</li>
+          <li>Cooldown: <strong>no</strong></li></ul></li>
+        <li>+0.7 Set Ai Starbase Armor Ratio</li>
+        <li>+0.2 Set Ai Starbase Shields Ratio</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is player-controlled</li>
+  <li>Is Nomadic: <strong>no</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Is Preferred Weapons: Beam</li></ul></li>
+      <li><strong>Set Policy:</strong><ul>
+        <li>Policy: Platform Weapon Preference</li>
+        <li>Option: Energy Weapons</li>
+        <li>Cooldown: <strong>no</strong></li></ul></li>
+      <li>Set Ai Platform Weapon Preference: Beam</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Is Preferred Weapons: Cannon</li></ul></li>
+      <li><strong>Set Policy:</strong><ul>
+        <li>Policy: Platform Weapon Preference</li>
+        <li>Option: Kinetic Weapons</li>
+        <li>Cooldown: <strong>no</strong></li></ul></li>
+      <li>Set Ai Platform Weapon Preference: Cannon</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Is Preferred Weapons: Torpedo</li></ul></li>
+      <li><strong>Set Policy:</strong><ul>
+        <li>Policy: Platform Weapon Preference</li>
+        <li>Option: Explosive Weapons</li>
+        <li>Cooldown: <strong>no</strong></li></ul></li>
+      <li>Set Ai Platform Weapon Preference: Torpedo</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Is Preferred Weapons: Strike Craft</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 50</code></li>
+        <li>Is Flight Schools Empire: <strong>yes</strong></li></ul></li>
+      <li><strong>Set Policy:</strong><ul>
+        <li>Policy: Platform Weapon Preference</li>
+        <li>Option: Strike Craft</li>
+        <li>Cooldown: <strong>no</strong></li></ul></li>
+      <li>Set Ai Platform Weapon Preference: Strike Craft</li></ul></li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li>Ai Shields Ratio: at least 0.6</li></ul></li>
+      <li><strong>Set Policy:</strong><ul>
+        <li>Policy: Platform Defense Preference</li>
+        <li>Option: Shield Priority</li>
+        <li>Cooldown: <strong>no</strong></li></ul></li>
+      <li>+0.2 Set Ai Platform Armor Ratio</li>
+      <li>+0.7 Set Ai Platform Shields Ratio</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><em>Always</em></li></ul></li>
+      <li><strong>Set Policy:</strong><ul>
+        <li>Policy: Platform Defense Preference</li>
+        <li>Option: Balanced Defenses</li>
+        <li>Cooldown: <strong>no</strong></li></ul></li>
+      <li>+0.4 Set Ai Platform Armor Ratio</li>
+      <li>+0.4 Set Ai Platform Shields Ratio</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li>Ai Armor Ratio: at least 0.5</li></ul></li>
+      <li><strong>Set Policy:</strong><ul>
+        <li>Policy: Platform Defense Preference</li>
+        <li>Option: Armor Priority</li>
+        <li>Cooldown: <strong>no</strong></li></ul></li>
+      <li>+0.7 Set Ai Platform Armor Ratio</li>
+      <li>+0.2 Set Ai Platform Shields Ratio</li></ul></li></ul></li></ul></li>
+<li>Remove country flag <em>"sth_initializing_policy_preferences"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is player-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Refresh Auto Generated Ship Designs: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_country_created</code></li>
+<li><code>on_country_type_changed</code></li>
+<li><code>on_game_start_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_initializing_policy_preferences</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

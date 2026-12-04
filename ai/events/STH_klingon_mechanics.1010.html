@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Klingon High Council - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Klingon High Council</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics.1010</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.html">Events &gt; STH_klingon_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1010">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1010</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics</code> (faction: klingon, category: misc, 58 events)</li>
+<li><strong>Title:</strong> Klingon High Council (text key <code>STH_klingon_mechanics.1010.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Qapla', [Root.GetRulerTitle]. I am gin'tak'tIn [gin_tak_tIn.GetName], overseer of the day to day bureaucracy that would be beneath the attention of a great leader such as yourself.</p>
+
+<p>As you know, the High Council is comprised of the representatives of the most powerful houses and headed by yourself, the [Root.GetRulerTitle].</p>
+
+<p>The Council is charged with overseeing the welfare of the [Root.GetName] and its citizens, meeting here in the Great Hall on [Root.Capital.GetName].</p>
+
+<p>What matters do you wish addressed in this session of the High Council?</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has policy: <em>"twoyearly_OFF"</em></li>
+<li>Has valid civic: <strong>Great Houses</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Ensure Gin Tak TIn Exists: <strong>yes</strong></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li></ul></li>
+  <li><strong>Remove Opinion Modifier:</strong><ul>
+    <li>Who: Event Target:Klingon Empire</li>
+    <li>Modifier: Our Rival</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (8)</h2>
+
+<ol>
+<li>Arrange succession of Chancellorship.</li>
+<li>Promote to the Imperial Navy.</li>
+<li>Mediate a feud.</li>
+<li>Administer war levies.</li>
+<li>Manage House Shipyards.</li>
+<li>Promote a Noble House.</li>
+<li>Repair relationship with House.</li>
+<li>End the Council session.</li>
+</ol>
+
+<h2>Option 1 of 8: Arrange succession of Chancellorship.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1010.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"recent_klingon_council_ruler"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">STH_klingon_mechanics.1600</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1600</code>)</li>
+</ul>
+
+<h2>Option 2 of 8: Promote to the Imperial Navy.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1010.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1020.html">STH_klingon_mechanics.1020</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1020.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1020</code>)</li>
+</ul>
+
+<h2>Option 3 of 8: Mediate a feud.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1010.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1030.html">STH_klingon_mechanics.1030</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1030.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1030</code>)</li>
+</ul>
+
+<h2>Option 4 of 8: Administer war levies.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1010.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.html">STH_klingon_mechanics.1042</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1042</code>)</li>
+</ul>
+
+<h2>Option 5 of 8: Manage House Shipyards.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1010.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"klingon_house_missing_shipyards_cooldown"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1504.html">STH_klingon_mechanics.1504</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1504.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1504</code>)</li>
+</ul>
+
+<h2>Option 6 of 8: Promote a Noble House.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1010.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"noble_house_promotion_cooldown"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Active Tradition: Noble Descent</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1505.html">STH_klingon_mechanics.1505</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1505.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1505</code>)</li>
+</ul>
+
+<h2>Option 7 of 8: Repair relationship with House.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1010.g</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"tr_great_houses_finish_cooldown"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Active Tradition: Great House Traditions Finished</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1510.html">STH_klingon_mechanics.1510</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1510.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1510</code>)</li>
+</ul>
+
+<h2>Option 8 of 8: End the Council session.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1010.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+</ul>
+
+<h2>Triggered By (11)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1011.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1011</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1020.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1020</code>) - via option 5 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1021.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1021</code>) - via option 5 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1030.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1030</code>) - via option 5 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1040.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1040</code>) - via option 3 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1504.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1504</code>) - via option 5 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1505.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1505</code>) - via option 12 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.html">Promote to Great House</a> (<code>STH_klingon_mechanics.1506</code>) - via option 2 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1507.html">Commision a new House Shipyard</a> (<code>STH_klingon_mechanics.1507</code>) - via option 8 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1510.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1510</code>) - via option 4 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1600</code>) - via option 20 "Back."</li>
+</ul>
+
+<h2>Triggers (7)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1020.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1020</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1030.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1030</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1042</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1504.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1504</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1505.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1505</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1510.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1510</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1600</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1600</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

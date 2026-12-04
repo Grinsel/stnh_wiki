@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Zhat Vash - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.8.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Zhat Vash</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.8</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.8">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.8</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> The Zhat Vash (text key <code>STH_admonition.8.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_zhatVash1</code> (<a href="https://www.stnewhorizons.org/pictures/zhatVash1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Zhat Vash are an ancient and secret Romulan cabal of Tal Shiar operatives. According to sources, it was thousands upon thousands of years old, and it supposedly predated the departure of the Romulan people from Vulcan. In Romulan the term Zhat Vash is used to refer to the dead, the 'only reliable keepers of secrets'. Their sole purpose is to prevent the utter devastation wrought by the synthetic 'Destroyer', called Seb-Cheneb, contained within the Admonition, they dedicated themselves to eliminating synthetics so as to prevent another such event. Subsequent generations of Zhat Vash would also submit themselves to Admonition, so as to strengthen themselves for their task. The last question remains, should we embrace the Zhat Vash or put an end to this legend...</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"romulan_zhat_vash_active"</em> is set</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Embrace the Zhat Vash.</li>
+<li>Reject the Zhat Vash.</li>
+</ol>
+
+<h2>Option 1 of 2: Embrace the Zhat Vash.</h2>
+
+<p>Button text key: <code>STH_admonition.8.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Embracing the Zhat Vash will open up specific story lines and gameplay features unique to this faction. A new edict will be available that, when activated, will empower the Zhat Vash to act against the rise of synthetic life. As a result of the edict, the Romulan Star Empire will be severely restricted in its use of AI technology.</em> (key <code>romulan_zhat_vash.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Zhat Vash</li></ul></li>
+<li>Set country flag <em>"romulan_zhat_vash_active"</em></li>
+<li>Gain Influence +100, Unity +10, Society Research +400</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 90</code></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>romulan_zhat_vash_active</code></p>
+
+<h2>Option 2 of 2: Reject the Zhat Vash.</h2>
+
+<p>Button text key: <code>STH_admonition.8.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Rejecting the Zhat Vash will limit the Zhat Vash-related side missions and flavour from this playthrough. Major storylines may still occur but will be limited.</em> (key <code>romulan_zhat_vash_reject.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"romulan_zhat_vash_reject"</em></li>
+<li>Gain Influence +10, Unity +100, Physics Research +400</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>romulan_zhat_vash_reject</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.7.html"><code>STH_admonition.7</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 22 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1.html"><code>STH_admonition.1</code></a>; this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1.html"><code>STH_admonition.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.2.html">The Admonition</a> (<code>STH_admonition.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.3.html">The Admonition</a> (<code>STH_admonition.3</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.4.html">The Admonition</a> (<code>STH_admonition.4</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.7.html"><code>STH_admonition.7</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.8.html">The Zhat Vash</a> (<code>STH_admonition.8</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>romulan_zhat_vash_active</code>, <code>romulan_zhat_vash_reject</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

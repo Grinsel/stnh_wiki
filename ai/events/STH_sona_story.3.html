@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Joint Venture within the Briar Patch - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_sona_story.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Joint Venture within the Briar Patch</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_sona_story.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-sona-story.html">Events &gt; STH_sona_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&amp;selectedEvent=STH_sona_story.3">https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&amp;selectedEvent=STH_sona_story.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_sona_story</code> (faction: generic, category: story, 26 events)</li>
+<li><strong>Title:</strong> Joint Venture within the Briar Patch (text key <code>STH_sona_story.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_sona_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings [Root.GetRulerTitle] [Root.GetRulerName], I am Adhar [sona_command.GetRulerName] of the Son'a Command. We are aware of the many struggles that you have faced since your world first emerged onto the galactic scene, many see you as a target. In essence the [Root.GetName] is old.</p>
+
+<p>However, we have a solution, the planet Ba'ku offers hope and within its rings a metaphasic radiation that will revolutionise medical treatment.</p>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>What does the radiation do?</li>
+<li>What of the Natives?</li>
+<li>What about the Prime Directive &amp; the Ba'ku?</li>
+<li>We shall engage in a joint venture.</li>
+<li>We will not be working with you Adhar.</li>
+</ol>
+
+<h2>Option 1 of 5: What does the radiation do?</h2>
+
+<p>Button text key: <code>STH_sona_story.3.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Under certain conditions, reverses the aging process of most humanoid species, thereby prolonging the life of those who are exposed to it. Metaphasic radiation also has remarkable regenerative and rejuvenative properties, increasing the metabolism and energy levels of those irradiated by it.</li>
+</ul>
+
+<h2>Option 2 of 5: What of the Natives?</h2>
+
+<p>Button text key: <code>STH_sona_story.3.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> We will ensure any operation is conducted in secret using a revolutionary duckblind set up. The Ba'ku will never know that we were there... and we could always relocate them should the need arise.</li>
+</ul>
+
+<h2>Option 3 of 5: What about the Prime Directive &amp; the Ba'ku?</h2>
+
+<p>Button text key: <code>STH_sona_story.3.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Ba'ku are not native to the planet, so your Prime Directive does not apply here. We shall endeavour to act in secrecy, but we could always relocate them if the need comes about.</li>
+</ul>
+
+<h2>Option 4 of 5: We shall engage in a joint venture.</h2>
+
+<p>Button text key: <code>STH_sona_story.3.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We look forward to working with you.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"sona_command"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.4.html">STH_sona_story.4</a> after 3 days (random delay up to 1 days)</li></ul></li></ul></li>
+<li><strong>Set Closed Borders:</strong><ul>
+  <li>Who: Event Target:Sona Command</li>
+  <li>Status: <strong>no</strong></li>
+  <li>+600 Forced</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.4.html">The Ba'ku mission has been approved</a> (<code>STH_sona_story.4</code>)</li>
+</ul>
+
+<h2>Option 5 of 5: We will not be working with you Adhar.</h2>
+
+<p>Button text key: <code>STH_sona_story.3.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> A short-sighted response, from a short-sighted Empire.</li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Baku Homeworld</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Add Claims:</strong><ul>
+      <li>Who: Event Target:Sona Command</li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"sona_command"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.5.html">STH_sona_story.5</a> after 3 days (random delay up to 1 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.5.html">The Ba'ku mission has been rejected</a> (<code>STH_sona_story.5</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.2.html">Fountain of Youth</a> (<code>STH_sona_story.2</code>) - via option 1 "Yes, begin the operation."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.4.html">The Ba'ku mission has been approved</a> (<code>STH_sona_story.4</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.5.html">The Ba'ku mission has been rejected</a> (<code>STH_sona_story.5</code>) - from option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 19 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.1.html"><code>STH_sona_story.1</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.1.html"><code>STH_sona_story.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.2.html">Fountain of Youth</a> (<code>STH_sona_story.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.3.html">Joint Venture within the Briar Patch</a> (<code>STH_sona_story.3</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

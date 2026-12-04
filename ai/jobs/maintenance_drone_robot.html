@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Custodian Drone - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/jobs/maintenance_drone_robot.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Custodian Drone</h1>
+
+<ul>
+<li><strong>Type:</strong> Job</li>
+<li><strong>ID:</strong> <code>maintenance_drone_robot</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/jobs/groups/simple-drone.html">Jobs &gt; simple_drone</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=maintenance_drone_robot">https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=maintenance_drone_robot</a></li>
+</ul>
+
+<h2>Info</h2>
+
+<ul>
+<li><strong>Category:</strong> <code>simple_drone</code></li>
+<li><strong>Capped by Modifier:</strong> No</li>
+<li><strong>Icon:</strong> <code>job_manager</code></li>
+<li><strong>File:</strong> <code>STH_gestalt_jobs.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Universal adapters, repair nanites and power supplies allow custodian drones to undertake a variety of technical jobs efficiently.</p>
+
+<h2>Resources</h2>
+
+<p>What this job produces and consumes:</p>
+
+<ul>
+<li>Category: Jobs</li>
+<li><strong>Produces:</strong><ul>
+  <li>+1 Energy Credits</li>
+  <li>+1 Trade</li></ul></li>
+</ul>
+
+<h2>Resource links</h2>
+
+<p>How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):</p>
+
+<ul>
+<li><strong>Produces:</strong> <a href="https://www.stnewhorizons.org/ai/resources/energy.html">Energy Credits</a> (<code>energy</code>) +1, <a href="https://www.stnewhorizons.org/ai/resources/trade.html">Trade</a> (<code>trade</code>) +1</li>
+</ul>
+
+<h2>Modifiers</h2>
+
+<ul>
+<li><strong>Triggered Planet Modifier:</strong><ul>
+  <li><strong>Potential:</strong><ul>
+    <li><em>Always</em></li></ul></li>
+  <li>+400 Amenities</li>
+  <li>Mult: Value:Scripted Modifier Mult</li>
+  <li><code>MODIFIER = true</code></li>
+  <li><code>pop_job_amenities_mult = true</code></li></ul></li>
+</ul>
+
+<h2>Possible (pre-triggers)</h2>
+
+<p>Basic conditions a pop must meet to take this job (<code>possible_pre_triggers</code>):</p>
+
+<ul>
+<li>Has an owner</li>
+<li>Is free</li>
+<li>Is not being purged</li>
+<li>Is not being assimilated</li>
+<li>Is sapient</li>
+</ul>
+
+<h2>Possible</h2>
+
+<p>Further conditions for a pop to work this job (<code>possible</code>):</p>
+
+<ul>
+<li>The owner exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Is Assimilator Tech: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Weight</h2>
+
+<p>How strongly pops are drawn to this job (<code>weight</code>):</p>
+
+<ul>
+<li>Base priority: 3</li>
+<li>Mult: Value:Scripted Modifier Job Weight Mult</li>
+<li><code>MODIFIER = true</code></li>
+<li><code>pop_job_amenities_mult = true</code></li>
+</ul>
+
+<h2>Provided by (23)</h2>
+
+<p>Buildings, districts and deposits whose modifiers add this job (<code>job_maintenance_drone_robot_add</code>):</p>
+
+<h3>Buildings (23)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_collector_heavy_water_1.html">Deuterium Collector</a> (<code>building_collector_heavy_water_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_collector_water_1.html">Water-Ice Collector</a> (<code>building_collector_water_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_crystal_plant_1.html">Primitive Synthetic Dilithium Manufactury</a> (<code>building_crystal_plant_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_crystal_plant_2.html">Gamma-Radiation Synthetic Dilithium Manufactury</a> (<code>building_crystal_plant_2</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_crystal_plant_3.html">Piezoelectric Synthetic Dilithium Manufactury</a> (<code>building_crystal_plant_3</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_duranium_forge.html">Duranium Forge</a> (<code>building_duranium_forge</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_enricher_1.html">Neutron Enricher</a> (<code>building_enricher_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_fabricator_1.html">Matter Fabricator</a> (<code>building_fabricator_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_fabricator_2.html">Matter Synthesiser</a> (<code>building_fabricator_2</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_food_fabricator_1.html">Protein Fabricator</a> (<code>building_food_fabricator_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_food_fabricator_2.html">Food Replicator</a> (<code>building_food_fabricator_2</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_generator_water_1.html">Advanced Water Purifier</a> (<code>building_generator_water_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_industrial_replicator.html">Industrial Replicator</a> (<code>building_industrial_replicator</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_1.html">Fabrication Complex I</a> (<code>building_machine_fabrication_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_2.html">Fabrication Complex II</a> (<code>building_machine_fabrication_2</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_3.html">Fabrication Complex III</a> (<code>building_machine_fabrication_3</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_maintenance_depot_1.html">Maintenance Depot</a> (<code>building_maintenance_depot_1</code>): +200 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_maintenance_depot_2.html">Maintenance Station</a> (<code>building_maintenance_depot_2</code>): +400 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_maintenance_depot_3.html">Maintenance Complex</a> (<code>building_maintenance_depot_3</code>): +600 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_metaphstic_collector.html">Metaphasic Collector</a> (<code>building_metaphstic_collector</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_omega_reactor.html">Omega Reactor</a> (<code>building_omega_reactor</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_resource_silo_1.html">Storage Silo</a> (<code>building_resource_silo_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/space_building_generator_water_1.html">Industrial Water Extractor</a> (<code>space_building_generator_water_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/jobs/index.html">Jobs index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

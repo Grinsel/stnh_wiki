@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Rulers of the Water Plains - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4102.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Rulers of the Water Plains</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4102</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4102">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4102</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> The Rulers of the Water Plains (text key <code>anomaly.4100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>fromfrom</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_continental</code> (<a href="https://www.stnewhorizons.org/pictures/continental_planet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Approaching the animals have yielded results! They appear to have psionic capabilities, able to communicate with each other, and us, via telepathy.</p>
+
+<p>They wish to be free, roam the land and eat of its fruits. We would have their support, as fellow creatures of the cosmos, if we simply allow them their space and leave their food sources untouched.</p>
+
+<p>Positive stories of how this situation was resolved is bound to spread to the general populace.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Splendid!</li>
+<li>We need the food for ourselves.</li>
+</ol>
+
+<h2>Option 1 of 2: Splendid!</h2>
+
+<p>Button text key: <code>SPLENDID</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source (3rd level):</strong><ul>
+  <li>Apply modifier <strong>"Willing Animal Labor"</strong> for -1 days</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has active modifier <strong>Extremely Positive Media Coverage</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove modifier <strong>"Extremely Positive Media Coverage"</strong></li>
+    <li>Apply modifier <strong>"Extremely Positive Media Coverage"</strong> for 7200 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has active modifier <strong>Very Positive Media Coverage</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove modifier <strong>"Very Positive Media Coverage"</strong></li>
+    <li>Apply modifier <strong>"Extremely Positive Media Coverage"</strong> for 7200 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has active modifier <strong>Positive Media Coverage</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove modifier <strong>"Positive Media Coverage"</strong></li>
+    <li>Apply modifier <strong>"Very Positive Media Coverage"</strong> for 7200 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Has active modifier <strong>Extremely Negative Media Coverage</strong></li>
+      <li>Has active modifier <strong>Very Negative Media Coverage</strong></li>
+      <li>Has active modifier <strong>Negative Media Coverage</strong></li>
+      <li>Has active modifier <strong>Positive Media Coverage</strong></li>
+      <li>Has active modifier <strong>Very Positive Media Coverage</strong></li>
+      <li>Has active modifier <strong>Extremely Positive Media Coverage</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Apply modifier <strong>"Positive Media Coverage"</strong> for 7200 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has active modifier <strong>Negative Media Coverage</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove modifier <strong>"Negative Media Coverage"</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has active modifier <strong>Very Negative Media Coverage</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove modifier <strong>"Very Negative Media Coverage"</strong></li>
+    <li>Apply modifier <strong>"Negative Media Coverage"</strong> for 7200 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has active modifier <strong>Extremely Negative Media Coverage</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove modifier <strong>"Extremely Negative Media Coverage"</strong></li>
+    <li>Apply modifier <strong>"Very Negative Media Coverage"</strong> for 7200 days</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: We need the food for ourselves.</h2>
+
+<p>Button text key: <code>anomaly.4102.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has active modifier <strong>Extremely Positive Media Coverage</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove modifier <strong>"Extremely Positive Media Coverage"</strong></li>
+    <li>Apply modifier <strong>"Extremely Positive Media Coverage"</strong> for 7200 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has active modifier <strong>Very Positive Media Coverage</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove modifier <strong>"Very Positive Media Coverage"</strong></li>
+    <li>Apply modifier <strong>"Extremely Positive Media Coverage"</strong> for 7200 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has active modifier <strong>Positive Media Coverage</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove modifier <strong>"Positive Media Coverage"</strong></li>
+    <li>Apply modifier <strong>"Very Positive Media Coverage"</strong> for 7200 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Has active modifier <strong>Extremely Negative Media Coverage</strong></li>
+      <li>Has active modifier <strong>Very Negative Media Coverage</strong></li>
+      <li>Has active modifier <strong>Negative Media Coverage</strong></li>
+      <li>Has active modifier <strong>Positive Media Coverage</strong></li>
+      <li>Has active modifier <strong>Very Positive Media Coverage</strong></li>
+      <li>Has active modifier <strong>Extremely Positive Media Coverage</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Apply modifier <strong>"Positive Media Coverage"</strong> for 7200 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has active modifier <strong>Negative Media Coverage</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove modifier <strong>"Negative Media Coverage"</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has active modifier <strong>Very Negative Media Coverage</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove modifier <strong>"Very Negative Media Coverage"</strong></li>
+    <li>Apply modifier <strong>"Negative Media Coverage"</strong> for 7200 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has active modifier <strong>Extremely Negative Media Coverage</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove modifier <strong>"Extremely Negative Media Coverage"</strong></li>
+    <li>Apply modifier <strong>"Very Negative Media Coverage"</strong> for 7200 days</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

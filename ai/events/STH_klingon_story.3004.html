@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[narendra_planet.GetName] is under attack! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3004.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[narendra_planet.GetName] is under attack!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_story.3004</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.html">Events &gt; STH_klingon_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.3004">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.3004</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_story</code> (faction: klingon, category: story, 88 events)</li>
+<li><strong>Title:</strong> [narendra_planet.GetName] is under attack! (text key <code>STH_klingon_story.3004.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_battle_of_narendra_1</code> (<a href="https://www.stnewhorizons.org/pictures/battle_of_narendra_1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our defenses on [narendra_planet.GetName] are reporting they have been overwhelmed by a sneak attack by unknown forces. The initial wave of the attack has destroyed our defenses, leaving the civilians vulnerable to a further attack.</p>
+
+<p>We must call for aid.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>We are under attack!</li>
+</ol>
+
+<h2>Option 1 of 1: We are under attack!</h2>
+
+<p>Button text key: <code>STH_klingon_story.3004.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Narendra Planet</li></ul></li></ul></li>
+  <li>+85 Add Planet Devastation</li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Starbase:</strong><ul>
+      <li><strong>The fleet:</strong><ul>
+        <li>Destroy Fleet: This</li></ul></li></ul></li>
+    <li><strong>Every Fleet In System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+      <li><strong>Every Owned Ship:</strong><ul>
+        <li>+0.95 Reduce Hp Percent</li></ul></li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3005.html">STH_klingon_story.3005</a> after 1 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3005.html">[narendra_planet.GetName] is under attack!</a> (<code>STH_klingon_story.3005</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3002.html">Disrespect from the Klingons</a> (<code>STH_klingon_story.3002</code>) - via option 1 "Destroy the Colony."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3005.html">[narendra_planet.GetName] is under attack!</a> (<code>STH_klingon_story.3005</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3000.html"><code>STH_klingon_story.3000</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3001.html">Celebration of a Local Hero</a> (<code>STH_klingon_story.3001</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3002.html">Disrespect from the Klingons</a> (<code>STH_klingon_story.3002</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3004.html">[narendra_planet.GetName] is under attack!</a> (<code>STH_klingon_story.3004</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

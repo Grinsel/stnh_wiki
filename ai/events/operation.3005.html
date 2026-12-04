@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[fromfrom.GetAdj] Smear Campaign - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.3005.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[fromfrom.GetAdj] Smear Campaign</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.3005</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.3005">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.3005</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> [fromfrom.GetAdj] Smear Campaign (text key <code>operation.3005.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_diplomacy_bad</code> (<a href="https://www.stnewhorizons.org/pictures/diplomacy_bad.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>The word is out; our exaggerated truth about the [from.target.GetName] is now working its way through [smear_campaign_recipient.GetAdj] diplomatic channels. This insult to the [smear_campaign_recipient.GetName] is sure to strain their relationship, and worsen any distrust they may already hold for the [from.target.GetName].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Is not a Gestalt Consciousness</li></ul></li>
+<li><strong>Target "smear campaign recipient":</strong><ul>
+  <li>Country flag <em>"smear_campaign_insulted"</em> is set</li>
+  <li><em>@root = true</em></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>The word is out; our exaggerated truth about the [from.target.GetName] is now working its way through [smear_campaign_recipient.GetAdj] diplomatic channels. Our operatives have worked to ensure those in the [from.target.GetName] will have a hard time regaining any trust they might have earned.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Is not a Gestalt Consciousness</li></ul></li>
+<li><strong>Target "smear campaign recipient":</strong><ul>
+  <li>Country flag <em>"smear_campaign_deceived"</em> is set</li>
+  <li><em>@root = true</em></li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>The word is out; our exaggerated truth about the [from.target.GetName] is now working its way through [smear_campaign_recipient.GetAdj] diplomatic channels.</p>
+
+<p>Our operatives have fabricated evidence that the [from.target.GetName] are guilty of espionage against the [smear_campaign_recipient.GetName]. We shall see how they respond to such a politically damaging allegation.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Is not a Gestalt Consciousness</li></ul></li>
+<li><strong>Target "smear campaign recipient":</strong><ul>
+  <li>Country flag <em>"smear_campaign_espionage"</em> is set</li>
+  <li><em>@root = true</em></li></ul></li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>The word is out; our exaggerated truth about the [from.target.GetName] is now working its way through [smear_campaign_recipient.GetAdj] diplomatic channels. Any such allegation of attempting to manipulate their gestalt consciousness is bound to cause upset. Our operatives have worked to ensure the sting will be felt for some time yet.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Is a Gestalt Consciousness</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "smear campaign recipient" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"operation"</em></li></ul></li>
+<li>Remember this as target <em>"smear_campaign_instigator"</em></li>
+<li><strong>Target "smear campaign recipient":</strong><ul>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Country Flag</li>
+    <li><code>smear_campaign_insulted = true</code></li>
+    <li><strong>@Root:</strong><ul>
+      <li>Remove Smear Campaign Flags Insulted: <strong>yes</strong></li></ul></li>
+    <li><code>smear_campaign_deceived = true</code></li>
+    <li><strong>@Root:</strong><ul>
+      <li>Remove Smear Campaign Flags Deceived: <strong>yes</strong></li></ul></li>
+    <li><code>smear_campaign_espionage = true</code></li>
+    <li><strong>@Root:</strong><ul>
+      <li>Remove Smear Campaign Flags Espionage: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Remember this as target <em>"smear_campaign_target"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li>-20 Add Spy Network Level</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "smear campaign recipient":</strong><ul>
+    <li><strong>Depending on:</strong><ul>
+      <li>Trigger: Has Country Flag</li>
+      <li><code>smear_campaign_espionage = true</code></li>
+      <li><strong>@Root:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>Relative Encryption Decryption:</strong><ul>
+            <li><strong>Target:</strong> root</li>
+            <li>Value: more than 1.7</li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.3010.html">operation.3010</a> after 1 days</li></ul></li>
+        <li><strong>Otherwise:</strong><ul>
+          <li><strong>The source -&gt; Target:</strong><ul>
+            <li>Remember this as target <em>"hostile_infiltration_country"</em></li></ul></li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">espionage.1070</a> after 1 days</li>
+          <li>Remove country flag <em>"smear_campaign_espionage"</em></li>
+          <li><em>@root = true</em></li></ul></li></ul></li>
+      <li><code>smear_campaign_insulted = true</code></li>
+      <li><strong>@Root:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>Relative Encryption Decryption:</strong><ul>
+            <li><strong>Target:</strong> root</li>
+            <li>Value: more than 1.5</li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.3011.html">operation.3011</a> after 1 days</li></ul></li>
+        <li><strong>Otherwise:</strong><ul>
+          <li><strong>The source -&gt; Target:</strong><ul>
+            <li>Remember this as target <em>"scandalous_insult_country"</em></li></ul></li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/envoy_events.100.html">envoy_events.100</a> after 1 days</li>
+          <li>Remove country flag <em>"smear_campaign_insulted"</em></li>
+          <li><em>@root = true</em></li></ul></li></ul></li>
+      <li><code>smear_campaign_deceived = true</code></li>
+      <li><strong>@Root:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>Relative Encryption Decryption:</strong><ul>
+            <li><strong>Target:</strong> root</li>
+            <li>Value: more than 1.6</li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.3012.html">operation.3012</a> after 1 days</li></ul></li>
+        <li><strong>Otherwise:</strong><ul>
+          <li><strong>If the following is true:</strong><ul>
+            <li>Has Active Spynetwork: <strong>yes</strong></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li><strong>The source -&gt; Target:</strong><ul>
+              <li>Remember this as target <em>"insidious_plot_country"</em></li></ul></li>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1080.html">espionage.1080</a> after 1 days</li></ul></li>
+          <li><strong>Otherwise:</strong><ul>
+            <li><strong>The source -&gt; Target:</strong><ul>
+              <li>Remember this as target <em>"hostile_infiltration_country"</em></li></ul></li>
+            <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">espionage.1070</a> after 1 days</li>
+            <li>Remove country flag <em>"smear_campaign_deceived"</em></li>
+            <li><em>@root = true</em></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Not:</strong> Country flag <em>"operation_complete_smear_campaign"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Set variable <em>"tinker_tailor_soldier_blorg_achievement_count"</em> = 1</li>
+      <li>Set country flag <em>"operation_complete_smear_campaign"</em></li></ul></li></ul></li></ul></li>
+<li>Destroy Espionage Operation: From</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.100.html">Scandalous Insult</a> (<code>envoy_events.100</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1080.html"><code>espionage.1080</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3010.html">Smear Campaign Detected</a> (<code>operation.3010</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3011.html">Smear Campaign Detected</a> (<code>operation.3011</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3012.html">Smear Campaign Detected</a> (<code>operation.3012</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>operation_complete_smear_campaign</code></p>
+
+<h2>Triggers (6)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.100.html">Scandalous Insult</a> (<code>envoy_events.100</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1080.html"><code>espionage.1080</code></a> - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3010.html">Smear Campaign Detected</a> (<code>operation.3010</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3011.html">Smear Campaign Detected</a> (<code>operation.3011</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3012.html">Smear Campaign Detected</a> (<code>operation.3012</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.100.html">Scandalous Insult</a> (<code>envoy_events.100</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/espionage.1080.html"><code>espionage.1080</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.3010.html">Smear Campaign Detected</a> (<code>operation.3010</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.3011.html">Smear Campaign Detected</a> (<code>operation.3011</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.3012.html">Smear Campaign Detected</a> (<code>operation.3012</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.101.html">Scandalous Insult</a> (<code>envoy_events.101</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1071.html">No Longer Covert</a> (<code>espionage.1071</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1072.html">Allegations of Espionage</a> (<code>espionage.1072</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1073.html">Extorted for Espionage</a> (<code>espionage.1073</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1081.html">Insidious Plot Uncovered</a> (<code>espionage.1081</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1082.html">Suspect Plot Uncovered</a> (<code>espionage.1082</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/operation.3020.html">Smear Campaign Exposed</a> (<code>operation.3020</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1085.html">Implicated in a Plot</a> (<code>espionage.1085</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/operation.5035.html">Snuffed Out</a> (<code>operation.5035</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/operation.5045.html">Operative Defects</a> (<code>operation.5045</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/operation.5050.html">Grisly Countermeasures</a> (<code>operation.5050</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/operation.5036.html">Successful Cover-Up</a> (<code>operation.5036</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/operation.5037.html">Operation Exposed</a> (<code>operation.5037</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>operation_complete_smear_campaign</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

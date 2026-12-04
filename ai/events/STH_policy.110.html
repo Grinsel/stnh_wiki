@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Coalition Realignment - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_policy.110.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Coalition Realignment</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_policy.110</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-policy.html">Events &gt; STH_policy</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_policy&amp;selectedEvent=STH_policy.110">https://www.stnewhorizons.org/events.html?namespace=STH_policy&amp;selectedEvent=STH_policy.110</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_policy</code> (faction: generic, category: misc, 61 events)</li>
+<li><strong>Title:</strong> Coalition Realignment (text key <code>STH_policy.110.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>conference_room</code> (<a href="https://www.stnewhorizons.org/pictures/conference_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_policy_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Several known states are presently tied to foreign Coalitions. Select which one we should quietly approach with an offer to defect into our own bloc.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has Federation: <strong>yes</strong></li>
+<li>Target "coalitionOutreachCandidate1" exists OR Target "coalitionOutreachCandidate2" exists OR Target "coalitionOutreachCandidate3" exists OR Target "coalitionOutreachCandidate4" exists OR Target "coalitionOutreachCandidate5" exists</li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Several known states are presently tied to foreign Coalitions. Select which one we should quietly approach with an offer to break away and align with us as the foundation of a new bloc.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Has Federation:</li>
+<li>Target "coalitionOutreachCandidate1" exists OR Target "coalitionOutreachCandidate2" exists OR Target "coalitionOutreachCandidate3" exists OR Target "coalitionOutreachCandidate4" exists OR Target "coalitionOutreachCandidate5" exists</li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>There are currently no known Coalition members we can realistically approach. They may be too loyal, at war, leading their Coalition, or have been approached too recently.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Target "coalitionOutreachCandidate1" exists</li>
+  <li>Target "coalitionOutreachCandidate2" exists</li>
+  <li>Target "coalitionOutreachCandidate3" exists</li>
+  <li>Target "coalitionOutreachCandidate4" exists</li>
+  <li>Target "coalitionOutreachCandidate5" exists</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a normal country</li>
+    <li>Is independent</li>
+    <li>Has communications with The root scope</li>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li>Is not federation leader</li>
+    <li>Is at peace</li>
+    <li><strong>Not:</strong> Is the same as The root scope</li>
+    <li><strong>Not:</strong> Is In Federation With: Root</li>
+    <li><strong>Not:</strong> Country flag <em>"coalition_outreach_recent_offer:@Root"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"coalitionOutreachCandidate1"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a normal country</li>
+    <li>Is independent</li>
+    <li>Has communications with The root scope</li>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li>Is not federation leader</li>
+    <li>Is at peace</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is Country: Event Target:CoalitionOutreachCandidate1</li>
+      <li>Is Country: Root</li></ul></li>
+    <li><strong>Not:</strong> Is In Federation With: Root</li>
+    <li><strong>Not:</strong> Country flag <em>"coalition_outreach_recent_offer:@Root"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"coalitionOutreachCandidate2"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a normal country</li>
+    <li>Is independent</li>
+    <li>Has communications with The root scope</li>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li>Is not federation leader</li>
+    <li>Is at peace</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is Country: Event Target:CoalitionOutreachCandidate1</li>
+      <li>Is Country: Event Target:CoalitionOutreachCandidate2</li>
+      <li>Is Country: Root</li></ul></li>
+    <li><strong>Not:</strong> Is In Federation With: Root</li>
+    <li><strong>Not:</strong> Country flag <em>"coalition_outreach_recent_offer:@Root"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"coalitionOutreachCandidate3"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a normal country</li>
+    <li>Is independent</li>
+    <li>Has communications with The root scope</li>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li>Is not federation leader</li>
+    <li>Is at peace</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is Country: Event Target:CoalitionOutreachCandidate1</li>
+      <li>Is Country: Event Target:CoalitionOutreachCandidate2</li>
+      <li>Is Country: Event Target:CoalitionOutreachCandidate3</li>
+      <li>Is Country: Root</li></ul></li>
+    <li><strong>Not:</strong> Is In Federation With: Root</li>
+    <li><strong>Not:</strong> Country flag <em>"coalition_outreach_recent_offer:@Root"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"coalitionOutreachCandidate4"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a normal country</li>
+    <li>Is independent</li>
+    <li>Has communications with The root scope</li>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li>Is not federation leader</li>
+    <li>Is at peace</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is Country: Event Target:CoalitionOutreachCandidate1</li>
+      <li>Is Country: Event Target:CoalitionOutreachCandidate2</li>
+      <li>Is Country: Event Target:CoalitionOutreachCandidate3</li>
+      <li>Is Country: Event Target:CoalitionOutreachCandidate4</li>
+      <li>Is Country: Root</li></ul></li>
+    <li><strong>Not:</strong> Is In Federation With: Root</li>
+    <li><strong>Not:</strong> Country flag <em>"coalition_outreach_recent_offer:@Root"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"coalitionOutreachCandidate5"</em></li></ul></li>
+</ul>
+
+<h2>Options (8)</h2>
+
+<ol>
+<li>[coalitionOutreachCandidate1.GetName].</li>
+<li>[coalitionOutreachCandidate2.GetName].</li>
+<li>[coalitionOutreachCandidate3.GetName].</li>
+<li>[coalitionOutreachCandidate4.GetName].</li>
+<li>[coalitionOutreachCandidate5.GetName].</li>
+<li>Refresh the List.</li>
+<li>Back.</li>
+<li>Exit</li>
+</ol>
+
+<h2>Option 1 of 8: [coalitionOutreachCandidate1.GetName].</h2>
+
+<p>Button text key: <code>STH_policy.110.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Is independent</li>
+<li>Is at peace</li>
+<li><strong>Any one of:</strong><ul>
+  <li>Has Federation: AND Is federation leader</li>
+  <li><strong>Not:</strong> Has Federation:</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate1"</em> is set</li>
+<li><strong>Target "coalitionOutreachCandidate1":</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"coalition_outreach_recent_offer:@Root"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "coalitionOutreachCandidate1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate1"</em> (720 days)</li>
+  <li><strong>Target "coalitionOutreachCandidate1":</strong><ul>
+    <li>Set country flag <em>"coalition_outreach_recent_offer:@Root"</em> (720 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.115.html">STH_policy.115</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.115.html"><code>STH_policy.115</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate1</code>, <code>coalition_outreach_recent_offer:@Root</code></p>
+
+<h2>Option 2 of 8: [coalitionOutreachCandidate2.GetName].</h2>
+
+<p>Button text key: <code>STH_policy.110.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Is independent</li>
+<li>Is at peace</li>
+<li><strong>Any one of:</strong><ul>
+  <li>Has Federation: AND Is federation leader</li>
+  <li><strong>Not:</strong> Has Federation:</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate2"</em> is set</li>
+<li><strong>Target "coalitionOutreachCandidate2":</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"coalition_outreach_recent_offer:@Root"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "coalitionOutreachCandidate2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate2"</em> (720 days)</li>
+  <li><strong>Target "coalitionOutreachCandidate2":</strong><ul>
+    <li>Set country flag <em>"coalition_outreach_recent_offer:@Root"</em> (720 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.115.html">STH_policy.115</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.115.html"><code>STH_policy.115</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate2</code>, <code>coalition_outreach_recent_offer:@Root</code></p>
+
+<h2>Option 3 of 8: [coalitionOutreachCandidate3.GetName].</h2>
+
+<p>Button text key: <code>STH_policy.110.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Is independent</li>
+<li>Is at peace</li>
+<li><strong>Any one of:</strong><ul>
+  <li>Has Federation: AND Is federation leader</li>
+  <li><strong>Not:</strong> Has Federation:</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate3"</em> is set</li>
+<li><strong>Target "coalitionOutreachCandidate3":</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"coalition_outreach_recent_offer:@Root"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "coalitionOutreachCandidate3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate3"</em> (720 days)</li>
+  <li><strong>Target "coalitionOutreachCandidate3":</strong><ul>
+    <li>Set country flag <em>"coalition_outreach_recent_offer:@Root"</em> (720 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.115.html">STH_policy.115</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.115.html"><code>STH_policy.115</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate3</code>, <code>coalition_outreach_recent_offer:@Root</code></p>
+
+<h2>Option 4 of 8: [coalitionOutreachCandidate4.GetName].</h2>
+
+<p>Button text key: <code>STH_policy.110.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Is independent</li>
+<li>Is at peace</li>
+<li><strong>Any one of:</strong><ul>
+  <li>Has Federation: AND Is federation leader</li>
+  <li><strong>Not:</strong> Has Federation:</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate4"</em> is set</li>
+<li><strong>Target "coalitionOutreachCandidate4":</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"coalition_outreach_recent_offer:@Root"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "coalitionOutreachCandidate4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate4"</em> (720 days)</li>
+  <li><strong>Target "coalitionOutreachCandidate4":</strong><ul>
+    <li>Set country flag <em>"coalition_outreach_recent_offer:@Root"</em> (720 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.115.html">STH_policy.115</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.115.html"><code>STH_policy.115</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate4</code>, <code>coalition_outreach_recent_offer:@Root</code></p>
+
+<h2>Option 5 of 8: [coalitionOutreachCandidate5.GetName].</h2>
+
+<p>Button text key: <code>STH_policy.110.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Is independent</li>
+<li>Is at peace</li>
+<li><strong>Any one of:</strong><ul>
+  <li>Has Federation: AND Is federation leader</li>
+  <li><strong>Not:</strong> Has Federation:</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate5"</em> is set</li>
+<li><strong>Target "coalitionOutreachCandidate5":</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"coalition_outreach_recent_offer:@Root"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "coalitionOutreachCandidate5" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate5"</em> (720 days)</li>
+  <li><strong>Target "coalitionOutreachCandidate5":</strong><ul>
+    <li>Set country flag <em>"coalition_outreach_recent_offer:@Root"</em> (720 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.115.html">STH_policy.115</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.115.html"><code>STH_policy.115</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate5</code>, <code>coalition_outreach_recent_offer:@Root</code></p>
+
+<h2>Option 6 of 8: Refresh the List.</h2>
+
+<p>Button text key: <code>STH_policy.110.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.110.html">STH_policy.110</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.110.html">Coalition Realignment</a> (<code>STH_policy.110</code>)</li>
+</ul>
+
+<h2>Option 7 of 8: Back.</h2>
+
+<p>Button text key: <code>STH_policy.110.g</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">STH_policy.999</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+</ul>
+
+<h2>Option 8 of 8: Exit</h2>
+
+<p>Button text key: <code>EXIT</code></p>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>) - via option 11 "Coalition Outreach."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.110.html">Coalition Realignment</a> (<code>STH_policy.110</code>) - via option 6 "Refresh the List."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>) - via option 21 "Coalition Outreach."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.110.html">Coalition Realignment</a> (<code>STH_policy.110</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.115.html"><code>STH_policy.115</code></a> - from option 1, option 2, option 3, option 4, option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>) - from option 7</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 9.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.110.html">Coalition Realignment</a> (<code>STH_policy.110</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate1</code>, <code>coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate2</code>, <code>coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate3</code>, <code>coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate4</code>, <code>coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate5</code>, <code>coalition_outreach_recent_offer:@Root</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

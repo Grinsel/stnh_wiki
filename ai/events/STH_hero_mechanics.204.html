@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Watch out Suder's About - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.204.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Watch out Suder's About</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mechanics.204</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.html">Events &gt; STH_hero_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.204">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.204</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mechanics</code> (faction: generic, category: misc, 60 events)</li>
+<li><strong>Title:</strong> Watch out Suder's About (text key <code>STH_hero_mechanics.204.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_voyagerWarp</code> (<a href="https://www.stnewhorizons.org/pictures/voyagerWarp.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Lon Suder has undergone an extreme journey whilst aboard the USS Voyager, but through hard work and mentoring from [recruitment_leader.GetName] during their current mission on the far reaches of [Root.GetName] space they are ready to play a larger part in fleet operations.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li>Leader flag <em>"tomparis"</em> is set</li>
+      <li>Leader flag <em>"tuvok"</em> is set</li>
+      <li>Leader flag <em>"kathrynJaneway"</em> is set</li>
+      <li>Leader flag <em>"btorres"</em> is set</li>
+      <li>Leader flag <em>"chakotay"</em> is set</li>
+      <li>Leader flag <em>"harrykim"</em> is set</li></ul></li>
+    <li>Has trait <strong>On an Expedition</strong></li></ul></li>
+  <li>Remember this as target <em>"recruitment_leader"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Recruit Suder.</li>
+<li>They should remain in their post.</li>
+</ol>
+
+<h2>Option 1 of 2: Recruit Suder.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.204.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Unity: Amount: more than 100</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Scientist</li>
+  <li>Species: Event Target:BetazoidSpecies</li>
+  <li>Name: Lon Suder</li>
+  <li>Gender: Male</li>
+  <li>+40 Set Age</li>
+  <li>+1 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Engineer</li>
+    <li>Trait: Post-traumatic Stress</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>no</strong></li>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"lon_suder"</em></li>
+    <li>Set leader flag <em>"stengineer"</em></li>
+    <li>Hero Recruit Message: <strong>yes</strong></li>
+    <li>Change Background Job: Engineer Officer</li></ul></li></ul></li>
+<li>Set country flag <em>"suder_spawned"</em></li>
+<li><em>Log: "Suder Spawned"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>lon_suder</code>, <code>stengineer</code>, <code>suder_spawned</code></p>
+
+<h2>Option 2 of 2: They should remain in their post.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.201.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Reward: <strong>yes</strong></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.html"><code>STH_expedition_4.425</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 25 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.html"><code>STH_expedition_4.425</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.html"><code>STH_expedition_4.425</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.204.html">Watch out Suder's About</a> (<code>STH_hero_mechanics.204</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>lon_suder</code>, <code>stengineer</code>, <code>suder_spawned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

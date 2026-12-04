@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Operation Report. Begin Operation - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_operation.1407.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Operation Report. Begin Operation</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_operation.1407</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-operation.html">Events &gt; STH_operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_operation&amp;selectedEvent=STH_operation.1407">https://www.stnewhorizons.org/events.html?namespace=STH_operation&amp;selectedEvent=STH_operation.1407</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_operation</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Operation Report. Begin Operation (text key <code>STH_operation.1407.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:sabotaged_ship_system</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_operation_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Our infiltration team have successfully loaded the explosive materials aboard [target_construction_ship1.GetName] they await our instructions to begin the plan.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Has Espionage Operation Flag: Esp Destroy Ship Construction</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Our teams have prepared the computer virus to upload into the core of [target_science_ship1.GetName], this will cause a warp core breach and appear as an accident as planned. Ready to begin the operation on your command.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Has Espionage Operation Flag: Esp Destroy Ship Science</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Our teams have sabotaged a number of key systems onboard [target_military_ship1.GetName], this will appear as a systems failure and deal them a critical blow.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Has Espionage Operation Flag: Esp Destroy Ship Military</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Destroy that ship.</li>
+<li>Destroy that ship.</li>
+<li>Destroy that ship.</li>
+<li>Destroy that ship.</li>
+</ol>
+
+<h2>Option 1 of 4: Destroy that ship.</h2>
+
+<p>Button text key: <code>STH_operation.1407.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"esp_destroy_ship_construction"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove country flag <em>"esp_destroy_ship_construction"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 20</code></li>
+        <li>Has active modifier <strong>Increase resources level 1</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 20</code></li>
+        <li>Has active modifier <strong>Increase resources level 2</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -5</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 2: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -10</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 3: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -15</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage Special: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1408.html">STH_operation.1408</a></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -20</code></li>
+        <li>Has active modifier <strong>Increase resources level 1</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -20</code></li>
+        <li>Has active modifier <strong>Increase resources level 2</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -5</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 2: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -10</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 3: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -15</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage Special: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1409.html">STH_operation.1409</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.1408.html">Operation Failure</a> (<code>STH_operation.1408</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.1409.html">Operation Success</a> (<code>STH_operation.1409</code>)</li>
+</ul>
+
+<h2>Option 2 of 4: Destroy that ship.</h2>
+
+<p>Button text key: <code>STH_operation.1407.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"esp_destroy_ship_science"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove country flag <em>"esp_destroy_ship_science"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 20</code></li>
+        <li>Has active modifier <strong>Increase resources level 1</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 30</code></li>
+        <li>Has active modifier <strong>Increase resources level 2</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -5</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 2: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -10</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 3: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -15</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage Special: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -15</code></li>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Ship flag <em>"esp_target"</em> is set</li>
+          <li><strong>The fleet:</strong><ul>
+            <li><strong>The leader:</strong><ul>
+              <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1408.html">STH_operation.1408</a></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -5</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 2: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -10</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 3: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -15</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage Special: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1409.html">STH_operation.1409</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.1408.html">Operation Failure</a> (<code>STH_operation.1408</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.1409.html">Operation Success</a> (<code>STH_operation.1409</code>)</li>
+</ul>
+
+<h2>Option 3 of 4: Destroy that ship.</h2>
+
+<p>Button text key: <code>STH_operation.1407.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"esp_destroy_ship_military"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove country flag <em>"esp_destroy_ship_military"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 20</code></li>
+        <li>Has active modifier <strong>Increase resources level 1</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 30</code></li>
+        <li>Has active modifier <strong>Increase resources level 2</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -5</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 2: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -10</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 3: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -15</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage Special: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -15</code></li>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Ship flag <em>"esp_target"</em> is set</li>
+          <li><strong>The fleet:</strong><ul>
+            <li><strong>The leader:</strong><ul>
+              <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1409.html">STH_operation.1409</a></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -5</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 2: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -10</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 3: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -15</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage Special: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1408.html">STH_operation.1408</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.1408.html">Operation Failure</a> (<code>STH_operation.1408</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.1409.html">Operation Success</a> (<code>STH_operation.1409</code>)</li>
+</ul>
+
+<h2>Option 4 of 4: Destroy that ship.</h2>
+
+<p>Button text key: <code>STH_operation.1407.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"esp_destroy_ship_military"</em> is set</li>
+  <li>Country flag <em>"esp_destroy_ship_science"</em> is set</li>
+  <li>Country flag <em>"esp_destroy_ship_construction"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove country flag <em>"esp_destroy_ship_military"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 20</code></li>
+        <li>Has active modifier <strong>Increase resources level 1</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 30</code></li>
+        <li>Has active modifier <strong>Increase resources level 2</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -5</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 2: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -10</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 3: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -15</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage Special: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -15</code></li>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Ship flag <em>"esp_target"</em> is set</li>
+          <li><strong>The fleet:</strong><ul>
+            <li><strong>The leader:</strong><ul>
+              <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1409.html">STH_operation.1409</a></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -5</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 2: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -10</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage 3: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = -15</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li>Has Counter Espionage Special: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1408.html">STH_operation.1408</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.1408.html">Operation Failure</a> (<code>STH_operation.1408</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.1409.html">Operation Success</a> (<code>STH_operation.1409</code>)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.1408.html">Operation Failure</a> (<code>STH_operation.1408</code>) - from option 1, option 2, option 3, option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.1409.html">Operation Success</a> (<code>STH_operation.1409</code>) - from option 1, option 2, option 3, option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1407.html">Operation Report. Begin Operation</a> (<code>STH_operation.1407</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1407.html">Operation Report. Begin Operation</a> (<code>STH_operation.1407</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1408.html">Operation Failure</a> (<code>STH_operation.1408</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1409.html">Operation Success</a> (<code>STH_operation.1409</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1412.html">Disaster averted</a> (<code>STH_operation.1412</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1411.html">Ship Destroyed!</a> (<code>STH_operation.1411</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

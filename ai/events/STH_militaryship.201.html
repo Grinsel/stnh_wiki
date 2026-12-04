@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Second Contact Mission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_militaryship.201.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Second Contact Mission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_militaryship.201</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.html">Events &gt; STH_militaryship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.201">https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.201</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_militaryship</code> (faction: generic, category: misc, 92 events)</li>
+<li><strong>Title:</strong> Second Contact Mission (text key <code>STH_militaryship.201.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_second_contact</code> (<a href="https://www.stnewhorizons.org/pictures/second_contact.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_military_ship_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The term second contact is used to describe the subsequent official encounter between representatives of two species or governments following first contact and can be critical to building a new relationship, however it is not the most glamorous assignment and is often left to the support vessels whilst the heroes take on more exciting missions.</p>
+
+<p>Second contact was seen as important as it allowed the facilitation of continued communication and to ensure that all administrative documentation were complete and correct.</p>
+
+<p>When it comes to selecting an Admiral for this mission sometimes it pays to be on the lower decks.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"second_contact_cooldown"</em> is set</li>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"second_contact_country"</em> is set</li>
+  <li><strong>The capital planet:</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li>Has Access Fleet: ROOT</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"second_contact_cooldown"</em></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"second_contact_country"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Begin Second Contact.</li>
+<li>Cancel Mission.</li>
+<li>No need for a second contact mission.</li>
+</ol>
+
+<h2>Option 1 of 3: Begin Second Contact.</h2>
+
+<p>Button text key: <code>STH_militaryship.201.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"second_contact_country"</em></li></ul></li>
+  <li><strong>Set Closed Borders:</strong><ul>
+    <li>Who: FROM</li>
+    <li>Status: <strong>no</strong></li>
+    <li>+360 Forced</li></ul></li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Second Contact Mission</li>
+  <li>Location: From.Capital Scope</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>second_contact_country</code></p>
+
+<h2>Option 2 of 3: Cancel Mission.</h2>
+
+<p>Button text key: <code>STH_militaryship.201.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic</li>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Set country flag <em>"second_contact_country"</em> (360 days)</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Second Contact Mission</li>
+  <li>Location: Fromfrom.Capital Scope</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>second_contact_country</code></p>
+
+<h2>Option 3 of 3: No need for a second contact mission.</h2>
+
+<p>Button text key: <code>STH_militaryship.201.c</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.200.html"><code>STH_militaryship.200</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 58 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/action.1.html">First Contact</a> (<code>action.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/action.11.html">Communications Established</a> (<code>action.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.200.html"><code>STH_militaryship.200</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.201.html">Second Contact Mission</a> (<code>STH_militaryship.201</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>second_contact_cooldown</code>, <code>second_contact_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

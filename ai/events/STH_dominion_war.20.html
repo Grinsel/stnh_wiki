@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Alpha Quadrant Stands Together - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.20.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Alpha Quadrant Stands Together</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_war.20</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-war.html">Events &gt; STH_dominion_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_war&amp;selectedEvent=STH_dominion_war.20">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_war&amp;selectedEvent=STH_dominion_war.20</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_war</code> (faction: dominion, category: war, 16 events)</li>
+<li><strong>Title:</strong> The Alpha Quadrant Stands Together (text key <code>STH_dominion_war.20.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>dominion_room</code> (<a href="https://www.stnewhorizons.org/pictures/dominion_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_war_expansion_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Dominion intends to remake the Alpha Quadrant by force. Our allies ask us to join their war before the Dominion can defeat each power in isolation.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"sth_dominion_coalition_checked"</em></li>
+<li><strong>Target "quadrant invasion target":</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Weights:</strong><ul>
+      <li><code>base = 1</code></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1000</code></li>
+        <li>Is the ruler</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 500</code></li>
+        <li>Leader flag <em>"benjaminsisko"</em> is set</li></ul></li></ul></li>
+    <li>Remember this globally as target <em>"coalition_leader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>We will stand against the Dominion.</li>
+<li>We cannot enter this war.</li>
+<li>Our future lies with the Dominion.</li>
+</ol>
+
+<h2>Option 1 of 3: We will stand against the Dominion.</h2>
+
+<p>Button text key: <code>STH_dominion_war.20.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Together, we may yet survive.</li>
+<li>Join War: Event Target:Quadrant Invasion Target</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>More likely (x100)</strong> if Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>More likely (x100)</strong> if Country flag <em>"klingon_empire"</em> is set</li>
+<li><strong>More likely (x1000)</strong> if Global flag <em>"STH_canon_mode_on"</em> is set</li>
+</ul>
+
+<h2>Option 2 of 3: We cannot enter this war.</h2>
+
+<p>Button text key: <code>STH_dominion_war.20.b</code></p>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+</ul>
+
+<h2>Option 3 of 3: Our future lies with the Dominion.</h2>
+
+<p>Button text key: <code>STH_dominion_war.20.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "the dominion" exists</li>
+<li><strong>Opinion:</strong><ul>
+  <li>Who: Event Target:The Dominion</li>
+  <li>Value: more than 100</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Join War: Event Target:The Dominion</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.1.html"><code>STH_dominion_war.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.1.html"><code>STH_dominion_war.1</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.1.html"><code>STH_dominion_war.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.10.html"><code>STH_dominion_war.10</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.11.html"><code>STH_dominion_war.11</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.12.html"><code>STH_dominion_war.12</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.20.html">The Alpha Quadrant Stands Together</a> (<code>STH_dominion_war.20</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.30.html">In the Pale Moonlight</a> (<code>STH_dominion_war.30</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.13.html">The Dominion Arrives</a> (<code>STH_dominion_war.13</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_dominion_coalition_checked</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

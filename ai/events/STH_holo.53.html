@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Riots - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_holo.53.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Riots</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_holo.53</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-holo.html">Events &gt; STH_holo</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_holo&amp;selectedEvent=STH_holo.53">https://www.stnewhorizons.org/events.html?namespace=STH_holo&amp;selectedEvent=STH_holo.53</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_holo</code> (faction: generic, category: misc, 19 events)</li>
+<li><strong>Title:</strong> Riots (text key <code>STH_holo.53.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_holo_revolution_3</code> (<a href="https://www.stnewhorizons.org/pictures/holo_revolution_3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_holo_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle], we have an incoming priorty one call from [holo_revolution_planet.GetName] a low level confrontation between organic workforce and their holographic counter-parts has escalated into a full scale riot ploughing out into the streets.</p>
+
+<p>Local authorities are requesting for further assistance to deal with the situation.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>no</strong></li>
+    <li>Years passed: more than 220</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>yes</strong></li>
+    <li>Years passed: more than 80</li></ul></li></ul></li>
+<li>Has adopted tradition <strong>The Hologram</strong></li>
+<li>Has adopted tradition <strong>The Artisan</strong></li>
+<li>Has adopted tradition <strong>The Workforce Program</strong></li>
+<li>Has adopted tradition <strong>Activate CMH</strong></li>
+<li><strong>Any Owned Pop Group:</strong><ul>
+  <li>Species class is <strong>Hologram</strong></li></ul></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"holo_revolution_4"</em> is set</li>
+  <li>Country flag <em>"holo_revolution_cooldown"</em> is set</li></ul></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has ascension perk <strong>Photons be Free</strong></li>
+  <li>Country flag <em>"ap_holographical_freedom"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"holo_revolution_cooldown"</em> (2000 days)</li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Species class is <strong>Hologram</strong></li></ul></li></ul></li>
+  <li>Remember this as target <em>"holo_revolution_planet"</em></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set planet flag <em>"holo_revolution_planet"</em> (3 days)</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Tell the army to handle with full force.</li>
+<li>Attempt to defuse the situation.</li>
+</ol>
+
+<h2>Option 1 of 2: Tell the army to handle with full force.</h2>
+
+<p>Button text key: <code>STH_holo.53.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"holo_revolution_4"</em></li>
+<li>Set country flag <em>"holo_revolution_4_force"</em></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: End the Holographic Riots</li>
+  <li>Location: Event Target:Holo Revolution Planet</li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Holo Revolution Planet</li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Holo Rev Planet Temp</li></ul></li>
+  <li>+10 Add Planet Devastation</li>
+  <li>Apply modifier <strong>"Holo Riot"</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>holo_revolution_4</code>, <code>holo_revolution_4_force</code></p>
+
+<h2>Option 2 of 2: Attempt to defuse the situation.</h2>
+
+<p>Button text key: <code>STH_holo.53.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"holo_revolution_4"</em></li>
+<li>Set country flag <em>"holo_revolution_4_peace"</em></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: End the Holographic Riots</li>
+  <li>Location: Event Target:Holo Revolution Planet</li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Holo Revolution Planet</li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Holo Rev Planet Temp</li></ul></li>
+  <li>+10 Add Planet Devastation</li>
+  <li>Apply modifier <strong>"Holo Riot"</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>holo_revolution_4</code>, <code>holo_revolution_4_peace</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_five_year_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>holo_revolution_4</code>, <code>holo_revolution_4_force</code>, <code>holo_revolution_4_peace</code>, <code>holo_revolution_cooldown</code>, <code>holo_revolution_planet</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

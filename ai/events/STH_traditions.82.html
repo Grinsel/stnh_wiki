@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Starfleet Ships of the Line - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_traditions.82.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Starfleet Ships of the Line</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_traditions.82</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-traditions.html">Events &gt; STH_traditions</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_traditions&amp;selectedEvent=STH_traditions.82">https://www.stnewhorizons.org/events.html?namespace=STH_traditions&amp;selectedEvent=STH_traditions.82</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_traditions</code> (faction: generic, category: misc, 22 events)</li>
+<li><strong>Title:</strong> Starfleet Ships of the Line (text key <code>STH_traditions.81.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_utopiaPlanitia</code> (<a href="https://www.stnewhorizons.org/pictures/utopiaPlanitia.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tradition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>You have unlocked the Starfleet Ships of the Line Tradition tree, this grants access to technology which unlocks new models of Starfleet ships, loosely based off the series of the same name. These ships are optional extras which add a bit of extra flavour to your fleets.</p>
+
+<p>Each tradition unlocks a number of ships which then become available to add as research items via the Jupiter Station Research Megastructure (Science Station) once you reach the appropriate era.</p>
+
+<p>Enjoy!</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has ascension perk <strong>Starfleet Ships of the Line</strong></li>
+<li>Graphical Culture: In Federation</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"starfleet_ships_of_the_line"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_ascension_perk_picked</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>starfleet_ships_of_the_line</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

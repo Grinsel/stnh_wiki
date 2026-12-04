@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ancient Undine Temple - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.20.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ancient Undine Temple</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.20</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.20">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.20</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Ancient Undine Temple (text key <code>STH_undine_story.20.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undinePlanet1</code> (<a href="https://www.stnewhorizons.org/pictures/undine.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our archaeologists on Schima have been investigating the ruined temple and believe there may be key traces of where the Andine fled to.</p>
+
+<p>Their continued existence has long been both a threat and insult to our biology and the call to investigate this temple and uncover any leads on their destination cannot be ignored. Our military leaders insist that we divert a science team to speed up the investigations within this temple.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Undine Schima</li></ul></li>
+  <li>Remember this globally as target <em>"undine_schima"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Start the investigation.</li>
+<li>Decline the investigation.</li>
+</ol>
+
+<h2>Option 1 of 2: Start the investigation.</h2>
+
+<p>Button text key: <code>STH_undine_story.20.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Add Stored Research:</strong><ul>
+  <li>Type: Physics</li>
+  <li><code>amount = 100</code></li></ul></li>
+<li><strong>Add Stored Research:</strong><ul>
+  <li>Type: Society</li>
+  <li><code>amount = 100</code></li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate ancient temple</li>
+  <li>Location: Event Target:Undine Schima</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Decline the investigation.</h2>
+
+<p>Button text key: <code>STH_undine_story.20.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Add Stored Research:</strong><ul>
+  <li>Type: Physics</li>
+  <li><code>amount = 100</code></li></ul></li>
+<li><strong>Add Stored Research:</strong><ul>
+  <li>Type: Society</li>
+  <li><code>amount = 100</code></li></ul></li>
+<li>Set country flag <em>"andine_ignored"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.31.html">STH_undine_story.31</a> after 400 days (random delay up to 100 days)</li></ul></li>
+    <li><strong>50:</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.31.html">Under Attack!</a> (<code>STH_undine_story.31</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>andine_ignored</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.31.html">Under Attack!</a> (<code>STH_undine_story.31</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.20.html">Ancient Undine Temple</a> (<code>STH_undine_story.20</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.20.html">Ancient Undine Temple</a> (<code>STH_undine_story.20</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.31.html">Under Attack!</a> (<code>STH_undine_story.31</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.32.html"><code>STH_undine_story.32</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.22.html">Incoming message</a> (<code>STH_undine_story.22</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.21.html">Andine homeworld located</a> (<code>STH_undine_story.21</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.23.html">Undine Civil War</a> (<code>STH_undine_story.23</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.30.html">No information found</a> (<code>STH_undine_story.30</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>andine_ignored</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

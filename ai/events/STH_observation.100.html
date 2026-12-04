@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Diplomatic Success On [FromFrom.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_observation.100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Diplomatic Success On [FromFrom.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_observation.100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-observation.html">Events &gt; STH_observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_observation&amp;selectedEvent=STH_observation.100">https://www.stnewhorizons.org/events.html?namespace=STH_observation&amp;selectedEvent=STH_observation.100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_observation</code> (faction: generic, category: misc, 12 events)</li>
+<li><strong>Title:</strong> Diplomatic Success On [FromFrom.GetName] (text key <code>STH_observation.100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>FROMFROM</code></li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_observation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName], the diplomatic efforts of the [Root.GetName] have succeeded in convincing my people to participate more fully in galactic affairs.</p>
+
+<p>While we had forgone the exploitation of warp technology in order to focus our energies toward affairs on [FromFrom.GetName], the underlying technologies have been known to us for some time. I firmly believe our peoples can prosper together, in peace.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>FROMFROM:</strong><ul>
+  <li><strong>Observation Outpost Owner:</strong></li>
+  <li><strong>Observation Outpost:</strong><ul>
+    <li>Dismantle: <strong>yes</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Remember this as target <em>"primitive_country"</em></li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "primitive country"</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>The owner exists</li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li>
+      <li>Transfer ownership to: Target "primitive country"</li></ul></li></ul></li>
+  <li><strong>Target "primitive country":</strong><ul>
+    <li>Remove country flag <em>"prewarp_age"</em></li>
+    <li>Set Country Type: Fail text</li>
+    <li>Force Add Civic: Domestic Focus</li>
+    <li>Apply opinion modifier <em>"opinion_enlightened_us"</em> towards The root scope</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Welcome to the galactic community.</li>
+</ol>
+
+<h2>Option 1 of 1: Welcome to the galactic community.</h2>
+
+<p>Button text key: <code>STH_observation.100.a</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

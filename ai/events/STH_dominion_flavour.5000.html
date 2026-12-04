@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Expand the Dominion - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Expand the Dominion</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_flavour.5000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.html">Events &gt; STH_dominion_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.5000">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.5000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_flavour</code> (faction: dominion, category: misc, 120 events)</li>
+<li><strong>Title:</strong> Expand the Dominion (text key <code>STH_dominion_flavour.5000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_empireDominion</code> (<a href="https://www.stnewhorizons.org/pictures/dominion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The mighty Dominion has never succeeded by standing still and we have a number of allies within our current alliance who would should welcome the chance to join the Dominion and share in the benefits that all members share. We have identified the targets below with whom we should start to open diplomatic links with and prepare them for the process of signing our treaties and embracing our might. We should be prepared that not all the states may welcome integration, but ultimately only the will of the Great Link matters.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Changeling Empire: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Federation Ally:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is Dominion Member: <strong>yes</strong></li>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+      <li>Country flag <em>"the_borg_collective"</em> is set</li>
+      <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+      <li>Country flag <em>"klingon_empire"</em> is set</li>
+      <li>Country flag <em>"dominionAccessionState_cooldown"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"hegemonyMember1"</em></li></ul></li>
+<li><strong>Random Federation Ally:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is Dominion Member: <strong>yes</strong></li>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+      <li>Country flag <em>"the_borg_collective"</em> is set</li>
+      <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+      <li>Country flag <em>"klingon_empire"</em> is set</li>
+      <li>Is Country: Event Target:HegemonyMember1</li>
+      <li>Country flag <em>"dominionAccessionState_cooldown"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"hegemonyMember2"</em></li></ul></li>
+<li><strong>Random Federation Ally:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is Dominion Member: <strong>yes</strong></li>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+      <li>Country flag <em>"the_borg_collective"</em> is set</li>
+      <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+      <li>Country flag <em>"klingon_empire"</em> is set</li>
+      <li>Is Country: Event Target:HegemonyMember1</li>
+      <li>Is Country: Event Target:HegemonyMember2</li>
+      <li>Country flag <em>"dominionAccessionState_cooldown"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"hegemonyMember3"</em></li></ul></li>
+<li><strong>Random Federation Ally:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is Dominion Member: <strong>yes</strong></li>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+      <li>Country flag <em>"the_borg_collective"</em> is set</li>
+      <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+      <li>Country flag <em>"klingon_empire"</em> is set</li>
+      <li>Is Country: Event Target:HegemonyMember1</li>
+      <li>Is Country: Event Target:HegemonyMember2</li>
+      <li>Is Country: Event Target:HegemonyMember3</li>
+      <li>Country flag <em>"dominionAccessionState_cooldown"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"hegemonyMember4"</em></li></ul></li>
+<li><strong>Random Federation Ally:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is Dominion Member: <strong>yes</strong></li>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+      <li>Country flag <em>"the_borg_collective"</em> is set</li>
+      <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+      <li>Country flag <em>"klingon_empire"</em> is set</li>
+      <li>Is Country: Event Target:HegemonyMember1</li>
+      <li>Is Country: Event Target:HegemonyMember2</li>
+      <li>Is Country: Event Target:HegemonyMember3</li>
+      <li>Is Country: Event Target:HegemonyMember4</li>
+      <li>Country flag <em>"dominionAccessionState_cooldown"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"hegemonyMember5"</em></li></ul></li>
+<li><strong>Random Federation Ally:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is Dominion Member: <strong>yes</strong></li>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+      <li>Country flag <em>"the_borg_collective"</em> is set</li>
+      <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+      <li>Country flag <em>"klingon_empire"</em> is set</li>
+      <li>Is Country: Event Target:HegemonyMember1</li>
+      <li>Is Country: Event Target:HegemonyMember2</li>
+      <li>Is Country: Event Target:HegemonyMember3</li>
+      <li>Is Country: Event Target:HegemonyMember4</li>
+      <li>Is Country: Event Target:HegemonyMember5</li>
+      <li>Country flag <em>"dominionAccessionState_cooldown"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"hegemonyMember6"</em></li></ul></li>
+</ul>
+
+<h2>Options (8)</h2>
+
+<ol>
+<li>[hegemonyMember1.GetName].</li>
+<li>[hegemonyMember2.GetName].</li>
+<li>[hegemonyMember3.GetName].</li>
+<li>[hegemonyMember4.GetName].</li>
+<li>[hegemonyMember5.GetName].</li>
+<li>[hegemonyMember6.GetName].</li>
+<li>Revised List.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 8: [hegemonyMember1.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.5000.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "hegemonyMember1" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Has Energy Credits: Amount: at least 450</li>
+  <li>Has Influence: Amount: at least 300</li>
+  <li>Has Minerals: Amount: at least 300</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hegemonyMember1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -300, Energy Credits -450, Minerals -300</li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"dominionAccessionState"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.html">STH_dominion_flavour.5001</a> after 360 days (random delay up to 100 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.html"><code>STH_dominion_flavour.5001</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dominionAccessionState</code></p>
+
+<h2>Option 2 of 8: [hegemonyMember2.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.5000.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "hegemonyMember2" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Has Energy Credits: Amount: at least 450</li>
+  <li>Has Influence: Amount: at least 300</li>
+  <li>Has Minerals: Amount: at least 300</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hegemonyMember2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -300, Energy Credits -450, Minerals -300</li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"dominionAccessionState"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.html">STH_dominion_flavour.5001</a> after 360 days (random delay up to 100 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.html"><code>STH_dominion_flavour.5001</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dominionAccessionState</code></p>
+
+<h2>Option 3 of 8: [hegemonyMember3.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.5000.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "hegemonyMember3" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Has Energy Credits: Amount: at least 450</li>
+  <li>Has Influence: Amount: at least 300</li>
+  <li>Has Minerals: Amount: at least 300</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hegemonyMember3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -300, Energy Credits -450, Minerals -300</li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"dominionAccessionState"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.html">STH_dominion_flavour.5001</a> after 360 days (random delay up to 100 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.html"><code>STH_dominion_flavour.5001</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dominionAccessionState</code></p>
+
+<h2>Option 4 of 8: [hegemonyMember4.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.5000.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "hegemonyMember4" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Has Energy Credits: Amount: at least 450</li>
+  <li>Has Influence: Amount: at least 300</li>
+  <li>Has Minerals: Amount: at least 300</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hegemonyMember4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -300, Energy Credits -450, Minerals -300</li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"dominionAccessionState"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.html">STH_dominion_flavour.5001</a> after 360 days (random delay up to 100 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.html"><code>STH_dominion_flavour.5001</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dominionAccessionState</code></p>
+
+<h2>Option 5 of 8: [hegemonyMember5.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.5000.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "hegemonyMember5" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Has Energy Credits: Amount: at least 450</li>
+  <li>Has Influence: Amount: at least 300</li>
+  <li>Has Minerals: Amount: at least 300</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hegemonyMember5" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -300, Energy Credits -450, Minerals -300</li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"dominionAccessionState"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.html">STH_dominion_flavour.5001</a> after 360 days (random delay up to 100 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.html"><code>STH_dominion_flavour.5001</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dominionAccessionState</code></p>
+
+<h2>Option 6 of 8: [hegemonyMember6.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.5000.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "hegemonyMember6" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Has Energy Credits: Amount: at least 450</li>
+  <li>Has Influence: Amount: at least 300</li>
+  <li>Has Minerals: Amount: at least 300</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hegemonyMember6" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -300, Energy Credits -450, Minerals -300</li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"dominionAccessionState"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.html">STH_dominion_flavour.5001</a> after 360 days (random delay up to 100 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.html"><code>STH_dominion_flavour.5001</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dominionAccessionState</code></p>
+
+<h2>Option 7 of 8: Revised List.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.5000.y</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.html">STH_dominion_flavour.5000</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.html">Expand the Dominion</a> (<code>STH_dominion_flavour.5000</code>)</li>
+</ul>
+
+<h2>Option 8 of 8: Back.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.5000.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.html">STH_dominion_flavour.1001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.html">The Great Link</a> (<code>STH_dominion_flavour.1001</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.html">The Great Link</a> (<code>STH_dominion_flavour.1001</code>) - via option 7 "Invite an ally to join the Dominion."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.html">Expand the Dominion</a> (<code>STH_dominion_flavour.5000</code>) - via option 7 "Revised List."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.html">The Great Link</a> (<code>STH_dominion_flavour.1001</code>) - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.html">Expand the Dominion</a> (<code>STH_dominion_flavour.5000</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.html"><code>STH_dominion_flavour.5001</code></a> - from option 1, option 2, option 3, option 4, option 5, option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 12.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.550.html"><code>STH_onaction.550</code></a></li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.html">The Great Link</a> (<code>STH_dominion_flavour.1001</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.html">Expand the Dominion</a> (<code>STH_dominion_flavour.5000</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>dominionAccessionState</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

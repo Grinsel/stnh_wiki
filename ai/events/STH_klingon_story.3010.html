@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[FromFrom.GetName] destroyed defending the Klingons - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3010.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[FromFrom.GetName] destroyed defending the Klingons</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_story.3010</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.html">Events &gt; STH_klingon_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.3010">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.3010</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_story</code> (faction: klingon, category: story, 88 events)</li>
+<li><strong>Title:</strong> [FromFrom.GetName] destroyed defending the Klingons (text key <code>STH_klingon_story.3010.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_exploding_ship</code> (<a href="https://www.stnewhorizons.org/pictures/exploding_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The destruction of [FromFrom.GetName] will be felt across the Federation, the ship and crew gave their lives defending civilians, holding out long enough for the Klingons to send reinforcements to take out the warbirds.</p>
+
+<p>Their sacrifice will live on in history as upholding some of the truest values of Starfleet. [sacrificed_leader.GetName] will live on as a hero.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Global flag <em>"narendra_3_ongoing"</em> is set</li>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>FromFrom:</strong><ul>
+  <li>Ship flag <em>"narendra_rescue_ship"</em> is set</li></ul></li>
+<li><strong>From:</strong><ul>
+  <li>Country flag <em>"romulan_narendra_country"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>FromFrom:</strong><ul>
+  <li><strong>Fleet:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>The leader exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Remember this globally as target <em>"sacrificed_leader"</em></li>
+        <li><strong>Kill leader:</strong><ul>
+          <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>They gave their lives to save others.</li>
+</ol>
+
+<h2>Option 1 of 1: They gave their lives to save others.</h2>
+
+<p>Button text key: <code>STH_klingon_story.3010.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Add Trust:</strong><ul>
+  <li><code>amount = 150</code></li>
+  <li>Who: Event Target:Klingon Empire</li></ul></li>
+<li>Remove global flag <em>"narendra_3_ongoing"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3012.html">STH_klingon_story.3012</a> after 2 days</li></ul></li>
+  <li><strong>From:</strong><ul>
+    <li>Destroy country: yes</li></ul></li>
+  <li><strong>Target "romulan star empire":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3011.html">STH_klingon_story.3011</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3011.html">Starfleet Intervenes</a> (<code>STH_klingon_story.3011</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3012.html">Colony Saved</a> (<code>STH_klingon_story.3012</code>)</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_ship_destroyed_victim</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3011.html">Starfleet Intervenes</a> (<code>STH_klingon_story.3011</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3012.html">Colony Saved</a> (<code>STH_klingon_story.3012</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 13.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3000.html"><code>STH_klingon_story.3000</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3001.html">Celebration of a Local Hero</a> (<code>STH_klingon_story.3001</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3002.html">Disrespect from the Klingons</a> (<code>STH_klingon_story.3002</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3004.html">[narendra_planet.GetName] is under attack!</a> (<code>STH_klingon_story.3004</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3005.html">[narendra_planet.GetName] is under attack!</a> (<code>STH_klingon_story.3005</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3006.html">Klingons Call for Help</a> (<code>STH_klingon_story.3006</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3008.html">[This.GetName] ready to aid the Klingons</a> (<code>STH_klingon_story.3008</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3009.html">Battle of [narendra_destination.GetName]</a> (<code>STH_klingon_story.3009</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3011.html">Starfleet Intervenes</a> (<code>STH_klingon_story.3011</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3010.html">[FromFrom.GetName] destroyed defending the Klingons</a> (<code>STH_klingon_story.3010</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Chroniton Frequency Detected - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.61.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Chroniton Frequency Detected</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_krenim_flavour.61</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-krenim-flavour.html">Events &gt; sth_krenim_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&amp;selectedEvent=sth_krenim_flavour.61">https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&amp;selectedEvent=sth_krenim_flavour.61</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_krenim_flavour</code> (faction: generic, category: misc, 23 events)</li>
+<li><strong>Title:</strong> Chroniton Frequency Detected (text key <code>sth_krenim_flavour.61.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_krenim_2</code> (<a href="https://www.stnewhorizons.org/pictures/krenim_2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_krenim_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Following the [FromFrom.GetName]'s defeat at the hands of the Krenim's massive time shift, one of the surviving crew members has come to us with some positive news.</p>
+
+<p>During the last attack they were able to scan an unexploded Chroniton weapon lodged in their ships hull. As a result we now have the frequency in which the Time Ship is out of phase. We now have an opportunity to study these findings and adapt our weapons and shields to match this frequency. It is likely the Krenim will soon alter this frequency, but for a time it could give us a slight advantage.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has Special Project: Investigate Chroniton Frequency</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"time_ship_frequency_cooldown"</em> (600 days)</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Begin the investigation.</li>
+<li>Continue without the investigation.</li>
+</ol>
+
+<h2>Option 1 of 2: Begin the investigation.</h2>
+
+<p>Button text key: <code>sth_krenim_flavour.61.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Engineering Research: Amount: at least 500</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Engineering Research -500</li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate Chroniton Frequency</li>
+  <li>Owner: Root</li>
+  <li>Location: Root.Capital Scope</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Continue without the investigation.</h2>
+
+<p>Button text key: <code>sth_krenim_flavour.61.b</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.60.html"><code>sth_krenim_flavour.60</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.60.html"><code>sth_krenim_flavour.60</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.60.html"><code>sth_krenim_flavour.60</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.61.html">Chroniton Frequency Detected</a> (<code>sth_krenim_flavour.61</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>time_ship_frequency_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

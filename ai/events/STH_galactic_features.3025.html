@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Star Explodes - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3025.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Star Explodes</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3025</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3025">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3025</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Star Explodes (text key <code>STH_galactic_features.3025.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_nexus_awaits</code> (<a href="https://www.stnewhorizons.org/pictures/nexus_awaits.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>With little time to react to the events at the observatory the mysterious torpedo strikes the [amargosa_destination_sun.GetName] Sun and suddenly all nuclear reactions within the star stopped, causing the star to explode and sending out a level 12 shockwave easily capable of destroying everything within the star system.</p>
+
+<p>The crew has no choice but to retreat and regroup.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"amargosa_destination"</em> is set</li></ul></li>
+  <li><strong>Every System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Star: <strong>yes</strong></li></ul></li>
+    <li>Change Pc: B-Type Anomaly</li>
+    <li>Remember this as target <em>"amargosa_destination_sun"</em></li></ul></li>
+  <li><strong>Every System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li></ul></li>
+    <li>Remove All Buildings: <strong>yes</strong></li>
+    <li><strong>Every Owned Pop Group:</strong><ul>
+      <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>33:</strong><ul>
+        <li>Change Pc: Broken Planet</li></ul></li>
+      <li><strong>33:</strong><ul>
+        <li>Change Pc: Shattered Planet</li></ul></li>
+      <li><strong>33:</strong><ul>
+        <li>Change Pc: Shattered Planet</li></ul></li></ul></li></ul></li>
+  <li><strong>Every System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not a colony</li>
+      <li>Is Star: <strong>no</strong></li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>33:</strong><ul>
+        <li>Change Pc: Broken Planet</li></ul></li>
+      <li><strong>33:</strong><ul>
+        <li>Change Pc: Shattered Planet</li></ul></li>
+      <li><strong>33:</strong><ul>
+        <li>Change Pc: Shattered Planet</li></ul></li></ul></li></ul></li>
+  <li><strong>Every Ship In System:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li>Ship class is <strong>Observation Post</strong></li>
+        <li>Ship class is <strong>Mining Station</strong></li>
+        <li>Ship class is <strong>Research Station</strong></li>
+        <li>Ship class is <strong>Starbase</strong></li>
+        <li>Ship class is <strong>Military Station</strong></li>
+        <li>Ship class is <strong>Science Ship</strong></li></ul></li></ul></li>
+    <li>Destroy Ship: THIS</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Head to Stellar Cartography.</li>
+</ol>
+
+<h2>Option 1 of 1: Head to Stellar Cartography.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3025.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3026.html">STH_galactic_features.3026</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3026.html">An Appointment with Eternity</a> (<code>STH_galactic_features.3026</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3021.html">Time is the fire in which we burn</a> (<code>STH_galactic_features.3021</code>) - via option 1 "Attempt to Stop him.", option 2 "Evacuate."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3026.html">An Appointment with Eternity</a> (<code>STH_galactic_features.3026</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3020.html">Observatory Under Attack</a> (<code>STH_galactic_features.3020</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3020.html">Observatory Under Attack</a> (<code>STH_galactic_features.3020</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3021.html">Time is the fire in which we burn</a> (<code>STH_galactic_features.3021</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3022.html">The Doctor Escapes</a> (<code>STH_galactic_features.3022</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3023.html">Crew Member Wounded</a> (<code>STH_galactic_features.3023</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3024.html">[amargosa_ship_leader.GetName] Killed</a> (<code>STH_galactic_features.3024</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3025.html">Star Explodes</a> (<code>STH_galactic_features.3025</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3026.html">An Appointment with Eternity</a> (<code>STH_galactic_features.3026</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

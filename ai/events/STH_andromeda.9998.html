@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Future is safe - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9998.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Future is safe</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_andromeda.9998</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.html">Events &gt; STH_andromeda</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.9998">https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.9998</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_andromeda</code> (faction: generic, category: misc, 56 events)</li>
+<li><strong>Title:</strong> The Future is safe (text key <code>STH_andromeda.9998.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>federation_council_room</code></li>
+<li><strong>Source file:</strong> <code>STH_andromedan_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetName], you and your brave crews have my thanks for their work in ensuring that the galaxy has a future safe from the Andromedan threat.</p>
+
+<p>We must now return to our own time, now that it has been secured. Rest assured that the future is in safe hands.</p>
+
+<p>See you out there!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"32"</em> is set</li>
+    <li><code>_united_federation_of_planets = true</code></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"charles_vance"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader flag <em>"charles_vance"</em> is set</li></ul></li>
+      <li>Remember this globally as target <em>"adm_vance"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Species: Event Target:HumanSpecies</li>
+      <li>Name: Charles Vance</li>
+      <li>+5 Skill</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: 32nd Century Officer</li>
+        <li>Trait: Fleet Admiral</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Change Leader Portrait: CharVance</li>
+        <li>Set leader flag <em>"32"</em></li>
+        <li><code>_starfleet_admiral = true</code></li>
+        <li>Set leader flag <em>"charles_vance"</em></li>
+        <li>Remember this globally as target <em>"adm_vance"</em></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Is the future safe.</li>
+<li>Reward.</li>
+<li>Goodbye and thank you.</li>
+</ol>
+
+<h2>Option 1 of 3: Is the future safe.</h2>
+
+<p>Button text key: <code>STH_andromeda.9998.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Whilst we cannot promise the future will always safe, this particular threat is now over.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 3: Reward.</h2>
+
+<p>Button text key: <code>STH_andromeda.9998.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Whilst we cannot offer you any technology that would break the timeline, you have seen enough of our ship designs that you could in time recreate these. So we will give you the schematics that will allow you to refit your Odyssey Class to Universe Class, Galen to Wells, Intrepid to our 32nd Century design, Sagan to Friendship and Constitution III to our future version.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 3: Goodbye and thank you.</h2>
+
+<p>Button text key: <code>STH_andromeda.9998.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"32"</em> is set</li>
+    <li><code>_united_federation_of_planets = true</code></li></ul></li>
+  <li>Destroy country: yes</li></ul></li>
+<li><strong>For every owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"starfleet_32_borrowed"</em> is set OR Fleet flag <em>"32"</em> is set OR Starfleet Hq = true</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>The leader exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The leader:</strong><ul>
+      <li>Unassign leader</li></ul></li></ul></li>
+  <li>Delete Fleet: This</li></ul></li>
+<li><strong>For every owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has trait <strong>32nd Century Officer</strong></li></ul></li>
+  <li>Set leader flag <em>"silentDeath"</em></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Add Research Option: Discover a future worth fighting for</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>silentDeath</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1271.html">Andromeda Invasion Defeated</a> (<code>STH_andromeda.1271</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1269.html"><code>STH_andromeda.1269</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1269.html"><code>STH_andromeda.1269</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1271.html">Andromeda Invasion Defeated</a> (<code>STH_andromeda.1271</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9998.html">The Future is safe</a> (<code>STH_andromeda.9998</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1270.html"><code>STH_andromeda.1270</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/observer.40.html">Invasion Defeated</a> (<code>observer.40</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>charles_vance</code>, <code>silentDeath</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

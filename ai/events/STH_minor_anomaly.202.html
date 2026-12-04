@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Gravitational Anomaly - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.202.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Gravitational Anomaly</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_minor_anomaly.202</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-minor-anomaly.html">Events &gt; STH_minor_anomaly</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&amp;selectedEvent=STH_minor_anomaly.202">https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&amp;selectedEvent=STH_minor_anomaly.202</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_minor_anomaly</code> (faction: generic, category: anomaly, 43 events)</li>
+<li><strong>Title:</strong> Gravitational Anomaly (text key <code>STH_minor_anomaly.202.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_doomsday_remnant</code> (<a href="https://www.stnewhorizons.org/pictures/doomsdayRemnant.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_minor_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Surface readings from [From.GetName] revealed the asteroid to be in a near constant state of graviton flux. Tracking the anomaly to its source led the [Root.GetFleetName]'s away team into a crevasse deep below the surface.</p>
+
+<p>There at the source of the anomaly, they found something amazing. Small clusters of promethean quartz crystals glowing faintly, casting an eerie glimmer through the chasm as if lit by candles.</p>
+
+<p>Scans of the crystals did not reveal a connection to the graviton flux, and they possessed the exceptional high molecular density and refraction index expected of promethean quartz.</p>
+
+<p>[Root.Owner.GetCaptainTitle] [Root.GetLeaderName] recommends they be sent to a research lab on [alien_eggs_planet.GetName] for further study, though considering their exceptional beauty they might not be out of place in a museum.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this globally as target <em>"spaceborn_alien_nest"</em></li>
+  <li><strong>The star system:</strong><ul>
+    <li>Remember this globally as target <em>"spaceborn_alien_nest_system"</em></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Spaceborn Alien Egg Research</li></ul></li>
+    <li>Remember this globally as target <em>"alien_eggs_planet"</em></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Set country flag <em>"spaceborn_alien_egg_events"</em></li></ul></li></ul></li></ul></li>
+<li><strong>The leader:</strong><ul>
+  <li>+200 Add Experience</li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Sell the crystals.</li>
+<li>Study the crystals.</li>
+<li>Place the crystals in a museum.</li>
+</ol>
+
+<h2>Option 1 of 3: Sell the crystals.</h2>
+
+<p>Button text key: <code>STH_minor_anomaly.202.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has authority type <strong>Corporate</strong></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has authority type <strong>Corporate</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Huge Fixed Latinum Reward: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Study the crystals.</h2>
+
+<p>Button text key: <code>STH_minor_anomaly.202.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Very Small Scaling Research Reward:</strong><ul>
+    <li>Research Type: Physics Research</li></ul></li>
+  <li><strong>Very Small Scaling Research Reward:</strong><ul>
+    <li>Research Type: Society Research</li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Target "alien eggs planet":</strong><ul>
+      <li><em><strong>Behind the scenes:</strong></em><ul>
+        <li><strong>Carrier Event:</strong><ul>
+          <li>Id: STH Minor Anomaly.203</li>
+          <li><code>days = 365</code></li>
+          <li>+45</li>
+          <li><strong>Scopes:</strong><ul>
+            <li>From: Root.From</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Place the crystals in a museum.</h2>
+
+<p>Button text key: <code>STH_minor_anomaly.202.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Massive Fixed Unity Reward: <strong>yes</strong></li>
+  <li><strong>Target "alien eggs planet":</strong><ul>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Carrier Event:</strong><ul>
+        <li>Id: STH Minor Anomaly.203</li>
+        <li><code>days = 365</code></li>
+        <li>+45</li>
+        <li><strong>Scopes:</strong><ul>
+          <li>From: Root.From</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>spaceborn_alien_egg_events</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

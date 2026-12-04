@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Tal Shiar Report - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Tal Shiar Report</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.230</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.230">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.230</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> Tal Shiar Report (text key <code>STH_dominion_story.230.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>dominion_room</code> (<a href="https://www.stnewhorizons.org/pictures/dominion_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Praetor, our spies monitoring activity in the Gamma Quadrant are growing increasingly concerned about the rising threat of the Dominion and their Founder masters. Their activities and the potential threat they now pose to the Alpha and Beta Quadrants cannot be ignored, we should offer [dominionTarget.GetName] one of our cloaking techs to better allow them to investigate the threat.</p>
+
+<p>This also serves the purpose of providing the Dominion with a focus outside of the Star Empire...</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"dominionTarget"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"dominionTarget"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Has trait <strong>Tal Shiar Operative</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 100</code></li>
+      <li>Leader flag <em>"trul"</em> is set</li></ul></li></ul></li>
+  <li>Set leader flag <em>"romulan_gamma_leader"</em></li>
+  <li>Remember this as target <em>"romulan_gamma_leader"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>What does the mean.</li>
+<li>Support the plan.</li>
+<li>Reject the plan.</li>
+</ol>
+
+<h2>Option 1 of 3: What does the mean.</h2>
+
+<p>Button text key: <code>STH_dominion_story.230.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Giving them these cloaking devices will allow us to gain more information on the Founders, and a new target should they fail.</li>
+</ul>
+
+<h2>Option 2 of 3: Support the plan.</h2>
+
+<p>Button text key: <code>STH_dominion_story.230.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.231.html">STH_dominion_story.231</a> after 10 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li><strong>More likely (x2000)</strong> if Global flag <em>"galactic_war_YES"</em> is set</li>
+<li><strong>More likely (x10000)</strong> if Global flag <em>"STH_canon_mode_on"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.231.html">Support from the Romulans</a> (<code>STH_dominion_story.231</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Reject the plan.</h2>
+
+<p>Button text key: <code>STH_dominion_story.230.c</code></p>
+
+<h2>Triggered By (5)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.211.html">The Dominion behind the attacks</a> (<code>STH_dominion_story.211</code>) - via option 1 "Inform the Dominion these attacks will not be tolerated.", option 2 "Make no further gestures towards the Dominion.", option 3 "Promise to stay out of the Gamma Quadrant."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.244.html">Jem'Hadar Ambushed Defeated</a> (<code>STH_dominion_story.244</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.245.html">The Search</a> (<code>STH_dominion_story.245</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.248.html">The Search</a> (<code>STH_dominion_story.248</code>) - via option 1 "A cowardly act."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.html">A Time to Stand</a> (<code>STH_dominion_story.306</code>) - via option 2 "We shall keep an eye on you.", option 3 "We do not believe your lies!"</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.231.html">Support from the Romulans</a> (<code>STH_dominion_story.231</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 12.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.html"><code>STH_dominion_story.323</code></a></li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.html">Passage through the wormhole granted</a> (<code>STH_dominion_story.305</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.html">A Time to Stand</a> (<code>STH_dominion_story.306</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.html">Tal Shiar Report</a> (<code>STH_dominion_story.230</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>romulan_gamma_leader</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_occupation_situation.23 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.23.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_occupation_situation.23</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_occupation_situation.23</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.html">Events &gt; STH_occupation_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.23">https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.23</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_occupation_situation</code> (faction: dominion, category: misc, 95 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_occupation_situation_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Current Stage: The Occupation.</li>
+  <li>Has Situation Flag: Situation Bajoran Occupation S1 Cooldown</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Set Timed Situation Flag:</strong><ul>
+  <li>Flag: Situation Bajoran Occupation S1 Cooldown</li>
+  <li><code>days = 100</code></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li>Has Situation Flag: Situation Bajoran Occupation S1 Vedek</li></ul></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.27.html">STH_occupation_situation.27</a> after 40 days (random delay up to 15 days)</li></ul></li>
+    <li><strong>Set Timed Situation Flag:</strong><ul>
+      <li>Flag: Situation Bajoran Occupation S1 Vedek</li>
+      <li><code>days = 2000</code></li></ul></li></ul></li>
+  <li><strong>20:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li><strong>Any Galaxy Planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Bajor</li>
+        <li>Has active modifier <strong>Valiant Citizens</strong></li></ul></li></ul></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.35.html">STH_occupation_situation.35</a> after 20 days (random delay up to 15 days)</li></ul></li></ul></li>
+  <li><strong>20:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li><strong>Any Galaxy Planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Bajor</li>
+        <li>Has active modifier <strong>Terror Victims</strong></li></ul></li></ul></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.34.html">STH_occupation_situation.34</a> after 20 days (random delay up to 15 days)</li></ul></li></ul></li>
+  <li><strong>20:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li><strong>Any Galaxy Planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Bajor</li>
+        <li>Has active modifier <strong>Unrest (Pacifist Attraction)</strong></li></ul></li></ul></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.33.html">STH_occupation_situation.33</a> after 20 days (random delay up to 15 days)</li></ul></li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li><strong>Not:</strong> Has Situation Flag: Situation Bajoran Occupation Gallitep</li></ul></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.47.html">STH_occupation_situation.47</a> after 20 days (random delay up to 15 days)</li></ul></li></ul></li>
+  <li><strong>5:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1.5</code></li>
+      <li>Has Situation Flag: Situation Bajoran Occupation Gallitep</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li><strong>Not:</strong> Has Situation Flag: Situation Bajoran Occupation Resistance</li></ul></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.48.html">STH_occupation_situation.48</a> after 5 days (random delay up to 2 days)</li></ul></li></ul></li>
+  <li><strong>30:</strong></li></ul></li>
+</ul>
+
+<h2>Triggers (6)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.27.html">Religious Leader Speaks Out</a> (<code>STH_occupation_situation.27</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.33.html">Pacifists Voice their Concern</a> (<code>STH_occupation_situation.33</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.34.html">Explosions Heard</a> (<code>STH_occupation_situation.34</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.35.html">Riots Averted</a> (<code>STH_occupation_situation.35</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.47.html">News from Gallitep</a> (<code>STH_occupation_situation.47</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.48.html">Liberation of Gallitep</a> (<code>STH_occupation_situation.48</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 16 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.23.html"><code>STH_occupation_situation.23</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.23.html"><code>STH_occupation_situation.23</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.27.html">Religious Leader Speaks Out</a> (<code>STH_occupation_situation.27</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.33.html">Pacifists Voice their Concern</a> (<code>STH_occupation_situation.33</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.34.html">Explosions Heard</a> (<code>STH_occupation_situation.34</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.35.html">Riots Averted</a> (<code>STH_occupation_situation.35</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.47.html">News from Gallitep</a> (<code>STH_occupation_situation.47</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.48.html">Liberation of Gallitep</a> (<code>STH_occupation_situation.48</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.28.html">Bajoran Dissent</a> (<code>STH_occupation_situation.28</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.49.html">Liberation of Gallitep</a> (<code>STH_occupation_situation.49</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.50.html">Liberation of Gallitep</a> (<code>STH_occupation_situation.50</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.29.html">Vedek Arrested</a> (<code>STH_occupation_situation.29</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.30.html">Population Arrested</a> (<code>STH_occupation_situation.30</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.31.html">[BajoranReligiousLeader.GetName] Executed</a> (<code>STH_occupation_situation.31</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.32.html">A message from Cardassia</a> (<code>STH_occupation_situation.32</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.51.html">Liberation of Gallitep</a> (<code>STH_occupation_situation.51</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.52.html">Liberation of Gallitep</a> (<code>STH_occupation_situation.52</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,1017 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Available Starship designs - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_shipyards.31.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Available Starship designs</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_shipyards.31</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-shipyards.html">Events &gt; STH_shipyards</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&amp;selectedEvent=STH_shipyards.31">https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&amp;selectedEvent=STH_shipyards.31</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_shipyards</code> (faction: generic, category: misc, 125 events)</li>
+<li><strong>Title:</strong> Available Starship designs (text key <code>STH_shipyards.30.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>utopia_planitia_room</code> (<a href="https://www.stnewhorizons.org/pictures/utopia_planitia_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_naval_shipyards_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The following starship variants have been passed to the ASDB are are ready to be commissioned.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h2>Options (16)</h2>
+
+<ol>
+<li>USS Stargazer NCC-2893.</li>
+<li>USS Excalibur NCC-26517.</li>
+<li>USS Resolute NCC-92317.</li>
+<li>USS Defiant NX-74205.</li>
+<li>USS Defiant-A.</li>
+<li>USS Defiant-B.</li>
+<li>Kiri Kin Tha Class Cruiser.</li>
+<li>USS Prometheus NX-59650.</li>
+<li>USS Cerritos NCC-75567.</li>
+<li>USS Archimedes NCC-83002.</li>
+<li>USS Voyager NCC-74656-A.</li>
+<li>USS Voyager NCC-74656-B.</li>
+<li>USS Excelsior NCC-42037.</li>
+<li>USS Typhon NX-85808.</li>
+<li>Back.</li>
+<li>Goodbye.</li>
+</ol>
+
+<h2>Option 1 of 16: USS Stargazer NCC-2893.</h2>
+
+<p>Button text key: <code>STH_shipyards.30.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"drydock_fed_mmv_constellation"</em> is set</li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 900</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 300</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 300</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 5</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 4</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Exploration Cruiser Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"stargazer_comissioned"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Gain Alloys -900, Trained Officers -300, Dilithium -300, Topaline -5, Kemocite -4</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.505.html">STH_shipyards.505</a> after 280 days</li>
+<li>Set country flag <em>"stargazer_comissioned"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+281 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.505.html">A new ship has been commissioned</a> (<code>STH_shipyards.505</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>stargazer_comissioned</code></p>
+
+<h2>Option 2 of 16: USS Excalibur NCC-26517.</h2>
+
+<p>Button text key: <code>STH_shipyards.30.g</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"terran_empire"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"drydock_fed_exploration_cruiser_ambassador"</em> is set</li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1200</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 300</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 300</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 10</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 5</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Exploration Cruiser Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"excalibur_comissioned"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Gain Alloys -1200, Trained Officers -300, Dilithium -300, Topaline -10, Kemocite -5</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.507.html">STH_shipyards.507</a> after 300 days</li>
+<li>Set country flag <em>"excalibur_comissioned"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+301 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.507.html">A new ship has been commissioned</a> (<code>STH_shipyards.507</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>excalibur_comissioned</code></p>
+
+<h2>Option 3 of 16: USS Resolute NCC-92317.</h2>
+
+<p>Button text key: <code>STH_shipyards.30.res</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"terran_empire"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"drydock_fed_light_cruiser_centaur"</em> is set</li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1100</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 215</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 200</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 5</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 2</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Third Generation Starship Technologies</strong></li>
+<li>Country flag <em>"resolute_available"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"resolute_comissioned"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Gain Alloys -1100, Trained Officers -215, Dilithium -200, Topaline -5, Kemocite -2</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.529.html">STH_shipyards.529</a> after 285 days</li>
+<li>Set country flag <em>"resolute_comissioned"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+286 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.529.html">USS Resolute NCC-92317 Commissioned</a> (<code>STH_shipyards.529</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>resolute_comissioned</code></p>
+
+<h2>Option 4 of 16: USS Defiant NX-74205.</h2>
+
+<p>Button text key: <code>STH_shipyards.30.h</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"drydock_fed_heavy_escort_defiant"</em> is set</li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1400</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 40</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 300</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 20</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 10</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Heavy Escort Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"defiant_comissioned"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Gain Alloys -1400, Trained Officers -40, Dilithium -300, Topaline -20, Kemocite -10</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.508.html">STH_shipyards.508</a> after 275 days</li>
+<li>Set country flag <em>"defiant_comissioned"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+276 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.508.html">A new ship has been commissioned</a> (<code>STH_shipyards.508</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>defiant_comissioned</code></p>
+
+<h2>Option 5 of 16: USS Defiant-A.</h2>
+
+<p>Button text key: <code>STH_shipyards.30.defa</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"defiant_comissioned"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"drydock_fed_heavy_escort_defiant"</em> is set</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned ship where:</strong><ul>
+      <li>Ship flag <em>"legend_defiant"</em> is set</li></ul></li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1400</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 40</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 300</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 20</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 10</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Heavy Escort Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"defiantA_comissioned"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Gain Alloys -1400, Trained Officers -40, Dilithium -300, Topaline -20, Kemocite -10</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.532.html">STH_shipyards.532</a> after 275 days</li>
+<li>Set country flag <em>"defiantA_comissioned"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+276 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.532.html">A new ship has been commissioned</a> (<code>STH_shipyards.532</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>defiantA_comissioned</code></p>
+
+<h2>Option 6 of 16: USS Defiant-B.</h2>
+
+<p>Button text key: <code>STH_shipyards.30.defb</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"defiant_comissioned"</em> is set</li>
+  <li>Country flag <em>"defiantA_comissioned"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"drydock_fed_heavy_escort_defiant"</em> is set</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned ship where:</strong><ul>
+      <li>Ship flag <em>"legend_defiant"</em> is set</li></ul></li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned ship where:</strong><ul>
+      <li>Ship flag <em>"legend_defiantA"</em> is set</li></ul></li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1400</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 40</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 300</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 20</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 10</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Vigilant Class Refit</strong></li>
+<li><strong>Not:</strong> Country flag <em>"defiantB_comissioned"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Gain Alloys -1400, Trained Officers -40, Dilithium -300, Topaline -20, Kemocite -10</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.533.html">STH_shipyards.533</a> after 275 days</li>
+<li>Set country flag <em>"defiantB_comissioned"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+276 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.533.html">A new ship has been commissioned</a> (<code>STH_shipyards.533</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>defiantB_comissioned</code></p>
+
+<h2>Option 7 of 16: Kiri Kin Tha Class Cruiser.</h2>
+
+<p>Button text key: <code>STH_shipyards.30.o</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1400</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 40</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 300</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 20</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 10</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Kiri Kin Tha Heavy Vulcan Explorer</strong></li>
+<li><strong>Not:</strong> Country flag <em>"kiri_kin_tha_comissioned"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Gain Alloys -1300, Trained Officers -360, Dilithium -302, Topaline -4, Kemocite -11, Tallonian Crystal -13</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.514.html">STH_shipyards.514</a> after 180 days</li>
+<li>Set country flag <em>"kiri_kin_tha_comissioned"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+181 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.514.html">A new ship has been commissioned</a> (<code>STH_shipyards.514</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kiri_kin_tha_comissioned</code></p>
+
+<h2>Option 8 of 16: USS Prometheus NX-59650.</h2>
+
+<p>Button text key: <code>STH_shipyards.30.i</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"drydock_fed_heavy_escort_prometheus"</em> is set</li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1200</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 200</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 300</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 20</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 15</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Future-Tech Overhaul</strong></li>
+<li><strong>Not:</strong> Country flag <em>"prometheus_comissioned"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Gain Alloys -1200, Trained Officers -200, Dilithium -300, Topaline -20, Kemocite -15</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.506.html">STH_shipyards.506</a> after 380 days</li>
+<li>Set country flag <em>"prometheus_comissioned"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+381 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.506.html">A new ship has been commissioned</a> (<code>STH_shipyards.506</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>prometheus_comissioned</code></p>
+
+<h2>Option 9 of 16: USS Cerritos NCC-75567.</h2>
+
+<p>Button text key: <code>STH_shipyards.30.p</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"drydock_fed_frigate_california"</em> is set</li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 350</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 100</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 15</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 15</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Galaxy Project Design Principles</strong></li>
+<li><strong>Not:</strong> Country flag <em>"cerritos_comissioned"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Gain Alloys -1000, Trained Officers -250, Dilithium -100, Topaline -15, Kemocite -15</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.517.html">STH_shipyards.517</a> after 210 days</li>
+<li>Set country flag <em>"cerritos_comissioned"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+211 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.517.html">USS Cerritos NCC-75567 Commissioned</a> (<code>STH_shipyards.517</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cerritos_comissioned</code></p>
+
+<h2>Option 10 of 16: USS Archimedes NCC-83002.</h2>
+
+<p>Button text key: <code>STH_shipyards.30.t</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"drydock_fed_advanced_cruiser_obena"</em> is set</li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1700</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 650</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 100</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 20</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 20</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Next Generation Excelsior Project</strong></li>
+<li><strong>Not:</strong> Country flag <em>"archimedes_complete"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Gain Alloys -1700, Trained Officers -650, Dilithium -100, Topaline -20, Kemocite -20</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.519.html">STH_shipyards.519</a> after 377 days</li>
+<li>Set country flag <em>"archimedes_complete"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+378 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.519.html">USS Archimedes NCC-83002 Commissioned</a> (<code>STH_shipyards.519</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>archimedes_complete</code></p>
+
+<h2>Option 11 of 16: USS Voyager NCC-74656-A.</h2>
+
+<p>Button text key: <code>STH_shipyards.30.voya</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"voyager_utopia"</em> is set OR Country flag <em>"voyager_complete"</em> is set</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned ship where:</strong><ul>
+      <li>Ship flag <em>"voyager"</em> is set</li></ul></li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned ship where:</strong><ul>
+      <li>Ship flag <em>"legend_voyager"</em> is set</li></ul></li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1450</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 390</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 100</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 20</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 20</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Treats from the Delta Quadrant</strong></li>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"voyagerA_complete"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Gain Alloys -1450, Trained Officers -390, Dilithium -100, Topaline -20, Kemocite -20</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.531.html">STH_shipyards.531</a> after 340 days</li>
+<li>Set country flag <em>"voyagerA_complete"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+341 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.531.html">USS Voyager-A</a> (<code>STH_shipyards.531</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>voyagerA_complete</code></p>
+
+<h2>Option 12 of 16: USS Voyager NCC-74656-B.</h2>
+
+<p>Button text key: <code>STH_shipyards.30.voyb</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"voyager_utopia"</em> is set OR Country flag <em>"voyagerA_complete"</em> is set</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned ship where:</strong><ul>
+      <li>Ship flag <em>"voyager_a"</em> is set</li></ul></li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned ship where:</strong><ul>
+      <li>Ship flag <em>"legend_voyager_a"</em> is set</li></ul></li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned ship where:</strong><ul>
+      <li>Ship flag <em>"legend_voyagerA"</em> is set</li></ul></li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1490</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 400</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 100</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 20</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 20</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>The Future Generation Ships</strong></li>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"voyagerB_complete"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Gain Alloys -1490, Trained Officers -400, Dilithium -100, Topaline -20, Kemocite -20</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.527.html">STH_shipyards.527</a> after 360 days</li>
+<li>Set country flag <em>"voyagerB_complete"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+361 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.527.html">USS Voyager NCC-74656-B Commissioned</a> (<code>STH_shipyards.527</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>voyagerB_complete</code></p>
+
+<h2>Option 13 of 16: USS Excelsior NCC-42037.</h2>
+
+<p>Button text key: <code>STH_shipyards.30.excel2</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"drydock_fed_advanced_cruiser_obena"</em> is set</li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1600</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 60</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 100</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 20</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 20</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Next Generation Excelsior Project</strong></li>
+<li><strong>Not:</strong> Country flag <em>"excelsior_2_complete"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Gain Alloys -1600, Trained Officers -600, Dilithium -100, Topaline -20, Kemocite -20</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.521.html">STH_shipyards.521</a> after 350 days</li>
+<li>Set country flag <em>"excelsior_2_complete"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+351 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.521.html">A new ship has been commissioned</a> (<code>STH_shipyards.521</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>excelsior_2_complete</code></p>
+
+<h2>Option 14 of 16: USS Typhon NX-85808.</h2>
+
+<p>Button text key: <code>STH_shipyards.30.w</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1700</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Trained Officers</li>
+    <li>Value: at least 650</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: at least 100</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Topaline</li>
+    <li>Value: at least 20</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Kemocite</li>
+    <li>Value: at least 20</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Typhon Class Carrier</strong></li>
+<li><strong>Not:</strong> Country flag <em>"typhon_complete"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Gain Alloys -1700, Trained Officers -650, Dilithium -100, Topaline -20, Kemocite -20</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.524.html">STH_shipyards.524</a> after 345 days</li>
+<li>Set country flag <em>"typhon_complete"</em></li>
+<li><strong>Sth Advanced Shipyard Begin Construction:</strong><ul>
+  <li>+346 days</li></ul></li>
+<li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.524.html">A new ship has been commissioned</a> (<code>STH_shipyards.524</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>typhon_complete</code></p>
+
+<h2>Option 15 of 16: Back.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1001.y</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">STH_shipyards.29</a></li>
+  <li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+</ul>
+
+<h2>Option 16 of 16: Goodbye.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1001.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"naval_shipyards_diplomacy_engaged"</em></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"utopia_leader"</em> is set</li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>) - via option 3 "2290-2360 Era Ships."</li>
+</ul>
+
+<h2>Triggers (15)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>) - from option 15</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.505.html">A new ship has been commissioned</a> (<code>STH_shipyards.505</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.506.html">A new ship has been commissioned</a> (<code>STH_shipyards.506</code>) - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.507.html">A new ship has been commissioned</a> (<code>STH_shipyards.507</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.508.html">A new ship has been commissioned</a> (<code>STH_shipyards.508</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.514.html">A new ship has been commissioned</a> (<code>STH_shipyards.514</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.517.html">USS Cerritos NCC-75567 Commissioned</a> (<code>STH_shipyards.517</code>) - from option 9</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.519.html">USS Archimedes NCC-83002 Commissioned</a> (<code>STH_shipyards.519</code>) - from option 10</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.521.html">A new ship has been commissioned</a> (<code>STH_shipyards.521</code>) - from option 13</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.524.html">A new ship has been commissioned</a> (<code>STH_shipyards.524</code>) - from option 14</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.527.html">USS Voyager NCC-74656-B Commissioned</a> (<code>STH_shipyards.527</code>) - from option 12</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.529.html">USS Resolute NCC-92317 Commissioned</a> (<code>STH_shipyards.529</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.531.html">USS Voyager-A</a> (<code>STH_shipyards.531</code>) - from option 11</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.532.html">A new ship has been commissioned</a> (<code>STH_shipyards.532</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.533.html">A new ship has been commissioned</a> (<code>STH_shipyards.533</code>) - from option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.31.html">Available Starship designs</a> (<code>STH_shipyards.31</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>archimedes_complete</code>, <code>cerritos_comissioned</code>, <code>defiant_comissioned</code>, <code>defiantA_comissioned</code>, <code>defiantB_comissioned</code>, <code>excalibur_comissioned</code>, <code>excelsior_2_complete</code>, <code>kiri_kin_tha_comissioned</code>, <code>naval_shipyards_diplomacy_engaged</code>, <code>prometheus_comissioned</code>, <code>resolute_comissioned</code>, <code>stargazer_comissioned</code>, <code>typhon_complete</code>, <code>voyagerA_complete</code>, <code>voyagerB_complete</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

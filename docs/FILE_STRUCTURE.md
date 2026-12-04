@@ -10,9 +10,9 @@ stnh_wiki/
 |       +-- deploy.yml                 # GitHub Pages Auto-Deployment
 |       +-- pages.yml                  # Duplikat von deploy.yml (deployt ebenfalls bei jedem Push)
 |
-+-- ai/                                # [GENERIERT, committet von den UPDATE*.bat] Markdown-Spiegel fuer KI-Assistenten
-|   +-- index.md                       # Einstieg (https://www.stnewhorizons.org/ai/index.md)
-|   +-- <bereich>/index.md, <id>.md    # Verzeichnis + eine Seite je Eintrag (siehe update/ai/README.md)
++-- ai/                                # [GENERIERT, committet von den UPDATE*.bat] Klartext-Spiegel (schlichtes HTML) fuer KI-Assistenten
+|   +-- index.html                     # Einstieg (https://www.stnewhorizons.org/ai/index.html)
+|   +-- <bereich>/index.html, <id>.html  # Verzeichnis + eine Seite je Eintrag (siehe update/ai/README.md)
 +-- llms.txt, robots.txt, sitemap.xml  # [GENERIERT, committet] vom /ai/-Generator geschrieben
 |
 +-- assets/                            # [GENERIERT] JSON-Daten (40+ Dateien)

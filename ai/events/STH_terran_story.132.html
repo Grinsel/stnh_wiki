@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_terran_story.132 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_terran_story.132.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_terran_story.132</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_terran_story.132</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.html">Events &gt; STH_terran_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.132">https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.132</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_terran_story</code> (faction: mirror, category: story, 29 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Source file:</strong> <code>STH_terran_story_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"builtNXterran"</em> is set</li>
+<li>Country flag <em>"builtNX2terran"</em> is set</li>
+<li>Country flag <em>"terran_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"terran_NX_needs_testing"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Fleet flag <em>"terran_nx_fleet"</em> is set</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name: Avenger</li>
+      <li>Design: Battlecruiser NX-01</li>
+      <li>Graphical Culture: Terran</li>
+      <li>Prefix: <strong>yes</strong></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set ship flag <em>"hero_ship"</em></li>
+        <li>Set ship flag <em>"terran_nx_03"</em></li>
+        <li>Apply modifier <strong>"ENT"</strong></li>
+        <li>Remember this as target <em>"terran_nx_03"</em></li>
+        <li>Rename to <strong>"[This.GetName] NX-03"</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Fleet flag <em>"terran_nx_fleet"</em> is set</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name: Avenger</li>
+      <li>Design: Prototype NX</li>
+      <li>Graphical Culture: Terran</li>
+      <li>Prefix: <strong>yes</strong></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set ship flag <em>"hero_ship"</em></li>
+        <li>Set ship flag <em>"terran_nx_03"</em></li>
+        <li>Apply modifier <strong>"ENT"</strong></li>
+        <li>Remember this as target <em>"terran_nx_03"</em></li>
+        <li>Rename to <strong>"[This.GetName] NX-03"</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.html">STH_MirrorUniverse_event.5</a> after 365 days (random delay up to 365 days)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.118.html">The NX No More</a> (<code>STH_terran_story.118</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.html">Last Hope</a> (<code>STH_MirrorUniverse_event.5</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 24 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.7</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.7</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.html">New Intelligence</a> (<code>STH_MirrorUniverse_event.35</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.html">Last Hope</a> (<code>STH_MirrorUniverse_event.5</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.132.html"><code>STH_terran_story.132</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>hero_ship</code>, <code>terran_nx_03</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

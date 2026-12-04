@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Welcome to the Delta Quadrant - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Welcome to the Delta Quadrant</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_caretaker.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.html">Events &gt; STH_caretaker</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.10">https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_caretaker</code> (faction: generic, category: misc, 137 events)</li>
+<li><strong>Title:</strong> Welcome to the Delta Quadrant (text key <code>STH_caretaker.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_caretakerArray</code> (<a href="https://www.stnewhorizons.org/pictures/caretakerArray.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_caretaker_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Over the sound of alarms the Captain calls for a status report, as a crewman rushes to console.</p>
+
+<p>'The ship has sustained minimal damage but Sir - our sensors are suggesting that we are over 70,000 light years from our last known location - in the Delta Quadrant!' they stammer, as the viewscreen begins to flicker.</p>
+
+<p>As the viewscreen is restored the image of a giant space structure fills the screen, which appears to be uninterested by the new arrival - it's focus instead rests unblinkingly upon a small barren planet.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Over the sound of alarms the Captain calls for a status report, as a crewman rushes to console.</p>
+
+<p>'The ship has sustained major damage but Sir - our sensors are suggesting that we are over 70,000 light years from our last known location - in the Delta Quadrant!' they stammer, as the viewscreen begins to flicker.</p>
+
+<p>As the viewscreen is restored the image of a giant space structure fills the screen, which appears to be uninterested by the new arrival - it's focus instead rests unblinkingly upon a small barren planet.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"VOY_DELTA_Q"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Open hailing frequencies, it holds the answers.</li>
+<li>Red Alert, we will force answers from the station.</li>
+</ol>
+
+<h2>Option 1 of 2: Open hailing frequencies, it holds the answers.</h2>
+
+<p>Button text key: <code>STH_caretaker.10.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.11.html">STH_caretaker.11</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.11.html">Aunt Adah's Farm</a> (<code>STH_caretaker.11</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Red Alert, we will force answers from the station.</h2>
+
+<p>Button text key: <code>STH_caretaker.10.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.12.html">STH_caretaker.12</a> after 1 days</li>
+  <li>Set country flag <em>"VOY_health_destroyed"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.12.html">Open Fire on the Caretaker Array</a> (<code>STH_caretaker.12</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>VOY_health_destroyed</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>) - via option 1 "Brace for impact!", option 2 "Brace for impact!", option 3 "Brace for impact!"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.4.html">... Far as the human eye could see</a> (<code>STH_caretaker.4</code>) - via option 1 "Prepare for impact!", option 2 "Prepare for impact!", option 3 "Prepare for impact!"</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.11.html">Aunt Adah's Farm</a> (<code>STH_caretaker.11</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.12.html">Open Fire on the Caretaker Array</a> (<code>STH_caretaker.12</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 151 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>); this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>VOY_DELTA_Q</code>, <code>VOY_health_destroyed</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

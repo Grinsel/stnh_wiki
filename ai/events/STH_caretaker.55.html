@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Marooned on a hostile planet - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_caretaker.55.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Marooned on a hostile planet</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_caretaker.55</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.html">Events &gt; STH_caretaker</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.55">https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.55</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_caretaker</code> (faction: generic, category: misc, 137 events)</li>
+<li><strong>Title:</strong> Marooned on a hostile planet (text key <code>STH_caretaker.55.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_caretakerPlanet</code> (<a href="https://www.stnewhorizons.org/pictures/caretakerPlanet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_caretaker_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>With the food situation dealt with, attention turns to the darkening skies and rapidly cooling temperatures, finding shelter becomes the priority! A nearby mountain range seems to offer hope in the form of a cave formation, but there is no indication of whether anything more sinister resides within those dark tunnels. Once again the Captain is forced to make a decision on who to send into the darkness.</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>It is not worth the risk.</li>
+<li>The Captain volunteers.</li>
+<li>Send the Science Officer.</li>
+</ol>
+
+<h2>Option 1 of 3: It is not worth the risk.</h2>
+
+<p>Button text key: <code>STH_caretaker.55.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.56.html">STH_caretaker.56</a></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.57.html">STH_caretaker.57</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.56.html">Marooned - looking for shelter</a> (<code>STH_caretaker.56</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.57.html">Marooned - looking for shelter</a> (<code>STH_caretaker.57</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: The Captain volunteers.</h2>
+
+<p>Button text key: <code>STH_caretaker.55.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>40:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.58.html">STH_caretaker.58</a></li></ul></li>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.59.html">STH_caretaker.59</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.58.html">Marooned - looking for shelter</a> (<code>STH_caretaker.58</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.59.html">Marooned - looking for shelter</a> (<code>STH_caretaker.59</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Send the Science Officer.</h2>
+
+<p>Button text key: <code>STH_caretaker.55.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"VOY_crew_science_dead"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>40:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.60.html">STH_caretaker.60</a></li></ul></li>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.61.html">STH_caretaker.61</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.60.html">Marooned - looking for shelter</a> (<code>STH_caretaker.60</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.61.html">Marooned - looking for shelter</a> (<code>STH_caretaker.61</code>)</li>
+</ul>
+
+<h2>Triggered By (5)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.50.html">Marooned on a hostile planet</a> (<code>STH_caretaker.50</code>) - via option 1 "Oh no!"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.51.html">Marooned on a hostile planet</a> (<code>STH_caretaker.51</code>) - via option 1 "Fantastic."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.52.html">Marooned on a hostile planet</a> (<code>STH_caretaker.52</code>) - via option 1 "Disappointing."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.53.html">Marooned on a hostile planet</a> (<code>STH_caretaker.53</code>) - via option 1 "Oh no!"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.54.html">Marooned on a hostile planet</a> (<code>STH_caretaker.54</code>) - via option 1 "Fantastic."</li>
+</ul>
+
+<h2>Triggers (6)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.56.html">Marooned - looking for shelter</a> (<code>STH_caretaker.56</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.57.html">Marooned - looking for shelter</a> (<code>STH_caretaker.57</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.58.html">Marooned - looking for shelter</a> (<code>STH_caretaker.58</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.59.html">Marooned - looking for shelter</a> (<code>STH_caretaker.59</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.60.html">Marooned - looking for shelter</a> (<code>STH_caretaker.60</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.61.html">Marooned - looking for shelter</a> (<code>STH_caretaker.61</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 151 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>); this event is at depth 14.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.11.html">Aunt Adah's Farm</a> (<code>STH_caretaker.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.13.html">An intervention</a> (<code>STH_caretaker.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.14.html">A debt that can never be repaid</a> (<code>STH_caretaker.14</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.15.html"><code>STH_caretaker.15</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.16.html">Incoming Transmission from [delta_quadrant_hostile_1.GetSpeciesName].</a> (<code>STH_caretaker.16</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.17.html"><code>STH_caretaker.17</code></a></li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.18.html">The adventure continues</a> (<code>STH_caretaker.18</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.40.html">Basics</a> (<code>STH_caretaker.40</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.41.html">Distress Call</a> (<code>STH_caretaker.41</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.42.html">Ambush</a> (<code>STH_caretaker.42</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.47.html">Marooned on a hostile planet</a> (<code>STH_caretaker.47</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.50.html">Marooned on a hostile planet</a> (<code>STH_caretaker.50</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.55.html">Marooned on a hostile planet</a> (<code>STH_caretaker.55</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

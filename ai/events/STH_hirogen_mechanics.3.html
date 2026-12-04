@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The hunt goes well - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hirogen_mechanics.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The hunt goes well</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hirogen_mechanics.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hirogen-mechanics.html">Events &gt; STH_hirogen_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hirogen_mechanics&amp;selectedEvent=STH_hirogen_mechanics.3">https://www.stnewhorizons.org/events.html?namespace=STH_hirogen_mechanics&amp;selectedEvent=STH_hirogen_mechanics.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hirogen_mechanics</code> (faction: hirogen, category: misc, 5 events)</li>
+<li><strong>Title:</strong> The hunt goes well (text key <code>STH_hirogen_mechanics.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:STH_hunter_mechanics_prey_pop_planet</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_hirogenhunt</code> (<a href="https://www.stnewhorizons.org/pictures/hirogenhunt.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hirogen_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have succesfully completed a great and thrilling hunt on [STH_hunter_mechanics_prey_pop_planet.GetName].</p>
+
+<p>The prey fought well, but in the end was no match for our hunters.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"hirogen_hunters"</em> is set</li>
+<li>Uses Farmer Hunter: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "STH hunter mechanics prey pop" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "STH hunter mechanics prey pop":</strong><ul>
+    <li><strong>Kill Assigned Pop Amount:</strong><ul>
+      <li><code>amount = 1</code></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Our hunters are strong.</li>
+<li>The prey was worthy.</li>
+</ol>
+
+<h2>Option 1 of 2: Our hunters are strong.</h2>
+
+<p>Button text key: <code>STH_hirogen_mechanics.3.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Scaling Unity Reward: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 2 of 2: The prey was worthy.</h2>
+
+<p>Button text key: <code>STH_hirogen_mechanics.3.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Crew Reward: <strong>yes</strong></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hirogen_mechanics.2.html">We have exhausted a group of prey...</a> (<code>STH_hirogen_mechanics.2</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hirogen_mechanics.1.html"><code>STH_hirogen_mechanics.1</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hirogen_mechanics.1.html"><code>STH_hirogen_mechanics.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hirogen_mechanics.2.html">We have exhausted a group of prey...</a> (<code>STH_hirogen_mechanics.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hirogen_mechanics.3.html">The hunt goes well</a> (<code>STH_hirogen_mechanics.3</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hirogen_mechanics.4.html">The hunt is successful</a> (<code>STH_hirogen_mechanics.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hirogen_mechanics.5.html">The prey was too cunning</a> (<code>STH_hirogen_mechanics.5</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

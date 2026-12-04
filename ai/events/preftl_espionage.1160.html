@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Great Pyramid - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Great Pyramid</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl_espionage.1160</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl-espionage.html">Events &gt; preftl_espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&amp;selectedEvent=preftl_espionage.1160">https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&amp;selectedEvent=preftl_espionage.1160</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl_espionage</code> (faction: generic, category: misc, 21 events)</li>
+<li><strong>Title:</strong> The Great Pyramid (text key <code>observation.3135.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:great_pyramid_planet</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_burning_settlement</code> (<a href="https://www.stnewhorizons.org/pictures/burning_settlement.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_espionage_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The chaos on [great_pyramid_planet.GetName] has at last reached a lull, revealing the full extent of our team's catastrophic intervention.</p>
+
+<p>In a short span of time, large parts of the population broke out into all-out religious war - a direct consequence of the fleeting visitation by a figure they call 'the Skyborn One'. Arguments turned to violence when one of the warring factions constructed another pyramid to their new deity. Many [great_pyramid_country.GetSpeciesNamePlural] perished in the resulting deadly schism.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "great pyramid planet" exists</li>
+<li>Target "great pyramid spynetwork" exists</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Curses!</li>
+<li>Curses!</li>
+<li>Curses!</li>
+</ol>
+
+<h2>Option 1 of 3: Curses!</h2>
+
+<p>Button text key: <code>CURSES</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Exclusive Trigger:</strong><ul>
+  <li><strong>Target "great pyramid planet":</strong><ul>
+    <li><strong>Count Owned Pop Amount:</strong><ul>
+      <li>Count: fewer than 2</li></ul></li></ul></li></ul></li>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 2 of 3: Curses!</h2>
+
+<p>Button text key: <code>CURSES</code></p>
+
+<p><strong>Tooltip:</strong> <em>200 Pops on [great_pyramid_planet.GetName] are killed.</em> (key <code>observation.3136.a.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Exclusive Trigger:</strong><ul>
+  <li><strong>Target "great pyramid planet":</strong><ul>
+    <li><strong>Count Owned Pop Amount:</strong><ul>
+      <li>Count: more than 3</li></ul></li></ul></li></ul></li>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "great pyramid planet":</strong><ul>
+    <li><strong>Random Owned Pop Group:</strong><ul>
+      <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+    <li><strong>Random Owned Pop Group:</strong><ul>
+      <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Curses!</h2>
+
+<p>Button text key: <code>CURSES</code></p>
+
+<p><strong>Tooltip:</strong> <em>100 Pops on [great_pyramid_planet.GetName] are killed.</em> (key <code>observation.3136.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "great pyramid planet":</strong><ul>
+  <li><strong>Count Owned Pop Amount:</strong><ul>
+    <li>Count: at most 3</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "great pyramid planet":</strong><ul>
+    <li>Apply modifier <strong>"The Skyborn War"</strong> for 720 days</li>
+    <li>Build: <strong>Great Pyramid</strong></li>
+    <li><strong>Random Owned Pop Group:</strong><ul>
+      <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Target "great pyramid planet":</strong><ul>
+  <li>Apply modifier <strong>"The Skyborn War"</strong> for 720 days</li>
+  <li>Build: <strong>Great Pyramid</strong></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1155.html">The Great Pyramid</a> (<code>preftl_espionage.1155</code>) - via option 1 "That's certainly one way to make history!", option 3 "Let us hope they forget all about it?"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1150.html"><code>preftl_espionage.1150</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1150.html"><code>preftl_espionage.1150</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1155.html">The Great Pyramid</a> (<code>preftl_espionage.1155</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.html">The Great Pyramid</a> (<code>preftl_espionage.1160</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1165.html">The Great Pyramid</a> (<code>preftl_espionage.1165</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

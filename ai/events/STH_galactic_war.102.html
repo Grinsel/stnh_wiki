@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_galactic_war.102 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_galactic_war.102</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.102</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.102">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.102</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"bb_federation"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+    <li><strong>Any Planet Within Border:</strong><ul>
+      <li>Has Carrier Flag: Light Of Kahless</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set global flag <em>"binary_stars_federation"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.108.html">STH_galactic_war.108</a> after 2 days</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Planet Within Border:</strong><ul>
+    <li>Has Carrier Flag: Light Of Kahless</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set global flag <em>"binary_stars_klingons"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.126.html">STH_galactic_war.126</a> after 2 days</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+  <li>Is player-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set global flag <em>"binary_stars_federation"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.108.html">STH_galactic_war.108</a> after 2 days</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li>Is player-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set global flag <em>"binary_stars_federation"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.126.html">STH_galactic_war.126</a> after 2 days</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.html">Ship of the Dead recovered</a> (<code>STH_galactic_war.131</code>) - via option 1 "Remain Klingon."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.108.html">Contact lost with remote relay station</a> (<code>STH_galactic_war.108</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.126.html">The Beacon of Kahless</a> (<code>STH_galactic_war.126</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 31 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.133.html"><code>STH_fix.133</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.133.html"><code>STH_fix.133</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.html">Ship of the Dead recovered</a> (<code>STH_galactic_war.131</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.html"><code>STH_galactic_war.102</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>binary_stars_federation</code>, <code>binary_stars_klingons</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

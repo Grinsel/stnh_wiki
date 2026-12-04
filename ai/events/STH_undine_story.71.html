@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Open Rifts to invade - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.71.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Open Rifts to invade</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.71</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.71">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.71</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Open Rifts to invade (text key <code>STH_undine_story.71.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undine_bio</code> (<a href="https://www.stnewhorizons.org/pictures/undine_bio.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>With our targets decided, the Delta Quadrant is ripe for our invasion. Using the knowledge that we have learnt we can now open a single rift to each of our targets. Doing so will signal that our invasion is ready to begin.</p>
+
+<p>Open a new rift via a special project to begin our staging ground for invasion.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"undine_invasion_war_delta"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>With our targets decided, the Alpha and Beta Quadrants is ready for our invasion. Using the knowledge that we have learnt we can now open a single rift to each of our targets. Doing so will signal that our invasion is ready to begin.</p>
+
+<p>Open a new rift via a special project to begin our staging ground for invasion.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"undine_invasion_war_alphabeta"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>With our targets decided, the Gamma Quadrant is ready to be purged by our forces. Using the knowledge that we have learnt we can now open a single rift to each of our targets. Doing so will signal that our invasion is ready to begin.</p>
+
+<p>Open a new rift via a special project to begin our staging ground for invasion.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"undine_invasion_war_gamma"</em> is set</li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>The whole of the Milky Way will know our fury. Using the knowledge that we have learnt we can now open a single rift to each of our targets. Doing so will signal that our invasion is ready to begin.</p>
+
+<p>Open a new rift via a special project to begin our staging ground for invasion.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"undine_invasion_war_all"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Country flag <em>"undine_vanguard"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"fluidic_space"</em> is set</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Star flag <em>"fluidic_space_home"</em> is set</li>
+      <li>Star flag <em>"fluidic_rift_system_1"</em> is set</li></ul></li></ul></li>
+  <li>Remember this globally as target <em>"rift_system_1"</em></li>
+  <li><strong>The star system:</strong><ul>
+    <li>Remember this globally as target <em>"rift_system_1"</em></li>
+    <li>Set star flag <em>"rift_system_1"</em></li></ul></li>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Star: <strong>yes</strong></li></ul></li>
+    <li>Remember this globally as target <em>"rift_system_1_loc"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Open rifts to the Delta Quadrant.</li>
+<li>Open rifts to the Alpha-Beta Quadrant.</li>
+<li>Open rifts to the Gamma Quadrant.</li>
+<li>Open all rifts.</li>
+</ol>
+
+<h2>Option 1 of 4: Open rifts to the Delta Quadrant.</h2>
+
+<p>Button text key: <code>STH_undine_story.71.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"undine_invasion_war_delta"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Open up a Fluidic Rift</li>
+  <li>Location: Event Target:Rift System 1 Loc</li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: Open rifts to the Alpha-Beta Quadrant.</h2>
+
+<p>Button text key: <code>STH_undine_story.71.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"undine_invasion_war_alphabeta"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Open up a Fluidic Rift</li>
+  <li>Location: Event Target:Rift System 1 Loc</li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: Open rifts to the Gamma Quadrant.</h2>
+
+<p>Button text key: <code>STH_undine_story.71.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"undine_invasion_war_gamma"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Open up a Fluidic Rift</li>
+  <li>Location: Event Target:Rift System 1 Loc</li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: Open all rifts.</h2>
+
+<p>Button text key: <code>STH_undine_story.71.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"undine_invasion_war_all"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Open up a Fluidic Rift</li>
+  <li>Location: Event Target:Rift System 1 Loc</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.70.html">The Purge</a> (<code>STH_undine_story.70</code>) - via option 1 "Delta Quadrant.", option 2 "Alpha-Beta Quadrants.", option 3 "Gamma Quadrant.", option 4 "All out War."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 15 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.11.html">Encounter in [From.From.From.GetName]</a> (<code>STH_onaction.11</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.11.html">Encounter in [From.From.From.GetName]</a> (<code>STH_onaction.11</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.html">Incoming Transmission</a> (<code>STH_undine_crisis.101</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.29.html"><code>STH_fix.29</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.59.html">The Weak Shall Perish</a> (<code>STH_undine_story.59</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.70.html">The Purge</a> (<code>STH_undine_story.70</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.71.html">Open Rifts to invade</a> (<code>STH_undine_story.71</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>rift_system_1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

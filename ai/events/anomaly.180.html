@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Nimkip - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.180.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Nimkip</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.180</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.180">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.180</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Nimkip (text key <code>anomaly.180.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROMFROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_alien_nature</code> (<a href="https://www.stnewhorizons.org/pictures/alien_nature.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_3.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[From.From.GetName] is populated by tiny, colorful lifeforms that straddle the divide between flora and fauna. They lack any serious evolutionary potential, but their group coordination and great strength relative to their size is impressive.</p>
+
+<p>Science Officer [Root.GetLeaderName] has taken a shine to them, admitting a particular soft spot for "the red ones."</p>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Delightful.</li>
+<li>The [Root.Owner.GetName] will not suffer these creatures to live.</li>
+<li>We need to remain a passive observer.</li>
+<li>Leave the poor critters alone, [Root.GetLeaderName].</li>
+<li>THEY WILL BE DEVOURED.</li>
+</ol>
+
+<h2>Option 1 of 5: Delightful.</h2>
+
+<p>Button text key: <code>anomaly.180.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has researched <strong>Xenology</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"timed_trop_pets"</em> is set</li>
+    <li>Has policy: <em>"interference_not_allowed"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/story.1.html">story.1</a> after 30 days</li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Repeat while:</strong><ul>
+    <li><code>count = 2</code></li>
+    <li>Add deposit: <strong>Isolated Valley</strong></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"timed_trop_pets"</em> (1200 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/story.1.html">Contact Report: Simple Forms of Life</a> (<code>story.1</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>timed_trop_pets</code></p>
+
+<h2>Option 2 of 5: The [Root.Owner.GetName] will not suffer these creatures to live.</h2>
+
+<p>Button text key: <code>anomaly.180.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>A swift extermination campaign carried out by the crew of the [Root.GetName] will ensure that this cutesy alien menace can never rise to threaten the [Root.Owner.GetName].</em> (key <code>anomaly.180.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+    <li>Has <strong>Militarist</strong> ethic</li>
+    <li>Has civic <strong>Determined Exterminator</strong></li>
+    <li>Has civic <strong>Fanatic Purifiers</strong></li></ul></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has policy: <em>"interference_not_allowed"</em></li>
+    <li>Country flag <em>"timed_trop_pets"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Influence</li>
+    <li><code>value = 6</code></li>
+    <li><code>min = 40</code></li>
+    <li><code>max = 100</code></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"timed_trop_pets"</em> (1200 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>timed_trop_pets</code></p>
+
+<h2>Option 3 of 5: We need to remain a passive observer.</h2>
+
+<p>Button text key: <code>anomaly.180.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has policy: <em>"interference_not_allowed"</em></li></ul></li>
+</ul>
+
+<h2>Option 4 of 5: Leave the poor critters alone, [Root.GetLeaderName].</h2>
+
+<p>Button text key: <code>anomaly.180.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has policy: <em>"interference_not_allowed"</em></li>
+    <li>Has civic <strong>Determined Exterminator</strong></li>
+    <li>Has civic <strong>Devouring Swarm</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 5: THEY WILL BE DEVOURED.</h2>
+
+<p>Button text key: <code>anomaly.180.e</code></p>
+
+<p><strong>Tooltip:</strong> <em>The nutrients from these cutesy aliens will feed our [Root.Owner.GetSpeciesSpawnNamePlural].</em> (key <code>anomaly.180.e.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has civic <strong>Devouring Swarm</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has policy: <em>"interference_not_allowed"</em></li>
+    <li>Country flag <em>"timed_trop_pets"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Influence</li>
+    <li><code>value = 6</code></li>
+    <li><code>min = 40</code></li>
+    <li><code>max = 100</code></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"timed_trop_pets"</em> (1200 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>timed_trop_pets</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/story.1.html">Contact Report: Simple Forms of Life</a> (<code>story.1</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 9 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/anomaly.2510.html">Ocean Beneath the Ice</a> (<code>anomaly.2510</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/anomaly.2510.html">Ocean Beneath the Ice</a> (<code>anomaly.2510</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.1.html">Contact Report: Simple Forms of Life</a> (<code>story.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.105.html">Old-Timey Tunes</a> (<code>anomaly.105</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.180.html">Nimkip</a> (<code>anomaly.180</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4005.html">Fragments of Life</a> (<code>anomaly.4005</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4075.html">Strength from Small Places</a> (<code>anomaly.4075</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.90.html">Grasping Vines</a> (<code>anomaly.90</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4076.html">Strength from Small Places</a> (<code>anomaly.4076</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4077.html">Strength from Small Places</a> (<code>anomaly.4077</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>timed_trop_pets</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

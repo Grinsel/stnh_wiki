@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[From.GetAdj] Special Ops Mission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/envoy_events.11.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[From.GetAdj] Special Ops Mission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>envoy_events.11</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/envoy-events.html">Events &gt; envoy_events</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.11">https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.11</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>envoy_events</code> (faction: generic, category: misc, 21 events)</li>
+<li><strong>Title:</strong> [From.GetAdj] Special Ops Mission (text key <code>envoy_events.11.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_archaeologists_escaping</code> (<a href="https://www.stnewhorizons.org/pictures/archaeologists_escaping.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>envoy_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>It seems the [From.GetName] were so displeased by our refusal to extradite their rogue envoy [event_envoy.GetName] to them that they took matters into their own hands. The fugitive was stolen from under our noses at dead of night by what appears to have been a very well-drilled team of special operatives.</p>
+
+<p>Our inability to protect those who seek our aid has caused considerable concern among our allies, and our diplomats are scrambling to contain the situation.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>How dare they!</li>
+</ol>
+
+<h2>Option 1 of 1: How dare they!</h2>
+
+<p>Button text key: <code>envoy_events.11.A</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply modifier <strong>"Poor Guardians of Justice"</strong> for 3600 days</li>
+<li>Gain -20 intel on The source</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/envoy_events.12.html">envoy_events.12</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.12.html">Special Ops Mission Successful</a> (<code>envoy_events.12</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.10.html">The [From.GetAdj] Response</a> (<code>envoy_events.10</code>) - via option 2 "(Lie) Of course, we understand."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.12.html">Special Ops Mission Successful</a> (<code>envoy_events.12</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.7.html">Star-Crossed Lovers</a> (<code>envoy_events.7</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.7.html">Star-Crossed Lovers</a> (<code>envoy_events.7</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.8.html">Incoming Transmission</a> (<code>envoy_events.8</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.10.html">The [From.GetAdj] Response</a> (<code>envoy_events.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.9.html">The [From.GetAdj] Response</a> (<code>envoy_events.9</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.11.html">[From.GetAdj] Special Ops Mission</a> (<code>envoy_events.11</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.13.html">[From.GetAdj] Special Ops Mission Thwarted</a> (<code>envoy_events.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.12.html">Special Ops Mission Successful</a> (<code>envoy_events.12</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.14.html">Special Ops Mission Unsuccessful</a> (<code>envoy_events.14</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

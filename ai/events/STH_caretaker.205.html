@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Endgame - The Fluidic Invasion - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_caretaker.205.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Endgame - The Fluidic Invasion</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_caretaker.205</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.html">Events &gt; STH_caretaker</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.205">https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.205</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_caretaker</code> (faction: generic, category: misc, 137 events)</li>
+<li><strong>Title:</strong> Endgame - The Fluidic Invasion (text key <code>STH_caretaker.205.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineBorg1</code> (<a href="https://www.stnewhorizons.org/pictures/undineBorg1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_caretaker_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Multiple sectors are reporting strange conduits opening up and strange alien vessels coming through, they appear hostile and have powered up their weapons. All available vessels report to your fleet locations, we must defend ourselves.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"endgame_country"</em></li>
+<li>Set country flag <em>"VOY_Endgame_Undine_Fight"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"undine_vanguard"</em> is set</li></ul></li>
+  <li><strong>Declare War:</strong><ul>
+    <li><strong>Target:</strong> event_target:endgame_country</li>
+    <li>Attacker War Goal: Wg Undine Purge</li></ul></li>
+  <li>Remember this as target <em>"undine_endgame"</em></li>
+  <li>Activate Crisis Progression: Nemesis Path</li>
+  <li>Set Ai Personality: Became The Crisis</li>
+  <li>Set country flag <em>"became_the_crisis"</em></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"fluidic_space_5"</em> is set</li></ul></li>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Central Fluidic Gateway</li>
+    <li>Type: Fluidic Rift Generator</li>
+    <li>Random Pos: <strong>yes</strong></li>
+    <li>+360 Orbit Angle</li>
+    <li><strong>Init Effect:</strong><ul>
+      <li>Set Megastructure Flag: Fluidic Rift</li>
+      <li><em>@root = true</em></li>
+      <li>Remember this as target <em>"fluidic_rift_undine_home"</em></li>
+      <li>Transfer ownership to: Target "undine vanguard"</li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+    <li>Is at peace</li></ul></li>
+  <li>Join War: Event Target:Endgame Country</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+    <li>Is at peace</li></ul></li>
+  <li>Join War: Event Target:Endgame Country</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li>
+    <li>Is at peace</li></ul></li>
+  <li>Join War: Event Target:Endgame Country</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li>
+    <li>Is at peace</li></ul></li>
+  <li>Join War: Event Target:Endgame Country</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+    <li>Is at peace</li></ul></li>
+  <li>Join War: Event Target:Endgame Country</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"gorn_empire"</em> is set</li>
+    <li>Is at peace</li></ul></li>
+  <li>Join War: Event Target:Endgame Country</li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is owned by Target "endgame country"</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Spawn Megastructure:</strong><ul>
+      <li>Name: Central Fluidic Gateway</li>
+      <li>Type: Fluidic Rift Generator</li>
+      <li>Random Pos: <strong>yes</strong></li>
+      <li>+360 Orbit Angle</li>
+      <li><strong>Init Effect:</strong><ul>
+        <li>Set Megastructure Flag: Fluidic Rift UndineSpawn1</li>
+        <li>Remember this as target <em>"fluidic_rift_undineSpawn1"</em></li>
+        <li>Activate gateway: THIS</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is owned by Target "endgame country"</li></ul></li>
+  <li>Remember this globally as target <em>"undineSpawnplanet1"</em></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Spawn Megastructure:</strong><ul>
+      <li>Name: Central Fluidic Gateway</li>
+      <li>Type: Fluidic Rift Generator</li>
+      <li>Random Pos: <strong>yes</strong></li>
+      <li>+360 Orbit Angle</li>
+      <li><strong>Init Effect:</strong><ul>
+        <li>Set Megastructure Flag: Fluidic Rift UndineSpawn2</li>
+        <li>Remember this as target <em>"fluidic_rift_undineSpawn2"</em></li>
+        <li>Activate gateway: THIS</li></ul></li></ul></li></ul></li></ul></li>
+<li>Create Undine Endgame Fleet 1: <strong>yes</strong></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is owned by Target "endgame country"</li></ul></li>
+  <li>Remember this globally as target <em>"undineSpawnplanet2"</em></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Spawn Megastructure:</strong><ul>
+      <li>Name: Central Fluidic Gateway</li>
+      <li>Type: Fluidic Rift Generator</li>
+      <li>Random Pos: <strong>yes</strong></li>
+      <li>+360 Orbit Angle</li>
+      <li><strong>Init Effect:</strong><ul>
+        <li>Set Megastructure Flag: Fluidic Rift UndineSpawn3</li>
+        <li>Remember this as target <em>"fluidic_rift_undineSpawn3"</em></li>
+        <li>Activate gateway: THIS</li></ul></li></ul></li></ul></li></ul></li>
+<li>Create Undine Endgame Fleet 2: <strong>yes</strong></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is owned by Target "endgame country"</li></ul></li>
+  <li>Remember this globally as target <em>"undineSpawn3"</em></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is owned by Target "endgame country"</li></ul></li>
+  <li>Remember this globally as target <em>"undineSpawnplanet3"</em></li></ul></li>
+<li>Create Undine Endgame Fleet 3: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Battle Stations.</li>
+<li>Battle Stations.</li>
+<li>Battle Stations.</li>
+</ol>
+
+<h2>Option 1 of 3: Battle Stations.</h2>
+
+<p>Button text key: <code>STH_caretaker.205.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Legendary Leader</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: Kathryn Janeway</li>
+  <li>Gender: Female</li>
+  <li>+42 Set Age</li>
+  <li>+5 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Background Ethic: Egalitarian</li>
+  <li>Custom Catch Phrase: It's never easy... but if we turn our backs on our principles we stop being human.</li>
+  <li>Custom Description: Admiral Janeway, born Bloomington, Indiana, Earth was a principle and dedicated Starfleet Captain, who travelled the galaxy to get her crew home safely.</li>
+  <li>Background Planet: Event Target:EarthPlanet</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Elite Admiral</li>
+    <li>Trait: Scout</li>
+    <li>Trait: Intrepid Leader</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set leader flag <em>"fixPortrait"</em></li>
+    <li>Set leader flag <em>"kathrynJaneway"</em></li>
+    <li>Change Leader Portrait: Kathryn Janeway</li>
+    <li>Change Background Job: Chief Science Officer</li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is Tng Era: <strong>no</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2336</li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is Tng Era: <strong>yes</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Change Leader Birthday2:</strong><ul>
+        <li>BIRTHDAY: 2336</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Remember this as target <em>"intrepidAdmiral_returned"</em></li></ul></li>
+<li>Spawn Hero Ship VOY FED RET: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.2000.html">STH_caretaker.2000</a> after 600 days (random delay up to 30 days)</li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: The root scope -&gt; The owner</li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> root.capital_scope</li>
+    <li>+100 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Assign leader: Target "intrepidAdmiral returned"</li>
+  <li>Set fleet flag <em>"voyager"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.2000.html"><code>STH_caretaker.2000</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fixPortrait</code>, <code>kathrynJaneway</code>, <code>voyager</code></p>
+
+<h2>Option 2 of 3: Battle Stations.</h2>
+
+<p>Button text key: <code>STH_caretaker.205.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Legendary Leader</li>
+  <li>Species: Event Target:CardassianSpecies</li>
+  <li>Name: Aman Evek</li>
+  <li>Gender: Male</li>
+  <li>+45 Set Age</li>
+  <li>+5 Skill</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Unyielding</li>
+    <li>Trait: Resilient</li>
+    <li>Trait: Intrepid Leader</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>no</strong></li>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"amanevek"</em></li>
+    <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Remember this as target <em>"intrepidAdmiral_card"</em></li></ul></li>
+<li>Spawn Hero Ship VOY FED CARD RET: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: The root scope -&gt; The owner</li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> root.capital_scope</li>
+    <li>+100 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Assign leader: Target "intrepidAdmiral card"</li>
+  <li>Set fleet flag <em>"vetar"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>amanevek</code>, <code>vetar</code></p>
+
+<h2>Option 3 of 3: Battle Stations.</h2>
+
+<p>Button text key: <code>STH_caretaker.205.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Legendary Leader</li>
+  <li>Species: Event Target:RomulanSpecies</li>
+  <li>Name: Idrys Rekhar</li>
+  <li>Gender: Female</li>
+  <li>+28 Set Age</li>
+  <li>+5 Skill</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Meticulous</li>
+    <li>Trait: Tal Shiar Operative</li>
+    <li>Trait: Intrepid Leader</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>no</strong></li>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"rekhar"</em></li>
+    <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Remember this as target <em>"intrepidAdmiral_rom_ret"</em></li></ul></li>
+<li>Spawn Hero Ship VOY ROM RET: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: The root scope -&gt; The owner</li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> root.capital_scope</li>
+    <li>+100 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Assign leader: Target "intrepidAdmiral rom ret"</li>
+  <li>Set fleet flag <em>"havra"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>havra</code>, <code>rekhar</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.208.html">Endgame - Victory</a> (<code>STH_caretaker.208</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.2000.html"><code>STH_caretaker.2000</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 151 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>); this event is at depth 18.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.11.html">Aunt Adah's Farm</a> (<code>STH_caretaker.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.13.html">An intervention</a> (<code>STH_caretaker.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.14.html">A debt that can never be repaid</a> (<code>STH_caretaker.14</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.15.html"><code>STH_caretaker.15</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.16.html">Incoming Transmission from [delta_quadrant_hostile_1.GetSpeciesName].</a> (<code>STH_caretaker.16</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.21.html"><code>STH_caretaker.21</code></a></li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1000.html">Ship Destroyed</a> (<code>STH_caretaker.1000</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.102.html">Cold Fires - A New Array</a> (<code>STH_caretaker.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.103.html">Cold Fires - The Ocampa</a> (<code>STH_caretaker.103</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.104.html">Cold Fires - The Meeting</a> (<code>STH_caretaker.104</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.105.html">The Second Caretaker</a> (<code>STH_caretaker.105</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.111.html"><code>STH_caretaker.111</code></a></li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.112.html">Cold Fires - Time to Go Home</a> (<code>STH_caretaker.112</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1005.html">The Endgame</a> (<code>STH_caretaker.1005</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1006.html">The Endgame - Home</a> (<code>STH_caretaker.1006</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.2000.html"><code>STH_caretaker.2000</code></a></li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.205.html">Endgame - The Fluidic Invasion</a> (<code>STH_caretaker.205</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>amanevek</code>, <code>became_the_crisis</code>, <code>fixPortrait</code>, <code>fluidic_rift</code>, <code>fluidic_rift_undineSpawn1</code>, <code>fluidic_rift_undineSpawn2</code>, <code>fluidic_rift_undineSpawn3</code>, <code>havra</code>, <code>kathrynJaneway</code>, <code>rekhar</code>, <code>vetar</code>, <code>VOY_Endgame_Undine_Fight</code>, <code>voyager</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

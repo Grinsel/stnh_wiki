@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Proxy Warmongering Revealed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/shroud.5060.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Proxy Warmongering Revealed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>shroud.5060</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/shroud.html">Events &gt; shroud</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=shroud&amp;selectedEvent=shroud.5060">https://www.stnewhorizons.org/events.html?namespace=shroud&amp;selectedEvent=shroud.5060</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>shroud</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> Proxy Warmongering Revealed (text key <code>shroud.5060.title</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_intelligence_report</code> (<a href="https://www.stnewhorizons.org/pictures/intelligence_report.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>shroud_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is a Galactic Community member</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Though we managed to incite a conflict, the operation did not go entirely to plan. One of our agents' communications was intercepted, revealing our covert actions to all parties involved. Our attempts to explain away the affair were ineffective. Not only has this event harmed our relationships with the belligerents, but the scandal has damaged our reputation on a galactic scale.</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Though we managed to incite a conflict, the operation did not go entirely to plan. One of our agents' communications was intercepted, revealing our covert actions to all parties involved. Our attempts to explain away the affair were ineffective. This event has significantly harmed our relationships with the belligerents.</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is a Galactic Community member</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has active modifier <strong>Proxy Warmongering Revealed</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove modifier <strong>"Proxy Warmongering Revealed"</strong></li></ul></li>
+  <li>Apply modifier <strong>"Proxy Warmongering Revealed"</strong> for 10 years</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Unfortunate.</li>
+</ol>
+
+<h2>Option 1 of 1: Unfortunate.</h2>
+
+<p>Button text key: <code>UNFORTUNATE</code></p>
+
+<p><strong>Tooltip:</strong> <em>Empires involved in the Proxy War have their opinion of us changed by: -200</em> (key <code>shroud.5060.a.tt</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is a Galactic Community member</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Tooltip info:</strong><ul>
+    <li>Apply modifier <strong>"Proxy Warmongering Revealed"</strong> for 10 years</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/shroud.5059.html"><code>shroud.5059</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/shroud.5051.html"><code>shroud.5051</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/shroud.5051.html"><code>shroud.5051</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/shroud.5054.html"><code>shroud.5054</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/shroud.5059.html"><code>shroud.5059</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/shroud.5055.html">Proxy Warmongering Revealed</a> (<code>shroud.5055</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/shroud.5060.html">Proxy Warmongering Revealed</a> (<code>shroud.5060</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

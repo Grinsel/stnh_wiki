@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Khitomer defended - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2017.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Khitomer defended</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_story.2017</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.html">Events &gt; STH_klingon_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.2017">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.2017</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_story</code> (faction: klingon, category: story, 88 events)</li>
+<li><strong>Title:</strong> Khitomer defended (text key <code>STH_klingon_story.2017.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_burning_settlement</code> (<a href="https://www.stnewhorizons.org/pictures/burning_settlement.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[rescueCountry.GetLeaderName] All Tal Shiar forces have been defeated, as expected they have left no trace of evidence that the ships originated from Romulus and no prisoners were taken during the assault, many voices from within are urging us to condemn the sneak attack and publicly blame the Romulans. In true Klingon fashion their homeworld has declined any further interference from outside forces and we have been asked to leave their space quickly. It appears we have done all we can here.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Khitomer Planet</li></ul></li>
+  <li>Remember this as target <em>"khitomer_planet"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Condemn the Romulans and leave.</li>
+<li>Provide help only.</li>
+</ol>
+
+<h2>Option 1 of 2: Condemn the Romulans and leave.</h2>
+
+<p>Button text key: <code>STH_klingon_story.2017.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Large Fixed Influence Reward: <strong>yes</strong></li></ul></li>
+<li><strong>Target "rescueCountry":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_very_concerned"</em> towards Target "romulan star empire"</li></ul></li>
+<li><strong>Target "romulan star empire":</strong><ul>
+  <li>Huge Plus Fixed Engineering Reward: <strong>yes</strong></li>
+  <li>Apply opinion modifier <em>"opinion_outraged"</em> towards Target "rescueCountry"</li></ul></li>
+<li><strong>Target "klingon empire":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_outraged"</em> towards Target "romulan star empire"</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Provide help only.</h2>
+
+<p>Button text key: <code>STH_klingon_story.2016.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Influence -10</li></ul></li>
+<li><strong>Target "klingon empire":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_concerned"</em> towards Target "rescueCountry"</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2015.html">Khitomer defended</a> (<code>STH_klingon_story.2015</code>) - via option 2 "Refuse."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2010.html"><code>STH_klingon_story.2010</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2010.html"><code>STH_klingon_story.2010</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2015.html">Khitomer defended</a> (<code>STH_klingon_story.2015</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2016.html">Khitomer defended</a> (<code>STH_klingon_story.2016</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2017.html">Khitomer defended</a> (<code>STH_klingon_story.2017</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.2018.html">Send a team to Khitomer</a> (<code>STH_klingon_story.2018</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

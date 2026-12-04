@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Intelligence Report Received - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.530.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Intelligence Report Received</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition_4.530</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.html">Events &gt; STH_expedition_4</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.530">https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.530</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition_4</code> (faction: generic, category: misc, 96 events)</li>
+<li><strong>Title:</strong> Intelligence Report Received (text key <code>STH_expedition_4.530.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>starfleettng_room</code> (<a href="https://www.stnewhorizons.org/pictures/starfleettng_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events_4.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Captains Log: Captain [sth_expedition_hero_Leader_1.GetName] reporting in from our expedition. We have been approached by an individual fleeing the [STH_expedition_4_530_a_target.GetName] they claim to be a high-ranking civilian industrialist who has important intel on his former employers and is willing to share in exchange for asylum.</p>
+
+<p>Whilst [STH_expedition_4_530_a_target.GetName] will be unlikely to be able to prove we are sheltering their former citizen, it is likely they will still suspect our involvement.</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Captains Log: Captain [sth_expedition_hero_Leader_1.GetName] reporting in from our expedition. We have been hailed by a trader who claims to have intel on [STH_expedition_4_530_b_target.GetName], our security experts have taken a look at the findings and believe that whilst most of the information on sale is worthless, there are elements of useful data within the offering.</p>
+
+<p>This information is on sale for a no doubt inflated Latinum price.</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Captains Log: Captain [sth_expedition_hero_Leader_1.GetName] reporting in from our expedition. [Root.GetName] Intel has contacted us, to request we extract one of their operatives, who has been operating undercover within [STH_expedition_4_530_c_target.GetName] space.</p>
+
+<p>The data obtained will no doubt be of the highest quality, but retrieving will come at a cost.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"sth_expedition_recalled"</em> is set</li>
+<li>Years passed: more than 30</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"situation_expedition_lembatta_star_cluster_temp"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"expedition_lembatta_star_cluster_leader_1"</em> is set OR Leader flag <em>"expedition_lembatta_star_cluster_leader_2"</em> is set OR Leader flag <em>"expedition_lembatta_star_cluster_leader_3"</em> is set OR Leader flag <em>"expedition_lembatta_star_cluster_leader_4"</em> is set OR Leader flag <em>"expedition_lembatta_star_cluster_leader_5"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"sth_expedition_hero_Leader_1"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"sth_expedition_hero_Leader_1"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"sth_expedition_hero_Leader_1"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"STH_expedition_4_530_a"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Relation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a normal country</li>
+      <li><strong>Opinion Level:</strong><ul>
+        <li>Who: Root</li>
+        <li>Level: at most neutral</li></ul></li></ul></li>
+    <li>Remember this as target <em>"STH_expedition_4_530_a_target"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"STH_expedition_4_530_b"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Relation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a normal country</li>
+      <li><strong>Opinion Level:</strong><ul>
+        <li>Who: Root</li>
+        <li>Level: at least neutral</li></ul></li></ul></li>
+    <li>Remember this as target <em>"STH_expedition_4_530_b_target"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"STH_expedition_4_530_c"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Relation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a normal country</li>
+      <li>Has Rival: Root</li></ul></li>
+    <li>Remember this as target <em>"STH_expedition_4_530_c_target"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Obtain the Intel.</li>
+<li>Obtain the Intel.</li>
+<li>Obtain the Intel.</li>
+<li>Disregard the Intel.</li>
+</ol>
+
+<h2>Option 1 of 4: Obtain the Intel.</h2>
+
+<p>Button text key: <code>STH_expedition.530.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"STH_expedition_4_530_a"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain 30 intel on Target "STH expedition 4 530 a target"</li>
+<li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+  <li>+75 Add Experience</li></ul></li>
+<li><strong>Target "STH expedition 4 530 a target":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_concerned"</em> towards The root scope</li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: Obtain the Intel.</h2>
+
+<p>Button text key: <code>STH_expedition.530.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Latinum: Amount: more than 149</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"STH_expedition_4_530_b"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum -150</li>
+<li>Gain 25 intel on Target "STH expedition 4 530 b target"</li>
+<li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+  <li>+75 Add Experience</li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: Obtain the Intel.</h2>
+
+<p>Button text key: <code>STH_expedition.530.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Influence: Amount: more than 299</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"STH_expedition_4_530_c"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li>Gain 45 intel on Target "STH expedition 4 530 c target"</li>
+<li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+  <li>+175 Add Experience</li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: Disregard the Intel.</h2>
+
+<p>Button text key: <code>STH_expedition.530.b</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.html"><code>STH_expedition_4.426</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.html"><code>STH_expedition_4.426</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.html"><code>STH_expedition_4.426</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.530.html">Intelligence Report Received</a> (<code>STH_expedition_4.530</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

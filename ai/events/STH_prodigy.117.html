@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Supernova Part II - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_prodigy.117.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Supernova Part II</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_prodigy.117</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.html">Events &gt; STH_prodigy</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.117">https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.117</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_prodigy</code> (faction: generic, category: story, 89 events)</li>
+<li><strong>Title:</strong> Supernova Part II (text key <code>STH_prodigy.117.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_prodigy_return</code> (<a href="https://www.stnewhorizons.org/pictures/prodigy_return.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_prodigy_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>With all the efforts completed the fate of the mission now lands with Dal, his crew have done all they can to buy Dal enough time to get the Protostar and its dangerous Construct Virus away from the fleet and away from causing more harm.</p>
+
+<p>With the ship in a critical state it will take all of Dal's skills and abilities as a pilot and captain!</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>With all the efforts completed the fate of the mission now lands with Dal, his crew have done all they can to buy Dal enough time to get the Protostar and its dangerous Construct Virus away from the fleet and away from causing more harm.</p>
+
+<p>With the ship in a critical state it will take all of Dal's skills and abilities as a pilot and captain, but first Dal must get passed the Diviner who now stands in his way.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>60:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1000</code></li>
+      <li>Global flag <em>"STH_canon_mode_on"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li>Country flag <em>"prodigy_situation_diviner_destroyed"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li>Country flag <em>"prodigy_situation_reinforcements"</em> is set</li></ul></li>
+    <li>Set country flag <em>"prodigy_situation_dal_wins"</em></li></ul></li>
+  <li><strong>40:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li>Country flag <em>"prodigy_situation_diviner_alive"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li>Country flag <em>"prodigy_situation_no_reinforcements"</em> is set</li></ul></li>
+    <li>Set country flag <em>"prodigy_situation_dal_lose"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Go Fast!</li>
+<li>Go Fast!</li>
+</ol>
+
+<h2>Option 1 of 2: Go Fast!</h2>
+
+<p>Button text key: <code>STH_prodigy.117.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"prodigy_situation_dal_wins"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.118.html">STH_prodigy.118</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.118.html">Supernova Part II</a> (<code>STH_prodigy.118</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Go Fast!</h2>
+
+<p>Button text key: <code>STH_prodigy.117.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"prodigy_situation_dal_lose"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.118.html">STH_prodigy.118</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.118.html">Supernova Part II</a> (<code>STH_prodigy.118</code>)</li>
+</ul>
+
+<h2>Triggered By (11)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.101.html">Supernova</a> (<code>STH_prodigy.101</code>) - via option 1 "The Diviner is here."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.103.html">Drednok Defeated</a> (<code>STH_prodigy.103</code>) - via option 1 "Understood."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.104.html">STH_prodigy.11043.name</a> (<code>STH_prodigy.104</code>) - via option 1 "Understood."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.106.html">Jankom Pog to the rescue</a> (<code>STH_prodigy.106</code>) - via option 1 "Understood."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.107.html">Jankom Pog Defeated</a> (<code>STH_prodigy.107</code>) - via option 1 "Understood."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.109.html">Zero Successful</a> (<code>STH_prodigy.109</code>) - via option 1 "Understood."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.110.html">Zero Unsuccessful.</a> (<code>STH_prodigy.110</code>) - via option 1 "Understood."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.112.html">The Diviner Defeated</a> (<code>STH_prodigy.112</code>) - via option 1 "Understood."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.113.html">The Diviner Victorious</a> (<code>STH_prodigy.113</code>) - via option 1 "Understood."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.115.html">Escalation Avoided</a> (<code>STH_prodigy.115</code>) - via option 1 "Great News."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.116.html">Situation Escalates</a> (<code>STH_prodigy.116</code>) - via option 1 "This could mean war."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.118.html">Supernova Part II</a> (<code>STH_prodigy.118</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 19 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.101.html">Supernova</a> (<code>STH_prodigy.101</code>); this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.101.html">Supernova</a> (<code>STH_prodigy.101</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.117.html">Supernova Part II</a> (<code>STH_prodigy.117</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>prodigy_situation_dal_lose</code>, <code>prodigy_situation_dal_wins</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Monastery on P'Jem - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.40.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Monastery on P'Jem</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_vulcan_story.40</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-vulcan-story.html">Events &gt; STH_vulcan_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&amp;selectedEvent=STH_vulcan_story.40">https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&amp;selectedEvent=STH_vulcan_story.40</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_vulcan_story</code> (faction: vulcan, category: story, 70 events)</li>
+<li><strong>Title:</strong> Monastery on P'Jem (text key <code>STH_vulcan_story.40.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_pJem</code> (<a href="https://www.stnewhorizons.org/pictures/pJem.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_vulcan_story_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>The strike team sent to [FromFromFromFrom.GetName] have failed in their mission and appear to have been captured by the [FromFrom.GetName] in conjunction with their [From.GetName] lap-sehlats.</p>
+
+<p>While the admiralty remains convinced that [FromFromFromFrom.GetName] harbours a covert listening post, we have no evidence to convince the wider quadrant of the [FromFrom.GetSpeciesName]'s subterfuge.</p>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Our patronage of the [From.GetName] has proven beneficial to both parties, with the crew of a [From.GetSpeciesName] ship on a cultural mission to our holy world of [FromFromFromFrom.GetName] aiding in the rescue of [Root.GetSpeciesName] monks held hostage by a strike team from the [FromFromFrom.GetName].</p>
+
+<p>Looking for evidence of our covert listening post, the [FromFromFrom.GetSpeciesName]s were subdued by the [From.GetSpeciesName]s.</p>
+
+<p>While the [From.GetName] ship uncovered the listening post, the [From.GetCaptainTitle] decided to honour the spirit of our partnership and render the [FromFromFrom.GetSpeciesName] strike team into [Root.GetSpeciesName] custody.</p>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>By turning the [FromFromFrom.GetSpeciesName] strike team over to the authorities on [FromFrom.Capital.GetName], we have solidified our partnership with the [FromFrom.GetName].</p>
+
+<p>While this may mean future relations with the [FromFromFrom.GetName] are strained, it is in [Root.Capital.GetName]'s interests to ensure relations with the [FromFrom.GetSpeciesName]s remain strong.</p>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>The [FromFromFrom.GetName] has shamed itself in the eyes of the galactic community, after dispatching a military mission to the defenceless [FromFrom.GetSpeciesName] holy world of [FromFromFromFrom.GetName].</p>
+
+<p>The [FromFromFrom.GetSpeciesName] strike team on [FromFromFromFrom.GetName] appear to have been thwarted by the crew of a passing [From.GetName] ship on a cultural mission to the planet.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"pjem_strike_stopped"</em></li>
+<li>Remove country flag <em>"pjem_crisis"</em></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Intolerable!</li>
+<li>Intriguing.</li>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 3: Intolerable!</h2>
+
+<p>Button text key: <code>STH_vulcan_story.40.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Exclusive Trigger:</strong><ul>
+  <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+<li>Apply opinion modifier <em>"opinion_concerned"</em> towards Root -&gt; From</li>
+<li>Apply opinion modifier <em>"opinion_very_concerned"</em> towards Root -&gt; FromFrom</li>
+</ul>
+
+<h2>Option 2 of 3: Intriguing.</h2>
+
+<p>Button text key: <code>STH_vulcan_story.40.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Exclusive Trigger:</strong><ul>
+  <li>Country flag <em>"vulcan_high_command"</em> is set</li></ul></li>
+<li>Apply opinion modifier <em>"opinion_medium_boost"</em> towards Root -&gt; From</li>
+</ul>
+
+<h2>Option 3 of 3: Understood.</h2>
+
+<p>Button text key: <code>STH_vulcan_story.40.c</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.37.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.37</code>) - via option 2 "Keep the listening post secret."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.31.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.31</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.31.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.31</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.32.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.32</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.33.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.33</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.34.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.34</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.36.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.36</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.37.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.37</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.35.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.35</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.38.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.38</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.39.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.39</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.40.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.40</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>pjem_strike_stopped</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

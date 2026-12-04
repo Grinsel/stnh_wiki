@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Unending Cycle - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.1030.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Unending Cycle</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.1030</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.1030">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.1030</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> The Unending Cycle (text key <code>STH_galactic_features.1030.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_darsayMasaka</code> (<a href="https://www.stnewhorizons.org/pictures/darsayMasaka.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>'Do you understand pain? Death? That is all you need to know of Masaka. It is what she is.'</p>
+
+<p>As Korgano wanes once again into slumber, the waxing of Masaka's influence begins anew.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has active modifier <strong>The Waxing Cycle: Korgano</strong></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>'I think... that you are beginning to tire. It is difficult brightening the sky forever.'</p>
+
+<p>Korgano's waxing brings Masaka to slumber once more. The cycle can continue.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has active modifier <strong>The Waxing Cycle: Masaka</strong></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has valid civic: <strong>Korgano</strong> OR Has valid civic: <strong>Masaka</strong></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Masaka is waking.</li>
+<li>Korgano is waking.</li>
+</ol>
+
+<h2>Option 1 of 2: Masaka is waking.</h2>
+
+<p>Button text key: <code>STH_galactic_features.1030.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has active modifier <strong>The Waxing Cycle: Korgano</strong></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has active modifier <strong>The Waxing Cycle: Korgano</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove modifier <strong>"The Waxing Cycle: Korgano"</strong></li>
+<li>Apply modifier <strong>"The Waxing Cycle: Masaka"</strong> for -1 days</li>
+</ul>
+
+<h2>Option 2 of 2: Korgano is waking.</h2>
+
+<p>Button text key: <code>STH_galactic_features.1030.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has active modifier <strong>The Waxing Cycle: Masaka</strong></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has active modifier <strong>The Waxing Cycle: Masaka</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove modifier <strong>"The Waxing Cycle: Masaka"</strong></li>
+<li>Apply modifier <strong>"The Waxing Cycle: Korgano"</strong> for -1 days</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_five_year_pulse_country</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

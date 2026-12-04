@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>leader.300 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/leader.300.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>leader.300</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>leader.300</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/leader.html">Events &gt; leader</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=leader&amp;selectedEvent=leader.300">https://www.stnewhorizons.org/events.html?namespace=leader&amp;selectedEvent=leader.300</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>leader</code> (faction: generic, category: misc, 20 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>leader_events_2.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Has Tier1or2or3 In Council:</strong><ul>
+  <li>TRAIT: Opportunist</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>For every owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Councilor: <strong>yes</strong></li>
+    <li>Has trait <strong>Opportunist</strong></li></ul></li>
+  <li><strong>The root scope:</strong><ul>
+    <li><strong>Every Envoy:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>Has Envoy Task:</strong><ul>
+          <li>Task: Improve Relations</li></ul></li>
+        <li><strong>The root scope:</strong><ul>
+          <li><strong>Num Favors:</strong><ul>
+            <li><strong>Target:</strong> prev.envoy_location_country</li>
+            <li>Value: fewer than 10</li></ul></li></ul></li></ul></li>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li><strong>Add Favors:</strong><ul>
+              <li><strong>Target:</strong> prev.envoy_location_country</li>
+              <li><code>value = 1</code></li></ul></li>
+            <li><strong>Create Message:</strong><ul>
+              <li>Type: MESSAGE FAVOR GAINED TRADITION</li>
+              <li>Localization: Thanks to the skill of our envoys, we have managed to gain a Favor from the $WHO|Y$.</li>
+              <li><code>days = 30</code></li>
+              <li><strong>Target:</strong> prev.envoy_location_country.capital_scope</li>
+              <li><strong>Variable:</strong><ul>
+                <li>Type: Name</li>
+                <li>Localization: WHO</li>
+                <li>Scope: Prev.Envoy Location Country</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>9975:</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>For every owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Councilor: <strong>yes</strong></li>
+    <li>Has trait <strong>Ambassador Favor Maker 2</strong></li></ul></li>
+  <li><strong>The root scope:</strong><ul>
+    <li><strong>Every Envoy:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>Has Envoy Task:</strong><ul>
+          <li>Task: Improve Relations</li></ul></li>
+        <li><strong>The root scope:</strong><ul>
+          <li><strong>Num Favors:</strong><ul>
+            <li><strong>Target:</strong> prev.envoy_location_country</li>
+            <li>Value: fewer than 10</li></ul></li></ul></li></ul></li>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>50:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li><strong>Add Favors:</strong><ul>
+              <li><strong>Target:</strong> prev.envoy_location_country</li>
+              <li><code>value = 1</code></li></ul></li>
+            <li><strong>Create Message:</strong><ul>
+              <li>Type: MESSAGE FAVOR GAINED TRADITION</li>
+              <li>Localization: Thanks to the skill of our envoys, we have managed to gain a Favor from the $WHO|Y$.</li>
+              <li><code>days = 30</code></li>
+              <li><strong>Target:</strong> prev.envoy_location_country.capital_scope</li>
+              <li><strong>Variable:</strong><ul>
+                <li>Type: Name</li>
+                <li>Localization: WHO</li>
+                <li>Scope: Prev.Envoy Location Country</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>9950:</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>For every owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Councilor: <strong>yes</strong></li>
+    <li>Has trait <strong>Ambassador Favor Maker 2</strong></li></ul></li>
+  <li><strong>The root scope:</strong><ul>
+    <li><strong>Every Envoy:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>Has Envoy Task:</strong><ul>
+          <li>Task: Improve Relations</li></ul></li>
+        <li><strong>The root scope:</strong><ul>
+          <li><strong>Num Favors:</strong><ul>
+            <li><strong>Target:</strong> prev.envoy_location_country</li>
+            <li>Value: fewer than 10</li></ul></li></ul></li></ul></li>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>100:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li><strong>Add Favors:</strong><ul>
+              <li><strong>Target:</strong> prev.envoy_location_country</li>
+              <li><code>value = 1</code></li></ul></li>
+            <li><strong>Create Message:</strong><ul>
+              <li>Type: MESSAGE FAVOR GAINED TRADITION</li>
+              <li>Localization: Thanks to the skill of our envoys, we have managed to gain a Favor from the $WHO|Y$.</li>
+              <li><code>days = 30</code></li>
+              <li><strong>Target:</strong> prev.envoy_location_country.capital_scope</li>
+              <li><strong>Variable:</strong><ul>
+                <li>Type: Name</li>
+                <li>Localization: WHO</li>
+                <li>Scope: Prev.Envoy Location Country</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>9900:</strong></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

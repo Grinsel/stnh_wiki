@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Q Continuum - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_qpedia.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Q Continuum</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_qpedia.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-qpedia.html">Events &gt; STH_qpedia</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_qpedia&amp;selectedEvent=STH_qpedia.1">https://www.stnewhorizons.org/events.html?namespace=STH_qpedia&amp;selectedEvent=STH_qpedia.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_qpedia</code> (faction: q, category: misc, 15 events)</li>
+<li><strong>Title:</strong> The Q Continuum (text key <code>STH_qpedia.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>q_room</code> (<a href="https://www.stnewhorizons.org/pictures/q_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_q_guide.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Ah, so you have seen sense and have come to your favorite omnipotent being, Uncle Q for help?</p>
+
+<p>Well you are in the right place, I know all there is to know about everything, especially the STNH modiverse. Have a look at the list of questions below, the list will be continuously updated and of course feel free to let the Qs know if something is missing.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li>Set country flag <em>"q_start_dummy"</em></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Q</li>
+    <li>Gender: Male</li>
+    <li>+55 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Intellectual</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Leader Portrait: CharQ</li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"the_q"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (19)</h2>
+
+<ol>
+<li>What can I find here?</li>
+<li>Can I find articles on specific Empires?</li>
+<li>United Earth and the Federation.</li>
+<li>The Klingon Empire.</li>
+<li>The Romulan Star Empire.</li>
+<li>The Borg Collective.</li>
+<li>The Undine.</li>
+<li>The Dominion.</li>
+<li>Planet Sectors.</li>
+<li>Planet Classes.</li>
+<li>Locked out systems.</li>
+<li>What DLC do I need?</li>
+<li>The Science Station Mechanism.</li>
+<li>Cloaking.</li>
+<li>Cloaking Detection.</li>
+<li>The Pre-TNG start.</li>
+<li>War.</li>
+<li>Back.</li>
+<li>Close</li>
+</ol>
+
+<h2>Option 1 of 19: What can I find here?</h2>
+
+<p>Button text key: <code>STH_qpedia.1.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> You'll find a collection of important Q-tips... yes the ones you probably muted and selectively written articles on the how to play STNH.</li>
+</ul>
+
+<h2>Option 2 of 19: Can I find articles on specific Empires?</h2>
+
+<p>Button text key: <code>STH_qpedia.1.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Of course! We aim to cover all the unique mechanics.</li>
+</ul>
+
+<h2>Option 3 of 19: United Earth and the Federation.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.ufp</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Ahh yes.... Picard said you might be interested in this one. Come this way for all the info you could want on everyone's favorite goody-goodies!</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.10.html">STH_qpedia.10</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.10.html">The Humans</a> (<code>STH_qpedia.10</code>)</li>
+</ul>
+
+<h2>Option 4 of 19: The Klingon Empire.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.kdf</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Qapla', headbutt and all that Klingony stuff... yes yes honour blah blah...come this way for more info...</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.50.html">STH_qpedia.50</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.50.html">The Klingon Empire</a> (<code>STH_qpedia.50</code>)</li>
+</ul>
+
+<h2>Option 5 of 19: The Romulan Star Empire.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.rom</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.90.html">STH_qpedia.90</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.90.html">The Romulan Star Empire</a> (<code>STH_qpedia.90</code>)</li>
+</ul>
+
+<h2>Option 6 of 19: The Borg Collective.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.borg</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.100.html">STH_qpedia.100</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.100.html">The Borg Collective</a> (<code>STH_qpedia.100</code>)</li>
+</ul>
+
+<h2>Option 7 of 19: The Undine.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.undine</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.200.html">STH_qpedia.200</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.200.html">The Undine</a> (<code>STH_qpedia.200</code>)</li>
+</ul>
+
+<h2>Option 8 of 19: The Dominion.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.dom</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.300.html">STH_qpedia.300</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.300.html">The Dominion</a> (<code>STH_qpedia.300</code>)</li>
+</ul>
+
+<h2>Option 9 of 19: Planet Sectors.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Unless you want to get up to your ears in micromanaging every aspect of your little space empire, creating sectors is advisable. You can do this by first going to your homeworld and creating your first sector from there, by choosing the Create New Sector option. After which you are free to create new sectors from planets of your own choosing. Provided of course that they are more than 4 jumps away from your first sector. And once you have painstakingly got your new sector set, you can choose a focus for it from the Planets and Sectors menu, after which your sector will valiantly try to follow it, as long as it has resources of course. You can even point a leader for your sector to oversee the dirty work being done there. So that you don`t have to. Simple really.</li>
+</ul>
+
+<h2>Option 10 of 19: Planet Classes.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> You strange beings with your mewling cries over finding a livable part of the galaxy to live. Don't you know how rare it is to find a world just like your own? Well now you can complain that a planet is either too hot, too wet, or too cold for your needs. I'm sure if you are from a cold world that you aren't too bothered about whether it's glacial or arctic. Likewise, someone from a hot world isn't going to worry about whether the desert has oases within it, or just scorched rock. That means habitable colonisable worlds are now categorised into Torrid, Wet, Polar or if you're a crystalline-based lifeform and want to be special, Demon whilst maintaining their uniqueness.</li>
+</ul>
+
+<h2>Option 11 of 19: Locked out systems.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Well, well... the human desire to have what is not allowed. You may be aware that there are now certain systems that you may want to own, but are unable to build an outpost in them. There are now two new types of systems which you cannot own. The 1st type are environmental systems, such as certain black holes, nebulas, or hazard systems, these are designed to split up the map for gameplay reasons. The second type called event systems, are added for event purposes and may serve a story purpose at a later stage.</li>
+</ul>
+
+<h2>Option 12 of 19: What DLC do I need?</h2>
+
+<p>Button text key: <code>STH_qpedia.1.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> First Contacts: The Romulans, Klingons, Suliban and other races have access to the Vanilla cloaking mechanic. Nemesis: The Nemesis DLC adds a few additional base game espionage operations to the game. Utopia: Advanced slavery options added, included Remans added as battle thralls, unique slavery options for the Orion, Breen. Synthetic Dawn: Two new races added to the game, the Cravic and the Pralor become playable. MegaCorp: The Orion &amp; Ferengi are converted to megacorp empires with all the unique associated features. Apocalypse: Planet Killer ships added to the game for the Undine, Scimitar, Xindi &amp; Krenim. Federations: Unlocks the federation types included in this DLC. Note this doesn't impact the formation of the UFP. Aquatics: The Chelarians have been added as a playable race and the Selkie are included as a warp-capable primitive. Toxoids: The Malons start with the relentless industrialists civic.</li>
+</ul>
+
+<h2>Option 13 of 19: The Science Station Mechanism.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.g</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Available to: United Federation of Planets, Klingon Empire, The Dominion &amp; Romulans. The science station, known in lore as Jupiter Station is a unique Federation megastructure that provides access to unique research options and scientist leaders. It is buildable once you have unlocked Advanced Scientific Method and must be built via a constructor from the megastructure build menu over a gas giant. Once built you can contact the science department either via the main contacts menu or by clicking on the science station's country flag icon (the same way you would contact another empire). From here you can view the unique techs that are researchable, unique leaders, and if you are playing the Federation the Member World's unique technologies. Dev Note: Ship-of-the-line techs can be unlocked via the unique tech research option.</li>
+</ul>
+
+<h2>Option 14 of 19: Cloaking.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.h</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has First Contact Dlc: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Recent advances in Field Manipulation research have led to the invention of Cloaking Devices. These power-intensive components allow for the selective bending of light (and other forms of energy) to render a starship or other object completely invisible to the electromagnetic spectrum and most sensors, allowing our science and military vessels to hide from conventional sensors. However, these cloaking fields will negatively affect Base Ship Speed, Hyper Jump Charge Time and Shield Hit Points while active. Cloaked ships that remain undetected can ignore Closed Borders. While Cloaked, our Science Ships will be capable of conducting Active Reconnaissance on foreign colonies, increasing the Intel we gain on other empires.</li>
+</ul>
+
+<h2>Option 15 of 19: Cloaking Detection.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.i</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has First Contact Dlc: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Recent advances in Computing research have led to the invention of Starbase buildings capable of detecting cloaked ships. Installing these high-powered external sensors on our Starbases will grant the ability to detect Cloaked fleets. The sensitivity of these scanners can be increased by researching the next level scanner or building multiple scanners on a Starbase. With further research, we should be able to use Science Ships to further increase boost these detection capabilities. The range of these devices is limited by the starbase's Sensor Range.</li>
+</ul>
+
+<h2>Option 16 of 19: The Pre-TNG start.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.pre</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Missing the good-old Jean-Luc are we? Well no worries. By using the Pre-TNG start you will be transported straight to year 2300 and so are much much closer to your hero. Here is what you need to know about it: To get the proper start date in 2300 you need to have the ST:NH TNG Era Start submod on. As without it the start date will be 2150. For the Pre-TNG and Pre-TNG-Mirror starts only use maps that have those Pre-TNG and Pre-TNG-Mirror words in their title. If you want to play as the Federation on the Pre-TNG maps select the empire United Federation of Planets (2300s), do not use the regular United Earth or the other 2150 Federation founding empires. For Pre-TNG mirror maps use the empire Terran Rebelion (2300s) if you want to play as humans, the United Federation of Planets does not exist here. Other unique selections for these maps are the Klingon-Cardassian alliance (2300s) and Republic of Hope (2300s).</li>
+</ul>
+
+<h2>Option 17 of 19: War.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.j</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.70.html">STH_qpedia.70</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.70.html">War! What is it good for?</a> (<code>STH_qpedia.70</code>)</li>
+</ul>
+
+<h2>Option 18 of 19: Back.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h2>Option 19 of 19: Close</h2>
+
+<p>Button text key: <code>CLOSE</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"q_start_dummy"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"the_q"</em> is set</li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+  <li>Remove country flag <em>"q_start_dummy"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (10)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>) - via option 1 "Access the knowledge of the Q."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.10.html">The Humans</a> (<code>STH_qpedia.10</code>) - via option 8 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.13.html">The Federation Council</a> (<code>STH_qpedia.13</code>) - via option 3 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.50.html">The Klingon Empire</a> (<code>STH_qpedia.50</code>) - via option 3 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.70.html">War! What is it good for?</a> (<code>STH_qpedia.70</code>) - via option 5 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.90.html">The Romulan Star Empire</a> (<code>STH_qpedia.90</code>) - via option 2 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.100.html">The Borg Collective</a> (<code>STH_qpedia.100</code>) - via option 6 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.200.html">The Undine</a> (<code>STH_qpedia.200</code>) - via option 4 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.300.html">The Dominion</a> (<code>STH_qpedia.300</code>) - via option 4 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>) - via option 34 "Access the knowledge of the Q."</li>
+</ul>
+
+<h2>Triggers (8)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.10.html">The Humans</a> (<code>STH_qpedia.10</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.50.html">The Klingon Empire</a> (<code>STH_qpedia.50</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.70.html">War! What is it good for?</a> (<code>STH_qpedia.70</code>) - from option 17</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.90.html">The Romulan Star Empire</a> (<code>STH_qpedia.90</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.100.html">The Borg Collective</a> (<code>STH_qpedia.100</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.200.html">The Undine</a> (<code>STH_qpedia.200</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.300.html">The Dominion</a> (<code>STH_qpedia.300</code>) - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>) - from option 18</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 9.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.1.html">The Q Continuum</a> (<code>STH_qpedia.1</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fixPortrait</code>, <code>q_start_dummy</code>, <code>the_q</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

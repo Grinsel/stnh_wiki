@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Sun is in great danger - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.104.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Sun is in great danger</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.104</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.104">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.104</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> The Sun is in great danger (text key <code>STH_admonition.104.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCapital</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCapital.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The results of the investigation have been checked and cross verified by scientists at the Romulan Ministry of Science and the Romulan Astrophysical Academy and both institutes have concluded the same thing, for reasons that neither can explain the primary star of the Romulan homeworld is quickly heading towards a Supernova. The event cannot be explained as the star should have most of its lifetime ahead of it. However there is no time to dwell on why... an explosion of this magnitude would destroy the system and potentially cripple the empire.</p>
+
+<p>We must convene the highest ranking individuals within the Star Empire immediately.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"romulan_star_nova_in_progress"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Convene the disaster committee.</li>
+</ol>
+
+<h2>Option 1 of 1: Convene the disaster committee.</h2>
+
+<p>Button text key: <code>STH_admonition.104.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Remove modifier <strong>"Concerning Events"</strong></li>
+    <li><strong>For every country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is a normal country</li>
+        <li>Has communications with Target "romulan star empire"</li>
+        <li><strong>Not:</strong> Is the same as Target "romulan star empire"</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.147.html">STH_admonition.147</a></li></ul></li></ul></li>
+  <li>Apply modifier <strong>"Pending Apocalypse"</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.147.html">Romulan Star in trouble</a> (<code>STH_admonition.147</code>)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.147.html">Romulan Star in trouble</a> (<code>STH_admonition.147</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.104.html">The Sun is in great danger</a> (<code>STH_admonition.104</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.104.html">The Sun is in great danger</a> (<code>STH_admonition.104</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.147.html">Romulan Star in trouble</a> (<code>STH_admonition.147</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>romulan_star_nova_in_progress</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

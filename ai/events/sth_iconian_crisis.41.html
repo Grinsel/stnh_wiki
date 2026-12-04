@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[Root.GetName] has been reclaimed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.41.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[Root.GetName] has been reclaimed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_iconian_crisis.41</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-iconian-crisis.html">Events &gt; sth_iconian_crisis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&amp;selectedEvent=sth_iconian_crisis.41">https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&amp;selectedEvent=sth_iconian_crisis.41</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_iconian_crisis</code> (faction: generic, category: crisis, 34 events)</li>
+<li><strong>Title:</strong> [Root.GetName] has been reclaimed (text key <code>sth_iconian_crisis.41.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_iconianGateway</code> (<a href="https://www.stnewhorizons.org/pictures/iconianGateway.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_iconian_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>With victory on [Root.GetName] we move a step closer to pushing the Iconian invaders out of our territory and freeing our people from their clutches.</p>
+
+<p>With every planet that we reclaim across the galaxy their hold over us weakens.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Global flag <em>"iconian_crisis_ongoing"</em> is set</li>
+<li><strong>Not:</strong> Global flag <em>"iconian_crisis_finished"</em> is set</li>
+<li><strong>FROM:</strong><ul>
+  <li>Country flag <em>"iconian_empire"</em> is set</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>An important victory.</li>
+</ol>
+
+<h2>Option 1 of 1: An important victory.</h2>
+
+<p>Button text key: <code>sth_iconian_crisis.41.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"iconian_crisis_starting_country"</em> is set</li></ul></li>
+  <li><strong>Add Event Chain Counter:</strong><ul>
+    <li>Event Chain: Iconian Crisis Chain</li>
+    <li>Counter: Number of Invaded Worlds</li>
+    <li><code>amount = -1</code></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"iconian_empire"</em> is set</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Owned planets: fewer than 2</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.42.html">sth_iconian_crisis.42</a> after 10 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.42.html"><code>sth_iconian_crisis.42</code></a></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_colony_attackers_win</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.42.html"><code>sth_iconian_crisis.42</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.41.html">[Root.GetName] has been reclaimed</a> (<code>sth_iconian_crisis.41</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.41.html">[Root.GetName] has been reclaimed</a> (<code>sth_iconian_crisis.41</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.42.html"><code>sth_iconian_crisis.42</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.43.html">Iconian Empire Defeated</a> (<code>sth_iconian_crisis.43</code>)</li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>iconian_crisis_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>iconian_num_invaded_planets</code> (goal )</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_iconianProbe</code></li>
+<li><strong>Source file:</strong> <code>STH_generic_event_chains.txt</code></li>
+<li><strong>Other events referring to it (2):</strong> <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.40.html">[FromFrom.GetName] has fallen</a> (<code>sth_iconian_crisis.40</code>), <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.43.html">Iconian Empire Defeated</a> (<code>sth_iconian_crisis.43</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

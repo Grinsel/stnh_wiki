@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_dominion_war.1 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_dominion_war.1</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_war.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-war.html">Events &gt; STH_dominion_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_war&amp;selectedEvent=STH_dominion_war.1">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_war&amp;selectedEvent=STH_dominion_war.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_war</code> (faction: dominion, category: war, 16 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_dominion_war_expansion_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"the_dominion"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Sth Dominion War Refresh Targets: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Global flag <em>"sth_dominion_war_in_progress"</em> is set</li>
+    <li><strong>All of:</strong><ul>
+      <li>Global flag <em>"dominion_war_point_of_no_return"</em> is set</li>
+      <li><strong>Not:</strong> Global flag <em>"dominion_war_complete"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "cardassian union" exists</li>
+    <li><strong>Target "cardassian union":</strong><ul>
+      <li>Is Dominion Member: <strong>yes</strong></li></ul></li>
+    <li><strong>Not:</strong> Country flag <em>"sth_dominion_forward_deployment_complete"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.10.html">STH_dominion_war.10</a> after 1 days</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Global flag <em>"sth_dominion_war_in_progress"</em> is set</li>
+    <li>Target "cardassian union" exists</li>
+    <li><strong>Target "cardassian union":</strong><ul>
+      <li>Is Dominion Member: <strong>yes</strong></li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any Situation:</strong><ul>
+          <li>Is Situation Type: The Cost of Dominion Membership</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Target "cardassian union":</strong><ul>
+      <li><strong>Start Situation:</strong><ul>
+        <li>Type: The Cost of Dominion Membership</li>
+        <li><strong>Target:</strong> event_target:the_dominion</li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Global flag <em>"sth_dominion_war_in_progress"</em> is set</li>
+    <li><strong>Not:</strong> Global flag <em>"bajoran_wormhole_mined"</em> is set</li>
+    <li><strong>Not:</strong> Country flag <em>"sth_dominion_reinforcement_cooldown"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"sth_dominion_reinforcement_cooldown"</em> (720 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.11.html">STH_dominion_war.11</a> after 5 days</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Global flag <em>"sth_dominion_war_in_progress"</em> is set</li>
+    <li>Global flag <em>"bajoran_wormhole_mined"</em> is set</li>
+    <li>Target "cardassian union" exists</li>
+    <li><strong>Target "cardassian union":</strong><ul>
+      <li>Is Dominion Member: <strong>yes</strong></li></ul></li>
+    <li><strong>Not:</strong> Country flag <em>"sth_dominion_local_reinforcement_cooldown"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"sth_dominion_local_reinforcement_cooldown"</em> (1080 days)</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.12.html">STH_dominion_war.12</a> after 5 days</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Global flag <em>"sth_dominion_war_in_progress"</em> is set</li>
+    <li>Target "united federation of planets" exists</li>
+    <li><strong>Target "united federation of planets":</strong><ul>
+      <li>Is independent</li>
+      <li><strong>Not:</strong> Country flag <em>"sth_dominion_coalition_checked"</em> is set</li>
+      <li><strong>Not:</strong> Is at war with Target "the dominion"</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Target "united federation of planets":</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.20.html">STH_dominion_war.20</a> after 5 days</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Global flag <em>"sth_dominion_war_in_progress"</em> is set</li>
+    <li>Target "klingon empire" exists</li>
+    <li><strong>Target "klingon empire":</strong><ul>
+      <li>Is independent</li>
+      <li><strong>Not:</strong> Country flag <em>"sth_dominion_coalition_checked"</em> is set</li>
+      <li><strong>Not:</strong> Is at war with Target "the dominion"</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Target "klingon empire":</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.20.html">STH_dominion_war.20</a> after 8 days</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Global flag <em>"sth_dominion_war_in_progress"</em> is set</li>
+    <li>Target "romulan star empire" exists</li>
+    <li>Target "quadrant invasion target" exists</li>
+    <li><strong>Target "romulan star empire":</strong><ul>
+      <li>Is independent</li>
+      <li><strong>Not:</strong> Is at war with Target "the dominion"</li></ul></li>
+    <li><strong>Target "quadrant invasion target":</strong><ul>
+      <li><strong>Not:</strong> Country flag <em>"sth_pale_moonlight_offered"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Target "quadrant invasion target":</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.30.html">STH_dominion_war.30</a> after 30 days</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Sth Dominion War Cleanup Expansion: <strong>yes</strong></li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"sth_pale_moonlight_active"</em> is set OR Country flag <em>"sth_pale_moonlight_offered"</em> is set OR Country flag <em>"sth_cardassian_pressure_active"</em> is set</li></ul></li>
+    <li>Sth Dominion War Cleanup Expansion: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (5)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.10.html"><code>STH_dominion_war.10</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.11.html"><code>STH_dominion_war.11</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.12.html"><code>STH_dominion_war.12</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.20.html">The Alpha Quadrant Stands Together</a> (<code>STH_dominion_war.20</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.30.html">In the Pale Moonlight</a> (<code>STH_dominion_war.30</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.1.html"><code>STH_dominion_war.1</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.1.html"><code>STH_dominion_war.1</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.10.html"><code>STH_dominion_war.10</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.11.html"><code>STH_dominion_war.11</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.12.html"><code>STH_dominion_war.12</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.20.html">The Alpha Quadrant Stands Together</a> (<code>STH_dominion_war.20</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.30.html">In the Pale Moonlight</a> (<code>STH_dominion_war.30</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_war.13.html">The Dominion Arrives</a> (<code>STH_dominion_war.13</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_dominion_local_reinforcement_cooldown</code>, <code>sth_dominion_reinforcement_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

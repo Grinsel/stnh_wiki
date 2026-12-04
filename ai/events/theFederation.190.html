@@ -1,0 +1,998 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Re-negotiate a Neutral Zone - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/theFederation.190.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Re-negotiate a Neutral Zone</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>theFederation.190</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/thefederation.html">Events &gt; theFederation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.190">https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.190</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>theFederation</code> (faction: federation, category: misc, 119 events)</li>
+<li><strong>Title:</strong> Re-negotiate a Neutral Zone (text key <code>theFederation.190.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationCouncil</code> (<a href="https://www.stnewhorizons.org/pictures/federationCouncil.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The opportunity has come up to re-look at the borders of the Neutral zones set up across our borders. Systems that border the existing Zone and the other empire will be incorporated into the existing zone.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"neutralZoneFor:@Root"</em> is set</li>
+    <li><strong>Not:</strong> Is the same as Root</li></ul></li>
+  <li>Remember this as target <em>"neutralZoneCountry"</em></li>
+  <li><em>Log: "neutralZoneCountry = [This.GetName]"</em></li></ul></li>
+<li><strong>Random Neighbor Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>For any neighboring country where:</strong><ul>
+      <li>Is AI-controlled</li>
+      <li>Country flag <em>"neutralZoneFor:@Prev"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"neutralZoneOtherCountry"</em></li>
+  <li><em>Log: "neutralZoneOtherCountry = [This.GetName]"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"tng_neutral_zone"</em> is set</li>
+    <li><strong>Not:</strong> Is the same as Root</li></ul></li>
+  <li>Remember this as target <em>"tng_neutralZoneCountry"</em></li>
+  <li><em>Log: "TNG neutralZoneCountry = [This.GetName]"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"dmz_zone_country"</em> is set</li>
+    <li><strong>Not:</strong> Is the same as Root</li></ul></li>
+  <li>Remember this as target <em>"dmzzoneCountry"</em></li>
+  <li><em>Log: "dmzzoneCountry = [This.GetName]"</em></li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>[neutralZoneOtherCountry.GetName].</li>
+<li>[tng_neutralZoneCountry.GetName].</li>
+<li>[dmzzoneCountry.GetName].</li>
+<li>Refresh list.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 5: [neutralZoneOtherCountry.GetName].</h2>
+
+<p>Button text key: <code>theFederation.190.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "neutralZoneCountry" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>For every system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>All of:</strong><ul>
+        <li>Is owned by Target "neutralZoneOtherCountry"</li>
+        <li><strong>Any Neighbor System:</strong><ul>
+          <li>Is owned by The root scope</li></ul></li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li>Is owned by The root scope</li>
+        <li><strong>Any Neighbor System:</strong><ul>
+          <li>Is owned by Target "neutralZoneOtherCountry"</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Set variable <em>"friendlyNeighbours"</em> = 0</li>
+  <li><strong>Every Neighbor System:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by The previous scope -&gt; The owner</li></ul></li>
+    <li><strong>The previous scope:</strong><ul>
+      <li>Set variable <em>"friendlyNeighbours"</em> = 1</li></ul></li></ul></li>
+  <li>Set variable <em>"unfriendlyNeighbours"</em> = 0</li>
+  <li><strong>Every Neighbor System:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Is owned by The previous scope -&gt; The owner</li>
+      <li>Is owned by The root scope -&gt; FROM OR Is owned by The root scope</li></ul></li>
+    <li><strong>The previous scope:</strong><ul>
+      <li>Set variable <em>"unfriendlyNeighbours"</em> = 1</li></ul></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>All of:</strong><ul>
+          <li>Is owned by Target "neutralZoneOtherCountry"</li>
+          <li><strong>Any Neighbor System:</strong><ul>
+            <li>Is owned by The root scope</li></ul></li></ul></li>
+        <li><strong>All of:</strong><ul>
+          <li>Is owned by The root scope</li>
+          <li><strong>Any Neighbor System:</strong><ul>
+            <li>Is owned by Target "neutralZoneOtherCountry"</li></ul></li></ul></li></ul></li>
+      <li>Set variable <em>"unfriendlyNeighbours"</em> = [object Object]</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li><strong>Any one of:</strong><ul>
+            <li>Is the capital world</li>
+            <li>Is the homeworld</li>
+            <li><strong>The root scope:</strong><ul>
+              <li><strong>Any Owned Pop Species:</strong><ul>
+                <li><strong>Any one of:</strong><ul>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root</li>
+                    <li>Type: Full Citizenship</li></ul></li>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root</li>
+                    <li>Type: Designated Unit</li></ul></li>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root</li>
+                    <li>Type: Bio-Trophy</li></ul></li></ul></li>
+                <li><strong>All of:</strong><ul>
+                  <li>The home planet exists</li>
+                  <li><strong>The home planet:</strong><ul>
+                    <li>Is the same as Three scopes back</li></ul></li></ul></li></ul></li></ul></li>
+            <li><strong>The root scope -&gt; FROM:</strong><ul>
+              <li><strong>Any Owned Pop Species:</strong><ul>
+                <li><strong>Any one of:</strong><ul>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root.FROM</li>
+                    <li>Type: Full Citizenship</li></ul></li>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root.FROM</li>
+                    <li>Type: Designated Unit</li></ul></li>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root.FROM</li>
+                    <li>Type: Bio-Trophy</li></ul></li></ul></li>
+                <li><strong>All of:</strong><ul>
+                  <li>The home planet exists</li>
+                  <li><strong>The home planet:</strong><ul>
+                    <li>Is the same as Three scopes back</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li>Set star flag <em>"neutralFrom:@This.Owner"</em></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>starbase exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "neutralZoneCountry"</li></ul></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li><strong>Create Starbase:</strong><ul>
+        <li>Size: Outpost</li>
+        <li>Owner: Event Target:NeutralZoneCountry</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has an owner</li></ul></li>
+      <li>Transfer ownership to: Target "neutralZoneCountry"</li></ul></li></ul></li>
+  <li><strong>For every system:</strong><ul>
+    <li>Set variable <em>"friendlyNeighbours"</em> = 0</li>
+    <li>Set variable <em>"unfriendlyNeighbours"</em> = 0</li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>every_system = {
+    limit = {
+        OR = {
+            AND = {
+                is_owned_by = event_target:neutralZoneOtherCountry
+                any_neighbor_system = {
+                    is_owned_by = root
+                }
+            }
+            AND = {
+                is_owned_by = root
+                any_neighbor_system = {
+                    is_owned_by = event_target:neutralZoneOtherCountry
+                }
+            }
+        }
+    }
+    set_variable = {
+        which = friendlyNeighbours
+        value = 0
+    }
+    every_neighbor_system = {
+        limit = {
+            is_owned_by = prev.owner
+        }
+        prev = {
+            change_variable = {
+                which = friendlyNeighbours
+                value = 1
+            }
+        }
+    }
+    set_variable = {
+        which = unfriendlyNeighbours
+        value = 0
+    }
+    every_neighbor_system = {
+        limit = {
+            NOT = {
+                is_owned_by = prev.owner
+            }
+            OR = {
+                is_owned_by = root.FROM
+                is_owned_by = root
+            }
+        }
+        prev = {
+            change_variable = {
+                which = unfriendlyNeighbours
+                value = 1
+            }
+        }
+    }
+    random_system = {
+        limit = {
+            OR = {
+                AND = {
+                    is_owned_by = event_target:neutralZoneOtherCountry
+                    any_neighbor_system = {
+                        is_owned_by = root
+                    }
+                }
+                AND = {
+                    is_owned_by = root
+                    any_neighbor_system = {
+                        is_owned_by = event_target:neutralZoneOtherCountry
+                    }
+                }
+            }
+            check_variable = {
+                which = unfriendlyNeighbours
+                value &gt; 2
+            }
+            NOT = {
+                any_system_planet = {
+                    OR = {
+                        is_capital = yes
+                        is_homeworld = yes
+                        root = {
+                            any_owned_pop_species = {
+                                OR = {
+                                    has_citizenship_type = {
+                                        country = Root
+                                        type = citizenship_full
+                                    }
+                                    has_citizenship_type = {
+                                        country = Root
+                                        type = citizenship_full_machine
+                                    }
+                                    has_citizenship_type = {
+                                        country = Root
+                                        type = citizenship_organic_trophy
+                                    }
+                                }
+                                AND = {
+                                    exists = home_planet
+                                    home_planet = {
+                                        is_same_value = prevprevprev
+                                    }
+                                }
+                            }
+                        }
+                        root.FROM = {
+                            any_owned_pop_species = {
+                                OR = {
+                                    has_citizenship_type = {
+                                        country = root.FROM
+                                        type = citizenship_full
+                                    }
+                                    has_citizenship_type = {
+                                        country = root.FROM
+                                        type = citizenship_full_machine
+                                    }
+                                    has_citizenship_type = {
+                                        country = root.FROM
+                                        type = citizenship_organic_trophy
+                                    }
+                                }
+                                AND = {
+                                    exists = home_planet
+                                    home_planet = {
+                                        is_same_value = prevprevprev
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        set_star_flag = neutralFrom:@This.Owner
+        if = {
+            limit = {
+                exists = starbase
+            }
+            starbase = {
+                set_owner = event_target:neutralZoneCountry
+            }
+        }
+        else = {
+            create_starbase = {
+                size = starbase_outpost
+                owner = event_target:neutralZoneCountry
+            }
+        }
+        every_system_planet = {
+            limit = {
+                has_owner = yes
+            }
+            set_owner = event_target:neutralZoneCountry
+        }
+    }
+    every_system = {
+        set_variable = {
+            which = friendlyNeighbours
+            value = 0
+        }
+        set_variable = {
+            which = unfriendlyNeighbours
+            value = 0
+        }
+    }
+}</code></pre>
+
+<h3>Flags set</h3>
+
+<p><code>neutralFrom:@This.Owner</code></p>
+
+<h2>Option 2 of 5: [tng_neutralZoneCountry.GetName].</h2>
+
+<p>Button text key: <code>theFederation.190.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"tng_neutral_zone"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>For every system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>All of:</strong><ul>
+        <li>Is owned by Target "romulan star empire"</li>
+        <li><strong>Any Neighbor System:</strong><ul>
+          <li>Is owned by The root scope</li></ul></li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li>Is owned by The root scope</li>
+        <li><strong>Any Neighbor System:</strong><ul>
+          <li>Is owned by Target "romulan star empire"</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Set variable <em>"friendlyNeighbours"</em> = 0</li>
+  <li><strong>Every Neighbor System:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by The previous scope -&gt; The owner</li></ul></li>
+    <li><strong>The previous scope:</strong><ul>
+      <li>Set variable <em>"friendlyNeighbours"</em> = 1</li></ul></li></ul></li>
+  <li>Set variable <em>"unfriendlyNeighbours"</em> = 0</li>
+  <li><strong>Every Neighbor System:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Is owned by The previous scope -&gt; The owner</li>
+      <li>Is owned by The root scope -&gt; FROM OR Is owned by The root scope</li></ul></li>
+    <li><strong>The previous scope:</strong><ul>
+      <li>Set variable <em>"unfriendlyNeighbours"</em> = 1</li></ul></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>All of:</strong><ul>
+          <li>Is owned by Target "romulan star empire"</li>
+          <li><strong>Any Neighbor System:</strong><ul>
+            <li>Is owned by The root scope</li></ul></li></ul></li>
+        <li><strong>All of:</strong><ul>
+          <li>Is owned by The root scope</li>
+          <li><strong>Any Neighbor System:</strong><ul>
+            <li>Is owned by Target "romulan star empire"</li></ul></li></ul></li></ul></li>
+      <li>Set variable <em>"unfriendlyNeighbours"</em> = [object Object]</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li><strong>Any one of:</strong><ul>
+            <li>Is the capital world</li>
+            <li>Is the homeworld</li>
+            <li><strong>The root scope:</strong><ul>
+              <li><strong>Any Owned Pop Species:</strong><ul>
+                <li><strong>Any one of:</strong><ul>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root</li>
+                    <li>Type: Full Citizenship</li></ul></li>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root</li>
+                    <li>Type: Designated Unit</li></ul></li>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root</li>
+                    <li>Type: Bio-Trophy</li></ul></li></ul></li>
+                <li><strong>All of:</strong><ul>
+                  <li>The home planet exists</li>
+                  <li><strong>The home planet:</strong><ul>
+                    <li>Is the same as Three scopes back</li></ul></li></ul></li></ul></li></ul></li>
+            <li><strong>The root scope -&gt; FROM:</strong><ul>
+              <li><strong>Any Owned Pop Species:</strong><ul>
+                <li><strong>Any one of:</strong><ul>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root.FROM</li>
+                    <li>Type: Full Citizenship</li></ul></li>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root.FROM</li>
+                    <li>Type: Designated Unit</li></ul></li>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root.FROM</li>
+                    <li>Type: Bio-Trophy</li></ul></li></ul></li>
+                <li><strong>All of:</strong><ul>
+                  <li>The home planet exists</li>
+                  <li><strong>The home planet:</strong><ul>
+                    <li>Is the same as Three scopes back</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li>Set star flag <em>"tng_neutralFrom:@This.Owner"</em></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>starbase exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "tng neutralZoneCountry"</li></ul></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li><strong>Create Starbase:</strong><ul>
+        <li>Size: Outpost</li>
+        <li>Owner: Event Target:Tng NeutralZoneCountry</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has an owner</li></ul></li>
+      <li>Transfer ownership to: Target "tng neutralZoneCountry"</li></ul></li></ul></li>
+  <li><strong>For every system:</strong><ul>
+    <li>Set variable <em>"friendlyNeighbours"</em> = 0</li>
+    <li>Set variable <em>"unfriendlyNeighbours"</em> = 0</li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>every_system = {
+    limit = {
+        OR = {
+            AND = {
+                is_owned_by = event_target:romulan_star_empire
+                any_neighbor_system = {
+                    is_owned_by = root
+                }
+            }
+            AND = {
+                is_owned_by = root
+                any_neighbor_system = {
+                    is_owned_by = event_target:romulan_star_empire
+                }
+            }
+        }
+    }
+    set_variable = {
+        which = friendlyNeighbours
+        value = 0
+    }
+    every_neighbor_system = {
+        limit = {
+            is_owned_by = prev.owner
+        }
+        prev = {
+            change_variable = {
+                which = friendlyNeighbours
+                value = 1
+            }
+        }
+    }
+    set_variable = {
+        which = unfriendlyNeighbours
+        value = 0
+    }
+    every_neighbor_system = {
+        limit = {
+            NOT = {
+                is_owned_by = prev.owner
+            }
+            OR = {
+                is_owned_by = root.FROM
+                is_owned_by = root
+            }
+        }
+        prev = {
+            change_variable = {
+                which = unfriendlyNeighbours
+                value = 1
+            }
+        }
+    }
+    random_system = {
+        limit = {
+            OR = {
+                AND = {
+                    is_owned_by = event_target:romulan_star_empire
+                    any_neighbor_system = {
+                        is_owned_by = root
+                    }
+                }
+                AND = {
+                    is_owned_by = root
+                    any_neighbor_system = {
+                        is_owned_by = event_target:romulan_star_empire
+                    }
+                }
+            }
+            check_variable = {
+                which = unfriendlyNeighbours
+                value &gt; 2
+            }
+            NOT = {
+                any_system_planet = {
+                    OR = {
+                        is_capital = yes
+                        is_homeworld = yes
+                        root = {
+                            any_owned_pop_species = {
+                                OR = {
+                                    has_citizenship_type = {
+                                        country = Root
+                                        type = citizenship_full
+                                    }
+                                    has_citizenship_type = {
+                                        country = Root
+                                        type = citizenship_full_machine
+                                    }
+                                    has_citizenship_type = {
+                                        country = Root
+                                        type = citizenship_organic_trophy
+                                    }
+                                }
+                                AND = {
+                                    exists = home_planet
+                                    home_planet = {
+                                        is_same_value = prevprevprev
+                                    }
+                                }
+                            }
+                        }
+                        root.FROM = {
+                            any_owned_pop_species = {
+                                OR = {
+                                    has_citizenship_type = {
+                                        country = root.FROM
+                                        type = citizenship_full
+                                    }
+                                    has_citizenship_type = {
+                                        country = root.FROM
+                                        type = citizenship_full_machine
+                                    }
+                                    has_citizenship_type = {
+                                        country = root.FROM
+                                        type = citizenship_organic_trophy
+                                    }
+                                }
+                                AND = {
+                                    exists = home_planet
+                                    home_planet = {
+                                        is_same_value = prevprevprev
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        set_star_flag = tng_neutralFrom:@This.Owner
+        if = {
+            limit = {
+                exists = starbase
+            }
+            starbase = {
+                set_owner = event_target:tng_neutralZoneCountry
+            }
+        }
+        else = {
+            create_starbase = {
+                size = starbase_outpost
+                owner = event_target:tng_neutralZoneCountry
+            }
+        }
+        every_system_planet = {
+            limit = {
+                has_owner = yes
+            }
+            set_owner = event_target:tng_neutralZoneCountry
+        }
+    }
+    every_system = {
+        set_variable = {
+            which = friendlyNeighbours
+            value = 0
+        }
+        set_variable = {
+            which = unfriendlyNeighbours
+            value = 0
+        }
+    }
+}</code></pre>
+
+<h3>Flags set</h3>
+
+<p><code>tng_neutralFrom:@This.Owner</code></p>
+
+<h2>Option 3 of 5: [dmzzoneCountry.GetName].</h2>
+
+<p>Button text key: <code>theFederation.190.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"tng_neutral_zone"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>For every system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>All of:</strong><ul>
+        <li>Is owned by Target "romulan star empire"</li>
+        <li><strong>Any Neighbor System:</strong><ul>
+          <li>Is owned by The root scope</li></ul></li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li>Is owned by The root scope</li>
+        <li><strong>Any Neighbor System:</strong><ul>
+          <li>Is owned by Target "romulan star empire"</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Set variable <em>"friendlyNeighbours"</em> = 0</li>
+  <li><strong>Every Neighbor System:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by The previous scope -&gt; The owner</li></ul></li>
+    <li><strong>The previous scope:</strong><ul>
+      <li>Set variable <em>"friendlyNeighbours"</em> = 1</li></ul></li></ul></li>
+  <li>Set variable <em>"unfriendlyNeighbours"</em> = 0</li>
+  <li><strong>Every Neighbor System:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Is owned by The previous scope -&gt; The owner</li>
+      <li>Is owned by The root scope -&gt; FROM OR Is owned by The root scope</li></ul></li>
+    <li><strong>The previous scope:</strong><ul>
+      <li>Set variable <em>"unfriendlyNeighbours"</em> = 1</li></ul></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>All of:</strong><ul>
+          <li>Is owned by Target "romulan star empire"</li>
+          <li><strong>Any Neighbor System:</strong><ul>
+            <li>Is owned by The root scope</li></ul></li></ul></li>
+        <li><strong>All of:</strong><ul>
+          <li>Is owned by The root scope</li>
+          <li><strong>Any Neighbor System:</strong><ul>
+            <li>Is owned by Target "romulan star empire"</li></ul></li></ul></li></ul></li>
+      <li>Set variable <em>"unfriendlyNeighbours"</em> = [object Object]</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li><strong>Any one of:</strong><ul>
+            <li>Is the capital world</li>
+            <li>Is the homeworld</li>
+            <li><strong>The root scope:</strong><ul>
+              <li><strong>Any Owned Pop Species:</strong><ul>
+                <li><strong>Any one of:</strong><ul>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root</li>
+                    <li>Type: Full Citizenship</li></ul></li>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root</li>
+                    <li>Type: Designated Unit</li></ul></li>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root</li>
+                    <li>Type: Bio-Trophy</li></ul></li></ul></li>
+                <li><strong>All of:</strong><ul>
+                  <li>The home planet exists</li>
+                  <li><strong>The home planet:</strong><ul>
+                    <li>Is the same as Three scopes back</li></ul></li></ul></li></ul></li></ul></li>
+            <li><strong>The root scope -&gt; FROM:</strong><ul>
+              <li><strong>Any Owned Pop Species:</strong><ul>
+                <li><strong>Any one of:</strong><ul>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root.FROM</li>
+                    <li>Type: Full Citizenship</li></ul></li>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root.FROM</li>
+                    <li>Type: Designated Unit</li></ul></li>
+                  <li><strong>Has Citizenship Type:</strong><ul>
+                    <li>Empire: Root.FROM</li>
+                    <li>Type: Bio-Trophy</li></ul></li></ul></li>
+                <li><strong>All of:</strong><ul>
+                  <li>The home planet exists</li>
+                  <li><strong>The home planet:</strong><ul>
+                    <li>Is the same as Three scopes back</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li>Set star flag <em>"tng_neutralFrom:@This.Owner"</em></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>starbase exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "tng neutralZoneCountry"</li></ul></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li><strong>Create Starbase:</strong><ul>
+        <li>Size: Outpost</li>
+        <li>Owner: Event Target:Tng NeutralZoneCountry</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has an owner</li></ul></li>
+      <li>Transfer ownership to: Target "tng neutralZoneCountry"</li></ul></li></ul></li>
+  <li><strong>For every system:</strong><ul>
+    <li>Set variable <em>"friendlyNeighbours"</em> = 0</li>
+    <li>Set variable <em>"unfriendlyNeighbours"</em> = 0</li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>every_system = {
+    limit = {
+        OR = {
+            AND = {
+                is_owned_by = event_target:romulan_star_empire
+                any_neighbor_system = {
+                    is_owned_by = root
+                }
+            }
+            AND = {
+                is_owned_by = root
+                any_neighbor_system = {
+                    is_owned_by = event_target:romulan_star_empire
+                }
+            }
+        }
+    }
+    set_variable = {
+        which = friendlyNeighbours
+        value = 0
+    }
+    every_neighbor_system = {
+        limit = {
+            is_owned_by = prev.owner
+        }
+        prev = {
+            change_variable = {
+                which = friendlyNeighbours
+                value = 1
+            }
+        }
+    }
+    set_variable = {
+        which = unfriendlyNeighbours
+        value = 0
+    }
+    every_neighbor_system = {
+        limit = {
+            NOT = {
+                is_owned_by = prev.owner
+            }
+            OR = {
+                is_owned_by = root.FROM
+                is_owned_by = root
+            }
+        }
+        prev = {
+            change_variable = {
+                which = unfriendlyNeighbours
+                value = 1
+            }
+        }
+    }
+    random_system = {
+        limit = {
+            OR = {
+                AND = {
+                    is_owned_by = event_target:romulan_star_empire
+                    any_neighbor_system = {
+                        is_owned_by = root
+                    }
+                }
+                AND = {
+                    is_owned_by = root
+                    any_neighbor_system = {
+                        is_owned_by = event_target:romulan_star_empire
+                    }
+                }
+            }
+            check_variable = {
+                which = unfriendlyNeighbours
+                value &gt; 2
+            }
+            NOT = {
+                any_system_planet = {
+                    OR = {
+                        is_capital = yes
+                        is_homeworld = yes
+                        root = {
+                            any_owned_pop_species = {
+                                OR = {
+                                    has_citizenship_type = {
+                                        country = Root
+                                        type = citizenship_full
+                                    }
+                                    has_citizenship_type = {
+                                        country = Root
+                                        type = citizenship_full_machine
+                                    }
+                                    has_citizenship_type = {
+                                        country = Root
+                                        type = citizenship_organic_trophy
+                                    }
+                                }
+                                AND = {
+                                    exists = home_planet
+                                    home_planet = {
+                                        is_same_value = prevprevprev
+                                    }
+                                }
+                            }
+                        }
+                        root.FROM = {
+                            any_owned_pop_species = {
+                                OR = {
+                                    has_citizenship_type = {
+                                        country = root.FROM
+                                        type = citizenship_full
+                                    }
+                                    has_citizenship_type = {
+                                        country = root.FROM
+                                        type = citizenship_full_machine
+                                    }
+                                    has_citizenship_type = {
+                                        country = root.FROM
+                                        type = citizenship_organic_trophy
+                                    }
+                                }
+                                AND = {
+                                    exists = home_planet
+                                    home_planet = {
+                                        is_same_value = prevprevprev
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        set_star_flag = tng_neutralFrom:@This.Owner
+        if = {
+            limit = {
+                exists = starbase
+            }
+            starbase = {
+                set_owner = event_target:tng_neutralZoneCountry
+            }
+        }
+        else = {
+            create_starbase = {
+                size = starbase_outpost
+                owner = event_target:tng_neutralZoneCountry
+            }
+        }
+        every_system_planet = {
+            limit = {
+                has_owner = yes
+            }
+            set_owner = event_target:tng_neutralZoneCountry
+        }
+    }
+    every_system = {
+        set_variable = {
+            which = friendlyNeighbours
+            value = 0
+        }
+        set_variable = {
+            which = unfriendlyNeighbours
+            value = 0
+        }
+    }
+}</code></pre>
+
+<h3>Flags set</h3>
+
+<p><code>tng_neutralFrom:@This.Owner</code></p>
+
+<h2>Option 4 of 5: Refresh list.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1020.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.190.html">theFederation.190</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.190.html">Re-negotiate a Neutral Zone</a> (<code>theFederation.190</code>)</li>
+</ul>
+
+<h2>Option 5 of 5: Back.</h2>
+
+<p>Button text key: <code>theFederation.171.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">theFederation.90</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>)</li>
+</ul>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.10.html">Galactic Politics</a> (<code>STH_policy.10</code>) - via option 10 "Re-Negotiate a Neutral Zone."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>) - via option 9 "Re-Negotiate a Neutral Zone."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.190.html">Re-negotiate a Neutral Zone</a> (<code>theFederation.190</code>) - via option 4 "Refresh list."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.190.html">Re-negotiate a Neutral Zone</a> (<code>theFederation.190</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.10.html">Galactic Politics</a> (<code>STH_policy.10</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/theFederation.190.html">Re-negotiate a Neutral Zone</a> (<code>theFederation.190</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>neutralFrom:@This.Owner</code>, <code>tng_neutralFrom:@This.Owner</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

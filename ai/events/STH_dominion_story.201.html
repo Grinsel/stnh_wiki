@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incursion into the Gamma Quadrant - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.201.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incursion into the Gamma Quadrant</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.201</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.201">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.201</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> Incursion into the Gamma Quadrant (text key <code>STH_dominion_story.201.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_bajoranWormhole_2</code> (<a href="https://www.stnewhorizons.org/pictures/bajoranWormhole2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Wise Founder, we have picked up long range sightings of vessels from the Alpha Quadrant coming through the wormhole anomaly in the Idran System. These advances bring them closer to Dominion held territory , it appears they are unaware that we are observing their movements.Our Jem'Hadar forces could launch a number of tactical strikes against these ships and spread the warning that the Gamma Quadrant is out of bounds.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"the_dominion"</em> is set</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Target the vessels.</li>
+<li>Wait for another target.</li>
+<li>They pose no threat to the Dominion.</li>
+</ol>
+
+<h2>Option 1 of 3: Target the vessels.</h2>
+
+<p>Button text key: <code>STH_dominion_story.201.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Fixed Influence Reward: <strong>yes</strong></li>
+<li><strong>THIS:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"dominionTarget"</em></li>
+    <li>Set country flag <em>"1"</em> (60 days)</li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.202.html">STH_dominion_story.202</a> after 900 days (random delay up to 180 days)</li>
+<li>Set country flag <em>"wormhole_target_set"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"dominionTarget"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"dominionTarget"</em></li></ul></li>
+<li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "dominionTarget"</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>More likely (x20)</strong> if<ul>
+  <li><strong>FROM -&gt; Owner:</strong><ul>
+    <li>Is player-controlled</li></ul></li></ul></li>
+<li><strong>More likely (x20)</strong> if Global flag <em>"galactic_war_YES"</em> is set</li>
+<li><strong>More likely (x10000)</strong> if Global flag <em>"STH_canon_mode_on"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.202.html">Review Incursion Policy</a> (<code>STH_dominion_story.202</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dominionTarget</code>, <code>wormhole_target_set</code></p>
+
+<h2>Option 2 of 3: Wait for another target.</h2>
+
+<p>Button text key: <code>STH_dominion_story.201.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove global flag <em>"sth_gamma_quadrant_1"</em></li>
+</ul>
+
+<h2>Option 3 of 3: They pose no threat to the Dominion.</h2>
+
+<p>Button text key: <code>STH_dominion_story.201.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.202.html">STH_dominion_story.202</a> after 900 days (random delay up to 180 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.202.html">Review Incursion Policy</a> (<code>STH_dominion_story.202</code>)</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.232.html">STH_dominion_story.232</a> after 720 days (random delay up to 180 days)</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.html"><code>STH_dominion_story.200</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.202.html">Review Incursion Policy</a> (<code>STH_dominion_story.202</code>) - from option 1, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.232.html">Encroaching Threat from the Solids</a> (<code>STH_dominion_story.232</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.html"><code>STH_dominion_story.200</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.html"><code>STH_dominion_story.200</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.201.html">Incursion into the Gamma Quadrant</a> (<code>STH_dominion_story.201</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>dominionTarget</code>, <code>wormhole_target_set</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

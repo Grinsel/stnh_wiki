@@ -1,0 +1,1426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Starfleet Science and Engineering - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_science.300.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Starfleet Science and Engineering</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_science.300</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-science.html">Events &gt; STH_science</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_science&amp;selectedEvent=STH_science.300">https://www.stnewhorizons.org/events.html?namespace=STH_science&amp;selectedEvent=STH_science.300</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_science</code> (faction: generic, category: misc, 29 events)</li>
+<li><strong>Title:</strong> Starfleet Science and Engineering (text key <code>STH_science.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>jstation_room</code> (<a href="https://www.stnewhorizons.org/pictures/jstation_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_naval_science_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle], welcome to our R&amp;D department, where crucial technologies can be added to our research options or researched at our orbital facilities.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"naval_science_diplomacy_engaged"</em></li>
+</ul>
+
+<h2>Options (30)</h2>
+
+<ol>
+<li>Investigate the potential of Spore Technology.</li>
+<li>Project Galaxy.</li>
+<li>Project Galaxy.</li>
+<li>Investigate the new Odyssey Class.</li>
+<li>Research the Raven Class Science Ship.</li>
+<li>Research the Xahean Dilithium Mastery.</li>
+<li>Investigate the Omega Particle.</li>
+<li>Research Breen Weapon.</li>
+<li>Hostile World Colonisation.</li>
+<li>Sulfuric World Terraforming.</li>
+<li>Research the NX Beta Squadron.</li>
+<li>Research the Discovery &amp; Endeavour Classes.</li>
+<li>Edison, Shran and Ranger Refit.</li>
+<li>Research Farragut (Bellerophon) Class</li>
+<li>Research the Loknar Class.</li>
+<li>Research the Proxima Class.</li>
+<li>Research the Shangri-La Class.</li>
+<li>Research the Loknar Refit.</li>
+<li>Research the Proxima Refit.</li>
+<li>Research the Spokane Refit.</li>
+<li>Research the Akyazi Class.</li>
+<li>Research the Pegasus Refit.</li>
+<li>Research the Phoenix Class Science Ship.</li>
+<li>Research the Typhon Class.</li>
+<li>Research the Achilles Class.</li>
+<li>Research the Vigilant Class Refit.</li>
+<li>Research the Century &amp; Gagarin Classes.</li>
+<li>Research the Dauntless Class.</li>
+<li>Research the Pathfinder, Polaris and Excalibur Class.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 30: Investigate the potential of Spore Technology.</h2>
+
+<p>Button text key: <code>STH_science.300.spore</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Years passed: more than 98</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 1500</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Tng Era Scenario: <strong>no</strong></li>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Has researched <strong>Advanced Cruiser Blueprints</strong></li>
+<li><strong>Not:</strong> Has researched <strong>Displacement Hub Spore Drive</strong></li>
+<li>Discovery Era:</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -1500, Physics Research -50</li>
+<li>Add Research Option: Displacement Hub Spore Drive</li>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Displacement Hub Spore Drive</li>
+  <li>+0.25 Progress</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"paulstahmets_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Paul Stamets</li>
+    <li>Gender: Male</li>
+    <li>+26 Set Age</li>
+    <li>+3 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Custom Catch Phrase: Let's dance for science.</li>
+    <li>Custom Description: Commander Paul Stamets was a male Human astromycologist and Starfleet officer who was pivotal in the invention of the SPORE drive.</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Expertise: Voidcraft</li>
+      <li>Trait: Spark of Genius</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"paulstahmets"</em></li>
+      <li>Change Leader Portrait: Paul Stamets</li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2222</li></ul></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"Stamets"</em></li></ul></li>
+  <li>Set country flag <em>"paulstahmets_spawned"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>paulstahmets</code>, <code>paulstahmets_spawned</code>, <code>stnh_hero_leader</code></p>
+
+<h2>Option 2 of 30: Project Galaxy.</h2>
+
+<p>Button text key: <code>STH_science.300.gal</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 1500</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Has researched <strong>Civilian Industries</strong></li>
+<li><strong>Not:</strong> Has researched <strong>The Galaxy Project</strong></li>
+<li>Is Tng Era: <strong>no</strong></li>
+<li>Years passed: more than 202</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Gain Energy Credits -1500, Engineering Research -150</li>
+<li>Add Research Option: The Galaxy Project</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: The Galaxy Project</li>
+  <li>+0.9 Progress</li></ul></li>
+<li>Add Research Option: Galaxy Project Design Principles</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: The Galaxy Project</li>
+  <li>+0.75 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code></p>
+
+<h2>Option 3 of 30: Project Galaxy.</h2>
+
+<p>Button text key: <code>STH_science.300.gal</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 1500</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Tng Era: <strong>yes</strong></li>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Has researched <strong>Civilian Industries</strong></li>
+<li><strong>Not:</strong> Has researched <strong>The Galaxy Project</strong></li>
+<li>Years passed: more than 50</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Gain Energy Credits -1500, Engineering Research -150</li>
+<li>Add Research Option: The Galaxy Project</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: The Galaxy Project</li>
+  <li>+0.95 Progress</li></ul></li>
+<li>Add Research Option: Galaxy Project Design Principles</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: The Galaxy Project</li>
+  <li>+0.95 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code></p>
+
+<h2>Option 4 of 30: Investigate the new Odyssey Class.</h2>
+
+<p>Button text key: <code>STH_science.300.oddy</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 1500</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Has researched <strong>Future-Tech Overhaul</strong></li>
+<li>Has researched <strong>Advanced Heavy Escort Prototype</strong></li>
+<li><strong>Not:</strong> Has researched <strong>Future-Tech Starship Design</strong></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Years passed: at least 230</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: at least 84</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Gain Energy Credits -1500, Engineering Research -150</li>
+<li>Add Research Option: Future-Tech Starship Design</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Future-Tech Starship Design</li>
+  <li>+0.6 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code></p>
+
+<h2>Option 5 of 30: Research the Raven Class Science Ship.</h2>
+
+<p>Button text key: <code>STH_science.300.rav</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 1500</li></ul></li>
+  <li><strong>Not:</strong> Country flag <em>"civ_raven_buildable"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Has researched <strong>Galaxy Project Design Principles</strong></li>
+<li><strong>Not:</strong> Has researched <strong>Raven Class Refit</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Gain Energy Credits -1500, Engineering Research -50</li>
+<li>Add Research Option: Raven Class Refit</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Raven Class Refit</li>
+  <li>+0.85 Progress</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_science.310.html">STH_science.310</a> after 5 days (random delay up to 10 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_science.310.html">Raven Class Science Ship</a> (<code>STH_science.310</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code></p>
+
+<h2>Option 6 of 30: Research the Xahean Dilithium Mastery.</h2>
+
+<p>Button text key: <code>STH_science.300.xah</code></p>
+
+<p><strong>Tooltip:</strong> <em>Unlocks the Xahean Dilithium mastery technology, which can provide a boost to your dilithium production.</em> (key <code>STH_science.300.xah.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 500</li></ul></li>
+  <li><strong>Not:</strong> Country flag <em>"xahean_tech_researching"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"xahean_council"</em> is set</li></ul></li>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>Not:</strong> Has researched <strong>Production Ready Dilithium incubator</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Gain Energy Credits -500, Engineering Research -50</li>
+<li>Set country flag <em>"xahean_tech_researching"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_science.311.html">STH_science.311</a> after 400 days (random delay up to 10 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_science.311.html">Xahean Dilithium Manufacturing</a> (<code>STH_science.311</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>xahean_tech_researching</code></p>
+
+<h2>Option 7 of 30: Investigate the Omega Particle.</h2>
+
+<p>Button text key: <code>STH_science.300.omega</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 1500</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Thermionic Reactions</strong></li>
+<li><strong>Not:</strong> Has researched <strong>Omega Molecule</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Gain Energy Credits -1500, Engineering Research -500</li>
+<li>Add Research Option: Omega Molecule</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Omega Molecule</li>
+  <li>+0.05 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code></p>
+
+<h2>Option 8 of 30: Research Breen Weapon.</h2>
+
+<p>Button text key: <code>STH_science.300.breen</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 1500</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"breen_confederacy"</em> is set</li></ul></li>
+<li><strong>Not:</strong> Has researched <strong>Energy Dissipator</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Gain Energy Credits -1500, Engineering Research -90</li>
+<li>Set country flag <em>"unlocked_breen_weapons"</em></li>
+<li>Add Research Option: Energy Dissipator</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Energy Dissipator</li>
+  <li>+0.05 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>unlocked_breen_weapons</code></p>
+
+<h2>Option 9 of 30: Hostile World Colonisation.</h2>
+
+<p>Button text key: <code>STH_science.300.tholian</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 1500</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"tholian_assembly"</em> is set OR Country flag <em>"sheliak_corporate"</em> is set</li></ul></li>
+<li><strong>Not:</strong> Has researched <strong>Hostile Planet Colonisation</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Set country flag <em>"tech_colonize_y_class_allowed"</em></li>
+<li>Gain Energy Credits -1500, Society Research -200</li>
+<li>Add Research Option: Hostile Planet Colonisation</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Hostile Planet Colonisation</li>
+  <li>+0.05 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>tech_colonize_y_class_allowed</code></p>
+
+<h2>Option 10 of 30: Sulfuric World Terraforming.</h2>
+
+<p>Button text key: <code>STH_science.300.aquatic</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 1500</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"monean_maritime_sovereignty"</em> is set OR Country flag <em>"pacifican_selkie_alliance"</em> is set OR Country flag <em>"chelarian_sovereignty"</em> is set</li></ul></li>
+<li><strong>Not:</strong> Has researched <strong>Sulfuric World Terraforming</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Set country flag <em>"sulphuric_colonisation_allowed"</em></li>
+<li>Gain Energy Credits -1500, Society Research -200</li>
+<li>Add Research Option: Sulfuric World Terraforming</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Sulfuric World Terraforming</li>
+  <li>+0.25 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>sulphuric_colonisation_allowed</code></p>
+
+<h2>Option 11 of 30: Research the NX Beta Squadron.</h2>
+
+<p>Button text key: <code>STH_science.300.nxbeta</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has researched <strong>NX Beta Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"nx_beta_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 100</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Tng Era: <strong>no</strong></li>
+<li>Has adopted tradition <strong>Tr Ufp Ships Adopt</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Set country flag <em>"nx_beta_research_option"</em></li>
+<li>Small Fixed Energy Cost: <strong>yes</strong></li>
+<li>Add Research Option: NX Beta Blueprints</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: NX Beta Blueprints</li>
+  <li>+0.8 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>nx_beta_research_option</code></p>
+
+<h2>Option 12 of 30: Research the Discovery &amp; Endeavour Classes.</h2>
+
+<p>Button text key: <code>STH_science.300.discovery</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has researched <strong>NX Discovery Plans</strong></li>
+<li><strong>Not:</strong> Country flag <em>"nx_discovery_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 100</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Tng Era: <strong>no</strong></li>
+<li>Has adopted tradition <strong>Getting from There to Here</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Small Fixed Energy Cost: <strong>yes</strong></li>
+<li>Add Research Option: NX Discovery Plans</li>
+<li>Set country flag <em>"nx_discovery_research_option"</em></li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: NX Discovery Plans</li>
+  <li>+0.9 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>nx_discovery_research_option</code></p>
+
+<h2>Option 13 of 30: Edison, Shran and Ranger Refit.</h2>
+
+<p>Button text key: <code>STH_science.300.ranger</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has researched <strong>Age of Discovery</strong></li>
+<li>Has adopted tradition <strong>The Age of Discovery</strong></li>
+<li><strong>Not:</strong> Country flag <em>"ranger_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 110</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Tng Era: <strong>no</strong></li>
+<li>Has adopted tradition <strong>The Age of Discovery</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Set country flag <em>"ranger_research_option"</em></li>
+<li>Small Fixed Energy Cost: <strong>yes</strong></li>
+<li>Add Research Option: Age of Discovery</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Age of Discovery</li>
+  <li>+0.1 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>ranger_research_option</code></p>
+
+<h2>Option 14 of 30: Research Farragut (Bellerophon) Class</h2>
+
+<p>Button text key: <code>STH_science.300.farragut</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has researched <strong>A Quality of Mercy</strong></li>
+<li><strong>Not:</strong> Country flag <em>"farragut_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 120</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Tng Era: <strong>no</strong></li>
+<li>Has adopted tradition <strong>The Age of Discovery</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Set country flag <em>"farragut_research_option"</em></li>
+<li>Small Fixed Energy Cost: <strong>yes</strong></li>
+<li>Add Research Option: A Quality of Mercy</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: A Quality of Mercy</li>
+  <li>+0.33 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>farragut_research_option</code>, <code>naval_science_researching</code></p>
+
+<h2>Option 15 of 30: Research the Loknar Class.</h2>
+
+<p>Button text key: <code>STH_science.300.loknar</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"loknar_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 120</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Tng Era: <strong>no</strong></li>
+<li>Has adopted tradition <strong>The Original Voyages</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Set country flag <em>"loknar_research_option"</em></li>
+<li>Small Fixed Energy Cost: <strong>yes</strong></li>
+<li>Add Research Option: Loknar Class Multi-Mission Vessel</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Loknar Class Multi-Mission Vessel</li>
+  <li>+0.1 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>loknar_research_option</code>, <code>naval_science_researching</code></p>
+
+<h2>Option 16 of 30: Research the Proxima Class.</h2>
+
+<p>Button text key: <code>STH_science.300.proxima</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"proxima_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 120</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Tng Era: <strong>no</strong></li>
+<li>Has adopted tradition <strong>The Original Voyages</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Set country flag <em>"proxima_research_option"</em></li>
+<li>Small Fixed Energy Cost: <strong>yes</strong></li>
+<li>Add Research Option: Proxima Class Experimental Battleship</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Proxima Class Experimental Battleship</li>
+  <li>+0.15 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>proxima_research_option</code></p>
+
+<h2>Option 17 of 30: Research the Shangri-La Class.</h2>
+
+<p>Button text key: <code>STH_science.300.shang</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has researched <strong>Krause Inspired Design Aesthetics</strong></li>
+<li><strong>Not:</strong> Country flag <em>"shangri_la_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 130</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Big Screen Adventures</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Set country flag <em>"shangri_la_research_option"</em></li>
+<li>Gain Energy Credits -130</li>
+<li>Add Research Option: Krause Inspired Design Aesthetics</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Krause Inspired Design Aesthetics</li>
+  <li>+0.25 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>shangri_la_research_option</code></p>
+
+<h2>Option 18 of 30: Research the Loknar Refit.</h2>
+
+<p>Button text key: <code>STH_science.300.lok2</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"loknar_2_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 130</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Big Screen Adventures</strong></li>
+<li>Has researched <strong>Loknar Class Multi-Mission Vessel</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Set country flag <em>"loknar_2_research_option"</em></li>
+<li>Gain Energy Credits -130</li>
+<li>Add Research Option: Loknar Class Refit</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Loknar Class Refit</li>
+  <li>+0.15 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>loknar_2_research_option</code>, <code>naval_science_researching</code></p>
+
+<h2>Option 19 of 30: Research the Proxima Refit.</h2>
+
+<p>Button text key: <code>STH_science.300.prox2</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"proxima_2_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 130</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Big Screen Adventures</strong></li>
+<li>Has researched <strong>Proxima Class Experimental Battleship</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Set country flag <em>"proxima_2_research_option"</em></li>
+<li>Gain Energy Credits -130</li>
+<li>Add Research Option: Proxima Class Refit Blueprints</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Proxima Class Refit Blueprints</li>
+  <li>+0.15 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>proxima_2_research_option</code></p>
+
+<h2>Option 20 of 30: Research the Spokane Refit.</h2>
+
+<p>Button text key: <code>STH_science.300.spokane</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has researched <strong>Exploration Cruiser Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"spokane_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 130</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Big Screen Adventures</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Gain Energy Credits -130</li>
+<li>Set country flag <em>"spokane_research_option"</em></li>
+<li>Add Research Option: Spokane Class Refit</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Spokane Class Refit</li>
+  <li>+0.15 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>spokane_research_option</code></p>
+
+<h2>Option 21 of 30: Research the Akyazi Class.</h2>
+
+<p>Button text key: <code>STH_science.300.akyazi</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has researched <strong>Border Patrol Scout</strong></li>
+<li><strong>Not:</strong> Country flag <em>"akyazi_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 130</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Big Screen Adventures</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Gain Energy Credits -130</li>
+<li>Set country flag <em>"akyazi_research_option"</em></li>
+<li>Add Research Option: Border Patrol Scout</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Border Patrol Scout</li>
+  <li>+0.2 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>akyazi_research_option</code>, <code>naval_science_researching</code></p>
+
+<h2>Option 22 of 30: Research the Pegasus Refit.</h2>
+
+<p>Button text key: <code>STH_science.300.pegasus</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"pegasus_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 130</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Exploration Cruiser Blueprints</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Gain Energy Credits -130</li>
+<li>Set country flag <em>"pegasus_research_option"</em></li>
+<li>Add Research Option: Pegasus Class Refit</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Pegasus Class Refit</li>
+  <li>+0.45 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>pegasus_research_option</code></p>
+
+<h2>Option 23 of 30: Research the Phoenix Class Science Ship.</h2>
+
+<p>Button text key: <code>STH_science.300.eleos</code></p>
+
+<p><strong>Tooltip:</strong> <em>SS Eleos as seen in ST:PIC S3 refit of the science ship.</em> (key <code>STH_science.300.eleos.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has researched <strong>Mariposas Medical Frontier</strong></li>
+<li>Has researched <strong>Civilian Industries</strong></li>
+<li><strong>Not:</strong> Country flag <em>"eleos_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 140</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>The Next Generation and Beyond</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Set country flag <em>"eleos_research_option"</em></li>
+<li>Gain Energy Credits -140, Unity -100</li>
+<li>Add Research Option: Mariposas Medical Frontier</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Mariposas Medical Frontier</li>
+  <li>+0.33 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>eleos_research_option</code>, <code>naval_science_researching</code></p>
+
+<h2>Option 24 of 30: Research the Typhon Class.</h2>
+
+<p>Button text key: <code>STH_science.300.typ</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has researched <strong>Typhon Class Carrier</strong></li>
+<li>Has adopted tradition <strong>The Next Generation and Beyond</strong></li>
+<li>Has researched <strong>Heavy Escort Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"typhoon_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 140</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>The Next Generation and Beyond</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Set country flag <em>"typhoon_research_option"</em></li>
+<li>Gain Energy Credits -140</li>
+<li>Add Research Option: Typhon Class Carrier</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Typhon Class Carrier</li>
+  <li>+0.2 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>typhoon_research_option</code></p>
+
+<h2>Option 25 of 30: Research the Achilles Class.</h2>
+
+<p>Button text key: <code>STH_science.300.ach</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has researched <strong>Achilles Class Blueprints</strong></li>
+<li>Has adopted tradition <strong>The Next Generation and Beyond</strong></li>
+<li>Has researched <strong>Heavy Escort Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"achilles_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 160</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>The Next Generation and Beyond</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Set country flag <em>"achilles_research_option"</em></li>
+<li>Medium Fixed Energy Cost: <strong>yes</strong></li>
+<li>Add Research Option: Achilles Class Blueprints</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Achilles Class Blueprints</li>
+  <li>+0.65 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>achilles_research_option</code>, <code>naval_science_researching</code></p>
+
+<h2>Option 26 of 30: Research the Vigilant Class Refit.</h2>
+
+<p>Button text key: <code>STH_science.300.vig</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has researched <strong>Vigilant Class Refit</strong></li>
+<li>Has adopted tradition <strong>The Next Generation and Beyond</strong></li>
+<li>Has researched <strong>Heavy Escort Blueprints</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"vigilant_research_option"</em> is set</li>
+  <li>Has researched <strong>Vigilant Class Refit</strong></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 160</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>The Next Generation and Beyond</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Set country flag <em>"vigilant_research_option"</em></li>
+<li>Medium Fixed Energy Cost: <strong>yes</strong></li>
+<li>Add Research Option: Vigilant Class Refit</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Vigilant Class Refit</li>
+  <li>+0.85 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>naval_science_researching</code>, <code>vigilant_research_option</code></p>
+
+<h2>Option 27 of 30: Research the Century &amp; Gagarin Classes.</h2>
+
+<p>Button text key: <code>STH_science.300.cent</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has researched <strong>Century Class Advanced Explorer</strong></li>
+<li>Has adopted tradition <strong>The Next Generation and Beyond</strong></li>
+<li>Has researched <strong>Streamlined Hull Design</strong></li>
+<li><strong>Not:</strong> Country flag <em>"century_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 140</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>The Next Generation and Beyond</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Gain Energy Credits -140</li>
+<li>Set country flag <em>"century_research_option"</em></li>
+<li>Add Research Option: Century Class Advanced Explorer</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Century Class Advanced Explorer</li>
+  <li>+0.2 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>century_research_option</code>, <code>naval_science_researching</code></p>
+
+<h2>Option 28 of 30: Research the Dauntless Class.</h2>
+
+<p>Button text key: <code>STH_science.300.daunt</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has researched <strong>Long Range Slipstream Prototype</strong></li>
+<li>Has adopted tradition <strong>Ships of the Line Traditions Finished</strong></li>
+<li>Has researched <strong>Streamlined Hull Design</strong></li>
+<li><strong>Not:</strong> Country flag <em>"dauntless_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 150</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has adopted tradition <strong>Ships of the Line Traditions Finished</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Gain Energy Credits -150</li>
+<li>Set country flag <em>"dauntless_research_option"</em></li>
+<li>Add Research Option: Long Range Slipstream Prototype</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: Long Range Slipstream Prototype</li>
+  <li>+0.2 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dauntless_research_option</code>, <code>naval_science_researching</code></p>
+
+<h2>Option 29 of 30: Research the Pathfinder, Polaris and Excalibur Class.</h2>
+
+<p>Button text key: <code>STH_science.300.future</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has researched <strong>The Future Generation Ships</strong></li>
+<li>Has researched <strong>Future-Tech Starship Design</strong></li>
+<li><strong>Not:</strong> Country flag <em>"future_research_option"</em> is set</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 200</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has ascension perk <strong>Starfleet Ships of the Line</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"naval_science_researching"</em> (30 days)</li>
+<li>Medium Fixed Energy Cost: <strong>yes</strong></li>
+<li>Set country flag <em>"future_research_option"</em></li>
+<li>Add Research Option: The Future Generation Ships</li>
+<li><strong>Add Tech Progress:</strong><ul>
+  <li>Tech: The Future Generation Ships</li>
+  <li>+0.45 Progress</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>future_research_option</code>, <code>naval_science_researching</code></p>
+
+<h2>Option 30 of 30: Back.</h2>
+
+<p>Button text key: <code>STH_science.10.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_science.10.html">STH_science.10</a></li>
+  <li>Remove country flag <em>"naval_science_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_science.10.html">Starfleet Science and Engineering</a> (<code>STH_science.10</code>)</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"naval_science_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_science.10.html">Starfleet Science and Engineering</a> (<code>STH_science.10</code>) - via option 4 "Research rare or special technologies."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_science.10.html">Starfleet Science and Engineering</a> (<code>STH_science.10</code>) - from option 30</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_science.310.html">Raven Class Science Ship</a> (<code>STH_science.310</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_science.311.html">Xahean Dilithium Manufacturing</a> (<code>STH_science.311</code>) - from option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_science.10.html">Starfleet Science and Engineering</a> (<code>STH_science.10</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_science.300.html">Starfleet Science and Engineering</a> (<code>STH_science.300</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>achilles_research_option</code>, <code>akyazi_research_option</code>, <code>century_research_option</code>, <code>dauntless_research_option</code>, <code>eleos_research_option</code>, <code>farragut_research_option</code>, <code>future_research_option</code>, <code>loknar_2_research_option</code>, <code>loknar_research_option</code>, <code>naval_science_diplomacy_engaged</code>, <code>naval_science_researching</code>, <code>nx_beta_research_option</code>, <code>nx_discovery_research_option</code>, <code>paulstahmets</code>, <code>paulstahmets_spawned</code>, <code>pegasus_research_option</code>, <code>proxima_2_research_option</code>, <code>proxima_research_option</code>, <code>ranger_research_option</code>, <code>shangri_la_research_option</code>, <code>spokane_research_option</code>, <code>stnh_hero_leader</code>, <code>sulphuric_colonisation_allowed</code>, <code>tech_colonize_y_class_allowed</code>, <code>typhoon_research_option</code>, <code>unlocked_breen_weapons</code>, <code>vigilant_research_option</code>, <code>xahean_tech_researching</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

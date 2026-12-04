@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Android Research - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.31.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Android Research</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mission.31</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mission.html">Events &gt; STH_hero_mission</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&amp;selectedEvent=STH_hero_mission.31">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&amp;selectedEvent=STH_hero_mission.31</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mission</code> (faction: generic, category: misc, 26 events)</li>
+<li><strong>Title:</strong> Android Research (text key <code>STH_hero_mission.31.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mission_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Bah, what is it with you [Root.GetName] types always disturbing by work? Argh whilst you are here you may as well know that I have made good progress with my positronic masterpiece and have reached the point where I now need to set the focus of my creation and seeing as you so rudely interrupted me, let me hear what you have to say.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: at least 181</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Years passed: at least 32</li></ul></li></ul></li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader flag <em>"nooniensoong"</em> is set</li></ul></li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li><strong>The planet:</strong><ul>
+    <li>Has Carrier Flag: Nooniensoong Planet Selected</li></ul></li>
+  <li>The leader exists</li>
+  <li><strong>The leader:</strong><ul>
+    <li>Leader flag <em>"nooniensoong"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Focus on incorporating Emotions.</li>
+<li>Focus on imbuing with wonder for humanity.</li>
+<li>Focus on creating a basic model.</li>
+</ol>
+
+<h2>Option 1 of 3: Focus on incorporating Emotions.</h2>
+
+<p>Button text key: <code>STH_hero_mission.31.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"nooniensoong_preference_lore"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.html">STH_hero_mission.32</a> after 2880 days (random delay up to 60 days)</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>More likely (x100)</strong> if Is Evil Earth Empire:</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.html">Lost Contact with Colony</a> (<code>STH_hero_mission.32</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>nooniensoong_preference_lore</code></p>
+
+<h2>Option 2 of 3: Focus on imbuing with wonder for humanity.</h2>
+
+<p>Button text key: <code>STH_hero_mission.31.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"nooniensoong_preference_data"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.html">STH_hero_mission.32</a> after 2880 days (random delay up to 60 days)</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>Blocked</strong> if Is Evil Earth Empire:</li>
+<li><strong>More likely (x1000)</strong> if Canon Mode Activated:</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.html">Lost Contact with Colony</a> (<code>STH_hero_mission.32</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>nooniensoong_preference_data</code></p>
+
+<h2>Option 3 of 3: Focus on creating a basic model.</h2>
+
+<p>Button text key: <code>STH_hero_mission.31.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"nooniensoong_preference_b4"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.html">STH_hero_mission.32</a> after 2880 days (random delay up to 60 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.html">Lost Contact with Colony</a> (<code>STH_hero_mission.32</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>nooniensoong_preference_b4</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.html">Lost Contact with Colony</a> (<code>STH_hero_mission.32</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.31.html">Android Research</a> (<code>STH_hero_mission.31</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.31.html">Android Research</a> (<code>STH_hero_mission.31</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.html">Lost Contact with Colony</a> (<code>STH_hero_mission.32</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>nooniensoong_preference_b4</code>, <code>nooniensoong_preference_data</code>, <code>nooniensoong_preference_lore</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

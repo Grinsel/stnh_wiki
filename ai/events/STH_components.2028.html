@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Refusal to Pay - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_components.2028.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Refusal to Pay</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_components.2028</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-components.html">Events &gt; STH_components</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.2028">https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.2028</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_components</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Refusal to Pay (text key <code>STH_components.2028.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_captured_leader2</code> (<a href="https://www.stnewhorizons.org/pictures/captured_leader_2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_component_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Following the unwillingness of [from.GetName] to pay for [fromfrom.GetHisHer] return, enemy Commander [fromfrom.GetName] remains in our custody. What is to be [fromfrom.GetHisHer] fate?</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Clone a leader:</strong><ul>
+    <li><strong>Target:</strong> fromfrom</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Remember this as target <em>"executed_commander_by"</em></li>
+      <li><em>@root = true</em></li></ul></li></ul></li></ul></li>
+<li><code>event_target:executed_commander_by = true</code></li>
+<li><strong>@Root:</strong><ul>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>yes</strong></li>
+    <li>Executed: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Free housing: more than 0</li>
+    <li><strong>Habitability:</strong><ul>
+      <li>Who: Event Target:GornSpecies</li>
+      <li>Value: more than 0.3</li></ul></li></ul></li>
+  <li>Remember this as target <em>"gornPlanet"</em></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Execute the Prisoner.</li>
+<li>Let them rot.</li>
+<li>Send them to a Prison Camp.</li>
+<li>Give them to the Gorn Infants.</li>
+</ol>
+
+<h2>Option 1 of 4: Execute the Prisoner.</h2>
+
+<p>Button text key: <code>STH_components.2028.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Xenophile</li>
+  <li>Is Pacifist</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 18</code></li>
+  <li><code>min = 250</code></li>
+  <li><code>max = 1500</code></li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: Let them rot.</h2>
+
+<p>Button text key: <code>STH_components.2028.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Xenophobe</li>
+  <li>Is Militarist</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Influence</li>
+  <li><code>value = 6</code></li>
+  <li><code>min = 40</code></li>
+  <li><code>max = 100</code></li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: Send them to a Prison Camp.</h2>
+
+<p>Button text key: <code>STH_components.2028.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain 100 intel on The source</li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Alloys</li>
+  <li><code>value = 6</code></li>
+  <li><code>min = 40</code></li>
+  <li><code>max = 100</code></li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: Give them to the Gorn Infants.</h2>
+
+<p>Button text key: <code>STH_components.2027.gor</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "gornPlanet" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"gorn_empire"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "gornPlanet":</strong><ul>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:GornSpecies</li>
+    <li><code>size = 100</code></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Pop Group Flag: Init Spawn</li>
+      <li>Apply modifier <strong>"Gorn Infant"</strong> for 100 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

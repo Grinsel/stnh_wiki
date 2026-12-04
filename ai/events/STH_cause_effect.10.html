@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Caught in a time loop - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Caught in a time loop</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_cause_effect.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-cause-effect.html">Events &gt; STH_cause_effect</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&amp;selectedEvent=STH_cause_effect.10">https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&amp;selectedEvent=STH_cause_effect.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_cause_effect</code> (faction: generic, category: anomaly, 23 events)</li>
+<li><strong>Title:</strong> Caught in a time loop (text key <code>STH_cause_effect.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>Root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_fedshipDestroyed</code> (<a href="https://www.stnewhorizons.org/pictures/fedshipDestroyed.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_causeEffect.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>An officer reports that something is emerging from the distortion and an unidentified starship emerges. The ship is on a collision course with the [cause_effect_leader.GetName], just a few seconds from impact and the helm still fails to respond. There is no response when the [cause_effect_leader.GetName] hails the other ship. The Captain asks for suggestions. Someone suggests putting the engines into full reverse in a bid to avoid the collision, while the Science Officer alternatively suggests using the tractor beam to alter the ship's trajectory.</p>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Order full reverse.</li>
+<li>Order full reverse once again.</li>
+<li>Order the tractor beam.</li>
+<li>Order full reverse once again.</li>
+</ol>
+
+<h2>Option 1 of 4: Order full reverse.</h2>
+
+<p>Button text key: <code>STH_cause_effect.10.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"STH_CnE_fullreverse_1"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.13.html">STH_cause_effect.13</a></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"STH_CnE_loop_2"</em></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"STH_CnE_fullreverse_2"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.13.html">The Final Loop</a> (<code>STH_cause_effect.13</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_CnE_fullreverse_2</code>, <code>STH_CnE_loop_2</code></p>
+
+<h2>Option 2 of 4: Order full reverse once again.</h2>
+
+<p>Button text key: <code>STH_cause_effect.10.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"STH_CnE_tractor_1"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.11.html">STH_cause_effect.11</a></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"STH_CnE_loop_1"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.11.html">Caught in a time loop</a> (<code>STH_cause_effect.11</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_CnE_loop_1</code></p>
+
+<h2>Option 3 of 4: Order the tractor beam.</h2>
+
+<p>Button text key: <code>STH_cause_effect.10.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"STH_CnE_fullreverse_1"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.11.html">STH_cause_effect.11</a></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"STH_CnE_loop_1"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.11.html">Caught in a time loop</a> (<code>STH_cause_effect.11</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_CnE_loop_1</code></p>
+
+<h2>Option 4 of 4: Order full reverse once again.</h2>
+
+<p>Button text key: <code>STH_cause_effect.10.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"STH_CnE_tractor_1"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.13.html">STH_cause_effect.13</a></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"STH_CnE_loop_2"</em></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"STH_CnE_tractor_2"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.13.html">The Final Loop</a> (<code>STH_cause_effect.13</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_CnE_loop_2</code>, <code>STH_CnE_tractor_2</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.9.html">Caught in a time loop</a> (<code>STH_cause_effect.9</code>) - via option 1 "Proceed..."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.11.html">Caught in a time loop</a> (<code>STH_cause_effect.11</code>) - from option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.13.html">The Final Loop</a> (<code>STH_cause_effect.13</code>) - from option 1, option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 17 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.html">Cause and Effect</a> (<code>STH_cause_effect.4</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.html">Cause and Effect</a> (<code>STH_cause_effect.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.5.html">Cause and Effect</a> (<code>STH_cause_effect.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.6.html">Deja Vu</a> (<code>STH_cause_effect.6</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.7.html">Deja Vu</a> (<code>STH_cause_effect.7</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.8.html">Deja Vu</a> (<code>STH_cause_effect.8</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.9.html">Caught in a time loop</a> (<code>STH_cause_effect.9</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.10.html">Caught in a time loop</a> (<code>STH_cause_effect.10</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>STH_CnE_fullreverse_2</code>, <code>STH_CnE_loop_1</code>, <code>STH_CnE_loop_2</code>, <code>STH_CnE_tractor_2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

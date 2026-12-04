@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[fromfrom.GetName] Captured - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_components.2024.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[fromfrom.GetName] Captured</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_components.2024</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-components.html">Events &gt; STH_components</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.2024">https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.2024</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_components</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> [fromfrom.GetName] Captured (text key <code>grand_archive.9005.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_leader_recruitment_bg_renowned</code> (<a href="https://www.stnewhorizons.org/pictures/leader_recruitment_bg_renowned.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_component_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Our [fromfrom.GetClass] [fromfrom.GetName] has been captured by [from.GetName] during the battle in [fromfromfrom.GetName]. They have demanded ransom in exchange for [fromfrom.GetHisHer] life.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"captured_leader_decision_postponed"</em> is set</li>
+  <li><em>@fromfrom = true</em></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>As previously reported, our Commander [fromfrom.GetName] has been captured by [from.GetName] who are willing to accept payment in exchange for [fromfrom.GetHisHer] life.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"captured_leader_decision_postponed"</em> is set</li>
+<li><em>@fromfrom = true</em></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Pay the ransom.</li>
+<li>We should think about it.</li>
+<li>We will not pay.</li>
+</ol>
+
+<h2>Option 1 of 3: Pay the ransom.</h2>
+
+<p>Button text key: <code>grand_archive.9005.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>[fromfrom.GetName] will be released and return to our ranks.</em> (key <code>grand_archive.9005.a.tt</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Latinum</li>
+  <li>Value: at least 100</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tag: Hire Leader</li>
+<li>Medium Fixed Latinum Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Clone a leader:</strong><ul>
+    <li><strong>Target:</strong> fromfrom</li>
+    <li>Skip Background Generation: <strong>yes</strong></li></ul></li>
+  <li><strong>The source's source:</strong><ul>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>The source:</strong><ul>
+    <li>Medium Fixed Latinum Reward: <strong>yes</strong></li>
+    <li><strong>Create Message:</strong><ul>
+      <li>Type: MESSAGE LEADER RANSOM PAID</li>
+      <li>Localization: We have received a ransom payment from [this.GetName] for the safe return of their Commander [fromfrom.GetName].</li>
+      <li><code>days = 20</code></li>
+      <li><strong>Variable:</strong><ul>
+        <li>Type: Name</li>
+        <li>Localization: COUNTRY</li>
+        <li>Scope: Root</li></ul></li>
+      <li><strong>Variable:</strong><ul>
+        <li>Type: Name</li>
+        <li>Localization: Leader</li>
+        <li>Scope: Root.Fromfrom</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: We should think about it.</h2>
+
+<p>Button text key: <code>grand_archive.9005.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"captured_leader_decision_postponed"</em> is set</li>
+  <li><em>@fromfrom = true</em></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"captured_leader_decision_postponed"</em></li>
+<li><em>@fromfrom = true</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2024.html">STH_components.2024</a> after 180 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2024.html">[fromfrom.GetName] Captured</a> (<code>STH_components.2024</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>captured_leader_decision_postponed</code></p>
+
+<h2>Option 3 of 3: We will not pay.</h2>
+
+<p>Button text key: <code>grand_archive.9005.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tag: Dismiss Leader</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2026.html">STH_components.2026</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2026.html">Walk the Plank</a> (<code>STH_components.2026</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2024.html">[fromfrom.GetName] Captured</a> (<code>STH_components.2024</code>) - via option 2 "We should think about it."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2024.html">[fromfrom.GetName] Captured</a> (<code>STH_components.2024</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2026.html">Walk the Plank</a> (<code>STH_components.2026</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2029.html">[fromfrom.GetName] Captured</a> (<code>STH_components.2029</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2029.html">[fromfrom.GetName] Captured</a> (<code>STH_components.2029</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2026.html">Walk the Plank</a> (<code>STH_components.2026</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2027.html">[fromfrom.GetName] Captured</a> (<code>STH_components.2027</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2024.html">[fromfrom.GetName] Captured</a> (<code>STH_components.2024</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>captured_leader_decision_postponed</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

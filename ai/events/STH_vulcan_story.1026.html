@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[Root.GetSpeciesName] Reformation - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1026.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[Root.GetSpeciesName] Reformation</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_vulcan_story.1026</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-vulcan-story.html">Events &gt; STH_vulcan_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&amp;selectedEvent=STH_vulcan_story.1026">https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&amp;selectedEvent=STH_vulcan_story.1026</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_vulcan_story</code> (faction: vulcan, category: story, 70 events)</li>
+<li><strong>Title:</strong> [Root.GetSpeciesName] Reformation (text key <code>STH_vulcan_story.1026.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationVulcan</code> (<a href="https://www.stnewhorizons.org/pictures/federationVulcan.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_vulcan_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>With the Kir'Shara revealed to the public, the teachings of Surak are no longer mired in assumption and the vagaries of oral tradition. The Syrrannite movement is shown to be an accurate representation of Surak's beliefs.</p>
+
+<p>As this new reality is absorbed, Syrrannites old and new sweep into power.</p>
+
+<p>Reflecting the broader changes to [Root.GetSpeciesName] culture that are about to take place, the [Root.GetName] will be reformed into the Confederacy of Surak.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a Vulcan story empire</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>STH_vulcan_story.1026.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Add Relic: Kir'Shara</li>
+  <li>Remove country flag <em>"syrrannite_crisis"</em></li>
+  <li>Rename to <strong>"Confederacy of Surak"</strong></li>
+  <li><strong>Change government:</strong><ul>
+    <li>Authority: Democratic</li>
+    <li><strong>Civics:</strong><ul>
+      <li>Civic: Kir'Shara</li>
+      <li>Civic: Efficient Bureaucracy</li></ul></li></ul></li>
+  <li>Clear Ethos: <strong>yes</strong></li>
+  <li>Country Add Ethic: Pacifist</li>
+  <li>Country Add Ethic: Spiritualist</li>
+  <li>Country Add Ethic: Xenophile</li>
+  <li>Remove country flag <em>"vulcan_high_command"</em></li>
+  <li>Set country flag <em>"confederacy_of_surak"</em></li>
+  <li>Remember this globally as target <em>"vulcanCountry"</em></li>
+  <li><strong>Change Country Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Vulcan.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: Circle.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>customcolor2018</li>
+      <li>customcolor1501</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Country flag <em>"syrranniteBaseAttacked"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Random Ruler</li>
+      <li>Species: Event Target:VulcanSpecies</li>
+      <li>Name: T'Pau</li>
+      <li>+3 Skill</li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li>Set Gender: Female</li>
+      <li>Remember this as target <em>"surakLeader"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Random Ruler</li>
+      <li>Species: Event Target:VulcanSpecies</li>
+      <li>Name: Syrran</li>
+      <li>+3 Skill</li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li>Set Gender: Male</li>
+      <li>Remember this as target <em>"surakLeader"</em></li></ul></li></ul></li>
+  <li>Assign leader: Target "surakLeader"</li>
+  <li><strong>Every Relation:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1027.html">STH_vulcan_story.1027</a> after 3 days</li></ul></li>
+  <li><strong>Every Relation:</strong><ul>
+    <li>End Rivalry: Root</li>
+    <li><strong>The root scope:</strong><ul>
+      <li>End Rivalry: Prev</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Special Project: Send in Strike Team</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Abort Special Project:</strong><ul>
+      <li>Type: Send in Strike Team</li></ul></li></ul></li>
+  <li>Remove country flag <em>"andor_weytahn_hostage"</em></li>
+  <li>Remove country flag <em>"andor_weytahn_help_rejected"</em></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"kir_shara_andorian_empire"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "kir shara andorian empire" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Kir Shara Andorian Empire</li>
+      <li>Modifier: Old grievances</li></ul></li>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Kir Shara Andorian Empire</li>
+      <li>Modifier: The 2050 Territorial Compromise Treaty</li></ul></li>
+    <li>Apply opinion modifier <em>"territorial_compromise_treaty"</em> towards Target "kir shara andorian empire"</li>
+    <li><strong>Add Trust:</strong><ul>
+      <li><code>amount = 35</code></li>
+      <li>Who: Event Target:Kir Shara Andorian Empire</li></ul></li>
+    <li><strong>Target "kir shara andorian empire":</strong><ul>
+      <li>Remove country flag <em>"andor_weytahn_claimed"</em></li>
+      <li><strong>Remove Opinion Modifier:</strong><ul>
+        <li>Who: Root</li>
+        <li>Modifier: Old grievances</li></ul></li>
+      <li><strong>Remove Opinion Modifier:</strong><ul>
+        <li>Who: Root</li>
+        <li>Modifier: The 2050 Territorial Compromise Treaty</li></ul></li>
+      <li>Apply opinion modifier <em>"territorial_compromise_treaty"</em> towards The root scope</li>
+      <li><strong>Add Trust:</strong><ul>
+        <li><code>amount = 35</code></li>
+        <li>Who: Root</li></ul></li></ul></li>
+    <li><strong>Random Galaxy Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Carrier Flag: Planet Weytahn</li></ul></li>
+      <li>Remove modifier <strong>"Andorian Siege of Weytahn"</strong></li>
+      <li><strong>The star system:</strong><ul>
+        <li><strong>Remove Claims:</strong><ul>
+          <li>Who: Event Target:Kir Shara Andorian Empire</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1027.html">[From.GetSpeciesName] Reformation</a> (<code>STH_vulcan_story.1027</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>confederacy_of_surak</code></p>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1021.html">Syrrannite Protests</a> (<code>STH_vulcan_story.1021</code>) - via option 3 "Reveal the Kir'Shara."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1029.html">Kir'Shara</a> (<code>STH_vulcan_story.1029</code>) - via option 3 "Reveal the Kir'Shara."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1056.html">Syrrannite Protests</a> (<code>STH_vulcan_story.1056</code>) - via option 3 "Reveal the Kir'Shara."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1027.html">[From.GetSpeciesName] Reformation</a> (<code>STH_vulcan_story.1027</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 49 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1000.html">Embassy Bombing</a> (<code>STH_vulcan_story.1000</code>); this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1000.html">Embassy Bombing</a> (<code>STH_vulcan_story.1000</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1001.html">Embassy Bombing</a> (<code>STH_vulcan_story.1001</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1050.html">Embassy Bombing</a> (<code>STH_vulcan_story.1050</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1052.html">Syrrannite Protests</a> (<code>STH_vulcan_story.1052</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1053.html">Syrrannite Protests</a> (<code>STH_vulcan_story.1053</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1055.html">Syrrannite Protests</a> (<code>STH_vulcan_story.1055</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1056.html">Syrrannite Protests</a> (<code>STH_vulcan_story.1056</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1026.html">[Root.GetSpeciesName] Reformation</a> (<code>STH_vulcan_story.1026</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>confederacy_of_surak</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

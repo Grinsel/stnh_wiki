@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Intelligence Oversight Committee - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Intelligence Oversight Committee</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_espionage_mechanic.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.html">Events &gt; STH_espionage_mechanic</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&amp;selectedEvent=STH_espionage_mechanic.2">https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&amp;selectedEvent=STH_espionage_mechanic.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_espionage_mechanic</code> (faction: generic, category: misc, 61 events)</li>
+<li><strong>Title:</strong> Intelligence Oversight Committee (text key <code>STH_espionage_mechanic.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_espionage_mechanic.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>[Root.GetRulerTitle] [Root.Leader.GetName] has formally opened this year's session of the Intelligence Oversight Committee.</p>
+
+<p>While the day to day operations are generally kept outside the review of [Root.GetSpeciesAdj] politicians, the [Root.GetRulerTitle] has by law and tradition the sole authority to set the strategic objectives.</p>
+
+<p>With the Chairs of the various Subcommittees and the Minister of War, [Root.Leader.GetName] sets out [Root.Leader.GetHerHis] agenda for the next few years.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has Tal Shiar: <strong>yes</strong></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>[Root.GetRulerTitle] [Root.Leader.GetName] commences the year's session of the Intelligence Operations Review.</p>
+
+<p>While the day to day operations are generally kept outside the review of the Central Command, the [Root.GetRulerTitle] has by law the sole authority to set the strategic objectives.</p>
+
+<p>With the heads of the various departments and two senior Legates, [Root.Leader.GetName] sets out [Root.Leader.GetHerHis] agenda for the next few years.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has Obsidian Order: <strong>yes</strong></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>[Root.GetRulerTitle] [Root.Leader.GetName] has formally opened this year's session of the Intelligence Oversight Committee.</p>
+
+<p>While day to day operations are generally kept outside the review of [Root.GetSpeciesAdj] politicians, the [Root.GetRulerTitle] has by law the sole authority to set the Intelligence's strategic objectives.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has Generic Espionage: <strong>yes</strong></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Espionage Mechanics: <strong>yes</strong></li>
+<li><strong>Not:</strong> Has policy: <em>"twoyearly_OFF"</em></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"recent_espionage_mechanic"</em> (600 days)</li>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"countryRuler"</em></li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Assassinate foreign leadership.</li>
+<li>Domestic Suppression.</li>
+<li>Tal Shiar Operative Missions.</li>
+<li>Secret Agency recruitment.</li>
+<li>End committee session.</li>
+</ol>
+
+<h2>Option 1 of 5: Assassinate foreign leadership.</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.2.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.html">STH_espionage_mechanic.9</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.9</code>)</li>
+</ul>
+
+<h2>Option 2 of 5: Domestic Suppression.</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.2.g</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.30.html">STH_espionage_mechanic.30</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.30.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.30</code>)</li>
+</ul>
+
+<h2>Option 3 of 5: Tal Shiar Operative Missions.</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.2.h</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: more than 50</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Years passed: more than 5</li></ul></li></ul></li>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Has trait <strong>Tal Shiar Operative</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.50.html">STH_espionage_mechanic.50</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.50.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.50</code>)</li>
+</ul>
+
+<h2>Option 4 of 5: Secret Agency recruitment.</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.2.i</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Has Total Skill: at least 4</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has trait <strong>Tal Shiar Operative</strong></li>
+    <li>Has trait <strong>Zhat Vash Operative</strong></li>
+    <li>Has trait <strong>Candidate to join the Zhat Vash</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1002.html">STH_admonition.1002</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1002.html">Intelligence Oversight Committee</a> (<code>STH_admonition.1002</code>)</li>
+</ul>
+
+<h2>Option 5 of 5: End committee session.</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.2.f</code></p>
+
+<h2>Triggered By (9)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1002.html">Intelligence Oversight Committee</a> (<code>STH_admonition.1002</code>) - via option 3 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1003.html">Tal Shiar Recruitment Candidate</a> (<code>STH_admonition.1003</code>) - via option 2 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1006.html">Zhat Vash recruitment candidate</a> (<code>STH_admonition.1006</code>) - via option 2 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.3.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.3</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.5.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.5</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.7.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.7</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.9</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.30.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.30</code>) - via option 4 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.50.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.50</code>) - via option 2 "Back."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1002.html">Intelligence Oversight Committee</a> (<code>STH_admonition.1002</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.9</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.30.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.30</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.50.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.50</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 41 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1902.html">Intelligence Oversight Committee</a> (<code>STH_operation.1902</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1902.html">Intelligence Oversight Committee</a> (<code>STH_operation.1902</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.10.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.9</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.2</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_espionage_mechanic</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

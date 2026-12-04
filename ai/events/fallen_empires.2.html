@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[From.GetName] assassinate [Root.GetRulerTitle]! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/fallen_empires.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[From.GetName] assassinate [Root.GetRulerTitle]!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>fallen_empires.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/fallen-empires.html">Events &gt; fallen_empires</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=fallen_empires&amp;selectedEvent=fallen_empires.2">https://www.stnewhorizons.org/events.html?namespace=fallen_empires&amp;selectedEvent=fallen_empires.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>fallen_empires</code> (faction: generic, category: misc, 12 events)</li>
+<li><strong>Title:</strong> [From.GetName] assassinate [Root.GetRulerTitle]! (text key <code>fallen_empires.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_fallen_empire</code> (<a href="https://www.stnewhorizons.org/pictures/fallen_empire.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>fallen_empire_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As if to punish us for not only warring with the Stagnant Ascendancy of the [From.GetName] but for then accepting defeat, [From.GetAdj] agents appeared by [Root.GetRulerTitle] [rulername.GetName]'s side after the peace negotiations concluded.</p>
+
+<p>They dispatched our [Root.GetRulerTitle] with unseen weaponry and practiced brutality before melting away as if they were never there.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Is a Fallen Empire</li>
+  <li><strong>Not:</strong> Has authority type <strong>Machine Intelligence</strong></li></ul></li>
+<li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Ruler:</strong><ul>
+  <li>Remember this as target <em>"rulername"</em></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Ruler: <strong>yes</strong></li>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>We are defeated and humiliated, but will rise again.</li>
+</ol>
+
+<h2>Option 1 of 1: We are defeated and humiliated, but will rise again.</h2>
+
+<p>Button text key: <code>fallen_empires.2.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>[Root.GetRulerTitle] [rulername.GetName] dies.</em> (key <code>fallen_empires.2.a.tooltip</code>)</p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_war_lost</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

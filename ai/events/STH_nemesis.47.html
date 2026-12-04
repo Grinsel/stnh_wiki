@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Nemesis - Battle at [nemesis_battle.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_nemesis.47.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Nemesis - Battle at [nemesis_battle.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_nemesis.47</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.html">Events &gt; STH_nemesis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&amp;selectedEvent=STH_nemesis.47">https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&amp;selectedEvent=STH_nemesis.47</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_nemesis</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Nemesis - Battle at [nemesis_battle.GetName] (text key <code>STH_nemesis.47.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_nemesisBattle</code> (<a href="https://www.stnewhorizons.org/pictures/nemesisBattle.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_nemesis_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As [nemesis_ship.GetName] approaches the coordinates at [nemesis_battle.GetName] the astrometrical display flickers ominously, seeking clarity on the situation the communications officer explains that they are approaching a naturally occuring sensor blind spot and that should clear shortly. Spotting the danger quickly [nemesis_leader.GetName] calls out for Red Alert, shortly before torpedoes hammer into the ships hull. The Scimitar has tracked them and having had the chance to call for backup whilst the CO was rescued bears down on the [Root.GetName] vessels weapons raised and ready to destroy all that stand in its way.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"nemesis_battle_flag"</em></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Nemesis Battle</li></ul></li>
+  <li>Remember this as target <em>"nemesis_battle"</em></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"nemesis_ship"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"nemesis_ship"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li><strong>Owner Species:</strong><ul>
+    <li>Remember this as target <em>"remanrebelSpecies"</em></li></ul></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Shinzon'S Rebellion</li>
+  <li>Ship Prefix: IRW</li>
+  <li>Type: Pirate</li>
+  <li>Species: Event Target:RemanrebelSpecies</li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Romulan1.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: Circle.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>green</li>
+      <li>black</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set country flag <em>"sth_event_country"</em></li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Set country flag <em>"reman_rebellion_country"</em></li>
+  <li>Remember this globally as target <em>"reman_rebellion_country"</em></li>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li></ul></li>
+  <li>Establish Communications No Message: Root.Owner</li>
+  <li><strong>Copy Techs From:</strong><ul>
+    <li><strong>Target:</strong> event_target:romulan_star_empire</li></ul></li>
+  <li>Add Global Ship Design: Reman Scimitar</li></ul></li>
+<li>Spawn Scimitar Fleet 1: <strong>yes</strong></li>
+<li>Spawn Scimitar Fleet 2: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Battle Stations.</li>
+</ol>
+
+<h2>Option 1 of 1: Battle Stations.</h2>
+
+<p>Button text key: <code>STH_nemesis.47.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.49.html">STH_nemesis.49</a> after 2 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.49.html">Romulan Backup arrives</a> (<code>STH_nemesis.49</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.43.html"><code>STH_nemesis.43</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.49.html">Romulan Backup arrives</a> (<code>STH_nemesis.49</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.43.html"><code>STH_nemesis.43</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.43.html"><code>STH_nemesis.43</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.47.html">Nemesis - Battle at [nemesis_battle.GetName]</a> (<code>STH_nemesis.47</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.48.html">Nemesis - Battle at [nemesis_battle.GetName]</a> (<code>STH_nemesis.48</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.49.html">Romulan Backup arrives</a> (<code>STH_nemesis.49</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>nemesis_battle_flag</code>, <code>reman_rebellion_country</code>, <code>sth_event_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

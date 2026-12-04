@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Entry Refused - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3204.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Entry Refused</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3204</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3204">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3204</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Entry Refused (text key <code>STH_galactic_features.3204.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_party_reject</code> (<a href="https://www.stnewhorizons.org/pictures/party_reject.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>At arriving at the front door of the venue, [party_leader_2.GetName] is greated by a dower looking bouncer, who checks a list and shakes their head refusing access to the venue. Despite several exclamations asking if they knew who [party_leader_2.GetSheHe] was, [party_leader_2.GetName] is forced to reluctantly give up.</p>
+
+<p>Before they can return to their ship the first officer suggests they look for a local venue to try and salvage the night.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Set leader flag <em>"party_leader_2"</em></li>
+  <li>Remember this as target <em>"party_leader_2"</em></li>
+  <li>-10 Add Experience</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Look for another venue.</li>
+<li>Return to the ship.</li>
+</ol>
+
+<h2>Option 1 of 2: Look for another venue.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3204.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remove leader flag <em>"party_leader_1"</em></li>
+  <li><strong>Add Timed Trait:</strong><ul>
+    <li>Trait: Stressed</li>
+    <li><code>days = 360</code></li></ul></li>
+  <li>-20 Add Experience</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Return to the ship.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3204.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3205.html">STH_galactic_features.3205</a> after 2 days</li></ul></li>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3206.html">STH_galactic_features.3206</a> after 2 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3205.html">A good night after all</a> (<code>STH_galactic_features.3205</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3206.html">A disappointing night</a> (<code>STH_galactic_features.3206</code>)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3205.html">A good night after all</a> (<code>STH_galactic_features.3205</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3206.html">A disappointing night</a> (<code>STH_galactic_features.3206</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3201.html">Command Level Social</a> (<code>STH_galactic_features.3201</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3201.html">Command Level Social</a> (<code>STH_galactic_features.3201</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3210.html">A celebration to remember</a> (<code>STH_galactic_features.3210</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3213.html"><code>STH_galactic_features.3213</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3205.html">A good night after all</a> (<code>STH_galactic_features.3205</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3206.html">A disappointing night</a> (<code>STH_galactic_features.3206</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3207.html">Time to Party</a> (<code>STH_galactic_features.3207</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3203.html">Time to Party</a> (<code>STH_galactic_features.3203</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3204.html">Entry Refused</a> (<code>STH_galactic_features.3204</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>party_leader_2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

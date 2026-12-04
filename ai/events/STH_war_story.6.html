@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ambush - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_war_story.6.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ambush</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_war_story.6</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-war-story.html">Events &gt; STH_war_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_war_story&amp;selectedEvent=STH_war_story.6">https://www.stnewhorizons.org/events.html?namespace=STH_war_story&amp;selectedEvent=STH_war_story.6</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_war_story</code> (faction: generic, category: story, 88 events)</li>
+<li><strong>Title:</strong> Ambush (text key <code>STH_war_story.6.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulan_earth_war1</code> (<a href="https://www.stnewhorizons.org/pictures/romulan_earth_war_1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_war_story_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>As our fleet reaches our damaged vessel, which has clearly taken a significant amount of damage from the attack, sensors pick up another fleet inbound with weapons hot.</p>
+
+<p>The vessels appear to be Vulcan in design... why would the Vulcan's be attacking us?</p>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>As our fleet reaches our damaged vessel, which has clearly taken a significant amount of damage from the attack, sensors pick up another fleet inbound with weapons hot.</p>
+
+<p>The vessels appear to be Vulcan in design... It appears our military experts were right not to trust those green-blooded cowards after all!</p>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>As our fleet reaches our damaged vessel, which has clearly taken a significant amount of damage from the attack, sensors pick up another fleet inbound with weapons hot.</p>
+
+<p>The vessels appear to from the Andorian Empire, those fools appear to be attacking us without reason!</p>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>As our fleet reaches our damaged vessel, which has clearly taken a significant amount of damage from the attack, sensors pick up another fleet inbound with weapons hot.</p>
+
+<p>The vessels appear to be from the United Earth... this is a most illogical move.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"rom_earth_war_unity_ship_1"</em> is set</li></ul></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Set Event Locked: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>What is happening?</li>
+</ol>
+
+<h2>Option 1 of 1: What is happening?</h2>
+
+<p>Button text key: <code>STH_war_story.6.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: Vulcan High Command</li>
+    <li>Ship Prefix: VSS</li>
+    <li>Type: Pirate</li>
+    <li>Auto Delete: <strong>no</strong></li>
+    <li>Species: Event Target:VulcanSpecies</li>
+    <li><strong>Flag:</strong><ul>
+      <li><strong>Icon:</strong><ul>
+        <li>Category: Trek</li>
+        <li>File: Vulcan2.Dds</li></ul></li>
+      <li><strong>Background:</strong><ul>
+        <li>Category: Backgrounds</li>
+        <li>File: 00 Solid.Dds</li></ul></li>
+      <li><strong>Colors:</strong><ul>
+        <li>customcolor1798</li>
+        <li>customcolor1798</li>
+        <li>null</li>
+        <li>null</li></ul></li></ul></li>
+    <li><strong>Ethos:</strong><ul>
+      <li>Ethic: Militarist</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set country flag <em>"romulan_fake_vulcan"</em></li>
+      <li>Set country flag <em>"sth_event_country"</em></li>
+      <li>Remember this globally as target <em>"romulan_fake_vulcan"</em></li>
+      <li><strong>Set Faction Hostility:</strong><ul>
+        <li>Become hostile towards yes</li></ul></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li>Name:</li>
+        <li><strong>Settings:</strong><ul>
+          <li>Can Upgrade: <strong>no</strong></li>
+          <li>Can Change Composition: <strong>no</strong></li></ul></li>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: Target "romulan fake vulcan"</li>
+          <li>Set Location: Event Target:Rom Earth War Unity Ship 1</li>
+          <li>Set fleet flag <em>"romulan_fake_vulcan_fleet"</em></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: VSS T'Rukh</li>
+            <li>Design: VSS Seleya</li>
+            <li>Graphical Culture: Hero Ships 01</li>
+            <li>Prefix: <strong>no</strong></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Apply modifier <strong>"ENT"</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"vulcan_high_command"</em> is set OR Country flag <em>"confederacy_of_surak"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: United Earth</li>
+    <li>Ship Prefix: USS</li>
+    <li>Type: Pirate</li>
+    <li>Auto Delete: <strong>no</strong></li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li><strong>Flag:</strong><ul>
+      <li><strong>Icon:</strong><ul>
+        <li>Category: Human</li>
+        <li>File: Flag Human 9.Dds</li></ul></li>
+      <li><strong>Background:</strong><ul>
+        <li>Category: Backgrounds</li>
+        <li>File: 00 Solid.Dds</li></ul></li>
+      <li><strong>Colors:</strong><ul>
+        <li>blue</li>
+        <li>blue</li>
+        <li>null</li>
+        <li>null</li></ul></li></ul></li>
+    <li><strong>Ethos:</strong><ul>
+      <li>Ethic: Militarist</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set country flag <em>"romulan_fake_earth"</em></li>
+      <li>Remember this globally as target <em>"romulan_fake_earth"</em></li>
+      <li>Set country flag <em>"sth_event_country"</em></li>
+      <li><strong>Set Faction Hostility:</strong><ul>
+        <li>Become hostile towards yes</li></ul></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li>Name:</li>
+        <li><strong>Settings:</strong><ul>
+          <li>Can Upgrade: <strong>no</strong></li>
+          <li>Can Change Composition: <strong>no</strong></li></ul></li>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: Target "romulan fake earth"</li>
+          <li>Set Location: Event Target:Rom Earth War Unity Ship 1</li>
+          <li>Set fleet flag <em>"romulan_fake_earth_fleet"</em></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: NX 01</li>
+            <li>Design: NX Class</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"tellarian_technocracy"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: Andorian Empire</li>
+    <li>Ship Prefix: IGS</li>
+    <li>Type: Pirate</li>
+    <li>Auto Delete: <strong>no</strong></li>
+    <li>Species: Event Target:Andor</li>
+    <li><strong>Flag:</strong><ul>
+      <li><strong>Icon:</strong><ul>
+        <li>Category: Trek</li>
+        <li>File: Andorian.Dds</li></ul></li>
+      <li><strong>Background:</strong><ul>
+        <li>Category: Backgrounds</li>
+        <li>File: 00 Solid.Dds</li></ul></li>
+      <li><strong>Colors:</strong><ul>
+        <li>customcolor1481</li>
+        <li>customcolor1181</li>
+        <li>null</li>
+        <li>null</li></ul></li></ul></li>
+    <li><strong>Ethos:</strong><ul>
+      <li>Ethic: Militarist</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set country flag <em>"romulan_fake_andorian"</em></li>
+      <li>Remember this globally as target <em>"romulan_fake_andorian"</em></li>
+      <li>Set country flag <em>"sth_event_country"</em></li>
+      <li><strong>Set Faction Hostility:</strong><ul>
+        <li>Become hostile towards yes</li></ul></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li>Name:</li>
+        <li><strong>Settings:</strong><ul>
+          <li>Can Upgrade: <strong>no</strong></li>
+          <li>Can Change Composition: <strong>no</strong></li></ul></li>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: Target "romulan fake andorian"</li>
+          <li>Set Location: Event Target:Rom Earth War Unity Ship 1</li>
+          <li>Set fleet flag <em>"romulan_fake_andorian_fleet"</em></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: IGS Kumari</li>
+            <li>Design: IGS Kumari</li>
+            <li>Graphical Culture: Hero Ships 01</li>
+            <li>Prefix: <strong>no</strong></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Apply modifier <strong>"ENT"</strong></li></ul></li></ul></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: IGS Rashmi</li>
+            <li>Design: IGS Kumari</li>
+            <li>Graphical Culture: Hero Ships 01</li>
+            <li>Prefix: <strong>no</strong></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Apply modifier <strong>"ENT"</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>romulan_fake_andorian</code>, <code>romulan_fake_andorian_fleet</code>, <code>romulan_fake_earth</code>, <code>romulan_fake_earth_fleet</code>, <code>romulan_fake_vulcan</code>, <code>romulan_fake_vulcan_fleet</code>, <code>sth_event_country</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>romulan_fake_andorian</code>, <code>romulan_fake_andorian_fleet</code>, <code>romulan_fake_earth</code>, <code>romulan_fake_earth_fleet</code>, <code>romulan_fake_vulcan</code>, <code>romulan_fake_vulcan_fleet</code>, <code>sth_event_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

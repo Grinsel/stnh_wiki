@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Death of [From.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_onaction.900.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Death of [From.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_onaction.900</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-onaction.html">Events &gt; STH_onaction</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_onaction&amp;selectedEvent=STH_onaction.900">https://www.stnewhorizons.org/events.html?namespace=STH_onaction&amp;selectedEvent=STH_onaction.900</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_onaction</code> (faction: generic, category: misc, 65 events)</li>
+<li><strong>Title:</strong> Death of [From.GetName] (text key <code>STH_onaction.900.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_leaderDeathKlingon</code> (<a href="https://www.stnewhorizons.org/pictures/leaderDeathKlingon.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_onaction_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The recent death of the noted leader [leaderTarget.GetName] has been felt across the [Root.GetName].</p>
+
+<p>Many in the [Root.GetSpeciesAdj] community feel that [leaderTarget.GetName]'s accomplishments were so great that renaming a starship in memory is an appropriate sign of respect.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Has Active Tradition: Force of Character</li>
+<li>Is a normal country</li>
+<li>Is not an Assimilator</li>
+<li>Is Changeling Empire: <strong>no</strong></li>
+<li>Is Undine Empire: <strong>no</strong></li>
+<li>FROM exists</li>
+<li><strong>FROM:</strong><ul>
+  <li>Has Base Skill: more than 4</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Leader flag <em>"silentDeath"</em> is set</li>
+    <li>Leader flag <em>"career_decision_complete"</em> is set</li>
+    <li>Leader flag <em>"considering_retirement"</em> is set</li>
+    <li>Leader flag <em>"trill_host_joined"</em> is set</li>
+    <li>Has trait <strong>Trill Symbiont</strong></li></ul></li></ul></li>
+<li><strong>For any owned ship where:</strong><ul>
+  <li>Ship class is <strong>Military Ship</strong></li>
+  <li><strong>Not:</strong> Ship flag <em>"renamedInHonour"</em> is set</li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Is Alliance Fleet: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Clone a leader:</strong><ul>
+  <li><strong>Target:</strong> FROM</li>
+  <li>+1 Skill</li>
+  <li><strong>Effect:</strong><ul>
+    <li>Remember this as target <em>"leaderTarget"</em></li>
+    <li>Recruitable: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Ship flag <em>"renamedInHonour"</em> is set</li>
+      <li>Ship flag <em>"hero_ship"</em> is set</li></ul></li>
+    <li><strong>The fleet:</strong><ul>
+      <li>Is Alliance Fleet: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 0</code></li>
+      <li>Ship flag <em>"hero_ship"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 0</code></li>
+      <li>Ship flag <em>"legend_ship"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 100</code></li>
+      <li>Is Small Ship Size: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 1000</code></li>
+      <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10000</code></li>
+      <li>Is Large Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Remember this as target <em>"shipCandidate1"</em></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Ship flag <em>"renamedInHonour"</em> is set</li>
+      <li>Ship flag <em>"hero_ship"</em> is set</li>
+      <li>Is the same as Target "shipCandidate1"</li></ul></li>
+    <li><strong>The fleet:</strong><ul>
+      <li>Is Alliance Fleet: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 0</code></li>
+      <li>Ship flag <em>"hero_ship"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 0</code></li>
+      <li>Ship flag <em>"legend_ship"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 100</code></li>
+      <li>Is Small Ship Size: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 1000</code></li>
+      <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10000</code></li>
+      <li>Is Large Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Remember this as target <em>"shipCandidate2"</em></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Ship flag <em>"renamedInHonour"</em> is set</li>
+      <li>Ship flag <em>"hero_ship"</em> is set</li>
+      <li>Is the same as Target "shipCandidate1"</li>
+      <li>Is the same as Target "shipCandidate2"</li></ul></li>
+    <li><strong>The fleet:</strong><ul>
+      <li>Is Alliance Fleet: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 0</code></li>
+      <li>Ship flag <em>"hero_ship"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 0</code></li>
+      <li>Ship flag <em>"legend_ship"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 100</code></li>
+      <li>Is Small Ship Size: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 1000</code></li>
+      <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10000</code></li>
+      <li>Is Large Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Remember this as target <em>"shipCandidate3"</em></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Re-register the [shipCandidate1.GetName] in [leaderTarget.GetName]'s memory.</li>
+<li>Re-register the [shipCandidate2.GetName] in [leaderTarget.GetName]'s memory.</li>
+<li>Re-register the [shipCandidate3.GetName] in [leaderTarget.GetName]'s memory.</li>
+<li>There are other ways to honour [leaderTarget.GetName].</li>
+</ol>
+
+<h2>Option 1 of 4: Re-register the [shipCandidate1.GetName] in [leaderTarget.GetName]'s memory.</h2>
+
+<p>Button text key: <code>STH_onaction.900.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "shipCandidate1" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "shipCandidate1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The root scope</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Construction Ship</li>
+        <li><strong>Effect:</strong><ul>
+          <li><strong>Rename:</strong><ul>
+            <li>Key: [This.GetName][leaderTarget.GetName]</li>
+            <li>Variable String: [This.GetName]</li>
+            <li>Variable String: [LeaderTarget.GetName]</li></ul></li>
+          <li>Remember this as target <em>"shipTarget"</em></li></ul></li></ul></li>
+      <li>Set Location: Root.Capital Scope</li></ul></li></ul></li>
+  <li><strong>Target "shipCandidate1":</strong><ul>
+    <li>Set ship flag <em>"renamedInHonour"</em></li>
+    <li>Rename to <strong>"Event Target:ShipTarget"</strong></li>
+    <li>Apply modifier <strong>"Dedicated Named Vessel"</strong> for -1 days</li>
+    <li><strong>Target "shipTarget":</strong><ul>
+      <li>Delete Ship: This</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>renamedInHonour</code></p>
+
+<h2>Option 2 of 4: Re-register the [shipCandidate2.GetName] in [leaderTarget.GetName]'s memory.</h2>
+
+<p>Button text key: <code>STH_onaction.900.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "shipCandidate2" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "shipCandidate2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The root scope</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Construction Ship</li>
+        <li><strong>Effect:</strong><ul>
+          <li><strong>Rename:</strong><ul>
+            <li>Key: [This.GetName][leaderTarget.GetName]</li>
+            <li>Variable String: [This.GetName]</li>
+            <li>Variable String: [LeaderTarget.GetName]</li></ul></li>
+          <li>Remember this as target <em>"shipTarget"</em></li></ul></li></ul></li>
+      <li>Set Location: Root.Capital Scope</li></ul></li></ul></li>
+  <li><strong>Target "shipCandidate2":</strong><ul>
+    <li>Set ship flag <em>"renamedInHonour"</em></li>
+    <li>Rename to <strong>"Event Target:ShipTarget"</strong></li>
+    <li>Apply modifier <strong>"Dedicated Named Vessel"</strong> for -1 days</li>
+    <li><strong>Target "shipTarget":</strong><ul>
+      <li>Delete Ship: This</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>renamedInHonour</code></p>
+
+<h2>Option 3 of 4: Re-register the [shipCandidate3.GetName] in [leaderTarget.GetName]'s memory.</h2>
+
+<p>Button text key: <code>STH_onaction.900.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "shipCandidate3" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "shipCandidate3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The root scope</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Construction Ship</li>
+        <li><strong>Effect:</strong><ul>
+          <li><strong>Rename:</strong><ul>
+            <li>Key: [This.GetName][leaderTarget.GetName]</li>
+            <li>Variable String: [This.GetName]</li>
+            <li>Variable String: [LeaderTarget.GetName]</li></ul></li>
+          <li>Remember this as target <em>"shipTarget"</em></li></ul></li></ul></li>
+      <li>Set Location: Root.Capital Scope</li></ul></li></ul></li>
+  <li><strong>Target "shipCandidate3":</strong><ul>
+    <li>Set ship flag <em>"renamedInHonour"</em></li>
+    <li>Rename to <strong>"Event Target:ShipTarget"</strong></li>
+    <li>Apply modifier <strong>"Dedicated Named Vessel"</strong> for -1 days</li>
+    <li><strong>Target "shipTarget":</strong><ul>
+      <li>Delete Ship: This</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>renamedInHonour</code></p>
+
+<h2>Option 4 of 4: There are other ways to honour [leaderTarget.GetName].</h2>
+
+<p>Button text key: <code>STH_onaction.900.z</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "leaderTarget":</strong><ul>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_leader_death</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>renamedInHonour</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

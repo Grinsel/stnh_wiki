@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Failed to save the Child - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.7.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Failed to save the Child</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_fridayschild.7</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-fridayschild.html">Events &gt; STH_fridayschild</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_fridayschild&amp;selectedEvent=STH_fridayschild.7">https://www.stnewhorizons.org/events.html?namespace=STH_fridayschild&amp;selectedEvent=STH_fridayschild.7</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_fridayschild</code> (faction: generic, category: anomaly, 9 events)</li>
+<li><strong>Title:</strong> Failed to save the Child (text key <code>STH_fridayschild.7.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_fridays_child</code> (<a href="https://www.stnewhorizons.org/pictures/fridays_child.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_FridaysChild.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[fridays_child_leader.GetName] and the landing party desperately attempted to save Akaar's son, but despite their best efforts they were unable to keep the young child safe.</p>
+
+<p>Furious at the loss of his heir, Akaar and his followers turn on [fridays_child_leader.GetName] who are barely able to escape back to the ship with just a skant amount of Topaline.</p>
+
+<p>It is likely that [fridays_child_rival.GetName] will benefit from our failure.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Capella</li></ul></li></ul></li>
+  <li>Remember this as target <em>"planet_capella"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"fridays_child_rival"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"fridays_child_rival"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This is a disastor.</li>
+</ol>
+
+<h2>Option 1 of 1: This is a disastor.</h2>
+
+<p>Button text key: <code>STH_fridayschild.7.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Topaline +50, Influence +20</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"fridays_child_rival"</em> is set</li></ul></li>
+  <li>Medium Plus Fixed Topaline Reward: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.5.html"><code>STH_fridayschild.5</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 11 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.1.html"><code>STH_fridayschild.1</code></a>; this event is at depth 4.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.1.html"><code>STH_fridayschild.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.2.html">Friday's Child</a> (<code>STH_fridayschild.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.10.html">Friday's Child Secured the Topaline</a> (<code>STH_fridayschild.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.3.html">Friday's Child</a> (<code>STH_fridayschild.3</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.4.html">Friday's Child The Coup</a> (<code>STH_fridayschild.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.9.html">Friday's Child Lost the Topaline</a> (<code>STH_fridayschild.9</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.5.html"><code>STH_fridayschild.5</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.6.html">Saved the Child</a> (<code>STH_fridayschild.6</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.7.html">Failed to save the Child</a> (<code>STH_fridayschild.7</code>) &lt;- <strong>this event</strong></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.35.html">Young Capellan Hero</a> (<code>STH_hero_leader.35</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.36.html">Capellan graduates with honours</a> (<code>STH_hero_leader.36</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

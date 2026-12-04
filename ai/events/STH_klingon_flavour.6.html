@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Praxis Mining Operations - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.6.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Praxis Mining Operations</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_flavour.6</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-flavour.html">Events &gt; STH_klingon_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_flavour&amp;selectedEvent=STH_klingon_flavour.6">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_flavour&amp;selectedEvent=STH_klingon_flavour.6</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_flavour</code> (faction: klingon, category: misc, 17 events)</li>
+<li><strong>Title:</strong> Praxis Mining Operations (text key <code>STH_klingon_flavour.6.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_praxis1</code> (<a href="https://www.stnewhorizons.org/pictures/praxis1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The representatives of the Imperial Mining Guild gather in the Great Hall, waiting for [Root.GetRulerTitle] [Root.GetRulerName] to enter. They exchange excited whispers until at last the Imperial herald announces the [Root.GetRulerTitle]'s arrival.</p>
+
+<p>'Your guild requested this hearing with great urgency,' [Root.GetRulerName] says to the group. 'Tell me what is so important.'</p>
+
+<p>The guildsmen look to the leader of their delegation, an ancient white haired Klingon with arms thick from years of labour.</p>
+
+<p>'We believe we may have found an opportunity to bolster our war capacity. Praxis has vast, untapped mineral and energy potential. Our proposal is here on this datapad, but we think you'll agree that this can give the Empire a clear advantage.'</p>
+
+<p>[Root.GetRulerName] takes the datapad and begins to read.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Tng Era Scenario: <strong>no</strong></li>
+<li>Years passed: at least 90</li>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"praxis_no_mining"</em> is set</li>
+  <li>Country flag <em>"qonosSystemPraxisDestroyed"</em> is set</li>
+  <li>Country flag <em>"qonosSystemPraxisMined"</em> is set</li></ul></li>
+<li><strong>Any Planet Within Border:</strong><ul>
+  <li>Has Carrier Flag: QonosSystemPraxis</li>
+  <li>Has Mining Station: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: QonosSystemPraxis</li></ul></li>
+  <li>Remember this as target <em>"qonosSystemPraxis"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Intensify mining operations.</li>
+<li>Do nothing for now.</li>
+<li>Klingons do not mine!</li>
+</ol>
+
+<h2>Option 1 of 3: Intensify mining operations.</h2>
+
+<p>Button text key: <code>STH_klingon_flavour.6.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Fixed Minerals Cost: <strong>yes</strong></li>
+<li><strong>Target "qonosSystemPraxis":</strong><ul>
+  <li>Add deposit: <strong>Ancient Energy Source</strong></li>
+  <li>Add deposit: <strong>Ancient Energy Source</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"qonosSystemPraxisMined"</em></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10000</code></li>
+        <li>Global flag <em>"galactic_war_YES"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.7.html">STH_klingon_flavour.7</a> after 10000 days (random delay up to 500 days)</li></ul></li>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.6.html">STH_klingon_flavour.6</a> after 10000 days (random delay up to 500 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+<li><strong>More likely (x1000)</strong> if Canon Mode Activated:</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.6.html">Praxis Mining Operations</a> (<code>STH_klingon_flavour.6</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.7.html">Praxis Mining Operations</a> (<code>STH_klingon_flavour.7</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>qonosSystemPraxisMined</code></p>
+
+<h2>Option 2 of 3: Do nothing for now.</h2>
+
+<p>Button text key: <code>STH_klingon_flavour.6.b</code></p>
+
+<h2>Option 3 of 3: Klingons do not mine!</h2>
+
+<p>Button text key: <code>STH_klingon_flavour.6.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"praxis_no_mining"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>praxis_no_mining</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.6.html">Praxis Mining Operations</a> (<code>STH_klingon_flavour.6</code>) - via option 1 "Intensify mining operations."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.6.html">Praxis Mining Operations</a> (<code>STH_klingon_flavour.6</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.7.html">Praxis Mining Operations</a> (<code>STH_klingon_flavour.7</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.13.html"><code>STH_klingon_flavour.13</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.13.html"><code>STH_klingon_flavour.13</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.7.html">Praxis Mining Operations</a> (<code>STH_klingon_flavour.7</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.6.html">Praxis Mining Operations</a> (<code>STH_klingon_flavour.6</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>praxis_no_mining</code>, <code>qonosSystemPraxisMined</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

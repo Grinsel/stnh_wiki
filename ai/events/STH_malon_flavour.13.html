@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fleet caught dumping waste. - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_malon_flavour.13.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fleet caught dumping waste.</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_malon_flavour.13</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-malon-flavour.html">Events &gt; STH_malon_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_malon_flavour&amp;selectedEvent=STH_malon_flavour.13">https://www.stnewhorizons.org/events.html?namespace=STH_malon_flavour&amp;selectedEvent=STH_malon_flavour.13</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_malon_flavour</code> (faction: generic, category: misc, 17 events)</li>
+<li><strong>Title:</strong> Fleet caught dumping waste. (text key <code>STH_malon_flavour.13.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_malonFreighe2</code> (<a href="https://www.stnewhorizons.org/pictures/malon2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_malon_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Reports are in from our waste exporting fleet [dumping_run_ship.GetName] and the results are mixed. The controller reports that the waste material was successfully dumped at the destination, but our presence was detected by the systems owner, [dumping_loc_owner.GetName], we are waiting to hear any official word from their officials, but our diplomatic teams are all set to deny any involvement and tell them to clean up their own mess.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"malon_sanctity"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"dumping_run_ship"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"dumping_run_ship"</em></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"dumping_location_2"</em> is set OR Star flag <em>"dumping_location_3"</em> is set</li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Remember this as target <em>"dumping_loc_owner"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum +100, Energy Credits +1000, Luxuries +50, Influence +50</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_malon_flavour.9.html"><code>STH_malon_flavour.9</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_malon_flavour.9.html"><code>STH_malon_flavour.9</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_malon_flavour.9.html"><code>STH_malon_flavour.9</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_malon_flavour.13.html">Fleet caught dumping waste.</a> (<code>STH_malon_flavour.13</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_malon_flavour.14.html">Malon ship caught leaving flytipping</a> (<code>STH_malon_flavour.14</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_malon_flavour.15.html">Foreign response to our actions</a> (<code>STH_malon_flavour.15</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

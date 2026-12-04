@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[FromFromFromFrom.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_maquis_story.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[FromFromFromFrom.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_maquis_story.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-maquis-story.html">Events &gt; STH_maquis_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_maquis_story&amp;selectedEvent=STH_maquis_story.2">https://www.stnewhorizons.org/events.html?namespace=STH_maquis_story&amp;selectedEvent=STH_maquis_story.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_maquis_story</code> (faction: generic, category: story, 15 events)</li>
+<li><strong>Title:</strong> [FromFromFromFrom.GetName] (text key <code>STH_maquis_story.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starMap</code> (<a href="https://www.stnewhorizons.org/pictures/starMap.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_maquis_story_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Tensions in the [FromFromFromFrom.GetName] have begun to escalate following demonstrations between our settlers on [FromFromFrom.GetName] and [From.GetSpeciesName] colonists on [FromFrom.GetName].</p>
+
+<p>Many on [Root.Capital.GetName] see the [FromFromFromFrom.GetName] as an admission of weakness before the [From.GetName], and urge [Root.GetRulerTitle] [Root.GetRulerName] to do more to assert [Root.GetSpeciesName] authority in the region.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source (4th level):</strong><ul>
+  <li>Set variable <em>"nzTension"</em> = [object Object]</li>
+  <li>Set variable <em>"nzTension"</em> = [object Object]</li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>fromfromfromfrom = {
+    check_variable = {
+        which = nzTension
+        value &gt; 0
+    }
+    check_variable = {
+        which = nzTension
+        value &lt; 21
+    }
+}</code></pre>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Tensions in the [FromFromFromFrom.GetName] have increased dramatically following violent clashes between our settlers on [FromFromFrom.GetName] and [From.GetSpeciesName] colonists on [FromFrom.GetName].</p>
+
+<p>Outrageously, [From.GetSpeciesName] terrorists have begun attacking defensive installations on [FromFromFrom.GetName].</p>
+
+<p>Many on [Root.Capital.GetName] see the [FromFromFromFrom.GetName] as an admission of weakness before the [From.GetName], and urge [Root.GetRulerTitle] [Root.GetRulerName] to do more to assert [Root.GetSpeciesName] authority in the region.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source (4th level):</strong><ul>
+  <li>Set variable <em>"nzTension"</em> = [object Object]</li>
+  <li>Set variable <em>"nzTension"</em> = [object Object]</li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>fromfromfromfrom = {
+    check_variable = {
+        which = nzTension
+        value &gt; 0
+    }
+    check_variable = {
+        which = nzTension
+        value &lt; 41
+    }
+}</code></pre>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Tensions in the [FromFromFromFrom.GetName] have increased dramatically following violent clashes between our settlers on [FromFromFrom.GetName] and [From.GetSpeciesName] colonists on [FromFrom.GetName].</p>
+
+<p>In a display of pure cowardice, [From.GetSpeciesName] terrorists have 'arrested' several retired military officers performing charity work on [FromFromFrom.GetName].</p>
+
+<p>Many on [Root.Capital.GetName] see the [FromFromFromFrom.GetName] as an admission of weakness before the [From.GetName], and urge [Root.GetRulerTitle] [Root.GetRulerName] to do more to assert [Root.GetSpeciesName] authority in the region.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source (4th level):</strong><ul>
+  <li>Set variable <em>"nzTension"</em> = [object Object]</li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>fromfromfromfrom = {
+    check_variable = {
+        which = nzTension
+        value &gt; 40
+    }
+}</code></pre>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source (4th level) exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source (4th level):</strong><ul>
+    <li>Set variable <em>"nzTension"</em> = 2</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Offer military support.</li>
+<li>Offer political support.</li>
+<li>Condemn the agitators.</li>
+<li>Do not respond.</li>
+</ol>
+
+<h2>Option 1 of 4: Offer military support.</h2>
+
+<p>Button text key: <code>STH_maquis_story.2.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Minerals: Amount: at least 200</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Minerals Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source (4th level):</strong><ul>
+    <li>Medium Fixed Minerals Reward: <strong>yes</strong></li>
+    <li>Set variable <em>"nzTension"</em> = 10</li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li><strong>The source:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_story.10.html">STH_maquis_story.10</a> after 28 days (random delay up to 7 days)</li></ul></li></ul></li>
+    <li><strong>10:</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_story.10.html">[FromFromFromFrom.GetName]</a> (<code>STH_maquis_story.10</code>)</li>
+</ul>
+
+<h2>Option 2 of 4: Offer political support.</h2>
+
+<p>Button text key: <code>STH_maquis_story.2.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Influence Reward: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source (4th level):</strong><ul>
+    <li>Set variable <em>"nzTension"</em> = 5</li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li><strong>The source:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_story.11.html">STH_maquis_story.11</a> after 14 days (random delay up to 4 days)</li></ul></li></ul></li>
+    <li><strong>10:</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_story.11.html">[FromFromFromFrom.GetName]</a> (<code>STH_maquis_story.11</code>)</li>
+</ul>
+
+<h2>Option 3 of 4: Condemn the agitators.</h2>
+
+<p>Button text key: <code>STH_maquis_story.2.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Influence: Amount: at least 25</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source (4th level):</strong><ul>
+    <li>Small Fixed Influence Reward: <strong>yes</strong></li>
+    <li>Set variable <em>"nzTension"</em> = -5</li></ul></li>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_story.12.html">STH_maquis_story.12</a> after 7 days (random delay up to 2 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_story.12.html">[FromFromFromFrom.GetName]</a> (<code>STH_maquis_story.12</code>)</li>
+</ul>
+
+<h2>Option 4 of 4: Do not respond.</h2>
+
+<p>Button text key: <code>STH_maquis_story.2.d</code></p>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_story.1.html"><code>STH_maquis_story.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_story.10.html">[FromFromFromFrom.GetName]</a> (<code>STH_maquis_story.10</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_story.11.html">[FromFromFromFrom.GetName]</a> (<code>STH_maquis_story.11</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_maquis_story.12.html">[FromFromFromFrom.GetName]</a> (<code>STH_maquis_story.12</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 15 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_story.1.html"><code>STH_maquis_story.1</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_story.1.html"><code>STH_maquis_story.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_maquis_story.2.html">[FromFromFromFrom.GetName]</a> (<code>STH_maquis_story.2</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

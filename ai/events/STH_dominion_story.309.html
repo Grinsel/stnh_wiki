@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A Sacrifice of Angels - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.309.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A Sacrifice of Angels</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.309</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.309">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.309</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> A Sacrifice of Angels (text key <code>STH_dominion_story.309.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_dominionWar4</code> (<a href="https://www.stnewhorizons.org/pictures/dominionWar4.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Alpha Quadrant is rife for invasion and our fleets are ready to attack, we should look to secure the Bajoran wormhole regardless of any previous agreement as this would be key to ensuring that any reinforcements are available to us. We should be prepared that the powers of the Alpha Quadrant may band together to protect themselves, but they are no match to our superior forces.</p>
+
+<p>We shall declare war on Cardassia's enemies and anyone blocking us from access to the Alpha Quadrant.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"the_dominion"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li>Is player-controlled</li>
+  <li><strong>Not:</strong> Global flag <em>"STH_canon_mode_on"</em> is set</li>
+  <li><strong>Target "quadrant invasion target":</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>Any Situation:</strong><ul>
+        <li>Is Situation Type: The Gamma Quadrant.</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set</li>
+    <li>Is AI-controlled</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random War:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>Any War Participant:</strong><ul>
+          <li>Country flag <em>"the_dominion"</em> is set</li></ul></li></ul></li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any War Participant:</strong><ul>
+          <li>Is player-controlled</li></ul></li></ul></li></ul></li>
+    <li><em>Log: "[This.GetName] - War ended Dominon Arc"</em></li>
+    <li>End War Effect: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li>
+    <li>Is AI-controlled</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random War:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>Any War Participant:</strong><ul>
+          <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li></ul></li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any War Participant:</strong><ul>
+          <li>Is player-controlled</li></ul></li></ul></li></ul></li>
+    <li><em>Log: "[This.GetName] - War ended Dominon Arc"</em></li>
+    <li>End War Effect: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"quadrant_invasion_target"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"quadrant_invasion_target"</em></li>
+  <li>Set country flag <em>"alpha_quadrant_dom_war"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_dom_enemy"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"quadrant_invasion_target_1"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.314.html">STH_dominion_story.314</a> after 2 days</li>
+  <li>Set country flag <em>"quadrant_invasion_target_1"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Target "quadrant invasion target" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"quadrant_invasion_defender"</em> is set</li></ul></li>
+    <li>Remember this globally as target <em>"quadrant_invasion_target"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.314.html">STH_dominion_story.314</a> after 2 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Global flag <em>"STH_canon_mode_on"</em> is set OR Global flag <em>"galactic_war_YES"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li>
+      <li>Is AI-controlled</li></ul></li>
+    <li>Remember this globally as target <em>"quadrant_invasion_target_kdf"</em></li>
+    <li>Set country flag <em>"quadrant_invasion_target_kdf"</em></li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+      <li>Is AI-controlled</li></ul></li>
+    <li>Remember this as target <em>"quadrant_invasion_target_ufp"</em></li>
+    <li>Set country flag <em>"quadrant_invasion_target_ufp"</em></li></ul></li></ul></li>
+<li><strong>Add Casus Belli:</strong><ul>
+  <li>Type: Cb Quadrant Invasion</li>
+  <li>Who: Event Target:Quadrant Invasion Target 1</li>
+  <li><code>days = 700</code></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.325.html">STH_dominion_story.325</a> after 4 days</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.326.html">STH_dominion_story.326</a> after 4 days</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Declare war to conquer the Alpha Quadrant.</li>
+</ol>
+
+<h2>Option 1 of 1: Declare war to conquer the Alpha Quadrant.</h2>
+
+<p>Button text key: <code>STH_dominion_story.309.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Declare War:</strong><ul>
+  <li><strong>Target:</strong> event_target:quadrant_invasion_target</li>
+  <li>Attacker War Goal: Wg Quadrant Invasion</li>
+  <li>Name: Dominion Invasion Of The Alpha Quadrant</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+    <li>Join War: Event Target:The Dominion</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"dominion_war_country"</em> is set</li></ul></li>
+    <li>Join War: Event Target:The Dominion</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: The Gamma Quadrant.</li></ul></li>
+    <li>Abort Situation: This</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "quadrant invasion target kdf" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "quadrant invasion target kdf":</strong><ul>
+    <li>Join War: Event Target:Quadrant Invasion Target</li>
+    <li><strong>Set War Goal:</strong><ul>
+      <li>Type: Wg Quadrant Invasion Defence</li>
+      <li><strong>Target:</strong> this</li>
+      <li>Enemy: Event Target:The Dominion</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "quadrant invasion target ufp" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "quadrant invasion target ufp":</strong><ul>
+    <li>Join War: Event Target:Quadrant Invasion Target</li>
+    <li><strong>Set War Goal:</strong><ul>
+      <li>Type: Wg Quadrant Invasion Defence</li>
+      <li><strong>Target:</strong> this</li>
+      <li>Enemy: Event Target:The Dominion</li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.360.html">STH_dominion_story.360</a> after 90 days</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"quadrant_invasion_target_1"</em> is set</li></ul></li>
+  <li>Join War: Event Target:Quadrant Invasion Target</li></ul></li>
+<li><strong>Every Relation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is at peace</li>
+    <li><strong>Any one of:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li>
+      <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+      <li>Country flag <em>"breen_confederacy"</em> is set</li>
+      <li>Country flag <em>"lyran_star_empire"</em> is set</li>
+      <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+      <li>Country flag <em>"tholian_assembly"</em> is set</li>
+      <li>Country flag <em>"sona_command"</em> is set</li>
+      <li>Country flag <em>"kzinti_empire"</em> is set</li></ul></li>
+    <li>Is independent</li>
+    <li><strong>Not:</strong> Is the same as The root scope -&gt; The source</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.322.html">STH_dominion_story.322</a> after 3 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.322.html">A Time to Stand</a> (<code>STH_dominion_story.322</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.360.html">Alpha Quadrant Expansion</a> (<code>STH_dominion_story.360</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.308</code>) - via option 1 "Time for war."</li>
+</ul>
+
+<h2>Triggers (5)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.314.html">Cardassian revenge</a> (<code>STH_dominion_story.314</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.322.html">A Time to Stand</a> (<code>STH_dominion_story.322</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.325.html">Message from the Klingons</a> (<code>STH_dominion_story.325</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.326.html">Message from the Federation</a> (<code>STH_dominion_story.326</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.360.html">Alpha Quadrant Expansion</a> (<code>STH_dominion_story.360</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 11.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.html"><code>STH_dominion_story.323</code></a></li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.308</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.309.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.309</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>alpha_quadrant_dom_war</code>, <code>quadrant_invasion_target_1</code>, <code>quadrant_invasion_target_kdf</code>, <code>quadrant_invasion_target_ufp</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

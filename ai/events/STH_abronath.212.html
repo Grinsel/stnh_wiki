@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Abronath - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_abronath.212.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Abronath</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_abronath.212</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-abronath.html">Events &gt; STH_abronath</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_abronath&amp;selectedEvent=STH_abronath.212">https://www.stnewhorizons.org/events.html?namespace=STH_abronath&amp;selectedEvent=STH_abronath.212</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_abronath</code> (faction: generic, category: misc, 31 events)</li>
+<li><strong>Title:</strong> The Abronath (text key <code>STH_abronath.212.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_abronath_part</code> (<a href="https://www.stnewhorizons.org/pictures/abronath_part.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_abronath_event.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Now that we have decided to sell our section of the Abronath our agents have come to understand that these countries already have a section of the device and might consider purchasing our section of the device off us for a price.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>With all the pieces of the Abronath destroyed there are no pieces to buy or sell.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"owns_full_abronath"</em> is set</li>
+<li>Has Relic: Inner Abronath Piece OR Has Relic: Middle Abronath Piece OR Has Relic: Outer Abronath Piece</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Relic: Inner Abronath Piece</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"owns_r_abronath_1"</em> (7 days)</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Relic: Middle Abronath Piece</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"owns_r_abronath_2"</em> (7 days)</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Relic: Outer Abronath Piece</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"owns_r_abronath_3"</em> (7 days)</li></ul></li>
+<li>Set country flag <em>"r_abronath_sellor"</em> (10 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Relic: Inner Abronath Piece</li>
+    <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+  <li>Remember this as target <em>"r_abronath_1_country"</em></li>
+  <li>Set country flag <em>"r_abronath_1_country"</em> (7 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Relic: Middle Abronath Piece</li>
+    <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+  <li>Remember this as target <em>"r_abronath_2_country"</em></li>
+  <li>Set country flag <em>"r_abronath_2_country"</em> (7 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Relic: Outer Abronath Piece</li>
+    <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+  <li>Remember this as target <em>"r_abronath_3_country"</em></li>
+  <li>Set country flag <em>"r_abronath_3_country"</em> (7 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Has Relic: Inner Abronath Piece</li>
+      <li>Has Relic: Middle Abronath Piece</li>
+      <li>Has Relic: Outer Abronath Piece</li></ul></li>
+    <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+  <li>Remember this as target <em>"r_abronath_4_country"</em></li>
+  <li>Set country flag <em>"r_abronath_4_country"</em> (1 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Has Relic: Inner Abronath Piece</li>
+      <li>Has Relic: Middle Abronath Piece</li>
+      <li>Has Relic: Outer Abronath Piece</li></ul></li>
+    <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+  <li>Remember this as target <em>"r_abronath_5_country"</em></li>
+  <li>Set country flag <em>"r_abronath_5_country"</em> (1 days)</li></ul></li>
+</ul>
+
+<h2>Options (14)</h2>
+
+<ol>
+<li>Sell Part 1 to [r_abronath_2_country.GetName].</li>
+<li>Sell Part 1 to [r_abronath_3_country.GetName].</li>
+<li>Sell Part 2 to [r_abronath_1_country.GetName].</li>
+<li>Sell Part 2 to [r_abronath_3_country.GetName].</li>
+<li>Sell Part 3 to [r_abronath_1_country.GetName].</li>
+<li>Sell Part 3 to [r_abronath_2_country.GetName].</li>
+<li>Sell Part 1 to [r_abronath_4_country.GetName].</li>
+<li>Sell Part 1 to [r_abronath_5_country.GetName].</li>
+<li>Sell Part 2 to [r_abronath_4_country.GetName].</li>
+<li>Sell Part 2 to [r_abronath_5_country.GetName].</li>
+<li>Sell Part 3 to [r_abronath_4_country.GetName].</li>
+<li>Sell Part 3 to [r_abronath_5_country.GetName].</li>
+<li>Revise the list.</li>
+<li>Cancel the sale.</li>
+</ol>
+
+<h2>Option 1 of 14: Sell Part 1 to [r_abronath_2_country.GetName].</h2>
+
+<p>Button text key: <code>STH_abronath.212.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"destroyed_r_abronath_1"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Inner Abronath Piece</li>
+<li><strong>Not:</strong> Has Relic: Middle Abronath Piece</li>
+<li>Target "r abronath 2 country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"r_abronath_1_selling"</em> (20 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_2_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">STH_abronath.213</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>r_abronath_1_selling</code></p>
+
+<h2>Option 2 of 14: Sell Part 1 to [r_abronath_3_country.GetName].</h2>
+
+<p>Button text key: <code>STH_abronath.212.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"destroyed_r_abronath_1"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Inner Abronath Piece</li>
+<li><strong>Not:</strong> Has Relic: Outer Abronath Piece</li>
+<li>Target "r abronath 3 country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"r_abronath_1_selling"</em> (20 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_3_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">STH_abronath.213</a> after 5 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>r_abronath_1_selling</code></p>
+
+<h2>Option 3 of 14: Sell Part 2 to [r_abronath_1_country.GetName].</h2>
+
+<p>Button text key: <code>STH_abronath.212.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"destroyed_r_abronath_2"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Middle Abronath Piece</li>
+<li><strong>Not:</strong> Has Relic: Inner Abronath Piece</li>
+<li>Target "r abronath 1 country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"r_abronath_2_selling"</em> (20 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_1_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">STH_abronath.213</a> after 5 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>r_abronath_2_selling</code></p>
+
+<h2>Option 4 of 14: Sell Part 2 to [r_abronath_3_country.GetName].</h2>
+
+<p>Button text key: <code>STH_abronath.212.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"destroyed_r_abronath_2"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Middle Abronath Piece</li>
+<li><strong>Not:</strong> Has Relic: Outer Abronath Piece</li>
+<li>Target "r abronath 3 country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"r_abronath_2_selling"</em> (20 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_3_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">STH_abronath.213</a> after 5 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>r_abronath_2_selling</code></p>
+
+<h2>Option 5 of 14: Sell Part 3 to [r_abronath_1_country.GetName].</h2>
+
+<p>Button text key: <code>STH_abronath.212.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"destroyed_r_abronath_3"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Outer Abronath Piece</li>
+<li><strong>Not:</strong> Has Relic: Inner Abronath Piece</li>
+<li>Target "r abronath 3 country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"r_abronath_3_selling"</em> (20 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_1_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">STH_abronath.213</a> after 5 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>r_abronath_3_selling</code></p>
+
+<h2>Option 6 of 14: Sell Part 3 to [r_abronath_2_country.GetName].</h2>
+
+<p>Button text key: <code>STH_abronath.212.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"destroyed_r_abronath_3"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Outer Abronath Piece</li>
+<li><strong>Not:</strong> Has Relic: Middle Abronath Piece</li>
+<li>Target "r abronath 2 country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"r_abronath_3_selling"</em> (20 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_2_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">STH_abronath.213</a> after 5 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>r_abronath_3_selling</code></p>
+
+<h2>Option 7 of 14: Sell Part 1 to [r_abronath_4_country.GetName].</h2>
+
+<p>Button text key: <code>STH_abronath.212.g</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"destroyed_r_abronath_1"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Inner Abronath Piece</li>
+<li>Target "r abronath 1 country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"r_abronath_1_selling"</em> (20 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_4_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">STH_abronath.213</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>r_abronath_1_selling</code></p>
+
+<h2>Option 8 of 14: Sell Part 1 to [r_abronath_5_country.GetName].</h2>
+
+<p>Button text key: <code>STH_abronath.212.h</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"destroyed_r_abronath_1"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Inner Abronath Piece</li>
+<li>Target "r abronath 5 country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"r_abronath_1_selling"</em> (20 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_5_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">STH_abronath.213</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>r_abronath_1_selling</code></p>
+
+<h2>Option 9 of 14: Sell Part 2 to [r_abronath_4_country.GetName].</h2>
+
+<p>Button text key: <code>STH_abronath.212.i</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"destroyed_r_abronath_2"</em> is set</li>
+<li>Target "r abronath 4 country" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Middle Abronath Piece</li>
+<li>Target "r abronath 4 country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"r_abronath_2_selling"</em> (20 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_4_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">STH_abronath.213</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>r_abronath_2_selling</code></p>
+
+<h2>Option 10 of 14: Sell Part 2 to [r_abronath_5_country.GetName].</h2>
+
+<p>Button text key: <code>STH_abronath.212.j</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"destroyed_r_abronath_2"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Middle Abronath Piece</li>
+<li>Target "r abronath 5 country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"r_abronath_2_selling"</em> (20 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_5_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">STH_abronath.213</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>r_abronath_2_selling</code></p>
+
+<h2>Option 11 of 14: Sell Part 3 to [r_abronath_4_country.GetName].</h2>
+
+<p>Button text key: <code>STH_abronath.212.k</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"destroyed_r_abronath_3"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Outer Abronath Piece</li>
+<li>Target "r abronath 4 country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"r_abronath_3_selling"</em> (20 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_4_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">STH_abronath.213</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>r_abronath_3_selling</code></p>
+
+<h2>Option 12 of 14: Sell Part 3 to [r_abronath_5_country.GetName].</h2>
+
+<p>Button text key: <code>STH_abronath.212.l</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"destroyed_r_abronath_3"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Outer Abronath Piece</li>
+<li>Target "r abronath 5 country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"r_abronath_3_selling"</em> (20 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_5_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">STH_abronath.213</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>r_abronath_3_selling</code></p>
+
+<h2>Option 13 of 14: Revise the list.</h2>
+
+<p>Button text key: <code>STH_abronath.212.y</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.212.html">STH_abronath.212</a> after 3 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.212.html">The Abronath</a> (<code>STH_abronath.212</code>)</li>
+</ul>
+
+<h2>Option 14 of 14: Cancel the sale.</h2>
+
+<p>Button text key: <code>STH_abronath.212.z</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.211.html">The Abronath</a> (<code>STH_abronath.211</code>) - via option 1 "Sell a section of the Abronath."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.212.html">The Abronath</a> (<code>STH_abronath.212</code>) - via option 13 "Revise the list."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.212.html">The Abronath</a> (<code>STH_abronath.212</code>) - from option 13</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9, option 10, option 11, option 12</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 9 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.211.html">The Abronath</a> (<code>STH_abronath.211</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.211.html">The Abronath</a> (<code>STH_abronath.211</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.212.html">The Abronath</a> (<code>STH_abronath.212</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.216.html">The Abronath</a> (<code>STH_abronath.216</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.217.html">A bid for a section of Abronath</a> (<code>STH_abronath.217</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.214.html">[r_abronath_buy.GetName] agree to purchase section</a> (<code>STH_abronath.214</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.215.html">[r_abronath_reject.GetName] decline to purchase</a> (<code>STH_abronath.215</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.218.html">Purchase complete</a> (<code>STH_abronath.218</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.219.html">Offer rejected</a> (<code>STH_abronath.219</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>owns_r_abronath_1</code>, <code>owns_r_abronath_2</code>, <code>owns_r_abronath_3</code>, <code>r_abronath_1_country</code>, <code>r_abronath_1_selling</code>, <code>r_abronath_2_country</code>, <code>r_abronath_2_selling</code>, <code>r_abronath_3_country</code>, <code>r_abronath_3_selling</code>, <code>r_abronath_4_country</code>, <code>r_abronath_5_country</code>, <code>r_abronath_sellor</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

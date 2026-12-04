@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Disputes Among Allies - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/envoy_events.19.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Disputes Among Allies</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>envoy_events.19</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/envoy-events.html">Events &gt; envoy_events</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.19">https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.19</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>envoy_events</code> (faction: generic, category: misc, 21 events)</li>
+<li><strong>Title:</strong> Disputes Among Allies (text key <code>envoy_events.19.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_voting</code> (<a href="https://www.stnewhorizons.org/pictures/voting.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>envoy_events.txt</code></li>
+</ul>
+
+<h2>Description (8 variants)</h2>
+
+<p>The event text has 8 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 8</h2>
+
+<p>The recent law changes in the [Root.Federation.GetName] caused a significant stir, with old ideological debates between ourselves and the [dispute_loser.GetName] once again rising to the fore. Our representative, [dispute_winner_envoy.GetName], was able to persuade many of the benefits of a more militaristic outlook, highlighting the cowardice and naivety inherent in the beliefs of the [dispute_loser.GetAdj] envoy, [dispute_loser_envoy.GetName]. Fortunately, the [dispute_loser.GetSpeciesNamePlural] took this in good grace, recognizing the need for compromise in the interest of a more harmonious relationship with their alliance partners.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Militarist</li>
+<li><strong>Target "dispute loser":</strong><ul>
+  <li>Is Pacifist</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 8</h2>
+
+<p>The recent law changes in the [Root.Federation.GetName] caused a significant stir, with old ideological debates between ourselves and the [dispute_loser.GetName] once again rising to the fore. Our representative, [dispute_winner_envoy.GetName], was able to persuade many of the benefits of a more pacifistic outlook, demonstrating the dangers caused to us all by [dispute_loser.GetAdj] warmongering. Fortunately, the [dispute_loser.GetSpeciesNamePlural] took this in good grace, recognizing the need for compromise in the interest of a more harmonious relationship with their alliance partners.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Pacifist</li>
+<li><strong>Target "dispute loser":</strong><ul>
+  <li>Is Militarist</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 8</h2>
+
+<p>The recent law changes in the [Root.Federation.GetName] caused a significant stir, with old ideological debates between ourselves and the [dispute_loser.GetName] once again rising to the fore. Our representative, [dispute_winner_envoy.GetName], was able to persuade many of the benefits of spiritualism, revealing for all to see the problems excessive materialism causes [dispute_loser.GetAdj] society. Fortunately, the [dispute_loser.GetSpeciesNamePlural] took this in good grace, recognizing the need for compromise in the interest of a more harmonious relationship with their alliance partners.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Spiritualist</li>
+<li><strong>Target "dispute loser":</strong><ul>
+  <li>Is Materialist</li></ul></li>
+</ul>
+
+<h2>Description variant 4 of 8</h2>
+
+<p>The recent law changes in the [Root.Federation.GetName] caused a significant stir, with old ideological debates between ourselves and the [dispute_loser.GetName] once again rising to the fore. Our representative, [dispute_winner_envoy.GetName], was able to persuade many of the benefits of a materialist outlook, demonstrating the backwardness of [dispute_loser.GetAdj] spiritualist superstitions. Fortunately, the [dispute_loser.GetSpeciesNamePlural] took this in good grace, recognizing the need for compromise in the interest of a more harmonious relationship with their alliance partners.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Materialist</li>
+<li><strong>Target "dispute loser":</strong><ul>
+  <li>Is Spiritualist</li></ul></li>
+</ul>
+
+<h2>Description variant 5 of 8</h2>
+
+<p>The recent law changes in the [Root.Federation.GetName] caused a significant stir, with old ideological debates between ourselves and the [dispute_loser.GetName] once again rising to the fore. Our representative, [dispute_winner_envoy.GetName], was able to convince many of the benefits of a xenophilic outlook, where all species in the federation seek to get along, rather than constantly being suspicious of our peers, as the [dispute_loser.GetAdj] envoy [dispute_loser_envoy.GetName] would have us be. Fortunately, the [dispute_loser.GetSpeciesNamePlural] took this in good grace, recognizing the need for compromise in the interest of a more harmonious relationship with their alliance partners.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Xenophile</li>
+<li><strong>Target "dispute loser":</strong><ul>
+  <li>Is Xenophobe</li></ul></li>
+</ul>
+
+<h2>Description variant 6 of 8</h2>
+
+<p>The recent law changes in the [Root.Federation.GetName] caused a significant stir, with old ideological debates between ourselves and the [dispute_loser.GetName] once again rising to the fore. Our representative, [dispute_winner_envoy.GetName], was able to convince many of the benefits of a xenophobic outlook, where federation members look out for themselves first, rather than following the utopian idealism of the [dispute_loser.GetSpeciesNamePlural]. Fortunately, the [dispute_loser.GetSpeciesNamePlural] took this in good grace, recognizing the need for compromise in the interest of a more harmonious relationship with their alliance partners.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Xenophobe</li>
+<li><strong>Target "dispute loser":</strong><ul>
+  <li>Is Xenophile</li></ul></li>
+</ul>
+
+<h2>Description variant 7 of 8</h2>
+
+<p>The recent law changes in the [Root.Federation.GetName] caused a significant stir, with old ideological debates between ourselves and the [dispute_loser.GetName] once again rising to the fore. Our representative, [dispute_winner_envoy.GetName], was able to convince many of the benefits of a more egalitarian outlook, where all are considered free and evil, safe from the predations of authoritarianism that many [dispute_loser.GetSpeciesNamePlural] suffer under. Fortunately, the [dispute_loser.GetSpeciesNamePlural] took this in good grace, recognizing the need for compromise in the interest of a more harmonious relationship with their alliance partners.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Egalitarian</li>
+<li><strong>Target "dispute loser":</strong><ul>
+  <li>Is Authoritarian</li></ul></li>
+</ul>
+
+<h2>Description variant 8 of 8</h2>
+
+<p>The recent law changes in the [Root.Federation.GetName] caused a significant stir, with old ideological debates between ourselves and the [dispute_loser.GetName] once again rising to the fore. Our representative, [dispute_winner_envoy.GetName], was able to convince many of the benefits of a more authoritarian outlook, with a focus on law and order that would allow us to escape the dangers of [dispute_loser.GetAdj] idealism about equality. Fortunately, the [dispute_loser.GetSpeciesNamePlural] took this in good grace, recognizing the need for compromise in the interest of a more harmonious relationship with their alliance partners.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Authoritarian</li>
+<li><strong>Target "dispute loser":</strong><ul>
+  <li>Is Egalitarian</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Through our words shall we persuade.</li>
+</ol>
+
+<h2>Option 1 of 1: Through our words shall we persuade.</h2>
+
+<p>Button text key: <code>envoy_events.19.A</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Influence Reward: <strong>yes</strong></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.17.html">Disputes Among Allies</a> (<code>envoy_events.17</code>) - via option 2 "We shall keep our silence in the interest of unity."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.16.html"><code>envoy_events.16</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.16.html"><code>envoy_events.16</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.17.html">Disputes Among Allies</a> (<code>envoy_events.17</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.18.html">Disputes Among Allies</a> (<code>envoy_events.18</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.19.html">Disputes Among Allies</a> (<code>envoy_events.19</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

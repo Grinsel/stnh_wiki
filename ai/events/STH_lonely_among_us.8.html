@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Energy cloud leaves - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.8.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Energy cloud leaves</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_lonely_among_us.8</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-lonely-among-us.html">Events &gt; STH_lonely_among_us</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_lonely_among_us&amp;selectedEvent=STH_lonely_among_us.8">https://www.stnewhorizons.org/events.html?namespace=STH_lonely_among_us&amp;selectedEvent=STH_lonely_among_us.8</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_lonely_among_us</code> (faction: generic, category: anomaly, 15 events)</li>
+<li><strong>Title:</strong> Energy cloud leaves (text key <code>STH_lonely_among_us.8.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_theAndroid1</code> (<a href="https://www.stnewhorizons.org/pictures/theAndroid1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_lonely_among_us.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>After [Root.GetLeaderName] has transported to the energy cloud the cloud changes its heading, accelerates to warp speed, and exits the system. Leaving the [Root.GetName]'s crew wondering if [Root.GetLeaderName] will never be heard from again.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Every Ambient Object:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Ambient Object Flag: Lonely Among Us Nebula</li></ul></li>
+  <li>Destroy Ambient Object: THIS</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>STH_lonely_among_us.8.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>50:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1.5</code></li>
+      <li><strong>The leader:</strong><ul>
+        <li>Is Hero: OR Has trait <strong>Resilient</strong></li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.9.html">STH_lonely_among_us.9</a></li></ul></li>
+  <li><strong>50:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.10.html">STH_lonely_among_us.10</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.9.html"><code>STH_lonely_among_us.9</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.10.html"><code>STH_lonely_among_us.10</code></a></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.6.html">Beam me to the cloud</a> (<code>STH_lonely_among_us.6</code>) - via option 2 "Allow [Root.GetLeaderName] to transfer to the cloud."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.7.html">Beam me to the cloud</a> (<code>STH_lonely_among_us.7</code>) - via option 2 "Allow [Root.GetLeaderName] to transfer to the cloud."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.9.html"><code>STH_lonely_among_us.9</code></a> - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.10.html"><code>STH_lonely_among_us.10</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 9 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.3.html">First results of the nebula scan are in</a> (<code>STH_lonely_among_us.3</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.3.html">First results of the nebula scan are in</a> (<code>STH_lonely_among_us.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.4.html">Additional scan complete</a> (<code>STH_lonely_among_us.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.5.html">Belay that order!</a> (<code>STH_lonely_among_us.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.7.html">Beam me to the cloud</a> (<code>STH_lonely_among_us.7</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.6.html">Beam me to the cloud</a> (<code>STH_lonely_among_us.6</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.11.html">Transport blocked</a> (<code>STH_lonely_among_us.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.8.html">Energy cloud leaves</a> (<code>STH_lonely_among_us.8</code>) &lt;- <strong>this event</strong></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.10.html"><code>STH_lonely_among_us.10</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.9.html"><code>STH_lonely_among_us.9</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -99,8 +99,9 @@ Hosting: `www.stnewhorizons.org` is served by Railway (`Caddyfile`, straight fro
 the GitHub Pages workflows (`deploy.yml`, duplicate `pages.yml`) serve `grinsel.github.io/stnh_wiki/`.
 
 ### AI mirror (`/ai/`)
-Plain-text Markdown copy of all wiki entries for chatbots (`/ai/index.md`, plus `llms.txt`,
-`robots.txt`, `sitemap.xml`). Generator: `update/ai/generate_ai_pages.mjs` (Node 24, no npm
+Plain-text copy of all wiki entries for chatbots as minimal static HTML pages with real links, no
+JavaScript (`/ai/index.html`, plus `llms.txt`, `robots.txt`, `sitemap.xml`; built as Markdown,
+converted to HTML when written). Generator: `update/ai/generate_ai_pages.mjs` (Node 24, no npm
 packages; reads `assets/*.json` and runs `js/humanize.js` unmodified; docs in `update/ai/README.md`).
 `ai/` and the three root files are committed (LF via `.gitattributes`) and shipped by the
 UPDATE*.bat files in the same commit as their data: `UPDATE(_QUICK).bat` run it as the last phase
@@ -108,7 +109,7 @@ UPDATE*.bat files in the same commit as their data: `UPDATE(_QUICK).bat` run it 
 `python UPDATE_WIKI.py --only ai` after their own pipeline. The deploy does not build them. If
 the generator fails, the site update is still committed and pushed with a warning, and the
 committed `ai/` is restored (previous, consistent version). Every HTML page has a static footer
-link to `https://www.stnewhorizons.org/ai/index.md` (`.footer-ai` in `style.css`, English only).
+link to `https://www.stnewhorizons.org/ai/index.html` (`.footer-ai` in `style.css`, English only).
 
 ## Key Design Decisions
 

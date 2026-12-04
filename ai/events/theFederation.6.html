@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The United Federation of Planets - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/theFederation.6.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The United Federation of Planets</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>theFederation.6</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/thefederation.html">Events &gt; theFederation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.6">https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.6</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>theFederation</code> (faction: federation, category: misc, 119 events)</li>
+<li><strong>Title:</strong> The United Federation of Planets (text key <code>theFederation.6.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationSigned</code> (<a href="https://www.stnewhorizons.org/pictures/federationSigned.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Developer Note:</p>
+
+<p>The other Federation Founders are now a special class of 'Member World' vassal under your nation, which will aid your fleets in times of war.</p>
+
+<p>The Federation Council mechanic has now been unlocked. Once every two years the Federation Council will allow players to integrate new members, reach out to neighbours diplomatically or engage in research specialisation focuses.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is a Vulcan story empire</li>
+  <li>Country flag <em>"andorian_empire"</em> is set</li>
+  <li>Country flag <em>"tellarian_technocracy"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Developer Note:</p>
+
+<p>The other Federation Founders are now a special class of 'Member World' vassal under your nation, which will aid the Federations fleets in times of war.</p>
+
+<p>The Federation Council mechanic has now been unlocked. Once every two years the Federation Council will allow players to integrate new members, reach out to neighbours diplomatically or engage in research specialisation focuses. Furthermore it must now be decided which types of starships to use.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a Vulcan story empire OR Country flag <em>"andorian_empire"</em> is set OR Country flag <em>"tellarian_technocracy"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"ufp1"</em></li></ul></li>
+<li>Apply modifier <strong>"Federation Formation"</strong> for -1 days</li>
+<li>Apply modifier <strong>"The United Federation of Planets"</strong></li>
+<li><strong>For every country:</strong><ul>
+  <li>Remove country flag <em>"considering_federation"</em></li>
+  <li>Remove country flag <em>"wants_federation"</em></li>
+  <li>Remove country flag <em>"not_wants_federation"</em></li>
+  <li>Remove country flag <em>"federation_leader"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Understood.</li>
+<li>Keep existing designs.</li>
+<li>Proceed with Starfleet designs.</li>
+</ol>
+
+<h2>Option 1 of 3: Understood.</h2>
+
+<p>Button text key: <code>theFederation.6.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is United Earth Ufp: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 2 of 3: Keep existing designs.</h2>
+
+<p>Button text key: <code>theFederation.6.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>Not:</strong> Is United Earth Ufp:</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is a Vulcan story empire</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set Graphical Culture: Vulcan 01</li>
+  <li>Set country flag <em>"ufp_kept_own_ships"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set Graphical Culture: Andorian 01</li>
+  <li>Set country flag <em>"ufp_kept_own_ships"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"tellarian_technocracy"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set Graphical Culture: Tellarite 01</li>
+  <li>Set country flag <em>"ufp_kept_own_ships"</em></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ufp_kept_own_ships</code></p>
+
+<h2>Option 3 of 3: Proceed with Starfleet designs.</h2>
+
+<p>Button text key: <code>theFederation.6.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Is United Earth Ufp:</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set Graphical Culture: In Federation</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"switched_to_fed_gfx_culture"</em></li>
+  <li>Set Graphical Culture: In Federation</li>
+  <li>Add Appropriate Fed Ship Techs: <strong>yes</strong></li>
+  <li>Remove country flag <em>"generic_ent"</em></li>
+  <li>Remove country flag <em>"generic_tos"</em></li>
+  <li>Remove country flag <em>"generic_tmp"</em></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Emmette-Type Frigate</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Starfleet Design Principles</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Dummy AI Tech</li>
+    <li>Message: <strong>no</strong></li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Light Cruiser Blueprints</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Global flag <em>"nx_tech_delphic_expanse"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: The NX Project</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Enterprise Era: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"starfleet_ent"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Franklin Era: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"starfleet_franklin"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Original Series Era: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"starfleet_tos"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Discovery Era: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"starfleet_discovery"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Kelvin Era: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"starfleet_kelvin"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Wrath Of Khan Era: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"starfleet_tmp"</em></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_fix.192.html">STH_fix.192</a> after 3 days</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1000</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fix.192.html"><code>STH_fix.192</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>starfleet_discovery</code>, <code>starfleet_ent</code>, <code>starfleet_franklin</code>, <code>starfleet_kelvin</code>, <code>starfleet_tmp</code>, <code>starfleet_tos</code>, <code>switched_to_fed_gfx_culture</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_q_events.6000.html">sth_q_events.6000</a> after 3 days</li>
+</ul>
+
+<h2>Triggered By (4)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.5.html">The United Federation of Planets</a> (<code>theFederation.5</code>) - via option 1 "The birth of a federation."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.9.html">The United Federation of Planets</a> (<code>theFederation.9</code>) - via option 1 "The birth of a federation."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.10.html">The United Federation of Planets</a> (<code>theFederation.10</code>) - via option 1 "The birth of a federation."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.11.html">The United Federation of Planets</a> (<code>theFederation.11</code>) - via option 1 "The birth of a federation."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fix.192.html"><code>STH_fix.192</code></a> - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_q_events.6000.html">Federation? Whoop-ti-doo!</a> (<code>sth_q_events.6000</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 18.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.11.html">An invitation to join the peace summit at Babel One</a> (<code>STH_babel.11</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.30.html"><code>STH_babel.30</code></a></li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.31.html"><code>STH_babel.31</code></a></li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.32.html"><code>STH_babel.32</code></a></li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.13.html">The Coalition of Planets Formed</a> (<code>STH_babel.13</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1.html">The United Federation of Planets</a> (<code>theFederation.1</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1004.html"><code>theFederation.1004</code></a></li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/theFederation.10.html">The United Federation of Planets</a> (<code>theFederation.10</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/theFederation.6.html">The United Federation of Planets</a> (<code>theFederation.6</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>starfleet_discovery</code>, <code>starfleet_ent</code>, <code>starfleet_franklin</code>, <code>starfleet_kelvin</code>, <code>starfleet_tmp</code>, <code>starfleet_tos</code>, <code>switched_to_fed_gfx_culture</code>, <code>ufp_kept_own_ships</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

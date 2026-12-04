@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_start.30 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_start.30.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_start.30</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_start.30</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-start.html">Events &gt; sth_start</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.30">https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.30</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_start</code> (faction: generic, category: misc, 67 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_start.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a normal country</li>
+<li>Has Tng Era Scenario: <strong>no</strong></li>
+<li>Has Tng Era Mirror Scenario: <strong>no</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "sth_start.30 - Named Pool Leaders"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"united_earth"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li>Set leader flag <em>"nathanSamuels"</em></li>
+    <li>Change Leader Portrait: CharSamuels</li>
+    <li>+42 Set Age</li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Maxwell Forrest</li>
+    <li>Gender: Male</li>
+    <li>+55 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Intellectual</li>
+      <li>Trait: Army Veteran</li>
+      <li>Trait: Fleet Admiral</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Change Leader Portrait: Admiral Forrest</li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"maxwellForrest"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Carlos Ramirez</li>
+    <li>Gender: Male</li>
+    <li>+33 Set Age</li>
+    <li>+1 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Fleet Logistician</li>
+      <li>Trait: Gale-Speed</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Change Leader Portrait: Ramirez</li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"carlosRamirez"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"andorian_empire"</em> is set</li>
+  <li>Target "andorianSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:AndorianSpecies</li>
+    <li>Name: Thy'Lek Shran</li>
+    <li>Gender: Male</li>
+    <li>+42 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Aggressive</li>
+      <li>Trait: Unyielding</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"thylekShran"</em></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharShran</li></ul></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:AndorianSpecies</li>
+    <li>Name: Talas</li>
+    <li>Gender: Female</li>
+    <li>+33 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Unyielding</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"talas"</em></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+  <li>Target "romulanSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:RomulanSpecies</li>
+    <li>Name: Valdore Tr'Irrhaimehn</li>
+    <li>Gender: Male</li>
+    <li>+60 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Aggressive</li>
+      <li>Trait: Tal Shiar Operative</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"valdoreTrIrrhaimehn"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"cardassian_union"</em> is set</li>
+  <li>Target "cardassianSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Limor Tain</li>
+    <li>Gender: Male</li>
+    <li>+56 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Obsidian Order Operative</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"limorTain"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is AI-controlled</li>
+  <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li>Gain trait: <strong>Shapeshifter</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"vulcan_high_command"</em> is set</li>
+  <li>Target "vulcanSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:VulcanSpecies</li>
+    <li>Name: Kuvak</li>
+    <li>Gender: Male</li>
+    <li>+89 Set Age</li>
+    <li>+1 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Aggressive</li>
+      <li>Trait: Unifier</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"kuvak"</em></li></ul></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:VulcanSpecies</li>
+    <li>Name: T'Faral</li>
+    <li>Gender: Female</li>
+    <li>+77 Set Age</li>
+    <li>+1 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Skirmisher</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"tfaral"</em></li></ul></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:VulcanSpecies</li>
+    <li>Name: Tavin</li>
+    <li>Gender: Male</li>
+    <li>+55 Set Age</li>
+    <li>+1 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Archaeologist</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"tavin"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"tellarian_technocracy"</em> is set</li>
+  <li>Target "tellariteSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TellariteSpecies</li>
+    <li>Name: Naarg</li>
+    <li>Gender: Male</li>
+    <li>+35 Set Age</li>
+    <li>+1 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Unifier</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"naarg"</em></li></ul></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:TellariteSpecies</li>
+    <li>Name: Tevrin Krit</li>
+    <li>Gender: Male</li>
+    <li>+22 Set Age</li>
+    <li>+1 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Unyielding</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"tevrinkritt"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"orion_free_states"</em> is set</li>
+  <li>Target "orionSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:OrionSpecies</li>
+    <li>Name: K'Levin</li>
+    <li>Gender: Male</li>
+    <li>+23 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Pirate Captain</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"KLevin"</em></li></ul></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:OrionSpecies</li>
+    <li>Name: Devna</li>
+    <li>Gender: Male</li>
+    <li>+19 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Unifier</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"devna"</em></li></ul></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:OrionSpecies</li>
+    <li>Name: Gaila Tendi</li>
+    <li>Gender: Female</li>
+    <li>+22 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Archaeologist</li>
+      <li>Trait: Crime Family</li>
+      <li>Trait: Syndicate Associate</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"gailatendi"</em></li>
+      <li>Set leader flag <em>"crime_family_known"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+  <li>Target "ferengSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:FerengSpecies</li>
+    <li>Name: Krem</li>
+    <li>Gender: Male</li>
+    <li>+27 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Pirate Captain</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"krem"</em></li></ul></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:FerengSpecies</li>
+    <li>Name: Ulis</li>
+    <li>Gender: Male</li>
+    <li>+33 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Unifier</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"ulis"</em></li></ul></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:FerengSpecies</li>
+    <li>Name: Muk</li>
+    <li>Gender: Male</li>
+    <li>+22 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Slippery</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"muk"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>carlosRamirez</code>, <code>crime_family_known</code>, <code>devna</code>, <code>fixPortrait</code>, <code>gailatendi</code>, <code>KLevin</code>, <code>krem</code>, <code>kuvak</code>, <code>limorTain</code>, <code>maxwellForrest</code>, <code>muk</code>, <code>naarg</code>, <code>nathanSamuels</code>, <code>stnh_hero_leader</code>, <code>talas</code>, <code>tavin</code>, <code>tevrinkritt</code>, <code>tfaral</code>, <code>thylekShran</code>, <code>ulis</code>, <code>valdoreTrIrrhaimehn</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

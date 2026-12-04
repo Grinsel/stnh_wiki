@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>An alien burial ground discovered - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_emanations.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>An alien burial ground discovered</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_emanations.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-emanations.html">Events &gt; STH_emanations</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_emanations&amp;selectedEvent=STH_emanations.3">https://www.stnewhorizons.org/events.html?namespace=STH_emanations&amp;selectedEvent=STH_emanations.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_emanations</code> (faction: generic, category: anomaly, 4 events)</li>
+<li><strong>Title:</strong> An alien burial ground discovered (text key <code>STH_emanations.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_alienbodies</code> (<a href="https://www.stnewhorizons.org/pictures/alienbodies.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_emanations.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Upon reaching the asteroid field our scientists discover that the odd readings we were previously picking up seem to originate from caverns inside the asteroids, some of which even seem to have an atmosphere of their own. After sending a landing party to explore one of these sites our team stumbles upon a large quantity of alien bodies rapped around in some kind of biopolymer residues laying at the bottom of a cavern.</p>
+
+<p>By running further tests it is discovered that the readings of the unknown element appear to be coming from these alien bodies as they slowly decompose. The asteroid field as a whole also seems to have a unique and fluctuating energy pattern that appears to be still drawing some faint energy from some of the more recently deposited alien bodies. While conducting these studies our scientists observe an opening of a subspace vacuole that disappears as suddenly as it first appeared, but leaves behind a fresh alien body.</p>
+
+<p>Now the question becomes what should we do? Exploring the previously unknown element discovered here and the field's strange energy patterns could expand our scientific knowledge of the universe significantly. However what is clear as well is that this is a burial site for some unknown alien species who laid their dead here to rest.</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Set up a research station.</li>
+<li>We should respect the dead and leave them alone.</li>
+<li>What fortune. Our population will grow.</li>
+</ol>
+
+<h2>Option 1 of 3: Set up a research station.</h2>
+
+<p>Button text key: <code>STH_emanations.3.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Add deposit 8 physics research.</em> (key <code>STH_emanations.3.a.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "emanations":</strong><ul>
+  <li>Set Deposit: Anomalous Readings</li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: We should respect the dead and leave them alone.</h2>
+
+<p>Button text key: <code>STH_emanations.3.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Medium Scaling Unity Reward: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: What fortune. Our population will grow.</h2>
+
+<p>Button text key: <code>STH_emanations.3.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"kobali_republic"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"kobali_republic"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Apply modifier <strong>"Small population growth speed boost"</strong> for 1000 days</li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

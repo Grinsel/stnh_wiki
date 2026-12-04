@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Worf Emerges Victorious - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_redemption.31.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Worf Emerges Victorious</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_redemption.31</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-redemption.html">Events &gt; STH_redemption</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.31">https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.31</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_redemption</code> (faction: klingon, category: misc, 74 events)</li>
+<li><strong>Title:</strong> Worf Emerges Victorious (text key <code>STH_redemption.31.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_redemption4</code> (<a href="https://www.stnewhorizons.org/pictures/redemption4.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_redemption_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The two Klingons are locked in fierce combat, one fighting for vengeance and fueled by the rage of the injustices caused by the other. As the sounds of battle echos around, one man emerges triumphant, Worf, while Duras lies dead at his feet.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: Klingon Civil War.</li></ul></li>
+  <li>Set Situation Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Duras is Dead.</li>
+</ol>
+
+<h2>Option 1 of 1: Duras is Dead.</h2>
+
+<p>Button text key: <code>STH_redemption.31.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"worfLeader"</em> is set</li></ul></li>
+  <li>+450 Add Experience</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.38.html">STH_redemption.38</a> after 2 days</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Set country flag <em>"redemption_story_arc_duras_dead"</em></li>
+  <li>Set global flag <em>"redemption_story_arc_duras_dead"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.42.html">STH_redemption.42</a></li>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Klingon Civil War.</li></ul></li>
+    <li>Set Situation Locked: <strong>no</strong></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"durasLeader"</em> is set</li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li>
+    <li>Is player-controlled</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.33.html">STH_redemption.33</a></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.33.html">STH_redemption.33</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.33.html">Discommendation</a> (<code>STH_redemption.33</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.38.html">Time to Decide</a> (<code>STH_redemption.38</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.42.html">Duras Heir to the Empire</a> (<code>STH_redemption.42</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>redemption_story_arc_duras_dead</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.30.html">Right of Vengance</a> (<code>STH_redemption.30</code>) - via option 3 "Today is a Good Day to Die Duras."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.33.html">Discommendation</a> (<code>STH_redemption.33</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.38.html">Time to Decide</a> (<code>STH_redemption.38</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.42.html">Duras Heir to the Empire</a> (<code>STH_redemption.42</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 26 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.266.html"><code>STH_fix.266</code></a>; this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.266.html"><code>STH_fix.266</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.37.html">Time to Decide</a> (<code>STH_redemption.37</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.30.html">Right of Vengance</a> (<code>STH_redemption.30</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.31.html">Worf Emerges Victorious</a> (<code>STH_redemption.31</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>redemption_story_arc_duras_dead</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

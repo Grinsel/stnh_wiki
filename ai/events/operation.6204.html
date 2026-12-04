@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>operation.6204 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.6204.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>operation.6204</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.6204</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.6204">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.6204</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "target country" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "target country":</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"target_of_operation_arm_privateers"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "target country":</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Any Owned Starbase:</strong><ul>
+        <li>Has Starbase Size: Outpost</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Random Owned Starbase:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Has Starbase Size: Outpost</li></ul></li>
+        <li><strong>The star system:</strong><ul>
+          <li>Remember this as target <em>"privateer_system"</em></li>
+          <li>Create Pirate Country: <strong>yes</strong></li>
+          <li>Create Pirate Fleet: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li><strong>Random System Within Border:</strong><ul>
+        <li>Remember this as target <em>"privateer_system"</em></li>
+        <li>Create Pirate Country: <strong>yes</strong></li>
+        <li>Create Pirate Fleet: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.6205.html">operation.6205</a></li>
+  <li><strong>Target "target country":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.6206.html">operation.6206</a></li>
+    <li>Set country flag <em>"target_of_operation_arm_privateers"</em> (1080 days)</li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>Espionage Operation Event:</strong><ul>
+      <li>Id: Operation.6207</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.6205.html">Privateers Active</a> (<code>operation.6205</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.6206.html">Hostiles in [privateer_system.GetName]!</a> (<code>operation.6206</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.6204.html"><code>operation.6204</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.6204.html"><code>operation.6204</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.6205.html">Privateers Active</a> (<code>operation.6205</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.6206.html">Hostiles in [privateer_system.GetName]!</a> (<code>operation.6206</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>target_of_operation_arm_privateers</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

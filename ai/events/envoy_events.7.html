@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Star-Crossed Lovers - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/envoy_events.7.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Star-Crossed Lovers</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>envoy_events.7</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/envoy-events.html">Events &gt; envoy_events</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.7">https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.7</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>envoy_events</code> (faction: generic, category: misc, 21 events)</li>
+<li><strong>Title:</strong> Star-Crossed Lovers (text key <code>envoy_events.7.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_diplomatic_visit</code> (<a href="https://www.stnewhorizons.org/pictures/diplomatic_visit.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>envoy_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>It seems that, instead of performing [event_envoy.GetHerHis] task and representing [Root.GetAdj] interests, our envoy [event_envoy.GetName] has fallen for the charms of a [other_species_nation.GetAdj] diplomat. Fearing the repercussions of this transgression, the pair have eloped to the [third_party.GetName]: a nation whose dangerously liberal constitution permits such unions.</p>
+
+<p>In doing this, [event_envoy.GetName] has forfeited [event_envoy.GetHerHis] position as our envoy. However, this loss of control over our own officials has hurt our galactic standing. We must restore our reputation by apprehending the miscreant!</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country type is <strong>Fail text</strong></li>
+<li>Is Xenophobe</li>
+<li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+<li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+<li><strong>For any envoy where:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Has Envoy Task:</strong><ul>
+      <li>Task: None</li></ul></li></ul></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>Has Envoy Task:</strong><ul>
+          <li>Task: Harm Relations</li></ul></li>
+        <li><strong>Has Envoy Task:</strong><ul>
+          <li>Task: Improve Relations</li></ul></li></ul></li>
+      <li><strong>Envoy Location Country:</strong><ul>
+        <li>Is not a Gestalt Consciousness</li>
+        <li><strong>Not:</strong> Is the same species as The previous scope</li>
+        <li><strong>Not:</strong> Is the same species as The root scope</li>
+        <li><strong>For any relation where:</strong><ul>
+          <li>Is Xenophile</li>
+          <li>Has communications with The root scope</li>
+          <li>Is at peace</li>
+          <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+          <li>Has policy: <em>"refugees_allowed"</em></li></ul></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Has Envoy Task:</strong><ul>
+        <li>Task: In Federation</li></ul></li>
+      <li><strong>The root scope -&gt; The federation:</strong><ul>
+        <li><strong>For any member where:</strong><ul>
+          <li>Is not a Gestalt Consciousness</li>
+          <li><strong>Not:</strong> Is the same species as The root scope</li>
+          <li><strong>Not:</strong> Is the same species as Two scopes back</li>
+          <li><strong>For any relation where:</strong><ul>
+            <li>Is Xenophile</li>
+            <li>Has communications with The root scope</li>
+            <li>Is at peace</li>
+            <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+            <li>Has policy: <em>"refugees_allowed"</em></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Has Envoy Task:</strong><ul>
+        <li>Task: Galactic Community</li></ul></li>
+      <li><strong>For any country where:</strong><ul>
+        <li>Is not a Gestalt Consciousness</li>
+        <li>Is a Galactic Community member</li>
+        <li><strong>Not:</strong> Is the same species as The root scope</li>
+        <li><strong>Not:</strong> Is the same species as The previous scope</li>
+        <li><strong>For any relation where:</strong><ul>
+          <li>Is Xenophile</li>
+          <li>Has communications with The root scope</li>
+          <li>Is at peace</li>
+          <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+          <li>Has policy: <em>"refugees_allowed"</em></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"recent_envoy_event"</em> (5400 days)</li>
+<li><strong>Pick a random envoy:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>Has Envoy Task:</strong><ul>
+        <li>Task: None</li></ul></li></ul></li>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>All of:</strong><ul>
+        <li><strong>Any one of:</strong><ul>
+          <li><strong>Has Envoy Task:</strong><ul>
+            <li>Task: Harm Relations</li></ul></li>
+          <li><strong>Has Envoy Task:</strong><ul>
+            <li>Task: Improve Relations</li></ul></li></ul></li>
+        <li><strong>Envoy Location Country:</strong><ul>
+          <li>Is not a Gestalt Consciousness</li>
+          <li><strong>Not:</strong> Is the same species as The previous scope</li>
+          <li><strong>Not:</strong> Is the same species as The root scope</li>
+          <li><strong>For any relation where:</strong><ul>
+            <li>Is Xenophile</li>
+            <li>Has communications with The root scope</li>
+            <li>Is at peace</li>
+            <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+            <li>Has policy: <em>"refugees_allowed"</em></li></ul></li></ul></li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li><strong>Has Envoy Task:</strong><ul>
+          <li>Task: In Federation</li></ul></li>
+        <li><strong>The root scope -&gt; The federation:</strong><ul>
+          <li><strong>For any member where:</strong><ul>
+            <li>Is not a Gestalt Consciousness</li>
+            <li><strong>Not:</strong> Is the same species as The root scope</li>
+            <li><strong>Not:</strong> Is the same species as Two scopes back</li>
+            <li><strong>For any relation where:</strong><ul>
+              <li>Is Xenophile</li>
+              <li>Has communications with The root scope</li>
+              <li>Is at peace</li>
+              <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+              <li>Has policy: <em>"refugees_allowed"</em></li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li><strong>Has Envoy Task:</strong><ul>
+          <li>Task: Galactic Community</li></ul></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Is not a Gestalt Consciousness</li>
+          <li>Is a Galactic Community member</li>
+          <li><strong>Not:</strong> Is the same species as The root scope</li>
+          <li><strong>Not:</strong> Is the same species as The previous scope</li>
+          <li><strong>For any relation where:</strong><ul>
+            <li>Is Xenophile</li>
+            <li>Has communications with The root scope</li>
+            <li>Is at peace</li>
+            <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+            <li>Has policy: <em>"refugees_allowed"</em></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+  <li>Remember this as target <em>"event_envoy"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>Has Envoy Task:</strong><ul>
+        <li>Task: Harm Relations</li></ul></li>
+      <li><strong>Has Envoy Task:</strong><ul>
+        <li>Task: Improve Relations</li></ul></li></ul></li>
+    <li><strong>Envoy Location Country:</strong><ul>
+      <li>Is not a Gestalt Consciousness</li>
+      <li><strong>Not:</strong> Is the same species as The previous scope</li>
+      <li><strong>Not:</strong> Is the same species as The root scope</li>
+      <li><strong>For any relation where:</strong><ul>
+        <li>Is Xenophile</li>
+        <li>Has communications with The root scope</li>
+        <li>Is at peace</li>
+        <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+        <li>Has policy: <em>"refugees_allowed"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Envoy Location Country:</strong><ul>
+      <li>Remember this as target <em>"other_species_nation"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>Has Envoy Task:</strong><ul>
+      <li>Task: In Federation</li></ul></li>
+    <li><strong>The root scope -&gt; The federation:</strong><ul>
+      <li><strong>For any member where:</strong><ul>
+        <li>Is not a Gestalt Consciousness</li>
+        <li><strong>Not:</strong> Is the same species as The root scope</li>
+        <li><strong>Not:</strong> Is the same species as Two scopes back</li>
+        <li><strong>For any relation where:</strong><ul>
+          <li>Is Xenophile</li>
+          <li>Has communications with The root scope</li>
+          <li>Is at peace</li>
+          <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+          <li>Has policy: <em>"refugees_allowed"</em></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The root scope -&gt; The federation:</strong><ul>
+      <li><strong>Random Member:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is not a Gestalt Consciousness</li>
+          <li><strong>Not:</strong> Is the same species as The root scope</li>
+          <li><strong>Not:</strong> Is the same species as Two scopes back</li>
+          <li><strong>For any relation where:</strong><ul>
+            <li>Is Xenophile</li>
+            <li>Has communications with The root scope</li>
+            <li>Is at peace</li>
+            <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+            <li>Has policy: <em>"refugees_allowed"</em></li></ul></li></ul></li>
+        <li>Remember this as target <em>"other_species_nation"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is not a Gestalt Consciousness</li>
+        <li>Is a Galactic Community member</li>
+        <li><strong>Not:</strong> Is the same species as The root scope</li>
+        <li><strong>Not:</strong> Is the same species as The previous scope</li>
+        <li><strong>For any relation where:</strong><ul>
+          <li>Is Xenophile</li>
+          <li>Has communications with The root scope</li>
+          <li>Is at peace</li>
+          <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+          <li>Has policy: <em>"refugees_allowed"</em></li></ul></li></ul></li>
+      <li>Remember this as target <em>"other_species_nation"</em></li></ul></li></ul></li>
+  <li>Exile leader as: star_crossed_lover_envoy</li></ul></li>
+<li><strong>Target "other species nation":</strong><ul>
+  <li><strong>Random Relation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Xenophile</li>
+      <li>Has communications with The root scope</li>
+      <li>Is at peace</li>
+      <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"third_party"</em></li></ul></li></ul></li>
+<li><strong>Set Espionage Diplo Incident Success Flag:</strong><ul>
+  <li>FLAG: Eloping Envoy</li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>The [third_party.GetSpeciesNamePlural] owe us their help.</li>
+<li>Approach them and appeal to reason.</li>
+<li>Let it be; the affair will be forgotten soon enough.</li>
+</ol>
+
+<h2>Option 1 of 3: The [third_party.GetSpeciesNamePlural] owe us their help.</h2>
+
+<p>Button text key: <code>envoy_events.7.A</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Num Favors:</strong><ul>
+  <li><strong>Target:</strong> event_target:third_party</li>
+  <li>Value: at least 2</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Remove Favors:</strong><ul>
+  <li><strong>Target:</strong> event_target:third_party</li>
+  <li><code>value = 2</code></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li><strong>Target "third party":</strong><ul>
+    <li>Relative power: [{"who":"root"},{"value":{"&gt;=":"superior"}}]</li></ul></li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li><strong>Target "third party":</strong><ul>
+    <li>Relative power: [{"who":"root"},{"value":"overwhelming"}]</li></ul></li></ul></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>Target "third party":</strong><ul>
+    <li>Relative power: [{"who":"root"},{"value":"pathetic"}]</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Approach them and appeal to reason.</h2>
+
+<p>Button text key: <code>envoy_events.7.B</code></p>
+
+<p><strong>Tooltip:</strong> <em>If the [third_party.GetName] accepts, we will owe them 2 Favors.</em> (key <code>envoy_events.7.B.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "third party":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/envoy_events.8.html">envoy_events.8</a> after 15 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Target "third party":</strong><ul>
+    <li><strong>Opinion Level:</strong><ul>
+      <li>Who: Root</li>
+      <li>Level: at most poor</li></ul></li></ul></li></ul></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>Target "third party":</strong><ul>
+    <li><strong>Opinion Level:</strong><ul>
+      <li>Who: Root</li>
+      <li>Level: at least good</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.8.html">Incoming Transmission</a> (<code>envoy_events.8</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Let it be; the affair will be forgotten soon enough.</h2>
+
+<p>Button text key: <code>envoy_events.7.D</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply modifier <strong>"Diplomatic Corps Ridiculed"</strong> for 3600 days</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0.5</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.8.html">Incoming Transmission</a> (<code>envoy_events.8</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.7.html">Star-Crossed Lovers</a> (<code>envoy_events.7</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.7.html">Star-Crossed Lovers</a> (<code>envoy_events.7</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.8.html">Incoming Transmission</a> (<code>envoy_events.8</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.10.html">The [From.GetAdj] Response</a> (<code>envoy_events.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.9.html">The [From.GetAdj] Response</a> (<code>envoy_events.9</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.11.html">[From.GetAdj] Special Ops Mission</a> (<code>envoy_events.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.13.html">[From.GetAdj] Special Ops Mission Thwarted</a> (<code>envoy_events.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.12.html">Special Ops Mission Successful</a> (<code>envoy_events.12</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.14.html">Special Ops Mission Unsuccessful</a> (<code>envoy_events.14</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_envoy_event</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

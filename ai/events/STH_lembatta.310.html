@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Horizon Signal - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_lembatta.310.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Horizon Signal</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_lembatta.310</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.html">Events &gt; STH_lembatta</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&amp;selectedEvent=STH_lembatta.310">https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&amp;selectedEvent=STH_lembatta.310</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_lembatta</code> (faction: generic, category: misc, 59 events)</li>
+<li><strong>Title:</strong> The Horizon Signal (text key <code>STH_lembatta.310.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_lembatta_cluster2</code> (<a href="https://www.stnewhorizons.org/pictures/Lembatta_Cluster2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_lembatta_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Five years after the Accord Field Office opened, its long-baseline sensors isolate a faint subspace bearing beyond the old red lanes. The signature uses a variation of the Acheron emergency code, but its destination lies outside every chart recovered at Lembatta. Federation scholars request a transparent investigation, while Klingon observers warn that releasing the route could invite a contest for whatever survived there.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"lembatta_horizon_federation_interest"</em> is set</li>
+<li>Country flag <em>"lembatta_horizon_klingon_interest"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Five years after the Accord Field Office opened, its long-baseline sensors isolate a faint subspace bearing beyond the old red lanes. The signature uses a variation of the Acheron emergency code, but its destination lies outside every chart recovered at Lembatta. Federation scholars ask that the data be shared openly so any future expedition begins as a scientific mission rather than a territorial claim.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"lembatta_horizon_federation_interest"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"lembatta_horizon_klingon_interest"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Five years after the Accord Field Office opened, its long-baseline sensors isolate a faint subspace bearing beyond the old red lanes. The signature uses a variation of the Acheron emergency code, but its destination lies outside every chart recovered at Lembatta. Klingon observers warn that the route may conceal strategically valuable ruins and urge caution before the information spreads beyond the Accord's custodians.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"lembatta_horizon_klingon_interest"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"lembatta_horizon_federation_interest"</em> is set</li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Five years after the Accord Field Office opened, its long-baseline sensors isolate a faint subspace bearing beyond the old red lanes. The signature uses a variation of the Acheron emergency code, but its destination lies outside every chart recovered at Lembatta. It is not an emergency and demands no immediate response, but it is a credible lead for a future voyage of discovery.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"lembatta_horizon_federation_interest"</em> is set OR Country flag <em>"lembatta_horizon_klingon_interest"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remove country flag <em>"lembatta_horizon_federation_interest"</em></li>
+<li>Remove country flag <em>"lembatta_horizon_klingon_interest"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"lembatta_horizon_federation_interest"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"lembatta_horizon_klingon_interest"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.319.html">STH_lembatta.319</a> after 1 days</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Log and share the lead for future exploration.</li>
+<li>Classify the coordinates until a later expedition is ready.</li>
+</ol>
+
+<h2>Option 1 of 2: Log and share the lead for future exploration.</h2>
+
+<p>Button text key: <code>STH_lembatta.310.share</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"lembatta_horizon_lead"</em></li>
+<li>Set country flag <em>"lembatta_horizon_lead_shared"</em></li>
+<li>Small Scaling Unity Reward: <strong>yes</strong></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>lembatta_horizon_lead</code>, <code>lembatta_horizon_lead_shared</code></p>
+
+<h2>Option 2 of 2: Classify the coordinates until a later expedition is ready.</h2>
+
+<p>Button text key: <code>STH_lembatta.310.classify</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"lembatta_horizon_lead"</em></li>
+<li>Set country flag <em>"lembatta_horizon_lead_classified"</em></li>
+<li>Small Artifacts Reward: <strong>yes</strong></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>lembatta_horizon_lead</code>, <code>lembatta_horizon_lead_classified</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.319.html">Accord Patrol Requested</a> (<code>STH_lembatta.319</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.310.html">The Horizon Signal</a> (<code>STH_lembatta.310</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.310.html">The Horizon Signal</a> (<code>STH_lembatta.310</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.319.html">Accord Patrol Requested</a> (<code>STH_lembatta.319</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>lembatta_horizon_federation_interest</code>, <code>lembatta_horizon_klingon_interest</code>, <code>lembatta_horizon_lead</code>, <code>lembatta_horizon_lead_classified</code>, <code>lembatta_horizon_lead_shared</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

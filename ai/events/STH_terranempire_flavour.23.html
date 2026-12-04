@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Coup - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.23.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Coup</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_terranempire_flavour.23</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-terranempire-flavour.html">Events &gt; STH_terranempire_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&amp;selectedEvent=STH_terranempire_flavour.23">https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&amp;selectedEvent=STH_terranempire_flavour.23</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_terranempire_flavour</code> (faction: mirror, category: misc, 30 events)</li>
+<li><strong>Title:</strong> The Coup (text key <code>STH_terranempire_flavour.23.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>STH_emperorAssassination5</code> (<a href="https://www.stnewhorizons.org/pictures/emperorAssassination5.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_terranempire_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Despite their best efforts, the protectors and automated defense systems of the Palace were unable to stop [Root.GetCaptainTitle] [From.GetName] from reaching the throne room. A short firefight has followed, in which [Root.GetRulerTitle] [Root.Ruler.GetName] was killed by the attackers. However, [Root.GetHeirTitle] [Root.GetHeirName] was able to pick up and activate [Root.GetRulerTitle]'s emergency transporter device, teleporting away to the reserve security command center. From there, the [Root.GetHeirTitle] has rallied remaining loyal guards and led a counterattack on the throne room, eventually managing to suppress the renegades' resistance and kill [From.GetName] in the process.</p>
+
+<p>With [Root.Ruler.GetName] dead and the uprising crushed, by the right of succession [Root.GetHeirName] is now the new leader of the [Root.GetName].</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Long live [Root.GetHeirName]!</li>
+</ol>
+
+<h2>Option 1 of 1: Long live [Root.GetHeirName]!</h2>
+
+<p>Button text key: <code>STH_terranempire_flavour.23.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Kill leader:</strong><ul>
+  <li>Ruler: <strong>yes</strong></li>
+  <li>Show Notification: <strong>no</strong></li>
+  <li>Heir: <strong>no</strong></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.25.html">STH_terranempire_flavour.25</a> after 28000 days (random delay up to 14000 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.25.html"><code>STH_terranempire_flavour.25</code></a></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.20.html">The Coup</a> (<code>STH_terranempire_flavour.20</code>) - via option 1 "Protect the [Root.GetRulerTitle]!", option 2 "[Root.Ruler.GetName]'s reign has lasted long enough."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.25.html"><code>STH_terranempire_flavour.25</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 27 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.html"><code>STH_terranempire_flavour.45</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.html"><code>STH_terranempire_flavour.45</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.50.html">The Interregnum</a> (<code>STH_terranempire_flavour.50</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.62.html">The Interregnum</a> (<code>STH_terranempire_flavour.62</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.25.html"><code>STH_terranempire_flavour.25</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.23.html">The Coup</a> (<code>STH_terranempire_flavour.23</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

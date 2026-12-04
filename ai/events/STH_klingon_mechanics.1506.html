@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Promote to Great House - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Promote to Great House</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics.1506</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.html">Events &gt; STH_klingon_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1506">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1506</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics</code> (faction: klingon, category: misc, 58 events)</li>
+<li><strong>Title:</strong> Promote to Great House (text key <code>STH_klingon_mechanics.1506.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The arrangements are in place to raise the status of [FROM.GetName] from Noble House to one of the ruling Great Houses, despite many of within the High Council voicing their objections to the plans.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+<li>Is independent</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"federation_integration_kdf_great_houses_integrate"</em> is set</li>
+  <li>Country flag <em>"federation_integration_kdf_great_houses_pirate"</em> is set</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Promote to Great House.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 2: Promote to Great House.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1506.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"noble_house_promotion_cooldown"</em> (3600 days)</li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_kruge"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Great House Kruge Effect: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_mowga"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Great House Mowga Effect: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_dgor"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Great House Dgor Effect: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_tkuvma"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Great House Tkuvma Effect: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_kmpec"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Great House Kmpec Effect: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_gorkon"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Great House Gorkon Effect: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_vrag"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Great House Vrag Effect: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_ktohmaag"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Great House Ktohmaag Effect: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_palkar"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Great House Palkar Effect: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_noggra"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Great House Noggra Effect: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_targesh"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Great House Targesh Effect: <strong>yes</strong></li></ul></li>
+<li><strong>Every Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"klingon_ruling_house"</em> is set</li>
+    <li>Country type is <strong>Great House</strong></li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong><ul>
+      <li>Apply opinion modifier <em>"opinion_house_promotion_bad"</em> towards Target "klingon empire"</li>
+      <li><strong>Random Agreement:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li>Is the same as Target "klingon empire"</li></ul></li>
+          <li><strong>Target:</strong><ul>
+            <li>Is the same as The root scope</li></ul></li></ul></li>
+        <li>-50 Add Loyalty</li></ul></li></ul></li>
+    <li><strong>40:</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Is the same as Target "new noble house"</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>30:</strong><ul>
+        <li>Apply opinion modifier <em>"opinion_house_disloyalty"</em> towards Target "new noble house"</li></ul></li>
+      <li><strong>70:</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>noble_house_promotion_cooldown</code></p>
+
+<h2>Option 2 of 2: Back.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1504.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_kruge"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove country flag <em>"promote_kruge"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_mowga"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove country flag <em>"promote_mowga"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_dgor"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove country flag <em>"promote_dgor"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_tkuvma"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove country flag <em>"promote_tkuvma"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_kmpec"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove country flag <em>"promote_kmpec"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_gorkon"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove country flag <em>"promote_gorkon"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_vrag"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove country flag <em>"promote_vrag"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_ktohmaag"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove country flag <em>"promote_ktohmaag"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_palkar"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove country flag <em>"promote_palkar"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_noggra"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove country flag <em>"promote_noggra"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"promote_targesh"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove country flag <em>"promote_targesh"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">STH_klingon_mechanics.1010</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1505.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1505</code>) - via option 1 "Promote House D'Ghor.", option 2 "Promote House Mowga.", option 3 "Promote House T'Kuvma.", option 4 "Promote House Gorkon.", option 5 "Promote House K'Mpec.", option 6 "Promote House Vrag.", option 7 "Promote House Targesh.", option 8 "Promote House K'Toh-maag.", option 9 "Promote House Palkar.", option 10 "Promote House Noggra.", option 11 "Promote House Kruge."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1600</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.html">Promote to Great House</a> (<code>STH_klingon_mechanics.1506</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>noble_house_promotion_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

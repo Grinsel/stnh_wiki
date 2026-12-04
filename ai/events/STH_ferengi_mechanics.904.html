@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A Ferengi Commercial Proposal - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.904.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A Ferengi Commercial Proposal</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_ferengi_mechanics.904</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-mechanics.html">Events &gt; STH_ferengi_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&amp;selectedEvent=STH_ferengi_mechanics.904">https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&amp;selectedEvent=STH_ferengi_mechanics.904</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_ferengi_mechanics</code> (faction: ferengi, category: misc, 27 events)</li>
+<li><strong>Title:</strong> A Ferengi Commercial Proposal (text key <code>STH_ferengi_mechanics.904.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ferengiCommerceAuthority</code> (<a href="https://www.stnewhorizons.org/pictures/ferengiCommerceAuthority.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_ferengi_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Representatives of the Ferengi Commerce Authority have contacted us with what they describe as a mutually profitable stabilisation package. The proposal includes immediate material support, favourable credit arrangements, and a number of small contractual clauses that are apparently 'standard practice under the Rules of Acquisition'.</p>
+
+<p>Accepting the offer would provide useful resources and improve relations with the Ferengi Alliance, though it is unlikely they are acting from pure generosity.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+<li><strong>The source:</strong><ul>
+  <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+  <li>Country type is <strong>Fail text</strong></li></ul></li>
+<li><strong>Not:</strong> Is the same as The source</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Accept the Ferengi offer.</li>
+<li>Decline their contract.</li>
+</ol>
+
+<h2>Option 1 of 2: Accept the Ferengi offer.</h2>
+
+<p>Button text key: <code>STH_ferengi_mechanics.904.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Excellent. A mutually profitable arrangement, and therefore the best kind.</li>
+<li>Gain Energy Credits +500, Minerals +250</li>
+<li>Apply opinion modifier <em>"opinion_trade_gift"</em> towards The source</li>
+<li><strong>The source:</strong><ul>
+  <li>Apply modifier <strong>"Bankrolled Commercial Contacts"</strong> for 1800 days</li>
+  <li><em>Log: "FERENGI AI DEBUG: commercial bankroll offer accepted"</em></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 85</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Is at war</li>
+  <li><strong>The source:</strong><ul>
+    <li>Is Hostile: Root</li></ul></li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if Has <strong>Fanatic Xenophobe</strong> ethic</li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li>Has Energy Credits: Amount: fewer than 1000</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Decline their contract.</h2>
+
+<p>Button text key: <code>STH_ferengi_mechanics.904.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> A shame. We will file the appropriate disappointment surcharge.</li>
+<li><strong>The source:</strong><ul>
+  <li>Gain Latinum +150</li>
+  <li><em>Log: "FERENGI AI DEBUG: commercial bankroll offer refused"</em></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 15</code></li>
+<li><strong>More likely (x3)</strong> if Has <strong>Fanatic Xenophobe</strong> ethic</li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li>Has Energy Credits: Amount: fewer than 1000</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.901.html"><code>STH_ferengi_mechanics.901</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.900.html"><code>STH_ferengi_mechanics.900</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.900.html"><code>STH_ferengi_mechanics.900</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.901.html"><code>STH_ferengi_mechanics.901</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.902.html"><code>STH_ferengi_mechanics.902</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.903.html"><code>STH_ferengi_mechanics.903</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.904.html">A Ferengi Commercial Proposal</a> (<code>STH_ferengi_mechanics.904</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

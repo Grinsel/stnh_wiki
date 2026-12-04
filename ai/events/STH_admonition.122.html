@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Romulan Sun Supernova - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.122.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Romulan Sun Supernova</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.122</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.122">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.122</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Romulan Sun Supernova (text key <code>STH_admonition.122.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_zhatVash2</code> (<a href="https://www.stnewhorizons.org/pictures/zhatVash2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Praetor, all may not be lost, the commander of the Tal Shiar has contacted us via a private link, they claim to speak on behalf of an organisation called the Zhat Vash. They claim to have access to information which could be used to quell the issues within our sun, but it comes at a price. They claim that buried deep within the Borg Artifact is a technology assimilated by the Borg Collective that could be used to stabilize the homeworld's star.</p>
+
+<p>The price for this information is the freedom to sabotage our allies synthetic programme which they are using to build their rescue fleets.</p>
+
+<p>The mysterious figure assures us that there will be no fall back on the Romulan Star Empire, after all, who would sabotage their savours?</p>
+
+<p>This would be a huge gamble.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>We have been contacted by our liaison within the Tal Shiar, they claim to have information from a group called the Zhat Vash, which could save the homeworld's sun, but it comes at a price and an opportunity for revenge on the those within [romulan_nova_rescue_country.GetName] who previously abandoned us to a fiery death. Deep within the archives of the Borg Artifact hides a technology from a species long assimilated which could be used to save our homeworld.</p>
+
+<p>In exchange they want to launch a covert attack on the Android factories on the planet [romulan_nova_rescue_planet.GetName], this could be a chance to deal the revenge so many Romulans crave and save our home.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Abort Special Project:</strong><ul>
+    <li>Type: Use Synthetics Work force to boost production</li>
+    <li>Location: Event Target:Romulan Nova Rescue Planet</li></ul></li>
+  <li><strong>Random Ambient Object:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Ambient Object Flag: BorgartifactDebris</li></ul></li>
+    <li>Remember this as target <em>"romulan_borg_artifact_debris_field"</em></li></ul></li>
+  <li><strong>Random Ambient Object:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Ambient Object Flag: Romulan Borg Artifact Debris Field</li></ul></li>
+    <li>Remember this as target <em>"romulan_borg_artifact_debris_field"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>Launch the attack.</li>
+<li>Launch the attack.</li>
+<li>Launch the attack.</li>
+<li>Reject the plan.</li>
+<li>Reject the plan.</li>
+<li>We must accept our fate.</li>
+<li>Launch the attack.</li>
+</ol>
+
+<h2>Option 1 of 7: Launch the attack.</h2>
+
+<p>Button text key: <code>STH_admonition.122.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is player-controlled</li>
+  <li><strong>Any Ambient Object:</strong><ul>
+    <li>Is Ambient Object Type: The Artifact</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Large Fixed Influence Reward: <strong>yes</strong></li>
+  <li>Set global flag <em>"children_of_mars_attack"</em></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Obtain the Technology to save the Star</li>
+    <li>Location: Event Target:Romulan Borg Artifact Debris Field</li></ul></li>
+  <li><strong>Target "romulan nova rescue country":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">STH_admonition.124</a> after 5 days</li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"romulan_nova_rescue_country"</em> is set</li></ul></li>
+      <li><strong>The owner:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">STH_admonition.124</a> after 5 days</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.124</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>children_of_mars_attack</code></p>
+
+<h2>Option 2 of 7: Launch the attack.</h2>
+
+<p>Button text key: <code>STH_admonition.122.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is player-controlled</li>
+  <li>Global flag <em>"borg_artifact_destroyed_combat"</em> is set</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Global flag <em>"borg_artifact_built"</em> is set</li>
+    <li>Global flag <em>"the_borg_artifact_ship_abandoned"</em> is set</li>
+    <li><strong>Any Ambient Object:</strong><ul>
+      <li>Is Ambient Object Type: The Artifact</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Large Fixed Influence Reward: <strong>yes</strong></li>
+  <li>Set global flag <em>"children_of_mars_attack"</em></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Obtain the Technology to save the Star</li>
+    <li>Location: Event Target:Romulan Borg Artifact Debris Field</li></ul></li>
+  <li><strong>Target "romulan nova rescue country":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">STH_admonition.124</a> after 5 days</li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"romulan_nova_rescue_country"</em> is set</li></ul></li>
+      <li><strong>The owner:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">STH_admonition.124</a> after 5 days</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.124</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>children_of_mars_attack</code></p>
+
+<h2>Option 3 of 7: Launch the attack.</h2>
+
+<p>Button text key: <code>STH_admonition.122.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is player-controlled</li>
+  <li>Global flag <em>"the_borg_artifact_ship_abandoned"</em> is set</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Global flag <em>"borg_artifact_built"</em> is set</li>
+    <li>Global flag <em>"borg_artifact_destroyed_combat"</em> is set</li>
+    <li><strong>Any Ambient Object:</strong><ul>
+      <li>Is Ambient Object Type: The Artifact</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Large Fixed Influence Reward: <strong>yes</strong></li>
+  <li>Set global flag <em>"children_of_mars_attack"</em></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Obtain the Technology to save the Star</li>
+    <li>Location: Event Target:Romulan Borg Artifact Debris Field</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>children_of_mars_attack</code></p>
+
+<h2>Option 4 of 7: Reject the plan.</h2>
+
+<p>Button text key: <code>STH_admonition.122.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Edict: Edict Zhat Vash</li>
+  <li>Is player-controlled</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.123.html">STH_admonition.123</a> after 5 days</li>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Romulan Supernova</li></ul></li>
+    <li>Set Situation Locked: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.123.html">Romulan Leader assassinated</a> (<code>STH_admonition.123</code>)</li>
+</ul>
+
+<h2>Option 5 of 7: Reject the plan.</h2>
+
+<p>Button text key: <code>STH_admonition.122.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has Edict: Edict Zhat Vash</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Romulan Supernova</li></ul></li>
+    <li>Set Situation Locked: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h2>Option 6 of 7: We must accept our fate.</h2>
+
+<p>Button text key: <code>STH_admonition.122.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is player-controlled</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Abort Situation: This</li>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.136.html">STH_admonition.136</a> after 360 days (random delay up to 180 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.136.html">Romulan star goes Supernova</a> (<code>STH_admonition.136</code>)</li>
+</ul>
+
+<h2>Option 7 of 7: Launch the attack.</h2>
+
+<p>Button text key: <code>STH_admonition.122.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is AI-controlled</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Large Fixed Influence Reward: <strong>yes</strong></li>
+  <li>Set global flag <em>"children_of_mars_attack"</em></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li><strong>Random Situation:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is Situation Type: Romulan Supernova</li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.134.html">STH_admonition.134</a> after 100 days (random delay up to 30 days)</li></ul></li></ul></li>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.136.html">STH_admonition.136</a> after 100 days (random delay up to 30 days)</li></ul></li></ul></li>
+  <li><strong>Target "romulan nova rescue country":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">STH_admonition.124</a> after 5 days</li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"romulan_nova_rescue_country"</em> is set</li></ul></li>
+      <li><strong>The owner:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">STH_admonition.124</a> after 5 days</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.124</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.136.html">Romulan star goes Supernova</a> (<code>STH_admonition.136</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>children_of_mars_attack</code></p>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.123.html">Romulan Leader assassinated</a> (<code>STH_admonition.123</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.124</code>) - from option 1, option 2, option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.136.html">Romulan star goes Supernova</a> (<code>STH_admonition.136</code>) - from option 6, option 7</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.136.html">Romulan star goes Supernova</a> (<code>STH_admonition.136</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.122.html">Romulan Sun Supernova</a> (<code>STH_admonition.122</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>children_of_mars_attack</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

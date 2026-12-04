@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>KDF yo'naD Fleet Headquarters - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/megastructures/STH_kdf_imperial_shipyards.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>KDF yo'naD Fleet Headquarters</h1>
+
+<ul>
+<li><strong>Type:</strong> Megastructure</li>
+<li><strong>ID:</strong> <code>STH_kdf_imperial_shipyards</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures &gt; STNH megastructures</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_kdf_imperial_shipyards">https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_kdf_imperial_shipyards</a></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Imperial HQ and Shipyards have served as the Empire's main shipbuilding function for the United Empire and have constructed many of the KDF's most memorable warships.</p>
+
+<h2>Stats</h2>
+
+<ul>
+<li><strong>Origin:</strong> STNH (shown on the wiki page by default)</li>
+<li><strong>Build Time:</strong> 720 days</li>
+<li><strong>Entity:</strong> <code>kdf_naval_museum_entity</code></li>
+<li><strong>Construction entity:</strong> <code>kdf_naval_museum_entity</code></li>
+<li><strong>Upgrade From:</strong> none in the data</li>
+<li><strong>Portrait:</strong> <code>GFX_megastructure_construction_background</code></li>
+<li><strong>File:</strong> <code>STH_shipyards.txt</code></li>
+</ul>
+
+<h2>Prerequisites</h2>
+
+<p>No technology prerequisites in the data.</p>
+
+<h2>Resources (cost, upkeep, production)</h2>
+
+<ul>
+<li>Category: Megastructures</li>
+<li><strong>Cost:</strong><ul>
+  <li>+500 Minerals</li>
+  <li>+150 Alloys</li>
+  <li>+200 Energy Credits</li>
+  <li>+35 Unity</li></ul></li>
+</ul>
+
+<h2>Modifiers (effects while it exists)</h2>
+
+<ul>
+<li><strong>Station Modifier:</strong><ul>
+  <li>+5 Shipyard Capacity</li>
+  <li>+33% Shipyard Build Speed</li>
+  <li>-25% Shipyard Build Cost</li></ul></li>
+</ul>
+
+<h2>Potential (when it appears as an option)</h2>
+
+<ul>
+<li>Graphical Culture: Klingon OR Graphical Culture: Kc Alliance 01</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"kdf_imperial_master_yards_country"</em> is set</li>
+    <li><strong>For any owned fleet where:</strong><ul>
+      <li>Fleet flag <em>"kdf_shipyards"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Possible (conditions to build)</h2>
+
+<ul>
+<li>starbase exists</li>
+<li>Is Inside Border: From</li>
+<li><strong>The source:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"kdf_imperial_master_yards_country"</em> is set</li>
+      <li><strong>For any owned fleet where:</strong><ul>
+        <li>Fleet flag <em>"kdf_shipyards"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>On Build Complete (what happens when finished)</h2>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"kdfbuilderCountry"</em></li></ul></li>
+<li>Set star flag <em>"STH_kdf_imperial_shipyards_built"</em></li>
+<li><strong>The source's source -&gt; The planet:</strong><ul>
+  <li>Set Carrier Flag: Has Shipyard</li>
+  <li>Set Carrier Flag: Has Imperial Master Yards</li>
+  <li>Remember this globally as target <em>"has_imperial_master_yards_planet"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "kdfbuilderCountry":</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set OR Country flag <em>"mirror_klingon_cardassian_alliance"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"kdf_master_yards"</em></li></ul></li>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: KDF Master Shipyards</li>
+    <li>Type: Shipyard</li>
+    <li>Authority: Agency</li>
+    <li>Species: Event Target:KdfbuilderCountry</li>
+    <li><strong>Flag:</strong><ul>
+      <li><strong>Icon:</strong><ul>
+        <li>Category: Trek</li>
+        <li>File: Klingon War Museum.Dds</li></ul></li>
+      <li><strong>Background:</strong><ul>
+        <li>Category: Backgrounds</li>
+        <li>File: Circle.Dds</li></ul></li>
+      <li><strong>Colors:</strong><ul>
+        <li>red</li>
+        <li>black</li>
+        <li>red</li>
+        <li>null</li></ul></li></ul></li>
+    <li>Ethos: Event Target:KdfbuilderCountry</li>
+    <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Remember this as target <em>"kdf_imperial_master_yards_country"</em></li>
+      <li>Set country flag <em>"kdf_imperial_master_yards_country_for:@event_target:kdfbuilderCountry"</em></li>
+      <li>Set country flag <em>"kdf_imperial_master_yards_country"</em></li>
+      <li><strong>Set Subject Of:</strong><ul>
+        <li>Who: Event Target:KdfbuilderCountry</li>
+        <li>Preset: Naval Shipyard</li></ul></li>
+      <li>Set country flag <em>"agency_of:@event_target:kdfbuilderCountry"</em></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li>Name: KDF Imperial Master Yards</li>
+        <li><strong>Settings:</strong><ul>
+          <li>Spawn Debris: <strong>no</strong></li></ul></li>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: Target "kdf imperial master yards country"</li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Design: Klingon War Museum</li></ul></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Design: Klingon War Museum</li></ul></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Design: Klingon War Museum</li></ul></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: KDF Yo'NaD HQ</li>
+            <li>Design: Klingon War Museum</li></ul></li>
+          <li><strong>Set Location:</strong><ul>
+            <li><strong>Target:</strong> event_target:has_imperial_master_yards_planet</li>
+            <li>+0 Distance</li></ul></li>
+          <li>Remember this as target <em>"kdf_shipyards"</em></li>
+          <li>Set fleet flag <em>"kdf_shipyards"</em></li>
+          <li>Set fleet flag <em>"sth_can_repair_ships"</em></li>
+          <li><strong>Target "kdf imperial master yards country":</strong><ul>
+            <li>Set Custom Capital Location: Event Target:Kdf Shipyards</li></ul></li></ul></li></ul></li>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Random Ruler</li>
+        <li>Species: Event Target:KdfbuilderCountry</li>
+        <li>Name:</li>
+        <li>+3 Skill</li></ul></li>
+      <li>Establish Communications No Message: Event Target:KdfbuilderCountry</li>
+      <li>Remove Megastructure: Fromfrom</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>3D Model</h2>
+
+<p>The wiki page has a 3D model viewer for this megastructure, with these faction variants:</p>
+
+<ul>
+<li><code>generic</code></li>
+</ul>
+
+<h2>Flags set</h2>
+
+<p>Flags that this megastructure's scripts set (useful to find events that check them):</p>
+
+<ul>
+<li><code>STH_kdf_imperial_shipyards_built</code></li>
+<li><code>agency_of:@event_target:kdfbuilderCountry</code></li>
+<li><code>kdf_imperial_master_yards_country</code></li>
+<li><code>kdf_imperial_master_yards_country_for:@event_target:kdfbuilderCountry</code></li>
+<li><code>kdf_master_yards</code></li>
+<li><code>kdf_shipyards</code></li>
+<li><code>sth_can_repair_ships</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

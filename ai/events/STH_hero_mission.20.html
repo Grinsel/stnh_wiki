@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Rebels attack! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.20.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Rebels attack!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mission.20</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mission.html">Events &gt; STH_hero_mission</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&amp;selectedEvent=STH_hero_mission.20">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&amp;selectedEvent=STH_hero_mission.20</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mission</code> (faction: generic, category: misc, 26 events)</li>
+<li><strong>Title:</strong> Rebels attack! (text key <code>STH_hero_mission.20.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:diplomatic_target1</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_maquisValJean</code> (<a href="https://www.stnewhorizons.org/pictures/maquisValJean.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mission_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As our teams prepare to leave the conference a group of rebel ships opposed to the recent conference appear from an undisclosed location intent on attacking our vessels to disrupt the conference.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"distress_call_ambushed"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "diplomatic target1.owner":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.22.html">STH_hero_mission.22</a></li>
+    <li><strong>The capital planet:</strong><ul>
+      <li>Remember this as target <em>"target1_location"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: [Diplomatic Target1.GetName] Rebels</li>
+  <li>Type: Pirate</li>
+  <li>Name List: PRT1</li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set country flag <em>"sth_event_country"</em></li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Set country flag <em>"diplomatic_rebel_country"</em></li>
+  <li>Remember this as target <em>"diplomatic_rebel_country"</em></li>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li></ul></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li><strong>Settings:</strong><ul>
+    <li>Spawn Debris: <strong>yes</strong></li>
+    <li>Is Boss: <strong>yes</strong></li></ul></li>
+  <li>Name: Rebel Fleet</li>
+  <li><strong>Effect:</strong><ul>
+    <li>+100 Set Aggro Range</li>
+    <li>Set Fleet Stance: Aggressive</li>
+    <li>Set Aggro Range Measure From: Self</li>
+    <li>Transfer ownership to: Target "diplomatic rebel country"</li>
+    <li>Set fleet flag <em>"diplomatic_rebel_fleet"</em></li>
+    <li>Remember this as target <em>"diplomatic_pirates"</em></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Black Earl</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Reaver</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Reaver</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Reaver</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Reaver</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Reaver</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:target1_location</li>
+    <li>+100 Distance</li>
+    <li>Angle:</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Battle Stations.</li>
+</ol>
+
+<h2>Option 1 of 1: Battle Stations.</h2>
+
+<p>Button text key: <code>STH_distress_call_event.4000.a</code></p>
+
+<h2>Triggered By (4)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.2.html">Diplomatic Outreach</a> (<code>STH_hero_mission.2</code>) - via option 2 "Offer the [diplomatic_target1.Owner.GetName] compensation."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.5.html">Diplomatic Outreach</a> (<code>STH_hero_mission.5</code>) - via option 2 "Offer the [diplomatic_target1.Owner.GetName] compensation."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.8.html">Diplomatic Outreach</a> (<code>STH_hero_mission.8</code>) - via option 1 "A measure of success."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.10.html">Diplomatic Outreach</a> (<code>STH_hero_mission.10</code>) - via option 1 "Excellent."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.22.html">Rebels attack!</a> (<code>STH_hero_mission.22</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 12 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.2.html">Diplomatic Outreach</a> (<code>STH_hero_mission.2</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.2.html">Diplomatic Outreach</a> (<code>STH_hero_mission.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.20.html">Rebels attack!</a> (<code>STH_hero_mission.20</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.3.html">Diplomatic Outreach</a> (<code>STH_hero_mission.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.4.html">Diplomatic Outreach</a> (<code>STH_hero_mission.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.22.html">Rebels attack!</a> (<code>STH_hero_mission.22</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.10.html">Diplomatic Outreach</a> (<code>STH_hero_mission.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.5.html">Diplomatic Outreach</a> (<code>STH_hero_mission.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.8.html">Diplomatic Outreach</a> (<code>STH_hero_mission.8</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.11.html">Diplomatic Outreach</a> (<code>STH_hero_mission.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.6.html">Diplomatic Outreach</a> (<code>STH_hero_mission.6</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.7.html">Diplomatic Outreach</a> (<code>STH_hero_mission.7</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mission.9.html">Diplomatic Outreach</a> (<code>STH_hero_mission.9</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>diplomatic_rebel_country</code>, <code>diplomatic_rebel_fleet</code>, <code>distress_call_ambushed</code>, <code>sth_event_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

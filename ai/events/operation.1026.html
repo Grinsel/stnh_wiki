@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[fromfrom.target.GetAdj] Research Secured - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.1026.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[fromfrom.target.GetAdj] Research Secured</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.1026</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.1026">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.1026</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> [fromfrom.target.GetAdj] Research Secured (text key <code>operation.1026.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Our infiltration attempt in the [fromfrom.target.GetName] has proceeded flawlessly so far.</p>
+
+<p>A single operative has gained access to the interior of a remote research facility via its utility ducts, having slowly wound their way to a restricted-access terminal for the [fromfrom.target.GetName] central repository. A complex series of electronic blinds and bluffs has exposed the research database for just long enough to make our move. [fromfrom.target.GetAdj] security will clamp down tightly after we're done here.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Steal Tech Theft</li>
+  <li>Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Our infiltration of [fromfrom.target.GetAdj] science has succeeded, however some of our operatives now appear to be at risk.</p>
+
+<p>They sought access to the interior of a remote research facility via its utility ducts, intending to reach a restricted-access terminal at its core. When they accessed the [fromfrom.target.GetName] central repository, however, an alarm was tripped.</p>
+
+<p>The research data we desired has already been extracted, but our team's escape plans have been thrown into disarray. Security is coming down hard; we must carefully and promptly consider our next move.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Steal Tech Theft</li>
+  <li><strong>Not:</strong> Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Our infiltration attempt in the [fromfrom.target.GetName] has proceeded flawlessly so far. Our operative's cover held throughout, and although the [fromfrom.target.GetSpeciesName] exercised reasonable security: the trust we manufactured was just sufficient to grant us our window of opportunity.</p>
+
+<p>A complex series of electronic blinds and bluffs has exposed the research database for just long enough to make our move. [fromfrom.target.GetAdj] security will clamp down tightly after we're done here.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Not:</strong> Has Espionage Operation Flag: Steal Tech Theft</li>
+  <li>Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Our infiltration of [fromfrom.target.GetAdj] science has succeeded, however some of our operatives now appear to be at risk. Our lead operative's cover held long enough to complete their extraction, but their credentials have now been exposed as false. [fromfrom.target.GetAdj] security has been alerted to their presence.</p>
+
+<p>The research data we desired has already been extracted, but our team's escape plans have been thrown into disarray. Security is coming down hard; we must carefully and promptly consider our next move.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has Espionage Operation Flag: Steal Tech Theft</li>
+    <li>Has Espionage Operation Flag: Smooth Exit</li></ul></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source's source exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Can Copy Random Tech From:</strong><ul>
+    <li>Who: Fromfrom.Target</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source's source:</strong><ul>
+    <li>Set Espionage Operation Flag: Reward Tech</li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The root scope:</strong><ul>
+          <li><strong>Relative Encryption Decryption:</strong><ul>
+            <li><strong>Target:</strong> fromfrom.target</li>
+            <li>Value: more than 1.6</li></ul></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>The source's source:</strong><ul>
+          <li><strong>None of these:</strong><ul>
+            <li>Has Espionage Operation Flag: Smooth Exit</li>
+            <li>Has Espionage Asset Subterfuge: <strong>yes</strong></li>
+            <li>Has Espionage Asset Technology: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+      <li><strong>The source's source:</strong><ul>
+        <li>Set Espionage Operation Flag: Reward Extra</li></ul></li></ul></li>
+    <li><strong>5:</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>That will do. Mission accomplished.</li>
+<li>Retrieve as many of our operatives as possible.</li>
+<li>Sabotage whatever we leave behind.</li>
+<li>Give us backdoor-access to their future research.</li>
+<li>This is an ideal opportunity to seize more!</li>
+</ol>
+
+<h2>Option 1 of 5: That will do. Mission accomplished.</h2>
+
+<p>Button text key: <code>operation.1026.a.smooth</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source's source -&gt; Spynetwork:</strong><ul>
+  <li>-20 Add Spy Network Level</li></ul></li>
+</ul>
+
+<h2>Option 2 of 5: Retrieve as many of our operatives as possible.</h2>
+
+<p>Button text key: <code>operation.1026.a.messy</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Not:</strong> Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source's source -&gt; Spynetwork:</strong><ul>
+  <li>-30 Add Spy Network Level</li></ul></li>
+</ul>
+
+<h2>Option 3 of 5: Sabotage whatever we leave behind.</h2>
+
+<p>This button text is used if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+</ul>
+
+<p>Button text: Sabotage whatever we leave behind. (key <code>operation.1026.b.smooth</code>)</p>
+
+<p><strong>Tooltip:</strong> <em>[fromfrom.target.GetName]: Afflicted by Research Sabotaged for 1 year.</em> (key <code>operation.1026.b.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>The source's source -&gt; Target exists</li>
+<li><strong>The source's source -&gt; Target:</strong><ul>
+  <li><strong>Not:</strong> Has active modifier <strong>Research Sabotaged</strong></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Asset: Hacker OR Has Espionage Asset: Memory Cache</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source's source -&gt; Target:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.1030.html">operation.1030</a></li></ul></li></ul></li>
+<li><strong>The root scope:</strong><ul>
+  <li>Tiny Fixed Influence Cost: <strong>yes</strong></li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Spynetwork:</strong><ul>
+      <li>-30 Add Spy Network Level</li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Spynetwork:</strong><ul>
+      <li>-40 Add Spy Network Level</li></ul></li></ul></li>
+  <li>Destroy Espionage Asset Sabotage: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.1030.html">Research Sabotaged!</a> (<code>operation.1030</code>)</li>
+</ul>
+
+<h2>Option 4 of 5: Give us backdoor-access to their future research.</h2>
+
+<p>Button text key: <code>operation.1026.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has active modifier <strong>Research Backdoor</strong></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The root scope:</strong><ul>
+  <li><strong>Relative Encryption Decryption:</strong><ul>
+    <li><strong>Target:</strong> fromfrom.target</li>
+    <li>Value: more than 1.4</li></ul></li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Asset Subterfuge: OR Has Espionage Asset Technology:</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><strong>The root scope:</strong><ul>
+  <li>Apply modifier <strong>"Research Backdoor"</strong> for 720 days</li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Espionage Operation Flag: Smooth Exit</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Spynetwork:</strong><ul>
+      <li>-20 Add Spy Network Level</li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Spynetwork:</strong><ul>
+      <li>-30 Add Spy Network Level</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Espionage Asset Technology: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Destroy Espionage Asset Technology: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Has Espionage Asset Subterfuge: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Destroy Espionage Asset Subterfuge: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 5: This is an ideal opportunity to seize more!</h2>
+
+<p>Button text key: <code>operation.1026.d</code></p>
+
+<p><strong>Tooltip:</strong> <em>An additional technology is made available for research, as well as the item we have attained.</em> (key <code>operation.1026.d.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Espionage Operation Flag: Reward Extra</li>
+  <li><strong>Can Copy Random Tech From:</strong><ul>
+    <li>Who: Fromfrom.Target</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><strong>The root scope:</strong><ul>
+  <li><strong>Copy Random Tech From:</strong><ul>
+    <li>Who: Fromfrom.Target</li>
+    <li>+0.1 Progress</li></ul></li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Espionage Asset Technology: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Destroy Espionage Asset Technology: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Has Espionage Asset Subterfuge: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Destroy Espionage Asset Subterfuge: <strong>yes</strong></li></ul></li>
+  <li><strong>Spynetwork:</strong><ul>
+    <li>-30 Add Spy Network Level</li></ul></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em>We must wait at least 6 years before attempting another breach on their research facilities.</em></li>
+<li>Set country flag <em>"recently_stole_technology"</em> (2160 days)</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Can Copy Random Tech From:</strong><ul>
+    <li>Who: Fromfrom.Target</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Locked Random List:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Can Copy Random Tech From:</strong><ul>
+            <li>Who: Fromfrom.Target</li>
+            <li>Area: Physics</li></ul></li></ul></li></ul></li>
+      <li><strong>Copy Random Tech From:</strong><ul>
+        <li>Who: Fromfrom.Target</li>
+        <li>Area: Physics</li>
+        <li>+0.3 Progress</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Can Copy Random Tech From:</strong><ul>
+            <li>Who: Fromfrom.Target</li>
+            <li>Area: Society</li></ul></li></ul></li></ul></li>
+      <li><strong>Copy Random Tech From:</strong><ul>
+        <li>Who: Fromfrom.Target</li>
+        <li>Area: Society</li>
+        <li>+0.3 Progress</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Can Copy Random Tech From:</strong><ul>
+            <li>Who: Fromfrom.Target</li>
+            <li>Area: Engineering</li></ul></li></ul></li></ul></li>
+      <li><strong>Copy Random Tech From:</strong><ul>
+        <li>Who: Fromfrom.Target</li>
+        <li>Area: Engineering</li>
+        <li>+0.3 Progress</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Gain Engineering Research +1000</li>
+  <li>Gain Physics Research +1000</li>
+  <li>Gain Society Research +1000</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Not:</strong> Country flag <em>"operation_complete_steal_technology"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Set variable <em>"tinker_tailor_soldier_blorg_achievement_count"</em> = 1</li>
+      <li>Set country flag <em>"operation_complete_steal_technology"</em></li></ul></li></ul></li></ul></li>
+<li>Destroy Espionage Operation: Fromfrom</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.1025.html"><code>operation.1025</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.1030.html">Research Sabotaged!</a> (<code>operation.1030</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.1025.html"><code>operation.1025</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.1025.html"><code>operation.1025</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.1026.html">[fromfrom.target.GetAdj] Research Secured</a> (<code>operation.1026</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/operation.1030.html">Research Sabotaged!</a> (<code>operation.1030</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>operation_complete_steal_technology</code>, <code>recently_stole_technology</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

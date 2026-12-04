@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Stardust City Rag - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.14.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Stardust City Rag</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.14</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.14">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.14</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> Stardust City Rag (text key <code>STH_synthetics.14.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_androids</code> (<a href="https://www.stnewhorizons.org/pictures/androids.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our scans have found [admonition_scientist_exile_2.GetName], but this will not be as easy as hoped. It appears that the scientist has been captured by a gang of Orion slavers, operating undercover in one of the seedier districts. The crew have managed to obtain an audience with the slaver leader, but they have threatened to kill their prisoner should we involve the authorities. The crew must work on a rescue mission in order to retrieve the location of Dahj's missing sister and some answers to this ongoing mystery.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"romulan_star_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: La Sirena Scientist 1 Destination</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: La Sirena Scientist 1 Destination</li></ul></li></ul></li>
+    <li>Remember this as target <em>"freecloud_loc"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: La Sirena Scientist 1 Checked 1</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: La Sirena Scientist 1 Checked 1</li></ul></li></ul></li>
+    <li>Remember this as target <em>"freecloud_loc"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: La Sirena Scientist 1 Checked 2</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: La Sirena Scientist 1 Checked 2</li></ul></li></ul></li>
+    <li>Remember this as target <em>"freecloud_loc"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: La Sirena Scientist 1 Checked 3</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: La Sirena Scientist 1 Checked 3</li></ul></li></ul></li>
+    <li>Remember this as target <em>"freecloud_loc"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: La Sirena Scientist 1 Checked 1</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: La Sirena Scientist 1 Checked 2</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: La Sirena Scientist 1 Checked 3</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random System Within Border:</strong><ul>
+    <li><strong>Random System Planet Colony:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is not the capital</li></ul></li>
+      <li><strong>Weights:</strong><ul>
+        <li><code>base = 1</code></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 10000</code></li>
+          <li><strong>The planet:</strong><ul>
+            <li>Has Carrier Flag: Planet Vergessen</li></ul></li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 1000</code></li>
+          <li><strong>The planet:</strong><ul>
+            <li>Has Carrier Flag: Planet Freecloud</li></ul></li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 100</code></li>
+          <li><strong>The planet:</strong><ul>
+            <li>Has Carrier Flag: Planet Freecloud</li></ul></li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 10</code></li>
+          <li><strong>The planet:</strong><ul>
+            <li>Has Carrier Flag: Planet Vashti</li></ul></li></ul></li></ul></li>
+      <li>Remember this globally as target <em>"freecloud_loc"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Plan the rescue.</li>
+</ol>
+
+<h2>Option 1 of 1: Plan the rescue.</h2>
+
+<p>Button text key: <code>STH_synthetics.14.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Special Project: Potential Location for Missing Scientist</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Abort Special Project:</strong><ul>
+    <li>Type: Potential Location for Missing Scientist</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Special Project: Potential Location for Missing Scientist</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Abort Special Project:</strong><ul>
+    <li>Type: Potential Location for Missing Scientist</li></ul></li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Recruit Synthetics Expert</li>
+  <li>Location: Event Target:Freecloud Loc</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

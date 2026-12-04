@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[Root.GetSpecialCountryAdjective] Council - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/theFederation.96.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[Root.GetSpecialCountryAdjective] Council</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>theFederation.96</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/thefederation.html">Events &gt; theFederation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.96">https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.96</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>theFederation</code> (faction: federation, category: misc, 119 events)</li>
+<li><strong>Title:</strong> [Root.GetSpecialCountryAdjective] Council (text key <code>theFederation.96.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationCouncil</code> (<a href="https://www.stnewhorizons.org/pictures/federationCouncil.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Conflict anywhere in the galaxy strikes against the core of the Federation's principles, and as such there are many in the Council who wish to use the Federation's political influence to bring pressure to bear on those who propagate it.</p>
+
+<p>A panel of Starfleet Admirals has compiled a dossier of ongoing wars in the known galaxy, presenting [Root.GetRulerTitle] [Root.GetRulerName] with the choice on which to focus the Federation's diplomatic attention upon.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Conflict anywhere in the galaxy has the risk of spilling over and threatening the Union's safety, and as such there are many in the Council who wish to use the Union's political influence to bring pressure to bear on those who propagate it.</p>
+
+<p>A panel of Interstellar Guard Admirals has compiled a dossier of ongoing wars in the known galaxy, presenting [Root.GetRulerTitle] [Root.GetRulerName] with the choice on which to focus the Union's diplomatic attention upon.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The root scope:</strong><ul>
+  <li>Remember this as target <em>"war1a"</em></li>
+  <li>Remember this as target <em>"war1b"</em></li>
+  <li>Remember this as target <em>"war2a"</em></li>
+  <li>Remember this as target <em>"war2b"</em></li>
+  <li>Remember this as target <em>"war3a"</em></li>
+  <li>Remember this as target <em>"war3b"</em></li>
+  <li>Remember this as target <em>"war4a"</em></li>
+  <li>Remember this as target <em>"war4b"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has communications with Root</li>
+    <li>Is AI-controlled</li>
+    <li>Is the war leader</li>
+    <li><strong>Not:</strong> Is the same as Root</li>
+    <li>Is a normal country</li></ul></li>
+  <li>Remember this as target <em>"war1a"</em></li>
+  <li>Remember this as target <em>"war1b"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Target "war1a" exists</li>
+    <li>Is AI-controlled</li>
+    <li>Is the war leader</li>
+    <li>Is at war with Target "war1a"</li>
+    <li><strong>Not:</strong> Is the same as Target "war1a"</li>
+    <li>MinorMajorRebelEmpire: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"war1b"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has communications with Root</li>
+    <li>Is AI-controlled</li>
+    <li>Is the war leader</li>
+    <li><strong>Not:</strong> Is at war with Root</li>
+    <li><strong>Not:</strong> Is the same as Root</li>
+    <li><strong>Not:</strong> Is the same as Target "war1a"</li>
+    <li>Is a normal country</li></ul></li>
+  <li>Remember this as target <em>"war2a"</em></li>
+  <li>Remember this as target <em>"war2b"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Target "war2a" exists</li>
+    <li>Is AI-controlled</li>
+    <li>Is the war leader</li>
+    <li>Is at war with Target "war2a"</li>
+    <li><strong>Not:</strong> Is the same as Target "war2a"</li>
+    <li>MinorMajorRebelEmpire: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"war2b"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has communications with Root</li>
+    <li>Is AI-controlled</li>
+    <li>Is the war leader</li>
+    <li><strong>Not:</strong> Is at war with Root</li>
+    <li><strong>Not:</strong> Is the same as Root</li>
+    <li><strong>Not:</strong> Is the same as Target "war1a"</li>
+    <li><strong>Not:</strong> Is the same as Target "war2a"</li>
+    <li>Is a normal country</li></ul></li>
+  <li>Remember this as target <em>"war3a"</em></li>
+  <li>Remember this as target <em>"war3b"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Target "war3a" exists</li>
+    <li>Is AI-controlled</li>
+    <li>Is the war leader</li>
+    <li>Is at war with Target "war3a"</li>
+    <li><strong>Not:</strong> Is the same as Target "war3a"</li>
+    <li>MinorMajorRebelEmpire: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"war3b"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has communications with Root</li>
+    <li>Is AI-controlled</li>
+    <li>Is the war leader</li>
+    <li><strong>Not:</strong> Is at war with Root</li>
+    <li><strong>Not:</strong> Is the same as Root</li>
+    <li><strong>Not:</strong> Is the same as Target "war1a"</li>
+    <li><strong>Not:</strong> Is the same as Target "war2a"</li>
+    <li><strong>Not:</strong> Is the same as Target "war3a"</li>
+    <li>Is a normal country</li></ul></li>
+  <li>Remember this as target <em>"war4a"</em></li>
+  <li>Remember this as target <em>"war4b"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Target "war4a" exists</li>
+    <li>Is AI-controlled</li>
+    <li>Is the war leader</li>
+    <li>Is at war with Target "war4a"</li>
+    <li><strong>Not:</strong> Is Country: Event Target:War4a</li>
+    <li>MinorMajorRebelEmpire: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"war4b"</em></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Investigate the [war1a.GetName] - [war1b.GetName] war.</li>
+<li>Investigate the [war2a.GetName] - [war2b.GetName] war.</li>
+<li>Investigate the [war3a.GetName] - [war3b.GetName] war.</li>
+<li>Investigate the [war4a.GetName] - [war4b.GetName] war.</li>
+<li>Request a revised list.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 6: Investigate the [war1a.GetName] - [war1b.GetName] war.</h2>
+
+<p>Button text key: <code>theFederation.96.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "war1a" exists</li>
+<li>Target "war1b" exists</li>
+<li><strong>None of these:</strong><ul>
+  <li>Is Country: Event Target:War1a</li>
+  <li>Is Country: Event Target:War1b</li></ul></li>
+<li><strong>Target "war1a":</strong><ul>
+  <li><strong>Not:</strong> Is the same as Target "war1b"</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "war1a" exists</li>
+<li>Target "war1b" exists</li>
+<li><strong>None of these:</strong><ul>
+  <li>Is Country: Event Target:War1a</li>
+  <li>Is Country: Event Target:War1b</li></ul></li>
+<li><strong>Target "war1a":</strong><ul>
+  <li><strong>Not:</strong> Is the same as Target "war1b"</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"federationCondemnStateA"</em> is set OR Country flag <em>"federationCondemnStateB"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"federationCondemnStateA"</em></li>
+  <li>Remove country flag <em>"federationCondemnStateB"</em></li></ul></li>
+<li><strong>Target "war1a":</strong><ul>
+  <li>Set country flag <em>"federationCondemnStateA"</em></li></ul></li>
+<li><strong>Target "war1b":</strong><ul>
+  <li>Set country flag <em>"federationCondemnStateB"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.97.html">theFederation.97</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.97.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.97</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federationCondemnStateA</code>, <code>federationCondemnStateB</code></p>
+
+<h2>Option 2 of 6: Investigate the [war2a.GetName] - [war2b.GetName] war.</h2>
+
+<p>Button text key: <code>theFederation.96.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "war2a" exists</li>
+<li>Target "war2b" exists</li>
+<li><strong>None of these:</strong><ul>
+  <li>Is Country: Event Target:War2a</li>
+  <li>Is Country: Event Target:War2b</li></ul></li>
+<li><strong>Target "war2a":</strong><ul>
+  <li><strong>Not:</strong> Is the same as Target "war2b"</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "war2a" exists</li>
+<li>Target "war2b" exists</li>
+<li><strong>None of these:</strong><ul>
+  <li>Is Country: Event Target:War2a</li>
+  <li>Is Country: Event Target:War2b</li></ul></li>
+<li><strong>Target "war2a":</strong><ul>
+  <li><strong>Not:</strong> Is the same as Target "war2b"</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"federationCondemnStateA"</em> is set OR Country flag <em>"federationCondemnStateB"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"federationCondemnStateA"</em></li>
+  <li>Remove country flag <em>"federationCondemnStateB"</em></li></ul></li>
+<li><strong>Target "war2a":</strong><ul>
+  <li>Set country flag <em>"federationCondemnStateA"</em></li></ul></li>
+<li><strong>Target "war2b":</strong><ul>
+  <li>Set country flag <em>"federationCondemnStateB"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.97.html">theFederation.97</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.97.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.97</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federationCondemnStateA</code>, <code>federationCondemnStateB</code></p>
+
+<h2>Option 3 of 6: Investigate the [war3a.GetName] - [war3b.GetName] war.</h2>
+
+<p>Button text key: <code>theFederation.96.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "war3a" exists</li>
+<li>Target "war3b" exists</li>
+<li><strong>None of these:</strong><ul>
+  <li>Is Country: Event Target:War3a</li>
+  <li>Is Country: Event Target:War3b</li></ul></li>
+<li><strong>Target "war3a":</strong><ul>
+  <li><strong>Not:</strong> Is the same as Target "war3b"</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "war3a" exists</li>
+<li>Target "war3b" exists</li>
+<li><strong>None of these:</strong><ul>
+  <li>Is Country: Event Target:War3a</li>
+  <li>Is Country: Event Target:War3b</li></ul></li>
+<li><strong>Target "war3a":</strong><ul>
+  <li><strong>Not:</strong> Is the same as Target "war3b"</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"federationCondemnStateA"</em> is set OR Country flag <em>"federationCondemnStateB"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"federationCondemnStateA"</em></li>
+  <li>Remove country flag <em>"federationCondemnStateB"</em></li></ul></li>
+<li><strong>Target "war3a":</strong><ul>
+  <li>Set country flag <em>"federationCondemnStateA"</em></li></ul></li>
+<li><strong>Target "war3b":</strong><ul>
+  <li>Set country flag <em>"federationCondemnStateB"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.97.html">theFederation.97</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.97.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.97</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federationCondemnStateA</code>, <code>federationCondemnStateB</code></p>
+
+<h2>Option 4 of 6: Investigate the [war4a.GetName] - [war4b.GetName] war.</h2>
+
+<p>Button text key: <code>theFederation.96.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "war4a" exists</li>
+<li>Target "war4b" exists</li>
+<li><strong>None of these:</strong><ul>
+  <li>Is Country: Event Target:War4a</li>
+  <li>Is Country: Event Target:War4b</li></ul></li>
+<li><strong>Target "war4a":</strong><ul>
+  <li><strong>Not:</strong> Is the same as Target "war4b"</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "war4a" exists</li>
+<li>Target "war4b" exists</li>
+<li><strong>None of these:</strong><ul>
+  <li>Is Country: Event Target:War4a</li>
+  <li>Is Country: Event Target:War4b</li></ul></li>
+<li><strong>Target "war4a":</strong><ul>
+  <li><strong>Not:</strong> Is the same as Target "war4b"</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"federationCondemnStateA"</em> is set OR Country flag <em>"federationCondemnStateB"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"federationCondemnStateA"</em></li>
+  <li>Remove country flag <em>"federationCondemnStateB"</em></li></ul></li>
+<li><strong>Target "war4a":</strong><ul>
+  <li>Set country flag <em>"federationCondemnStateA"</em></li></ul></li>
+<li><strong>Target "war4b":</strong><ul>
+  <li>Set country flag <em>"federationCondemnStateB"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.97.html">theFederation.97</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.97.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.97</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federationCondemnStateA</code>, <code>federationCondemnStateB</code></p>
+
+<h2>Option 5 of 6: Request a revised list.</h2>
+
+<p>Button text key: <code>theFederation.96.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.96.html">theFederation.96</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.96.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.96</code>)</li>
+</ul>
+
+<h2>Option 6 of 6: Back.</h2>
+
+<p>Button text key: <code>theFederation.95.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Earth Or Ufp Story Empire: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">theFederation.90</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>)</li>
+</ul>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>) - via option 6 "React to a galactic conflict."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.96.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.96</code>) - via option 5 "Request a revised list."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.97.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.97</code>) - via option 4 "Back."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.96.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.96</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.97.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.97</code>) - from option 1, option 2, option 3, option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 11.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/theFederation.90.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.90</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/theFederation.96.html">[Root.GetSpecialCountryAdjective] Council</a> (<code>theFederation.96</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>federationCondemnStateA</code>, <code>federationCondemnStateB</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

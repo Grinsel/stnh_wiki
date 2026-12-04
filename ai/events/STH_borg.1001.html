@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_borg.1001 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg.1001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_borg.1001</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg.1001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg.html">Events &gt; STH_borg</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.1001">https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.1001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg</code> (faction: borg, category: misc, 98 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_borg_mechanics_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li>Is Borg Empire: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"borgCollective"</em></li>
+  <li><strong>The species:</strong><ul>
+    <li>Remember this globally as target <em>"borgSpecies"</em></li></ul></li></ul></li>
+<li>Remember this as target <em>"owner"</em></li>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>The star system:</strong><ul>
+    <li>Remember this as target <em>"solar_system"</em></li>
+    <li><strong>Spawn Planet:</strong><ul>
+      <li>Class: Unicomplex Section</li>
+      <li>Location: Fromfrom</li>
+      <li><code>size = 15</code></li>
+      <li><strong>Init Effect:</strong><ul>
+        <li>Clear Deposits: <strong>yes</strong></li>
+        <li>Set planet flag <em>"sth_borg_habitat_deposits_cleaned"</em></li>
+        <li>Remember this as target <em>"unicomplexSpawn"</em></li>
+        <li>Change Pc: Unicomplex Section</li>
+        <li><strong>Set Planet Entity:</strong><ul>
+          <li>Entity: Orbital Habitat Entity</li>
+          <li>Graphical Culture: Borg 01</li></ul></li>
+        <li>Set Unicomplex Number Flag: <strong>yes</strong></li>
+        <li>Set Unicomplex System Number Flag: <strong>yes</strong></li>
+        <li>Set Unicomplex Name: <strong>yes</strong></li>
+        <li><strong>Set Surveyed:</strong><ul>
+          <li>Surveyed: <strong>yes</strong></li>
+          <li>Surveyor: FROM</li></ul></li>
+        <li>Transfer ownership to: Target "borgCollective"</li>
+        <li><strong>Generate Starting Pops:</strong><ul>
+          <li>+1900 Pops Species 1</li>
+          <li>Pops Ethic 1: Fanatic Collectivist</li></ul></li>
+        <li>Generate Borg Unicomplex Start Buildings: <strong>yes</strong></li>
+        <li>Show megastructure icon: yes</li>
+        <li>Set Carrier Flag: Megastructure</li>
+        <li>Set Carrier Flag: UnicomplexGreen</li>
+        <li>Set Carrier Flag: Habitat</li>
+        <li>Unicomplex Defense Perimeter: <strong>yes</strong></li>
+        <li><strong>Create Ambient Object:</strong><ul>
+          <li>Type: Borg Unimatrix Structure 01 Object</li>
+          <li>Location: Planet</li>
+          <li><strong>Entity Offset:</strong><ul>
+            <li><code>min = 0</code></li>
+            <li><code>max = 0</code></li></ul></li>
+          <li><strong>Entity Offset Height:</strong><ul>
+            <li><code>min = -20</code></li>
+            <li><code>max = -20</code></li></ul></li>
+          <li>Entity Face Object: Star</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Remove Megastructure: This</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.1010.html"><code>STH_borg.1010</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1010.html"><code>STH_borg.1010</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1010.html"><code>STH_borg.1010</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1001.html"><code>STH_borg.1001</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_borg_habitat_deposits_cleaned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

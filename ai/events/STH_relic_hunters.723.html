@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>They have landed on [STH_relic_hunters_mark_country.Capital.GetName]... - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.723.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>They have landed on [STH_relic_hunters_mark_country.Capital.GetName]...</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relic_hunters.723</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.html">Events &gt; STH_relic_hunters</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.723">https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.723</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relic_hunters</code> (faction: generic, category: misc, 146 events)</li>
+<li><strong>Title:</strong> They have landed on [STH_relic_hunters_mark_country.Capital.GetName]... (text key <code>STH_relic_hunters.steal_event.title_location</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:STH_relic_hunters_mark_country.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_synth_sabotage</code> (<a href="https://www.stnewhorizons.org/pictures/synth_sabotage.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_relic_hunters_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetTeamDescription] [Root.GetTeamShip] [Root.GetTeamSupplies]</p>
+
+<p>Having landed on [STH_relic_hunters_mark_country.Capital.GetName], the team must now decide upon how to discover the exact location of the [STH_relic_hunters_mark_country.GetVaultName]:</p>
+
+<p>The team lead has decided that the best course of action, until another option presents itself, is to slowly infiltrate the city networks, keeping to the shadows and trying to find out about where the government might store valuable relics.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Risky...</li>
+</ol>
+
+<h2>Option 1 of 1: Risky...</h2>
+
+<p>Button text key: <code>STH_relic_hunters.steal_event.risky</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>65:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1.75</code></li>
+      <li>Country flag <em>"STH_relic_hunters_team_specialists_breen"</em> is set OR Country flag <em>"STH_relic_hunters_team_specialists_yridian"</em> is set OR Country flag <em>"STH_relic_hunters_team_specialists_human"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.730.html">STH_relic_hunters.730</a> after 21 days</li></ul></li>
+  <li><strong>30:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li>Country flag <em>"STH_relic_hunters_team_second_chance"</em> is set</li></ul></li>
+    <li>Set country flag <em>"STH_relic_hunters_team_fail"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.731.html">STH_relic_hunters.731</a> after 3 days</li></ul></li>
+  <li><strong>5:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 6</code></li>
+      <li>Country flag <em>"STH_relic_hunters_team_second_chance"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1.1</code></li>
+      <li><strong>Target "STH relic hunters mark country":</strong><ul>
+        <li>Has policy: <em>"counter_espionage_2"</em></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1.25</code></li>
+      <li><strong>Target "STH relic hunters mark country":</strong><ul>
+        <li>Has policy: <em>"counter_espionage_3"</em></li></ul></li></ul></li>
+    <li>Set country flag <em>"STH_relic_hunters_team_fail"</em></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"STH_relic_hunters_team_will_take_bribes"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Set country flag <em>"STH_relic_hunters_team_detected"</em></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.731.html">STH_relic_hunters.731</a> after 3 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.730.html">Success!</a> (<code>STH_relic_hunters.730</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.731.html">Failure!</a> (<code>STH_relic_hunters.731</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_relic_hunters_team_detected</code>, <code>STH_relic_hunters_team_fail</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.719.html">Insertion Phase Successful!</a> (<code>STH_relic_hunters.719</code>) - via option 1 "They will make a safe landing soon..."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.730.html">Success!</a> (<code>STH_relic_hunters.730</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.731.html">Failure!</a> (<code>STH_relic_hunters.731</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 62 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.html">Select an Empire</a> (<code>STH_relic_hunters.700</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.html">Select an Empire</a> (<code>STH_relic_hunters.700</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">Select a group of specialists</a> (<code>STH_relic_hunters.701</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">Select an Amount of Support</a> (<code>STH_relic_hunters.702</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.html">They have set course for the [STH_relic_hunters_mark_country.GetName]...</a> (<code>STH_relic_hunters.703</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.704.html">Success!</a> (<code>STH_relic_hunters.704</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.719.html">Insertion Phase Successful!</a> (<code>STH_relic_hunters.719</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.723.html">They have landed on [STH_relic_hunters_mark_country.Capital.GetName]...</a> (<code>STH_relic_hunters.723</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>STH_relic_hunters_team_detected</code>, <code>STH_relic_hunters_team_fail</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

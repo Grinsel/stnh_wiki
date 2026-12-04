@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The House of T'Kuvma - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.103.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The House of T'Kuvma</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.103</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.103">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.103</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> The House of T'Kuvma (text key <code>STH_galactic_war.103.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>My Chancellor, I have recovered the ship of my ancestors and now I know my true purpose. For two long we have lost what it truly means to be Klingon as our neighbours claims worlds that should be ours and our warriors grow fat and dull fighting amongst themselves.</p>
+
+<p>We have strayed from the path that Kahless set out for us and lost what it is to Remain Klingon, grant me your bless to go forth and light the beacon and unite the houses in glorious combat against a common foe.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"tkuvmaLeader"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"tkuvmaLeader"</em> is set</li></ul></li>
+    <li>Remember this globally as target <em>"tkuvmaLeader"</em></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Light Of Kahless</li></ul></li>
+  <li>Remember this globally as target <em>"light_of_kahless"</em></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Bring honour to the Empire.</li>
+<li>Bring honour to the Empire.</li>
+<li>Bring honour to the Empire.</li>
+<li>Kill the heretic.</li>
+</ol>
+
+<h2>Option 1 of 4: Bring honour to the Empire.</h2>
+
+<p>Button text key: <code>STH_galactic_war.103.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>Any System:</strong><ul>
+  <li>Star flag <em>"binary_stars"</em> is set</li>
+  <li>Has Access Fleet: Event Target:Klingon Empire</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Light the Beacon</li>
+  <li>Location: Event Target:Light Of Kahless</li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: Bring honour to the Empire.</h2>
+
+<p>Button text key: <code>STH_galactic_war.103.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Any System:</strong><ul>
+    <li>Star flag <em>"binary_stars"</em> is set</li>
+    <li>Has Access Fleet: Event Target:Klingon Empire</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.107.html">STH_galactic_war.107</a> after 25 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.107.html"><code>STH_galactic_war.107</code></a></li>
+</ul>
+
+<h2>Option 3 of 4: Bring honour to the Empire.</h2>
+
+<p>Button text key: <code>STH_galactic_war.103.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.107.html">STH_galactic_war.107</a> after 25 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.107.html"><code>STH_galactic_war.107</code></a></li>
+</ul>
+
+<h2>Option 4 of 4: Kill the heretic.</h2>
+
+<p>Button text key: <code>STH_galactic_war.103.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.104.html">STH_galactic_war.104</a></li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.106.html">STH_galactic_war.106</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0.1</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.104.html">T'Kuvma Rebels</a> (<code>STH_galactic_war.104</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.106.html">T'Kuvma Executed</a> (<code>STH_galactic_war.106</code>)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.104.html">T'Kuvma Rebels</a> (<code>STH_galactic_war.104</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.106.html">T'Kuvma Executed</a> (<code>STH_galactic_war.106</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.107.html"><code>STH_galactic_war.107</code></a> - from option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 31 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.133.html"><code>STH_fix.133</code></a>; this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.133.html"><code>STH_fix.133</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.html">Ship of the Dead recovered</a> (<code>STH_galactic_war.131</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.html"><code>STH_galactic_war.102</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.108.html">Contact lost with remote relay station</a> (<code>STH_galactic_war.108</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.107.html"><code>STH_galactic_war.107</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.103.html">The House of T'Kuvma</a> (<code>STH_galactic_war.103</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

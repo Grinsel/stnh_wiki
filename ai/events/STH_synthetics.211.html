@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Coppelius Colony Destroyed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.211.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Coppelius Colony Destroyed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.211</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.211">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.211</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> none in the event data; the wiki's event list names it after the localisation key <code>STH_synthetics.211.name</code></li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"coppelius_council"</em> is set</li></ul></li>
+  <li>Set Graphical Culture: Generic 01</li>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Country Flag</li>
+    <li><strong>Stone Age:</strong><ul>
+      <li>Remove country flag <em>"stone_age"</em></li>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li>Set country flag <em>"uplifted_stone"</em></li></ul></li></ul></li>
+    <li><strong>Bronze Age:</strong><ul>
+      <li>Remove country flag <em>"bronze_age"</em></li>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li>Set country flag <em>"uplifted_bronze"</em></li></ul></li></ul></li>
+    <li><strong>Iron Age:</strong><ul>
+      <li>Remove country flag <em>"iron_age"</em></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Country flag <em>"was_bronze"</em> is set</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The root scope -&gt; The owner:</strong><ul>
+          <li>Set country flag <em>"uplifted_bronze"</em></li></ul></li></ul></li></ul></li>
+    <li><strong>Late Medieval Age:</strong><ul>
+      <li>Remove country flag <em>"late_medieval_age"</em></li></ul></li>
+    <li><strong>Renaissance Age:</strong><ul>
+      <li>Remove country flag <em>"renaissance_age"</em></li></ul></li>
+    <li><strong>Steam Age:</strong><ul>
+      <li>Remove country flag <em>"steam_age"</em></li></ul></li>
+    <li><strong>Industrial Age:</strong><ul>
+      <li>Remove country flag <em>"industrial_age"</em></li></ul></li>
+    <li><strong>Machine Age:</strong><ul>
+      <li>Remove country flag <em>"machine_age"</em></li></ul></li>
+    <li><strong>Atomic Age:</strong><ul>
+      <li>Remove country flag <em>"atomic_age"</em></li></ul></li>
+    <li><strong>Early Space Age:</strong><ul>
+      <li>Remove country flag <em>"early_space_age"</em></li></ul></li>
+    <li><strong>Warp-capable Age:</strong><ul>
+      <li>Remove country flag <em>"warpcapable_age"</em></li></ul></li></ul></li>
+  <li>Stnh Achieve Ftl Effect: <strong>yes</strong></li>
+  <li>Apply opinion modifier <em>"opinion_abandoned_insult"</em> towards The root scope -&gt; The owner</li>
+  <li>Set Country Type: Fail text</li>
+  <li>Force Add Civic: Domestic Focus</li>
+  <li>Rename to <strong>"The Android Coppelius Council"</strong></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Demolish: <strong>Primitive Dwellings</strong></li>
+    <li>Demolish: <strong>Stone Palaces</strong></li>
+    <li>Demolish: <strong>Primitive Farms</strong></li>
+    <li>Demolish: <strong>Basic Factories</strong></li>
+    <li>Demolish: <strong>Regional Capitals</strong></li>
+    <li>Demolish: <strong>Urban Dwellings</strong></li>
+    <li>Add district: <strong>City</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Industrial District</strong></li>
+    <li>Add district: <strong>Commercial District</strong></li>
+    <li>Build: <strong>Administration Complex</strong></li></ul></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship size is <strong>Primitive Space Station</strong></li></ul></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Destroy Fleet: THIS</li></ul></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"android_homeworld"</em> is set</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "coppelius council"</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>The owner exists</li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li>
+      <li>Transfer ownership to: Target "coppelius council"</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.209.html">Zhat Vash Fleet Reaches Coppelius</a> (<code>STH_synthetics.209</code>) - via option 2 "Abandon the attack."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.209.html">Zhat Vash Fleet Reaches Coppelius</a> (<code>STH_synthetics.209</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.209.html">Zhat Vash Fleet Reaches Coppelius</a> (<code>STH_synthetics.209</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.211.html">Coppelius Colony Destroyed</a> (<code>STH_synthetics.211</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>uplifted_bronze</code>, <code>uplifted_stone</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

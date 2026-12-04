@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Career decision to be made - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Career decision to be made</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mechanics.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.html">Events &gt; STH_hero_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.2">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mechanics</code> (faction: generic, category: misc, 60 events)</li>
+<li><strong>Title:</strong> Career decision to be made (text key <code>STH_hero_mechanics.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationCouncil</code> (<a href="https://www.stnewhorizons.org/pictures/federationCouncil.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>After a long and distinguised career within [Root.Owner.GetName], it is time for [potential_retirement_leader.GetName] to consider their career options and potential retirement.</p>
+
+<p>[potential_retirement_leader.GetSheHe] may decide to retire from service, continue their service, move into academia - to help train the next generation or move into a senior role within their chain of command and behind the scenes.</p>
+
+<p>What decision should be made?</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"the_borg_collective"</em> is set</li>
+  <li>Country flag <em>"leader_retirement_cooldown"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"considering_retirement"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"potential_retirement_leader"</em></li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Retire from active service.</li>
+<li>Remain in active service.</li>
+<li>Move into a teaching role.</li>
+<li>Take an office role.</li>
+<li>Take a role as an official.</li>
+</ol>
+
+<h2>Option 1 of 5: Retire from active service.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Political Bundle: <strong>yes</strong></li>
+<li>Set country flag <em>"leader_retirement_cooldown"</em> (1000 days)</li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"considering_retirement"</em> is set</li></ul></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_retirement_cooldown</code></p>
+
+<h2>Option 2 of 5: Remain in active service.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.2.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Unity Reward: <strong>yes</strong></li>
+<li>Set country flag <em>"leader_retirement_cooldown"</em> (1000 days)</li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"considering_retirement"</em> is set</li></ul></li>
+  <li>+50 Add Experience</li>
+  <li>Gain trait: <strong>Career Leader</strong></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>35:</strong></li>
+    <li><strong>30:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Not:</strong> Is Stnh Commander:</li>
+        <li>Has trait <strong>Rear Admiral</strong> OR Has trait <strong>Fleet Admiral</strong></li></ul></li>
+      <li>Gain trait: <strong>Commodore</strong></li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Not:</strong> Is Stnh Commander:</li>
+        <li>Has trait <strong>Rear Admiral</strong> OR Has trait <strong>Fleet Admiral</strong></li></ul></li>
+      <li>Gain trait: <strong>Rear Admiral</strong></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Not:</strong> Is Stnh Commander:</li>
+        <li>Has trait <strong>Rear Admiral</strong> OR Has trait <strong>Fleet Admiral</strong></li></ul></li>
+      <li>Gain trait: <strong>Fleet Admiral</strong></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Has trait <strong>Rear Admiral</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Lose trait: <strong>Rear Admiral</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li>Apply modifier <strong>"A living legend continues to serve"</strong> for 900 days</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 20</code></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_retirement_cooldown</code></p>
+
+<h2>Option 3 of 5: Move into a teaching role.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.2.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Unity Cost: <strong>yes</strong></li>
+<li>Set country flag <em>"leader_retirement_cooldown"</em> (1000 days)</li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"considering_retirement"</em> is set</li></ul></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+<li>Apply modifier <strong>"Legend Teaching at the Academy"</strong> for 1750 days</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_retirement_cooldown</code></p>
+
+<h2>Option 4 of 5: Take an office role.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.2.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader flag <em>"considering_retirement"</em> is set</li>
+  <li>Is Stnh Commander: OR Leader Class: Scientist</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Unity Cost: <strong>yes</strong></li>
+<li>Set country flag <em>"leader_retirement_cooldown"</em> (1000 days)</li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"considering_retirement"</em> is set</li></ul></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+<li>Apply modifier <strong>"Legend in the Admiralty"</strong> for 1750 days</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_retirement_cooldown</code></p>
+
+<h2>Option 5 of 5: Take a role as an official.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.2.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader flag <em>"considering_retirement"</em> is set</li>
+  <li>Is Stnh Commander: OR Leader Class: Scientist</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Unity Cost: <strong>yes</strong></li>
+<li>Set country flag <em>"leader_retirement_cooldown"</em> (1000 days)</li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"considering_retirement"</em> is set</li></ul></li>
+  <li>Change Leader Class: Official</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_retirement_cooldown</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.1.html"><code>STH_hero_mechanics.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.1.html"><code>STH_hero_mechanics.1</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.1.html"><code>STH_hero_mechanics.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.2.html">Career decision to be made</a> (<code>STH_hero_mechanics.2</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>leader_retirement_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

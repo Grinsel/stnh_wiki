@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Transmission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.5006.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Transmission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.5006</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.5006">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.5006</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Incoming Transmission (text key <code>TRANSMISSION</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>no_video_feed_room</code> (<a href="https://www.stnewhorizons.org/pictures/no_video_feed_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We are forever in your debt! This planet has exceeded our expectations. For the first time in generations, our young can frolic in the upper atmosphere without starting to glow.</p>
+
+<p>We have decided to call our new home Baldarak after your species. Future generations of Dathnak shall always know the name of their saviors!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"baldarak_settled"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Baldarak? We are [Root.GetSpeciesNamePlural]...</li>
+<li>Baldarak? That is an excellent name!</li>
+<li>Good luck with your new home.</li>
+</ol>
+
+<h2>Option 1 of 3: Baldarak? We are [Root.GetSpeciesNamePlural]...</h2>
+
+<p>Button text key: <code>anomaly.5006.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The species:</strong><ul>
+  <li><strong>Not:</strong> Is Species: Baldarak</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Really? I could have sworn... apologies, but it can be difficult to tell you solids apart. I'm afraid it's too late to change the name now. It has a nice ring to it, though, don't you think?</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 3: Baldarak? That is an excellent name!</h2>
+
+<p>Button text key: <code>anomaly.5006.a.2</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The species:</strong><ul>
+  <li>Is Species: Baldarak</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> It has such a nice ring to it, doesn't it? We're quite lucky to have been rescued by such phonetically pleasing solids!</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 3: Good luck with your new home.</h2>
+
+<p>Button text key: <code>anomaly.5006.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Thank you again, dear friends! May the atmospheric currents always keep you aloft!</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.5004.html">Special Project Completed</a> (<code>anomaly.5004</code>) - via option 1 "Hail them."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/anomaly.5004.html">Special Project Completed</a> (<code>anomaly.5004</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/anomaly.5004.html">Special Project Completed</a> (<code>anomaly.5004</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.5006.html">Incoming Transmission</a> (<code>anomaly.5006</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>baldarak_settled</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

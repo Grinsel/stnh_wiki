@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Concerns from Leading Official - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_situation.38.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Concerns from Leading Official</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_situation.38</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-situation.html">Events &gt; STH_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_situation&amp;selectedEvent=STH_situation.38">https://www.stnewhorizons.org/events.html?namespace=STH_situation&amp;selectedEvent=STH_situation.38</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_situation</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Concerns from Leading Official (text key <code>STH_situation.38.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>My name is [insult_leader.GetName] and I have served the Federations for many years and never have I seen a more looming threat than that from the Dominion and their leaders the Founders! They pose a significant risk to our internal security and I worry that we are far from prepared to handle an infiltration from a Changeling and I fear the damage they could cause! We must look at increasing our security measures.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not the ruler</li></ul></li>
+    <li><strong>Weights:</strong><ul>
+      <li><code>base = 1</code></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 100</code></li>
+        <li>Has <strong>Militarist</strong> ethic</li></ul></li></ul></li>
+    <li>Remember this as target <em>"insult_leader"</em></li>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: Insult Leader</li>
+      <li><code>days = 10</code></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Support [insult_leader.GetName].</li>
+<li>Reject the Concerns.</li>
+</ol>
+
+<h2>Option 1 of 2: Support [insult_leader.GetName].</h2>
+
+<p>Button text key: <code>STH_situation.15.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>+15 Add Situation Progress</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"insult_leader"</em> is set</li></ul></li>
+    <li>+150 Add Experience</li></ul></li>
+  <li><strong>Set Policy:</strong><ul>
+    <li>Policy: Internal Security Policy</li>
+    <li>Option: Heavy surveillance</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Reject the Concerns.</h2>
+
+<p>Button text key: <code>STH_situation.15.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>-15 Add Situation Progress</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"insult_leader"</em> is set</li></ul></li>
+    <li>-150 Add Experience</li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>80:</strong></li>
+      <li><strong>20:</strong><ul>
+        <li>Gain trait: <strong>Stressed</strong></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>insult_leader</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

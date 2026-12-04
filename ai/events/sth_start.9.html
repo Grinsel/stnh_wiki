@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_start.9 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_start.9.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_start.9</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_start.9</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-start.html">Events &gt; sth_start</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.9">https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.9</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_start</code> (faction: generic, category: misc, 67 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_start.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Undine Empire: <strong>no</strong></li>
+<li>Is not an Assimilator</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "sth_start.9 - Add starting buildings"</em></li>
+<li><strong>For every owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is not an Assimilator</li>
+      <li>Is not a Machine Empire</li>
+      <li>Is Undine Empire: <strong>no</strong></li>
+      <li>Is Habitat Empire: <strong>no</strong></li></ul></li>
+    <li>Is the capital world</li>
+    <li><strong>None of these:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Capital Starting Buildings Added</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Founders Planet</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Xindus Azati</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Cravica</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Planet Pralora</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Voth Great Journey Start Anchor</li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Planet class is <strong>Arkship</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Generate Start Districts: <strong>yes</strong></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Capital Starting Districts Added</li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Capital Starting Districts Added</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Planet class is <strong>Arkship</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Generate Start Buildings: <strong>yes</strong></li></ul></li>
+  <li>Add Extra Start Buildings: <strong>yes</strong></li>
+  <li><em>Log: "sth_start.9 - Adding starting buildings &amp; districts to [THIS.GetName]"</em></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Capital Starting Buildings Added</li></ul></li></ul></li>
+<li><strong>For every owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is not an Assimilator</li>
+      <li>Is not a Machine Empire</li>
+      <li>Is Undine Empire: <strong>no</strong></li>
+      <li>Is Habitat Empire: <strong>no</strong></li></ul></li>
+    <li>Is not the capital</li>
+    <li><strong>None of these:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Non Capital Starting Buildings Added</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Founders Planet</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Xindus Azati</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Elauria</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Pjem Planet</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Boreth Planet</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Rura Penthe</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Voth Great Journey Start Anchor</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Sol Mars</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Sol Earth Luna</li></ul></li></ul></li></ul></li>
+  <li>Generate Non Capital Start Buildings: <strong>yes</strong></li>
+  <li>Add Extra Start Buildings: <strong>yes</strong></li>
+  <li><em>Log: "sth_start.9 - Adding starting buildings &amp; districts to [THIS.GetName]"</em></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Non Capital Starting Buildings Added</li></ul></li></ul></li>
+<li><strong>For every owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Sol Mars</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Sol Earth Luna</li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Planet class is <strong>Arkship</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Generate Start Districts: <strong>yes</strong></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Capital Starting Districts Added</li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Capital Starting Districts Added</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Planet class is <strong>Arkship</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Generate Start Buildings: <strong>yes</strong></li></ul></li>
+  <li>Add Extra Start Buildings: <strong>yes</strong></li>
+  <li><em>Log: "sth_start.9 - Adding starting buildings &amp; districts to [THIS.GetName]"</em></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Starting Buildings Added</li></ul></li></ul></li>
+<li><strong>For every owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Country flag <em>"is_stnh_fallen_empire"</em> is set</li>
+      <li>Is not an Assimilator</li>
+      <li>Is Undine Empire: <strong>no</strong></li>
+      <li><strong>Not:</strong> Country flag <em>"voth_theocracy"</em> is set</li></ul></li></ul></li>
+  <li>Generate Fallen Empire Start Buildings: <strong>yes</strong></li>
+  <li><em>Log: "sth_start.9 - Adding extra buildings to [THIS.GetName]"</em></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Starting Extra Buildings Added</li></ul></li></ul></li>
+<li><strong>For every owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Founders Planet</li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Is not an Assimilator</li></ul></li></ul></li>
+  <li>Generate Founders Planet Start: <strong>yes</strong></li>
+  <li><em>Log: "sth_start.9 - Adding starting buildings to [THIS.GetName]"</em></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Starting Buildings Added</li></ul></li></ul></li>
+<li><strong>For every owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Country type is <strong>Primitive</strong></li></ul></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Starting Primitive Buildings Added</li></ul></li></ul></li></ul></li>
+  <li>Generate Sth Basic Districts: <strong>yes</strong></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Has building <strong>Regional Capitals</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Build: <strong>Regional Capitals</strong></li></ul></li>
+  <li><em>Log: "sth_start.9 - Adding primitive buildings to [THIS.GetName]"</em></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Starting Primitive Buildings Added</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is a Machine Empire</li>
+  <li>Is Undine Empire: <strong>no</strong></li>
+  <li>Is Habitat Empire: <strong>no</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the capital world</li></ul></li>
+    <li>Generate Machine Start: <strong>yes</strong></li>
+    <li><em>Log: "sth_start.9 - Adding starting buildings to [THIS.GetName]"</em></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Machine Capital Starting Buildings Added</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Habitat Empire: <strong>yes</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the capital world</li></ul></li>
+    <li>Generate Habitat Planet Start: <strong>yes</strong></li>
+    <li>Add Extra Start Buildings: <strong>yes</strong></li>
+    <li><em>Log: "sth_start.9 - Adding starting buildings to [THIS.GetName]"</em></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Habitat Starting Buildings Added</li></ul></li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not the capital</li></ul></li>
+    <li>Generate Habitat Planet Start: <strong>yes</strong></li>
+    <li>Add Extra Start Buildings: <strong>yes</strong></li>
+    <li><em>Log: "sth_start.9 - Adding starting buildings to [THIS.GetName]"</em></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Non Capital Hab Starting Buildings Added</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is a Vulcan story empire</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Pjem Planet</li></ul></li></ul></li>
+    <li>Generate Pjem Start Buildings: <strong>yes</strong></li>
+    <li><em>Log: "sth_start.9 - Adding starting buildings to [THIS.GetName]"</em></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Starting Buildings Added</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (6)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.999.html"><code>STH_MirrorUniverse_event.999</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>) - via option 12 "Continue without adding Empires."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1006.html">Galaxy Creation - Major Empires</a> (<code>sth_start.1006</code>) - via option 1 "Create all major countries.", option 2 "Create all major countries.", option 3 "Create all major countries.", option 4 "Create all major countries.", option 5 "Add the Alpha Quadrant Powers.", option 6 "Add the Beta Quadrant Powers.", option 7 "Add the Gamma Quadrant Powers.", option 8 "Add the Delta Quadrant Powers.", option 11 "Randomise Empires."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.10015.html">Multiplayer Naval Cap Setup</a> (<code>sth_start.10015</code>) - via option 1 "Enable Naval Cap Penalty (Host Decision).", option 2 "Keep Naval Cap Penalty ON (Host Decision).", option 3 "Disable Naval Cap Penalty (Host Decision).", option 4 "Keep Naval Cap Penalty OFF (Host Decision)."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.12.html"><code>STH_tng_mu.12</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.9.html"><code>sth_start.9</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

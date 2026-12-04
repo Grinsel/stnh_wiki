@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>... Far as the human eye could see - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>... Far as the human eye could see</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_caretaker.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.html">Events &gt; STH_caretaker</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.3">https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_caretaker</code> (faction: generic, category: misc, 137 events)</li>
+<li><strong>Title:</strong> ... Far as the human eye could see (text key <code>STH_caretaker.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:caretaker_start_location</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starfleetVoyager</code> (<a href="https://www.stnewhorizons.org/pictures/starfleetVoyager.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_caretaker_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Suddenly a blinding burst of light fills the screen onboard the USS Voyager, someone reports a massive displacement wave inbound. With nowhere to run the Captain orders the crew to brace for impact.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>50:</strong><ul>
+    <li>Set country flag <em>"VOY_Health_good"</em></li></ul></li>
+  <li><strong>40:</strong><ul>
+    <li>Set country flag <em>"VOY_Health_bad"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Brace for impact!</li>
+<li>Brace for impact!</li>
+<li>Brace for impact!</li>
+</ol>
+
+<h2>Option 1 of 3: Brace for impact!</h2>
+
+<p>Button text key: <code>STH_caretaker.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">STH_caretaker.10</a> after 1 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Pick a random owned fleet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Fleet flag <em>"voyager"</em> is set</li></ul></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li>The leader exists</li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>The leader:</strong><ul>
+            <li>Unassign leader</li>
+            <li>Exile leader as: voyager_ship_leader</li></ul></li></ul></li>
+        <li>Delete Fleet: This</li></ul></li></ul></li>
+    <li><strong>Start Situation:</strong><ul>
+      <li>Type: The journey of the lost Voyager</li>
+      <li><strong>Target:</strong> root.capital_scope</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Brace for impact!</h2>
+
+<p>Button text key: <code>STH_caretaker.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">STH_caretaker.10</a> after 1 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Pick a random owned fleet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Fleet flag <em>"havra"</em> is set</li></ul></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li>The leader exists</li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>The leader:</strong><ul>
+            <li>Unassign leader</li>
+            <li>Exile leader as: voyager_ship_leader</li></ul></li></ul></li>
+        <li>Delete Fleet: This</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Brace for impact!</h2>
+
+<p>Button text key: <code>STH_caretaker.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">STH_caretaker.10</a> after 1 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Pick a random owned fleet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Fleet flag <em>"vetar"</em> is set</li></ul></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li>The leader exists</li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>The leader:</strong><ul>
+            <li>Unassign leader</li>
+            <li>Exile leader as: voyager_ship_leader</li></ul></li></ul></li>
+        <li>Delete Fleet: This</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 151 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.11.html">Aunt Adah's Farm</a> (<code>STH_caretaker.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.12.html">Open Fire on the Caretaker Array</a> (<code>STH_caretaker.12</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.13.html">An intervention</a> (<code>STH_caretaker.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.14.html">A debt that can never be repaid</a> (<code>STH_caretaker.14</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.15.html"><code>STH_caretaker.15</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.16.html">Incoming Transmission from [delta_quadrant_hostile_1.GetSpeciesName].</a> (<code>STH_caretaker.16</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.17.html"><code>STH_caretaker.17</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.20.html"><code>STH_caretaker.20</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.21.html"><code>STH_caretaker.21</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.22.html"><code>STH_caretaker.22</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.23.html"><code>STH_caretaker.23</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.24.html"><code>STH_caretaker.24</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.25.html"><code>STH_caretaker.25</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.26.html"><code>STH_caretaker.26</code></a></li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.18.html">The adventure continues</a> (<code>STH_caretaker.18</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1000.html">Ship Destroyed</a> (<code>STH_caretaker.1000</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1001.html">Home</a> (<code>STH_caretaker.1001</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1002.html">Caretaker - The Betrayal</a> (<code>STH_caretaker.1002</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.40.html">Basics</a> (<code>STH_caretaker.40</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.41.html">Distress Call</a> (<code>STH_caretaker.41</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.73.html">The next adventure awaits</a> (<code>STH_caretaker.73</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.42.html">Ambush</a> (<code>STH_caretaker.42</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.43.html">Ambush</a> (<code>STH_caretaker.43</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.44.html">Ambush</a> (<code>STH_caretaker.44</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.45.html">Ambush</a> (<code>STH_caretaker.45</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.46.html">Ambush</a> (<code>STH_caretaker.46</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.74.html">North West Passage</a> (<code>STH_caretaker.74</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.47.html">Marooned on a hostile planet</a> (<code>STH_caretaker.47</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.100.html">Cold Fires</a> (<code>STH_caretaker.100</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.75.html">A Derelict Ship</a> (<code>STH_caretaker.75</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.48.html">Marooned on a hostile planet</a> (<code>STH_caretaker.48</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.49.html">Marooned on a hostile planet</a> (<code>STH_caretaker.49</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.50.html">Marooned on a hostile planet</a> (<code>STH_caretaker.50</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.51.html">Marooned on a hostile planet</a> (<code>STH_caretaker.51</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.52.html">Marooned on a hostile planet</a> (<code>STH_caretaker.52</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.53.html">Marooned on a hostile planet</a> (<code>STH_caretaker.53</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.54.html">Marooned on a hostile planet</a> (<code>STH_caretaker.54</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.101.html">Cold Fires - A New Array</a> (<code>STH_caretaker.101</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.150.html">Equinox</a> (<code>STH_caretaker.150</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.76.html">A Derelict Ship</a> (<code>STH_caretaker.76</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.77.html">North West Passage</a> (<code>STH_caretaker.77</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.55.html">Marooned on a hostile planet</a> (<code>STH_caretaker.55</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.102.html">Cold Fires - A New Array</a> (<code>STH_caretaker.102</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.151.html">Equinox - Under Attack</a> (<code>STH_caretaker.151</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.82.html">Greetings from the Think Tank</a> (<code>STH_caretaker.82</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.78.html">North West Passage</a> (<code>STH_caretaker.78</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.56.html">Marooned - looking for shelter</a> (<code>STH_caretaker.56</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.57.html">Marooned - looking for shelter</a> (<code>STH_caretaker.57</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.58.html">Marooned - looking for shelter</a> (<code>STH_caretaker.58</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.59.html">Marooned - looking for shelter</a> (<code>STH_caretaker.59</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.60.html">Marooned - looking for shelter</a> (<code>STH_caretaker.60</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.61.html">Marooned - looking for shelter</a> (<code>STH_caretaker.61</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.103.html">Cold Fires - The Ocampa</a> (<code>STH_caretaker.103</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.152.html">Equinox - A Moral Decision</a> (<code>STH_caretaker.152</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.83.html">The Scorpion - The escape</a> (<code>STH_caretaker.83</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.84.html">The Scorpion - The escape</a> (<code>STH_caretaker.84</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.79.html">Science Officer's death</a> (<code>STH_caretaker.79</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.80.html">Security Officer's death</a> (<code>STH_caretaker.80</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.62.html">Basics - Rescue at last</a> (<code>STH_caretaker.62</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.104.html">Cold Fires - The Meeting</a> (<code>STH_caretaker.104</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.153.html">Equinox - Dissent</a> (<code>STH_caretaker.153</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.154.html">Equinox - Home, the Bad Way</a> (<code>STH_caretaker.154</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.155.html">Equinox - Righting a Wrong</a> (<code>STH_caretaker.155</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.90.html">The Phage</a> (<code>STH_caretaker.90</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.63.html">Basics - a new home</a> (<code>STH_caretaker.63</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.64.html">Basics - Retaking the ship</a> (<code>STH_caretaker.64</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.105.html">The Second Caretaker</a> (<code>STH_caretaker.105</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.92.html">The Phage</a> (<code>STH_caretaker.92</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.65.html">Basics - The ship is ours</a> (<code>STH_caretaker.65</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.66.html">Basics - The ship is ours</a> (<code>STH_caretaker.66</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.67.html">Basics - The ship is ours</a> (<code>STH_caretaker.67</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.68.html">Basics - The ship is ours</a> (<code>STH_caretaker.68</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.69.html">Basics - The ship is ours</a> (<code>STH_caretaker.69</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.70.html">Basics - The ship is ours</a> (<code>STH_caretaker.70</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.71.html">Basics - The ship is ours</a> (<code>STH_caretaker.71</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.106.html">The Pain Continues</a> (<code>STH_caretaker.106</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.109.html">Cold Fires - Suspiria</a> (<code>STH_caretaker.109</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.111.html"><code>STH_caretaker.111</code></a></li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.72.html">Basics - conclusion</a> (<code>STH_caretaker.72</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.107.html">The Pain Increases</a> (<code>STH_caretaker.107</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.999.html">Cold Fires - Suspiria's Offer</a> (<code>STH_caretaker.999</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.112.html">Cold Fires - Time to Go Home</a> (<code>STH_caretaker.112</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.113.html">Cold Fires - The Next Chapter</a> (<code>STH_caretaker.113</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.108.html">...Almost Too Much to Handle</a> (<code>STH_caretaker.108</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.114.html"><code>STH_caretaker.114</code></a></li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1005.html">The Endgame</a> (<code>STH_caretaker.1005</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.110.html">Cold Fires - The End</a> (<code>STH_caretaker.110</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.115.html">The Ocampan Renaissance</a> (<code>STH_caretaker.115</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.116.html">The Ocampan Renaissance</a> (<code>STH_caretaker.116</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1006.html">The Endgame - Home</a> (<code>STH_caretaker.1006</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.2000.html"><code>STH_caretaker.2000</code></a></li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.41.html">Hero of the Delta Quadrant</a> (<code>STH_hero_leader.41</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.37.html">Hero of the Delta Quadrant</a> (<code>STH_hero_leader.37</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.38.html">Hero of the Delta Quadrant</a> (<code>STH_hero_leader.38</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.39.html">Hero of the Delta Quadrant</a> (<code>STH_hero_leader.39</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.40.html">Hero of the Delta Quadrant</a> (<code>STH_hero_leader.40</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.42.html">Hero of the Delta Quadrant</a> (<code>STH_hero_leader.42</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.44.html"><code>STH_hero_leader.44</code></a></li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.45.html">Seven of Nine</a> (<code>STH_hero_leader.45</code>)</li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.46.html">Seven of Nine</a> (<code>STH_hero_leader.46</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.4.html">... Far as the human eye could see</a> (<code>STH_caretaker.4</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.91.html">The Phage</a> (<code>STH_caretaker.91</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.4.html">The Phage</a> (<code>STH_vidiian_story.4</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.5.html">The Phage</a> (<code>STH_vidiian_story.5</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.6.html">The Phage</a> (<code>STH_vidiian_story.6</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.2.html"><code>STH_vidiian_story.2</code></a></li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.81.html">A cure at last</a> (<code>STH_caretaker.81</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.109.html">The Phage</a> (<code>STH_vidiian_mechanics.109</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.12.html">The Phage</a> (<code>STH_vidiian_story.12</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.3.html">The Phage</a> (<code>STH_vidiian_story.3</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.106.html">Scientists have arrived...</a> (<code>STH_vidiian_mechanics.106</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.13.html">The Phage</a> (<code>STH_vidiian_story.13</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.14.html">The Phage</a> (<code>STH_vidiian_story.14</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.15.html"><code>STH_vidiian_story.15</code></a></li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.157.html">Nucleogenic Aliens Defeated</a> (<code>STH_caretaker.157</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.212.html">Endgame - Victory</a> (<code>STH_caretaker.212</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.214.html">Endgame - Victory</a> (<code>STH_caretaker.214</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.105.html">The Phage</a> (<code>STH_vidiian_mechanics.105</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.107.html">The test subjects have escaped!</a> (<code>STH_vidiian_mechanics.107</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.108.html">The Phage</a> (<code>STH_vidiian_mechanics.108</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_story.11.html">The Phage</a> (<code>STH_vidiian_story.11</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.213.html"><code>STH_caretaker.213</code></a></li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.215.html">The Undine Rifts</a> (<code>STH_caretaker.215</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.104.html"><code>STH_vidiian_mechanics.104</code></a></li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.205.html">Endgame - The Fluidic Invasion</a> (<code>STH_caretaker.205</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.209.html">Endgame - The Fluidic Invasion</a> (<code>STH_caretaker.209</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.206.html">Endgame - The Fluidic Invasion</a> (<code>STH_caretaker.206</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.211.html">Endgame - The Fluidic Invasion</a> (<code>STH_caretaker.211</code>)</li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.208.html">Endgame - Victory</a> (<code>STH_caretaker.208</code>)</li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.210.html"><code>STH_caretaker.210</code></a></li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.708.html">Voyager Destroyed</a> (<code>STH_caretaker.708</code>)</li>
+<li>depth 20: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.204.html">Incoming Transmission</a> (<code>STH_caretaker.204</code>)</li>
+<li>depth 20: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.706.html">An uneasy alliance</a> (<code>STH_caretaker.706</code>)</li>
+<li>depth 21: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.202.html">Endgame</a> (<code>STH_caretaker.202</code>)</li>
+<li>depth 21: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.203.html">Endgame</a> (<code>STH_caretaker.203</code>)</li>
+<li>depth 21: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.705.html">Contact established, with the Borg</a> (<code>STH_caretaker.705</code>)</li>
+<li>depth 21: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.707.html">Collective Fury</a> (<code>STH_caretaker.707</code>)</li>
+<li>depth 21: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.709.html">Voyager Victorious</a> (<code>STH_caretaker.709</code>)</li>
+<li>depth 22: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.201.html">Endgame - Staging Ground</a> (<code>STH_caretaker.201</code>)</li>
+<li>depth 22: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.703.html">The enemy of my enemy...</a> (<code>STH_caretaker.703</code>)</li>
+<li>depth 22: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.704.html">Contact established, with the Borg</a> (<code>STH_caretaker.704</code>)</li>
+<li>depth 22: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.710.html">Borg Betrayal</a> (<code>STH_caretaker.710</code>)</li>
+<li>depth 23: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.200.html">Endgame</a> (<code>STH_caretaker.200</code>)</li>
+<li>depth 23: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.702.html">Inbound Psysic Message</a> (<code>STH_caretaker.702</code>)</li>
+<li>depth 23: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.711.html">Borg Drones Killed</a> (<code>STH_caretaker.711</code>)</li>
+<li>depth 23: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.712.html">A single Drone Survives</a> (<code>STH_caretaker.712</code>)</li>
+<li>depth 24: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.701.html">The Scorpion</a> (<code>STH_caretaker.701</code>)</li>
+<li>depth 24: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.713.html">Seven of Nine</a> (<code>STH_caretaker.713</code>)</li>
+<li>depth 25: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.700.html">The Scorpion</a> (<code>STH_caretaker.700</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>VOY_Health_bad</code>, <code>VOY_Health_good</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

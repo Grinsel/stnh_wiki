@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Missile Strikes Observation Post! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/observation.109.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Missile Strikes Observation Post!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>observation.109</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/observation.html">Events &gt; observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.109">https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.109</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>observation</code> (faction: generic, category: misc, 105 events)</li>
+<li><strong>Title:</strong> Missile Strikes Observation Post! (text key <code>observation.109.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:pre_ftl_planet</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_exploding_ship</code> (<a href="https://www.stnewhorizons.org/pictures/exploding_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>observation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Earlier today, a barrage of surface-to-space missiles was launched from the surface of [pre_ftl_planet.GetName] at our Observation Post! The station was destroyed with no survivors.</p>
+
+<p>There can be no doubt that the [GetPreFTLLower] civilization on the [pre_ftl_planet.GetPlanetHabitat]'s surface is continuing to advance at an incredible rate - despite the fact that we removed the influence of their so-called 'god.' The technology [missing_scientist.GetHeShe] gave them must have triggered a lasting scientific revolution.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Target "pre ftl planet":</strong><ul>
+  <li>Has Carrier Flag: Extraction Continued Development</li>
+  <li><strong>The owner:</strong><ul>
+    <li>Is Regular Pre Ftl: <strong>yes</strong></li></ul></li>
+  <li>Has Observation Outpost: <strong>yes</strong></li>
+  <li><strong>Observation Outpost Owner:</strong><ul>
+    <li>Country flag <em>"missing_scientist_chain"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "pre ftl planet":</strong><ul>
+  <li>Remove planet flag <em>"extraction_continued_development"</em></li></ul></li>
+<li><strong>Target "pre ftl country":</strong><ul>
+  <li><strong>Set Pre Ftl Age Effect:</strong><ul>
+    <li>PRE FTL AGE: Early Space Age</li></ul></li>
+  <li>Set country flag <em>"extraction_teched_up"</em></li>
+  <li>Set country flag <em>"new_early_space_age"</em> (360 days)</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This is why we have a directive of noninterference.</li>
+</ol>
+
+<h2>Option 1 of 1: This is why we have a directive of noninterference.</h2>
+
+<p>Button text key: <code>observation.109.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>[pre_ftl_country.GetName]: Advances to the [pre_ftl_country.GetNewAge].</em> (key <code>advance_to_age_tt</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"missing_scientist_chain"</em></li>
+  <li>Set country flag <em>"extracted_holy_savior"</em></li>
+  <li><em>@event_target = true</em></li>
+  <li><code>pre_ftl_country = true</code></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observation.110.html">observation.110</a> after 20 days (random delay up to 10 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.110.html">Incoming Transmission</a> (<code>observation.110</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>extracted_holy_savior</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Target "pre ftl planet.observation outpost":</strong><ul>
+  <li>Dismantle: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.106.html">Successful Extraction</a> (<code>observation.106</code>) - via option 1 "At least one problem has been dealt with."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.110.html">Incoming Transmission</a> (<code>observation.110</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 30 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/preftl.0.html"><code>preftl.0</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/preftl.0.html"><code>preftl.0</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl.1099.html"><code>preftl.1099</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/observation.111.html">Incoming Transmission</a> (<code>observation.111</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/observation.110.html">Incoming Transmission</a> (<code>observation.110</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/observation.109.html">Missile Strikes Observation Post!</a> (<code>observation.109</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>extracted_holy_savior</code>, <code>extraction_teched_up</code>, <code>new_early_space_age</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

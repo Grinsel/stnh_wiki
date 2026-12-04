@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Defense Platform Protocols - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/defense_platform_protocols.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Defense Platform Protocols</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>defense_platform_protocols</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=defense_platform_protocols">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=defense_platform_protocols</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 5</li>
+<li><strong>File:</strong> <code>06_policies_fleets_and_starbases.txt</code></li>
+<li><strong>Name key:</strong> <code>policy_defense_platform_protocols</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Selects the standing defensive doctrine used by starbases and their fixed defenses.</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li>Has researched <strong>Starbase Construction</strong></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: Routine Readiness</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>defense_platform_standard</code></li>
+<li><strong>Policy flags:</strong> <code>sth_starbase_doctrine_routine_readiness</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Maintain standard watch rotations and defensive readiness without additional cost.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Routine Readiness</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 100</li>
+</ul>
+
+<h3>Option 2: Perimeter Sensor Net</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>defense_platform_synchronized_shielding</code></li>
+<li><strong>Policy flags:</strong> <code>sth_starbase_doctrine_perimeter_sensor_net</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Link starbase and platform sensors into an early-warning grid, extending defensive firing solutions.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Perimeter Sensor Net</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 25</li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic OR Has <strong>Pacifist</strong> ethic OR Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Option 3: Reinforced Defensive Grid</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>defense_platform_reinforced_plating</code></li>
+<li><strong>Policy flags:</strong> <code>sth_starbase_doctrine_reinforced_defensive_grid</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Route additional power to structural integrity fields, armour reinforcement, and shield emitters at key strongpoints.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Reinforced Defensive Grid</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 20</li>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li>Has <strong>Militarist</strong> ethic OR Has <strong>Fanatic Militarist</strong> ethic OR Has <strong>Authoritarian</strong> ethic OR Has <strong>Fanatic Authoritarian</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Option 4: Tactical Fire-Control</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>defense_platform_resilient_frames</code></li>
+<li><strong>Policy flags:</strong> <code>sth_starbase_doctrine_tactical_fire_control</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Assign tactical operations officers to coordinate target tracking and weapons fire across fixed defenses.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Tactical Fire-Control</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 15</li>
+<li><strong>More likely (x4)</strong> if<ul>
+  <li>Has <strong>Militarist</strong> ethic OR Has <strong>Fanatic Militarist</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Option 5: Civil Defence Protocols</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>defense_platform_provocation_arrays</code></li>
+<li><strong>Policy flags:</strong> <code>sth_starbase_doctrine_civil_defence_protocols</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Coordinate emergency services, shelter networks, and planetary defense forces during an attack.</p>
+
+<h4>Modifiers of Civil Defence Protocols</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>-15% Orbital Bombardment Damage</li>
+  <li>+15% Army Defense Health Mult</li>
+  <li>+10% Defense Army Damage</li></ul></li>
+</ul>
+
+<h4>AI weight of Civil Defence Protocols</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 15</li>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li>Has <strong>Pacifist</strong> ethic OR Has <strong>Fanatic Pacifist</strong> ethic OR Has <strong>Egalitarian</strong> ethic OR Has <strong>Fanatic Egalitarian</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Mentioned in this entry (1)</h2>
+
+<p>Other wiki entries whose IDs appear in this entry's conditions, effects or weights:</p>
+
+<h3>Technologies (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/tech/tech_starbase_1.html">Starbase Construction</a> (<code>tech_starbase_1</code>) - in: potential</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Shipboard Activities - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.630.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Shipboard Activities</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_flavour.630</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.html">Events &gt; STH_federation_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.630">https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.630</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_flavour</code> (faction: federation, category: misc, 80 events)</li>
+<li><strong>Title:</strong> Shipboard Activities (text key <code>STH_federation_flavour.630.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_baseball1</code> (<a href="https://www.stnewhorizons.org/pictures/baseball1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>The officers of the [Root.GetFleetName] have decided to hold a baseball tournament among the crew on the ship's holodeck.</p>
+
+<p>An old Earth game, many consider it obscure enough to ensure all participants go into the game as novices.</p>
+
+<p>Organising the crew into a single team, the nearby [baseballCompetitorShip.GetName] has been challenged to assemble a team and join the competition, with the winning side promised several crates of Saurian Brandy.</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>The officers of the [Root.GetFleetName] have decided to hold a baseball tournament among the crew on the ship's holodeck.</p>
+
+<p>An old Earth game, many consider it obscure enough to ensure all participants go into the game as novices.</p>
+
+<p>Organising the crew into a single team, the nearby world of [baseballCompetitorPlanet.GetName] has been challenged to assemble a team and join the competition, with the winning side promised several crates of Saurian Brandy.</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>The officers of the [Root.GetFleetName] have decided to hold a baseball tournament among the crew on the ship's holodeck.</p>
+
+<p>An old Earth game, many consider it obscure enough to ensure all participants go into the game as novices.</p>
+
+<p>Splitting the crew into department-level teams, the winning side is promised a month's worth of holodeck priority.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>The star system exists</li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>For any ship in system where:</strong><ul>
+      <li><strong>Not:</strong> Is the same as ROOT</li>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as ROOT -&gt; Owner</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Random Fleet In System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li><strong>Not:</strong> Is the same as ROOT</li>
+          <li><strong>The owner:</strong><ul>
+            <li>Is the same as ROOT -&gt; Owner</li></ul></li></ul></li></ul></li>
+      <li><strong>Pick a random owned ship:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>Not:</strong> Is the same as ROOT</li></ul></li>
+        <li>Remember this as target <em>"baseballCompetitorShip"</em></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>The star system exists</li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Is a colony</li>
+      <li>Is owned by ROOT -&gt; The owner</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Random System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is a colony</li>
+        <li>Is owned by ROOT -&gt; The owner</li></ul></li>
+      <li>Remember this as target <em>"baseballCompetitorPlanet"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>The star system exists</li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Any Neighbor System:</strong><ul>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is a colony</li>
+        <li>Is owned by ROOT -&gt; The owner</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Random Neighbor System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Is a colony</li>
+          <li>Is owned by ROOT -&gt; The owner</li></ul></li></ul></li>
+      <li><strong>Random System Planet:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is a colony</li>
+          <li>Is owned by ROOT -&gt; The owner</li></ul></li>
+        <li>Remember this as target <em>"baseballCompetitorPlanet"</em></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Healthy competition.</li>
+</ol>
+
+<h2>Option 1 of 1: Healthy competition.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.630.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.631.html">STH_federation_flavour.631</a> after 7 days</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.632.html">STH_federation_flavour.632</a> after 7 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.631.html">Shipboard Activities</a> (<code>STH_federation_flavour.631</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.632.html">Shipboard Activities</a> (<code>STH_federation_flavour.632</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.603.html"><code>STH_federation_flavour.603</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.631.html">Shipboard Activities</a> (<code>STH_federation_flavour.631</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.632.html">Shipboard Activities</a> (<code>STH_federation_flavour.632</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.603.html"><code>STH_federation_flavour.603</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.603.html"><code>STH_federation_flavour.603</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.630.html">Shipboard Activities</a> (<code>STH_federation_flavour.630</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

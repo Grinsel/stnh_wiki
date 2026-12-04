@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Assimilation Failure - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.511.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Assimilation Failure</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_crisis.511</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-crisis.html">Events &gt; STH_undine_crisis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&amp;selectedEvent=STH_undine_crisis.511">https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&amp;selectedEvent=STH_undine_crisis.511</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_crisis</code> (faction: species_8472, category: crisis, 17 events)</li>
+<li><strong>Title:</strong> Assimilation Failure (text key <code>STH_undine_crisis.511.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineCells</code> (<a href="https://www.stnewhorizons.org/pictures/undineCells.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_crisis.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Distinctiveness: Fluidic Space Cell Sample</p>
+
+<p>Status: Resistant</p>
+
+<p>Microbial samples recovered from Fluidic Space continue to resist assimilation. Further analysis is required to determine necessary adaptations. Commit additional research nodes to this task.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Borg Empire: <strong>yes</strong></li>
+<li>Country flag <em>"exploredFluidicSpace"</em> is set</li>
+<li>Country flag <em>"firstFluidicSpaceDiscovery"</em> is set</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Allocate research nodes.</li>
+<li>Review in 180 cycles.</li>
+<li>Abort research.</li>
+</ol>
+
+<h2>Option 1 of 3: Allocate research nodes.</h2>
+
+<p>Button text key: <code>STH_undine_crisis.511.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Physics Research: Amount: at least 10000</li>
+<li>Has Society Research: Amount: at least 10000</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Add Stored Research:</strong><ul>
+  <li>Type: Physics</li>
+  <li><code>amount = -10000</code></li></ul></li>
+<li><strong>Add Stored Research:</strong><ul>
+  <li>Type: Society</li>
+  <li><code>amount = -10000</code></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.511.html">STH_undine_crisis.511</a> after 120 days (random delay up to 60 days)</li></ul></li>
+    <li><strong>40:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.512.html">STH_undine_crisis.512</a> after 120 days (random delay up to 60 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.511.html">Assimilation Failure</a> (<code>STH_undine_crisis.511</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.512.html">Assimilation Success</a> (<code>STH_undine_crisis.512</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Review in 180 cycles.</h2>
+
+<p>Button text key: <code>STH_undine_crisis.511.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.511.html">STH_undine_crisis.511</a> after 180 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.511.html">Assimilation Failure</a> (<code>STH_undine_crisis.511</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Abort research.</h2>
+
+<p>Button text key: <code>STH_undine_crisis.511.c</code></p>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.511.html">Assimilation Failure</a> (<code>STH_undine_crisis.511</code>) - via option 1 "Allocate research nodes.", option 2 "Review in 180 cycles."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.511.html">Assimilation Failure</a> (<code>STH_undine_crisis.511</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.512.html">Assimilation Success</a> (<code>STH_undine_crisis.512</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.511.html">Assimilation Failure</a> (<code>STH_undine_crisis.511</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.511.html">Assimilation Failure</a> (<code>STH_undine_crisis.511</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.512.html">Assimilation Success</a> (<code>STH_undine_crisis.512</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

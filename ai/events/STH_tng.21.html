@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Federation-Romulan Neutral Zone Dismantled - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tng.21.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Federation-Romulan Neutral Zone Dismantled</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tng.21</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tng.html">Events &gt; STH_tng</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tng&amp;selectedEvent=STH_tng.21">https://www.stnewhorizons.org/events.html?namespace=STH_tng&amp;selectedEvent=STH_tng.21</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tng</code> (faction: generic, category: misc, 23 events)</li>
+<li><strong>Title:</strong> Federation-Romulan Neutral Zone Dismantled (text key <code>STH_tng.21.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starMap</code> (<a href="https://www.stnewhorizons.org/pictures/starMap.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tng_scenario_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Neutral Zone separating the Romulans and Federation has been dismantled, following the agreed cut-off date in the establishing treaty.</p>
+
+<p>Systems ceded to the Neutral Zone have been returned to their previous owners.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country type is <strong>Neutral Zone</strong></li>
+<li>Country flag <em>"tng_neutral_zone"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Root:</strong><ul>
+      <li>Country flag <em>"neutralZoneFor:@Prev"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"countryA"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Root:</strong><ul>
+      <li>Country flag <em>"neutralZoneFor:@Prev"</em> is set</li></ul></li>
+    <li><strong>Not all of these:</strong><ul>
+      <li>Target "countryA" exists</li>
+      <li>Is the same as Target "countryA"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"countryB"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>theFederation.165.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every System Within Border:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Target "countryA" exists</li>
+      <li>Star flag <em>"neutralFrom:@event_target:countryA"</em> is set</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>starbase exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "countryA"</li></ul></li></ul></li></ul></li>
+  <li><strong>Every System Within Border:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Target "countryB" exists</li>
+      <li>Star flag <em>"neutralFrom:@event_target:countryB"</em> is set</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>starbase exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "countryB"</li></ul></li></ul></li></ul></li>
+  <li>Destroy country: yes</li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

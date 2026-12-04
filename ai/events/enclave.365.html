@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Commissioned Salvage - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/enclave.365.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Commissioned Salvage</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>enclave.365</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/enclave.html">Events &gt; enclave</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.365">https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.365</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>enclave</code> (faction: generic, category: misc, 68 events)</li>
+<li><strong>Title:</strong> Commissioned Salvage (text key <code>enclave.365.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_salvager_enclave_disassembly</code> (<a href="https://www.stnewhorizons.org/pictures/salvager_enclave_disassembly.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>overlord_enclaves_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A courier barge has arrived from the [salvager_enclave_country.GetName], carrying various blueprints and a small consignment of resources. All were reclaimed from debris salvage.</p>
+
+<p>The pilot of this barge spoke little, other than to express polite thanks for our custom. The handover was treated with a great deal of solemnity.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remove country flag <em>"salvager_enclave_salvage_commission_active"</em></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>A job well done.</li>
+<li>Sympathetic fools.</li>
+<li>Curious.</li>
+<li>Hail them! We have more debris they could handle.</li>
+</ol>
+
+<h2>Option 1 of 4: A job well done.</h2>
+
+<p>Button text key: <code>enclave.365.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is not a Gestalt Consciousness</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Xenophobe</strong> ethic</li>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has valid civic: <strong>Barbaric Despoilers</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: Sympathetic fools.</h2>
+
+<p>Button text key: <code>enclave.365.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is not a Gestalt Consciousness</li>
+<li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has valid civic: <strong>Barbaric Despoilers</strong></li>
+</ul>
+
+<h2>Option 3 of 4: Curious.</h2>
+
+<p>Button text key: <code>CURIOUS</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is a Gestalt Consciousness</li>
+</ul>
+
+<h2>Option 4 of 4: Hail them! We have more debris they could handle.</h2>
+
+<p>Button text key: <code>enclave.365.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "salvager enclave country":</strong><ul>
+  <li><strong>Trust:</strong><ul>
+    <li>Who: Root</li>
+    <li>Value: at least 20</li></ul></li></ul></li>
+<li><strong>Count Available Debris:</strong><ul>
+  <li>Count: more than 0</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.340.html">enclave.340</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.340.html">[salvager_enclave_country.GetName]</a> (<code>enclave.340</code>)</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em>We will receive:</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Set variable <em>"salvage_commission_debris_taken"</em> = [object Object]</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Gain Engineering Research +800</li>
+  <li>Gain Alloys +140</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Set variable <em>"salvage_commission_debris_taken"</em> = 2</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Gain Engineering Research +500</li>
+  <li>Gain Alloys +90</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Gain Engineering Research +350</li>
+  <li>Gain Minerals +130</li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>if = {
+    limit = {
+        check_variable = {
+            which = salvage_commission_debris_taken
+            value &gt; 2
+        }
+    }
+    add_resource = {
+        engineering_research = 800
+    }
+    add_resource = {
+        alloys = 140
+    }
+}</code></pre>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.340.html">[salvager_enclave_country.GetName]</a> (<code>enclave.340</code>) - via option 2 "It's a deal!"</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.340.html">[salvager_enclave_country.GetName]</a> (<code>enclave.340</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/enclave.300.html"><code>enclave.300</code></a>; this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/enclave.300.html"><code>enclave.300</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/enclave.340.html">[salvager_enclave_country.GetName]</a> (<code>enclave.340</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/enclave.365.html">Commissioned Salvage</a> (<code>enclave.365</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

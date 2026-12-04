@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Snuffed Out - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.5035.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Snuffed Out</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.5035</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5035">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5035</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Snuffed Out (text key <code>operation.5035.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_cover_blown</code> (<a href="https://www.stnewhorizons.org/pictures/cover_blown.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Spymaster [from.spynetwork.leader.GetName] reports that our team of operatives near the [snuffedout_country.GetName] has missed a number of checkpoints. Given the nature of this operation, we had already anticipated them being unable to maintain frequent contact. However, our $role_spymaster$ is regrettably confident that by now, the team has been lost.</p>
+
+<p>Operation [from.GetName] may be rescued if we can successfully cover our tracks, pitting our Codebreaking against [snuffedout_country.GetAdj] Encryption.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Has Espionage Category: Sabotage</li>
+    <li>Has Espionage Category: Provocation</li>
+    <li><strong>Target:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li>Has valid civic: <strong>Fanatic Purifiers</strong></li>
+        <li>Has origin <strong>Necrophage</strong></li>
+        <li><strong>All of:</strong><ul>
+          <li>Is a Gestalt Consciousness</li>
+          <li><strong>None of these:</strong><ul>
+            <li>Has valid civic: <strong>Empath</strong></li>
+            <li>Has valid civic: <strong>Rogue Servitor</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>yes</strong></li>
+  <li><strong>Target:</strong><ul>
+    <li>Remember this as target <em>"snuffedout_country"</em></li></ul></li></ul></li>
+<li>Set country flag <em>"recent_op_snuffed_out"</em> (600 days)</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Make it so.</li>
+<li>Disavow.</li>
+</ol>
+
+<h2>Option 1 of 2: Make it so.</h2>
+
+<p>Button text key: <code>MAKE_IT_SO</code></p>
+
+<p><strong>Tooltip:</strong> <em>Pauses Operation [from.GetName] for about a month. There is a medium-to-low chance our actions will go unnoticed, depending on our target's Encryption. Success is more likely if we have an Asset assigned to this Operation, sharing the same secondary category.</em> (key <code>operation.5035.a.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 20</li></ul></li>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li>Has Available Spy Power: at least 5</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 6</code></li>
+        <li><strong>The source:</strong><ul>
+          <li>Has Espionage Asset Matching Operation Theme: <strong>yes</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.5036.html">operation.5036</a> after 32 days</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li><strong>Relative Encryption Decryption:</strong><ul>
+            <li><strong>Target:</strong> root</li>
+            <li>Value: at least 1.6</li></ul></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li><strong>Relative Encryption Decryption:</strong><ul>
+            <li><strong>Target:</strong> root</li>
+            <li>Value: more than 1.3</li></ul></li>
+          <li><strong>Relative Encryption Decryption:</strong><ul>
+            <li><strong>Target:</strong> root</li>
+            <li>Value: fewer than 1.6</li></ul></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.3</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li><strong>Relative Encryption Decryption:</strong><ul>
+            <li><strong>Target:</strong> root</li>
+            <li>Value: fewer than 0.85</li></ul></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.5037.html">operation.5037</a> after 20 days</li>
+      <li><strong>The source -&gt; Target:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">espionage.1070</a> after 20 days</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Spynetwork:</strong><ul>
+    <li>-5 Add Spy Network Level</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Espionage Asset Matching Operation Theme: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Depending on:</strong><ul>
+      <li>Trigger: Has Espionage Category</li>
+      <li><strong>Diplomacy:</strong><ul>
+        <li>Destroy Espionage Asset Diplomacy: <strong>yes</strong></li></ul></li>
+      <li><strong>Economy:</strong><ul>
+        <li>Destroy Espionage Asset Economy: <strong>yes</strong></li></ul></li>
+      <li><strong>Government:</strong><ul>
+        <li>Destroy Espionage Asset Government: <strong>yes</strong></li></ul></li>
+      <li><strong>Military:</strong><ul>
+        <li>Destroy Espionage Asset Military: <strong>yes</strong></li></ul></li>
+      <li><strong>Technology:</strong><ul>
+        <li>Destroy Espionage Asset Technology: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x8)</strong> if<ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li>Has Espionage Asset Matching Operation Theme: <strong>yes</strong></li>
+      <li><strong>Target:</strong><ul>
+        <li><strong>Relative Encryption Decryption:</strong><ul>
+          <li><strong>Target:</strong> root</li>
+          <li>Value: fewer than 0.85</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5036.html">Successful Cover-Up</a> (<code>operation.5036</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5037.html">Operation Exposed</a> (<code>operation.5037</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Disavow.</h2>
+
+<p>Button text key: <code>DISAVOW</code></p>
+
+<p><strong>Tooltip:</strong> <em>Cancels Operation [from.GetName]. There is a high chance our actions will go unnoticed, depending on the target's Encryption. Success is more likely if we have an Asset assigned to this Operation, sharing the same primary category.</em> (key <code>operation.5035.b.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The root scope:</strong><ul>
+    <li>Set country flag <em>"burn_notice_achievement"</em></li></ul></li>
+  <li><strong>Locked Random List:</strong><ul>
+    <li><strong>4:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.2</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li><strong>Relative Encryption Decryption:</strong><ul>
+            <li><strong>Target:</strong> root</li>
+            <li>Value: more than 1.4</li></ul></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li><strong>The source:</strong><ul>
+          <li>Has Espionage Asset Matching Operation Category: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Set country flag <em>"has_disavowed_operative"</em> (36000 days)</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>The source -&gt; Target:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">espionage.1070</a></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Espionage Asset Matching Operation Category: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Depending on:</strong><ul>
+      <li>Trigger: Has Espionage Category</li>
+      <li><strong>Manipulation:</strong><ul>
+        <li>Destroy Espionage Asset Manipulation: <strong>yes</strong></li></ul></li>
+      <li><strong>Provocation:</strong></li>
+      <li><strong>Sabotage:</strong><ul>
+        <li>Destroy Espionage Asset Sabotage: <strong>yes</strong></li></ul></li>
+      <li><strong>Subterfuge:</strong><ul>
+        <li>Destroy Espionage Asset Subterfuge: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li>Set Espionage Operation Progress Locked: <strong>no</strong></li>
+  <li>Destroy Espionage Operation: This</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x8)</strong> if<ul>
+  <li><strong>The root scope:</strong><ul>
+    <li><strong>Relative Encryption Decryption:</strong><ul>
+      <li><strong>Target:</strong> from.target</li>
+      <li>Value: fewer than 1</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>burn_notice_achievement</code>, <code>has_disavowed_operative</code></p>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5036.html">Successful Cover-Up</a> (<code>operation.5036</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5037.html">Operation Exposed</a> (<code>operation.5037</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/operation.5035.html">Snuffed Out</a> (<code>operation.5035</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>burn_notice_achievement</code>, <code>has_disavowed_operative</code>, <code>recent_op_snuffed_out</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>An Extra Challenge - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_start.100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>An Extra Challenge</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_start.100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-start.html">Events &gt; sth_start</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.100">https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_start</code> (faction: generic, category: misc, 67 events)</li>
+<li><strong>Title:</strong> An Extra Challenge (text key <code>sth_start.100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_ship_in_orbit</code> (<a href="https://www.stnewhorizons.org/pictures/ship_in_orbit.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_start.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings Grand Admirals! We've noted that you are playing on the highest difficulty level, which suggests you enjoy a challenge. If you are interested in a further challenge that keeps the canonic major powers strong, then we invite you to try our Extra Challenge Mode</p>
+
+<p>Dev Note: Please note you will lose no game content by opting into this mode and it can be disabled at any time by firing event id sth_start.100 from the console.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Difficulty: at least 5</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "sth_start.100"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>I would like the extra challenge.</li>
+<li>No thank you.</li>
+</ol>
+
+<h2>Option 1 of 2: I would like the extra challenge.</h2>
+
+<p>Button text key: <code>sth_start.100.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set global flag <em>"sth_pulse.2_ON"</em></li>
+<li>Remove global flag <em>"sth_pulse.2_OFF"</em></li>
+<li>Set global flag <em>"stnh_challenge_mode_on"</em></li>
+<li>Remove global flag <em>"stnh_challenge_mode_off"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is player-controlled</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Apply modifier <strong>"Challenge Mode"</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Apply modifier <strong>"Challenge Mode"</strong></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_borg_collective"</em> is set</li>
+    <li>Is AI-controlled</li></ul></li>
+  <li>Apply modifier <strong>"Resistance is Futile"</strong></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li>Country flag <em>"major_faction"</em> is set</li></ul></li>
+  <li>Apply modifier <strong>"Challenge Mode"</strong></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li>Country flag <em>"significant_power"</em> is set</li></ul></li>
+  <li>Apply modifier <strong>"Challenge Mode"</strong></li></ul></li>
+<li><em>Log: "Challenge mode on"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_pulse.2_ON</code>, <code>stnh_challenge_mode_on</code></p>
+
+<h2>Option 2 of 2: No thank you.</h2>
+
+<p>Button text key: <code>sth_start.100.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set global flag <em>"sth_pulse.2_OFF"</em></li>
+<li>Remove global flag <em>"sth_pulse.2_ON"</em></li>
+<li>Set global flag <em>"stnh_challenge_mode_off"</em></li>
+<li>Remove global flag <em>"stnh_challenge_mode_on"</em></li>
+<li><em>Log: "Challenge mode off"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is player-controlled</li></ul></li>
+  <li>Remove modifier <strong>"Challenge Mode"</strong></li>
+  <li>Remove modifier <strong>"Challenge Mode"</strong></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_borg_collective"</em> is set</li>
+    <li>Is AI-controlled</li></ul></li>
+  <li>Remove modifier <strong>"Resistance is Futile"</strong></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li>Country flag <em>"major_faction"</em> is set</li></ul></li>
+  <li>Remove modifier <strong>"Challenge Mode"</strong></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li>Country flag <em>"significant_power"</em> is set</li></ul></li>
+  <li>Remove modifier <strong>"Challenge Mode"</strong></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_pulse.2_OFF</code>, <code>stnh_challenge_mode_off</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>) - via option 3 "Challenge Mode - OFF.", option 4 "Challenge Mode - ON."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/sth_start.100.html">An Extra Challenge</a> (<code>sth_start.100</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_pulse.2_OFF</code>, <code>sth_pulse.2_ON</code>, <code>stnh_challenge_mode_off</code>, <code>stnh_challenge_mode_on</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

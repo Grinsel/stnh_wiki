@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[salvager_enclave_country.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/enclave.335.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[salvager_enclave_country.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>enclave.335</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/enclave.html">Events &gt; enclave</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.335">https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.335</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>enclave</code> (faction: generic, category: misc, 68 events)</li>
+<li><strong>Title:</strong> [salvager_enclave_country.GetName] (text key <code>enclave.305.name</code>)</li>
+<li><strong>Triggered only:</strong> No (can fire on its own when its trigger conditions are met)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:salvager_enclave_system</code></li>
+<li><strong>Based on event:</strong> <a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>) (inherits its definition)</li>
+<li><strong>Picture:</strong> <code>salvagers_room</code> (<a href="https://www.stnewhorizons.org/pictures/salvagers_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>overlord_enclaves_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Of course! Our mechanics have been hard at work devising ambitious new work plans, and it would be our pleasure to extend to you a limited-time frenzy of productivity.</p>
+
+<p>We'll put that Salvage Works of yours into high gear, reclaiming and repurposing parts for projects on all your starbases. We even have a few tricks up our sleeves to help you produce ships, in case that should be useful!</p>
+
+<p>Bear in mind that work like this takes its toll; we shan't manage this often.</p>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Good to know. About your other services...</li>
+<li>It's a deal!</li>
+<li>We cannot afford that.</li>
+<li>Goodbye.</li>
+</ol>
+
+<h2>Option 1 of 4: Good to know. About your other services...</h2>
+
+<p>Button text key: <code>enclave.335.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">enclave.305</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>)</li>
+</ul>
+
+<h2>Option 2 of 4: It's a deal!</h2>
+
+<p>Button text key: <code>DEAL</code></p>
+
+<p><strong>Tooltip:</strong> <em>Opinion: +5</em> (key <code>opinion5</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Target "salvager enclave country":</strong><ul>
+  <li><strong>Trust:</strong><ul>
+    <li>Who: Root</li>
+    <li>Value: at least 50</li></ul></li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"salvager_overdrive"</em> is set</li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 800</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Volatile Motes</li>
+  <li>Value: at least 20</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Energy Cost: <strong>yes</strong></li>
+<li>Gain Volatile Motes -20</li>
+<li>Apply modifier <strong>"Salvager Overdrive"</strong> for 720 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "salvager enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 5</code></li></ul></li></ul></li>
+  <li>Set country flag <em>"salvager_overdrive"</em> (1440 days)</li>
+  <li><strong>Set Saved Date:</strong><ul>
+    <li>Key: Salvager Overdrive Timer</li>
+    <li>+1440 Days From Present</li>
+    <li>+1440 Expires</li></ul></li>
+  <li>Set country flag <em>"salvager_enclave_bought_salvager_overdrive"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.325.html">enclave.325</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.325.html">[salvager_enclave_country.GetName]</a> (<code>enclave.325</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>salvager_enclave_bought_salvager_overdrive</code>, <code>salvager_overdrive</code></p>
+
+<h2>Option 3 of 4: We cannot afford that.</h2>
+
+<p>Button text key: <code>TOOPOOR</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Target "salvager enclave country":</strong><ul>
+  <li><strong>Trust:</strong><ul>
+    <li>Who: Root</li>
+    <li>Value: at least 50</li></ul></li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: fewer than 800</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Volatile Motes</li>
+  <li>Value: fewer than 20</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">enclave.305</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>)</li>
+</ul>
+
+<h2>Option 4 of 4: Goodbye.</h2>
+
+<p>Button text key: <code>GOODBYE</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Set country flag <em>"salvager_enclave_diplomacy_engaged"</em></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>) - from option 1, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.325.html">[salvager_enclave_country.GetName]</a> (<code>enclave.325</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/enclave.300.html"><code>enclave.300</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/enclave.300.html"><code>enclave.300</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/enclave.335.html">[salvager_enclave_country.GetName]</a> (<code>enclave.335</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>salvager_enclave_bought_salvager_overdrive</code>, <code>salvager_overdrive</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Trouble at Research Base - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_control.6.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Trouble at Research Base</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_control.6</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-control.html">Events &gt; STH_control</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_control&amp;selectedEvent=STH_control.6">https://www.stnewhorizons.org/events.html?namespace=STH_control&amp;selectedEvent=STH_control.6</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_control</code> (faction: generic, category: misc, 22 events)</li>
+<li><strong>Title:</strong> Trouble at Research Base (text key <code>STH_control.6.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:ai_crisis_research_target_1</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_control</code> (<a href="https://www.stnewhorizons.org/pictures/control.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_control_ai_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>One of our research stations that is focusing on the application of AI in our threat detection protocols has fallen silent, this base is manned by crew from our cover operations group Section 31 and is potentially a target from other powers in the sector looking to gain access to our top secret research. Provide whatever assistance is required.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"ai_crisis_research_target_1"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"ai_crisis_research_target"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Dispatch a ship.</li>
+</ol>
+
+<h2>Option 1 of 1: Dispatch a ship.</h2>
+
+<p>Button text key: <code>STH_control.6.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Strange readings at Research Station</li>
+  <li>Location: Event Target:Ai Crisis Research Target 1</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader Class: Legendary Leader</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Strange readings at Research Station</li>
+    <li>Location: Event Target:Ai Crisis Research Target 1</li>
+    <li>Owner: Root</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_control.5.html"><code>STH_control.5</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 9 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_control.0.html"><code>STH_control.0</code></a>; this event is at depth 4.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_control.0.html"><code>STH_control.0</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_control.1.html">Breakthrough in AI Tech</a> (<code>STH_control.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_control.2.html"><code>STH_control.2</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_control.20.html">Control Program</a> (<code>STH_control.20</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_control.5.html"><code>STH_control.5</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_control.6.html">Trouble at Research Base</a> (<code>STH_control.6</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.804.html">The Mycelial Network</a> (<code>STH_federation_story.804</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.805.html">The Mycelial Network</a> (<code>STH_federation_story.805</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.803.html">The Mycelial Network</a> (<code>STH_federation_story.803</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

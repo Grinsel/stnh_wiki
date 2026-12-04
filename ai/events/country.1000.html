@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Wanderlust - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/country.1000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Wanderlust</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>country.1000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/country.html">Events &gt; country</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1000">https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>country</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Wanderlust (text key <code>country.1000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_hangar_bay</code> (<a href="https://www.stnewhorizons.org/pictures/hangar_bay.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>country_events_2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Head of the [Root.GetName]'s Research Department has gone missing.</p>
+
+<p>Along with their privately-funded, highly experimental prototype Science Ship.</p>
+
+<p>The incident has the scientific community on [Root.Capital.GetName] in an uproar.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Gestalt Consciousness</strong> ethic</li>
+  <li>Country flag <em>"starting_event"</em> is set</li>
+  <li>Global flag <em>"wanderlust_ongoing"</em> is set</li></ul></li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Councilor Type: Head of Research</li>
+  <li>Leader Class: Scientist</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"starting_event"</em></li>
+<li>Set country flag <em>"scientist_country"</em></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Councilor Type: Head of Research</li></ul></li>
+  <li>Remember this globally as target <em>"wanderlust_scientist"</em></li>
+  <li>Exile leader as: exiled_wanderlust_scientist</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>How odd.</li>
+</ol>
+
+<h2>Option 1 of 1: How odd.</h2>
+
+<p>Button text key: <code>country.1000.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/country.1001.html">country.1001</a> after 30 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1001.html">Wanderlust: With Purpose</a> (<code>country.1001</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.902.html"><code>country.902</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1001.html">Wanderlust: With Purpose</a> (<code>country.1001</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/country.900.html"><code>country.900</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/country.900.html"><code>country.900</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.901.html"><code>country.901</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.902.html"><code>country.902</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/country.1000.html">Wanderlust</a> (<code>country.1000</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/country.1100.html">Mass Extinction</a> (<code>country.1100</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/country.1001.html">Wanderlust: With Purpose</a> (<code>country.1001</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/country.1101.html"><code>country.1101</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>scientist_country</code>, <code>starting_event</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

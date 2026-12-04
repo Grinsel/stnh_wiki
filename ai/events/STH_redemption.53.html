@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Klingon Civil War - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_redemption.53.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Klingon Civil War</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_redemption.53</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-redemption.html">Events &gt; STH_redemption</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.53">https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.53</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_redemption</code> (faction: klingon, category: misc, 74 events)</li>
+<li><strong>Title:</strong> Klingon Civil War (text key <code>STH_redemption.53.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>romulan_room</code> (<a href="https://www.stnewhorizons.org/pictures/romulan_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_redemption_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Greetings Praetor our chance to fuel the Rebel faction of House Duras has arrived, with all eyes within the Klingon Empire now turning towards the inevitable civil war that our agents have fueled now is the time to provide them with weapons and resources that will forever place them in our debt, so that once they come to power we will have ourselves a new ally eager to turn on the Federation, paving the way for Romulus to come and take her rightful place as rulers of the Alpha-Beta Quadrants.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Global flag <em>"redemption_event_gowron"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Greetings Praetor our chance to fuel the Rebel faction of House of Gowron has arrived, with all eyes within the Klingon Empire now turning towards the inevitable civil war that our agents have fueled now is the time to provide them with weapons and resources that will forever place them in our debt, this means that whatever side wins the upcoming civil war, they will owe the Romulan Star Empire a debt that can only be paid with the blood of our enemies.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Global flag <em>"redemption_event_duras"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"sela"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:RomulanHumanSpecies</li>
+    <li>Name: Sela</li>
+    <li>Gender: Female</li>
+    <li>+24 Set Age</li>
+    <li>+4 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Custom Description: The half-Human, half-Romulan commander in the Imperial Navy was an extremely important figure in the Empire's covert attempts to destabilize both the Federation and the Klingon Empire.</li>
+    <li>Background Ethic: Xenophobe</li>
+    <li>Background Planet: Event Target:RomulusPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Elite Admiral</li>
+      <li>Trait: Aggressive</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"sela"</em></li>
+      <li>Rom Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Intelligence Officer</li>
+      <li>Change Leader Portrait: CharSela</li>
+      <li>Remember this globally as target <em>"sela_leader"</em></li>
+      <li>Set leader flag <em>"stnh_hero_leader"</em></li></ul></li></ul></li>
+  <li>Set country flag <em>"sela_spawned"</em></li>
+  <li><em>Log: "Sela Spawned"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1000</code></li>
+      <li>Leader flag <em>"sela"</em> is set</li></ul></li></ul></li>
+  <li>+50 Add Experience</li>
+  <li>Remember this as target <em>"sela"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Provide Max Resources.</li>
+<li>Provide Normal Resources.</li>
+<li>Provide Min Resources.</li>
+</ol>
+
+<h2>Option 1 of 3: Provide Max Resources.</h2>
+
+<p>Button text key: <code>STH_redemption.53.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Energy Credits: Amount: at least 2500</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Massive Fixed Energy Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set global flag <em>"redemption_event_support_high"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.55.html">STH_redemption.55</a> after 25 days</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.54.html">STH_redemption.54</a> after 2 days</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.54.html">STH_redemption.54</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>More likely (x5)</strong> if Canon Mode Activated:</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.54.html">Klingon Civil War</a> (<code>STH_redemption.54</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.55.html"><code>STH_redemption.55</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>redemption_event_support_high</code></p>
+
+<h2>Option 2 of 3: Provide Normal Resources.</h2>
+
+<p>Button text key: <code>STH_redemption.53.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Energy Credits: Amount: at least 1500</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -1500</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set global flag <em>"redemption_event_support_medium"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.55.html">STH_redemption.55</a> after 25 days</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.54.html">STH_redemption.54</a> after 2 days</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.54.html">STH_redemption.54</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.54.html">Klingon Civil War</a> (<code>STH_redemption.54</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.55.html"><code>STH_redemption.55</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>redemption_event_support_medium</code></p>
+
+<h2>Option 3 of 3: Provide Min Resources.</h2>
+
+<p>Button text key: <code>STH_redemption.53.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set global flag <em>"redemption_event_support_low"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.55.html">STH_redemption.55</a> after 25 days</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.54.html">STH_redemption.54</a> after 2 days</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.54.html">STH_redemption.54</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.54.html">Klingon Civil War</a> (<code>STH_redemption.54</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.55.html"><code>STH_redemption.55</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>redemption_event_support_low</code></p>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.54.html">Klingon Civil War</a> (<code>STH_redemption.54</code>) - from option 1, option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.55.html"><code>STH_redemption.55</code></a> - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 9 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.53.html">Klingon Civil War</a> (<code>STH_redemption.53</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.53.html">Klingon Civil War</a> (<code>STH_redemption.53</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.54.html">Klingon Civil War</a> (<code>STH_redemption.54</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.55.html"><code>STH_redemption.55</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.60.html">Klingon Civil War</a> (<code>STH_redemption.60</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.66.html">Fleet Breaches the Blockade</a> (<code>STH_redemption.66</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.61.html">Incoming Message</a> (<code>STH_redemption.61</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.65.html">No sign of any ships</a> (<code>STH_redemption.65</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.62.html">Federation agrees to help</a> (<code>STH_redemption.62</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.63.html">Federation refuses to help</a> (<code>STH_redemption.63</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>redemption_event_support_high</code>, <code>redemption_event_support_low</code>, <code>redemption_event_support_medium</code>, <code>sela</code>, <code>sela_spawned</code>, <code>stnh_hero_leader</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

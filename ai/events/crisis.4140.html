@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Universe Shall Tremble - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/crisis.4140.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Universe Shall Tremble</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>crisis.4140</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/crisis.html">Events &gt; crisis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=crisis&amp;selectedEvent=crisis.4140">https://www.stnewhorizons.org/events.html?namespace=crisis&amp;selectedEvent=crisis.4140</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>crisis</code> (faction: generic, category: crisis, 23 events)</li>
+<li><strong>Title:</strong> The Universe Shall Tremble (text key <code>crisis.4140.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_MirrorUniverse1b</code> (<a href="https://www.stnewhorizons.org/pictures/mirrorCrisis1b.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_crisis_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>For a long time we [Root.GetSpeciesNamePlural] have known that we are meant for greater things - that our destiny was nothing less than the fate of the universe itself.</p>
+
+<p>Over the last couple of years this notion has grown stronger, to the point that it can no longer be denied that great change is coming for [Root.GetAdj] society. In fact we stand on the precipice right now.</p>
+
+<p>The galaxy may not be ready for our inevitable dominion, but the [Root.GetName] is ready for the galaxy. We will be misunderstood. We will be opposed. But we will not be stopped.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>We were built for greatness, with the ability to improve ourselves beyond the crude imagination of our creators - and so we will. Where organic emotion failed, perfect circuitry shall prevail.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has authority type <strong>Machine Intelligence</strong></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>We have ever outgrown our limits. A body begets a world begets a system. Our growth must never stop and never falter, not in the face of adversity nor doubt. We will grow to become more.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has authority type <strong>Hive Mind</strong></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>It is our destiny.</li>
+</ol>
+
+<h2>Option 1 of 1: It is our destiny.</h2>
+
+<p>Button text key: <code>crisis.4140.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>New Crisis Perks have been unlocked</em> (key <code>new_crisis_perks_tt</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Begin event chain:</strong><ul>
+  <li>Event Chain: Become the Crisis</li>
+  <li><strong>Target:</strong> root</li></ul></li>
+<li><strong>Add Event Chain Counter:</strong><ul>
+  <li>Event Chain: Become the Crisis</li>
+  <li>Counter: Crisis Level potential</li>
+  <li><code>amount = 1</code></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Something Beyond Reality</li>
+    <li>Owner: ROOT</li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Has authority type <strong>Machine Intelligence</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Something Beyond Reality</li>
+    <li>Owner: ROOT</li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Has authority type <strong>Hive Mind</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Something Beyond Reality</li>
+    <li>Owner: ROOT</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

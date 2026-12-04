@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Mutiny! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_terran_story.116.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Mutiny!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_terran_story.116</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.html">Events &gt; STH_terran_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.116">https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.116</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_terran_story</code> (faction: mirror, category: story, 29 events)</li>
+<li><strong>Title:</strong> Mutiny! (text key <code>STH_terran_story.116.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>STH_GFX_terran_nx_02_stolen</code> (<a href="https://www.stnewhorizons.org/pictures/terran_nx_02_stolen.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_terran_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>ISS Columbia and ISS Avenger have cleared spacedock above [Root.Capital.GetName] to join the Enterprise as an honor guard for the Imperial flagship.</p>
+
+<p>As both vessels establish a formation around the Enterprise, the Avenger hails its sister ships. Despite the poor quality of the transmission, the communications officer on the Columbia has identified it as a distress call. A group of alien crew members aboard the Avenger have began a mutiny, aiming to take over the ship. Security efforts are failing and for the most part the battlecruiser has already fallen under hostile control.</p>
+
+<p>The commander of the Enterprise's MACO detachment wants to immediately beam aboard the Avenger and eliminate the traitors. The tactical officer proposes to render the ship inoperable first, to prevent the aliens from firing on the rest of the fleet or escaping, which would be much harder to do so after marines transport over.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"builtNXterran"</em> is set</li>
+<li>Country flag <em>"terran_empire"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"terran_nx_destroyed"</em> is set</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Send in the MACO's.</li>
+<li>Disable the Avenger.</li>
+</ol>
+
+<h2>Option 1 of 2: Send in the MACO's.</h2>
+
+<p>Button text key: <code>STH_terran_story.116.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"chose_MACO"</em></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>80:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.123.html">STH_terran_story.123</a></li></ul></li>
+    <li><strong>15:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.124.html">STH_terran_story.124</a></li></ul></li>
+    <li><strong>5:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.125.html">STH_terran_story.125</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.123.html">To Boldly Conquer</a> (<code>STH_terran_story.123</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.124.html">The NX No More</a> (<code>STH_terran_story.124</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.125.html">The NX No More</a> (<code>STH_terran_story.125</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>chose_MACO</code></p>
+
+<h2>Option 2 of 2: Disable the Avenger.</h2>
+
+<p>Button text key: <code>STH_terran_story.116.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"chose_disable"</em></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>55:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.123.html">STH_terran_story.123</a></li></ul></li>
+    <li><strong>35:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.124.html">STH_terran_story.124</a></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.125.html">STH_terran_story.125</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.123.html">To Boldly Conquer</a> (<code>STH_terran_story.123</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.124.html">The NX No More</a> (<code>STH_terran_story.124</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.125.html">The NX No More</a> (<code>STH_terran_story.125</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>chose_disable</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.112.html">Triumph in Peril</a> (<code>STH_terran_story.112</code>) - via option 1 "Accelerate the Project.", option 3 "The [Root.GetName] will not be intimidated!"</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.123.html">To Boldly Conquer</a> (<code>STH_terran_story.123</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.124.html">The NX No More</a> (<code>STH_terran_story.124</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.125.html">The NX No More</a> (<code>STH_terran_story.125</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 24 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.7</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.7</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.html">New Intelligence</a> (<code>STH_MirrorUniverse_event.35</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.html">Last Hope</a> (<code>STH_MirrorUniverse_event.5</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.125.html">The NX No More</a> (<code>STH_terran_story.125</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.116.html">Mutiny!</a> (<code>STH_terran_story.116</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>chose_disable</code>, <code>chose_MACO</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

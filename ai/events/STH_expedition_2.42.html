@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Three Year Mission 2: Primitive Culture - Disaster! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.42.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Three Year Mission 2: Primitive Culture - Disaster!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition_2.42</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition-2.html">Events &gt; STH_expedition_2</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition_2&amp;selectedEvent=STH_expedition_2.42">https://www.stnewhorizons.org/events.html?namespace=STH_expedition_2&amp;selectedEvent=STH_expedition_2.42</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition_2</code> (faction: generic, category: misc, 27 events)</li>
+<li><strong>Title:</strong> Three Year Mission 2: Primitive Culture - Disaster! (text key <code>STH_expedition.42.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_caretakerPlanet</code> (<a href="https://www.stnewhorizons.org/pictures/caretakerPlanet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events_2.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>[sth_expedition_leader_2.GetName] has spotted an asteroid on a collision course with the planet. It appears to have been on a slow course towards the planet for many years, our predictions show that its impact would cause an extinction level event, ending all life on the surface.</p>
+
+<p>The senior staff believe they might have a method to deflect the asteroid off course, in what would be a clear breach of the prime directive as well as posing a risk to the ship. We must decide what action to take.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>[sth_expedition_leader_2.GetName] has spotted an asteroid on a collision course with the planet. It appears to have been on a slow course towards the planet for many years, our predictions show that its impact would cause an extinction level event, ending all life on the surface.</p>
+
+<p>The senior staff believe they might have a method to deflect the asteroid off course, but would pose a substantial risk to the ship. We must decide what action to take.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"sth_expedition_leader_2"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"sth_expedition_leader_2"</em></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_ship_2"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"sth_expedition_ship_2"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>We must respect the Prime Directive.</li>
+<li>We can not get involved.</li>
+<li>Prepare a rescue.</li>
+</ol>
+
+<h2>Option 1 of 3: We must respect the Prime Directive.</h2>
+
+<p>Button text key: <code>STH_expedition.42.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Pergium Reward: <strong>yes</strong></li>
+<li><strong>Target "sth expedition leader 2":</strong><ul>
+  <li>-100 Add Experience</li>
+  <li>Gain trait: <strong>Careful</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: We can not get involved.</h2>
+
+<p>Button text key: <code>STH_expedition.42.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Pergium Reward: <strong>yes</strong></li>
+<li><strong>Target "sth expedition leader 2":</strong><ul>
+  <li>-50 Add Experience</li>
+  <li>Gain trait: <strong>Careful</strong></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Prepare a rescue.</h2>
+
+<p>Button text key: <code>STH_expedition.42.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Unity: Amount: at least 2000</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -2000, Influence +100</li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>60:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.43.html">STH_expedition_2.43</a> after 5 days</li></ul></li>
+  <li><strong>35:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.44.html">STH_expedition_2.44</a> after 5 days</li></ul></li>
+  <li><strong>5:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.45.html">STH_expedition_2.45</a> after 5 days</li></ul></li></ul></li>
+<li><strong>Target "sth expedition leader 2":</strong><ul>
+  <li>Gain trait: <strong>Carefree</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.43.html">Three Year Mission 2: Primitive Culture Saved</a> (<code>STH_expedition_2.43</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.44.html">Three Year Mission 2: Unable to Save Primitives</a> (<code>STH_expedition_2.44</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.45.html">Three Year Mission 2: Crew lost</a> (<code>STH_expedition_2.45</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.40.html">Three Year Mission 2: Primitive Culture Found</a> (<code>STH_expedition_2.40</code>) - via option 1 "Let's investigate."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.43.html">Three Year Mission 2: Primitive Culture Saved</a> (<code>STH_expedition_2.43</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.44.html">Three Year Mission 2: Unable to Save Primitives</a> (<code>STH_expedition_2.44</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.45.html">Three Year Mission 2: Crew lost</a> (<code>STH_expedition_2.45</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 87 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.html"><code>STH_expedition_1.1</code></a>; this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.html"><code>STH_expedition_1.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.500.html">Three Year Mission 1: A derelict ship discovered</a> (<code>STH_expedition.500</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.503.html">The faith of the crew</a> (<code>STH_expedition.503</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.501.html">Three Year Mission 2: A derelict ship discovered</a> (<code>STH_expedition.501</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.31.html"><code>STH_expedition_2.31</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.40.html">Three Year Mission 2: Primitive Culture Found</a> (<code>STH_expedition_2.40</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_2.42.html">Three Year Mission 2: Primitive Culture - Disaster!</a> (<code>STH_expedition_2.42</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

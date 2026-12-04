@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Disinformation Spread on [from.target.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl_operation.1038.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Disinformation Spread on [from.target.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl_operation.1038</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl-operation.html">Events &gt; preftl_operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl_operation&amp;selectedEvent=preftl_operation.1038">https://www.stnewhorizons.org/events.html?namespace=preftl_operation&amp;selectedEvent=preftl_operation.1038</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl_operation</code> (faction: generic, category: misc, 25 events)</li>
+<li><strong>Title:</strong> Disinformation Spread on [from.target.GetName] (text key <code>preftl_operation.1038.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from.target.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_ship_in_orbit_2</code> (<a href="https://www.stnewhorizons.org/pictures/ship_in_orbit_2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_operations_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:From -&gt; Target:</strong><ul>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Current Awareness Level</li>
+    <li><strong>None:</strong><ul>
+      <li>Our operatives on [this.capital_scope.GetName] have significantly reduced speculation on the evidence of spacefaring civilizations. Sharing alien stories is now considered a shun-worthy eccentricity.</li></ul></li>
+    <li><strong>Low:</strong><ul>
+      <li>Our operatives on [this.capital_scope.GetName] have significantly reduced speculation on the evidence of spacefaring civilizations. Few [this.GetSpeciesNamePlural] care to consider the possibility of alien life.</li></ul></li>
+    <li><strong>Medium:</strong><ul>
+      <li>Our operatives on [this.capital_scope.GetName] have significantly reduced speculation on the evidence of spacefaring civilizations. While some in positions of power may suspect our existence, they are unlikely to speak publicly about such things.</li></ul></li>
+    <li><strong>Fail text:</strong><ul>
+      <li>Our operatives on [this.capital_scope.GetName] have significantly reduced speculation on the evidence of spacefaring civilizations. While some in positions of power may suspect our existence, they are unlikely to speak publicly about such things.</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Remember this as target <em>"pre_ftl_country"</em></li>
+  <li>Set variable <em>"TechProgressPercentage"</em> = 12.5</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<p><strong>Tooltip:</strong> <em>[pre_ftl_country.GetName]: +[pre_ftl_country.TechProgressPercentage]% Technological Progression.</em> (key <code>tech_progress_gain_tt</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source -&gt; Target:</strong><ul>
+    <li><strong>Random Situation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Situation Type: Technological Progression</li></ul></li>
+      <li>Add Situation Progress: Value:Pre Ftl Gain Tech Progress</li>
+      <li><code>BONUS = true</code></li>
+      <li><code>48 = true</code></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Spynetwork:</strong><ul>
+    <li><strong>Add Spy Network Level On Success Effect:</strong><ul>
+      <li>+5 VALUE</li></ul></li></ul></li>
+  <li>Destroy Espionage Operation: This</li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

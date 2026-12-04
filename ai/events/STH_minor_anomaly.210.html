@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Powergrid Failures on [From.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.210.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Powergrid Failures on [From.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_minor_anomaly.210</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-minor-anomaly.html">Events &gt; STH_minor_anomaly</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&amp;selectedEvent=STH_minor_anomaly.210">https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&amp;selectedEvent=STH_minor_anomaly.210</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_minor_anomaly</code> (faction: generic, category: anomaly, 43 events)</li>
+<li><strong>Title:</strong> Powergrid Failures on [From.GetName] (text key <code>STH_minor_anomaly.210.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_metropolis</code> (<a href="https://www.stnewhorizons.org/pictures/metropolis.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_minor_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Only when a graviton burst was detected around one of the power nodes affected by the periodic power drains on [Root.GetFleetName] did it become apparent what was going on; something was siphoning the energy from the power grid and converting it into gravitons.</p>
+
+<p>With the connection between the two phenomena has been determined, [Root.GetFleetName]'s sensors were able to isolate the cause of the power drain; a large fragment of what appears to be promethean quartz.</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Only when a graviton burst was detected around one of the power nodes affected by the periodic power drains on [Root.GetFleetName] did it become apparent what was going on; something was siphoning the energy from the power grid and converting it into gravitons.</p>
+
+<p>With the connection between the two phenomena has been determined, [Root.GetFleetName]'s sensors were able to isolate the cause of the power drain; a large fragment of what appears to be promethean quartz housed in the Museum of Xenogeology.</p>
+
+<p>The promethean quartz itself was excavated by a [Root.Owner.GetName] survey team several years ago, accumulating gravitons within its crystalline structure ever since its emplacement in the museum.</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Only when a graviton burst was detected around one of the power nodes affected by the periodic power drains on [Root.GetName] did it become apparent what was going on; something was siphoning the energy from the power grid and converting it into gravitons.</p>
+
+<p>With the connection between the two phenomena has been determined, [Root.GetFleetName]'s sensors were able to isolate the cause of the power drain; a large fragment of what appears to be promethean quartz housed in the Centre for Xenogeological Studies.</p>
+
+<p>The promethean quartz itself was excavated by a [Root.Owner.GetName] survey team several years ago, accumulating gravitons within its crystalline structure ever since its storage in the research facility.</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Return the crystal to its origin.</li>
+<li>Beam the crystal into deep space.</li>
+<li>Destroy it.</li>
+</ol>
+
+<h2>Option 1 of 3: Return the crystal to its origin.</h2>
+
+<p>Button text key: <code>STH_minor_anomaly.210.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.211.html">STH_minor_anomaly.211</a> after 5 days</li>
+  <li><strong>FROM:</strong><ul>
+    <li>Remove modifier <strong>"Intermittent Power Absorption"</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.211.html">Graviton Crystal</a> (<code>STH_minor_anomaly.211</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Beam the crystal into deep space.</h2>
+
+<p>Button text key: <code>STH_minor_anomaly.210.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Transporters: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.212.html">STH_minor_anomaly.212</a> after 5 days</li>
+  <li><strong>FROM:</strong><ul>
+    <li>Remove modifier <strong>"Intermittent Power Absorption"</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.212.html">Graviton Crystal</a> (<code>STH_minor_anomaly.212</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Destroy it.</h2>
+
+<p>Button text key: <code>STH_minor_anomaly.210.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.213.html">STH_minor_anomaly.213</a> after 5 days</li>
+  <li><strong>FROM:</strong><ul>
+    <li>Remove modifier <strong>"Intermittent Power Absorption"</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.213.html">Graviton Crystal</a> (<code>STH_minor_anomaly.213</code>)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.211.html">Graviton Crystal</a> (<code>STH_minor_anomaly.211</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.212.html">Graviton Crystal</a> (<code>STH_minor_anomaly.212</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.213.html">Graviton Crystal</a> (<code>STH_minor_anomaly.213</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.210.html">Powergrid Failures on [From.GetName]</a> (<code>STH_minor_anomaly.210</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.210.html">Powergrid Failures on [From.GetName]</a> (<code>STH_minor_anomaly.210</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.211.html">Graviton Crystal</a> (<code>STH_minor_anomaly.211</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.212.html">Graviton Crystal</a> (<code>STH_minor_anomaly.212</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.213.html">Graviton Crystal</a> (<code>STH_minor_anomaly.213</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

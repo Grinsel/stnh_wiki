@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Our ship is taking heavy damage - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition.511.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Our ship is taking heavy damage</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition.511</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition.html">Events &gt; STH_expedition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition&amp;selectedEvent=STH_expedition.511">https://www.stnewhorizons.org/events.html?namespace=STH_expedition&amp;selectedEvent=STH_expedition.511</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition</code> (faction: generic, category: misc, 31 events)</li>
+<li><strong>Title:</strong> Our ship is taking heavy damage (text key <code>STH_expedition.511.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starshipExplosion</code> (<a href="https://www.stnewhorizons.org/pictures/starshipExplosion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Several rounds of shots are exchanged with the hostile alien ship. After which our ship has already sustained heavy damage while the damage to the alien attacker is only light. With the hostile ship continuing its fire several heavy explosions rock our ship before it is finally completely destroyed.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"sth_expedition_recalled"</em> is set</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This is a disaster.</li>
+</ol>
+
+<h2>Option 1 of 1: This is a disaster.</h2>
+
+<p>Button text key: <code>STH_expedition.511.o</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_ship_1"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship flag <em>"sth_expedition_ship_1"</em> is set</li></ul></li>
+    <li><strong>The fleet:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Lose trait: <strong>On an Expedition</strong></li></ul></li></ul></li>
+    <li>Destroy Ship: THIS</li></ul></li>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li>
+    <li>Abort Situation: This</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_ship_2"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship flag <em>"sth_expedition_ship_2"</em> is set</li></ul></li>
+    <li><strong>The fleet:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Lose trait: <strong>On an Expedition</strong></li></ul></li></ul></li>
+    <li>Destroy Ship: THIS</li></ul></li>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li>
+    <li>Abort Situation: This</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"sth_expedition_ship_3"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship flag <em>"sth_expedition_ship_3"</em> is set</li></ul></li>
+    <li><strong>The fleet:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Lose trait: <strong>On an Expedition</strong></li></ul></li></ul></li>
+    <li>Destroy Ship: THIS</li></ul></li>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li>
+    <li>Abort Situation: This</li></ul></li></ul></li>
+<li>Remove country flag <em>"sth_expedition_1_ongoing"</em></li>
+<li>Remove country flag <em>"STH_expedition1_year_1"</em></li>
+<li>Remove country flag <em>"STH_expedition1_year_2"</em></li>
+<li>Remove country flag <em>"STH_expedition1_year_3"</em></li>
+<li>Remove country flag <em>"sth_expedition_2_ongoing"</em></li>
+<li>Remove country flag <em>"STH_expedition2_year_1"</em></li>
+<li>Remove country flag <em>"STH_expedition2_year_2"</em></li>
+<li>Remove country flag <em>"STH_expedition2_year_3"</em></li>
+<li>Remove country flag <em>"sth_expedition_3_ongoing"</em></li>
+<li>Remove country flag <em>"STH_expedition3_year_1"</em></li>
+<li>Remove country flag <em>"STH_expedition3_year_2"</em></li>
+<li>Remove country flag <em>"STH_expedition3_year_3"</em></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition.507.html">An alien ship is closing fast</a> (<code>STH_expedition.507</code>) - via option 2 "Ignore the ship. Focus on the battle."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition.510.html">An alien ship is closing fast</a> (<code>STH_expedition.510</code>) - via option 1 "Battle stations!"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 87 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.html"><code>STH_expedition_1.1</code></a>; this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.html"><code>STH_expedition_1.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.500.html">Three Year Mission 1: A derelict ship discovered</a> (<code>STH_expedition.500</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.503.html">The faith of the crew</a> (<code>STH_expedition.503</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.504.html"><code>STH_expedition.504</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.507.html">An alien ship is closing fast</a> (<code>STH_expedition.507</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.511.html">Our ship is taking heavy damage</a> (<code>STH_expedition.511</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

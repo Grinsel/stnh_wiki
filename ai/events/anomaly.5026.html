@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Spring Cleaning - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.5026.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Spring Cleaning</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.5026</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-2.html">Events &gt; anomaly (part 2 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.5026">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.5026</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Spring Cleaning (text key <code>anomaly.5026.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>no_video_feed_room</code> (<a href="https://www.stnewhorizons.org/pictures/no_video_feed_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Hello, [Root.Owner.GetSpeciesNamePlural]!</p>
+
+<p>Would you be willing to do us a favor? Baldarak's strong gravity well pulls all kinds of trash into our atmosphere, and at a recent council meeting we decided to step up our cleaning efforts. One of our reclamation units came across a discarded cargo pod, and we're wondering if you'd be willing to help us dispose of it. It seems to contain large quantities of various worthless metals.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"new_baldarak_settled"</em> is set</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"new_baldarak_contact_lost"</em> is set</li>
+  <li>Country flag <em>"baldarak_spring_cleaning"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"baldarak_spring_cleaning"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Yes, we will dispose of these minerals for you...</li>
+</ol>
+
+<h2>Option 1 of 1: Yes, we will dispose of these minerals for you...</h2>
+
+<p>Button text key: <code>anomaly.5026.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Minerals</li>
+  <li><code>value = 6</code></li>
+  <li><code>min = 100</code></li>
+  <li><code>max = 1000</code></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>baldarak_spring_cleaning</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

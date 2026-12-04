@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Slavery - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/slavery.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Slavery</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>slavery</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=slavery">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=slavery</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 2</li>
+<li><strong>File:</strong> <code>00_policies.txt</code></li>
+<li><strong>Name key:</strong> <code>policy_slavery</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We can decide whether or not slavery should be legal in our empire.</p>
+
+<p>(Text from localisation key <code>policy_slavery_desc</code>; the interactive page looks up <code>slavery_desc</code> and shows no description for this entry.)</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li><strong>Not:</strong> Has <strong>Fanatic Collectivist</strong> ethic</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: Prohibited</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>slavery_not_allowed</code></li>
+<li><strong>Policy flags:</strong> <code>slavery_not_allowed</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>The enslavement of sapient beings is an abomination and will not be tolerated within our Empire. Can not Enslave Pops</p>
+
+<h4>Modifiers of Prohibited</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+100% Slave Market Cost</li></ul></li>
+</ul>
+
+<h3>Option 2: Allowed</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>slavery_allowed</code></li>
+<li><strong>Policy flags:</strong> <code>slavery_allowed</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Allows the enslavement of Pops within our Empire. Can Enslave Pops</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Allowed</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has Valid Ai Personality: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Has Ai Personality Behaviour: Slaver</li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has Valid Ai Personality: <strong>no</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Authoritarian</strong> ethic</li>
+    <li>Has <strong>Fanatic Authoritarian</strong> ethic</li>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li></ul></li>
+<li><strong>More likely (x10)</strong> if<ul>
+  <li>Has <strong>Authoritarian</strong> ethic OR Has <strong>Fanatic Authoritarian</strong> ethic OR Has civic <strong>Police State</strong></li></ul></li>
+<li><strong>More likely (x10000)</strong> if<ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Has civic <strong>The Weak will Perish</strong></li>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has civic <strong>Slaver Guilds</strong></li>
+    <li>Has civic <strong>Slave Masters</strong></li>
+    <li>Has civic <strong>Reclaiming the Glory</strong></li>
+    <li>Has civic <strong>Tal Shiar</strong></li>
+    <li>Has civic <strong>The Ocean becomes the Drop</strong></li>
+    <li>Has civic <strong>Meritocracy</strong></li>
+    <li>Country flag <em>"trabe_alliance"</em> is set</li>
+    <li>Has trait <strong>Decadent</strong></li>
+    <li>Is Historical Slaver Empire: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has Valid Ai Personality: <strong>no</strong></li>
+  <li>Is AI-controlled</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Militarist</strong> ethic</li>
+    <li>Has <strong>Fanatic Militarist</strong> ethic</li></ul></li>
+  <li>Has <strong>Pacifist</strong> ethic OR Has <strong>Fanatic Pacifist</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has <strong>Authoritarian</strong> ethic OR Has <strong>Fanatic Authoritarian</strong> ethic</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has valid civic: <strong>Slaver Guilds</strong></li>
+    <li>Has valid civic: <strong>Slave Masters</strong></li>
+    <li>Has trait <strong>Decadent</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Mentioned in this entry (9)</h2>
+
+<p>Other wiki entries whose IDs appear in this entry's conditions, effects or weights:</p>
+
+<h3>Civics (8)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_meritocracy.html">Meritocracy</a> (<code>civic_meritocracy</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_police_state.html">Police State</a> (<code>civic_police_state</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_reclaim_the_glory.html">Reclaiming the Glory</a> (<code>civic_reclaim_the_glory</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_slaver_superior.html">Slave Masters</a> (<code>civic_slaver_superior</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_slaver_guilds.html">Slaver Guilds</a> (<code>civic_slaver_guilds</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_born_of_order.html">Tal Shiar</a> (<code>civic_born_of_order</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_river_1.html">The Ocean becomes the Drop</a> (<code>civic_river_1</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_the_weak_will_perish.html">The Weak will Perish</a> (<code>civic_the_weak_will_perish</code>) - in: policy options</li>
+</ul>
+
+<h3>Traits (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/traits/trait_decadent.html">Decadent</a> (<code>trait_decadent</code>) - in: policy options</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

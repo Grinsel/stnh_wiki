@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Tree - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4130.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Tree</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4130</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4130">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4130</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> The Tree (text key <code>anomaly.4130.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:MonsterLocation</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_satellite_in_orbit</code> (<a href="https://www.stnewhorizons.org/pictures/satellite_in_orbit.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Among the asteroids around [From.GetName] a tree is drifting through the emptiness of space. An unprecedented and highly unlikely event! The tree is surrounded in a protective bubble, reminiscent of an energy shield.</p>
+
+<p>Suddenly we detect some hostile space dwellers on approach! This coincided with some sap leaking through the trees shield while we collected samples. Could it have agitated the creatures?</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Carrier Flag: Current Planet</li></ul></li>
+<li><strong>The star system:</strong><ul>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Has Carrier Flag: Current Planet</li></ul></li>
+    <li>Remember this as target <em>"MonsterLocation"</em></li>
+    <li>Create Amoeba Country: <strong>yes</strong></li>
+    <li><strong>Target "amoeba country":</strong><ul>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li>Name: NAME Life Tree Protectors</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The previous scope</li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: NAME Life Tree Protector</li>
+            <li>Design: NAME Large Space Organism Orange</li></ul></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: NAME Life Tree Protector</li>
+            <li>Design: NAME Large Space Organism Orange</li></ul></li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: NAME Life Tree Protector</li>
+            <li>Design: NAME Large Space Organism Orange</li></ul></li>
+          <li>Set Location: Event Target:MonsterLocation</li>
+          <li>Set Fleet Stance: Aggressive</li>
+          <li>Set Aggro Range Measure From: Self</li>
+          <li>+1000 Set Aggro Range</li>
+          <li><strong>Queue Actions:</strong><ul>
+            <li><strong>Wait:</strong><ul>
+              <li>+10 Duration</li>
+              <li>+3</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>We need to figure out what is going on!</li>
+</ol>
+
+<h2>Option 1 of 1: We need to figure out what is going on!</h2>
+
+<p>Button text key: <code>anomaly.4130.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The Tree</li>
+  <li>Owner: Root</li>
+  <li>Location: From</li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

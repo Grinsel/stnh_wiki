@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_augment.1 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_augment.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_augment.1</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_augment.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-augment.html">Events &gt; STH_augment</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_augment&amp;selectedEvent=STH_augment.1">https://www.stnewhorizons.org/events.html?namespace=STH_augment&amp;selectedEvent=STH_augment.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_augment</code> (faction: generic, category: misc, 1 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Source file:</strong> <code>STH_augment_mechanics.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"augment_khanate"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The star system:</strong><ul>
+  <li><strong>Starbase:</strong><ul>
+    <li><strong>Set Starbase Building:</strong><ul>
+      <li>+1 Slot</li>
+      <li>Building: Crew Quarters</li></ul></li></ul></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: The root scope</li>
+    <li>Set Location: Root.Capital Scope.Star</li>
+    <li><strong>Repeat while:</strong><ul>
+      <li><code>count = 6</code></li>
+      <li>Create Generic Corvette: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Official</li>
+  <li>Name: Malik</li>
+  <li>Species: Event Target:HumanAugmentSpecies</li>
+  <li>+20 Set Age</li>
+  <li>+3 Skill</li>
+  <li>Gender: Male</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Iron Fist</li>
+    <li>Trait: Genetically Augmented</li></ul></li></ul></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Name: Saul</li>
+  <li>Species: Event Target:HumanAugmentSpecies</li>
+  <li>+20 Set Age</li>
+  <li>+3 Skill</li>
+  <li>Gender: Male</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Aggressive</li>
+    <li>Trait: Genetically Augmented</li></ul></li></ul></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Scientist</li>
+  <li>Name: Lokesh</li>
+  <li>Species: Event Target:HumanAugmentSpecies</li>
+  <li>+20 Set Age</li>
+  <li>+2 Skill</li>
+  <li>Gender: Male</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Genius: Biology</li>
+    <li>Trait: Genetically Augmented</li></ul></li></ul></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Scientist</li>
+  <li>Name: Jaya</li>
+  <li>Species: Event Target:HumanAugmentSpecies</li>
+  <li>+20 Set Age</li>
+  <li>+2 Skill</li>
+  <li>Gender: Female</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Genius: Industry</li>
+    <li>Trait: Genetically Augmented</li></ul></li></ul></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Scientist</li>
+  <li>Name: Yavar</li>
+  <li>Species: Event Target:HumanAugmentSpecies</li>
+  <li>+20 Set Age</li>
+  <li>+2 Skill</li>
+  <li>Gender: Male</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Genius: Particles</li>
+    <li>Trait: Genetically Augmented</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.14.html">Augmented Realities</a> (<code>STH_federation_story.14</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 15 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1.html">Unusual Activity</a> (<code>STH_federation_story.1</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1.html">Unusual Activity</a> (<code>STH_federation_story.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2.html">Augmented Realities</a> (<code>STH_federation_story.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3.html">Augmented Realities</a> (<code>STH_federation_story.3</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.8.html">Augmented Realities</a> (<code>STH_federation_story.8</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.9.html">Augmented Realities</a> (<code>STH_federation_story.9</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.14.html">Augmented Realities</a> (<code>STH_federation_story.14</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_augment.1.html"><code>STH_augment.1</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

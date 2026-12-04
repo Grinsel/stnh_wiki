@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_fix.120 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_fix.120.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_fix.120</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_fix.120</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-fix.html">Events &gt; STH_fix</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_fix&amp;selectedEvent=STH_fix.120">https://www.stnewhorizons.org/events.html?namespace=STH_fix&amp;selectedEvent=STH_fix.120</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_fix</code> (faction: generic, category: misc, 241 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_fixes.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Baku Homeworld</li></ul></li>
+  <li>Change Pc: Class M-O (Temperate)</li>
+  <li><strong>Every Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Species class is <strong>Humanoid</strong></li></ul></li>
+    <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: Ba'ku</li>
+    <li><strong>Civics:</strong><ul>
+      <li>Civic: Environmentalist</li>
+      <li>Civic: Agrarian Idyll</li></ul></li>
+    <li>Origin: Habitual Origins</li>
+    <li>Authority: Democratic</li>
+    <li>Species: Event Target:BakuSpecies</li>
+    <li><strong>Ethos:</strong><ul>
+      <li>Ethic: Pacifist</li>
+      <li>Ethic: Fanatic Egalitarian</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set country flag <em>"baku_community"</em></li>
+      <li>Remember this globally as target <em>"baku_community"</em></li>
+      <li>Set Graphical Culture: Industrial 01</li>
+      <li>Set country flag <em>"prewarp_age"</em></li>
+      <li>Set Pre Ftl Age: Prewarp Age</li>
+      <li>Add Tech Progress Situation: <strong>yes</strong></li></ul></li>
+    <li>Type: Warp Capable</li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:BakuSpecies</li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:BakuSpecies</li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:BakuSpecies</li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:BakuSpecies</li></ul></li>
+  <li>Transfer ownership to: Target "baku community"</li>
+  <li>Build: <strong>Regional Capitals</strong></li>
+  <li>Build: <strong>Primitive Farms</strong></li>
+  <li>Build: <strong>Primitive Farms</strong></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>baku_community</code>, <code>prewarp_age</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

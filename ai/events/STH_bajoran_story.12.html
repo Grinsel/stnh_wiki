@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Orb of Prophecy - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.12.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Orb of Prophecy</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_bajoran_story.12</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-story.html">Events &gt; STH_bajoran_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_story&amp;selectedEvent=STH_bajoran_story.12">https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_story&amp;selectedEvent=STH_bajoran_story.12</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_bajoran_story</code> (faction: bajoran, category: story, 44 events)</li>
+<li><strong>Title:</strong> The Orb of Prophecy (text key <code>STH_bajoran_story.12.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_MirrorUniverse1</code> (<a href="https://www.stnewhorizons.org/pictures/mirrorCrisis1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Long minutes pass as the crew of the [Root.GetFleetName] try to comprehend the actions of [Root.Owner.GetCaptainTitle] [Root.GetLeaderName] as [Root.Leader.GetSheHe] plunged into the black hole. Just moments before the Executive Officer would give the order to return to [Root.Owner.Capital.GetName], [Root.GetLeaderName]'s shuttle reappeared above the event horizon.</p>
+
+<p>'The Prophets rewarded my faith', [Root.Leader.GetSheHe] messaged over the communications channel.</p>
+
+<p>'They have given me the Orb to protect. Now let's go home.'</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Give the Orb to the Kai.</li>
+<li>Allow [Root.GetLeaderName] to protect the Orb.</li>
+</ol>
+
+<h2>Option 1 of 2: Give the Orb to the Kai.</h2>
+
+<p>Button text key: <code>STH_bajoran_story.12.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>75:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.13.html">STH_bajoran_story.13</a> after 10 days</li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.14.html">STH_bajoran_story.14</a> after 10 days</li></ul></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>End event chain: <em>"orb_of_prophecy_chain"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.13.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.13</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.14.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.14</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Allow [Root.GetLeaderName] to protect the Orb.</h2>
+
+<p>Button text key: <code>STH_bajoran_story.12.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.15.html">STH_bajoran_story.15</a> after 10 days</li></ul></li>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.16.html">STH_bajoran_story.16</a> after 10 days</li></ul></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>End event chain: <em>"orb_of_prophecy_chain"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.15.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.15</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.16.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.16</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.11.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.11</code>) - via option 1 "This is a disaster!"</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.13.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.13</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.14.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.14</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.15.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.15</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.16.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.16</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.11.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.11</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.11.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.11</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.12.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.12</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.13.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.13</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.14.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.14</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.15.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.15</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.16.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.16</code>)</li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>orb_of_prophecy_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>orb_of_prophecy_clues</code> (goal 5)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_theOrbOfProphecy1</code></li>
+<li><strong>Source file:</strong> <code>STH_bajoran_event_chains.txt</code></li>
+<li><strong>Other events referring to it (6):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.1</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.3.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.3</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.5.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.5</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.7.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.7</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.9.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.9</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_story.11.html">The Orb of Prophecy</a> (<code>STH_bajoran_story.11</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

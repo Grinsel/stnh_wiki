@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Disinformation Spread on [from.target.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl_operation.1036.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Disinformation Spread on [from.target.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl_operation.1036</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl-operation.html">Events &gt; preftl_operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl_operation&amp;selectedEvent=preftl_operation.1036">https://www.stnewhorizons.org/events.html?namespace=preftl_operation&amp;selectedEvent=preftl_operation.1036</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl_operation</code> (faction: generic, category: misc, 25 events)</li>
+<li><strong>Title:</strong> Disinformation Spread on [from.target.GetName] (text key <code>preftl_operation.1036.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from.target.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_ship_in_orbit_2</code> (<a href="https://www.stnewhorizons.org/pictures/ship_in_orbit_2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_operations_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:From -&gt; Target:</strong><ul>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Current Awareness Level</li>
+    <li><strong>None:</strong><ul>
+      <li>The efforts of our operatives on [this.capital_scope.GetName] have cast doubt on the evidence of alien life found so far. Stories about the existence of interstellar visitors are being dismissed as the delusions of a paranoid minority.</li></ul></li>
+    <li><strong>Low:</strong><ul>
+      <li>The efforts of our operatives on [this.capital_scope.GetName] have cast doubt on the evidence of alien life found so far. The [this.GetSpeciesNamePlural] still whisper about the existence of aliens, but few truly believe such tales.</li></ul></li>
+    <li><strong>Medium:</strong><ul>
+      <li>The efforts of our operatives on [this.capital_scope.GetName] have cast doubt on the evidence of alien life found so far. While some in positions of power may suspect our existence, the secret remains concealed to the public.</li></ul></li>
+    <li><strong>Fail text:</strong><ul>
+      <li>The efforts of our operatives on [this.capital_scope.GetName] have cast doubt on the evidence of alien life found so far. While some in positions of power may suspect our existence, the secret remains concealed to the public.</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>-20 Add Awareness</li></ul></li>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li><strong>Add Spy Network Level On Success Effect:</strong><ul>
+    <li>-15 VALUE</li></ul></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Destroy Espionage Operation: From</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

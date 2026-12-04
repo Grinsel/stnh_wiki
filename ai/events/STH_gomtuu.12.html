@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Message - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.12.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Message</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gomtuu.12</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.html">Events &gt; STH_gomtuu</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&amp;selectedEvent=STH_gomtuu.12">https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&amp;selectedEvent=STH_gomtuu.12</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gomtuu</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Incoming Message (text key <code>STH_gomtuu.12.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>event_target:gomtuuSystem</code></li>
+<li><strong>Picture:</strong> <code>ethic_spaceship_room</code> (<a href="https://www.stnewhorizons.org/pictures/ethic_spaceship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_gomtuu_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Attention [Root.GetSpeciesName] vessel, I am [gomtuu_pirate_leader.GetName] and we claim this ship as our own. We have no quarrel with yourselves, but if you stand between us and our prize we will not hesitate to open fire. Leave now if you wish to leave with your pretty ship in one piece!</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>No chance.</li>
+<li>We concede, take Gomtuu.</li>
+<li>We defend the injured.</li>
+</ol>
+
+<h2>Option 1 of 3: No chance.</h2>
+
+<p>Button text key: <code>STH_gomtuu.12.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"sth_gomtuu_injured"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_gomtuu_defend"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.13.html">STH_gomtuu.13</a> after 3 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.13.html">The Pirates Attack</a> (<code>STH_gomtuu.13</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_gomtuu_defend</code></p>
+
+<h2>Option 2 of 3: We concede, take Gomtuu.</h2>
+
+<p>Button text key: <code>STH_gomtuu.12.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_gomtuu_betrayed"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.24.html">STH_gomtuu.24</a> after 3 days</li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>50:</strong><ul>
+    <li>Set country flag <em>"sth_gomtuu_health_50"</em></li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.25.html">STH_gomtuu.25</a> after 360 days (random delay up to 20 days)</li></ul></li>
+  <li><strong>15:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.26.html">STH_gomtuu.26</a> after 360 days (random delay up to 20 days)</li></ul></li>
+  <li><strong>25:</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.24.html">Gomtuu under attack from Pirates</a> (<code>STH_gomtuu.24</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.25.html">Gomtuu Returns</a> (<code>STH_gomtuu.25</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.26.html">Gomtuu worshipping Pirates?</a> (<code>STH_gomtuu.26</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_gomtuu_betrayed</code>, <code>sth_gomtuu_health_50</code></p>
+
+<h2>Option 3 of 3: We defend the injured.</h2>
+
+<p>Button text key: <code>STH_gomtuu.12.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"sth_gomtuu_injured"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_gomtuu_defend"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.13.html">STH_gomtuu.13</a> after 3 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.13.html">The Pirates Attack</a> (<code>STH_gomtuu.13</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_gomtuu_defend</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.11.html">Pirates spotted</a> (<code>STH_gomtuu.11</code>) - via option 1 "What could they want?"</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.13.html">The Pirates Attack</a> (<code>STH_gomtuu.13</code>) - from option 1, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.24.html">Gomtuu under attack from Pirates</a> (<code>STH_gomtuu.24</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.25.html">Gomtuu Returns</a> (<code>STH_gomtuu.25</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.26.html">Gomtuu worshipping Pirates?</a> (<code>STH_gomtuu.26</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 22 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.html"><code>STH_gomtuu.7</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.html"><code>STH_gomtuu.7</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.8.html">Tin Man found safe</a> (<code>STH_gomtuu.8</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.10.html">Communication from Gomtuu</a> (<code>STH_gomtuu.10</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.11.html">Pirates spotted</a> (<code>STH_gomtuu.11</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.12.html">Incoming Message</a> (<code>STH_gomtuu.12</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_gomtuu_betrayed</code>, <code>sth_gomtuu_defend</code>, <code>sth_gomtuu_health_50</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

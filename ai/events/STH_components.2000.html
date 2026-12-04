@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_components.2000 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_components.2000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_components.2000</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_components.2000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-components.html">Events &gt; STH_components</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.2000">https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.2000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_components</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_component_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"ship_boarding_mechanic_disabled"</em> is set</li>
+<li><strong>FROM:</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"the_borg_collective"</em> is set</li>
+    <li>Country flag <em>"undine_vanguard"</em> is set</li></ul></li></ul></li>
+<li>Uses Boarding Mechanic: <strong>yes</strong></li>
+<li><strong>The source's source:</strong><ul>
+  <li><strong>Not:</strong> Fleet flag <em>"boarding_cooldown"</em> is set</li>
+  <li><strong>Not:</strong> Fleet flag <em>"boarding_underway"</em> is set</li>
+  <li><strong>Not:</strong> Fleet flag <em>"boarding_prize_fleet"</em> is set</li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Has Boarding Component:</li></ul></li></ul></li>
+<li><strong>FromFromFrom:</strong><ul>
+  <li><strong>Not:</strong> Fleet flag <em>"boarding_underway"</em> is set</li>
+  <li><strong>The fleet:</strong><ul>
+    <li><strong>Not:</strong> Fleet flag <em>"boarding_prize_fleet"</em> is set</li></ul></li>
+  <li>Ship class is <strong>Military Ship</strong></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Is a normal country</li></ul></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Ship size is <strong>Doomsday Machine</strong></li>
+    <li>Ship size is <strong>Tin-man</strong></li>
+    <li>Ship size is <strong>Alien Probe</strong></li>
+    <li>Ship size is <strong>Mysterious Ship</strong></li>
+    <li>Ship size is <strong>Stealth Escort</strong></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Country flag <em>"xindi_probe_country"</em> is set</li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Country flag <em>"whale_probe_country"</em> is set</li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Country flag <em>"vger_probe_country"</em> is set</li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Country flag <em>"gomtuu_country"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"combat_owner"</em></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>70:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><strong>FromFromFrom:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Hp Percentage: fewer than 0.99</li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10</code></li>
+      <li><strong>FromFromFrom:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>+0 Has Shield Hp</li></ul></li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2001.html">STH_components.2001</a> after 5 days (random delay up to 10 days)</li>
+    <li><strong>FromFromFrom:</strong><ul>
+      <li>Remember this as target <em>"boarded_fleet"</em></li></ul></li>
+    <li><strong>The source's source:</strong><ul>
+      <li><strong>Set Timed Fleet Flag:</strong><ul>
+        <li>Flag: Boarding Cooldown</li>
+        <li><code>days = 5</code></li></ul></li></ul></li></ul></li>
+  <li><strong>30:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><strong>FromFromFrom:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding Component: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>30:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><strong>FromFromFrom:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>+0 Has Shield Hp</li></ul></li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2001.html">STH_components.2001</a> after 10 days</li>
+    <li><strong>FromFromFrom:</strong><ul>
+      <li>Remember this as target <em>"boarded_fleet"</em></li></ul></li>
+    <li><strong>The source's source:</strong><ul>
+      <li><strong>Set Timed Fleet Flag:</strong><ul>
+        <li>Flag: Boarding Cooldown</li>
+        <li><code>days = 10</code></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_entering_battle</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2001.html"><code>STH_components.2001</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2000.html"><code>STH_components.2000</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2000.html"><code>STH_components.2000</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2001.html"><code>STH_components.2001</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2002.html"><code>STH_components.2002</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2003.html">Ship Boarding in Process</a> (<code>STH_components.2003</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2005.html">Intruders Onboard</a> (<code>STH_components.2005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2006.html">Ship Sabotaged!</a> (<code>STH_components.2006</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2007.html">Ship Disabled!</a> (<code>STH_components.2007</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2008.html">Ship Defended!</a> (<code>STH_components.2008</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2009.html">Ship Boarding unsuccessful</a> (<code>STH_components.2009</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2010.html">Enemy Ship Successfully Boarded</a> (<code>STH_components.2010</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2011.html">Ship Successfully Sabotaged</a> (<code>STH_components.2011</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2012.html">Ship Successfully Disabled</a> (<code>STH_components.2012</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2013.html">We have captured a ship</a> (<code>STH_components.2013</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2014.html">Ship has been captured</a> (<code>STH_components.2014</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2015.html">Ship has been destroyed</a> (<code>STH_components.2015</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2016.html">Ship has been destroyed</a> (<code>STH_components.2016</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2017.html">Shields hold</a> (<code>STH_components.2017</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2018.html">Enemies Shields Hold</a> (<code>STH_components.2018</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>boarding_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

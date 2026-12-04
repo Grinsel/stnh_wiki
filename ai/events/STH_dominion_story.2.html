@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Hundred - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Hundred</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.2">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> The Hundred (text key <code>STH_dominion_story.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_empireDominion</code> (<a href="https://www.stnewhorizons.org/pictures/dominion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Hundred have been separated from the Link and sent out into the galaxy. A hundred capsules have been dispersed in every direction.</p>
+
+<p>The Link yearns now for the day when it will be made whole again - though it recognises the value the project offers.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"the_dominion"</em> is set</li>
+<li><strong>Not:</strong> Global flag <em>"stnh_no_events_mode"</em> is set</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Separate one into a hundred and spread them amongst the stars.</li>
+<li>Remain whole.</li>
+</ol>
+
+<h2>Option 1 of 2: Separate one into a hundred and spread them amongst the stars.</h2>
+
+<p>Button text key: <code>STH_dominion_story.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Owned Pop Group:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Species class is <strong>Morphogenic</strong></li></ul></li>
+  <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Count countries where:</strong><ul>
+      <li>Count: more than 30</li>
+      <li><strong>Where:</strong><ul>
+        <li>This scope exists</li>
+        <li>Is a normal country</li>
+        <li>Is Undine Empire: <strong>no</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Repeat while:</strong><ul>
+      <li><code>count = 25</code></li>
+      <li>Set The Hundred Anomaly: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Repeat while:</strong><ul>
+      <li><code>count = 10</code></li>
+      <li>Set The Hundred Anomaly: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Remain whole.</h2>
+
+<p>Button text key: <code>STH_dominion_story.2.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"the_hundred_started"</em></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

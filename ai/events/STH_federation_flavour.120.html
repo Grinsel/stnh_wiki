@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Gender Policy Concerns - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.120.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Gender Policy Concerns</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_flavour.120</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.html">Events &gt; STH_federation_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.120">https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.120</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_flavour</code> (faction: federation, category: misc, 80 events)</li>
+<li><strong>Title:</strong> Gender Policy Concerns (text key <code>STH_federation_flavour.120.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>federation_council_room</code></li>
+<li><strong>Source file:</strong> <code>STH_federation_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Good day [accessionStateLeader.GetName], our Integration negotiation teams have informed us of some concerning policies regarding your treatment of males within your society.</p>
+
+<p>The Federation insists on equal rights of all individuals and this remains a key cornerstone of our society.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Misandrist: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Hello [accessionStateLeader.GetName], our Integration negotiation teams have informed us of some concerning policies regarding your treatment of females within your society.</p>
+
+<p>The Federation insists on equal rights of all individuals, which remains a key cornerstone of our society.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Misogynist: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Misandrist: <strong>no</strong></li>
+<li>Misogynist: <strong>no</strong></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"federation_integration_gender_exception"</em> is set</li>
+    <li>Country flag <em>"federation_integration_gender_agree"</em> is set</li></ul></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Misandrist: <strong>yes</strong></li>
+      <li><strong>Not:</strong> Country flag <em>"misandry_policy_accepted"</em> is set</li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li>Misogynist: <strong>yes</strong></li>
+      <li><strong>Not:</strong> Country flag <em>"misogyny_policy_accepted"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li>Has Ufp Membership Situation Stage 2: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Has Situation Flag: Situation Federation Membership Event Cooldown</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>FromFrom:</strong><ul>
+  <li><strong>Set Timed Situation Flag:</strong><ul>
+    <li>Flag: Situation Federation Membership Event Cooldown</li>
+    <li><code>days = 36</code></li></ul></li></ul></li>
+<li><strong>The source's source:</strong><ul>
+  <li>Set Situation Locked: <strong>yes</strong></li></ul></li>
+<li><strong>From:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li>Remember this as target <em>"accessionStateLeader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Negotiate a change of policy.</li>
+<li>Make an exception.</li>
+</ol>
+
+<h2>Option 1 of 2: Negotiate a change of policy.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.120.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.121.html">STH_federation_flavour.121</a> after 7 days (random delay up to 2 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.121.html">Gender Policy Concerns</a> (<code>STH_federation_flavour.121</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Make an exception.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.120.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Unity</li>
+  <li>Amount: more than 250</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -250</li>
+<li>Apply modifier <strong>"Bad spirits across UFP Member Worlds"</strong> for 360 days</li>
+<li><strong>The source's source:</strong><ul>
+  <li>Set Situation Locked: <strong>no</strong></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"federation_integration_gender_exception"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li>Misandrist: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Random Subject:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Misogynist: OR Historically Misogynist:</li></ul></li>
+      <li>Set country flag <em>"STH_federation_flavour_120"</em> (30 days)</li>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>50:</strong><ul>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.124.html">STH_federation_flavour.124</a> after 5 days</li></ul></li>
+        <li><strong>50:</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li>Misogynist: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Random Subject:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Misandrist: OR Country flag <em>"betazoid_houses"</em> is set</li></ul></li>
+      <li>Set country flag <em>"STH_federation_flavour_120"</em> (30 days)</li>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>50:</strong><ul>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.125.html">STH_federation_flavour.125</a> after 5 days</li></ul></li>
+        <li><strong>50:</strong></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.124.html">Formal Objection from [STH_federation_flavour_120_country.GetName]</a> (<code>STH_federation_flavour.124</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.125.html">Formal Objection from [STH_federation_flavour_120_country.GetName]</a> (<code>STH_federation_flavour.125</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federation_integration_gender_exception</code>, <code>STH_federation_flavour_120</code></p>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.121.html">Gender Policy Concerns</a> (<code>STH_federation_flavour.121</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.124.html">Formal Objection from [STH_federation_flavour_120_country.GetName]</a> (<code>STH_federation_flavour.124</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.125.html">Formal Objection from [STH_federation_flavour_120_country.GetName]</a> (<code>STH_federation_flavour.125</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.120.html">Gender Policy Concerns</a> (<code>STH_federation_flavour.120</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.120.html">Gender Policy Concerns</a> (<code>STH_federation_flavour.120</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.121.html">Gender Policy Concerns</a> (<code>STH_federation_flavour.121</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.124.html">Formal Objection from [STH_federation_flavour_120_country.GetName]</a> (<code>STH_federation_flavour.124</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.125.html">Formal Objection from [STH_federation_flavour_120_country.GetName]</a> (<code>STH_federation_flavour.125</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.122.html">Gender Policy Reformed</a> (<code>STH_federation_flavour.122</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.123.html">Gender Policy Rejected</a> (<code>STH_federation_flavour.123</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>federation_integration_gender_exception</code>, <code>STH_federation_flavour_120</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

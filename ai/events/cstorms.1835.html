@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Caravan Fleet: The Racket Industrial Enterprise - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/cstorms.1835.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Caravan Fleet: The Racket Industrial Enterprise</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>cstorms.1835</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/cstorms.html">Events &gt; cstorms</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=cstorms&amp;selectedEvent=cstorms.1835">https://www.stnewhorizons.org/events.html?namespace=cstorms&amp;selectedEvent=cstorms.1835</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>cstorms</code> (faction: generic, category: anomaly, 5 events)</li>
+<li><strong>Title:</strong> Caravan Fleet: The Racket Industrial Enterprise (text key <code>cara_fleet3_main.title</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>ethic_spaceship_room</code> (<a href="https://www.stnewhorizons.org/pictures/ethic_spaceship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>cosmic_storms_events_1.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Commiserations, [this.GetSpeciesNamePlural]! We chanced to see a big storm wreaking havoc in [this.GetName].</p>
+
+<p>Of course, we were very sad to hear of the damage done there. We cried, indeed we cried! So please, allow us to help... with a special one time super deal!</p>
+
+<p>We can provide gadgets, first class gadgets. Only the best from us! With these, when the next storm comes, you will be ready. So do we have a deal?</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "caravaneer fleet3 country" exists</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>We accept.</li>
+<li>We accept.</li>
+<li>Not interested.</li>
+</ol>
+
+<h2>Option 1 of 3: We accept.</h2>
+
+<p>Button text key: <code>cstorms.1835.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has researched <strong>Weather Forecasting</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Inline Script:</strong><ul>
+  <li>Script: Events</li>
+  <li><code>resource_cost_with_allow = true</code></li>
+  <li>$RESOURCE$ $VALUE|0$: Energy Credits</li>
+  <li>+1500 Amount</li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Weather Forecasting</li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: We accept.</h2>
+
+<p>Button text key: <code>cstorms.1835.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Weather Forecasting</strong></li>
+<li><strong>Not:</strong> Has researched <strong>Weather Forecasting II</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Inline Script:</strong><ul>
+  <li>Script: Events</li>
+  <li><code>resource_cost_with_allow = true</code></li>
+  <li>$RESOURCE$ $VALUE|0$: Energy Credits</li>
+  <li>+2000 Amount</li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Weather Forecasting II</li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Not interested.</h2>
+
+<p>Button text key: <code>cstorms.1835.b</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

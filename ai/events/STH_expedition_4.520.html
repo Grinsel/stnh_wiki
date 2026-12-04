@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Diplomatic Conference - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.520.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Diplomatic Conference</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition_4.520</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.html">Events &gt; STH_expedition_4</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.520">https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&amp;selectedEvent=STH_expedition_4.520</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition_4</code> (faction: generic, category: misc, 96 events)</li>
+<li><strong>Title:</strong> Diplomatic Conference (text key <code>STH_expedition_4.520.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>starfleettng_room</code> (<a href="https://www.stnewhorizons.org/pictures/starfleettng_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Captains Log: Captain [sth_expedition_hero_Leader_1.GetName] reporting in from our expedition. whilst traversing deep space we have been contacted by [STH_expedition_4_rival_1.GetName] and [STH_expedition_4_rival_2.GetName]. Two rival empires who are spiralling closer and closer to the brink of war. We have been asked to facilitate a conference between the two sides in a bid to stablise the region.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li><strong>For any relation where:</strong><ul>
+  <li>Is independent</li>
+  <li>Num Rivals: more than 2</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"situation_expedition_lembatta_star_cluster_temp"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"expedition_lembatta_star_cluster_leader_1"</em> is set OR Leader flag <em>"expedition_lembatta_star_cluster_leader_2"</em> is set OR Leader flag <em>"expedition_lembatta_star_cluster_leader_3"</em> is set OR Leader flag <em>"expedition_lembatta_star_cluster_leader_4"</em> is set OR Leader flag <em>"expedition_lembatta_star_cluster_leader_5"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"sth_expedition_hero_Leader_1"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"sth_expedition_hero_Leader_1"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"sth_expedition_hero_Leader_1"</em></li></ul></li></ul></li>
+<li><strong>Random Relation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is independent</li>
+    <li>Num Rivals: more than 2</li></ul></li>
+  <li>Remember this as target <em>"STH_expedition_4_rival_1"</em></li>
+  <li>Set country flag <em>"STH_expedition_4_rival_1"</em> (10 days)</li>
+  <li><strong>Random Rival Country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Country flag <em>"undine_vanguard"</em> is set</li>
+        <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li></ul></li>
+    <li>Set country flag <em>"STH_expedition_4_rival_2"</em> (10 days)</li>
+    <li>Remember this as target <em>"STH_expedition_4_rival_2"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Offer to help.</li>
+<li>It is not our place.</li>
+</ol>
+
+<h2>Option 1 of 2: Offer to help.</h2>
+
+<p>Button text key: <code>STH_expedition.520.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Influence: Amount: more than 50</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Target "sth expedition hero Leader 1":</strong><ul>
+  <li>+40 Add Experience</li></ul></li>
+<li><strong>Target "STH expedition 4 rival 1":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.521.html">STH_expedition_4.521</a> after 3 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.521.html">Diplomatic Conference</a> (<code>STH_expedition_4.521</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: It is not our place.</h2>
+
+<p>Button text key: <code>STH_expedition.520.b</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.html"><code>STH_expedition_4.426</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.521.html">Diplomatic Conference</a> (<code>STH_expedition_4.521</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.html"><code>STH_expedition_4.426</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.html"><code>STH_expedition_4.426</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.520.html">Diplomatic Conference</a> (<code>STH_expedition_4.520</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>STH_expedition_4_rival_1</code>, <code>STH_expedition_4_rival_2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

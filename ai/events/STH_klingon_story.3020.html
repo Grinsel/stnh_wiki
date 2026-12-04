@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Attacking Force Defeated - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3020.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Attacking Force Defeated</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_story.3020</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.html">Events &gt; STH_klingon_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.3020">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.3020</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_story</code> (faction: klingon, category: story, 88 events)</li>
+<li><strong>Title:</strong> Attacking Force Defeated (text key <code>STH_klingon_story.3020.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_exploding_ship</code> (<a href="https://www.stnewhorizons.org/pictures/exploding_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our forces have successfully routed the attack against the Klingon colony, saving the lives of the civilians on the planet below.</p>
+
+<p>The Empire has not been forthcoming in explaining what has prompted this attack, or who was behind the assault on their planet.</p>
+
+<p>In true Klingon fashion we shall wait to see if we even receive a thank you.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Global flag <em>"narendra_3_ongoing"</em> is set</li>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>FromFromFrom:</strong><ul>
+  <li>Fleet flag <em>"romulan_narendra_fleet"</em> is set</li></ul></li>
+<li><strong>From:</strong><ul>
+  <li>Country flag <em>"romulan_narendra_country"</em> is set</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>A fine victory.</li>
+</ol>
+
+<h2>Option 1 of 1: A fine victory.</h2>
+
+<p>Button text key: <code>STH_klingon_story.3020.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove global flag <em>"narendra_3_ongoing"</em></li>
+<li><strong>Add Trust:</strong><ul>
+  <li><code>amount = 50</code></li>
+  <li>Who: Event Target:Klingon Empire</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3021.html">STH_klingon_story.3021</a> after 2 days</li></ul></li>
+  <li><strong>From:</strong><ul>
+    <li>Destroy country: yes</li></ul></li>
+  <li><strong>Target "romulan star empire":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3022.html">STH_klingon_story.3022</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3021.html">Starfleet Aids us in Battle</a> (<code>STH_klingon_story.3021</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3022.html">Starfleet defeats our ships</a> (<code>STH_klingon_story.3022</code>)</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_fleet_destroyed_perp</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3021.html">Starfleet Aids us in Battle</a> (<code>STH_klingon_story.3021</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3022.html">Starfleet defeats our ships</a> (<code>STH_klingon_story.3022</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3020.html">Attacking Force Defeated</a> (<code>STH_klingon_story.3020</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3020.html">Attacking Force Defeated</a> (<code>STH_klingon_story.3020</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3021.html">Starfleet Aids us in Battle</a> (<code>STH_klingon_story.3021</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3022.html">Starfleet defeats our ships</a> (<code>STH_klingon_story.3022</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.3023.html">Incoming Message from Qo'noS</a> (<code>STH_klingon_story.3023</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

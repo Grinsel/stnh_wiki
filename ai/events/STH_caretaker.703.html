@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The enemy of my enemy... - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_caretaker.703.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The enemy of my enemy...</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_caretaker.703</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.html">Events &gt; STH_caretaker</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.703">https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.703</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_caretaker</code> (faction: generic, category: misc, 137 events)</li>
+<li><strong>Title:</strong> The enemy of my enemy... (text key <code>STH_caretaker.703.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>starfleetvoy_room</code> (<a href="https://www.stnewhorizons.org/pictures/starfleetvoy_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_caretaker_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Captains Log:</p>
+
+<p>We have managed to evade the hostile ship inside a nearby nebula, but I suspect we are fortunate that they currently have little interest in our ship. However, this appears to be where our good fortune ends as our long-range scans pick up multiple battles between this new threat and the Borg effectively blocking our most direct route home.</p>
+
+<p>I am reminded of the old earth saying The enemy of my enemy, is my friend and whilst the Borg could never be our allies if we want to continue this route home perhaps a temporary alliance is required.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Captains Log:</p>
+
+<p>We have managed to evade the hostile ship inside a nearby nebula, but I suspect we are fortunate that they currently have little interest in our ship. However, this appears to be where our good fortune ends as our long-range scans pick up multiple battles between these two factions, effectively blocking our most direct route home.</p>
+
+<p>I am reminded of the old earth saying The enemy of my enemy, is my friend and whilst there is something offputting about both sides, I fear a temporary alliance is our only hope of crossing this sector of space and getting home.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Establish Communications No Message: Event Target:Undine Vanguard</li>
+<li><strong>Target "undine vanguard":</strong><ul>
+  <li>Establish Communications No Message: Root</li></ul></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Legendary Leader</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: Kathryn Janeway</li>
+  <li>Gender: Female</li>
+  <li>+40 Set Age</li>
+  <li>+1 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Hide Leader: <strong>yes</strong></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set leader flag <em>"kathrynJanewayTemp"</em></li>
+    <li>Change Leader Portrait: Kathryn Janeway</li>
+    <li>Recruitable: <strong>no</strong></li>
+    <li>Remember this as target <em>"kathrynJanewayTemp"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>Can the Borg be trusted Captain?</li>
+<li>Can they be trusted?</li>
+<li>What other choices do we have?</li>
+<li>Contact the Borg.</li>
+<li>Contact the Cube Owners.</li>
+<li>We'll find another way home.</li>
+<li>We take the long route.</li>
+</ol>
+
+<h2>Option 1 of 7: Can the Borg be trusted Captain?</h2>
+
+<p>Button text key: <code>STH_caretaker.703.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Established Contact: Event Target:BorgCollective</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> The Borg serve only themselves, but we can be assured that they need our help and this alliance would be in their interests.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 7: Can they be trusted?</h2>
+
+<p>Button text key: <code>STH_caretaker.703.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has Established Contact: Event Target:BorgCollective</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> The Borg serve only themselves, but we can be assured that they need our help and this alliance would be in their interests.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 7: What other choices do we have?</h2>
+
+<p>Button text key: <code>STH_caretaker.703.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> STH Caretaker.702.C.Response</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 4 of 7: Contact the Borg.</h2>
+
+<p>Button text key: <code>STH_caretaker.703.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Established Contact: Event Target:BorgCollective</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.705.html">STH_caretaker.705</a> after 2 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.705.html">Contact established, with the Borg</a> (<code>STH_caretaker.705</code>)</li>
+</ul>
+
+<h2>Option 5 of 7: Contact the Cube Owners.</h2>
+
+<p>Button text key: <code>STH_caretaker.703.g</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has Established Contact: Event Target:BorgCollective</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.704.html">STH_caretaker.704</a> after 1 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.704.html">Contact established, with the Borg</a> (<code>STH_caretaker.704</code>)</li>
+</ul>
+
+<h2>Option 6 of 7: We'll find another way home.</h2>
+
+<p>Button text key: <code>STH_caretaker.703.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"undine_vanguard"</em> is set</li></ul></li>
+  <li>Set Ai Personality: Became The Crisis</li>
+  <li>Activate Crisis Progression: Nemesis Path</li>
+  <li>Apply modifier <strong>"The Undine Crisis"</strong></li></ul></li>
+</ul>
+
+<h2>Option 7 of 7: We take the long route.</h2>
+
+<p>Button text key: <code>STH_caretaker.703.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"situation_voyager_long_way_home"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>situation_voyager_long_way_home</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.702.html">Inbound Psysic Message</a> (<code>STH_caretaker.702</code>) - via option 3 "Helm, get us out of here."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.704.html">Contact established, with the Borg</a> (<code>STH_caretaker.704</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.705.html">Contact established, with the Borg</a> (<code>STH_caretaker.705</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 151 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>); this event is at depth 22.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.11.html">Aunt Adah's Farm</a> (<code>STH_caretaker.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.13.html">An intervention</a> (<code>STH_caretaker.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.14.html">A debt that can never be repaid</a> (<code>STH_caretaker.14</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.15.html"><code>STH_caretaker.15</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.16.html">Incoming Transmission from [delta_quadrant_hostile_1.GetSpeciesName].</a> (<code>STH_caretaker.16</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.21.html"><code>STH_caretaker.21</code></a></li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1000.html">Ship Destroyed</a> (<code>STH_caretaker.1000</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.102.html">Cold Fires - A New Array</a> (<code>STH_caretaker.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.103.html">Cold Fires - The Ocampa</a> (<code>STH_caretaker.103</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.104.html">Cold Fires - The Meeting</a> (<code>STH_caretaker.104</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.105.html">The Second Caretaker</a> (<code>STH_caretaker.105</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.111.html"><code>STH_caretaker.111</code></a></li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.112.html">Cold Fires - Time to Go Home</a> (<code>STH_caretaker.112</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1005.html">The Endgame</a> (<code>STH_caretaker.1005</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1006.html">The Endgame - Home</a> (<code>STH_caretaker.1006</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.2000.html"><code>STH_caretaker.2000</code></a></li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.206.html">Endgame - The Fluidic Invasion</a> (<code>STH_caretaker.206</code>)</li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.708.html">Voyager Destroyed</a> (<code>STH_caretaker.708</code>)</li>
+<li>depth 20: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.706.html">An uneasy alliance</a> (<code>STH_caretaker.706</code>)</li>
+<li>depth 21: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.705.html">Contact established, with the Borg</a> (<code>STH_caretaker.705</code>)</li>
+<li>depth 22: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.703.html">The enemy of my enemy...</a> (<code>STH_caretaker.703</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>kathrynJanewayTemp</code>, <code>situation_voyager_long_way_home</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Tin Man located! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.6.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Tin Man located!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gomtuu.6</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.html">Events &gt; STH_gomtuu</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&amp;selectedEvent=STH_gomtuu.6">https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&amp;selectedEvent=STH_gomtuu.6</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gomtuu</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Tin Man located! (text key <code>STH_gomtuu.6.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starMap</code> (<a href="https://www.stnewhorizons.org/pictures/starMap.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_gomtuu_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Detailed scans of the wreckage indicate it was destroyed by a massive electrical surge, which contains a unique signature. Our scientists believe we can use this to narrow down the location of our target.</p>
+
+<p>Who knows what state it will be in when we find it? Let us hope we are not too late.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is owned by The root scope</li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is the capital world</li></ul></li></ul></li></ul></li>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not the capital</li>
+      <li>Is not a colony</li>
+      <li>Is Star: <strong>no</strong></li></ul></li>
+    <li>Remember this globally as target <em>"gomtuu_final_location"</em></li>
+    <li>Set Carrier Flag: Gomtuu Final Location</li></ul></li></ul></li>
+<li><strong>Target "gomtuu pirate countryDebris":</strong><ul>
+  <li>Destroy Ambient Object: THIS</li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Continue the search.</li>
+<li>This requires our Flagship.</li>
+<li>Abandon the search.</li>
+</ol>
+
+<h2>Option 1 of 3: Continue the search.</h2>
+
+<p>Button text key: <code>STH_gomtuu.6.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Gomtuu finally tracked down</li>
+  <li>Location: Event Target:Gomtuu Final Location</li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: This requires our Flagship.</h2>
+
+<p>Button text key: <code>STH_gomtuu.6.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned fleet where:</strong><ul>
+  <li>Fleet flag <em>"flag_ship"</em> is set</li></ul></li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Heroic Leader: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Gomtuu finally tracked down</li>
+  <li>Location: Event Target:Gomtuu Final Location</li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Abandon the search.</h2>
+
+<p>Button text key: <code>STH_gomtuu.6.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Medium Fixed Unity Cost: <strong>yes</strong></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

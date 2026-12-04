@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Vengeance turns its weapons on us - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.908.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Vengeance turns its weapons on us</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.908</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.908">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.908</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> The Vengeance turns its weapons on us (text key <code>STH_federation_story.908.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_vengeance</code> (<a href="https://www.stnewhorizons.org/pictures/vengeance.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>With that final message, Khan terminates the communications and powers up the weapons on his vessel, which bears the designation USS Vengeance. Adrift but largely intact a ship carrying the registry NCC-1701 hangs slightly in space, both vessels carry the distinct presence of a rare decalithium isotope which seems to confirm Khan's version of events and that these ships are indeed from another timeline or parallel universe.</p>
+
+<p>However the dangerous Khan must be handled first.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Wok Planet</li></ul></li>
+  <li>Remember this as target <em>"federation_augment_invasion"</em></li></ul></li>
+<li>Set country flag <em>"federation_vengeance_war"</em></li>
+<li>Create Vengeance Fleet 3: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"vengeance_fleet_khan"</em></li>
+  <li>Set Location: Event Target:Federation Augment Invasion</li>
+  <li>Transfer ownership to: Target "AugmentsCountryKhan"</li>
+  <li>Transfer control to: Target "AugmentsCountryKhan"</li>
+  <li>Assign leader: Target "khan noonien singh alt"</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Battle Stations.</li>
+</ol>
+
+<h2>Option 1 of 1: Battle Stations.</h2>
+
+<p>Button text key: <code>STH_federation_story.908.a</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.907.html">Incoming Communication</a> (<code>STH_federation_story.907</code>) - via option 2 "We cannot allow you to destroy this ship."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.907.html">Incoming Communication</a> (<code>STH_federation_story.907</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.907.html">Incoming Communication</a> (<code>STH_federation_story.907</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.908.html">The Vengeance turns its weapons on us</a> (<code>STH_federation_story.908</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.909.html">Send a crew to the Enterprise</a> (<code>STH_federation_story.909</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>federation_vengeance_war</code>, <code>vengeance_fleet_khan</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

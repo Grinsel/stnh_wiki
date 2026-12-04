@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Of Pirates Destroyed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.3120.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Of Pirates Destroyed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.3120</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3120">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3120</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Of Pirates Destroyed (text key <code>anomaly.3120.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>fromfrom</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_small_space_battle</code> (<a href="https://www.stnewhorizons.org/pictures/small_space_battle.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The threat is ended. We might, at least, be able to make some use of the ancient technology the pirates plundered.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Has Relation Flag:</strong><ul>
+    <li>Who: Root</li>
+    <li>Flag: Wrecker Relation</li></ul></li></ul></li>
+<li><strong>The source (3rd level):</strong><ul>
+  <li>Fleet flag <em>"wrecker_base_flag"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Remove Relation Flag:</strong><ul>
+    <li>Who: Root</li>
+    <li>Flag: Wrecker Relation</li></ul></li>
+  <li>Destroy country: yes</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Has researched <strong>Planetary Scale Construction</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"goodies"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>But questions remain...</li>
+<li>But questions remain...</li>
+</ol>
+
+<h2>Option 1 of 2: But questions remain...</h2>
+
+<p>Button text key: <code>anomaly.3120.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"goodies"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Minerals</li>
+  <li><code>value = 12</code></li>
+  <li><code>min = 150</code></li>
+  <li><code>max = 2000</code></li></ul></li>
+<li>Pop Lcluster Event: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 2 of 2: But questions remain...</h2>
+
+<p>Button text key: <code>anomaly.3120.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"goodies"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Minerals</li>
+  <li><code>value = 12</code></li>
+  <li><code>min = 150</code></li>
+  <li><code>max = 2000</code></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Tech Option: Planetary Scale Construction</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Add Tech Progress:</strong><ul>
+    <li>Tech: Planetary Scale Construction</li>
+    <li>+0.9 Progress</li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Add Research Option: Planetary Scale Construction</li>
+  <li><strong>Add Tech Progress:</strong><ul>
+    <li>Tech: Planetary Scale Construction</li>
+    <li>+0.6 Progress</li></ul></li></ul></li>
+<li>Pop Lcluster Event: <strong>yes</strong></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_fleet_destroyed_perp</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>goodies</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

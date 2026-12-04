@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Scientists Assimilated - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2161.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Scientists Assimilated</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relics_flavour.2161</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.html">Events &gt; STH_relics_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&amp;selectedEvent=STH_relics_flavour.2161">https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&amp;selectedEvent=STH_relics_flavour.2161</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relics_flavour</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Scientists Assimilated (text key <code>STH_relics_flavour.2161.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgTMPEra</code> (<a href="https://www.stnewhorizons.org/pictures/borgTMPEra.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_relics_flavour.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have lost contact with the scientists working on the piece of Borg technology. It appears the worst has happened and they have been assimilated. They have quickly taken over a number of science vessels and converted them into Borg designs. We must stop them before they can return to the collective.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remove Relic: Borg Hull Fragment</li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Assimilated Scientists</li>
+  <li>Name List: Borg</li>
+  <li><strong>Civics:</strong><ul>
+    <li>Civic: Assimilators</li>
+    <li>Civic: Functional Architecture</li></ul></li>
+  <li>Authority: Cybernetic Hive Mind</li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Fanatic Collectivist</li></ul></li>
+  <li>Type: Borg Event</li>
+  <li>Auto Delete: <strong>yes</strong></li>
+  <li>Species: Event Target:BorgSpecies</li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Borg.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: 00 Solid.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>green</li>
+      <li>green</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set Graphical Culture: Borg 01</li>
+    <li>Set country flag <em>"sth_event_country"</em></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Borg Empire: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"assimilated_scientists_design_source"</em></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Remember this as target <em>"assimilated_scientists"</em></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Is Boss: <strong>yes</strong></li></ul></li>
+    <li>Name: Assimilated Vessels</li>
+    <li><strong>Effect:</strong><ul>
+      <li>+0 Set Aggro Range</li>
+      <li>Set Fleet Stance: Aggressive</li>
+      <li>Set Aggro Range Measure From: Self</li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Target "assimilated scientists design source" exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Transfer ownership to: Target "assimilated scientists design source"</li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: Assimilated Science Ship</li>
+          <li>Random Existing Design: Probe</li>
+          <li>Graphical Culture: Borg 01</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: Assimilated Science Ship</li>
+          <li>Random Existing Design: Probe</li>
+          <li>Graphical Culture: Borg 01</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: Assimilated Science Ship</li>
+          <li>Random Existing Design: Sphere</li>
+          <li>Graphical Culture: Borg 01</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li>Transfer ownership to: Target "assimilated scientists"</li></ul></li>
+      <li><strong>Otherwise:</strong><ul>
+        <li>Transfer ownership to: Target "assimilated scientists"</li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: Assimilated Science Ship</li>
+          <li>Design: Rogue Drone Ship</li>
+          <li>Graphical Culture: Borg 01</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: Assimilated Science Ship</li>
+          <li>Design: Rogue Drone Ship</li>
+          <li>Graphical Culture: Borg 01</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: Assimilated Science Ship</li>
+          <li>Design: Rogue Drone Ship</li>
+          <li>Graphical Culture: Borg 01</li>
+          <li>Prefix: <strong>no</strong></li></ul></li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> ROOT.capital_scope</li>
+        <li>+100 Distance</li>
+        <li>+100 Angle</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Engage those ships.</li>
+</ol>
+
+<h2>Option 1 of 1: Engage those ships.</h2>
+
+<p>Button text key: <code>STH_relics_flavour.2161.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Relic: Borg Hull Fragment</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove Relic: Borg Hull Fragment</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2160.html">Borg Technology Investigated</a> (<code>STH_relics_flavour.2160</code>) - via option 1 "Excellent."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 65 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.html">Time to put the Bajoran's to Work</a> (<code>STH_occupation_situation.3</code>); this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.html">Time to put the Bajoran's to Work</a> (<code>STH_occupation_situation.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.html">A Prefect for Bajor</a> (<code>STH_occupation_situation.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.7.html">Bajor belongs to us</a> (<code>STH_occupation_situation.7</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_war.9971.html"><code>STH_war.9971</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.5000.html"><code>STH_borg.5000</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.5001.html">Borg Transwarp Node Discovered</a> (<code>STH_borg.5001</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2160.html">Borg Technology Investigated</a> (<code>STH_relics_flavour.2160</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2161.html">Scientists Assimilated</a> (<code>STH_relics_flavour.2161</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_event_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

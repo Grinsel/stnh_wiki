@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Grimacing - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.230.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Grimacing</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.230</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.230">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.230</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Grimacing (text key <code>anomaly.230.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_cold_barren</code> (<a href="https://www.stnewhorizons.org/pictures/cold_barren_planet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_3.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The very geological structure of [From.GetName] is indeed in flux, driven by what Science Officer [Root.GetLeaderName] assures us is a tectonic process as fascinating as it is esoteric. What is of more interest to the [Root.Owner.GetName] is that we may be able to strategically halt the planet's ceaseless, chaotic self-transformation. In short, a near-instant terraforming of the planet into something slightly - if not entirely - more habitable, is theoretically possible.</p>
+
+<p>[Root.GetLeaderName] estimates that an additional 200 Energy Credits will be needed to power a thorough mapping of planetary activity and determine the validity of what the Science Officer has termed "a surgical terraforming strike." Of course, we can always choose to terraform it using existing technologies at a later date.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has researched <strong>Terraforming</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The very geological structure of [From.GetName] is indeed in flux, driven by what Science Officer [Root.GetLeaderName] assures us is a tectonic process as fascinating as it is esoteric. What is of more interest to the [Root.Owner.GetName] is that we may be able to strategically halt the planet's ceaseless, chaotic self-transformation. In short, a near-instant stabilization of the planet into something slightly - if not entirely - more habitable, is theoretically possible.</p>
+
+<p>[Root.GetLeaderName] estimates that an additional 200 Energy Credits will be needed to power a thorough mapping of planetary activity and determine the validity of what the Science Officer has termed "a surgical terraforming strike." Actual terraforming lies beyond our grasp at present, so this is an exciting opportunity.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has researched <strong>Terraforming</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Clear Deposits: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Just study its natural processes.</li>
+<li>The [Root.GetName] will have its 200 credits.</li>
+</ol>
+
+<h2>Option 1 of 2: Just study its natural processes.</h2>
+
+<p>Button text key: <code>anomaly.230.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Adds the Grimacing modifier to [From.GetName]: +4</em> (key <code>anomaly.230.a.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Apply modifier <strong>"Grimacing"</strong> for -1 days</li>
+    <li>Add deposit: <strong>Anomalous Readings</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: The [Root.GetName] will have its 200 credits.</h2>
+
+<p>Button text key: <code>anomaly.230.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Spend Energy Credits to attempt to stabilize the planet in a more favorable state, with roughly a 50% chance of success.</em> (key <code>anomaly.230.b.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 200</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Medium Fixed Energy Cost: <strong>yes</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.231.html">anomaly.231</a> after 5 days</li></ul></li>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.232.html">anomaly.232</a> after 5 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.231.html">Tactical Terraforming</a> (<code>anomaly.231</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.232.html">Tactical Terraforming Failed</a> (<code>anomaly.232</code>)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.231.html">Tactical Terraforming</a> (<code>anomaly.231</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.232.html">Tactical Terraforming Failed</a> (<code>anomaly.232</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/anomaly.230.html">Grimacing</a> (<code>anomaly.230</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/anomaly.230.html">Grimacing</a> (<code>anomaly.230</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.231.html">Tactical Terraforming</a> (<code>anomaly.231</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.232.html">Tactical Terraforming Failed</a> (<code>anomaly.232</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

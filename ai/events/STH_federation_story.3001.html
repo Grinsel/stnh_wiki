@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Mysterious Vessel Detected - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Mysterious Vessel Detected</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.3001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.3001">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.3001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Mysterious Vessel Detected (text key <code>STH_federation_story.3001.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:vgerProbeSpawnPlanet</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_vgerprobe2</code> (<a href="https://www.stnewhorizons.org/pictures/vger_probe.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[root.GetLeaderName] one of our long-range tracking stations has picked up a mysterious vessel during a routine scan of [vgerProbeSpawnSystem.GetName].</p>
+
+<p>All indications suggest that it is on a direct course across [root.GetName] space to the Sol system and planet Earth.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li><strong>The planet:</strong><ul>
+    <li>Has Carrier Flag: Sol Earth</li></ul></li></ul></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"whale_probe_crisis"</em> is set</li>
+  <li>Country flag <em>"wrath_of_khan_era_crisis_ongoing"</em> is set</li></ul></li>
+<li>Is Tng Era: <strong>no</strong></li>
+<li>Years passed: more than 122</li>
+<li><strong>Any System:</strong><ul>
+  <li><strong>Any System Planet:</strong><ul>
+    <li>The owner exists</li>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as The root scope</li></ul></li></ul></li>
+  <li><strong>Distance:</strong><ul>
+    <li>Source: Root.Capital Scope.Solar System</li>
+    <li>Min Distance: at least 25</li>
+    <li>Max Distance: at most 500</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this globally as target <em>"vger_creator_country"</em></li>
+<li>Set variable <em>"wrath_of_khan_era_crisis"</em> = 1</li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Sol Earth</li></ul></li>
+    <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li>
+  <li>Remember this as target <em>"earth"</em></li></ul></li>
+<li>Set country flag <em>"vger_probe_crisis"</em></li>
+<li>Set country flag <em>"wrath_of_khan_era_crisis_ongoing"</em> (2400 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set OR Is an Earth story empire</li></ul></li>
+  <li>Remember this as target <em>"united_federation_of_planets"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any System:</strong><ul>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>The owner exists</li>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li></ul></li>
+    <li><strong>Any System Planet:</strong><ul>
+      <li><strong>Not:</strong> The owner exists</li>
+      <li>Is Star: <strong>no</strong></li></ul></li>
+    <li><strong>Distance:</strong><ul>
+      <li>Source: Root.Capital Scope.Solar System</li>
+      <li>Min Distance: at least 25</li>
+      <li>Max Distance: at most 500</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Is the capital world</li></ul></li></ul></li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>The owner exists</li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li><strong>Not:</strong> The owner exists</li></ul></li>
+      <li><strong>Distance:</strong><ul>
+        <li>Source: Root.Capital Scope.Solar System</li>
+        <li>Min Distance: at least 25</li>
+        <li>Max Distance: at most 500</li></ul></li></ul></li>
+    <li>Remember this globally as target <em>"vgerProbeSpawnSystem"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>Not:</strong> Target "vgerProbeSpawnSystem" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Is the capital world</li></ul></li></ul></li>
+      <li><strong>Distance:</strong><ul>
+        <li>Source: Root.Capital Scope.Solar System</li>
+        <li>Min Distance: at least 25</li>
+        <li>Max Distance: at most 100</li></ul></li></ul></li>
+    <li>Remember this globally as target <em>"vgerProbeSpawnSystem"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>Not:</strong> Target "vgerProbeSpawnSystem" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Is the capital world</li></ul></li></ul></li></ul></li>
+    <li>Remember this globally as target <em>"vgerProbeSpawnSystem"</em></li></ul></li></ul></li>
+<li><strong>Target "vgerProbeSpawnSystem":</strong><ul>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not a colony</li></ul></li>
+    <li>Remember this globally as target <em>"vgerProbeSpawnPlanet"</em></li>
+    <li>Create Vger Probe Country: <strong>yes</strong></li>
+    <li><strong>Target "vger probe country":</strong><ul>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Settings:</strong><ul>
+          <li>Spawn Debris: <strong>no</strong></li>
+          <li>Is Boss: <strong>yes</strong></li></ul></li>
+        <li>Name: V'Ger</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: Target "vger probe country"</li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: V'Ger</li>
+            <li>Design: V'Ger</li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set ship flag <em>"vger_probe_ship"</em></li></ul></li></ul></li>
+          <li>Set Location: Event Target:VgerProbeSpawnPlanet</li></ul></li></ul></li>
+      <li><strong>The newly created fleet:</strong><ul>
+        <li>Set fleet flag <em>"vger_probe_fleet"</em></li>
+        <li>Remember this globally as target <em>"vger_probe_fleet"</em></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3003.html">STH_federation_story.3003</a> after 1 days</li></ul></li>
+      <li><strong>Set Faction Hostility:</strong><ul>
+        <li>Become hostile towards no</li>
+        <li><strong>Target:</strong> event_target:vger_creator_country</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>For any owned planet where:</strong><ul>
+      <li><strong>Distance:</strong><ul>
+        <li>Source: Event Target:VgerProbeSpawnPlanet</li>
+        <li>Max Distance: at most 100</li></ul></li></ul></li>
+    <li><strong>Not:</strong> Is the same as Root</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3002.html">STH_federation_story.3002</a></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>75:</strong><ul>
+    <li>Set variable <em>"original_series_era_crisis"</em> = 2</li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li>Set variable <em>"original_series_era_crisis"</em> = 1</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Let it come we have nothing to fear.</li>
+<li>It must be stopped now.</li>
+</ol>
+
+<h2>Option 1 of 2: Let it come we have nothing to fear.</h2>
+
+<p>Button text key: <code>STH_federation_story.3001.a</code></p>
+
+<h2>Option 2 of 2: It must be stopped now.</h2>
+
+<p>Button text key: <code>STH_federation_story.3001.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set global flag <em>"vger_becomes_hostile"</em></li>
+<li>Set country flag <em>"vger_becomes_hostile"</em></li>
+<li><strong>Target "vger probe country":</strong><ul>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li>
+    <li><strong>Target:</strong> event_target:vger_creator_country</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>vger_becomes_hostile</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3000.html"><code>STH_federation_story.3000</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3002.html">Strange Vessel approaching Human homeworld</a> (<code>STH_federation_story.3002</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3003.html"><code>STH_federation_story.3003</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 33 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.html"><code>STH_federation_story.2000</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.html"><code>STH_federation_story.2000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3000.html"><code>STH_federation_story.3000</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3001.html">Mysterious Vessel Detected</a> (<code>STH_federation_story.3001</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>vger_becomes_hostile</code>, <code>vger_probe_crisis</code>, <code>vger_probe_fleet</code>, <code>vger_probe_ship</code>, <code>wrath_of_khan_era_crisis_ongoing</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

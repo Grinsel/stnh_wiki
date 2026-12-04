@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_klingon_houses.2003 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.2003.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_klingon_houses.2003</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_houses.2003</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.html">Events &gt; STH_klingon_houses</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.2003">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.2003</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_houses</code> (faction: klingon, category: misc, 88 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_klingon_houses.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+<li>Is independent</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"federation_integration_kdf_great_houses_integrate"</em> is set</li>
+  <li>Country flag <em>"federation_integration_kdf_great_houses_pirate"</em> is set</li></ul></li>
+<li><strong>Not all of these:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_house_mogh"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_house_duras"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_house_antaak"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_house_mokai"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_house_konjah"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_house_kang"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_house_kor"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_house_koloth"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_house_martok"</em> is set</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_house_gowron"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Has Tng Era Lore Scenario: <strong>no</strong></li>
+      <li>Years passed: at least 6</li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li>Has Tng Era Lore Scenario: <strong>yes</strong></li>
+      <li>Years passed: at least 1</li></ul></li></ul></li>
+  <li><strong>Not all of these:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"klingon_house_mogh"</em> is set</li></ul></li>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"klingon_house_duras"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>48:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"klingon_house_mogh"</em> is set</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"sth_klingon_ho_mogh"</em> is set</li></ul></li></ul></li>
+      <li>Great House Mogh Effect: <strong>yes</strong></li></ul></li>
+    <li><strong>48:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"klingon_house_duras"</em> is set</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"sth_klingon_ho_duras"</em> is set</li></ul></li></ul></li>
+      <li>Great House Duras Effect: <strong>yes</strong></li></ul></li>
+    <li><strong>2:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 100</code></li>
+        <li><strong>All of:</strong><ul>
+          <li><strong>For any country where:</strong><ul>
+            <li>Country flag <em>"klingon_house_mogh"</em> is set</li></ul></li>
+          <li><strong>For any country where:</strong><ul>
+            <li>Country flag <em>"klingon_house_duras"</em> is set</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Has Tng Era Lore Scenario: <strong>no</strong></li>
+      <li>Years passed: at least 10</li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li>Has Tng Era Lore Scenario: <strong>yes</strong></li>
+      <li>Years passed: at least 8</li></ul></li></ul></li>
+  <li><strong>None of these:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"klingon_house_antaak"</em> is set</li></ul></li>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"sth_klingon_ho_antaak"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Great House Antaak Effect: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Has Tng Era Lore Scenario: <strong>no</strong></li>
+      <li>Years passed: at least 50</li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li>Has Tng Era Lore Scenario: <strong>yes</strong></li>
+      <li>Years passed: at least 2</li></ul></li></ul></li>
+  <li><strong>Not all of these:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"klingon_house_kang"</em> is set</li></ul></li>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"klingon_house_kor"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>33:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"klingon_house_kang"</em> is set</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"sth_klingon_ho_kang"</em> is set</li></ul></li></ul></li>
+      <li>Great House Kang Effect: <strong>yes</strong></li></ul></li>
+    <li><strong>33:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"klingon_house_kor"</em> is set</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"sth_klingon_ho_kor"</em> is set</li></ul></li></ul></li>
+      <li>Great House Kor Effect: <strong>yes</strong></li></ul></li>
+    <li><strong>33:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"klingon_house_koloth"</em> is set</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"sth_klingon_ho_koloth"</em> is set</li></ul></li></ul></li>
+      <li>Great House Koloth Effect: <strong>yes</strong></li></ul></li>
+    <li><strong>1:</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Has Tng Era Lore Scenario: <strong>no</strong></li>
+      <li>Years passed: at least 83</li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li>Has Tng Era Lore Scenario: <strong>yes</strong></li>
+      <li>Years passed: at least 7</li></ul></li></ul></li>
+  <li><strong>Not all of these:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"klingon_house_mokai"</em> is set</li></ul></li>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"klingon_house_konjah"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>48:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"klingon_house_mokai"</em> is set</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"sth_klingon_ho_mokai"</em> is set</li></ul></li></ul></li>
+      <li>Great House Mokai Effect: <strong>yes</strong></li></ul></li>
+    <li><strong>50:</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Has Tng Era Lore Scenario: <strong>no</strong></li>
+      <li>Years passed: at least 155</li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li>Has Tng Era Lore Scenario: <strong>yes</strong></li>
+      <li>Years passed: at least 40</li></ul></li></ul></li>
+  <li><strong>Not all of these:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"klingon_house_martok"</em> is set</li></ul></li>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"klingon_house_koloth"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>48:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"klingon_house_martok"</em> is set</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"sth_klingon_ho_martok"</em> is set</li></ul></li></ul></li>
+      <li>Great House Martok Effect: <strong>yes</strong></li></ul></li>
+    <li><strong>48:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"klingon_house_konjah"</em> is set</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"sth_klingon_ho_konjah"</em> is set</li></ul></li></ul></li>
+      <li>Great House Konjah Effect: <strong>yes</strong></li></ul></li>
+    <li><strong>2:</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Has Tng Era Lore Scenario: <strong>no</strong></li>
+      <li>Years passed: at least 190</li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li>Has Tng Era Lore Scenario: <strong>yes</strong></li>
+      <li>Years passed: at least 45</li></ul></li></ul></li>
+  <li><strong>None of these:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"klingon_house_gowron"</em> is set</li></ul></li>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"sth_klingon_ho_gowron"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"klingon_house_gowron"</em> is set</li></ul></li></ul></li>
+      <li>Great House Gowron Effect: <strong>yes</strong></li></ul></li>
+    <li><strong>50:</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Lore Scenario: <strong>yes</strong></li>
+    <li>Years passed: at least 35</li></ul></li>
+  <li><strong>None of these:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"klingon_house_kmpec"</em> is set</li></ul></li>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"sth_klingon_ho_kmpec"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Great House Kmpec Effect: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

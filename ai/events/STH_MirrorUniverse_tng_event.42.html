@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ambush - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.42.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ambush</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_tng_event.42</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-tng-event.html">Events &gt; STH_MirrorUniverse_tng_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&amp;selectedEvent=STH_MirrorUniverse_tng_event.42">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&amp;selectedEvent=STH_MirrorUniverse_tng_event.42</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_tng_event</code> (faction: mirror, category: misc, 44 events)</li>
+<li><strong>Title:</strong> Ambush (text key <code>STH_MirrorUniverse_tng_event.42.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulan_sun</code> (<a href="https://www.stnewhorizons.org/pictures/romulan_sun.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_tng_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As the fleet returns to our galaxy, our sensors signal the inbound warp signatures of a Klingon-Cardassian Alliance, it appears they are looking to ambush us and steal the research we have obtained.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Terran Crossover Location</li></ul></li></ul></li>
+  <li>Remember this globally as target <em>"terran_crossover_location"</em></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Klingon-Cardassian Alliance Ambush</li>
+  <li>Type: Pirate</li>
+  <li>Name List: Klingon</li>
+  <li>Species: Event Target:KlingonSpecies</li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Mirror2.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: Stripes.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>customcolor1601</li>
+      <li>customcolor557</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set Graphical Culture: Kc Alliance 01</li>
+    <li>Set country flag <em>"sth_event_country"</em></li>
+    <li>Set country flag <em>"event_kca_ambush_country"</em></li>
+    <li>Remember this globally as target <em>"event_kca_ambush_country"</em></li>
+    <li><strong>Copy Techs From:</strong><ul>
+      <li><strong>Target:</strong> event_target:klingon_cardassian_alliance</li></ul></li>
+    <li>Establish Communications No Message: Event Target:Terran Empire</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>We will never allow it!</li>
+</ol>
+
+<h2>Option 1 of 1: We will never allow it!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_tng_event.42.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set global flag <em>"terran_crossover_kca_ambush"</em></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: KCA Ambush</li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: Target "klingon cardassian alliance"</li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Battleship</li>
+    <li>Graphical Culture: Kc Alliance 01</li>
+    <li>Prefix: <strong>no</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Cruiser</li>
+    <li>Graphical Culture: Kc Alliance 01</li>
+    <li>Prefix: <strong>no</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Cruiser</li>
+    <li>Graphical Culture: Kc Alliance 01</li>
+    <li>Prefix: <strong>no</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Cruiser</li>
+    <li>Graphical Culture: Kc Alliance 01</li>
+    <li>Prefix: <strong>no</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Patrol Frigate</li>
+    <li>Graphical Culture: Kc Alliance 01</li>
+    <li>Prefix: <strong>no</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Patrol Frigate</li>
+    <li>Graphical Culture: Kc Alliance 01</li>
+    <li>Prefix: <strong>no</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Patrol Frigate</li>
+    <li>Graphical Culture: Kc Alliance 01</li>
+    <li>Prefix: <strong>no</strong></li></ul></li>
+  <li>Transfer ownership to: Target "event kca ambush country"</li>
+  <li>Set Location: Event Target:Terran Crossover Location</li>
+  <li>Set fleet flag <em>"event_kca_ambush_flag"</em></li>
+  <li>Set Fleet Stance: Aggressive</li>
+  <li>Set Aggro Range Measure From: Self</li>
+  <li>+150 Set Aggro Range</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>event_kca_ambush_flag</code>, <code>terran_crossover_kca_ambush</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.39.html">Shattered Mirror</a> (<code>STH_MirrorUniverse_tng_event.39</code>) - via option 1 "Obtain the schematics."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.html"><code>STH_MirrorUniverse_tng_event.36</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.html"><code>STH_MirrorUniverse_tng_event.36</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.39.html">Shattered Mirror</a> (<code>STH_MirrorUniverse_tng_event.39</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.42.html">Ambush</a> (<code>STH_MirrorUniverse_tng_event.42</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>event_kca_ambush_country</code>, <code>event_kca_ambush_flag</code>, <code>sth_event_country</code>, <code>terran_crossover_kca_ambush</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

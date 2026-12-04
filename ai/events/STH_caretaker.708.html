@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Voyager Destroyed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_caretaker.708.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Voyager Destroyed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_caretaker.708</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.html">Events &gt; STH_caretaker</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.708">https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.708</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_caretaker</code> (faction: generic, category: misc, 137 events)</li>
+<li><strong>Title:</strong> Voyager Destroyed (text key <code>STH_caretaker.708.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starship_debris</code> (<a href="https://www.stnewhorizons.org/pictures/starship_debris.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_caretaker_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The nanoprobe-infused torpedo is fired at the 8472 bio-ship but has little effect on the hostile vessel, which shrugs off the attack before unleashing a deadly barrage of it's own, Voyager's shields begin to fail, Janeway orders the crew to abandon ship, but it is too late as Voyager and her crew are destroyed.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>The end of Voyager.</li>
+</ol>
+
+<h2>Option 1 of 1: The end of Voyager.</h2>
+
+<p>Button text key: <code>STH_caretaker.708.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>This ends the journey home of the USS Voyager, leaving the Borg to tackle the threat of the Undine alone. We shall soon see if this mysterious threat spills out into the Alpha Quadrant.</em> (key <code>STH_caretaker.708.a.response</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.206.html">STH_caretaker.206</a> after 300 days (random delay up to 60 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"borg_seven_of_nine"</em> is set</li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_borg_target"</em> towards Target "united federation of planets"</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"undine_vanguard"</em> is set</li></ul></li>
+  <li>Set Ai Personality: Became The Crisis</li>
+  <li>Activate Crisis Progression: Nemesis Path</li>
+  <li>Apply modifier <strong>"The Undine Crisis"</strong></li></ul></li>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: The journey of the lost Voyager</li></ul></li>
+  <li>Abort Situation: This</li></ul></li>
+<li>Set country flag <em>"seven_of_nine_dead"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.206.html">Endgame - The Fluidic Invasion</a> (<code>STH_caretaker.206</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>seven_of_nine_dead</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.706.html">An uneasy alliance</a> (<code>STH_caretaker.706</code>) - via option 1 "Test the Weapon."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.206.html">Endgame - The Fluidic Invasion</a> (<code>STH_caretaker.206</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 151 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>); this event is at depth 19.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.11.html">Aunt Adah's Farm</a> (<code>STH_caretaker.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.13.html">An intervention</a> (<code>STH_caretaker.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.14.html">A debt that can never be repaid</a> (<code>STH_caretaker.14</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.15.html"><code>STH_caretaker.15</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.16.html">Incoming Transmission from [delta_quadrant_hostile_1.GetSpeciesName].</a> (<code>STH_caretaker.16</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.21.html"><code>STH_caretaker.21</code></a></li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1000.html">Ship Destroyed</a> (<code>STH_caretaker.1000</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.102.html">Cold Fires - A New Array</a> (<code>STH_caretaker.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.103.html">Cold Fires - The Ocampa</a> (<code>STH_caretaker.103</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.104.html">Cold Fires - The Meeting</a> (<code>STH_caretaker.104</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.105.html">The Second Caretaker</a> (<code>STH_caretaker.105</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.111.html"><code>STH_caretaker.111</code></a></li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.112.html">Cold Fires - Time to Go Home</a> (<code>STH_caretaker.112</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1005.html">The Endgame</a> (<code>STH_caretaker.1005</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.1006.html">The Endgame - Home</a> (<code>STH_caretaker.1006</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.2000.html"><code>STH_caretaker.2000</code></a></li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.206.html">Endgame - The Fluidic Invasion</a> (<code>STH_caretaker.206</code>)</li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.708.html">Voyager Destroyed</a> (<code>STH_caretaker.708</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>seven_of_nine_dead</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

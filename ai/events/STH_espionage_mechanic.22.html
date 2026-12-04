@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Sabotage Attempt Prevented - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.22.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Sabotage Attempt Prevented</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_espionage_mechanic.22</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.html">Events &gt; STH_espionage_mechanic</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&amp;selectedEvent=STH_espionage_mechanic.22">https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&amp;selectedEvent=STH_espionage_mechanic.22</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_espionage_mechanic</code> (faction: generic, category: misc, 61 events)</li>
+<li><strong>Title:</strong> Sabotage Attempt Prevented (text key <code>STH_espionage_mechanic.22.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_ship_in_orbit</code> (<a href="https://www.stnewhorizons.org/pictures/ship_in_orbit.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_espionage_mechanic.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Our intelligence agencies have successfully foiled an attempt by the [From.GetName] to destroy one of our military assets through sabotage. While the attempt nearly succeeded, the agent involved left key evidence of his involvement in the targeted starship's computer network.</p>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName] has condemned the [From.GetSpeciesAdj] government for their interference.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"espionageDetected"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Our intelligence agencies have successfully foiled an attempt by the [From.GetName] to destroy one of our military assets through sabotage. While the attempt nearly succeeded, the agent involved left key evidence of his involvement in the targeted starship's computer network.</p>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName] has condemned the [From.GetSpeciesAdj] government for their interference.</p>
+
+<p>Unlocked: Counter-Espionage Policy.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"espionageDetected"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"sabotaged_starship_targetted_country"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"romulan_star_empire"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"romulan_star_empire"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.22.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply opinion modifier <em>"opinion_espionaged"</em> towards The source</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.23.html">STH_espionage_mechanic.23</a></li></ul></li>
+  <li>Sth Register Espionage Detection: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.23.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.23</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.8.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.8</code>) - via option 1 "Low-intensity operations.", option 2 "Medium-intensity operations.", option 3 "High-intensity operations."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.23.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.23</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 41 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1902.html">Intelligence Oversight Committee</a> (<code>STH_operation.1902</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1902.html">Intelligence Oversight Committee</a> (<code>STH_operation.1902</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.10.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.9</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.2</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.7.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.7</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.8.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.8</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.22.html">Sabotage Attempt Prevented</a> (<code>STH_espionage_mechanic.22</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

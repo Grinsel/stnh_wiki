@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Alien Hijack - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.30.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Alien Hijack</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_event.30</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.html">Events &gt; STH_MirrorUniverse_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.30">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.30</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_event</code> (faction: mirror, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Alien Hijack (text key <code>STH_MirrorUniverse_event.30.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_alien_mutiny</code> (<a href="https://www.stnewhorizons.org/pictures/alien_mutiny.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The alien members of the Defiant's crew have stormed the Bridge and Engineering, and they have taken control of the ship. They are going to deliver the Defiant to the Rebellion, so that the Rebels can launch a final attack against the the [terran_empire.GetName] and finally free themselves from tyranny.</p>
+
+<p>[defiant_leader.GetName] and the rest of the crew outnumber the alien crew considerably, but they have cemented their foothold on the Bridge by stationing the majority of their people there so that storming it will be risky. Retaking Engineering, however, might be easier, as they have even less crew there, and once control has been regained, [defiant_leader.GetName] can use the ship's computer to retake control of the ship.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"terran_empire"</em> is set</li>
+<li><strong>For any owned ship where:</strong><ul>
+  <li>Ship flag <em>"USS_Defiant"</em> is set</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Storm the Bridge!</li>
+<li>Capture Engineering!</li>
+</ol>
+
+<h2>Option 1 of 2: Storm the Bridge!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.30.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>40:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.31.html">STH_MirrorUniverse_event.31</a></li></ul></li>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.32.html">STH_MirrorUniverse_event.32</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.31.html">Alien Victory</a> (<code>STH_MirrorUniverse_event.31</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.32.html">Alien Defeat</a> (<code>STH_MirrorUniverse_event.32</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Capture Engineering!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.30.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.33.html">STH_MirrorUniverse_event.33</a></li></ul></li>
+    <li><strong>80:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.34.html">STH_MirrorUniverse_event.34</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.33.html">Alien Victory</a> (<code>STH_MirrorUniverse_event.33</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.34.html">Alien Defeat</a> (<code>STH_MirrorUniverse_event.34</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.html">Dented Morale</a> (<code>STH_MirrorUniverse_event.18</code>) - via option 1 "We need this technology!"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.19.html">Disobeyed Orders</a> (<code>STH_MirrorUniverse_event.19</code>) - via option 1 "The Rebellion will be crushed!"</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.31.html">Alien Victory</a> (<code>STH_MirrorUniverse_event.31</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.32.html">Alien Defeat</a> (<code>STH_MirrorUniverse_event.32</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.33.html">Alien Victory</a> (<code>STH_MirrorUniverse_event.33</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.34.html">Alien Defeat</a> (<code>STH_MirrorUniverse_event.34</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 19 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.html">The Mirror Darkens</a> (<code>STH_MirrorUniverse_event.51</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.html">The Mirror Darkens</a> (<code>STH_MirrorUniverse_event.51</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.html">Restored Faith</a> (<code>STH_MirrorUniverse_event.17</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.html">Dented Morale</a> (<code>STH_MirrorUniverse_event.18</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.30.html">Alien Hijack</a> (<code>STH_MirrorUniverse_event.30</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

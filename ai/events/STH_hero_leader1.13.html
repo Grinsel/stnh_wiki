@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_hero_leader1.13 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader1.13.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_hero_leader1.13</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_leader1.13</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader1.html">Events &gt; STH_hero_leader1</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader1&amp;selectedEvent=STH_hero_leader1.13">https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader1&amp;selectedEvent=STH_hero_leader1.13</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_leader1</code> (faction: generic, category: misc, 16 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_hero_leader_events1.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Country flag <em>"lurian_principality"</em> is set</li>
+  <li>Country flag <em>"tamarian_unity"</em> is set</li>
+  <li>Country flag <em>"edosian_commission"</em> is set</li>
+  <li>Country flag <em>"haakonian_order"</em> is set</li>
+  <li>Country flag <em>"tholian_assembly"</em> is set</li>
+  <li>Country flag <em>"cheronite_nation"</em> is set</li>
+  <li>Country flag <em>"devorian_solidarity"</em> is set</li>
+  <li>Country flag <em>"acamarian_sovereignty"</em> is set</li>
+  <li>Country flag <em>"suliban_cabal"</em> is set</li>
+  <li>Country flag <em>"skrreean_republic"</em> is set</li>
+  <li>Country flag <em>"voth_theocracy"</em> is set</li>
+  <li>Country flag <em>"dosi_confederacy"</em> is set</li>
+  <li>Country flag <em>"wadi_emirates"</em> is set</li>
+  <li>Country flag <em>"karemman_foundation"</em> is set</li>
+  <li>Country flag <em>"talaxian_empire"</em> is set</li>
+  <li>Country flag <em>"united_congress_of_banea"</em> is set</li>
+  <li>Country flag <em>"kazon_sects"</em> is set</li>
+  <li>Country flag <em>"lurian_principality"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 210</li>
+  <li>Country flag <em>"tamarian_unity"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "tamarianSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"dathon_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:TamarianSpecies</li>
+    <li>Name: Dathon</li>
+    <li>Gender: Male</li>
+    <li>+30 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Scout</li>
+      <li>Trait: Cautious</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"dathon"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"dathon_spawned"</em></li>
+  <li><em>Log: "Dathon Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 108</li>
+  <li>Country flag <em>"edosian_commission"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"arex_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:EdosianSpecies</li>
+    <li>Name: Arex</li>
+    <li>Gender: Male</li>
+    <li>+22 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Adaptable</li>
+      <li>Trait: Careful</li>
+      <li>Trait: Defender</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"lt_arex"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"arex_spawned"</em></li>
+  <li><em>Log: "Dathon Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 190</li>
+  <li>Country flag <em>"haakonian_order"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"maborjetrel_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:HaakonianSpecies</li>
+    <li>Name: Ma'Bor Jetrel</li>
+    <li>Gender: Male</li>
+    <li>+22 Set Age</li>
+    <li>+3 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Maniacal</li>
+      <li>Trait: Expertise: Particles</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"maborjetrel"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"maborjetrel_spawned"</em></li>
+  <li><em>Log: "Jetrel Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 86</li>
+  <li>Country flag <em>"tholian_assembly"</em> is set</li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Crystalline</strong></li></ul></li>
+  <li>Target "tholianSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"loskene_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:TholianSpecies</li>
+    <li>Name: Loskene</li>
+    <li>Gender: Male</li>
+    <li>+25 Set Age</li>
+    <li>+3 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Unyielding</li>
+      <li>Trait: Fleet Logistician</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"loskene"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"loskene_spawned"</em></li>
+  <li><em>Log: "Loskene Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 118</li>
+  <li>Country flag <em>"cheronite_nation"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "cheroniteSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"bele_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:CheroniteSpecies</li>
+    <li>Name: Bele</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Unyielding</li>
+      <li>Trait: Aggressive</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"bele"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"bele_spawned"</em></li>
+  <li><em>Log: "Bele Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 220</li>
+  <li>Country flag <em>"devorian_solidarity"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "devoreSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"kashyk_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:DevoreSpecies</li>
+    <li>Name: Kashyk</li>
+    <li>Gender: Male</li>
+    <li>+24 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Wall Builder</li>
+      <li>Trait: Eager</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"kashyk"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"kashyk_spawned"</em></li>
+  <li><em>Log: "Kashyk Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 175</li>
+  <li>Country flag <em>"acamarian_sovereignty"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "acamarianSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"marouk_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:AcamarianSpecies</li>
+    <li>Name: Marouk</li>
+    <li>Gender: Female</li>
+    <li>+26 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Diplomat</li>
+      <li>Trait: Iron Fist</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"marouk"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"marouk_spawned"</em></li>
+  <li><em>Log: "Marouk Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 2</li>
+  <li>Country flag <em>"suliban_cabal"</em> is set</li>
+  <li>Target "sulibanSpecies" exists</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"sulibansilik_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:SulibanSpecies</li>
+    <li>Name: Silik</li>
+    <li>Gender: Male</li>
+    <li>+27 Set Age</li>
+    <li>+3 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Aggressive</li>
+      <li>Trait: Trickster</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"sulibansilik"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"sulibansilik_spawned"</em></li>
+  <li><em>Log: "Silik Bang Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 6</li>
+  <li>Country flag <em>"suliban_cabal"</em> is set</li>
+  <li>Target "sulibanSpecies" exists</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"sulibansaren_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:SulibanSpecies</li>
+    <li>Name: Saren</li>
+    <li>Gender: Female</li>
+    <li>+24 Set Age</li>
+    <li>+3 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Decisive Action</li>
+      <li>Trait: Adaptable</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"sulibansaren"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"sulibansaren_spawned"</em></li>
+  <li><em>Log: "Saren Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 4</li>
+  <li>Country flag <em>"suliban_cabal"</em> is set</li>
+  <li>Target "sulibanSpecies" exists</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"sulibanraan_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:SulibanSpecies</li>
+    <li>Name: Raan</li>
+    <li>Gender: Female</li>
+    <li>+27 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Defender</li>
+      <li>Trait: Adaptable</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"sulibanraan"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"sulibanraan_spawned"</em></li>
+  <li><em>Log: "Raan Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 3</li>
+  <li>Country flag <em>"suliban_cabal"</em> is set</li>
+  <li>Target "sulibanSpecies" exists</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"sulibansajen_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:SulibanSpecies</li>
+    <li>Name: Sajen</li>
+    <li>Gender: Female</li>
+    <li>+22 Set Age</li>
+    <li>+3 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Carefree</li>
+      <li>Trait: Scout</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"sulibansajen"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"sulibansajen_spawned"</em></li>
+  <li><em>Log: "Sajen Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 195</li>
+  <li>Country flag <em>"skrreean_republic"</em> is set</li>
+  <li>Target "skrreanSpecies" exists</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"haneek_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:SkrreanSpecies</li>
+    <li>Name: Haneek</li>
+    <li>Gender: Female</li>
+    <li>+23 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Decisive Action</li>
+      <li>Trait: Agrarian Upbringing</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"haneek"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"haneek_spawned"</em></li>
+  <li><em>Log: "Haneek Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 150</li>
+  <li>Country flag <em>"voth_theocracy"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"odala_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Owner Main Species</li>
+    <li>Name: Odala Tomei</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"odala"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"odala_spawned"</em></li>
+  <li><em>Log: "Odala Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 165</li>
+  <li>Country flag <em>"voth_theocracy"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"tovaveer_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Owner Main Species</li>
+    <li>Name: Tova Veer</li>
+    <li>Gender: Male</li>
+    <li>+25 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Expertise: Biology</li>
+      <li>Trait: Archaeologist</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"tovaveer"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"tovaveer_spawned"</em></li>
+  <li><em>Log: "Veer Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 190</li>
+  <li>Country flag <em>"voth_theocracy"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"forragegen_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Owner Main Species</li>
+    <li>Name: Forra Gegen</li>
+    <li>Gender: Male</li>
+    <li>+23 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Medical Consultant</li>
+      <li>Trait: Archaeologist</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"forragegen"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"forragegen_spawned"</em></li>
+  <li><em>Log: "Forra Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 220</li>
+  <li>Country flag <em>"voth_theocracy"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"frolagegen_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Owner Main Species</li>
+    <li>Name: Frola Gegen</li>
+    <li>Gender: Male</li>
+    <li>+17 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Wizkid</li>
+      <li>Trait: Archaeologist</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"frolagegen"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"frolagegen_spawned"</em></li>
+  <li><em>Log: "Frola Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 209</li>
+  <li>Country flag <em>"dosi_confederacy"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "dosiSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:DosiSpecies</li>
+    <li>Name: Inglatu</li>
+    <li>Gender: Male</li>
+    <li>+23 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Trading Background</li>
+      <li>Trait: Architectural Interest</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"inglatu"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 210</li>
+  <li>Country flag <em>"dosi_confederacy"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "dosiSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:DosiSpecies</li>
+    <li>Name: Zyree</li>
+    <li>Gender: Female</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Trading Background</li>
+      <li>Trait: Environmental Engineer</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"zyree"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 209</li>
+  <li>Country flag <em>"wadi_emirates"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"wadifalow_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:WadiSpecies</li>
+    <li>Name: Falow</li>
+    <li>Gender: Male</li>
+    <li>+24 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Energy Tycoon</li>
+      <li>Trait: Trading Background</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"wadifalow"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"wadifalow_spawned"</em></li>
+  <li><em>Log: "Falow Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 210</li>
+  <li>Country flag <em>"karemman_foundation"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li>Target "karemmaSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"ornithar_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:KaremmaSpecies</li>
+    <li>Name: Ornithar</li>
+    <li>Gender: Male</li>
+    <li>+24 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Trading Background</li>
+      <li>Trait: Righteous</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"ornithar"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"ornithar_spawned"</em></li>
+  <li><em>Log: "Ornithar Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 205</li>
+  <li>Country flag <em>"karemman_foundation"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li>Target "karemmaSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"hanok_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:KaremmaSpecies</li>
+    <li>Name: Hanok</li>
+    <li>Gender: Male</li>
+    <li>+26 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Architectural Interest</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"hanok"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"hanok_spawned"</em></li>
+  <li><em>Log: "Hanok Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 212</li>
+  <li>Country flag <em>"karemman_foundation"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li>Target "karemmaSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"korzak_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:KaremmaSpecies</li>
+    <li>Name: Korzak</li>
+    <li>Gender: Male</li>
+    <li>+23 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Adaptable</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"korzak"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"korzak_spawned"</em></li>
+  <li><em>Log: "Korzak Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 190</li>
+  <li>Country flag <em>"talaxian_empire"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"talaxianneelix_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:TalaxianSpecies</li>
+    <li>Name: Neelix</li>
+    <li>Gender: Male</li>
+    <li>+15 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Adaptable</li>
+      <li>Trait: Wizkid</li>
+      <li>Trait: Ambassador</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"talaxianneelix"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"talaxianneelix_spawned"</em></li>
+  <li><em>Log: "Neelix Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 210</li>
+  <li>Country flag <em>"talaxian_empire"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"talaxiandexa_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TalaxianSpecies</li>
+    <li>Name: Dexa</li>
+    <li>Gender: Female</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Trading Background</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"talaxiandexa"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"talaxiandexa_spawned"</em></li>
+  <li><em>Log: "Dexa Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 180</li>
+  <li>Country flag <em>"united_congress_of_banea"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li>Target "baneanSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"tolenren_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:BaneanSpecies</li>
+    <li>Name: Tolen Ren</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Maniacal</li>
+      <li>Trait: Expertise: Particles</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"tolenren"</em></li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"tolenren_spawned"</em></li>
+  <li><em>Log: "Tolen Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 200</li>
+  <li>Country flag <em>"united_congress_of_banea"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li>Target "baneanSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"venkray_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:BaneanSpecies</li>
+    <li>Name: Ven Kray</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Righteous</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"venkray"</em></li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"venkray_spawned"</em></li>
+  <li><em>Log: "Ven Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 208</li>
+  <li>Country flag <em>"kazon_sects"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"jalcullah_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:KazonSpecies</li>
+    <li>Name: Jal Cullah</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Aggressive</li>
+      <li>Trait: Fleet Logistician</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"jalcullah"</em></li>
+      <li>Generic Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"jalcullah_spawned"</em></li>
+  <li><em>Log: "Jal Cullah Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 229</li>
+  <li>Country flag <em>"kazon_sects"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"jalkarden_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:KazonSpecies</li>
+    <li>Name: Jal Karden</li>
+    <li>Gender: Male</li>
+    <li>+21 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Cautious</li>
+      <li>Trait: Fleet Logistician</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"jalkarden"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"jalkarden_spawned"</em></li>
+  <li><em>Log: "Jal Karden Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 210</li>
+  <li>Country flag <em>"kazon_sects"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"jaljabin_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:KazonSpecies</li>
+    <li>Name: Jal Jabin</li>
+    <li>Gender: Male</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Aggressive</li>
+      <li>Trait: Cautious</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"jaljabin"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"jaljabin_spawned"</em></li>
+  <li><em>Log: "Jal Tabin Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 227</li>
+  <li>Country flag <em>"kazon_sects"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"kazonseska_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Seska</li>
+    <li>Gender: Female</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Iron Fist</li>
+      <li>Trait: Corrupt</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"kazonseska"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"kazonseska_spawned"</em></li>
+  <li><em>Log: "Seska Kazon Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 5</li>
+  <li>Country flag <em>"lurian_principality"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"it_is_morn_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:LurianSpecies</li>
+    <li>Name: Morn</li>
+    <li>Gender: Male</li>
+    <li>+23 Set Age</li>
+    <li>+4 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Suspected Arms Dealer</li>
+      <li>Trait: Immortal</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"it_is_morn"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"it_is_morn_spawned"</em></li>
+  <li><em>Log: "MORN Spawned"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 55 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader1.13.html"><code>STH_hero_leader1.13</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>arex_spawned</code>, <code>bele</code>, <code>bele_spawned</code>, <code>dathon</code>, <code>dathon_spawned</code>, <code>forragegen</code>, <code>forragegen_spawned</code>, <code>frolagegen</code>, <code>frolagegen_spawned</code>, <code>haneek</code>, <code>haneek_spawned</code>, <code>hanok</code>, <code>hanok_spawned</code>, <code>inglatu</code>, <code>it_is_morn</code>, <code>it_is_morn_spawned</code>, <code>jalcullah</code>, <code>jalcullah_spawned</code>, <code>jaljabin</code>, <code>jaljabin_spawned</code>, <code>jalkarden</code>, <code>jalkarden_spawned</code>, <code>kashyk</code>, <code>kashyk_spawned</code>, <code>kazonseska</code>, <code>kazonseska_spawned</code>, <code>korzak</code>, <code>korzak_spawned</code>, <code>loskene</code>, <code>loskene_spawned</code>, <code>lt_arex</code>, <code>maborjetrel</code>, <code>maborjetrel_spawned</code>, <code>marouk</code>, <code>marouk_spawned</code>, <code>odala</code>, <code>odala_spawned</code>, <code>ornithar</code>, <code>ornithar_spawned</code>, <code>sulibanraan</code>, <code>sulibanraan_spawned</code>, <code>sulibansajen</code>, <code>sulibansajen_spawned</code>, <code>sulibansaren</code>, <code>sulibansaren_spawned</code>, <code>sulibansilik</code>, <code>sulibansilik_spawned</code>, <code>talaxiandexa</code>, <code>talaxiandexa_spawned</code>, <code>talaxianneelix</code>, <code>talaxianneelix_spawned</code>, <code>tolenren</code>, <code>tolenren_spawned</code>, <code>tovaveer</code>, <code>tovaveer_spawned</code>, <code>venkray</code>, <code>venkray_spawned</code>, <code>wadifalow</code>, <code>wadifalow_spawned</code>, <code>zyree</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

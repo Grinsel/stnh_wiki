@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Abronath - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_abronath.113.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Abronath</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_abronath.113</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-abronath.html">Events &gt; STH_abronath</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_abronath&amp;selectedEvent=STH_abronath.113">https://www.stnewhorizons.org/events.html?namespace=STH_abronath&amp;selectedEvent=STH_abronath.113</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_abronath</code> (faction: generic, category: misc, 31 events)</li>
+<li><strong>Title:</strong> The Abronath (text key <code>STH_abronath.113.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_abronath_full</code> (<a href="https://www.stnewhorizons.org/pictures/abronath_full.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_abronath_event.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Abronath is now complete, and the initial testing on organic matter has resulted in an extremely optimal annihilation of the bonds between all organic matter in a deadly airborne format. Simulations predict if the Abronath was released on an unprepared planet, it could annihilate the entire population rapidly.</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Excellent. Prepare it for deployment on our vessels.</li>
+<li>Record it for study, then destroy it.</li>
+<li>This is an abomination. Take it apart and destroy it.</li>
+</ol>
+
+<h2>Option 1 of 3: Excellent. Prepare it for deployment on our vessels.</h2>
+
+<p>Button text key: <code>STH_abronath.113.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove Relic: Dormant Abronath</li>
+<li>Add Relic: The Abronath</li>
+</ul>
+
+<h2>Option 2 of 3: Record it for study, then destroy it.</h2>
+
+<p>Button text key: <code>STH_abronath.113.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Society Research</li>
+  <li><code>value = 96</code></li>
+  <li><code>min = 2000</code></li>
+  <li><code>max = 2000000</code></li></ul></li>
+<li>Remove Relic: Dormant Abronath</li>
+<li>Set country flag <em>"abronath_destroyed"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>abronath_destroyed</code></p>
+
+<h2>Option 3 of 3: This is an abomination. Take it apart and destroy it.</h2>
+
+<p>Button text key: <code>STH_abronath.113.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Engineering Research</li>
+  <li><code>value = 96</code></li>
+  <li><code>min = 2000</code></li>
+  <li><code>max = 2000000</code></li></ul></li>
+<li>Remove Relic: Dormant Abronath</li>
+<li>Set country flag <em>"abronath_destroyed"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>abronath_destroyed</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.112.html">The Abronath</a> (<code>STH_abronath.112</code>) - via option 1 "Excellent."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.101.html">Rebuild the Abronath</a> (<code>STH_abronath.101</code>); this event is at depth 4.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.101.html">Rebuild the Abronath</a> (<code>STH_abronath.101</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.110.html">The Abronath</a> (<code>STH_abronath.110</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.111.html">The Abronath</a> (<code>STH_abronath.111</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.112.html">The Abronath</a> (<code>STH_abronath.112</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.113.html">The Abronath</a> (<code>STH_abronath.113</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>abronath_destroyed</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

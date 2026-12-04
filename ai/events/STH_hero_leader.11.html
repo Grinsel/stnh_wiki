@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_hero_leader.11 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.11.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_hero_leader.11</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_leader.11</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader.html">Events &gt; STH_hero_leader</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader&amp;selectedEvent=STH_hero_leader.11">https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader&amp;selectedEvent=STH_hero_leader.11</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_leader</code> (faction: generic, category: misc, 42 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_hero_leader_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Tng Era: <strong>no</strong></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Leader flag <em>"leladax"</em> is set</li>
+    <li>Leader flag <em>"tobindax"</em> is set</li>
+    <li>Leader flag <em>"audriddax"</em> is set</li>
+    <li>Leader flag <em>"emonydax"</em> is set</li>
+    <li>Leader flag <em>"toriasdax"</em> is set</li>
+    <li>Leader flag <em>"jorandax"</em> is set</li>
+    <li>Leader flag <em>"curzondax"</em> is set</li>
+    <li>Leader flag <em>"jadziadax"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"leladax"</em> is set</li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"tobindax"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Tobin Dax</li>
+    <li>Gender: Male</li>
+    <li>+50 Set Age</li>
+    <li>+3 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:TrillPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Engineer</li>
+      <li>Trait: Dax Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"tobindax"</em></li>
+      <li>Set leader flag <em>"stengineer"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"tobindax"</em> is set</li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"emonydax"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Emony Dax</li>
+    <li>Gender: Female</li>
+    <li>+36 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Renowned Athlete</li>
+      <li>Trait: Dax Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"emonydax"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"emonydax"</em> is set</li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"audriddax"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Audrid Dax</li>
+    <li>Gender: Female</li>
+    <li>+35 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:TrillPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Dax Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"audriddax"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"audriddax"</em> is set</li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"toriasdax"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Torias Dax</li>
+    <li>Gender: Male</li>
+    <li>+52 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Carefree</li>
+      <li>Trait: Dax Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"toriasdax"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"toriasdax"</em> is set</li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"jorandax"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Joran Dax</li>
+    <li>Gender: Male</li>
+    <li>+42 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Maniacal</li>
+      <li>Trait: Dax Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"jorandax"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"jorandax"</em> is set</li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"curzondax"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Curzon Dax</li>
+    <li>Gender: Male</li>
+    <li>+30 Set Age</li>
+    <li>+3 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Planet: Event Target:TrillPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Diplomat</li>
+      <li>Trait: Dax Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Leader Portrait: CharCurzonDax</li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"curzondax"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Senior Ambassador</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2267</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"curzondax"</em> is set</li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"jadziadax"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Legendary Leader</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Jadzia Dax</li>
+    <li>Gender: Female</li>
+    <li>+26 Set Age</li>
+    <li>+3 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Custom Catch Phrase: If you want to know who you are, it's important to know who you've been.</li>
+    <li>Custom Description: Born on Trill Jadzia was always a shy and quiet child, she was very driven by her ambitions to one day be joined to a symbiont.</li>
+    <li>Background Planet: Event Target:TrillPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Spark of Genius</li>
+      <li>Trait: Dax Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"jadziadax"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Change Leader Portrait: Jadzia Dax</li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Chief Science Officer</li>
+      <li>Set leader flag <em>"scientist"</em></li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2341</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"sth_hero_has_tri_pops"</em> is set</li>
+  <li>Target "trillSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"jadziadax"</em> is set</li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"ezridax"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TrillSpecies</li>
+    <li>Name: Ezri Dax</li>
+    <li>Gender: Female</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Custom Description: Ezri Dax, formerly Ezri Tigan, pre-joining with the Dax symbiont was born on New Sydney. She served as a counselor, but her unexpected joining to the Dax symbiont has opened up new doors for her.</li>
+    <li>Background Planet: Event Target:NewsydneyPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Meticulous</li>
+      <li>Trait: Counselor</li>
+      <li>Trait: Dax Symbiont</li>
+      <li>Trait: Joined Trill</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"ezridax"</em></li>
+      <li>Set leader flag <em>"dax"</em></li>
+      <li>Change Leader Portrait: Ezri Dax</li>
+      <li>Trill Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Medical Intern</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2347</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_leader_death</code></li>
+<li><code>on_leader_fired</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>audriddax</code>, <code>curzondax</code>, <code>dax</code>, <code>emonydax</code>, <code>ezridax</code>, <code>jadziadax</code>, <code>jorandax</code>, <code>scientist</code>, <code>stengineer</code>, <code>tobindax</code>, <code>toriasdax</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Medical Conference - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_militaryship.180.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Medical Conference</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_militaryship.180</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.html">Events &gt; STH_militaryship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.180">https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.180</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_militaryship</code> (faction: generic, category: misc, 92 events)</li>
+<li><strong>Title:</strong> Medical Conference (text key <code>STH_militaryship.180.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_military_ship_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings, [Root.GetRulerTitle].</p>
+
+<p>One of our leading Doctors [leader_doctor.GetName] has been invited to attend a medical conference by [leader_doctor_country.GetName] to attend as the keynote speaker. The conference will be held on [doctor_conf_location.GetName] and is open to medical professionals across the quadrant, whilst Dr [leader_doctor.GetName] has been requested by name, we are free to send a replacement.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader Class: Scientist</li>
+  <li>Is Medical Leader: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader Class: Scientist</li>
+    <li>Is Medical Leader: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"leader_doctor"</em></li></ul></li>
+<li><strong>Random Neighbor Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Not:</strong> Is at war with The root scope -&gt; The owner</li>
+    <li>Is not an Assimilator</li></ul></li>
+  <li>Remember this as target <em>"leader_doctor_country"</em></li>
+  <li><strong>Random Controlled Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li></ul></li>
+    <li>Remember this as target <em>"doctor_conf_location"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Accept the invite.</li>
+<li>Accept the invite.</li>
+<li>Accept the invite.</li>
+<li>Decline the invite.</li>
+</ol>
+
+<h2>Option 1 of 4: Accept the invite.</h2>
+
+<p>Button text key: <code>STH_militaryship.180.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Has trait <strong>Doctor</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Medical Conference</li>
+  <li>Location: Event Target:Doctor Conf Location</li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: Accept the invite.</h2>
+
+<p>Button text key: <code>STH_militaryship.180.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Has trait <strong>Medical Consultant</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Medical Conference</li>
+  <li>Location: Event Target:Doctor Conf Location</li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: Accept the invite.</h2>
+
+<p>Button text key: <code>STH_militaryship.180.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Has trait <strong>Chief Medical Officer</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Medical Conference</li>
+  <li>Location: Event Target:Doctor Conf Location</li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: Decline the invite.</h2>
+
+<p>Button text key: <code>STH_militaryship.180.b</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.100.html"><code>STH_militaryship.100</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 16 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.100.html"><code>STH_militaryship.100</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.100.html"><code>STH_militaryship.100</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.180.html">Medical Conference</a> (<code>STH_militaryship.180</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Unrest: Organized Resistance - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/unrest.4000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Unrest: Organized Resistance</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>unrest.4000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/unrest.html">Events &gt; unrest</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=unrest&amp;selectedEvent=unrest.4000">https://www.stnewhorizons.org/events.html?namespace=unrest&amp;selectedEvent=unrest.4000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>unrest</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> Unrest: Organized Resistance (text key <code>unrest.4000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_alien_propaganda</code> (<a href="https://www.stnewhorizons.org/pictures/alien_propaganda.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>unrest_events.txt</code></li>
+</ul>
+
+<h2>Description (8 variants)</h2>
+
+<p>The event text has 8 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 8</h2>
+
+<p>Rebellious elements on [Target.GetName] now form an increasingly organized resistance, led by an elusive cadre of [rebellion_species.GetAdj] dissidents. Fortunately, it seems their propaganda has not struck a cord elsewhere, and at present the unrest is localized on that colony.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Target "join revolt planet" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Is not a Gestalt Consciousness</li></ul></li>
+<li><strong>Not:</strong> Has Situation Flag: Slave Revolt</li>
+</ul>
+
+<h2>Description variant 2 of 8</h2>
+
+<p>Rebellious elements on [Target.GetName] now form an increasingly organized resistance, led by an elusive cadre of [rebellion_species.GetAdj] dissidents. Even worse: their dastardly propaganda seems to have struck a cord, and their struggles have inspired dissidents on [join_revolt_planet.GetName] and other nearby colonies to launch copycat movements. If we cannot take control of the situation, we may soon have a widespread revolt on our hands.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "join revolt planet" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Is not a Gestalt Consciousness</li></ul></li>
+<li><strong>Not:</strong> Has Situation Flag: Slave Revolt</li>
+</ul>
+
+<h2>Description variant 3 of 8</h2>
+
+<p>Rebellious slaves on [Target.GetName] now form an increasingly organized resistance, led by an elusive cadre of [rebellion_species.GetAdj] escapees. Fortunately, it seems their example has not inspired any imitators, and at present slave populations on other colonies remain suitably downtrodden.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Target "join revolt planet" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Is not a Gestalt Consciousness</li></ul></li>
+<li>Has Situation Flag: Slave Revolt</li>
+</ul>
+
+<h2>Description variant 4 of 8</h2>
+
+<p>Rebellious slaves on [Target.GetName] now form an increasingly organized resistance, led by an elusive cadre of [rebellion_species.GetAdj] escapees. Even worse: their dastardly propaganda seems to have struck a cord, and their struggles have inspired slaves on [join_revolt_planet.GetName] and other nearby colonies to launch copycat movements. If we cannot take control of the situation, we may soon have a widespread revolt on our hands.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "join revolt planet" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Is not a Gestalt Consciousness</li></ul></li>
+<li>Has Situation Flag: Slave Revolt</li>
+</ul>
+
+<h2>Description variant 5 of 8</h2>
+
+<p>Divergent elements on [Target.GetName] are becoming ever more effective in resisting our commands. Alarmingly, the drones on the world have started to have conversations separate from the primary mind. If this keeps happening they might form a splinter consciousness, separate from us. Fortunately, it seems we have managed to contain this deviancy to the colony, and no other planetary entities are set to join them, should they succeed.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Target "join revolt planet" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Gestalt Consciousness</li></ul></li>
+<li><strong>Target "rebellion species":</strong><ul>
+  <li>Has trait <strong>Hive-Minded</strong> OR Has trait <strong>Machine</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 6 of 8</h2>
+
+<p>Divergent elements on [Target.GetName] are becoming ever more effective in resisting our commands. It seems they may soon realize their aims to establish a [rebellion_species.GetAdj] entity outside of our control. Even worse: [join_revolt_planet.GetName] and other nearby colonies appear set to join them, should they succeed. If we are unable to regain control of the situation, our [Owner.GetGovernmentName] may soon suffer a significant rupture.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "join revolt planet" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Gestalt Consciousness</li></ul></li>
+<li><strong>Target "rebellion species":</strong><ul>
+  <li>Has trait <strong>Hive-Minded</strong> OR Has trait <strong>Machine</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 7 of 8</h2>
+
+<p>Rebellious individualistic life forms designated as [rebellion_species.GetNamePlural] on [Target.GetName] now form an increasingly organized resistance in their opposition to our [Owner.GetGovernmentName]. Fortunately, it seems their dissent has not spread further, and at present the unrest is localized on that colony.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Target "join revolt planet" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Gestalt Consciousness</li></ul></li>
+<li><strong>Target "rebellion species":</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has trait <strong>Hive-Minded</strong></li>
+    <li>Has trait <strong>Machine</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 8 of 8</h2>
+
+<p>Rebellious individualistic life forms designated as [rebellion_species.GetNamePlural] on [Target.GetName] now form an increasingly organized resistance in their opposition to our [Owner.GetGovernmentName]. Even worse: [join_revolt_planet.GetName] and other nearby [rebellion_species.GetAdj]-populated colonies appear set to join them, should they succeed. If we are unable to regain control of the situation, our [Owner.GetGovernmentName] may soon suffer a significant rupture.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "join revolt planet" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Gestalt Consciousness</li></ul></li>
+<li><strong>Target "rebellion species":</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has trait <strong>Hive-Minded</strong></li>
+    <li>Has trait <strong>Machine</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Deduce Planetary Separatism Species: <strong>yes</strong></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For every owned planet:</strong><ul>
+    <li>Remove modifier <strong>"Spreading Turbulence"</strong></li></ul></li>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Planet Stability: fewer than 35</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>The star system:</strong><ul>
+          <li>Is the same as The root scope -&gt; Target -&gt; The star system</li></ul></li></ul></li>
+      <li><strong>Distance:</strong><ul>
+        <li>Source: Root.Target</li>
+        <li>+6 Max Jumps</li></ul></li>
+      <li><strong>Pop Amount Percentage:</strong><ul>
+        <li>Percentage: at least 0.2</li>
+        <li><strong>Where:</strong><ul>
+          <li>Is the same species as Target "rebellion species"</li></ul></li></ul></li></ul></li>
+    <li>Apply modifier <strong>"Spreading Turbulence"</strong> for 10 years, clear_on_owner_change: yes</li>
+    <li>Remember this as target <em>"join_revolt_planet"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>This cannot be permitted.</li>
+<li>We shall nip this in the bud.</li>
+</ol>
+
+<h2>Option 1 of 2: This cannot be permitted.</h2>
+
+<p>Button text key: <code>unrest.4000.A</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "join revolt planet" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><em>The following colonies will additionally join the revolt:</em></li>
+  <li><strong>Owned Planet List Tooltip:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has active modifier <strong>Spreading Turbulence</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: We shall nip this in the bud.</h2>
+
+<p>Button text key: <code>unrest.4000.B</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "join revolt planet" exists</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

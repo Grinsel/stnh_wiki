@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fluidic Parasites destroyed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2502.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fluidic Parasites destroyed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.2502</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.2502">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.2502</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Fluidic Parasites destroyed (text key <code>STH_undine_story.2502.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undinePlanetKiller</code> (<a href="https://www.stnewhorizons.org/pictures/undinePlanetKiller.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have defeated this latest infestation into our domain, we must remain vigilant for further attacks.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"undine_vanguard"</em> is set</li>
+<li><strong>FromFromFrom:</strong><ul>
+  <li>Fleet flag <em>"undine_critters_1"</em> is set OR Fleet flag <em>"undine_critters_2"</em> is set OR Fleet flag <em>"undine_critters_3"</em> is set</li></ul></li>
+<li><strong>FROM:</strong><ul>
+  <li>Country flag <em>"fluidic_critters"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>70:</strong></li>
+  <li><strong>30:</strong><ul>
+    <li>Set country flag <em>"fluidic_critters_stopped"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Our space is clean once again.</li>
+</ol>
+
+<h2>Option 1 of 1: Our space is clean once again.</h2>
+
+<p>Button text key: <code>STH_undine_story.2502.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>25:</strong><ul>
+    <li>Small Fixed Food Reward: <strong>yes</strong></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li>Small Fixed Minerals Reward: <strong>yes</strong></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li>Small Fixed Energy Reward: <strong>yes</strong></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li>Large Fixed Pergium Reward: <strong>yes</strong></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li>Large Fixed Water Reward: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_fleet_destroyed_perp</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fluidic_critters_stopped</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

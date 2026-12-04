@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Borg on [sth_first_contact_ship.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.79.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Borg on [sth_first_contact_ship.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.79</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.79">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.79</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> Borg on [sth_first_contact_ship.GetName] (text key <code>STH_borg_story.79.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgBattle2</code> (<a href="https://www.stnewhorizons.org/pictures/borgBattle2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have lost contact with the engineering deck, communications, internal sensors, everything. The security chief was about to send a security team to investigate, it appears they knew their ship was doomed, and with shields down they transported over without being detected. They'll assimilate the [sth_first_contact_ship.GetName], and then ...Earth. The crew are quickly able to lockdown the main computer before main power goes offline. Should the team confront the Borg or lockdown engineering and attempt to hold the Borg back.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Send a team to confront the Borg.</li>
+<li>Hold position.</li>
+</ol>
+
+<h2>Option 1 of 2: Send a team to confront the Borg.</h2>
+
+<p>Button text key: <code>STH_borg_story.79.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"first_contact_confront"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.80.html">STH_borg_story.80</a> after 1 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>80:</strong><ul>
+      <li>Set country flag <em>"first_contact_borg_delayed"</em></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Set country flag <em>"first_contact_borg_adv"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.80.html">Borg on [sth_first_contact_ship.GetName]</a> (<code>STH_borg_story.80</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>first_contact_borg_adv</code>, <code>first_contact_borg_delayed</code>, <code>first_contact_confront</code></p>
+
+<h2>Option 2 of 2: Hold position.</h2>
+
+<p>Button text key: <code>STH_borg_story.79.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"first_contact_avoid"</em></li>
+<li>Set country flag <em>"first_contact_borg_adv"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.81.html">STH_borg_story.81</a> after 2 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.81.html">This is no time to argue about time</a> (<code>STH_borg_story.81</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>first_contact_avoid</code>, <code>first_contact_borg_adv</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.78.html">The voice of the collective</a> (<code>STH_borg_story.78</code>) - via option 1 "The Commander should remain.", option 2 "The Captain should remain."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.80.html">Borg on [sth_first_contact_ship.GetName]</a> (<code>STH_borg_story.80</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.81.html">This is no time to argue about time</a> (<code>STH_borg_story.81</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 43 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>); this event is at depth 13.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.73.html">They went back and assimilated Earth</a> (<code>STH_borg_story.73</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.112.html">Borg Invasion successful</a> (<code>STH_borg_story.112</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.107.html">First Contact Failed</a> (<code>STH_borg_story.107</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.102.html"><code>STH_borg_story.102</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.95.html">This far, no further!</a> (<code>STH_borg_story.95</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.91.html">Warp speed achieved</a> (<code>STH_borg_story.91</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.90.html">The flight of the Phoenix</a> (<code>STH_borg_story.90</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.89.html">The flight of the Phoenix</a> (<code>STH_borg_story.89</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.84.html">The Interplexing Beacon destroyed</a> (<code>STH_borg_story.84</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.83.html">The outer hull</a> (<code>STH_borg_story.83</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.82.html">The Borg advance</a> (<code>STH_borg_story.82</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.80.html">Borg on [sth_first_contact_ship.GetName]</a> (<code>STH_borg_story.80</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.79.html">Borg on [sth_first_contact_ship.GetName]</a> (<code>STH_borg_story.79</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>first_contact_avoid</code>, <code>first_contact_borg_adv</code>, <code>first_contact_borg_delayed</code>, <code>first_contact_confront</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

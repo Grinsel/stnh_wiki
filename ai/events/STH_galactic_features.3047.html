@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Distress Call from Observatory - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3047.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Distress Call from Observatory</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3047</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3047">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3047</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Distress Call from Observatory (text key <code>STH_galactic_features.3047.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_amargosa_observatory</code> (<a href="https://www.stnewhorizons.org/pictures/amargosa_observatory.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We are receiving a distress call from one of our Stellar Observatories which hosts a group of talented scientists working on stellar observations. It appears they are under attack from unknown forces. We should send them aid as soon as possible.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Are Story Events Allowed: <strong>yes</strong></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: more than 219</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Years passed: more than 69</li></ul></li></ul></li>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Country flag <em>"sth_generations_event_p2"</em> is set</li>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship size is <strong>Research Station</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1000</code></li>
+      <li><strong>The star system:</strong><ul>
+        <li>Star flag <em>"amargosa_system"</em> is set</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1000</code></li>
+      <li><strong>The star system:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Has Carrier Flag: Amargosa System Planet</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Set ship flag <em>"amargosa_observatory"</em></li>
+  <li>Remember this globally as target <em>"amargosa_observatory"</em></li>
+  <li><strong>The star system:</strong><ul>
+    <li>Set star flag <em>"amargosa_destination"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Tng Era: <strong>yes</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Legendary Leader</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: James T Kirk</li>
+    <li>Gender: Male</li>
+    <li>+65 Set Age</li>
+    <li>+4 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Ethic: Egalitarian</li>
+    <li>Custom Description: Born in Iowa, Earth to George and Winona Kirk, it didn't take long for James 'Jim' Kirk to take to space and make his mark, boldly going where no man had gone before.</li>
+    <li>Custom Catch Phrase: To boldly go where no man has gone before.</li>
+    <li>Background Planet: Event Target:EarthPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Legendary Admiral</li>
+      <li>Trait: Wizkid</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"jamesKirk"</em></li>
+      <li>Set leader flag <em>"sthero"</em></li>
+      <li>Set leader flag <em>"nexus_leader"</em></li>
+      <li>Change Leader Portrait: James T Kirk (Old)</li>
+      <li>Change Background Job: Starfleet Recruit</li>
+      <li><strong>Change Leader Birthday:</strong><ul>
+        <li>BIRTHDAY: 2233</li></ul></li></ul></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"nexus_leader"</em> is set</li></ul></li>
+    <li>Remember this globally as target <em>"leader_stuck_in_nexus"</em></li>
+    <li>Exile leader as: leader_stuck_in_nexus</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Attempt a rescue.</li>
+<li>Study the Nexus and leave the ships.</li>
+</ol>
+
+<h2>Option 1 of 2: Attempt a rescue.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3015.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Distress call from Stellar Research Station</li>
+  <li>Location: Event Target:Amargosa Observatory</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Study the Nexus and leave the ships.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3015.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3017.html">STH_galactic_features.3017</a> after 30 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3017.html">Star Explodes Unexpectedly</a> (<code>STH_galactic_features.3017</code>)</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3017.html">Star Explodes Unexpectedly</a> (<code>STH_galactic_features.3017</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3047.html">Distress Call from Observatory</a> (<code>STH_galactic_features.3047</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3047.html">Distress Call from Observatory</a> (<code>STH_galactic_features.3047</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3017.html">Star Explodes Unexpectedly</a> (<code>STH_galactic_features.3017</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3018.html">Another Star Explodes</a> (<code>STH_galactic_features.3018</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>amargosa_destination</code>, <code>amargosa_observatory</code>, <code>fixPortrait</code>, <code>jamesKirk</code>, <code>nexus_leader</code>, <code>sthero</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

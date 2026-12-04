@@ -61,7 +61,9 @@ python UPDATE_WIKI.py --only ai              # Nur /ai/-Klartext-Spiegel (Node-G
 ## KI-Klartext-Spiegel `/ai/` (Node)
 
 `update/ai/generate_ai_pages.mjs` erzeugt aus denselben `assets/*.json` und mit derselben
-Lesbar-Mach-Logik (`js/humanize.js`, `js/i18n.js`) einen Markdown-Spiegel fuer Chatbots:
+Lesbar-Mach-Logik (`js/humanize.js`, `js/i18n.js`) einen Klartext-Spiegel fuer Chatbots
+(schlichte statische HTML-Seiten mit echten Links, ohne JavaScript; intern als Markdown gebaut
+und beim Schreiben nach HTML gewandelt, seit 04.12.):
 `ai/` sowie `llms.txt`, `robots.txt`, `sitemap.xml` im Wiki-Root. Nur Englisch, Node 24,
 keine npm-Pakete. Details (Aufbau, Bereichs-Module, Pruefungen): `update/ai/README.md`,
 Plan: `PLAN_AI_ACCESS_2026-12.md`.

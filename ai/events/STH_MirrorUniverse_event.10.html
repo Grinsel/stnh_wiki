@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>An Unlikely Bargain - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>An Unlikely Bargain</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_event.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.html">Events &gt; STH_MirrorUniverse_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.10">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_event</code> (faction: mirror, category: misc, 98 events)</li>
+<li><strong>Title:</strong> An Unlikely Bargain (text key <code>STH_MirrorUniverse_event.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_tholian_captured</code> (<a href="https://www.stnewhorizons.org/pictures/tholian_captured.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetLeaderName] decided to offer the [tholian_assembly.GetSpeciesName] the chance to voluntarily divulge the location of the [tholian_assembly.GetSpeciesName] Base. The [tholian_assembly.GetSpeciesName] seemed unwilling to even entertain this notion at first, but then, miraculously, it seemed to have a change of mind and offered to reveal the base's location in exchange for the [tholian_assembly.GetSpeciesName]'s freedom.</p>
+
+<p>Although inclined to not trust the [tholian_assembly.GetSpeciesName], [Root.GetLeaderName] agreed that if the [tholian_assembly.GetSpeciesName] was telling the truth, then they would let it go. The [tholian_assembly.GetSpeciesName] then provided [Root.GetLeaderName] with the coordinates of the [tholian_assembly.GetSpeciesName] Base. As an extra precaution, [Root.GetLeaderName] then ordered that the [tholian_assembly.GetSpeciesName] be kept sedated to prevent escaping or warning its people that they were on their way.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Galaxy Size: Lore Milky Way Galaxy (mirror) Approx 3K+ Lore Star Systems 95+ Empires Mirror Universe Scenario A unique, scripted scenario: Experience the Mirror Universe alternative dimension, as played on a mirrored version of the 3K lore map. Your selected empire will automatically be converted into its mirror counterpart. Dev Note: Unlike the other Mirror Maps, this map does not reverse the star's coordinates.</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Ensure Tholian Exist: <strong>yes</strong></li>
+    <li><strong>Pick a random system:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Star flag <em>"tholianScoutLoc"</em> is set</li></ul></li>
+      <li>Remove star flag <em>"event_sealed"</em></li>
+      <li>Remove modifier <strong>"Sealed System"</strong></li></ul></li>
+    <li><strong>Random Galaxy Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Carrier Flag: TholianBaseLocPlanet</li></ul></li>
+      <li>Remember this globally as target <em>"tholianBaseLoc"</em></li></ul></li>
+    <li><strong>Create a new country:</strong><ul>
+      <li>Name: Tholian</li>
+      <li>Type: Faction</li>
+      <li>Species: Event Target:TholianSpecies</li>
+      <li>Name List: Tholian</li>
+      <li><strong>Flag:</strong><ul>
+        <li><strong>Icon:</strong><ul>
+          <li>Category: Trek</li>
+          <li>File: Tholian.Dds</li></ul></li>
+        <li><strong>Background:</strong><ul>
+          <li>Category: Backgrounds</li>
+          <li>File: 00 Solid.Dds</li></ul></li>
+        <li><strong>Colors:</strong><ul>
+          <li>green</li>
+          <li>green</li>
+          <li>null</li>
+          <li>null</li></ul></li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set Graphical Culture: Tholian 01</li>
+        <li>Remember this globally as target <em>"tholianBaseFaction"</em></li>
+        <li>Set country flag <em>"tholian_base_faction"</em></li>
+        <li>Set country flag <em>"sth_event_country"</em></li></ul></li></ul></li>
+    <li><strong>Target "tholianBaseFaction":</strong><ul>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Commander</li>
+        <li>Species: Event Target:TholianSpecies</li>
+        <li>Name:</li>
+        <li>+1 Skill</li></ul></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li>Name: Tholian Defence Fleet</li></ul></li>
+      <li><strong>The newly created fleet:</strong><ul>
+        <li>Transfer ownership to: Target "tholianBaseFaction"</li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Tholian Attack Ship</li>
+          <li>Graphical Culture: Tholian 01</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Tholian Attack Ship</li>
+          <li>Graphical Culture: Tholian 01</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Tholian Attack Ship</li>
+          <li>Graphical Culture: Tholian 01</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Tholian Attack Ship</li>
+          <li>Graphical Culture: Tholian 01</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Tholian Attack Ship</li>
+          <li>Graphical Culture: Tholian 01</li>
+          <li>Prefix: <strong>no</strong></li></ul></li>
+        <li>Assign leader: last_created_leader</li>
+        <li>Set Location: Event Target:TholianBaseLoc</li>
+        <li>Set Fleet Stance: Aggressive</li>
+        <li>Set Aggro Range Measure From: Self</li>
+        <li>+150 Set Aggro Range</li>
+        <li><strong>Queue Actions:</strong><ul>
+          <li><strong>Repeat:</strong><ul>
+            <li><strong>Find Closest Planet:</strong><ul>
+              <li><strong>Trigger:</strong><ul>
+                <li>Id: Tholian.1.Trigger.6</li>
+                <li>Is the same as Target "tholianBaseLoc"</li></ul></li>
+              <li><strong>Found Planet:</strong><ul>
+                <li>Orbit Planet: THIS</li>
+                <li><strong>Wait:</strong><ul>
+                  <li>+20 Duration</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li>Name: Tholian Base</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: Target "tholianBaseFaction"</li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name: Tholian Base</li>
+            <li>Design: Tholian Base</li>
+            <li>Graphical Culture: Pirate 01</li>
+            <li>Prefix: <strong>no</strong></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Set ship flag <em>"tholianBaseStation"</em></li>
+              <li>+0.2 Set Disable At Health</li></ul></li></ul></li>
+          <li>Set Location: Event Target:TholianBaseLoc</li>
+          <li>Remember this as target <em>"tholianBasePos"</em></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Pick a random owned planet:</strong><ul>
+      <li><strong>Spawn System:</strong><ul>
+        <li>Min Distance: at least 25</li>
+        <li>Max Distance: at most 30</li>
+        <li>Initializer: Tholian Base System Event Spawn</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Set course for the base!</li>
+</ol>
+
+<h2>Option 1 of 1: Set course for the base!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.10.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Capture Starship</li>
+    <li>Location: Event Target:TholianBasePos</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.9.html">Interrogation</a> (<code>STH_MirrorUniverse_event.9</code>) - via option 1 "Try to make a deal..."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 24 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.7</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.7</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.html">New Intelligence</a> (<code>STH_MirrorUniverse_event.35</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.13.html">Shattered</a> (<code>STH_MirrorUniverse_event.13</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.9.html">Interrogation</a> (<code>STH_MirrorUniverse_event.9</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.10.html">An Unlikely Bargain</a> (<code>STH_MirrorUniverse_event.10</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_event_country</code>, <code>tholian_base_faction</code>, <code>tholianBaseStation</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

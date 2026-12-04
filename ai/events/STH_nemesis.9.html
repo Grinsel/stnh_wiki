@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Under attack from Reman Forces - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_nemesis.9.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Under attack from Reman Forces</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_nemesis.9</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.html">Events &gt; STH_nemesis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&amp;selectedEvent=STH_nemesis.9">https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&amp;selectedEvent=STH_nemesis.9</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_nemesis</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Under attack from Reman Forces (text key <code>STH_nemesis.9.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_reman1</code> (<a href="https://www.stnewhorizons.org/pictures/reman1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_nemesis_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The audacity of those Reman traitors knows no bounds, it appears they have managed to secure a number of attack ships from various sources and have launched an attack on our capital system. Whilst it appears only a very small section of the Reman population has dared to join in on this attack, we must not let this threat to our authority go unpunished.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Remus</li></ul></li></ul></li>
+  <li>Remember this as target <em>"remus_location"</em></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: Reman Rebel Fleet</li>
+  <li><strong>Settings:</strong><ul>
+    <li>Can Upgrade: <strong>no</strong></li>
+    <li>Can Disband: <strong>no</strong></li>
+    <li>Can Change Composition: <strong>no</strong></li>
+    <li>Can Change Leader: <strong>no</strong></li>
+    <li>Uses Naval Capacity: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: Target "romulan star empire"</li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name: IRW Scimitar</li>
+    <li>Random Existing Design: Scimitar</li>
+    <li>Graphical Culture: Romulan</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name: IRW Scthe</li>
+    <li>Random Existing Design: Scimitar</li>
+    <li>Graphical Culture: Romulan</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name: IRW Slazeth</li>
+    <li>Random Existing Design: Scimitar</li>
+    <li>Graphical Culture: Romulan</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li>Transfer ownership to: Target "reman uprising country 1"</li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:remus_location</li>
+    <li>+100 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Assign leader: Target "reman rebel leader"</li>
+  <li>Set Fleet Stance: Aggressive</li>
+  <li>+500 Set Aggro Range</li>
+  <li>Set Aggro Range Measure From: Self</li>
+  <li>Set fleet flag <em>"reman_rebel_leadership"</em></li>
+  <li><strong>Queue Actions:</strong><ul>
+    <li>Orbit Planet: Event Target:Romulan Star Empire.Capital Scope</li>
+    <li>+0 Wait</li></ul></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: Reman Rebel Attack Fleet</li>
+  <li><strong>Settings:</strong><ul>
+    <li>Can Upgrade: <strong>no</strong></li>
+    <li>Can Disband: <strong>no</strong></li>
+    <li>Can Change Composition: <strong>no</strong></li>
+    <li>Can Change Leader: <strong>no</strong></li>
+    <li>Uses Naval Capacity: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Transfer ownership to: Target "romulan star empire"</li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Battleship</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Battleship</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Battleship</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Battleship</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Bird-of-Prey III</li>
+    <li>Graphical Culture: Romulan</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Bird-of-Prey III</li>
+    <li>Graphical Culture: Romulan</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Bird-of-Prey III</li>
+    <li>Graphical Culture: Romulan</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Bird-of-Prey III</li>
+    <li>Graphical Culture: Romulan</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Bird-of-Prey III</li>
+    <li>Graphical Culture: Romulan</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Random Existing Design: Bird-of-Prey III</li>
+    <li>Graphical Culture: Romulan</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Cruiser</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Cruiser</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Cruiser</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Cruiser</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Cruiser</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Cruiser</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Cruiser</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Cruiser</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Cruiser</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Cruiser</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Cruiser</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Destroyer</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Destroyer</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Destroyer</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Destroyer</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li><strong>Create a new ship:</strong><ul>
+    <li>Name:</li>
+    <li>Design: Reman Destroyer</li>
+    <li>Graphical Culture: Reman 01</li>
+    <li>Prefix: <strong>yes</strong></li></ul></li>
+  <li>Transfer ownership to: Target "reman uprising country 1"</li>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:remus_location</li>
+    <li>+100 Distance</li>
+    <li>Angle:</li></ul></li>
+  <li>Set Fleet Stance: Aggressive</li>
+  <li>+500 Set Aggro Range</li>
+  <li>Set Aggro Range Measure From: Self</li>
+  <li>Set fleet flag <em>"reman_rebel_fleet_1"</em></li>
+  <li><strong>Queue Actions:</strong><ul>
+    <li>Orbit Planet: Event Target:Romulan Star Empire.Capital Scope</li>
+    <li>+0 Wait</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Destroy those ships.</li>
+</ol>
+
+<h2>Option 1 of 1: Destroy those ships.</h2>
+
+<p>Button text key: <code>STH_nemesis.9.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"reman_uprising_country_1"</em> is set</li></ul></li>
+  <li>Establish Communications No Message: Event Target:Romulan Star Empire</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"romulan_star_empire"</em> is set</li></ul></li>
+  <li>Gain 70 intel on Target "reman uprising country 1"</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.7.html">A demand from the Reman Free State</a> (<code>STH_nemesis.7</code>) - via option 1 "Demand?! Suffer the wrath of a Romulan disruptor.", option 2 "Return to work Reman or your people will suffer."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.20.html">The Reman Question</a> (<code>STH_nemesis.20</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.30.html">The Reman Problem</a> (<code>STH_nemesis.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.3.html">Reman equal status granted</a> (<code>STH_nemesis.3</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.7.html">A demand from the Reman Free State</a> (<code>STH_nemesis.7</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.9.html">Under attack from Reman Forces</a> (<code>STH_nemesis.9</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>reman_rebel_fleet_1</code>, <code>reman_rebel_leadership</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

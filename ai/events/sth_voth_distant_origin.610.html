@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Silence of the Archives - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Silence of the Archives</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_voth_distant_origin.610</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.html">Events &gt; sth_voth_distant_origin</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.610">https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.610</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_voth_distant_origin</code> (faction: generic, category: misc, 41 events)</li>
+<li><strong>Title:</strong> The Silence of the Archives (text key <code>sth_voth_distant_origin.610.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_voth_origin</code> (<a href="https://www.stnewhorizons.org/pictures/voth_origin.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_voth_distant_origin_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Researchers, archivists, navigators, and expedition officers are being ordered to surrender every surviving record. Some comply with relief. Some protest in private. Some quietly attempt to preserve fragments of what was found before the silence hardens into law.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Voth Distant Origin Country: <strong>yes</strong></li>
+<li>Country flag <em>"sth_voth_path_doctrine_eternal"</em> is set</li>
+<li>Country flag <em>"sth_voth_doctrine_arc_started"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_doctrine_eternal_completed"</em> is set</li>
+<li>Country flag <em>"sth_voth_distant_origin_evidence_sealed"</em> is set OR Country flag <em>"sth_voth_origin_recast_as_doctrine"</em> is set OR Country flag <em>"sth_voth_origin_heretics_discredited"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_distant_origin_archives_purged"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_distant_origin_archives_sealed"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_distant_origin_classified_copy"</em> is set</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Purge the evidence.</li>
+<li>Seal away the evidence.</li>
+<li>Let loyal scholars preserve a classified copy.</li>
+</ol>
+
+<h2>Option 1 of 3: Purge the evidence.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.610.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove modifier <strong>"Archives Purged"</strong></li>
+<li>Remove modifier <strong>"Archived Sealed"</strong></li>
+<li>Remove modifier <strong>"Classified Origin Copy"</strong></li>
+<li>Set country flag <em>"sth_voth_distant_origin_archives_purged"</em></li>
+<li>Apply modifier <strong>"Archives Purged"</strong> for 3600 days</li>
+<li>Gain Unity +250</li>
+<li>Set variable <em>"sth_voth_doctrine_pressure"</em> = 1</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.620.html">sth_voth_distant_origin.620</a> after 240 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.620.html">A Stable Lie</a> (<code>sth_voth_distant_origin.620</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_distant_origin_archives_purged</code></p>
+
+<h2>Option 2 of 3: Seal away the evidence.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.610.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove modifier <strong>"Archives Purged"</strong></li>
+<li>Remove modifier <strong>"Archived Sealed"</strong></li>
+<li>Remove modifier <strong>"Classified Origin Copy"</strong></li>
+<li>Set country flag <em>"sth_voth_distant_origin_archives_sealed"</em></li>
+<li>Apply modifier <strong>"Archived Sealed"</strong> for 3600 days</li>
+<li>Gain Unity +175</li>
+<li>Set variable <em>"sth_voth_doctrine_pressure"</em> = 1</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.620.html">sth_voth_distant_origin.620</a> after 240 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.620.html">A Stable Lie</a> (<code>sth_voth_distant_origin.620</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_distant_origin_archives_sealed</code></p>
+
+<h2>Option 3 of 3: Let loyal scholars preserve a classified copy.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.610.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove modifier <strong>"Archives Purged"</strong></li>
+<li>Remove modifier <strong>"Archived Sealed"</strong></li>
+<li>Remove modifier <strong>"Classified Origin Copy"</strong></li>
+<li>Set country flag <em>"sth_voth_distant_origin_classified_copy"</em></li>
+<li>Apply modifier <strong>"Classified Origin Copy"</strong> for 3600 days</li>
+<li>Gain Unity +100, Society Research +200</li>
+<li>Set variable <em>"sth_voth_doctrine_pressure"</em> = 1</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.620.html">sth_voth_distant_origin.620</a> after 240 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.620.html">A Stable Lie</a> (<code>sth_voth_distant_origin.620</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_distant_origin_classified_copy</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.600.html">Doctrine Eternal</a> (<code>sth_voth_distant_origin.600</code>) - via option 1 "Seal away the evidence.", option 2 "Rewrite the truth.", option 3 "Discredit the heretics."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.620.html">A Stable Lie</a> (<code>sth_voth_distant_origin.620</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.600.html">Doctrine Eternal</a> (<code>sth_voth_distant_origin.600</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.600.html">Doctrine Eternal</a> (<code>sth_voth_distant_origin.600</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.html">The Silence of the Archives</a> (<code>sth_voth_distant_origin.610</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.620.html">A Stable Lie</a> (<code>sth_voth_distant_origin.620</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.621.html">The Voth Withdraw</a> (<code>sth_voth_distant_origin.621</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_voth_distant_origin_archives_purged</code>, <code>sth_voth_distant_origin_archives_sealed</code>, <code>sth_voth_distant_origin_classified_copy</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

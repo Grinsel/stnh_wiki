@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The End is the Beginning - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.102.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The End is the Beginning</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.102</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.102">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.102</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> The End is the Beginning (text key <code>STH_synthetics.102.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_sirenaCrew</code> (<a href="https://www.stnewhorizons.org/pictures/sirenaCrew.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>With their mission complete [la_sirena_crew_leader.GetName] and the crew of La Sirena can return to active duty knowing that they took part in an adventure that could have defined the future of a new species.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"la_sirena_crew_leader"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"la_sirena_crew_leader"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"hughBorg"</em> is set</li></ul></li>
+  <li>Exile leader as: hughBorg_exile</li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"sevenofnine"</em> is set</li></ul></li>
+  <li>Exile leader as: seven_exile</li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"freecloudBattle_fenris"</em> is set</li></ul></li>
+  <li>Delete Fleet: This</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"raffaelamusiker"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.304.html">STH_synthetics.304</a> after 2 days</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_crew_scientist_1"</em> is set</li>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Bruce Maddox</li>
+    <li>Gender: Male</li>
+    <li>+55 Set Age</li>
+    <li>+3 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Doctor</li>
+      <li>Trait: Expertise: Synthetics</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"brucemaddox"</em></li>
+      <li>Set leader flag <em>"brucemaddox"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: Dr Maddox</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_crew_ashaDahj_alive"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Assign leader: Target "dahjAsha exiled"</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_crew_ashaDahj_alive"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Name: Dahj Asha</li>
+    <li>Species: Event Target:Organic Android</li>
+    <li>Gender: Female</li>
+    <li>+3 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Spark of Genius</li>
+      <li>Trait: Doctor</li>
+      <li>Trait: Synaptic Processors</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Change Leader Portrait: CharDahjAsha</li>
+      <li>Set leader flag <em>"dahjAsha"</em></li>
+      <li>Hero Recruit Message: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"leader_dahjasha"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_crew_ashaSoji_alive"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Name: Soji Asha</li>
+    <li>Species: Event Target:Organic Android</li>
+    <li>Gender: Female</li>
+    <li>+3 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Spark of Genius</li>
+      <li>Trait: Heroic Engineer</li>
+      <li>Trait: Synaptic Processors</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Change Leader Portrait: CharSojiAsha</li>
+      <li>Set leader flag <em>"sojiAsha"</em></li>
+      <li>Hero Recruit Message: <strong>no</strong></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"leader_sojiasha"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"fenris_leader_seven"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.33.html">STH_hero_leader.33</a> after 1 days</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"fenris_leader_hugh"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Hugh</li>
+    <li>Gender: Male</li>
+    <li>+40 Set Age</li>
+    <li>+3 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Ex-Borg</li>
+      <li>Trait: Diplomat</li>
+      <li>Trait: Intellectual</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"hughBorg"</em></li>
+      <li>Change Leader Portrait: HughBorg</li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"leader_hughBorg"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Every Controlled Fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"freecloudBattle_fenris"</em> is set</li></ul></li>
+  <li>Delete Fleet: THIS</li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.56.html">Day of Annihilation</a> (<code>STH_synthetics.56</code>) - via option 1 "We must prevail."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">The End is the Beginning</a> (<code>STH_synthetics.103</code>) - via option 1 "Understood."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.33.html">Career decision to be made</a> (<code>STH_hero_leader.33</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.304.html">The Star Gazer</a> (<code>STH_synthetics.304</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 41 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/theFederation.117.html">Time to join the Federation</a> (<code>theFederation.117</code>); this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/theFederation.117.html">Time to join the Federation</a> (<code>theFederation.117</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/theFederation.119.html">[From.GetName] Rejects the [Root.GetName]</a> (<code>theFederation.119</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1170.html">Time to join the Federation</a> (<code>theFederation.1170</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1171.html">[From.GetName] Joins the [Root.GetName]</a> (<code>theFederation.1171</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_observation.600.html">Federation Membership</a> (<code>STH_observation.600</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1010.html">The United Federation of Planets</a> (<code>theFederation.1010</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.55.html">The revolution ends</a> (<code>STH_synthetics.55</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">The End is the Beginning</a> (<code>STH_synthetics.103</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.102.html">The End is the Beginning</a> (<code>STH_synthetics.102</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>brucemaddox</code>, <code>dahjAsha</code>, <code>fixPortrait</code>, <code>hughBorg</code>, <code>sojiAsha</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Career decision to be made - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.23.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Career decision to be made</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_leader_tng.23</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader-tng.html">Events &gt; STH_hero_leader_tng</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&amp;selectedEvent=STH_hero_leader_tng.23">https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&amp;selectedEvent=STH_hero_leader_tng.23</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_leader_tng</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> Career decision to be made (text key <code>STH_hero_leader.23.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_captainPicardDay1</code> (<a href="https://www.stnewhorizons.org/pictures/captainPicardDay1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tng_scenario_hero_leader_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Jean-Luc Picard caused a stir in rural France when he left his family's vineyard to join Starfleet Academy, he became one of the most successful cadets in his class becoming an expert in archeology and command. Picard served on a number of prominent ships before taking the initiative during a crisis on the USS Stargazer and saving the lives of the crew with the now famous 'Picard Manoverver'. Should Picard become a heroic Scientist capable of commanding a Flagship or a heroic Admiral?</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "STH_hero_leader_tng.23 - Picard Choice"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Heroic Scientist</li>
+<li>Heroic Admiral</li>
+</ol>
+
+<h2>Option 1 of 2: Heroic Scientist</h2>
+
+<p>Button text key: <code>sth_heroic_scientist</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Scientist</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: Jean-Luc Picard</li>
+  <li>Gender: Male</li>
+  <li>+20 Set Age</li>
+  <li>+2 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Background Ethic: Egalitarian</li>
+  <li>Custom Description: Jean-Luc Picard is a celebrated Starfleet officer, archaeologist, writer, historian, diplomat, and philanthropist, born on Earth, in France. He left the family vineyard to make his name amongst the stars.</li>
+  <li>Custom Catch Phrase: Make it so!</li>
+  <li>Background Planet: Event Target:EarthPlanet</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Loyal Leader</li>
+    <li>Trait: Elite Admiral</li>
+    <li>Trait: Archaeologist</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Change Background Job: Starfleet Captain</li>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"fixPortrait"</em></li>
+    <li>Set leader flag <em>"jeanlucPicard"</em></li>
+    <li>Set leader flag <em>"sthero"</em></li>
+    <li>Change Leader Portrait: Picard / Shinzon</li>
+    <li>Hero Recruit Message: <strong>yes</strong></li>
+    <li><strong>Change Leader Birthday2:</strong><ul>
+      <li>BIRTHDAY: 2305</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fixPortrait</code>, <code>jeanlucPicard</code>, <code>sthero</code></p>
+
+<h2>Option 2 of 2: Heroic Admiral</h2>
+
+<p>Button text key: <code>sth_heroic_admiral</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: Jean-Luc Picard</li>
+  <li>Gender: Male</li>
+  <li>+20 Set Age</li>
+  <li>+2 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Background Ethic: Egalitarian</li>
+  <li>Custom Description: Jean-Luc Picard is a celebrated Starfleet officer, archaeologist, writer, historian, diplomat, and philanthropist, born on Earth, in France. He left the family vineyard to make his name amongst the stars.</li>
+  <li>Custom Catch Phrase: Make it so!</li>
+  <li>Background Planet: Event Target:EarthPlanet</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Fleet Logistician</li>
+    <li>Trait: Loyal Leader</li>
+    <li>Trait: Elite Admiral</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Change Background Job: Starfleet Captain</li>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"fixPortrait"</em></li>
+    <li>Set leader flag <em>"jeanlucPicard"</em></li>
+    <li>Set leader flag <em>"sthero"</em></li>
+    <li>Change Leader Portrait: Picard / Shinzon</li>
+    <li>Hero Recruit Message: <strong>yes</strong></li>
+    <li><strong>Change Leader Birthday2:</strong><ul>
+      <li>BIRTHDAY: 2305</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fixPortrait</code>, <code>jeanlucPicard</code>, <code>sthero</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.html"><code>STH_hero_leader_tng.10</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 55 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.html"><code>STH_hero_leader.10</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.102.html">Mysterious Signal Detected</a> (<code>STH_cause_effect.102</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.html"><code>STH_hero_leader_tng.10</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.23.html">Career decision to be made</a> (<code>STH_hero_leader_tng.23</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fixPortrait</code>, <code>jeanlucPicard</code>, <code>sthero</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Tribbles loose on [kdf_tribble_ship.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tribbles.26.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Tribbles loose on [kdf_tribble_ship.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tribbles.26</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tribbles.html">Events &gt; STH_tribbles</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&amp;selectedEvent=STH_tribbles.26">https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&amp;selectedEvent=STH_tribbles.26</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tribbles</code> (faction: generic, category: anomaly, 17 events)</li>
+<li><strong>Title:</strong> Tribbles loose on [kdf_tribble_ship.GetName] (text key <code>STH_tribbles.26.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_tribbleExperiment</code> (<a href="https://www.stnewhorizons.org/pictures/tribbleExperiment.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_TroubleWithTribbles.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A great dishonour has befallen [kdf_klingon_tribble_leader.GetName] and the crew of [kdf_tribble_ship.GetName], a handful of Tribbles managed to get onboard the ship, within the hour there were thousands of Tribbles squeaking their way across the ship. The name of the [kdf_tribble_ship.GetName] will be laughed in the great halls of Qo'noS. The best [kdf_klingon_tribble_leader.GetName] can hope for is the swift removal of these beasts from the ship.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>+0.25 Reduce Hp Percent</li>
+<li>Remember this as target <em>"kdf_tribble_ship"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>The leader exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li><strong>Set Timed Leader Flag:</strong><ul>
+      <li>Flag: Tribble Dishonour</li>
+      <li><code>days = 10</code></li></ul></li>
+    <li>Remember this as target <em>"kdf_klingon_tribble_leader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>The dishonour.</li>
+</ol>
+
+<h2>Option 1 of 1: The dishonour.</h2>
+
+<p>Button text key: <code>STH_tribbles.26.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Influence -10</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>60:</strong></li>
+      <li><strong>40:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.27.html">STH_tribbles.27</a> after 5 days</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.27.html">The Klingon and the Tribble</a> (<code>STH_tribbles.27</code>)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.27.html">The Klingon and the Tribble</a> (<code>STH_tribbles.27</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.26.html">Tribbles loose on [kdf_tribble_ship.GetName]</a> (<code>STH_tribbles.26</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.26.html">Tribbles loose on [kdf_tribble_ship.GetName]</a> (<code>STH_tribbles.26</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.27.html">The Klingon and the Tribble</a> (<code>STH_tribbles.27</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.28.html">Death by Tribble</a> (<code>STH_tribbles.28</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>tribble_dishonour</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

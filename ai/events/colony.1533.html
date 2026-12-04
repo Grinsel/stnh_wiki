@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Mharin Kharin: A New Beginning - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/colony.1533.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Mharin Kharin: A New Beginning</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>colony.1533</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/colony.html">Events &gt; colony</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=colony&amp;selectedEvent=colony.1533">https://www.stnewhorizons.org/events.html?namespace=colony&amp;selectedEvent=colony.1533</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>colony</code> (faction: generic, category: colony, 16 events)</li>
+<li><strong>Title:</strong> Mharin Kharin: A New Beginning (text key <code>colony.1533.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_landing_ship</code> (<a href="https://www.stnewhorizons.org/pictures/landing_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>colony_events_2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A planetary surveillance team reports that the toxic miasma that enveloped a planet two years ago and led to the destruction of our colony has lifted. The planet is different now, changed into a desert world after the violent blooming of Mharin Kharin and the atmosphere becoming saturated with pollen.</p>
+
+<p>It will take more than these two years for the [Root.Owner.GetName] to forget the tragic fate of those who lived there, but the planet itself is no longer actively hostile to sapient life.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Global flag <em>"pheromonefrenzy_global"</em> is set</li>
+<li><strong>The source:</strong><ul>
+  <li>Planet class is <strong>Class N (Hot Reducing)</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remove planet flag <em>"pheromonefrenzy_reviving"</em></li>
+  <li>Remove planet flag <em>"colony_event"</em></li>
+  <li>Remove planet flag <em>"pheromone_planet"</em></li>
+  <li>Change Pc: Class M-H (Torrid)</li></ul></li>
+<li>Set global flag <em>"pheromonefrenzy_done_global"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>I see...</li>
+</ol>
+
+<h2>Option 1 of 1: I see...</h2>
+
+<p>Button text key: <code>colony.1533.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Your former colony has changed into a desert planet, and can be colonized with the right technology.</em> (key <code>pheromonefrenzy.revived.tooltip</code>)</p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>pheromonefrenzy_done_global</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

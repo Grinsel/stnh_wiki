@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Rebuild the Abronath - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_abronath.101.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Rebuild the Abronath</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_abronath.101</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-abronath.html">Events &gt; STH_abronath</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_abronath&amp;selectedEvent=STH_abronath.101">https://www.stnewhorizons.org/events.html?namespace=STH_abronath&amp;selectedEvent=STH_abronath.101</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_abronath</code> (faction: generic, category: misc, 31 events)</li>
+<li><strong>Title:</strong> Rebuild the Abronath (text key <code>STH_abronath.101.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_abronath_arming</code> (<a href="https://www.stnewhorizons.org/pictures/abronath_arming.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_abronath_event.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our archaeologists and scientists are working together to piece together the mysteries of the Abronath. Due to the dangers involved, a quarantined site has been made ready for the reconstruction project of the Abronath on [Root.Capital.GetName].</p>
+
+<p>Unlocking the full potential of the Abronath may take many years.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Give me regular updates.</li>
+<li>Destroy the Abronath and learn what we can.</li>
+</ol>
+
+<h2>Option 1 of 2: Give me regular updates.</h2>
+
+<p>Button text key: <code>STH_abronath.101.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.110.html">STH_abronath.110</a> after 350 days</li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the capital world</li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Abronath Construction</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.110.html">The Abronath</a> (<code>STH_abronath.110</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Destroy the Abronath and learn what we can.</h2>
+
+<p>Button text key: <code>STH_abronath.101.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove Relic: Inner Abronath Piece</li>
+<li>Remove Relic: Middle Abronath Piece</li>
+<li>Remove Relic: Outer Abronath Piece</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.110.html">The Abronath</a> (<code>STH_abronath.110</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.101.html">Rebuild the Abronath</a> (<code>STH_abronath.101</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.101.html">Rebuild the Abronath</a> (<code>STH_abronath.101</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.110.html">The Abronath</a> (<code>STH_abronath.110</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.111.html">The Abronath</a> (<code>STH_abronath.111</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.112.html">The Abronath</a> (<code>STH_abronath.112</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.113.html">The Abronath</a> (<code>STH_abronath.113</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Commandeered Fleet Arrives. - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/enclave.290.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Commandeered Fleet Arrives.</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>enclave.290</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/enclave.html">Events &gt; enclave</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.290">https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.290</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>enclave</code> (faction: generic, category: misc, 68 events)</li>
+<li><strong>Title:</strong> Commandeered Fleet Arrives. (text key <code>enclave.290.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_mercenary_fleet</code> (<a href="https://www.stnewhorizons.org/pictures/mercenary_fleet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>overlord_enclaves_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Mercenary Fleet that we commandeered from our enclave is awaiting orders.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Count Owned Leader:</strong><ul>
+      <li><code>count = 0</code></li>
+      <li><strong>Where:</strong><ul>
+        <li>Is Stnh Commander: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Species: Event Target:Mercenary Enclave Species</li>
+      <li>Name:</li>
+      <li>+3 Skill</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Mercenary Warrior</li></ul></li></ul></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+    <li>Remember this as target <em>"mercenary_admiral"</em></li></ul></li>
+  <li><strong>Ordered Controlled Fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Is Leased: <strong>no</strong></li></ul></li>
+    <li>+0 Position</li>
+    <li>Order By: Trigger:Fleet Power</li>
+    <li>Remember this as target <em>"mercenary_fleet"</em></li>
+    <li>Assign leader: Target "mercenary admiral"</li></ul></li>
+  <li>Remove country flag <em>"fleet_commandeered"</em></li>
+  <li><strong>Target "mercenary fleet":</strong><ul>
+    <li><strong>Give Fleet:</strong><ul>
+      <li>Controller: Root</li>
+      <li><code>days = 3600</code></li></ul></li>
+    <li><strong>Set Timed Fleet Flag:</strong><ul>
+      <li>Flag: Fleet On Loan</li>
+      <li><em>@root = true</em></li>
+      <li><code>days = 3600</code></li></ul></li></ul></li></ul></li>
+<li>Set country flag <em>"mercenary_enclave_rented_fleet"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.289.html"><code>enclave.289</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 36 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_start.14.html"><code>sth_start.14</code></a>; this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_start.14.html"><code>sth_start.14</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.2.html">Mercenary Enclave Foundation</a> (<code>enclave.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/enclave.21.html"><code>enclave.21</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/enclave.285.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.285</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/enclave.289.html"><code>enclave.289</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/enclave.290.html">Commandeered Fleet Arrives.</a> (<code>enclave.290</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fleet_on_loan</code>, <code>mercenary_enclave_rented_fleet</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

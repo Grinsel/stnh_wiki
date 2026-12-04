@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Imperfect Thinking - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Imperfect Thinking</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.1">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> Imperfect Thinking (text key <code>STH_borg_story.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgUnicomplex1</code> (<a href="https://www.stnewhorizons.org/pictures/borgUnicomplex1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As the [Root.GetName] has grown, so too has the capacity and necessity for elements of the Collective to operate in relative isolation.</p>
+
+<p>This isolation is necessary to prevent recurrent decision loops and feedback paths that would otherwise emerge due to the finite speed of transwarp communications... but it comes with inherent risks to the cohesion of the Collective.</p>
+
+<p>Self monitoring nodes within [Root.Capital.GetName] have alerted the discovery of a potentially catastrophic ethos/identity fragmentation path building across a number of secondary nodes. The effort to repair these nodes is substantial, but could prevent a fracturing of the Collective itself.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"the_borg_collective"</em> is set</li>
+<li>Is at peace</li>
+<li><strong>Not:</strong> Country flag <em>"recent_civil_war"</em> is set</li>
+<li><strong>Not:</strong> Global flag <em>"borg_invasion_ongoing"</em> is set</li>
+<li>Owned planets: more than 10</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>no</strong></li>
+    <li>Years passed: more than 125</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>yes</strong></li>
+    <li>Years passed: more than 75</li></ul></li></ul></li>
+<li>Used Naval Capacity Percent: more than 0.5</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"recent_civil_war"</em> (50000 days)</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Expend maximum resources.</li>
+<li>Expend sufficient resources.</li>
+<li>Expend minimal resources.</li>
+</ol>
+
+<h2>Option 1 of 3: Expend maximum resources.</h2>
+
+<p>Button text key: <code>STH_borg_story.1.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Unity: Amount: at least 4000</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -4000</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>25:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.5.html">STH_borg_story.5</a> after 180 days (random delay up to 20 days)</li></ul></li>
+    <li><strong>65:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.2.html">STH_borg_story.2</a> after 180 days (random delay up to 20 days)</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.3.html">STH_borg_story.3</a> after 180 days (random delay up to 20 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 80</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.2.html">Imperfect Thinking</a> (<code>STH_borg_story.2</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.3.html">Imperfect Thinking</a> (<code>STH_borg_story.3</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.5.html">Imperfect Thinking</a> (<code>STH_borg_story.5</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Expend sufficient resources.</h2>
+
+<p>Button text key: <code>STH_borg_story.1.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Unity: Amount: at least 2000</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Massive Fixed Unity Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.5.html">STH_borg_story.5</a> after 180 days (random delay up to 20 days)</li></ul></li>
+    <li><strong>55:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.2.html">STH_borg_story.2</a> after 180 days (random delay up to 20 days)</li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.3.html">STH_borg_story.3</a> after 180 days (random delay up to 20 days)</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.4.html">STH_borg_story.4</a> after 180 days (random delay up to 20 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 50</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.2.html">Imperfect Thinking</a> (<code>STH_borg_story.2</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.3.html">Imperfect Thinking</a> (<code>STH_borg_story.3</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.4.html">Imperfect Thinking</a> (<code>STH_borg_story.4</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.5.html">Imperfect Thinking</a> (<code>STH_borg_story.5</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Expend minimal resources.</h2>
+
+<p>Button text key: <code>STH_borg_story.1.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>40:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.3.html">STH_borg_story.3</a> after 180 days (random delay up to 20 days)</li></ul></li>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.4.html">STH_borg_story.4</a> after 180 days (random delay up to 20 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.3.html">Imperfect Thinking</a> (<code>STH_borg_story.3</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.4.html">Imperfect Thinking</a> (<code>STH_borg_story.4</code>)</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_decade_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.2.html">Imperfect Thinking</a> (<code>STH_borg_story.2</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.3.html">Imperfect Thinking</a> (<code>STH_borg_story.3</code>) - from option 1, option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.4.html">Imperfect Thinking</a> (<code>STH_borg_story.4</code>) - from option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.5.html">Imperfect Thinking</a> (<code>STH_borg_story.5</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.1000.html">Imperfect Thinking</a> (<code>STH_borg_story.1000</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.1000.html">Imperfect Thinking</a> (<code>STH_borg_story.1000</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.2.html">Imperfect Thinking</a> (<code>STH_borg_story.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.3.html">Imperfect Thinking</a> (<code>STH_borg_story.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.4.html">Imperfect Thinking</a> (<code>STH_borg_story.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.5.html">Imperfect Thinking</a> (<code>STH_borg_story.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.6.html"><code>STH_borg_story.6</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.1.html">Imperfect Thinking</a> (<code>STH_borg_story.1</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_civil_war</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

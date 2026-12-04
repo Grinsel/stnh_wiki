@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Send a ship to prepare - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Send a ship to prepare</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition.html">Events &gt; STH_expedition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition&amp;selectedEvent=STH_expedition.2">https://www.stnewhorizons.org/events.html?namespace=STH_expedition&amp;selectedEvent=STH_expedition.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition</code> (faction: generic, category: misc, 31 events)</li>
+<li><strong>Title:</strong> Send a ship to prepare (text key <code>STH_expedition.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starMap</code> (<a href="https://www.stnewhorizons.org/pictures/starMap.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Command has identified a new three year mission, now is the time to send a ship and captain to the designated Starbase to pick up supplies and required equipment.</p>
+
+<p>The selected ship and leader will be unavailable for the duration of the three years, but will be provided with a unique opportunity to gain experience, rare bonuses and rewards for their service.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"sth_expedition_recalled"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"sth_expedition_delay"</em> (360 days)</li>
+<li><strong>Random Owned Starbase:</strong><ul>
+  <li>Remember this as target <em>"sth_expedition_start"</em></li></ul></li>
+</ul>
+
+<h2>Options (11)</h2>
+
+<ol>
+<li>Send a Scientist.</li>
+<li>Reject mission.</li>
+<li>Send a Hero (Level I).</li>
+<li>Send a Hero (Level II).</li>
+<li>Send a Hero (Level III).</li>
+<li>Send a Security Officer (Level I).</li>
+<li>Send a Security Officer (Level II).</li>
+<li>Send an Engineering Officer (Level II).</li>
+<li>Send an Engineering Officer (Level III).</li>
+<li>Send a Legendary Leader.</li>
+<li>End all Expeditions.</li>
+</ol>
+
+<h2>Option 1 of 11: Send a Scientist.</h2>
+
+<p>Button text key: <code>STH_expedition.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: A new 3 year mission awaits</li>
+  <li>Location: Event Target:Sth Expedition Start</li></ul></li>
+</ul>
+
+<h2>Option 2 of 11: Reject mission.</h2>
+
+<p>Button text key: <code>STH_expedition.2.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_expedition_reject"</em> (360 days)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_expedition_reject</code></p>
+
+<h2>Option 3 of 11: Send a Hero (Level I).</h2>
+
+<p>Button text key: <code>STH_expedition.2.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Stnh Commander: <strong>yes</strong></li>
+  <li>Has trait <strong>Hero</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The start of a new 3 year mission awaits</li>
+  <li>Location: Event Target:Sth Expedition Start</li></ul></li>
+</ul>
+
+<h2>Option 4 of 11: Send a Hero (Level II).</h2>
+
+<p>Button text key: <code>STH_expedition.2.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Stnh Commander: <strong>yes</strong></li>
+  <li>Has trait <strong>Elite Admiral</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The start of a new 3 year mission awaits</li>
+  <li>Location: Event Target:Sth Expedition Start</li></ul></li>
+</ul>
+
+<h2>Option 5 of 11: Send a Hero (Level III).</h2>
+
+<p>Button text key: <code>STH_expedition.2.g</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Stnh Commander: <strong>yes</strong></li>
+  <li>Has trait <strong>Legendary Admiral</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: A new 3 year mission awaits our military hero</li>
+  <li>Location: Event Target:Sth Expedition Start</li></ul></li>
+</ul>
+
+<h2>Option 6 of 11: Send a Security Officer (Level I).</h2>
+
+<p>Button text key: <code>STH_expedition.2.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Stnh Commander: <strong>yes</strong></li>
+  <li>Has trait <strong>Security Officer</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The start of a new 3 year mission awaits</li>
+  <li>Location: Event Target:Sth Expedition Start</li></ul></li>
+</ul>
+
+<h2>Option 7 of 11: Send a Security Officer (Level II).</h2>
+
+<p>Button text key: <code>STH_expedition.2.h</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Stnh Commander: <strong>yes</strong></li>
+  <li>Has trait <strong>Security Chief</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The start of a new 3 year mission awaits</li>
+  <li>Location: Event Target:Sth Expedition Start</li></ul></li>
+</ul>
+
+<h2>Option 8 of 11: Send an Engineering Officer (Level II).</h2>
+
+<p>Button text key: <code>STH_expedition.2.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Stnh Commander: <strong>yes</strong></li>
+  <li>Has trait <strong>Miracle Worker</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The start of a new 3 year mission awaits</li>
+  <li>Location: Event Target:Sth Expedition Start</li></ul></li>
+</ul>
+
+<h2>Option 9 of 11: Send an Engineering Officer (Level III).</h2>
+
+<p>Button text key: <code>STH_expedition.2.i</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Stnh Commander: <strong>yes</strong></li>
+  <li>Has trait <strong>Heroic Engineer</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The start of a new 3 year mission awaits</li>
+  <li>Location: Event Target:Sth Expedition Start</li></ul></li>
+</ul>
+
+<h2>Option 10 of 11: Send a Legendary Leader.</h2>
+
+<p>Button text key: <code>STH_expedition.2.J</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader Class: Legendary Leader</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The start of a new 3 year mission awaits</li>
+  <li>Location: Event Target:Sth Expedition Start</li></ul></li>
+</ul>
+
+<h2>Option 11 of 11: End all Expeditions.</h2>
+
+<p>Button text key: <code>STH_expedition.4.f</code></p>
+
+<p><strong>Tooltip:</strong> <em>All expeditions that are active will return home within the year.</em> (key <code>STH_expedition.4.f.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Expedition: To Boldly Go</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.5001.html">STH_expedition.5001</a> after 360 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition.5001.html">Recall Expeditions</a> (<code>STH_expedition.5001</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition.1.html">A new 3 year mission awaits</a> (<code>STH_expedition.1</code>) - via option 1 "Boldly go."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2000.html">Where no man has gone before</a> (<code>STH_expedition_4.2000</code>) - via option 5 "Flagships are not suitable for these missions."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition.5001.html">Recall Expeditions</a> (<code>STH_expedition.5001</code>) - from option 11</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.0.html"><code>STH_expedition.0</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.0.html"><code>STH_expedition.0</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.1.html">A new 3 year mission awaits</a> (<code>STH_expedition.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.2.html">Send a ship to prepare</a> (<code>STH_expedition.2</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.5001.html">Recall Expeditions</a> (<code>STH_expedition.5001</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.2000.html">Where no man has gone before</a> (<code>STH_expedition_4.2000</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.1001.html">Where no man has gone before</a> (<code>STH_expedition.1001</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.4.html">Where no man has gone before</a> (<code>STH_expedition.4</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition.5000.html"><code>STH_expedition.5000</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_expedition_delay</code>, <code>sth_expedition_reject</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

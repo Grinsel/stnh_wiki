@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Research Sabotaged! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.1030.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Research Sabotaged!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.1030</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.1030">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.1030</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Research Sabotaged! (text key <code>operation.1030.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_archaeologists_escaping</code> (<a href="https://www.stnewhorizons.org/pictures/archaeologists_escaping.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Our research networks have been compromised! An unknown infiltrator has upended many of our data libraries, stealing research for their own use and causing significant delays to our ongoing studies.</p>
+
+<p>Our teams were able to switch to backup systems quite rapidly, but this will slow their progress. It's estimated that months may pass before we're able to re-integrate our research &amp; development processes with the existing corpus.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is not a Gestalt Consciousness</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Our research networks have been compromised! An unknown entity has infiltrated our data media, stealing research for their own use and causing significant disruption to our ongoing studies.</p>
+
+<p>We were able to engage backup systems quite rapidly, but our progress from here will be slowed down. Months may pass before we're able to smoothly re-integrate research &amp; development with our existing research libraries.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a Gestalt Consciousness</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Apply modifier <strong>"Research Sabotaged"</strong> for 360 days</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Curses!</li>
+</ol>
+
+<h2>Option 1 of 1: Curses!</h2>
+
+<p>Button text key: <code>CURSES</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.1026.html">[fromfrom.target.GetAdj] Research Secured</a> (<code>operation.1026</code>) - via option 3 "Sabotage whatever we leave behind."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.1025.html"><code>operation.1025</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.1025.html"><code>operation.1025</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.1026.html">[fromfrom.target.GetAdj] Research Secured</a> (<code>operation.1026</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/operation.1030.html">Research Sabotaged!</a> (<code>operation.1030</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

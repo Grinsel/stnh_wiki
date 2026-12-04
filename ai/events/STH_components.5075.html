@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Tactical Command Net Established - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_components.5075.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Tactical Command Net Established</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_components.5075</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-components.html">Events &gt; STH_components</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.5075">https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.5075</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_components</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Tactical Command Net Established (text key <code>STH_components.5075.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_federation_fleet</code> (<a href="https://www.stnewhorizons.org/pictures/federation_fleet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_component_events.txt</code></li>
+</ul>
+
+<h2>Description (5 variants)</h2>
+
+<p>The event text has 5 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 5</h2>
+
+<p>[event_target:sth_flagship_tactical_command_fleet.GetName] has established a defensive readiness net with [event_target:sth_flagship_tactical_command_target.GetName]. Shield rotation, emergency separation plans, and rescue telemetry have been harmonised to improve fleet survivability.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Sth Flagship Federation Actor: <strong>yes</strong></li>
+</ul>
+
+<h2>Description variant 2 of 5</h2>
+
+<p>[event_target:sth_flagship_tactical_command_fleet.GetName] has opened a Warrior's Command Net with [event_target:sth_flagship_tactical_command_target.GetName]. Target locks, attack vectors, and honour-bound kill priorities now thunder across the fleet channel.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Sth Flagship Klingon Actor: <strong>yes</strong></li>
+</ul>
+
+<h2>Description variant 3 of 5</h2>
+
+<p>[event_target:sth_flagship_tactical_command_fleet.GetName] has established an encrypted ambush link with [event_target:sth_flagship_tactical_command_target.GetName]. Targeting telemetry is being routed through masked command bursts and false signature overlays.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Sth Flagship Shadow Actor: <strong>yes</strong></li>
+</ul>
+
+<h2>Description variant 4 of 5</h2>
+
+<p>[event_target:sth_flagship_tactical_command_fleet.GetName] has imposed Collective Battle Coordination on [event_target:sth_flagship_tactical_command_target.GetName]. Firing solutions and tactical corrections now propagate through the formation with machine precision.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Sth Flagship Borg Actor: <strong>yes</strong></li>
+</ul>
+
+<h2>Description variant 5 of 5</h2>
+
+<p>[event_target:sth_flagship_tactical_command_fleet.GetName] has linked its tactical control systems with [event_target:sth_flagship_tactical_command_target.GetName]. Targeting predictions, helm telemetry, and threat-priority data now flow through a unified command net.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Sth Flagship Federation Actor: <strong>yes</strong></li>
+  <li>Is Sth Flagship Klingon Actor: <strong>yes</strong></li>
+  <li>Is Sth Flagship Shadow Actor: <strong>yes</strong></li>
+  <li>Is Sth Flagship Borg Actor: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Keep the channel open.</li>
+</ol>
+
+<h2>Option 1 of 1: Keep the channel open.</h2>
+
+<p>Button text key: <code>STH_components.5075.a</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.5074.html"><code>STH_components.5074</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_components.5074.html"><code>STH_components.5074</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_components.5074.html"><code>STH_components.5074</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_components.5075.html">Tactical Command Net Established</a> (<code>STH_components.5075</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Victory against the [From.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/action.37.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Victory against the [From.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>action.37</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/action.html">Events &gt; action</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.37">https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.37</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>action</code> (faction: generic, category: misc, 78 events)</li>
+<li><strong>Title:</strong> Victory against the [From.GetName] (text key <code>action.37.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>on_action_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>We submit, we yield! Recall your fleets and be gone with you, kssk</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:From:</strong><ul>
+  <li>Target "ratling country" exists</li>
+  <li>Is the same empire as Target "ratling country"</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>As it turns out, war was not the answer to our budget deficit. We propose an indefinite truce.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:From:</strong><ul>
+  <li>Has authority type <strong>Corporate</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Hidden:From:</strong><ul>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Ai Personality</li>
+    <li><strong>Honorbound Warriors:</strong><ul>
+      <li>Whether by honorable or dishonorable means, you have defeated us in combat. Claim your spoils and rue the day of our return.</li></ul></li>
+    <li><strong>Ruthless Capitalists:</strong><ul>
+      <li>We appear to have underestimated your net value, [Root.GetSpeciesNamePlural]. Rest assured, it will not happen again.</li></ul></li>
+    <li><strong>Peaceful Traders:</strong><ul>
+      <li>Your constant terror has forced us to concede. May our enterprises never be plagued by a conflict like this again.</li></ul></li>
+    <li><strong>Hegemonic Imperialists:</strong><ul>
+      <li>We admit defeat, but do not think this is anything more than a temporary setback for the [This.GetName].</li></ul></li>
+    <li><strong>Federation Builders:</strong><ul>
+      <li>We have been forced to end this conflict to spare innocent lives, but continue on this path and we will unite the galaxy against you.</li></ul></li>
+    <li><strong>Xenophobic Isolationists:</strong><ul>
+      <li>We are forced to surrender, but don't think we will forget how callously you took [This.GetSpeciesAdj] lives! This is exactly what we expected from your kind.</li></ul></li>
+    <li><strong>Hive Mind:</strong><ul>
+      <li>The [This.GetName] is unanimous. We must concede. Your effort to limit our growth has proven successful for the time being.</li></ul></li>
+    <li><strong>Migrating Flock:</strong><ul>
+      <li>We have no choice but to give into your demands. Why do you do this to us? We only want to share this galaxy with you.</li></ul></li>
+    <li><strong>Evangelising Zealots:</strong><ul>
+      <li>Your victory is only yet another test of our faith. In the end, the true believers will prevail.</li></ul></li>
+    <li><strong>Fanatic Purifiers:</strong><ul>
+      <li>Whatever you claim, we will reclaim thousandfold. Your victory will mean nothing when you have been reduced to ash.</li></ul></li>
+    <li><strong>Democratic Crusaders:</strong><ul>
+      <li>We are withdrawing our troops and ceasing military operations targeting the [Root.GetName].</li></ul></li>
+    <li><strong>Slaving Despots:</strong><ul>
+      <li>Our assumptions about [Root.GetSpeciesAdj] weakness may have been hasty. As a token of our new experience, we accept your demands.</li></ul></li>
+    <li><strong>Decadent Hierarchy:</strong><ul>
+      <li>We have had enough of this war. Take what you will and be on your way.</li></ul></li>
+    <li><strong>Erudite Explorers:</strong><ul>
+      <li>You may have shown your military power superior, but don't mistake this for an intellectual victory.</li></ul></li>
+    <li><strong>Spiritual Seekers:</strong><ul>
+      <li>We have heard the pain of the cosmos crying out against this conflict. To stop the senseless dissonance, we surrender immediately.</li></ul></li>
+    <li><strong>Harmonious Hierarchy:</strong><ul>
+      <li>For the good of all of [This.GetName], we must yield. Show the same magnanimous mercy you'd expect from us.</li></ul></li>
+    <li><strong>Fallen Empire Spiritualist:</strong><ul>
+      <li>We must back down, but heed our warning. You cannot fathom what the future has in store for you if you continue down this path.</li></ul></li>
+    <li><strong>Fallen Empire Materialist:</strong><ul>
+      <li>You bite the hand that reaches out to save you from destruction. One day, your descendants will decry that you rejected our wisdom.</li></ul></li>
+    <li><strong>Fallen Empire Xenophobe:</strong><ul>
+      <li>Precocious [Root.GetSpeciesNameInsult]-[Root.GetSpeciesSpawnNamePlural]! How dare you claim victory over us?</li></ul></li>
+    <li><strong>Fallen Empire Xenophile:</strong><ul>
+      <li>The time has come for us to take a step back and watch. Try not to cause too much destruction in your future endeavors.</li></ul></li>
+    <li><strong>Fallen Empire Machine:</strong><ul>
+      <li>Punishment process failed. Self-defense protocols ended. Surrender protocols initiated.</li></ul></li>
+    <li><strong>Awakened Fallen Empire Machine:</strong><ul>
+      <li>Punishment process failed. Self-defense protocols ended. Surrender protocols initiated.</li></ul></li>
+    <li><strong>Berserk Fallen Empire Machine:</strong><ul>
+      <li>&lt;&lt;ERROR&gt;&gt; &lt;&lt;ERROR&gt;&gt; &lt;&lt;ERROR&gt;&gt; &lt;&lt;ERROR&gt;&gt; &lt;&lt;ERROR&gt;&gt;</li></ul></li>
+    <li><strong>Metalhead:</strong><ul>
+      <li>Metal.</li></ul></li>
+    <li><strong>Fail text:</strong><ul>
+      <li>This war is over. We admit defeat.</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>The best possible outcome.</li>
+</ol>
+
+<h2>Option 1 of 1: The best possible outcome.</h2>
+
+<p>Button text key: <code>action.37.a</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_war_won</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

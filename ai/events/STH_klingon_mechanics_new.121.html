@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[factionCountryTemp.GetName] has rebelled - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.121.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[factionCountryTemp.GetName] has rebelled</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics_new.121</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.html">Events &gt; STH_klingon_mechanics_new</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.121">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.121</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics_new</code> (faction: klingon, category: misc, 54 events)</li>
+<li><strong>Title:</strong> [factionCountryTemp.GetName] has rebelled (text key <code>STH_klingon_mechanics.120.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Following our attempt to seize control of a world that rightly belongs to us [factionCountryTemp.GetName] has acted with complete dishonour and rebelled against the Empire. All fleets, planets and individuals of [factionCountryTemp.GetName] should now be considered traitors.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Get House Leader Or Gin Tak: <strong>yes</strong></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"great_house_planet_rebel"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"factionCountryTemp"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>They will pay dearly.</li>
+</ol>
+
+<h2>Option 1 of 1: They will pay dearly.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.120.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li><strong>Set Subject Of:</strong><ul>
+    <li>Who: Root</li>
+    <li>Preset: Great House Disloyal</li></ul></li>
+  <li><strong>The overlord:</strong><ul>
+    <li><strong>Every Agreement:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Agreement Preset: Great House Disloyal</li></ul></li>
+      <li><strong>Set Agreement Preset:</strong><ul>
+        <li>Preset: Great House Disloyal</li>
+        <li>Apply Terms: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li>Set variable <em>"houseDisloyalty"</em> = 200</li>
+  <li><strong>Every Relation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Has Opinion Modifier:</strong><ul>
+        <li>Who: Prev</li>
+        <li>Modifier: Allied Houses</li></ul></li></ul></li>
+    <li>Set variable <em>"houseDisloyalty"</em> = 100</li>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: Ally has been Insulted</li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

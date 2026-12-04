@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Interstellar Union - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/theFederation.1100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Interstellar Union</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>theFederation.1100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/thefederation.html">Events &gt; theFederation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.1100">https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.1100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>theFederation</code> (faction: federation, category: misc, 119 events)</li>
+<li><strong>Title:</strong> The Interstellar Union (text key <code>theFederation.1100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationSigned</code> (<a href="https://www.stnewhorizons.org/pictures/federationSigned.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_mechanics_isu.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[isuLeader.GetRulerTitle] [isuLeader.GetRulerName] of the [isuLeader.GetName] has formally called on all members of our coalition to take the next step toward integration, through the formation of a true multiplanetary federal state. The 'Interstellar Union'.</p>
+
+<p>Debate sweeps [Root.Capital.GetName], as [Root.GetRulerTitle] [Root.GetRulerName] must decide whether to embrace the [isuLeader.GetSpeciesAdj] initiative.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"isuQuestionCountry"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"isu_leader"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"isuLeader"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Unity is in the [Root.GetName]'s interests.</li>
+<li>Now is not the time.</li>
+</ol>
+
+<h2>Option 1 of 2: Unity is in the [Root.GetName]'s interests.</h2>
+
+<p>Button text key: <code>theFederation.1100.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"wants_isu"</em></li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is In Federation With: Root</li>
+      <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1101.html">theFederation.1101</a></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>More likely (x100)</strong> if<ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Country flag <em>"andorian_empire"</em> is set</li>
+    <li>Country flag <em>"tellarian_technocracy"</em> is set</li>
+    <li>Country flag <em>"united_earth"</em> is set</li>
+    <li>Country flag <em>"united_human_remnant"</em> is set</li>
+    <li>Country flag <em>"denobulan_unity"</em> is set</li>
+    <li>Country flag <em>"rigellian_consortium"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1101.html">The Interstellar Union</a> (<code>theFederation.1101</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>wants_isu</code></p>
+
+<h2>Option 2 of 2: Now is not the time.</h2>
+
+<p>Button text key: <code>theFederation.1100.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"not_wants_isu"</em></li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is In Federation With: Root</li>
+      <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1102.html">theFederation.1102</a></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1102.html">The Interstellar Union</a> (<code>theFederation.1102</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>not_wants_isu</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.3.html">The United Federation of Planets</a> (<code>theFederation.3</code>) - via option 2 "[Root.Capital.GetName] supports an [Root.GetSpeciesName]-dominated Union."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1104.html"><code>theFederation.1104</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1101.html">The Interstellar Union</a> (<code>theFederation.1101</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1102.html">The Interstellar Union</a> (<code>theFederation.1102</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 17.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.11.html">An invitation to join the peace summit at Babel One</a> (<code>STH_babel.11</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.30.html"><code>STH_babel.30</code></a></li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.31.html"><code>STH_babel.31</code></a></li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.32.html"><code>STH_babel.32</code></a></li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.13.html">The Coalition of Planets Formed</a> (<code>STH_babel.13</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/theFederation.999.html"><code>theFederation.999</code></a></li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/theFederation.3.html">The United Federation of Planets</a> (<code>theFederation.3</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1100.html">The Interstellar Union</a> (<code>theFederation.1100</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>not_wants_isu</code>, <code>wants_isu</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

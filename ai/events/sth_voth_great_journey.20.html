@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_voth_great_journey.20 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.20.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_voth_great_journey.20</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_voth_great_journey.20</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-voth-great-journey.html">Events &gt; sth_voth_great_journey</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_voth_great_journey&amp;selectedEvent=sth_voth_great_journey.20">https://www.stnewhorizons.org/events.html?namespace=sth_voth_great_journey&amp;selectedEvent=sth_voth_great_journey.20</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_voth_great_journey</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_voth_nomad_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Nomads Dlc: <strong>yes</strong></li>
+<li>Country flag <em>"voth_theocracy"</em> is set</li>
+<li>Is Nomadic: <strong>no</strong></li>
+<li><strong>Not:</strong> Has origin <strong>The Great Journey</strong></li>
+<li><strong>Not:</strong> Country flag <em>"sth_voth_hybrid_conversion_done"</em> is set</li>
+<li>The capital planet exists</li>
+<li><strong>The capital planet:</strong><ul>
+  <li>Is a colony</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "VOTH DEBUG: player selected hybrid Voth conversion from sth_start.1001"</em></li>
+<li>Set country flag <em>"sth_voth_hybrid_conversion_done"</em></li>
+<li>Set country flag <em>"voth_theocracy_nomad"</em></li>
+<li>Set Graphical Culture: Voth 01</li>
+<li>Set Origin: The Great Journey</li>
+<li><strong>Set Country As Nomad Effect:</strong><ul>
+  <li>IS NOMAD: <strong>yes</strong></li></ul></li>
+<li>Set Resource Converter: Nomadic Operational Reserves</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/nomads.25.html">nomads.25</a></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is AI-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Stnh Make Sleeping Giant: <strong>yes</strong></li>
+  <li>Give Fallen Empire Techs Effect: <strong>yes</strong></li>
+  <li>Set Fallen Starting Resources: <strong>yes</strong></li></ul></li>
+<li>Add Appropriate Start Techs: <strong>yes</strong></li>
+<li>Give Voth Advanced Start Techs Effect: <strong>yes</strong></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Warp Travel</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Scientific Arkships</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Civilian Arkships</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Waystations</li>
+  <li>Message: <strong>no</strong></li></ul></li>
+<li>Ensure Voth Great Journey Arkship Tech Access Effect: <strong>yes</strong></li>
+<li>Gain Energy Credits +10000, Minerals +10000, Food +10000, Alloys +5000, Supplies +5000, Unity +5000, Influence +300, Trained Officers +2500, Dilithium +750</li>
+<li>Ensure Voth Nomad Species Rights: <strong>yes</strong></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.11.html">sth_voth_great_journey.11</a></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.1.html">sth_voth_great_journey.1</a> after 1 days</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.10.html">sth_voth_great_journey.10</a> after 2 days</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.13.html">sth_voth_great_journey.13</a> after 90 days</li>
+<li><em>Log: "VOTH DEBUG: hybrid Voth conversion scheduled arkship follow-up"</em></li>
+</ul>
+
+<h2>Triggers (5)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/nomads.25.html"><code>nomads.25</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.1.html"><code>sth_voth_great_journey.1</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.10.html"><code>sth_voth_great_journey.10</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.11.html"><code>sth_voth_great_journey.11</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.13.html"><code>sth_voth_great_journey.13</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 12.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.19.html"><code>sth_voth_great_journey.19</code></a></li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/nomads.25.html"><code>nomads.25</code></a></li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.20.html"><code>sth_voth_great_journey.20</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_voth_hybrid_conversion_done</code>, <code>voth_theocracy_nomad</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

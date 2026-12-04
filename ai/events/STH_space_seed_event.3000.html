@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Unknown Vessel - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Unknown Vessel</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_space_seed_event.3000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-space-seed-event.html">Events &gt; STH_space_seed_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&amp;selectedEvent=STH_space_seed_event.3000">https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&amp;selectedEvent=STH_space_seed_event.3000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_space_seed_event</code> (faction: generic, category: anomaly, 39 events)</li>
+<li><strong>Title:</strong> Unknown Vessel (text key <code>STH_space_seed_event.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>Root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_space_seed_1</code> (<a href="https://www.stnewhorizons.org/pictures/spaceSeed1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_spaceSeed.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>While in the vicinity of [From.From.GetName] Captain [Root.GetLeaderName] turns to the Science Officer and asks for his opinion about the origins of the vessel they are approaching fast. The Science Officer replies that the vessels origin is unknown, noting that it could hardly be an Earth ship. The Communication officer announces that she is receiving a signal, an old Morse code call signal! Captain [Root.GetLeaderName] turns to the Science Officer and comments about the ship not possibly being an Earth vessel.</p>
+
+<p>The ship appears on screen and the Captain states that it is an old DY-500 class ship. The Science Officer postulates to the Captain suggesting it might be an older DY-100 ship, the last such vessel built was centuries ago, in the 1990s.</p>
+
+<p>Captain [Root.GetLeaderName] has the ship go to full alert, not wanting to be caught off guard if the derelict vessel is being used by aliens.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Leave it, it is to dangerous.</li>
+<li>Come alongside of the vessel.</li>
+</ol>
+
+<h2>Option 1 of 2: Leave it, it is to dangerous.</h2>
+
+<p>Button text key: <code>STH_space_seed_event.1.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2.html">STH_space_seed_event.2</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2.html">Unknown Vessel</a> (<code>STH_space_seed_event.2</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Come alongside of the vessel.</h2>
+
+<p>Button text key: <code>STH_space_seed_event.1.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>75:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3001.html">STH_space_seed_event.3001</a> after 1 days</li></ul></li>
+    <li><strong>25:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.6.html">STH_space_seed_event.6</a> after 1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.6.html">Unknown Vessel</a> (<code>STH_space_seed_event.6</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3001.html">Unknown Vessel</a> (<code>STH_space_seed_event.3001</code>)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2.html">Unknown Vessel</a> (<code>STH_space_seed_event.2</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.6.html">Unknown Vessel</a> (<code>STH_space_seed_event.6</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3001.html">Unknown Vessel</a> (<code>STH_space_seed_event.3001</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 32 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1.html">Unknown Vessel</a> (<code>STH_space_seed_event.1</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1.html">Unknown Vessel</a> (<code>STH_space_seed_event.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2.html">Unknown Vessel</a> (<code>STH_space_seed_event.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3000.html">Unknown Vessel</a> (<code>STH_space_seed_event.3000</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

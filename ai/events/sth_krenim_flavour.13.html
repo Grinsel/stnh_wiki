@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Year of Hell - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.13.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Year of Hell</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_krenim_flavour.13</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-krenim-flavour.html">Events &gt; sth_krenim_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&amp;selectedEvent=sth_krenim_flavour.13">https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&amp;selectedEvent=sth_krenim_flavour.13</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_krenim_flavour</code> (faction: generic, category: misc, 23 events)</li>
+<li><strong>Title:</strong> Year of Hell (text key <code>sth_krenim_flavour.13.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_krenim_6</code> (<a href="https://www.stnewhorizons.org/pictures/krenim_6.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_krenim_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our analysis of the data suggests that the alien ship Voyager has finally managed to force and destroy the gunship built by Annorax into normal spacetime. We can not imagine another scenario that would have resulted in a complete restoration of the timeline we now know. None of our current scans show a trace of the timeline to which the logs refer. She completely collapsed. The launched, shielded buoys are the only records of their existence. Annorax himself has led a long and incredibly productive life and has peacefully died in his home on Kyana Prime nearly two hundred years ago, surrounded by his friends and family. Only those of us who know how sinister the other paths can be really appreciate the light we live in now.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"completed_year_of_hell"</em></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Keep the data secret.</li>
+<li>Use the data to advance our temporal research.</li>
+<li>Let time be our teacher.</li>
+</ol>
+
+<h2>Option 1 of 3: Keep the data secret.</h2>
+
+<p>Button text key: <code>sth_krenim_flavour.13.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>End event chain: <em>"temp_probe_chain"</em></li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 12</code></li>
+  <li><code>min = 150</code></li>
+  <li><code>max = 1000</code></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Use the data to advance our temporal research.</h2>
+
+<p>Button text key: <code>sth_krenim_flavour.13.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Physics Research</li>
+  <li><code>value = 24</code></li>
+  <li><code>min = 500</code></li>
+  <li><code>max = 1000000</code></li></ul></li>
+<li>End event chain: <em>"temp_probe_chain"</em></li>
+</ul>
+
+<h2>Option 3 of 3: Let time be our teacher.</h2>
+
+<p>Button text key: <code>sth_krenim_flavour.13.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Society Research</li>
+  <li><code>value = 24</code></li>
+  <li><code>min = 500</code></li>
+  <li><code>max = 1000000</code></li></ul></li>
+<li>End event chain: <em>"temp_probe_chain"</em></li>
+</ul>
+
+<h2>Triggered By (5)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.8.html">Year of Hell</a> (<code>sth_krenim_flavour.8</code>) - via option 1 "Send the additional data to the Temporal Defense Authority"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.9.html">Year of Hell</a> (<code>sth_krenim_flavour.9</code>) - via option 1 "Fascinating."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.10.html">Year of Hell</a> (<code>sth_krenim_flavour.10</code>) - via option 1 "Fascinating."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.11.html">Year of Hell</a> (<code>sth_krenim_flavour.11</code>) - via option 1 "Fascinating."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.12.html">Year of Hell</a> (<code>sth_krenim_flavour.12</code>) - via option 1 "Fascinating."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.8.html">Year of Hell</a> (<code>sth_krenim_flavour.8</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.8.html">Year of Hell</a> (<code>sth_krenim_flavour.8</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.13.html">Year of Hell</a> (<code>sth_krenim_flavour.13</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.10.html">Year of Hell</a> (<code>sth_krenim_flavour.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.11.html">Year of Hell</a> (<code>sth_krenim_flavour.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.12.html">Year of Hell</a> (<code>sth_krenim_flavour.12</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.9.html">Year of Hell</a> (<code>sth_krenim_flavour.9</code>)</li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>temp_probe_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>probes_searched</code> (goal 5)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_krenim_probe</code></li>
+<li><strong>Source file:</strong> <code>STH_krenim_event_chains.txt</code></li>
+<li><strong>Other events referring to it (11):</strong> <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.1.html">Year of Hell</a> (<code>sth_krenim_flavour.1</code>), <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.3.html">Year of Hell</a> (<code>sth_krenim_flavour.3</code>), <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.4.html">Year of Hell</a> (<code>sth_krenim_flavour.4</code>), <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.5.html">Year of Hell</a> (<code>sth_krenim_flavour.5</code>), <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.6.html">Year of Hell</a> (<code>sth_krenim_flavour.6</code>), <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.7.html">Year of Hell</a> (<code>sth_krenim_flavour.7</code>), <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.8.html">Year of Hell</a> (<code>sth_krenim_flavour.8</code>), <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.9.html">Year of Hell</a> (<code>sth_krenim_flavour.9</code>), <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.10.html">Year of Hell</a> (<code>sth_krenim_flavour.10</code>), <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.11.html">Year of Hell</a> (<code>sth_krenim_flavour.11</code>), <a href="https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.12.html">Year of Hell</a> (<code>sth_krenim_flavour.12</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>completed_year_of_hell</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

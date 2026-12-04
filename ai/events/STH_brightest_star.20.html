@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The First Kelpien to enter service - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.20.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The First Kelpien to enter service</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_brightest_star.20</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-brightest-star.html">Events &gt; STH_brightest_star</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_brightest_star&amp;selectedEvent=STH_brightest_star.20">https://www.stnewhorizons.org/events.html?namespace=STH_brightest_star&amp;selectedEvent=STH_brightest_star.20</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_brightest_star</code> (faction: generic, category: anomaly, 14 events)</li>
+<li><strong>Title:</strong> The First Kelpien to enter service (text key <code>STH_brightest_star.20.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationCouncil</code> (<a href="https://www.stnewhorizons.org/pictures/federationCouncil.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_brightestStar.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have exciting news! After years of training with our best and brightest, Saru has earned his first command and joins us as a leader. All that is left to decide is what career choice needs to be made.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "STH_brightest_star.20 - Saru Choice"</em></li>
+<li>Set country flag <em>"Kelpien_Leader_Recruited"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Heroic Scientist</li>
+<li>Heroic Admiral</li>
+</ol>
+
+<h2>Option 1 of 2: Heroic Scientist</h2>
+
+<p>Button text key: <code>sth_heroic_scientist</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Scientist</li>
+  <li>Species: Event Target:KelpienSpecies</li>
+  <li>Name: Saru</li>
+  <li>Gender: Male</li>
+  <li>+20 Set Age</li>
+  <li>+3 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Custom Description: Born on Kaminar under the Watchful Eye, Saru was the first Kelpien to have voluntarily left his homeworld, and the first of his species to enter Starfleet service.</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Hero</li>
+    <li>Trait: First Contact Specialist</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"saruLeader"</em></li>
+    <li>Set leader flag <em>"sthero"</em></li>
+    <li>Hero Recruit Message: <strong>yes</strong></li>
+    <li>Change Background Job: Starfleet Commander</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>saruLeader</code>, <code>sthero</code></p>
+
+<h2>Option 2 of 2: Heroic Admiral</h2>
+
+<p>Button text key: <code>sth_heroic_admiral</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:KelpienSpecies</li>
+  <li>Name: Saru</li>
+  <li>Gender: Male</li>
+  <li>+20 Set Age</li>
+  <li>+3 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Custom Description: Born on Kaminar under the Watchful Eye, Saru was the first Kelpien to have voluntarily left his homeworld, and the first of his species to enter Starfleet service.</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Hero</li>
+    <li>Trait: Fleet Organizer</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"saruLeader"</em></li>
+    <li>Set leader flag <em>"sthero"</em></li>
+    <li>Hero Recruit Message: <strong>yes</strong></li>
+    <li>Change Background Job: Starfleet Commander</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>saruLeader</code>, <code>sthero</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.11.html">The Brightest Star</a> (<code>STH_brightest_star.11</code>) - via option 1 "Sponsor the Kelpien's admission."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.13.html">The Brightest Star</a> (<code>STH_brightest_star.13</code>) - via option 1 "Revenge is sweet."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 12 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.1.html">The Brightest Star</a> (<code>STH_brightest_star.1</code>); this event is at depth 4.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.1.html">The Brightest Star</a> (<code>STH_brightest_star.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.2.html">The Brightest Star</a> (<code>STH_brightest_star.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.201.html">The Brightest Star</a> (<code>STH_brightest_star.201</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.3.html">The Brightest Star</a> (<code>STH_brightest_star.3</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.12.html">The Brightest Star</a> (<code>STH_brightest_star.12</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.4.html">The Brightest Star</a> (<code>STH_brightest_star.4</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.13.html">The Brightest Star</a> (<code>STH_brightest_star.13</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.10.html">The Brightest Star</a> (<code>STH_brightest_star.10</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.5.html">The Brightest Star</a> (<code>STH_brightest_star.5</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.6.html">The Brightest Star</a> (<code>STH_brightest_star.6</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.20.html">The First Kelpien to enter service</a> (<code>STH_brightest_star.20</code>) &lt;- <strong>this event</strong></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_brightest_star.11.html">The Brightest Star</a> (<code>STH_brightest_star.11</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>Kelpien_Leader_Recruited</code>, <code>saruLeader</code>, <code>sthero</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Intelligence Oversight Committee - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Intelligence Oversight Committee</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_espionage_mechanic.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.html">Events &gt; STH_espionage_mechanic</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&amp;selectedEvent=STH_espionage_mechanic.5">https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&amp;selectedEvent=STH_espionage_mechanic.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_espionage_mechanic</code> (faction: generic, category: misc, 61 events)</li>
+<li><strong>Title:</strong> Intelligence Oversight Committee (text key <code>STH_espionage_mechanic.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_espionage_mechanic.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The physical disruption of our enemies' planetary infrastructure can be achieved through a number of methods. Local criminal elements can be bribed, computer viruses can be emplaced, or more crudely, explosives can be triggered.</p>
+
+<p>The effect is the same, facilities our target once relied upon are reduced to ruins.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Espionage Mechanics: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Valid Espionage Target: <strong>yes</strong></li>
+    <li>Country flag <em>"sabotageBuildingCandidate@Root"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"sabotageBuildingCandidatePrior"</em></li></ul></li>
+<li><strong>Random Neighbor Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Valid Espionage Target: <strong>yes</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Target "sabotageBuildingCandidatePrior" exists AND Is the same as Target "sabotageBuildingCandidatePrior"</li>
+      <li>Is the same as Root</li></ul></li></ul></li>
+  <li>Remember this as target <em>"sabotageBuildingCandidate1"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Valid Espionage Target: <strong>yes</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Target "sabotageBuildingCandidatePrior" exists AND Is the same as Target "sabotageBuildingCandidatePrior"</li>
+      <li>Target "sabotageBuildingCandidate1" exists AND Is the same as Target "sabotageBuildingCandidate1"</li>
+      <li>Is the same as Root</li></ul></li></ul></li>
+  <li>Remember this as target <em>"sabotageBuildingCandidate2"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Valid Espionage Target: <strong>yes</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Target "sabotageBuildingCandidatePrior" exists AND Is the same as Target "sabotageBuildingCandidatePrior"</li>
+      <li>Target "sabotageBuildingCandidate1" exists AND Is the same as Target "sabotageBuildingCandidate1"</li>
+      <li>Target "sabotageBuildingCandidate2" exists AND Is the same as Target "sabotageBuildingCandidate2"</li>
+      <li>Is the same as Root</li></ul></li></ul></li>
+  <li>Remember this as target <em>"sabotageBuildingCandidate3"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Valid Espionage Target: <strong>yes</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Target "sabotageBuildingCandidatePrior" exists AND Is the same as Target "sabotageBuildingCandidatePrior"</li>
+      <li>Target "sabotageBuildingCandidate1" exists AND Is the same as Target "sabotageBuildingCandidate1"</li>
+      <li>Target "sabotageBuildingCandidate2" exists AND Is the same as Target "sabotageBuildingCandidate2"</li>
+      <li>Target "sabotageBuildingCandidate3" exists AND Is the same as Target "sabotageBuildingCandidate3"</li>
+      <li>Is the same as Root</li></ul></li></ul></li>
+  <li>Remember this as target <em>"sabotageBuildingCandidate4"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"sabotageBuildingCandidate@Root"</em> is set</li></ul></li>
+  <li>Set country flag <em>"sabotageBuildingCandidateTemp"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"sabotageBuildingCandidate@Root"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"sabotageBuildingCandidate@Root"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"sabotageBuildingCandidateTemp"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"sabotageBuildingCandidateTemp"</em></li>
+  <li>Set country flag <em>"sabotageBuildingCandidate@Root"</em></li></ul></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>Target the [sabotageBuildingCandidatePrior.GetName].</li>
+<li>Target the [sabotageBuildingCandidate1.GetName].</li>
+<li>Target the [sabotageBuildingCandidate2.GetName].</li>
+<li>Target the [sabotageBuildingCandidate3.GetName].</li>
+<li>Target the [sabotageBuildingCandidate4.GetName].</li>
+<li>Request a new dossier of targets.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 7: Target the [sabotageBuildingCandidatePrior.GetName].</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.5.g</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "sabotageBuildingCandidatePrior" exists</li>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Influence</li>
+  <li>Amount: more than 199</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "sabotageBuildingCandidatePrior" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "sabotageBuildingCandidatePrior":</strong><ul>
+    <li>Set country flag <em>"sabotageBuildingCandidate@Root"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.html">STH_espionage_mechanic.6</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.6</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sabotageBuildingCandidate@Root</code></p>
+
+<h2>Option 2 of 7: Target the [sabotageBuildingCandidate1.GetName].</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.5.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "sabotageBuildingCandidate1" exists</li>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Influence</li>
+  <li>Amount: more than 199</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "sabotageBuildingCandidate1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "sabotageBuildingCandidate1":</strong><ul>
+    <li>Set country flag <em>"sabotageBuildingCandidate@Root"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.html">STH_espionage_mechanic.6</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.6</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sabotageBuildingCandidate@Root</code></p>
+
+<h2>Option 3 of 7: Target the [sabotageBuildingCandidate2.GetName].</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.5.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "sabotageBuildingCandidate2" exists</li>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Influence</li>
+  <li>Amount: more than 199</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "sabotageBuildingCandidate2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "sabotageBuildingCandidate2":</strong><ul>
+    <li>Set country flag <em>"sabotageBuildingCandidate@Root"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.html">STH_espionage_mechanic.6</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.6</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sabotageBuildingCandidate@Root</code></p>
+
+<h2>Option 4 of 7: Target the [sabotageBuildingCandidate3.GetName].</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.5.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "sabotageBuildingCandidate3" exists</li>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Influence</li>
+  <li>Amount: more than 199</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "sabotageBuildingCandidate3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "sabotageBuildingCandidate3":</strong><ul>
+    <li>Set country flag <em>"sabotageBuildingCandidate@Root"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.html">STH_espionage_mechanic.6</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.6</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sabotageBuildingCandidate@Root</code></p>
+
+<h2>Option 5 of 7: Target the [sabotageBuildingCandidate4.GetName].</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.5.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "sabotageBuildingCandidate4" exists</li>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Influence</li>
+  <li>Amount: more than 199</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "sabotageBuildingCandidate4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "sabotageBuildingCandidate4":</strong><ul>
+    <li>Set country flag <em>"sabotageBuildingCandidate@Root"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.html">STH_espionage_mechanic.6</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.6</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sabotageBuildingCandidate@Root</code></p>
+
+<h2>Option 6 of 7: Request a new dossier of targets.</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.5.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.5.html">STH_espionage_mechanic.5</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.5.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.5</code>)</li>
+</ul>
+
+<h2>Option 7 of 7: Back.</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.5.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">STH_espionage_mechanic.2</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.2</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.5.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.5</code>) - via option 6 "Request a new dossier of targets."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.6</code>) - via option 4 "Back."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.2</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.5.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.5</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.6</code>) - from option 1, option 2, option 3, option 4, option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 41 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1902.html">Intelligence Oversight Committee</a> (<code>STH_operation.1902</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1902.html">Intelligence Oversight Committee</a> (<code>STH_operation.1902</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.10.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.9</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.2</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.5.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.5</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sabotageBuildingCandidate@Root</code>, <code>sabotageBuildingCandidateTemp</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

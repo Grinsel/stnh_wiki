@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Anomalous Substance - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.102.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Anomalous Substance</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.102</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.102">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.102</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> Anomalous Substance (text key <code>STH_dominion_story.102.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_the_hundred_1</code> (<a href="https://www.stnewhorizons.org/pictures/theHundred1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>The anomalous morphogenic fluid has been safely brought aboard the [Root.GetFleetName]. [Root.Owner.GetCaptainTitle] [Root.GetLeaderName] quickly determines that the substance is incomparable to anything discovered before, seeming to react to the various scanning techniques employed toward it.</p>
+
+<p>The resources available aboard ship are insufficient to proceed with study.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is Changeling Empire: <strong>no</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Is Changeling Empire: <strong>yes</strong></li>
+      <li>Has communications with The root scope -&gt; The owner</li></ul></li></ul></li>
+  <li><strong>Not:</strong> Country flag <em>"found_changeling"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>The anomalous morphogenic fluid has been safely brought aboard the [Root.GetFleetName] and is confirmed to be a juvenile changeling.</p>
+
+<p>The resources available aboard ship are insufficient to proceed with the tutoring the infant would require in order to learn how to interact with non-changelings.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is Changeling Empire: <strong>no</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Is Changeling Empire: <strong>yes</strong></li>
+      <li>Has communications with The root scope -&gt; The owner</li></ul></li></ul></li>
+  <li>Country flag <em>"found_changeling"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>The anomalous morphogenic fluid has been safely brought aboard the [Root.GetFleetName] and is confirmed to be a juvenile changeling.</p>
+
+<p>The resources available aboard ship are insufficient to proceed with the tutoring the infant would require in order to learn how to interact with non-changelings.</p>
+
+<p>[Root.Owner.GetCaptainTitle] [Root.GetLeaderName] worries about a potential military response should [changeling_empire.GetName] be alerted to the presence of the changeling aboard a [Root.Owner.GetSpeciesName] vessel.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is Changeling Empire: <strong>no</strong></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Is Changeling Empire: <strong>yes</strong></li>
+    <li>Has communications with The root scope -&gt; The owner</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>The loyal servants of the Founders aboard the [Root.GetFleetName] are truly blessed, as the morphogenic fluid is confirmed to be of a kin with the gods.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is Changeling Empire: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Changeling Empire: <strong>yes</strong></li>
+    <li>Has communications with The root scope -&gt; The owner</li></ul></li>
+  <li>Remember this as target <em>"changeling_empire"</em></li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Send to [Root.Owner.Capital.GetName] for study.</li>
+<li>Return the changeling to the [changeling_empire.GetName].</li>
+<li>Ransom the changeling to the [changeling_empire.GetName].</li>
+<li>Return the Founder to the Great Link.</li>
+<li>Return it to the surface.</li>
+</ol>
+
+<h2>Option 1 of 5: Send to [Root.Owner.Capital.GetName] for study.</h2>
+
+<p>Button text key: <code>STH_dominion_story.102.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is Changeling Empire: <strong>no</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.110.html">STH_dominion_story.110</a> after 1440 days (random delay up to 720 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.110.html">The Changeling</a> (<code>STH_dominion_story.110</code>)</li>
+</ul>
+
+<h2>Option 2 of 5: Return the changeling to the [changeling_empire.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_story.102.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is Changeling Empire: <strong>no</strong></li></ul></li>
+<li><strong>For any country where:</strong><ul>
+  <li>Is Changeling Empire: <strong>yes</strong></li>
+  <li>Has communications with The root scope -&gt; The owner</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.120.html">STH_dominion_story.120</a> after 14 days (random delay up to 3 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.120.html">The Changeling</a> (<code>STH_dominion_story.120</code>)</li>
+</ul>
+
+<h2>Option 3 of 5: Ransom the changeling to the [changeling_empire.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_story.102.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is Changeling Empire: <strong>no</strong></li></ul></li>
+<li><strong>For any country where:</strong><ul>
+  <li>Is Changeling Empire: <strong>yes</strong></li>
+  <li>Has communications with The root scope -&gt; The owner</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.130.html">STH_dominion_story.130</a> after 14 days (random delay up to 3 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.130.html">The Changeling</a> (<code>STH_dominion_story.130</code>)</li>
+</ul>
+
+<h2>Option 4 of 5: Return the Founder to the Great Link.</h2>
+
+<p>Button text key: <code>STH_dominion_story.102.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is Changeling Empire: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.140.html">STH_dominion_story.140</a> after 14 days (random delay up to 3 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.140.html">The Changeling</a> (<code>STH_dominion_story.140</code>)</li>
+</ul>
+
+<h2>Option 5 of 5: Return it to the surface.</h2>
+
+<p>Button text key: <code>STH_dominion_story.102.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is Changeling Empire: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.110.html">The Changeling</a> (<code>STH_dominion_story.110</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.120.html">The Changeling</a> (<code>STH_dominion_story.120</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.130.html">The Changeling</a> (<code>STH_dominion_story.130</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.140.html">The Changeling</a> (<code>STH_dominion_story.140</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 15 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.102.html">Anomalous Substance</a> (<code>STH_dominion_story.102</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.102.html">Anomalous Substance</a> (<code>STH_dominion_story.102</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.110.html">The Changeling</a> (<code>STH_dominion_story.110</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.120.html">The Changeling</a> (<code>STH_dominion_story.120</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.130.html">The Changeling</a> (<code>STH_dominion_story.130</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.140.html">The Changeling</a> (<code>STH_dominion_story.140</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.121.html">The Changeling</a> (<code>STH_dominion_story.121</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.131.html">The Changeling</a> (<code>STH_dominion_story.131</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.132.html">The Changeling</a> (<code>STH_dominion_story.132</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.133.html">The Changeling</a> (<code>STH_dominion_story.133</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.134.html">The Changeling</a> (<code>STH_dominion_story.134</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.136.html">The Changeling</a> (<code>STH_dominion_story.136</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.137.html">The Changeling</a> (<code>STH_dominion_story.137</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.138.html">The Changeling</a> (<code>STH_dominion_story.138</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.135.html">The Changeling</a> (<code>STH_dominion_story.135</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.139.html">The Changeling</a> (<code>STH_dominion_story.139</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

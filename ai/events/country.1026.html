@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>country.1026 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/country.1026.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>country.1026</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>country.1026</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/country.html">Events &gt; country</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1026">https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1026</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>country</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>country_events_2.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Event chain <em>"rogue_scientist_2_chain"</em> is active</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the capital world</li></ul></li>
+  <li>Remember this as target <em>"capital_location"</em></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Star flag <em>"hostile_system"</em> is set</li>
+      <li>Star flag <em>"capital_system"</em> is set</li>
+      <li>Star flag <em>"current_scientist_1_system"</em> is set</li>
+      <li>Star flag <em>"current_scientist_2_system"</em> is set</li>
+      <li>Star flag <em>"scientist_system_1"</em> is set</li>
+      <li>Star flag <em>"scientist_system_2"</em> is set</li>
+      <li>Star flag <em>"scientist_system_3"</em> is set</li>
+      <li>Star class is <strong>Black Hole</strong></li>
+      <li>space_owner exists</li></ul></li>
+    <li>Is Pirate System: <strong>no</strong></li>
+    <li><strong>Distance:</strong><ul>
+      <li>Source: Event Target:Capital Location</li>
+      <li>Use Bypasses: <strong>no</strong></li>
+      <li>+3 Min Jumps</li>
+      <li>+8 Max Jumps</li></ul></li></ul></li>
+  <li>Set star flag <em>"scientist_system_4"</em></li>
+  <li>Remember this as target <em>"scientist_system_4"</em></li>
+  <li><strong>The root scope:</strong><ul>
+    <li><strong>Create a point of interest:</strong><ul>
+      <li>Id: Scientist Poi.4</li>
+      <li>Name: The Hunt Continues</li>
+      <li>Desc: Having deciphered the prototype Science Ship's peculiar energy signatures and applied some fairly complex mathematics, we now know what system the Chair fled to.</li>
+      <li>Event Chain: Rogue Scientist 2 Chain</li>
+      <li>Location: Event Target:Scientist System 4</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1025.html">Wanderlust: Special Project Completed</a> (<code>country.1025</code>) - via option 1 "OK"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/country.1025.html">Wanderlust: Special Project Completed</a> (<code>country.1025</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/country.1025.html">Wanderlust: Special Project Completed</a> (<code>country.1025</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.1026.html"><code>country.1026</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>scientist_system_4</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

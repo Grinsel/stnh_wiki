@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Gomtuu defeated - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2006.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Gomtuu defeated</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.2006</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.2006">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.2006</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Gomtuu defeated (text key <code>STH_undine_story.2006.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_exploding_ship</code> (<a href="https://www.stnewhorizons.org/pictures/exploding_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The creature put up a worthy fight, but finally sucummed to the power of our forces. As its lights begin to fade our powerful telepaths search its mind for hidden powers and technologies.</p>
+
+<p>We have the chance to pull one new tech from its mind before it passes. What shall it be?</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"undine_vanguard"</em> is set</li>
+<li><strong>From:</strong><ul>
+  <li>Country flag <em>"undine_gomtuu_country"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"undine_defeated_gomtuu"</em></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Powerful Tech for our armies.</li>
+<li>The power to spread our infestation far and wide.</li>
+<li>A powerful planet killing device.</li>
+<li>Take relic from the creatures hull.</li>
+<li>A powerful infestation ship.</li>
+</ol>
+
+<h2>Option 1 of 5: Powerful Tech for our armies.</h2>
+
+<p>Button text key: <code>STH_undine_story.2006.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has researched <strong>Undine Infiltration Army</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Large Scaling Research Reward:</strong><ul>
+    <li>Research Type: Engineering Research</li></ul></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Undine Infiltration Army</li>
+  <li>Message: <strong>yes</strong></li></ul></li>
+<li>Set country flag <em>"undine_gomtuu_complete"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>undine_gomtuu_complete</code></p>
+
+<h2>Option 2 of 5: The power to spread our infestation far and wide.</h2>
+
+<p>Button text key: <code>STH_undine_story.2006.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has researched <strong>Undine Biological Infestation</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Large Scaling Research Reward:</strong><ul>
+    <li>Research Type: Physics Research</li></ul></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Undine Biological Infestation</li>
+  <li>Message: <strong>yes</strong></li></ul></li>
+<li>Set country flag <em>"undine_gomtuu_complete"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>undine_gomtuu_complete</code></p>
+
+<h2>Option 3 of 5: A powerful planet killing device.</h2>
+
+<p>Button text key: <code>STH_undine_story.2006.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has researched <strong>Undine Planet Killer</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Large Scaling Research Reward:</strong><ul>
+    <li>Research Type: Engineering Research</li></ul></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Undine Planet Killer</li>
+  <li>Message: <strong>yes</strong></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Planet Ravager</li>
+  <li>Message: <strong>yes</strong></li></ul></li>
+<li>Set country flag <em>"undine_gomtuu_complete"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>undine_gomtuu_complete</code></p>
+
+<h2>Option 4 of 5: Take relic from the creatures hull.</h2>
+
+<p>Button text key: <code>STH_undine_story.2006.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has researched <strong>The Mutating Death</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Large Scaling Research Reward:</strong><ul>
+    <li>Research Type: Engineering Research</li></ul></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: The Mutating Death</li>
+  <li>Message: <strong>yes</strong></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Undine Biological Infestation</li>
+  <li>Message: <strong>yes</strong></li></ul></li>
+<li>Set country flag <em>"undine_gomtuu_complete"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>undine_gomtuu_complete</code></p>
+
+<h2>Option 5 of 5: A powerful infestation ship.</h2>
+
+<p>Button text key: <code>STH_undine_story.2006.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Economy Bundle: <strong>yes</strong></li>
+<li><strong>Medium Scaling Research Reward:</strong><ul>
+  <li>Research Type: Engineering Research</li></ul></li>
+<li>Add Relic: Gomtuu</li>
+<li>Set country flag <em>"undine_gomtuu_complete"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>undine_gomtuu_complete</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_fleet_destroyed_perp</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.24.html">Victory</a> (<code>STH_undine_story.24</code>) - via option 1 "Send in the investigating units."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 65 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.html">Time to put the Bajoran's to Work</a> (<code>STH_occupation_situation.3</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.html">Time to put the Bajoran's to Work</a> (<code>STH_occupation_situation.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.html">A Prefect for Bajor</a> (<code>STH_occupation_situation.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.7.html">Bajor belongs to us</a> (<code>STH_occupation_situation.7</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_war.9971.html"><code>STH_war.9971</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.24.html">Victory</a> (<code>STH_undine_story.24</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2006.html">Gomtuu defeated</a> (<code>STH_undine_story.2006</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>undine_defeated_gomtuu</code>, <code>undine_gomtuu_complete</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

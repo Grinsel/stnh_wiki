@@ -7,7 +7,7 @@ const WINDOWS_RESERVED = /^(con|prn|aux|nul|com[0-9]|lpt[0-9])$/i;
 const RESERVED_STEMS = new Set(['index', 'groups']);
 
 /**
- * id -> base file stem (without ".md"). Keeps A-Z a-z 0-9 . _ - ; every other
+ * id -> base file stem (without ".html"). Keeps A-Z a-z 0-9 . _ - ; every other
  * character becomes "_". A leading/trailing dot becomes "_", reserved names
  * (index, groups, Windows device names) get a trailing "_".
  */

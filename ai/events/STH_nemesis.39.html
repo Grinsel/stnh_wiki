@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Nemesis - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_nemesis.39.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Nemesis</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_nemesis.39</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.html">Events &gt; STH_nemesis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&amp;selectedEvent=STH_nemesis.39">https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&amp;selectedEvent=STH_nemesis.39</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_nemesis</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Nemesis (text key <code>STH_nemesis.39.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_scimitar2</code> (<a href="https://www.stnewhorizons.org/pictures/scimitar2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_nemesis_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>As Picard and the away team returned to their ship orbiting Romulus concerned and confused by the what had transpired in front of Shinzon. Was this individual really a clone of the Jean-Luc Picard and what does it mean for the future of the Federation-Romulan relations? Just as the question was being discussed Picard disappeared in the buzz of a Reman transporter.</p>
+
+<p>Aboard the Scimitar in the darkness the Captain found himself chained to an operating chair. Shinzon stepped forward and addresses Picard, 'I need your blood Jean-Luc, to repair the damage to my cells. I'm afraid you won't survive to witness the victory of the echo over the voice and once I have your future... We will no longer bow before anyone as slaves. Not the Romulans and not your mighty Federation.'</p>
+
+<p>'We ...are a race bred for war. And conquest'.</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>As [nemesis_leader.GetName] and the away team returned to their ship orbiting Romulus a number of concerns were raised. Was this individual really a clone of a Starfleet captain and does that make him more or less trustworthy? Suddenly [nemesis_leader.GetName] vanished in the hum of a Reman transporter.</p>
+
+<p>Aboard the Scimitar in the darkness [nemesis_leader.GetName] found themselves secured in the ships dark brig. Shinzon stepped forward and addressed the commanding officer, explaining that he is an imperfect clone and requires [Root.GetName] hand over one of their scientists in exchange for [nemesis_leader.GetName]'s life. The scientist will serve as a prisoner whose expertise will be used to keep the young human alive.</p>
+
+<p>With a knowing grin Shinzon declares, we will no longer bow before anyone as slaves. Not the Romulans and not your mighty Federation.</p>
+
+<p>'We ...are a race bred for war. And conquest'.</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>As [nemesis_leader.GetName] and the away team returned to their ship orbiting Romulus a number of concerns were raised. Was this individual really a clone of a human captain and could a fragile human really survive the harsh conditions on Remus? Suddenly [nemesis_leader.GetName] vanished in the hum of a Reman transporter.</p>
+
+<p>Aboard the Scimitar in the darkness [nemesis_leader.GetName] found themselves secured within a dark brig. Shinzon stepped forward and addressed the commanding officer, explaining that he is an imperfect clone and requires [Root.GetName] hand over one of their scientists in exchange for [nemesis_leader.GetName]'s life. The scientist will serve as a prisoner whose expertise will be used to keep the young human alive.</p>
+
+<p>With a knowing grin Shinzon declares, we will no longer bow before anyone as slaves. Not the Romulans, the Federation and certainly not the mighty [Root.GetName].</p>
+
+<p>'We ...are a race bred for war. And conquest'.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"nemesis_captain_captured"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This is an outrage!</li>
+</ol>
+
+<h2>Option 1 of 1: This is an outrage!</h2>
+
+<p>Button text key: <code>STH_nemesis.39.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.40.html">STH_nemesis.40</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.40.html">Nemesis</a> (<code>STH_nemesis.40</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.38.html">Nemesis</a> (<code>STH_nemesis.38</code>) - via option 8 "We must think about all that has been said here."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.40.html">Nemesis</a> (<code>STH_nemesis.40</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.36.html">Waiting in the Raptors Nest</a> (<code>STH_nemesis.36</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.36.html">Waiting in the Raptors Nest</a> (<code>STH_nemesis.36</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.37.html">Out of the Shadows</a> (<code>STH_nemesis.37</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.38.html">Nemesis</a> (<code>STH_nemesis.38</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.39.html">Nemesis</a> (<code>STH_nemesis.39</code>) &lt;- <strong>this event</strong></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.40.html">Nemesis</a> (<code>STH_nemesis.40</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.41.html">Nemesis - Leader rescued!</a> (<code>STH_nemesis.41</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.42.html">Nemesis - Rescue Failed</a> (<code>STH_nemesis.42</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>nemesis_captain_captured</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

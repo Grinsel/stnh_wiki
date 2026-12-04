@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_onaction.1204 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_onaction.1204.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_onaction.1204</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_onaction.1204</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-onaction.html">Events &gt; STH_onaction</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_onaction&amp;selectedEvent=STH_onaction.1204">https://www.stnewhorizons.org/events.html?namespace=STH_onaction&amp;selectedEvent=STH_onaction.1204</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_onaction</code> (faction: generic, category: misc, 65 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_onaction_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Years passed: at least 1</li>
+<li>Is a normal country</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>For every owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a colony</li>
+    <li>Is Under Colonization: <strong>no</strong></li>
+    <li>Has Capital Building: <strong>no</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Rura Penthe</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Repair Rura Penthe Capital: <strong>yes</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Boreth Planet</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Repair Boreth Capital: <strong>yes</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Pjem Planet</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Repair Pjem Capital: <strong>yes</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Does not have a drone authority</li></ul></li>
+    <li><strong>Any one of:</strong><ul>
+      <li>Planet class is <strong>Subcomplex</strong></li>
+      <li><strong>All of:</strong><ul>
+        <li>Planet class is <strong>Hunter's Lodge</strong></li>
+        <li><strong>The owner:</strong><ul>
+          <li><strong>Not:</strong> Country flag <em>"hirogen_hunters"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Build: <strong>Orbital Post</strong></li>
+    <li><em>Log: "STH_onaction.1204 [This.GetName] restored building_orbital_capital_1"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Does not have a drone authority</li></ul></li>
+    <li>Is Artificial Planet: <strong>no</strong></li>
+    <li><strong>Not:</strong> Has building <strong>Field Headquarters</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Rura Penthe</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Boreth Planet</li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Pjem Planet</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has district <strong>City</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Build: <strong>[Object Object],[Object Object],[Object Object]</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has district <strong>Slums</strong></li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Rura Penthe</li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Build: <strong>[Object Object],[Object Object],[Object Object]</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has district <strong>Slums</strong></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Rura Penthe</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Build: <strong>[Object Object],[Object Object],[Object Object]</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has district <strong>Villages</strong></li>
+      <li><strong>Not:</strong> Has active modifier <strong>Religious Colony</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Build: <strong>[Object Object],[Object Object],[Object Object]</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has district <strong>Villages</strong></li>
+      <li>Has active modifier <strong>Religious Colony</strong></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Pjem Planet</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Build: <strong>[Object Object],[Object Object],[Object Object]</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has district <strong>Villages</strong></li>
+      <li>Has active modifier <strong>Religious Colony</strong></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Boreth Planet</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Build: <strong>[Object Object],[Object Object],[Object Object]</strong></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li>Build: <strong>[Object Object],[Object Object],[Object Object]</strong></li></ul></li>
+    <li><em>Log: "STH_onaction.1204 [This.GetName] added building_colony_shelter"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>The owner exists</li>
+    <li><strong>The owner:</strong><ul>
+      <li>Does not have a drone authority</li></ul></li>
+    <li>Is Artificial Planet: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has district <strong>Residential Area</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Build: <strong>[Object Object],[Object Object],[Object Object]</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has district <strong>City</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Build: <strong>[Object Object],[Object Object],[Object Object]</strong></li></ul></li>
+    <li><em>Log: "STH_onaction.1204 [This.GetName] added building_orbital_capital_1"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is a Machine Empire</li></ul></li>
+    <li><strong>Not:</strong> Has building <strong>Deployment Post</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Build: <strong>[Object Object],[Object Object],[Object Object]</strong></li>
+    <li><em>Log: "STH_onaction.1204 [This.GetName] added building_deployment_post"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is an Assimilator empire</li></ul></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Planet class is <strong>Unicomplex Section</strong></li>
+      <li>Has building <strong>Planetary Node Adjutant</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Build: <strong>Planetary Node Adjutant</strong></li>
+    <li><em>Log: "STH_onaction.1204 [This.GetName] added building_borg_capital_1"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is an Assimilator empire</li></ul></li>
+    <li>Planet class is <strong>Unicomplex Section</strong></li>
+    <li><strong>Not:</strong> Has building <strong>Local Node</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Build: <strong>[Object Object],[Object Object],[Object Object]</strong></li>
+    <li><em>Log: "STH_onaction.1204 [This.GetName] added building_borg_capital_2"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is Undine Empire: <strong>yes</strong></li></ul></li>
+    <li><strong>Not:</strong> Has building <strong>Local Planetary Hive</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Build: <strong>[Object Object],[Object Object],[Object Object]</strong></li>
+    <li><em>Log: "STH_onaction.1204 [This.GetName] added building_undine_capital_1"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_yearly_pulse_country</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

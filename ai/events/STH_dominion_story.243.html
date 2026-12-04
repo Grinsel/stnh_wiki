@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Search - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.243.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Search</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.243</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.243">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.243</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> The Search (text key <code>STH_dominion_story.243.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>starfleettng_room</code> (<a href="https://www.stnewhorizons.org/pictures/starfleettng_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>This is [research_gamma_rescue_leader] reporting in, we have reached the last known location of the research team and are detecting signs of a struggle on the planet below. It looks like the Science team have escaped their captors.</p>
+
+<p>We have managed to get them back to their vessel, however my tactical officer has detected warp signatures inbound, the scientists will not survive against the Jem'Hadar for long.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"research_gamma_rescue_leader"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Buy them time to escape.</li>
+<li>Get out of here now!</li>
+</ol>
+
+<h2>Option 1 of 2: Buy them time to escape.</h2>
+
+<p>Button text key: <code>STH_dominion_story.243.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The fleet:</strong><ul>
+  <li>Set fleet flag <em>"dominionTrapRescueFleet"</em></li></ul></li>
+<li><strong>The leader:</strong><ul>
+  <li>+300 Add Experience</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Fleet flag <em>"dominionTrapResearchFleet"</em> is set</li></ul></li>
+    <li>Set Event Locked: <strong>no</strong></li>
+    <li><strong>The leader:</strong><ul>
+      <li>+200 Add Experience</li></ul></li>
+    <li>Set Mia: Mia Return Home</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set global flag <em>"jemhadar_ambush_ongoing"</em></li>
+  <li>Create Dominion Attack Country: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dominionTrapRescueFleet</code>, <code>jemhadar_ambush_ongoing</code></p>
+
+<h2>Option 2 of 2: Get out of here now!</h2>
+
+<p>Button text key: <code>STH_dominion_story.243.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Fleet flag <em>"dominionTrapResearchFleet"</em> is set</li></ul></li>
+    <li>Set Event Locked: <strong>no</strong></li>
+    <li>Destroy Fleet: THIS</li></ul></li></ul></li>
+<li><strong>The fleet:</strong><ul>
+  <li>Set Mia: Mia Return Home</li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>dominionTrapRescueFleet</code>, <code>jemhadar_ambush_ongoing</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

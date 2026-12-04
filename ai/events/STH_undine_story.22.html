@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming message - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.22.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming message</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.22</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.22">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.22</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Incoming message (text key <code>STH_undine_story.22.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>undine_room</code> (<a href="https://www.stnewhorizons.org/pictures/undine_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>So Undine fools, you have found us, it matters not for we have mastered much new technology and powers since freed from your oppressive and narrow minded ways.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"undine_rebels_1"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Did you think your clumsy attempts to find us would go unnoticed? We will no longer be afraid of you and we launch attacks against you. There can only be one master of the Fluidic Realm.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"undine_rebels_2"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"andine_illuminatus"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"undine_rebels"</em></li>
+  <li><strong>Establish Contact:</strong><ul>
+    <li>Who: ROOT</li></ul></li>
+  <li>Establish Communications: Root.Owner</li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Who are the Andine?</li>
+<li>Submit and rejoin the Undine.</li>
+<li>Then it is war!</li>
+<li>Now we declare war!</li>
+</ol>
+
+<h2>Option 1 of 4: Who are the Andine?</h2>
+
+<p>Button text key: <code>STH_undine_story.22.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We are the illuminated, the enlightened, having shed your fascination with biological perfection we have focused on mastering our minds.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 4: Submit and rejoin the Undine.</h2>
+
+<p>Button text key: <code>STH_undine_story.22.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We will never return to the old ways, we would rather die.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 4: Then it is war!</h2>
+
+<p>Button text key: <code>STH_undine_story.22.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"undine_rebels_1"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We shall be victorious.</li>
+<li><strong>Add Casus Belli:</strong><ul>
+  <li>Type: Cb Undine Purge Fluidic</li>
+  <li>Who: Event Target:Undine Rebels</li>
+  <li><code>days = 600</code></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.23.html">STH_undine_story.23</a> after 5 days</li></ul></li>
+<li>Establish Communications No Message: Event Target:Undine Rebels</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.23.html">Undine Civil War</a> (<code>STH_undine_story.23</code>)</li>
+</ul>
+
+<h2>Option 4 of 4: Now we declare war!</h2>
+
+<p>Button text key: <code>STH_undine_story.22.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"undine_rebels_2"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We will defeat you.</li>
+<li><strong>Add Casus Belli:</strong><ul>
+  <li>Type: Cb Undine Purge Fluidic</li>
+  <li>Who: Event Target:Undine Rebels</li>
+  <li><code>days = 600</code></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.31.html">STH_undine_story.31</a> after 3 days (random delay up to 2 days)</li></ul></li>
+<li>Establish Communications No Message: Event Target:Undine Rebels</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.31.html">Under Attack!</a> (<code>STH_undine_story.31</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.21.html">Andine homeworld located</a> (<code>STH_undine_story.21</code>) - via option 1 "Prepare our warriors."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.30.html">No information found</a> (<code>STH_undine_story.30</code>) - via option 1 "The Weak Shall Perish"</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.23.html">Undine Civil War</a> (<code>STH_undine_story.23</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.31.html">Under Attack!</a> (<code>STH_undine_story.31</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.20.html">Ancient Undine Temple</a> (<code>STH_undine_story.20</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.20.html">Ancient Undine Temple</a> (<code>STH_undine_story.20</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.31.html">Under Attack!</a> (<code>STH_undine_story.31</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.32.html"><code>STH_undine_story.32</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.22.html">Incoming message</a> (<code>STH_undine_story.22</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.21.html">Andine homeworld located</a> (<code>STH_undine_story.21</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.23.html">Undine Civil War</a> (<code>STH_undine_story.23</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.30.html">No information found</a> (<code>STH_undine_story.30</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

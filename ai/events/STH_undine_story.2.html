@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Parasitic Lifeforms detected - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Parasitic Lifeforms detected</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.2">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Parasitic Lifeforms detected (text key <code>STH_undine_story.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undinePlanet1</code> (<a href="https://www.stnewhorizons.org/pictures/undine.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our scouting pods have picked up a new lifeform dwelling within our domain, these parasitic life forms are a threat to our biological mastery of our space as they appear to feed on the biomass and disrupting the balance of the fluid.</p>
+
+<p>This insult to our dominance cannot stand.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"undine_vanguard"</em> is set</li>
+<li>Is player-controlled</li>
+<li>Galaxy Size: Milky Way Galaxy 1400+ Star Systems 89+ Empires Lore-Rich Static Galaxy The Official New Horizons Map: The entire Milky Way galaxy inside one epic map. OR Galaxy Size: Milky Way Galaxy (with Quadrants) 1400+ Star Systems 89+ Empires Lore-Rich Static Galaxy The Official New Horizons Map: The entire Milky Way galaxy inside one epic map. With quadrant barriers includes to divide the map. OR Galaxy Size: Milky Way Galaxy (Medium) 900+ Star Systems 30+ Empires Lore-Rich Static Galaxy The entire Milky Way inside a smaller epic map. OR Galaxy Size: Lore Milky Way Galaxy Approx 3K+ Lore Star Systems 95+ Empires Star Charts Lore-Rich Static Galaxy The New Horizons Star Charts Map: The entire 4 Quadrants as shown in the official ST Star Charts inside one epic map. OR Galaxy Size: Delta Quadrant 600+ Star Systems 18 Empires Lore-Rich Static Galaxy Fight the Borg, or play the Borg, in this map of the Delta Quadrant.</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Create Advendinus Country: <strong>yes</strong></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Fluid Critter 1</li></ul></li>
+  <li>Remember this as target <em>"dwellers_1"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Fluid Critter 2</li></ul></li>
+  <li>Remember this as target <em>"dwellers_2"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Aundine</li></ul></li>
+  <li>Remember this as target <em>"dwellers_3"</em></li>
+  <li>Set Carrier Flag: Dwellers 3</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"fluidic_dwellers"</em> is set</li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Fluidic Dwellers</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "fluidic dwellers"</li>
+      <li>Set fleet flag <em>"undine_dwellers_1"</em></li>
+      <li><strong>Repeat while:</strong><ul>
+        <li><code>count = 3</code></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: NAME Small Space Organism Zebra</li></ul></li></ul></li>
+      <li><strong>Repeat while:</strong><ul>
+        <li><code>count = 5</code></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: NAME Large Space Organism Zebra</li></ul></li></ul></li>
+      <li>+3 Set Formation Scale</li>
+      <li>Set Location: Event Target:Dwellers 1</li>
+      <li>Set Fleet Stance: Aggressive</li>
+      <li>Set Aggro Range Measure From: Self</li>
+      <li>+100 Set Aggro Range</li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Fluidic Dwellers</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "fluidic dwellers"</li>
+      <li>Set fleet flag <em>"undine_dwellers_2"</em></li>
+      <li><strong>Repeat while:</strong><ul>
+        <li><code>count = 3</code></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: NAME Small Space Organism Zebra</li></ul></li></ul></li>
+      <li><strong>Repeat while:</strong><ul>
+        <li><code>count = 5</code></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: NAME Large Space Organism Zebra</li></ul></li></ul></li>
+      <li>+3 Set Formation Scale</li>
+      <li>Set Location: Event Target:Dwellers 2</li>
+      <li>Set Fleet Stance: Aggressive</li>
+      <li>Set Aggro Range Measure From: Self</li>
+      <li>+100 Set Aggro Range</li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Fluidic Dwellers</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "fluidic dwellers"</li>
+      <li>Set fleet flag <em>"undine_dwellers_3"</em></li>
+      <li><strong>Repeat while:</strong><ul>
+        <li><code>count = 3</code></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: NAME Small Space Organism Zebra</li></ul></li></ul></li>
+      <li><strong>Repeat while:</strong><ul>
+        <li><code>count = 5</code></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: NAME Large Space Organism Zebra</li></ul></li></ul></li>
+      <li>+3 Set Formation Scale</li>
+      <li>Set Location: Event Target:Dwellers 3</li>
+      <li>Set Fleet Stance: Aggressive</li>
+      <li>Set Aggro Range Measure From: Self</li>
+      <li>+100 Set Aggro Range</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>We shall find and destroy.</li>
+</ol>
+
+<h2>Option 1 of 1: We shall find and destroy.</h2>
+
+<p>Button text key: <code>STH_undine_story.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"cleansing_the_fluidic_realm"</em></li>
+<li><strong>Begin event chain:</strong><ul>
+  <li>Event Chain: Master Of The Fluidic Chain</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.4.html">STH_undine_story.4</a> after 2160 days (random delay up to 30 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.4.html">Lifeforms eradicated</a> (<code>STH_undine_story.4</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cleansing_the_fluidic_realm</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.1.html"><code>STH_undine_story.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.4.html">Lifeforms eradicated</a> (<code>STH_undine_story.4</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.1.html"><code>STH_undine_story.1</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.1.html"><code>STH_undine_story.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2.html">Parasitic Lifeforms detected</a> (<code>STH_undine_story.2</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.4.html">Lifeforms eradicated</a> (<code>STH_undine_story.4</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.10.html">New bio-sculpting method found</a> (<code>STH_undine_story.10</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3.html"><code>STH_undine_story.3</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3000.html"><code>STH_undine_story.3000</code></a></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>master_of_the_fluidic_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>mastery_objects_gained</code> (goal 4)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineThreat</code></li>
+<li><strong>Source file:</strong> <code>STH_undine_event_chains.txt</code></li>
+<li><strong>Other events referring to it (10):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3.html"><code>STH_undine_story.3</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.4.html">Lifeforms eradicated</a> (<code>STH_undine_story.4</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.24.html">Victory</a> (<code>STH_undine_story.24</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.30.html">No information found</a> (<code>STH_undine_story.30</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.31.html">Under Attack!</a> (<code>STH_undine_story.31</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.33.html">No trace of the Andine found</a> (<code>STH_undine_story.33</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.34.html">Ancient Relic Found</a> (<code>STH_undine_story.34</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.50.html">Fluidic Rift Detected</a> (<code>STH_undine_story.50</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.87.html">Victory</a> (<code>STH_undine_story.87</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3001.html">Fluidic Rift Detected</a> (<code>STH_undine_story.3001</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>cleansing_the_fluidic_realm</code>, <code>undine_dwellers_1</code>, <code>undine_dwellers_2</code>, <code>undine_dwellers_3</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

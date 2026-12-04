@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fluidic Space - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fluidic Space</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_crisis.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-crisis.html">Events &gt; STH_undine_crisis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&amp;selectedEvent=STH_undine_crisis.5">https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&amp;selectedEvent=STH_undine_crisis.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_crisis</code> (faction: species_8472, category: crisis, 17 events)</li>
+<li><strong>Title:</strong> Fluidic Space (text key <code>STH_undine_crisis.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineBorg1</code> (<a href="https://www.stnewhorizons.org/pictures/undineBorg1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_crisis.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Efforts to open a portal into Fluidic Space have been successful. The Collective now has the means to enter the domain at will.</p>
+
+<p>Initial sensor telemetry suggests evidence of intelligent life, however this is not certain. Several options are available.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"exploredFluidicSpace"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Following previous forays into Fluidic Space, the Collective has amassed a wealth of knowledge about the domain, as well as recovered valuable biological samples for assimilation.</p>
+
+<p>Continued exploration could return even more data.</p>
+
+<p>A new special project has been added to your mission log.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"exploredFluidicSpace"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Borg Empire: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"undine_vanguard"</em> is set</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Parallel-Dimensional Travel</li>
+    <li>Message: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"fluidicSpaceExplorationDelayed"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"firstFluidicSpaceDiscovery"</em> is set</li>
+    <li>Country flag <em>"exploredFluidicSpace"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"firstFluidicSpaceDiscovery"</em></li>
+    <li><strong>Enable special project:</strong><ul>
+      <li>Name: Assimilate Fluidic Space Microbes</li>
+      <li>Owner: Root</li>
+      <li>Location: Capital Scope</li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>Not:</strong> Country flag <em>"secondFluidicSpaceDiscovery"</em> is set</li>
+    <li>Country flag <em>"exploredFluidicSpace"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"secondFluidicSpaceDiscovery"</em></li>
+    <li><strong>Enable special project:</strong><ul>
+      <li>Name: Assimilate Fluidic Space Reef Organism</li>
+      <li>Owner: Root</li>
+      <li>Location: Capital Scope</li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>Not:</strong> Has Special Project: Assimilate Additional Fluidic Space Samples</li>
+    <li>Country flag <em>"exploredFluidicSpace"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Enable special project:</strong><ul>
+      <li>Name: Assimilate Additional Fluidic Space Samples</li>
+      <li>Owner: Root</li>
+      <li>Location: Capital Scope</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Remove country flag <em>"fluidicSpaceExplorationDelayed"</em></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Send a small probe fleet.</li>
+<li>Send a large probe fleet.</li>
+<li>Review in 720 cycles.</li>
+<li>Terminate the research.</li>
+</ol>
+
+<h2>Option 1 of 4: Send a small probe fleet.</h2>
+
+<p>Button text key: <code>STH_undine_crisis.5.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Energy Credits: Amount: at least 1000</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Energy Cost: <strong>yes</strong></li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 1</code></li>
+  <li><code>max = 1500</code></li>
+  <li><code>min = 1500</code></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"exploredFluidicSpace"</em></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>80:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.html">STH_undine_crisis.5</a> after 720 days (random delay up to 90 days)</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Create Undine Crisis: <strong>yes</strong></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.7.html">STH_undine_crisis.7</a> after 1 days</li>
+      <li><strong>For every country:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Has communications with The root scope</li>
+          <li><strong>Not:</strong> Is Country: Root</li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.6.html">STH_undine_crisis.6</a> after 28 days (random delay up to 7 days)</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.html">Fluidic Space</a> (<code>STH_undine_crisis.5</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.6.html">Fluidic Invasion</a> (<code>STH_undine_crisis.6</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.7.html">Fluidic Invasion</a> (<code>STH_undine_crisis.7</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>exploredFluidicSpace</code></p>
+
+<h2>Option 2 of 4: Send a large probe fleet.</h2>
+
+<p>Button text key: <code>STH_undine_crisis.5.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Energy Credits: Amount: at least 5000</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Colossal Fixed Energy Cost: <strong>yes</strong></li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 1</code></li>
+  <li><code>max = 7500</code></li>
+  <li><code>min = 7500</code></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"exploredFluidicSpace"</em></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.html">STH_undine_crisis.5</a> after 720 days (random delay up to 90 days)</li></ul></li>
+    <li><strong>40:</strong><ul>
+      <li>Create Undine Crisis: <strong>yes</strong></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.7.html">STH_undine_crisis.7</a> after 1 days</li>
+      <li><strong>For every country:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Has communications with The root scope</li>
+          <li><strong>Not:</strong> Is Country: Root</li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.6.html">STH_undine_crisis.6</a> after 28 days (random delay up to 7 days)</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.html">Fluidic Space</a> (<code>STH_undine_crisis.5</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.6.html">Fluidic Invasion</a> (<code>STH_undine_crisis.6</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.7.html">Fluidic Invasion</a> (<code>STH_undine_crisis.7</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>exploredFluidicSpace</code></p>
+
+<h2>Option 3 of 4: Review in 720 cycles.</h2>
+
+<p>Button text key: <code>STH_undine_crisis.5.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"fluidicSpaceExplorationDelayed"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.html">STH_undine_crisis.5</a> after 720 days (random delay up to 90 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.html">Fluidic Space</a> (<code>STH_undine_crisis.5</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fluidicSpaceExplorationDelayed</code></p>
+
+<h2>Option 4 of 4: Terminate the research.</h2>
+
+<p>Button text key: <code>STH_undine_crisis.5.d</code></p>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.3.html">Fluidic Space</a> (<code>STH_undine_crisis.3</code>) - via option 1 "Proceed."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.html">Fluidic Space</a> (<code>STH_undine_crisis.5</code>) - via option 1 "Send a small probe fleet.", option 2 "Send a large probe fleet.", option 3 "Review in 720 cycles."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.html">Fluidic Space</a> (<code>STH_undine_crisis.5</code>) - from option 1, option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.6.html">Fluidic Invasion</a> (<code>STH_undine_crisis.6</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.7.html">Fluidic Invasion</a> (<code>STH_undine_crisis.7</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.1.html">Fluidic Space</a> (<code>STH_undine_crisis.1</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.1.html">Fluidic Space</a> (<code>STH_undine_crisis.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.2.html">Strange Readings</a> (<code>STH_undine_crisis.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.3.html">Fluidic Space</a> (<code>STH_undine_crisis.3</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.4.html">Strange Readings</a> (<code>STH_undine_crisis.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.html">Fluidic Space</a> (<code>STH_undine_crisis.5</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.6.html">Fluidic Invasion</a> (<code>STH_undine_crisis.6</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.7.html">Fluidic Invasion</a> (<code>STH_undine_crisis.7</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>exploredFluidicSpace</code>, <code>firstFluidicSpaceDiscovery</code>, <code>fluidicSpaceExplorationDelayed</code>, <code>secondFluidicSpaceDiscovery</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

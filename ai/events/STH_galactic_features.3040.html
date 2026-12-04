@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>You could stay forever... - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3040.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>You could stay forever...</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3040</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3040">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3040</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> You could stay forever... (text key <code>STH_galactic_features.3040.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_nexus2</code> (<a href="https://www.stnewhorizons.org/pictures/nexus2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The single glint from a red bauble brings back the memory of a life once led, the image of a mountainside and the red firey crackle of a ribbon echoing alongside the Christmas tinsel. [veridian_ship_leader.GetName] wonders if there is something else they should be doing.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Remain in the embrace of the Nexus.</li>
+<li>Break free of its hold.</li>
+</ol>
+
+<h2>Option 1 of 2: Remain in the embrace of the Nexus.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3040.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"generations_nexus_stuck"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3045.html">STH_galactic_features.3045</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3045.html">History Repeats itself</a> (<code>STH_galactic_features.3045</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>generations_nexus_stuck</code></p>
+
+<h2>Option 2 of 2: Break free of its hold.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3040.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"generations_nexus_tempted"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"generations_nexus_escaped"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"leader_lost_to_nexus"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3041.html">STH_galactic_features.3041</a></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3042.html">STH_galactic_features.3042</a></li>
+  <li>Set country flag <em>"generations_nexus_solo"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3041.html">Who am I to argue with history?</a> (<code>STH_galactic_features.3041</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3042.html">Sometimes it takes courage to try</a> (<code>STH_galactic_features.3042</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>generations_nexus_escaped</code>, <code>generations_nexus_solo</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3039.html">Time has no meaning there</a> (<code>STH_galactic_features.3039</code>) - via option 1 "It is so perfect.", option 2 "[veridian_ship_leader.GetName] could stay forever.", option 3 "Something... doesn't seem right."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3041.html">Who am I to argue with history?</a> (<code>STH_galactic_features.3041</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3042.html">Sometimes it takes courage to try</a> (<code>STH_galactic_features.3042</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3045.html">History Repeats itself</a> (<code>STH_galactic_features.3045</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3033.html">Duras Sisters Defeated</a> (<code>STH_galactic_features.3033</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3033.html">Duras Sisters Defeated</a> (<code>STH_galactic_features.3033</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.html">Time is the fire in which we burn</a> (<code>STH_galactic_features.3036</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3037.html">So many things unfinished in our lives</a> (<code>STH_galactic_features.3037</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3038.html">Time has no meaning there</a> (<code>STH_galactic_features.3038</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3039.html">Time has no meaning there</a> (<code>STH_galactic_features.3039</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3040.html">You could stay forever...</a> (<code>STH_galactic_features.3040</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>generations_nexus_escaped</code>, <code>generations_nexus_solo</code>, <code>generations_nexus_stuck</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

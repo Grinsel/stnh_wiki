@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Sword of Kahless - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.11.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Sword of Kahless</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_story.11</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.html">Events &gt; STH_klingon_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.11">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.11</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_story</code> (faction: klingon, category: story, 88 events)</li>
+<li><strong>Title:</strong> The Sword of Kahless (text key <code>STH_klingon_story.11.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:swordOfKahless2Target</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_theSwordOfKahless3</code> (<a href="https://www.stnewhorizons.org/pictures/theSwordOfKahless3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Seven crew members of the [Root.GetFleetName] died attempting to locate the vault, crushed and incinerated as their environmental suits failed under the pressure and heat. [Root.GetLeaderName], leading the last leg of the expedition from the front, was unperturbed.</p>
+
+<p>After months of exploring the cave networks across the southern highlands, at last a faint energy signature has been discovered. Beaming to the location [Root.GetLeaderName] is presented with a Hur'q forcefield barring the way to the airlock of the storage vault.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any System:</strong><ul>
+    <li><strong>Any System Planet:</strong><ul>
+      <li><strong>Not:</strong> The owner exists</li>
+      <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li>
+    <li><strong>Distance:</strong><ul>
+      <li>Source: Root.Owner.Capital Scope.Solar System</li>
+      <li>Min Distance: at least 50</li>
+      <li>Max Distance: at most 200</li></ul></li>
+    <li>Is Valid Sword Of Kahless Target System: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any System Planet:</strong><ul>
+        <li><strong>Not:</strong> The owner exists</li>
+        <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li>
+      <li><strong>Distance:</strong><ul>
+        <li>Source: Root.Owner.Capital Scope.Solar System</li>
+        <li>Min Distance: at least 50</li>
+        <li>Max Distance: at most 200</li></ul></li>
+      <li>Is Valid Sword Of Kahless Target System: <strong>yes</strong></li></ul></li>
+    <li><strong>Random System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>Not:</strong> The owner exists</li>
+        <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li>
+      <li>Remember this as target <em>"swordOfKahless2Target"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>The owner -&gt; The capital planet -&gt; The star system:</strong><ul>
+    <li><strong>Closest System:</strong><ul>
+      <li>+5 Min Steps</li>
+      <li><strong>Where:</strong><ul>
+        <li>Is Valid Sword Of Kahless Target System: <strong>yes</strong></li>
+        <li><strong>Any System Planet:</strong><ul>
+          <li><strong>Not:</strong> The owner exists</li>
+          <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li></ul></li>
+      <li><strong>Random System Planet:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>Not:</strong> The owner exists</li>
+          <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li>
+        <li>Remember this as target <em>"swordOfKahless2Target"</em></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Target "swordOfKahless2Target":</strong><ul>
+  <li>Set Carrier Flag: SwordOfKahless2Target</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Open the vault!</li>
+</ol>
+
+<h2>Option 1 of 1: Open the vault!</h2>
+
+<p>Button text key: <code>STH_klingon_story.11.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Medium Scaling Research Reward:</strong><ul>
+    <li>Research Type: Physics Research</li></ul></li>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Jungle Investigation</li>
+    <li>Location: Event Target:SwordOfKahless2Target</li>
+    <li>Owner: Root.Owner</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

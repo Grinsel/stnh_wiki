@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Lost in Space - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Lost in Space</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_minor_anomaly.500</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-minor-anomaly.html">Events &gt; STH_minor_anomaly</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&amp;selectedEvent=STH_minor_anomaly.500">https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&amp;selectedEvent=STH_minor_anomaly.500</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_minor_anomaly</code> (faction: generic, category: anomaly, 43 events)</li>
+<li><strong>Title:</strong> Lost in Space (text key <code>STH_minor_anomaly.500.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_derelict_ship</code> (<a href="https://www.stnewhorizons.org/pictures/derelict_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_minor_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The signal we intercepted was a distress call from a ship in orbit around [From.GetName]. The ship is not giving off any heat signatures and seems to be drifting. A Special Project has been issued to investigate what has happened to the crew.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/story.5.html">story.5</a> after 15 days</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Intriguing.</li>
+<li>We don't have time for this.</li>
+</ol>
+
+<h2>Option 1 of 2: Intriguing.</h2>
+
+<p>Button text key: <code>INTRIGUING</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Set Carrier Flag: Derelict Ship Planet</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Derelict Ship</li>
+    <li>Location: From</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li>Remember this as target <em>"DerelictShipLocation"</em></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "DerelictShipLocation":</strong><ul>
+    <li><strong>Enable special project:</strong><ul>
+      <li>Name: Derelict Ship</li>
+      <li>Owner: Root</li>
+      <li>Location: This</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: We don't have time for this.</h2>
+
+<p>Button text key: <code>NOTIME</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 79 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.115.html">Cell Cells</a> (<code>anomaly.115</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.120.html">Eddic, Monolithic</a> (<code>anomaly.120</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.135.html">Abandoned Amusement Park</a> (<code>anomaly.135</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.195.html">Misty Shores</a> (<code>anomaly.195</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.200.html">Geothermal</a> (<code>anomaly.200</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.235.html">Lightshow</a> (<code>anomaly.235</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.25.html">Derelict Shipyard</a> (<code>anomaly.25</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.250.html">A Whiff of Something</a> (<code>anomaly.250</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.2530.html">Signs of Battle</a> (<code>anomaly.2530</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.2540.html">Alien Mural</a> (<code>anomaly.2540</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.255.html">Apocalypse Past</a> (<code>anomaly.255</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.2550.html">Automated Shipyard</a> (<code>anomaly.2550</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.260.html">Mineral Factorial</a> (<code>anomaly.260</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.265.html">Alien Drag Racing</a> (<code>anomaly.265</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.270.html">Fender Bender</a> (<code>anomaly.270</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.275.html">Abandoned Thrusting</a> (<code>anomaly.275</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.295.html">Up is Down</a> (<code>anomaly.295</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.30.html">Junkyard</a> (<code>anomaly.30</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3005.html">Gilded Cage</a> (<code>anomaly.3005</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3010.html">Crystal Codex</a> (<code>anomaly.3010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3015.html">Alien Barracks</a> (<code>anomaly.3015</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3025.html">Ancient Automata</a> (<code>anomaly.3025</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3030.html">Hard Shoulder</a> (<code>anomaly.3030</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.305.html">Abandoned Cargo Pod</a> (<code>anomaly.305</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3050.html">Grinding Lattice</a> (<code>anomaly.3050</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3060.html">Head in the Sand</a> (<code>anomaly.3060</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3080.html">Toy Factory</a> (<code>anomaly.3080</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.310.html">Social Experiment</a> (<code>anomaly.310</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.315.html">Aerostat Colonies</a> (<code>anomaly.315</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.320.html">Debris Field</a> (<code>anomaly.320</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.325.html">Crushed Cruiser</a> (<code>anomaly.325</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.35.html">Crashed Scout Craft</a> (<code>anomaly.35</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.40.html">Automated Mining Base</a> (<code>anomaly.40</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4000.html">Life Finds a Way</a> (<code>anomaly.4000</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4010.html">Lost in Space</a> (<code>anomaly.4010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4015.html">The Final Rest</a> (<code>anomaly.4015</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4020.html">Leviathan Down</a> (<code>anomaly.4020</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4030.html">The Servants of Sand</a> (<code>anomaly.4030</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4065.html">Mining Your Own Business</a> (<code>anomaly.4065</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4080.html">Abandoned Sensor Array</a> (<code>anomaly.4080</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4085.html">Adrift</a> (<code>anomaly.4085</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4105.html">The Fumes Lie Thick</a> (<code>anomaly.4105</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4135.html">Teachings of Settlers</a> (<code>anomaly.4135</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4140.html">Teachings of Explorers</a> (<code>anomaly.4140</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4150.html">Teachings of Traders</a> (<code>anomaly.4150</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4157.html">Cryopod Warrior</a> (<code>anomaly.4157</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.5.html">Pirate Treasure</a> (<code>anomaly.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.625.html">Mummified Pilot</a> (<code>anomaly.625</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.630.html">Ancient Life Pod</a> (<code>anomaly.630</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.635.html">Alien Writing</a> (<code>anomaly.635</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.65.html">Crashed Ore Freighter</a> (<code>anomaly.65</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.650.html">Solar Sailer</a> (<code>anomaly.650</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.655.html">Glancing Hit</a> (<code>anomaly.655</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.660.html">Towed Asteroid</a> (<code>anomaly.660</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.670.html">Nuclear Devastation</a> (<code>anomaly.670</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.685.html">Runaway Greenhouse Effect</a> (<code>anomaly.685</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.690.html">Ammonia Biosphere</a> (<code>anomaly.690</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.705.html">Ancient Survey Marker</a> (<code>anomaly.705</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.95.html">Important to Someone Else</a> (<code>anomaly.95</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly_failure.4012.html">Critical Failure</a> (<code>anomaly_failure.4012</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/anomaly.121.html">Eddic, Monolithic</a> (<code>anomaly.121</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/story.3.html">Contact Report: Planetary Animalia</a> (<code>story.3</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4018.html"><code>anomaly.4018</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4158.html">Cryopod Warrior</a> (<code>anomaly.4158</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4159.html">Cryopod Warrior</a> (<code>anomaly.4159</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/anomaly_failure.4011.html">Special Project Failed</a> (<code>anomaly_failure.4011</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/anomaly.50.html">Weapons Target Range</a> (<code>anomaly.50</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/anomaly.145.html">What Music They Make</a> (<code>anomaly.145</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/anomaly.3055.html">Wooden Hegemony</a> (<code>anomaly.3055</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4100.html">The Rulers of the Water Plains</a> (<code>anomaly.4100</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4115.html">Lurking in the Dark</a> (<code>anomaly.4115</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4160.html">Cryopod Warrior</a> (<code>anomaly.4160</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4161.html">Cryopod Warrior</a> (<code>anomaly.4161</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4162.html">Cryopod Warrior</a> (<code>anomaly.4162</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4163.html">Cryopod Warrior</a> (<code>anomaly.4163</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4103.html">The Rulers of the Water Plains</a> (<code>anomaly.4103</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4104.html">The Rulers of the Water Plains</a> (<code>anomaly.4104</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

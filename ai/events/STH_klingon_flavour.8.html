@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Deeds Worthy of Song - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.8.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Deeds Worthy of Song</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_flavour.8</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-flavour.html">Events &gt; STH_klingon_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_flavour&amp;selectedEvent=STH_klingon_flavour.8">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_flavour&amp;selectedEvent=STH_klingon_flavour.8</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_flavour</code> (faction: klingon, category: misc, 17 events)</li>
+<li><strong>Title:</strong> Deeds Worthy of Song (text key <code>STH_klingon_flavour.8.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_theSwordOfKahless2</code> (<a href="https://www.stnewhorizons.org/pictures/theSwordOfKahless2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Having defeated the [From.GetName] bIHnuch in glorious battle, Captain [officer.GetName] has earned [officer.GetHerHim]self the respect of many in the [This.GetName].</p>
+
+<p>Songwrights across [This.Capital.GetName] compete for the honour of putting [officer.GetName]'s deeds to song.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Qonos Story Empire: <strong>yes</strong></li>
+<li><strong>FROMFROM:</strong><ul>
+  <li>The leader exists</li>
+  <li><strong>The leader:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li><strong>Not:</strong> Leader flag <em>"opera_worthy"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>FROMFROM:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Remember this as target <em>"officer"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Commission the opera.</li>
+<li>Now is not the time for song.</li>
+</ol>
+
+<h2>Option 1 of 2: Commission the opera.</h2>
+
+<p>Button text key: <code>STH_klingon_flavour.8.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Influence</li>
+  <li>Amount: more than 99</li></ul></li>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Energy Credits</li>
+  <li>Amount: more than 199</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -200, Influence -100</li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Deeds Worthy of Song</li>
+  <li>Location: Root.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>Target "officer":</strong><ul>
+  <li>Set leader flag <em>"opera_worthy"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>opera_worthy</code></p>
+
+<h2>Option 2 of 2: Now is not the time for song.</h2>
+
+<p>Button text key: <code>STH_klingon_flavour.8.b</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>opera_worthy</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

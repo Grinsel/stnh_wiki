@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Transmission From Kai [bajoranKai.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Transmission From Kai [bajoranKai.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_flavour.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.html">Events &gt; STH_federation_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.2">https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_flavour</code> (faction: federation, category: misc, 80 events)</li>
+<li><strong>Title:</strong> Incoming Transmission From Kai [bajoranKai.GetName] (text key <code>STH_federation_flavour.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings child, I am Kai [bajoranKai.GetName]. Thank you for allowing me to voice my concerns on this matter.</p>
+
+<p>The family earrings my people wear are a key facet of the expression of their faith in the Prophets.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"bajoran_republic"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"bajoranReligionCountry"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"bajoranKai"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"bajoranKai"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Amend the dress code.</li>
+<li>Tell me more about the earrings.</li>
+<li>The dress code is non-negotiable.</li>
+</ol>
+
+<h2>Option 1 of 3: Amend the dress code.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.2.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>[bajoran_republic.GetName]'s Federation accession process accelerated 10%.</em> (key <code>STH_federation_flavour.2.a.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Influence: Amount: at least 25</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Walk in the Prophet's light, child.</li>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: [Target.GetAdjective] Integration into the [Owner.GetAdjective]</li></ul></li>
+  <li>+250 Add Situation Progress</li></ul></li>
+<li>Tiny Fixed Influence Cost: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 2 of 3: Tell me more about the earrings.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.2.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The earrings are but the most visible symbols of our faith. Each is unique, bearing the symbol of the family of the wearer. Newly engaged couples will exchange earrings as a token of their love for each other and the Prophets. These may look like mere trinkets to you, [Root.GetRulerTitle], but they have been central to our identity for tens of thousands of years!</li>
+</ul>
+
+<h2>Option 3 of 3: The dress code is non-negotiable.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.2.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>[bajoran_republic.GetName]'s Federation accession process set back 10%.</em> (key <code>STH_federation_flavour.2.c.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> The Prophets will not be pleased, hear me.</li>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: [Target.GetAdjective] Integration into the [Owner.GetAdjective]</li></ul></li>
+  <li>-500 Add Situation Progress</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>80:</strong></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.3.html">STH_federation_flavour.3</a> after 4 days</li></ul></li></ul></li></ul></li>
+<li>Tiny Fixed Unity Reward: <strong>yes</strong></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.3.html">Bajor Backs out of Federation Membership</a> (<code>STH_federation_flavour.3</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.1.html">[bajoran_republic.GetName] Accession Process</a> (<code>STH_federation_flavour.1</code>) - via option 1 "Schedule a meeting with the Kai."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.3.html">Bajor Backs out of Federation Membership</a> (<code>STH_federation_flavour.3</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.1.html">[bajoran_republic.GetName] Accession Process</a> (<code>STH_federation_flavour.1</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.1.html">[bajoran_republic.GetName] Accession Process</a> (<code>STH_federation_flavour.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.2.html">Incoming Transmission From Kai [bajoranKai.GetName]</a> (<code>STH_federation_flavour.2</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.3.html">Bajor Backs out of Federation Membership</a> (<code>STH_federation_flavour.3</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

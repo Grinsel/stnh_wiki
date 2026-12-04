@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Transmission from Cardassia Prime - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.19.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Transmission from Cardassia Prime</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.19</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.19">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.19</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> Incoming Transmission from Cardassia Prime (text key <code>STH_galactic_war.19.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>cardassian_room</code> (<a href="https://www.stnewhorizons.org/pictures/cardassian_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Attention [Root.GetRulerTitle] [Root.GetRulerName], this is your first and final warning from the Cardassian Union. You will cease all operations along our border, the arming and provokation of your colonists will end immediately and your activities in our border region will hault.</p>
+
+<p>Should you continue to test our resolve you will see that the Cardassian Union has teeth, just ask your recent wounded.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.20.html">STH_galactic_war.20</a> after 30 days (random delay up to 10 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li>Remember this as target <em>"cardassian_leader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>We do not tolerate such threats.</li>
+<li>Attempt to diffuse the situation.</li>
+<li>Agree to backdown from the region.</li>
+</ol>
+
+<h2>Option 1 of 3: We do not tolerate such threats.</h2>
+
+<p>Button text key: <code>STH_galactic_war.19.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "united federation of planets"</li>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Federation - Cardassian Border Tension.</li></ul></li>
+    <li>Set Situation Locked: <strong>no</strong></li>
+    <li>+15 Add Situation Progress</li></ul></li></ul></li>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: Federation - Cardassian Border Tension.</li></ul></li>
+  <li>Set Situation Locked: <strong>no</strong></li>
+  <li>+10 Add Situation Progress</li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Attempt to diffuse the situation.</h2>
+
+<p>Button text key: <code>STH_galactic_war.19.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: Federation - Cardassian Border Tension.</li></ul></li>
+  <li>Set Situation Locked: <strong>no</strong></li>
+  <li>-10 Add Situation Progress</li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Agree to backdown from the region.</h2>
+
+<p>Button text key: <code>STH_galactic_war.19.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_small_boost"</em> towards Target "united federation of planets"</li>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Federation - Cardassian Border Tension.</li></ul></li>
+    <li>Set Situation Locked: <strong>no</strong></li>
+    <li>-25 Add Situation Progress</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.18.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.18</code>) - via option 1 "Issue a warning."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.20.html">Healthcare Emergency declared on [border_war_plague_planet.GetName]</a> (<code>STH_galactic_war.20</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.html"><code>STH_galactic_war.10</code></a>; this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.html"><code>STH_galactic_war.10</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.html">Federation War Conference</a> (<code>STH_galactic_war.12</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.html"><code>STH_galactic_war.13</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.14.html">Federation-[cardassian_federation_border_war_neighbour.GetName] Peace Summit</a> (<code>STH_galactic_war.14</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.17.html">Embassy Bombing</a> (<code>STH_galactic_war.17</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.18.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.18</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.19.html">Incoming Transmission from Cardassia Prime</a> (<code>STH_galactic_war.19</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

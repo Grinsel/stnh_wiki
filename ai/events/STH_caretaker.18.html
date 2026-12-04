@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The adventure continues - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_caretaker.18.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The adventure continues</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_caretaker.18</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.html">Events &gt; STH_caretaker</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.18">https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.18</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_caretaker</code> (faction: generic, category: misc, 137 events)</li>
+<li><strong>Title:</strong> The adventure continues (text key <code>STH_caretaker.18.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starfleetVoyager</code> (<a href="https://www.stnewhorizons.org/pictures/starfleetVoyager.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_caretaker_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>The Caretaker sends one final message 'thank you' and a burst of energy towards the small planet before lowering its shields. Voyager raises its shields and fires two high yield torpedoes which causes a chain reaction within the ancient station. The shockwave encompasses the hostile ships who beat a hasty retreat.</p>
+
+<p>Once the dust settles Captain Janeway knows that in securing the future of the innocent beings unaware of the action above them, she has trapped her crew and ship so many miles from home. But isn't this the duty of every Starfleet Captain and a mission to explore strange new worlds and go where no man has gone before...</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>The Caretaker sends one final message acknowledgement and a burst of energy towards the small planet before lowering its shields. The Havra raises its shields and fires two high yield torpedoes which causes a chain reaction within the ancient station. The shockwave encompasses the hostile ships who beat a hasty retreat. Once the dust settles Commander Rekar knows that with knowledge comes power but at the cost of a chance to return home. However the Commander knows that Havra means 'voyager' in his native tongue and this new domain could bring untold advantages for the empire.</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>The Caretaker acknowledges the sacrifice of the Vetar and sends a burst of energy towards the small planet before lowering its shields. Vetar raises its shields and fires two high yield torpedoes which causes a chain reaction within the ancient station. The shockwave encompasses the hostile ships who beat a hasty retreat. Once the calm is restored Gul Evek knows that the sacrifices made today could lead to benefits for all Cardassians and ultimately it is the duty of all loyal Cardassians to serve the Union.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"VOY_delta_quadrant_adventure"</em></li>
+<li>Set country flag <em>"caretaker_array_destroyed"</em></li>
+<li>Set country flag <em>"VOY_bonus_crew_caretaker"</em></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>We will do our duty.</li>
+<li>We will do our duty.</li>
+<li>We will do our duty.</li>
+</ol>
+
+<h2>Option 1 of 3: We will do our duty.</h2>
+
+<p>Button text key: <code>STH_caretaker.18.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Unity +100, Energy Credits +500, Engineering Research +100</li></ul></li>
+<li><strong>Target "voyaging ship leader":</strong><ul>
+  <li>+500 Add Experience</li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: We will do our duty.</h2>
+
+<p>Button text key: <code>STH_caretaker.18.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Unity +50, Minerals +550, Physics Research +100</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.40.html">STH_caretaker.40</a> after 100 days (random delay up to 10 days)</li></ul></li>
+<li><strong>Target "voyaging ship leader":</strong><ul>
+  <li>+500 Add Experience</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.40.html">Basics</a> (<code>STH_caretaker.40</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: We will do our duty.</h2>
+
+<p>Button text key: <code>STH_caretaker.18.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Unity +50, Energy Credits +550, Society Research +100</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.40.html">STH_caretaker.40</a> after 100 days (random delay up to 10 days)</li></ul></li>
+<li><strong>Target "voyaging ship leader":</strong><ul>
+  <li>+500 Add Experience</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.40.html">Basics</a> (<code>STH_caretaker.40</code>)</li>
+</ul>
+
+<h2>Triggered By (4)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.17.html"><code>STH_caretaker.17</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.20.html"><code>STH_caretaker.20</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.21.html"><code>STH_caretaker.21</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.22.html"><code>STH_caretaker.22</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.40.html">Basics</a> (<code>STH_caretaker.40</code>) - from option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 151 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>); this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.11.html">Aunt Adah's Farm</a> (<code>STH_caretaker.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.13.html">An intervention</a> (<code>STH_caretaker.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.14.html">A debt that can never be repaid</a> (<code>STH_caretaker.14</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.15.html"><code>STH_caretaker.15</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.16.html">Incoming Transmission from [delta_quadrant_hostile_1.GetSpeciesName].</a> (<code>STH_caretaker.16</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.17.html"><code>STH_caretaker.17</code></a></li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.18.html">The adventure continues</a> (<code>STH_caretaker.18</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>caretaker_array_destroyed</code>, <code>VOY_bonus_crew_caretaker</code>, <code>VOY_delta_quadrant_adventure</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

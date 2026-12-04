@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Monastery on P'Jem - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.34.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Monastery on P'Jem</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_vulcan_story.34</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-vulcan-story.html">Events &gt; STH_vulcan_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&amp;selectedEvent=STH_vulcan_story.34">https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&amp;selectedEvent=STH_vulcan_story.34</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_vulcan_story</code> (faction: vulcan, category: story, 70 events)</li>
+<li><strong>Title:</strong> Monastery on P'Jem (text key <code>STH_vulcan_story.34.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_pJem</code> (<a href="https://www.stnewhorizons.org/pictures/pJem.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_vulcan_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The strike team leader is convinced by [Root.Owner.GetCaptainTitle] [Root.GetLeaderName]'s argument that the [Root.Owner.GetName] is not involved in the subterfuge, and agrees to let the team return to the [Root.Fleet.GetName] only after verifying the destruction of the ship's communications array to prevent warning the [From.GetName] government.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"pjem_exposed"</em> is set</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>STH_vulcan_story.34.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove country flag <em>"pjem_visit_in_progress"</em></li>
+    <li>Establish Communications: Root.Fromfrom</li></ul></li>
+  <li><strong>The source's source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.35.html">STH_vulcan_story.35</a> after 3 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.35.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.35</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.33.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.33</code>) - via option 2 "This is none of our concern!"</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.35.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.35</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.31.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.31</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.31.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.31</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.32.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.32</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.33.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.33</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.34.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.34</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.36.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.36</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.37.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.37</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.35.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.35</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.38.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.38</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.39.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.39</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_vulcan_story.40.html">Monastery on P'Jem</a> (<code>STH_vulcan_story.40</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

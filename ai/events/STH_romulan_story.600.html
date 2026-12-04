@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Relics of the Sundering - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.600.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Relics of the Sundering</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_romulan_story.600</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-romulan-story.html">Events &gt; STH_romulan_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&amp;selectedEvent=STH_romulan_story.600">https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&amp;selectedEvent=STH_romulan_story.600</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_romulan_story</code> (faction: romulan, category: story, 33 events)</li>
+<li><strong>Title:</strong> Relics of the Sundering (text key <code>STH_romulan_story.600.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_relicsOfTheSundering1</code> (<a href="https://www.stnewhorizons.org/pictures/relicsOfTheSundering1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_romulan_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Despite months of searching for any more sign of vessels from the Sundering, sensors have picked up nothing that could possibly be another vessel. It appears that we have uncovered all there is to uncover.</p>
+
+<p>This epic project and the recovery of five of the eleven ships is unheard of, and triumphal parades are being held throughout the streets and cities of [Root.Capital.GetName], bringing our people closer together.</p>
+
+<p>This truly is a great time to be a [Root.GetSpeciesName].</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"sundering_1_complete"</em> is set</li>
+<li>Country flag <em>"sundering_2_complete"</em> is set</li>
+<li>Country flag <em>"sundering_3_complete"</em> is set</li>
+<li>Country flag <em>"sundering_4_complete"</em> is set</li>
+<li>Country flag <em>"sundering_5_complete"</em> is set</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>STH_romulan_story.600.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>End event chain: <em>"relics_of_the_sundering_chain"</em></li>
+<li>Large Scaling Unity Reward: <strong>yes</strong></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>relics_of_the_sundering_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>relics_of_the_sundering_chain_ships</code> (goal )</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_MirrorUniverse1</code></li>
+<li><strong>Source file:</strong> <code>STH_romulan_event_chains.txt</code></li>
+<li><strong>Other events referring to it (16):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.500.html">The Sundering</a> (<code>STH_romulan_story.500</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.510.html">Relics of the Sundering</a> (<code>STH_romulan_story.510</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.511.html">Relics of the Sundering</a> (<code>STH_romulan_story.511</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.512.html">Relics of the Sundering</a> (<code>STH_romulan_story.512</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.520.html">Relics of the Sundering</a> (<code>STH_romulan_story.520</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.521.html">Relics of the Sundering</a> (<code>STH_romulan_story.521</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.522.html">Relics of the Sundering</a> (<code>STH_romulan_story.522</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.530.html">Relics of the Sundering</a> (<code>STH_romulan_story.530</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.531.html">Relics of the Sundering</a> (<code>STH_romulan_story.531</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.532.html">Relics of the Sundering</a> (<code>STH_romulan_story.532</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.540.html">Relics of the Sundering</a> (<code>STH_romulan_story.540</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.541.html">Relics of the Sundering</a> (<code>STH_romulan_story.541</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.542.html">Relics of the Sundering</a> (<code>STH_romulan_story.542</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.550.html">Relics of the Sundering</a> (<code>STH_romulan_story.550</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.551.html">Relics of the Sundering</a> (<code>STH_romulan_story.551</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.552.html">Relics of the Sundering</a> (<code>STH_romulan_story.552</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

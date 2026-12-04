@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Distress Call - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.4000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Distress Call</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_distress_call_event.4000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.html">Events &gt; STH_distress_call_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&amp;selectedEvent=STH_distress_call_event.4000">https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&amp;selectedEvent=STH_distress_call_event.4000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_distress_call_event</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Distress Call (text key <code>STH_distress_call_event.4000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:ambushLocationDistress</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_spaceBackground</code> (<a href="https://www.stnewhorizons.org/pictures/spaceBackground.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_distress_call_event.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Having reached the location of the distress call it appears that we have run into an ambush, a group of pirates have lured us to a freighter and are now heading in the direction of our ships with weapons ready.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"distress_call_ambushed"</em></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: DistressLocation</li></ul></li>
+  <li>Remember this as target <em>"ambushLocationDistress"</em></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: NAME Pirates</li>
+  <li>Type: Pirate</li>
+  <li>Name List: PRT1</li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Set country flag <em>"ambush_pirates_country"</em></li>
+  <li>Remember this as target <em>"ambush_pirates_01"</em></li>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li></ul></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li><strong>Settings:</strong><ul>
+    <li>Spawn Debris: <strong>yes</strong></li>
+    <li>Is Boss: <strong>yes</strong></li></ul></li>
+  <li>Name: NAME Pirates</li>
+  <li><strong>Effect:</strong><ul>
+    <li>+100 Set Aggro Range</li>
+    <li>Set Fleet Stance: Aggressive</li>
+    <li>Set Aggro Range Measure From: Self</li>
+    <li>Transfer ownership to: Target "ambush pirates 01"</li>
+    <li>Set fleet flag <em>"ambush_pirates_fleet"</em></li>
+    <li>Remember this as target <em>"ambush_pirates"</em></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Black Earl</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Reaver</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Reaver</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Reaver</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Reaver</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: NAME Reaver</li>
+      <li>Graphical Culture: Pirate 01</li></ul></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li><strong>Set Location:</strong><ul>
+    <li><strong>Target:</strong> event_target:ambushLocationDistress</li>
+    <li>+100 Distance</li>
+    <li>Angle:</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Battle Stations.</li>
+</ol>
+
+<h2>Option 1 of 1: Battle Stations.</h2>
+
+<p>Button text key: <code>STH_distress_call_event.4000.a</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ambush_pirates_country</code>, <code>ambush_pirates_fleet</code>, <code>distress_call_ambushed</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

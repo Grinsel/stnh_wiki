@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Unicomplex Section - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/megastructures/STH_unimatrix_finished.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Unicomplex Section</h1>
+
+<ul>
+<li><strong>Type:</strong> Megastructure</li>
+<li><strong>ID:</strong> <code>STH_unimatrix_finished</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures &gt; STNH megastructures</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_unimatrix_finished">https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_unimatrix_finished</a></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A habitable Section which gives millions of Borg space to operate.</p>
+
+<h2>Stats</h2>
+
+<ul>
+<li><strong>Origin:</strong> STNH (shown on the wiki page by default)</li>
+<li><strong>Build Time:</strong> 720 days</li>
+<li><strong>Entity:</strong> <code>borg_01_unicomplex_entity</code></li>
+<li><strong>Construction entity:</strong> <code>unimatrix_ambience_entity</code></li>
+<li><strong>Upgrade From:</strong> none in the data</li>
+<li><strong>Portrait:</strong> <code>GFX_megastructure_construction_background</code></li>
+<li><strong>File:</strong> <code>STH_unicomplex.txt</code></li>
+</ul>
+
+<h2>Prerequisites</h2>
+
+<p>No technology prerequisites in the data.</p>
+
+<h2>Resources (cost, upkeep, production)</h2>
+
+<ul>
+<li>Category: Megastructures</li>
+<li><strong>Cost:</strong><ul>
+  <li>+2500 Minerals</li>
+  <li>+250 Alloys</li></ul></li>
+</ul>
+
+<h2>Possible (conditions to build)</h2>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Is Assimilator Tech: <strong>yes</strong></li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>Count System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Planet class is <strong>Unicomplex Section</strong></li></ul></li>
+    <li>Count: fewer than 3</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Count System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Planet class is <strong>Unicomplex Section</strong></li></ul></li>
+      <li>Count: fewer than 5</li></ul></li>
+    <li><strong>The source:</strong><ul>
+      <li>Is AI-controlled OR Has Active Tradition: Mega-scale Gravitic Compensators</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>On Build Complete (what happens when finished)</h2>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"owner"</em></li></ul></li>
+<li>Remember this as target <em>"solar_system"</em></li>
+<li><strong>Spawn Planet:</strong><ul>
+  <li>Class: Unicomplex Section</li>
+  <li>Location: Fromfrom</li>
+  <li><code>size = 15</code></li>
+  <li><strong>Init Effect:</strong><ul>
+    <li>Clear Deposits: <strong>yes</strong></li>
+    <li>Remember this as target <em>"unicomplexSpawn"</em></li>
+    <li>Change Pc: Unicomplex Section</li>
+    <li><strong>Set Planet Entity:</strong><ul>
+      <li>Entity: Orbital Habitat Entity</li>
+      <li>Graphical Culture: Borg 01</li></ul></li>
+    <li>Set Unicomplex Number Flag: <strong>yes</strong></li>
+    <li>Set Unicomplex System Number Flag: <strong>yes</strong></li>
+    <li>Set Unicomplex Name: <strong>yes</strong></li>
+    <li><strong>Set Surveyed:</strong><ul>
+      <li>Surveyed: <strong>yes</strong></li>
+      <li>Surveyor: FROM</li></ul></li>
+    <li>Transfer ownership to: The source</li>
+    <li><strong>Create Pop Group:</strong><ul>
+      <li>Species: From.Species</li></ul></li>
+    <li>Build: <strong>Local Node</strong></li>
+    <li>Add district: <strong>Drone Hive</strong></li>
+    <li>Add district: <strong>Energy Node</strong></li>
+    <li>Build: <strong>Secondary Maturation Chamber</strong></li>
+    <li>Build: <strong>Fusion Reactors</strong></li>
+    <li>Show megastructure icon: yes</li>
+    <li>Set Carrier Flag: Megastructure</li>
+    <li>Set Carrier Flag: UnicomplexGreen</li>
+    <li>Set Carrier Flag: Habitat</li>
+    <li>Unicomplex Defense Perimeter: <strong>yes</strong></li>
+    <li><strong>Create Ambient Object:</strong><ul>
+      <li>Type: Borg Unimatrix Structure 01 Object</li>
+      <li>Location: Planet</li>
+      <li><strong>Entity Offset:</strong><ul>
+        <li><code>min = 0</code></li>
+        <li><code>max = 0</code></li></ul></li>
+      <li><strong>Entity Offset Height:</strong><ul>
+        <li><code>min = -20</code></li>
+        <li><code>max = -20</code></li></ul></li>
+      <li>Entity Face Object: Star</li></ul></li>
+    <li>Set All Comms Surveyed: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Last Created Ambient Object:</strong><ul>
+  <li>Set Ambient Object Flag: UnicomplexAmbientFor:@Event Target:UnicomplexSpawn</li>
+  <li>Set Ambient Object Flag: UnicomplexGreen</li></ul></li>
+<li><strong>Target "unicomplexSpawn":</strong><ul>
+  <li><strong>Carrier Event:</strong><ul>
+    <li>Id: STH Borg.1008</li>
+    <li><code>days = 0</code></li>
+    <li><strong>Scopes:</strong><ul>
+      <li>From: From</li></ul></li></ul></li></ul></li>
+<li>Remove Megastructure: Fromfrom</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Has Carrier Flag: Unicomplex Part 1</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Unicomplex Expansion Location</li>
+    <li>Type: Unfinished Unicomplex Section</li>
+    <li>+0 Orbit Angle</li>
+    <li>+100 Orbit Distance</li>
+    <li>Owner: From</li>
+    <li>Graphical Culture: Fromfrom</li>
+    <li>Planet: Event Target:Solar System.Star</li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Has Carrier Flag: Unicomplex Part 2</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Unicomplex Expansion Location</li>
+    <li>Type: Unfinished Unicomplex Section</li>
+    <li>+72 Orbit Angle</li>
+    <li>+100 Orbit Distance</li>
+    <li>Owner: From</li>
+    <li>Graphical Culture: Fromfrom</li>
+    <li>Planet: Event Target:Solar System.Star</li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Has Carrier Flag: Unicomplex Part 3</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Unicomplex Expansion Location</li>
+    <li>Type: Unfinished Unicomplex Section</li>
+    <li>+144 Orbit Angle</li>
+    <li>+100 Orbit Distance</li>
+    <li>Owner: From</li>
+    <li>Graphical Culture: Fromfrom</li>
+    <li>Planet: Event Target:Solar System.Star</li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Has Carrier Flag: Unicomplex Part 4</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Unicomplex Expansion Location</li>
+    <li>Type: Unfinished Unicomplex Section</li>
+    <li>+216 Orbit Angle</li>
+    <li>+100 Orbit Distance</li>
+    <li>Owner: From</li>
+    <li>Graphical Culture: Fromfrom</li>
+    <li>Planet: Event Target:Solar System.Star</li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Has Carrier Flag: Unicomplex Part 5</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Unicomplex Expansion Location</li>
+    <li>Type: Unfinished Unicomplex Section</li>
+    <li>+288 Orbit Angle</li>
+    <li>+100 Orbit Distance</li>
+    <li>Owner: From</li>
+    <li>Graphical Culture: Fromfrom</li>
+    <li>Planet: Event Target:Solar System.Star</li></ul></li></ul></li>
+</ul>
+
+<h2>3D Model</h2>
+
+<p>The wiki page has a 3D model viewer for this megastructure, with these faction variants:</p>
+
+<ul>
+<li><code>generic</code></li>
+</ul>
+
+<h2>Flags set</h2>
+
+<p>Flags that this megastructure's scripts set (useful to find events that check them):</p>
+
+<ul>
+<li><code>unicomplexAmbientFor:@event_target:unicomplexSpawn</code></li>
+<li><code>unicomplexGreen</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

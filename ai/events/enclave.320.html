@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[salvager_enclave_country.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/enclave.320.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[salvager_enclave_country.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>enclave.320</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/enclave.html">Events &gt; enclave</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.320">https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.320</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>enclave</code> (faction: generic, category: misc, 68 events)</li>
+<li><strong>Title:</strong> [salvager_enclave_country.GetName] (text key <code>enclave.305.name</code>)</li>
+<li><strong>Triggered only:</strong> No (can fire on its own when its trigger conditions are met)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:salvager_enclave_system</code></li>
+<li><strong>Based on event:</strong> <a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>) (inherits its definition)</li>
+<li><strong>Picture:</strong> <code>salvagers_room</code> (<a href="https://www.stnewhorizons.org/pictures/salvagers_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>overlord_enclaves_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Marvelous! When a busted-up ship comes our way, we work hard to restore it back to working life. Right now we have the following types available.</p>
+
+<p>Know that every vessel we reclaim is sold under our Durasteel Guarantee. We're confident these ships will run more smoothly now than back when they were shipyard-fresh!</p>
+
+<p>Just bear in mind: reclamation is a time-consuming process. We cannot provide you an entire squadron without having to restock afterwards, so you may need to check back with us in future.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"salvager_enclave_recently_reclaimed_all"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Well, whenever a busted-up ship comes our way, we work hard to restore it back to working life. Unfortunately it appears our docks are empty at the moment!</p>
+
+<p>Please return later, and we'll see what we can do for you. It usually takes us around... 2 years for a complete set of refurbishments.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"salvager_enclave_recently_reclaimed_all"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Salvager Enclave Find Reclaimed Corvette Design: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Destroyers</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Salvager Enclave Find Reclaimed Destroyer Design: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Cruisers</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Salvager Enclave Find Reclaimed Cruiser Design: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Battleships</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Salvager Enclave Find Reclaimed Battleship Design: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Mid Game Years Passed: fewer than 0</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set variable <em>"reclaimed_cost_mult_comparable"</em> = 0.8</li>
+  <li>Set variable <em>"reclaimed_cost_mult"</em> = -0.8</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>End Game Years Passed: fewer than 0</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set variable <em>"reclaimed_cost_mult_comparable"</em> = 1</li>
+  <li>Set variable <em>"reclaimed_cost_mult"</em> = -1</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Set variable <em>"reclaimed_cost_mult_comparable"</em> = 1.3</li>
+  <li>Set variable <em>"reclaimed_cost_mult"</em> = -1.3</li></ul></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>Good to know. About your other services...</li>
+<li>Reclaimed Corvette.</li>
+<li>Reclaimed Corvette squadron.</li>
+<li>Reclaimed Destroyer.</li>
+<li>Reclaimed Cruiser.</li>
+<li>Reclaimed Battleship.</li>
+<li>Goodbye.</li>
+</ol>
+
+<h2>Option 1 of 7: Good to know. About your other services...</h2>
+
+<p>Button text key: <code>enclave.310.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">enclave.305</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>)</li>
+</ul>
+
+<h2>Option 2 of 7: Reclaimed Corvette.</h2>
+
+<p>Button text key: <code>enclave.320.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Purchase a Corvette of a design once used by the [salvager_reclaimed_corvette_country.GetName].</em> (key <code>enclave.320.b.tt</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 150</li>
+  <li>Mult: Reclaimed Cost Mult Comparable</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "salvager reclaimed corvette" exists</li>
+<li><strong>Not:</strong> Country flag <em>"salvager_enclave_recently_reclaimed_all"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits +150, Mult reclaimed_cost_mult</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The root scope</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Event Target:Salvager Reclaimed Corvette</li>
+        <li>Graphical Culture: Event Target:Salvager Enclave Country</li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> root.capital_scope</li></ul></li></ul></li></ul></li>
+  <li>Set variable <em>"reclaimed_ships_bought"</em> = 1</li>
+  <li><strong>Target "salvager enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 1</code></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">enclave.320</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">[salvager_enclave_country.GetName]</a> (<code>enclave.320</code>)</li>
+</ul>
+
+<h2>Option 3 of 7: Reclaimed Corvette squadron.</h2>
+
+<p>Button text key: <code>enclave.320.bb</code></p>
+
+<p><strong>Tooltip:</strong> <em>Purchase a small fleet of 10 Patrol Frigates, of a design once used by the [salvager_reclaimed_corvette_country.GetName]. This will occupy the Salvagers for some time; we will be unable to purchase other reclaimed ships for 2 years.</em> (key <code>enclave.320.bb.tt</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 1500</li>
+  <li>Mult: Reclaimed Cost Mult Comparable</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "salvager reclaimed corvette" exists</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"salvager_enclave_recently_reclaimed_all"</em> is set</li>
+  <li>Set variable <em>"reclaimed_ships_bought"</em> = [object Object]</li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>NOR = {
+    has_country_flag = salvager_enclave_recently_reclaimed_all
+    check_variable = {
+        which = reclaimed_ships_bought
+        value &gt; 0
+    }
+}</code></pre>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits +1500, Mult reclaimed_cost_mult</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The root scope</li>
+      <li><strong>Repeat while:</strong><ul>
+        <li><code>count = 10</code></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Design: Event Target:Salvager Reclaimed Corvette</li>
+          <li>Graphical Culture: Event Target:Salvager Enclave Country</li></ul></li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> root.capital_scope</li></ul></li></ul></li></ul></li>
+  <li>Set variable <em>"reclaimed_ships_bought"</em> = 10</li>
+  <li><strong>Target "salvager enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 5</code></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">enclave.320</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">[salvager_enclave_country.GetName]</a> (<code>enclave.320</code>)</li>
+</ul>
+
+<h2>Option 4 of 7: Reclaimed Destroyer.</h2>
+
+<p>Button text key: <code>enclave.320.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>Purchase a Destroyer of a design once used by the [salvager_reclaimed_destroyer_country.GetName].</em> (key <code>enclave.320.c.tt</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"salvager_enclave_recently_reclaimed_destroyer"</em> is set</li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 300</li>
+  <li>Mult: Reclaimed Cost Mult Comparable</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "salvager reclaimed destroyer" exists</li>
+<li><strong>Not:</strong> Country flag <em>"salvager_enclave_recently_reclaimed_all"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits +300, Mult reclaimed_cost_mult</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The root scope</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Event Target:Salvager Reclaimed Destroyer</li>
+        <li>Graphical Culture: Event Target:Salvager Enclave Country</li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> root.capital_scope</li></ul></li></ul></li></ul></li>
+  <li>Set variable <em>"reclaimed_ships_bought"</em> = 1</li>
+  <li>Set country flag <em>"salvager_enclave_recently_reclaimed_destroyer"</em> (30 days)</li>
+  <li><strong>Set Saved Date:</strong><ul>
+    <li>Key: Salvager Destroyer Timer</li>
+    <li>+30 Days From Present</li>
+    <li>+30 Expires</li></ul></li>
+  <li><strong>Target "salvager enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 2</code></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">enclave.320</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">[salvager_enclave_country.GetName]</a> (<code>enclave.320</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>salvager_enclave_recently_reclaimed_destroyer</code></p>
+
+<h2>Option 5 of 7: Reclaimed Cruiser.</h2>
+
+<p>Button text key: <code>enclave.320.d</code></p>
+
+<p><strong>Tooltip:</strong> <em>Purchase a Cruiser of a design once used by the [salvager_reclaimed_cruiser_country.GetName].</em> (key <code>enclave.320.d.tt</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"salvager_enclave_recently_reclaimed_cruiser"</em> is set</li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 600</li>
+  <li>Mult: Reclaimed Cost Mult Comparable</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "salvager reclaimed cruiser" exists</li>
+<li><strong>Not:</strong> Country flag <em>"salvager_enclave_recently_reclaimed_all"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits +600, Mult reclaimed_cost_mult</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The root scope</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Event Target:Salvager Reclaimed Cruiser</li>
+        <li>Graphical Culture: Event Target:Salvager Enclave Country</li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> root.capital_scope</li></ul></li></ul></li></ul></li>
+  <li>Set variable <em>"reclaimed_ships_bought"</em> = 1</li>
+  <li>Set country flag <em>"salvager_enclave_recently_reclaimed_cruiser"</em> (60 days)</li>
+  <li><strong>Set Saved Date:</strong><ul>
+    <li>Key: Salvager Cruiser Timer</li>
+    <li>+60 Days From Present</li>
+    <li>+60 Expires</li></ul></li>
+  <li><strong>Target "salvager enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 3</code></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">enclave.320</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">[salvager_enclave_country.GetName]</a> (<code>enclave.320</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>salvager_enclave_recently_reclaimed_cruiser</code></p>
+
+<h2>Option 6 of 7: Reclaimed Battleship.</h2>
+
+<p>Button text key: <code>enclave.320.e</code></p>
+
+<p><strong>Tooltip:</strong> <em>Purchase a Battleship of a design once used by the [salvager_reclaimed_battleship_country.GetName].</em> (key <code>enclave.320.e.tt</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"salvager_enclave_recently_reclaimed_battleship"</em> is set</li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 1200</li>
+  <li>Mult: Reclaimed Cost Mult Comparable</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "salvager reclaimed battleship" exists</li>
+<li><strong>Not:</strong> Country flag <em>"salvager_enclave_recently_reclaimed_all"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits +1200, Mult reclaimed_cost_mult</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The root scope</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Event Target:Salvager Reclaimed Battleship</li>
+        <li>Graphical Culture: Event Target:Salvager Enclave Country</li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> root.capital_scope</li></ul></li></ul></li></ul></li>
+  <li>Set variable <em>"reclaimed_ships_bought"</em> = 1</li>
+  <li>Set country flag <em>"salvager_enclave_recently_reclaimed_battleship"</em> (120 days)</li>
+  <li><strong>Set Saved Date:</strong><ul>
+    <li>Key: Salvager Battleship Timer</li>
+    <li>+120 Days From Present</li>
+    <li>+120 Expires</li></ul></li>
+  <li><strong>Target "salvager enclave country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 4</code></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">enclave.320</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">[salvager_enclave_country.GetName]</a> (<code>enclave.320</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>salvager_enclave_recently_reclaimed_battleship</code></p>
+
+<h2>Option 7 of 7: Goodbye.</h2>
+
+<p>Button text key: <code>GOODBYE</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Set variable <em>"reclaimed_ships_bought"</em> = [object Object]</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"salvager_enclave_recently_reclaimed_all"</em> (720 days)</li>
+    <li><strong>Set Saved Date:</strong><ul>
+      <li>Key: Reclaimed Vessel Timer</li>
+      <li>+720 Days From Present</li>
+      <li>+720 Expires</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.321.html">enclave.321</a> after 720 days</li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>hidden_effect = {
+    if = {
+        limit = {
+            check_variable = {
+                which = reclaimed_ships_bought
+                value &gt;= 10
+            }
+        }
+        set_timed_country_flag = {
+            flag = salvager_enclave_recently_reclaimed_all
+            days = 720
+        }
+        set_saved_date = {
+            key = reclaimed_vessel_timer
+            days_from_present = 720
+            expires = 720
+        }
+        country_event = {
+            id = enclave.321
+            days = 720
+        }
+    }
+}</code></pre>
+
+<h2>Triggered By (6)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>) - via option 2 "What reclaimed vessels do you have?"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.315.html">[salvager_enclave_country.GetName]</a> (<code>enclave.315</code>) - via option 2 "What reclaimed vessels do you have?"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">[salvager_enclave_country.GetName]</a> (<code>enclave.320</code>) - via option 2 "Reclaimed Corvette.", option 3 "Reclaimed Corvette squadron.", option 4 "Reclaimed Destroyer.", option 5 "Reclaimed Cruiser.", option 6 "Reclaimed Battleship."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.325.html">[salvager_enclave_country.GetName]</a> (<code>enclave.325</code>) - via option 2 "What reclaimed vessels do you have?"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.341.html">[salvager_enclave_country.GetName]</a> (<code>enclave.341</code>) - via option 2 "What reclaimed vessels do you have?"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.342.html">[salvager_enclave_country.GetName]</a> (<code>enclave.342</code>) - via option 2 "What reclaimed vessels do you have?"</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">[salvager_enclave_country.GetName]</a> (<code>enclave.320</code>) - from option 2, option 3, option 4, option 5, option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.321.html"><code>enclave.321</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/enclave.300.html"><code>enclave.300</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/enclave.300.html"><code>enclave.300</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">[salvager_enclave_country.GetName]</a> (<code>enclave.320</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>salvager_enclave_recently_reclaimed_all</code>, <code>salvager_enclave_recently_reclaimed_battleship</code>, <code>salvager_enclave_recently_reclaimed_cruiser</code>, <code>salvager_enclave_recently_reclaimed_destroyer</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

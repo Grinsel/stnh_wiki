@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Subcomplex - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/megastructures/STH_subcomplex_0.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Subcomplex</h1>
+
+<ul>
+<li><strong>Type:</strong> Megastructure</li>
+<li><strong>ID:</strong> <code>STH_subcomplex_0</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures &gt; STNH megastructures</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_subcomplex_0">https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_subcomplex_0</a></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Subcomplexes are permanent support facilities, consisting of analysis nodes, construction facilities, and coordination hubs.</p>
+
+<h2>Stats</h2>
+
+<ul>
+<li><strong>Origin:</strong> STNH (shown on the wiki page by default)</li>
+<li><strong>Build Time:</strong> 720 days</li>
+<li><strong>Construction entity:</strong> <code>borg_01_orbital_station_core_entity</code></li>
+<li><strong>Upgrade From:</strong> none in the data</li>
+<li><strong>File:</strong> <code>STH_subcomplex.txt</code></li>
+</ul>
+
+<h2>Prerequisites</h2>
+
+<p>No technology prerequisites in the data.</p>
+
+<h2>Resources (cost, upkeep, production)</h2>
+
+<ul>
+<li>Category: Megastructures</li>
+<li><strong>Cost:</strong><ul>
+  <li>+1000 Minerals</li>
+  <li>+500 Supplies</li>
+  <li>+25 Unity</li></ul></li>
+</ul>
+
+<h2>Potential (when it appears as an option)</h2>
+
+<ul>
+<li>Is Assimilator Tech: <strong>yes</strong></li>
+<li>Has Active Tradition: Mega-Structure Assimilation OR Is AI-controlled</li>
+</ul>
+
+<h2>Possible (conditions to build)</h2>
+
+<ul>
+<li>starbase exists</li>
+<li>Is Inside Border: From</li>
+</ul>
+
+<h2>On Build Complete (what happens when finished)</h2>
+
+<ul>
+<li>Set star flag <em>"starbase_built"</em></li>
+<li>Remember this as target <em>"solar_system"</em></li>
+<li><strong>Spawn Planet:</strong><ul>
+  <li>Class: Subcomplex</li>
+  <li>Location: Fromfrom.Planet</li>
+  <li>Orbit Location: <strong>yes</strong></li>
+  <li>+45 Orbit Angle Offset</li>
+  <li>+0 Orbit Distance Offset</li>
+  <li><code>size = 5</code></li>
+  <li>Has Ring: <strong>no</strong></li>
+  <li><strong>Init Effect:</strong><ul>
+    <li><strong>Set Planet Entity:</strong><ul>
+      <li>Entity: Orbital Habitat Entity</li>
+      <li>Graphical Culture: From</li></ul></li>
+    <li><strong>Set Surveyed:</strong><ul>
+      <li>Surveyed: <strong>yes</strong></li>
+      <li>Surveyor: FROM</li></ul></li>
+    <li>Transfer ownership to: The source</li>
+    <li>Clear Deposits: <strong>yes</strong></li>
+    <li><strong>Create Pop Group:</strong><ul>
+      <li>Species: From</li></ul></li>
+    <li><strong>The newly created fleet:</strong><ul>
+      <li>Set fleet flag <em>"starbase_megastructure"</em></li></ul></li>
+    <li><strong>FROM:</strong><ul>
+      <li>Remember this as target <em>"buildingCountry"</em></li>
+      <li>Set variable <em>"subcomplex_code"</em> = 0</li>
+      <li><strong>For every owned planet:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Planet class is <strong>Subcomplex</strong></li></ul></li>
+        <li><strong>Target "buildingCountry":</strong><ul>
+          <li>Set variable <em>"subcomplex_code"</em> = 1</li></ul></li></ul></li></ul></li>
+    <li><strong>Set Localization Number Flags:</strong><ul>
+      <li>Scope: Planet</li>
+      <li>Var Name: From.Subcomplex Code</li>
+      <li>Loc Prefix: Subcomplex</li></ul></li>
+    <li><strong>Rename:</strong><ul>
+      <li>Key: Borg Subcomplex</li>
+      <li>Variable String: [This.SubcomplexTensDigit]</li>
+      <li>Variable String: [This.SubcomplexOnesDigit]</li></ul></li>
+    <li>Set Carrier Flag: Megastructure</li>
+    <li>Set Carrier Flag: Starbase Megastructure Planet</li>
+    <li>Demolish: <strong>Field Headquarters</strong></li>
+    <li>Build: <strong>Local Node</strong></li></ul></li></ul></li>
+<li>Remove Megastructure: Fromfrom</li>
+</ul>
+
+<h2>3D Model</h2>
+
+<p>The wiki page has a 3D model viewer for this megastructure, with these faction variants:</p>
+
+<ul>
+<li><code>generic</code></li>
+</ul>
+
+<h2>Flags set</h2>
+
+<p>Flags that this megastructure's scripts set (useful to find events that check them):</p>
+
+<ul>
+<li><code>starbase_built</code></li>
+<li><code>starbase_megastructure</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

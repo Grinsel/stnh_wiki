@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>High Profile Leader Backs Federation Integration - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.115.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>High Profile Leader Backs Federation Integration</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_flavour.115</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.html">Events &gt; STH_federation_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.115">https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.115</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_flavour</code> (faction: federation, category: misc, 80 events)</li>
+<li><strong>Title:</strong> High Profile Leader Backs Federation Integration (text key <code>STH_federation_flavour.115.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>federation_council_room</code></li>
+<li><strong>Source file:</strong> <code>STH_federation_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>My name is [accessionStateLeader.GetName] and I have been part of the [From.GetName] military for many years and I want to publicly back the [From.GetName]'s plans to join the [Root.GetName] together we will build a stronger alliance and a safer galaxy!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "accessionStateLeader":</strong><ul>
+  <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>To my fellow scientists, my name is [accessionStateLeader.GetName] and I speak on behalf of many within the scientific community of [From.GetName], we welcome the opportunity to unite with the many fine Federation scientists and are excited by the prospect of uniting our Science institutions and research centres. We look forward to the many breakthroughs we will bring forth together.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "accessionStateLeader":</strong><ul>
+  <li>Leader Class: Scientist</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>The government of [From.GetName] have been working hard with our friends from the [Root.GetName] and I want to publically thank all involved and declare how excited we all are at the prospect of joining this great alliance.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "accessionStateLeader":</strong><ul>
+  <li>Leader Class: Official</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>From:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li><strong>Not:</strong> Leader Class: Envoy</li></ul></li></ul></li>
+<li><strong>FromFrom:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has Situation Flag: Situation Federation Leader Speaks Out</li>
+    <li>Has Situation Flag: Situation Federation Membership Event Cooldown</li></ul></li>
+  <li>Situation Progress: more than 360</li>
+  <li>Has Ufp Membership Situation Stage 1: OR Has Ufp Membership Situation Stage 2: OR Has Ufp Membership Situation Stage 3:</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>From:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Leader Class: Envoy</li></ul></li>
+    <li>Remember this as target <em>"accessionStateLeader"</em></li></ul></li></ul></li>
+<li><strong>FromFrom:</strong><ul>
+  <li><strong>Set Timed Situation Flag:</strong><ul>
+    <li>Flag: Situation Federation Membership Event Cooldown</li>
+    <li><code>days = 360</code></li></ul></li>
+  <li>Set Situation Locked: <strong>yes</strong></li>
+  <li><strong>Set Timed Situation Flag:</strong><ul>
+    <li>Flag: Situation Federation Leader Speaks Out</li>
+    <li><code>years = 4</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Publicly thank [accessionStateLeader.GetName].</li>
+<li>Offer [accessionStateLeader.GetName] a role in the [Root.GetName].</li>
+</ol>
+
+<h2>Option 1 of 2: Publicly thank [accessionStateLeader.GetName].</h2>
+
+<p>Button text key: <code>STH_federation_flavour.115.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>FromFrom:</strong><ul>
+  <li>+150 Add Situation Progress</li>
+  <li>Set Situation Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Offer [accessionStateLeader.GetName] a role in the [Root.GetName].</h2>
+
+<p>Button text key: <code>STH_federation_flavour.115.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Influence: Amount: at least 100</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>FromFrom:</strong><ul>
+  <li>+75 Add Situation Progress</li>
+  <li>Set Situation Locked: <strong>no</strong></li></ul></li>
+<li><strong>Target "accessionStateLeader":</strong><ul>
+  <li>Set leader flag <em>"leader_joining_the_ufp"</em></li></ul></li>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>leader_joining_the_ufp</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>leader_joining_the_ufp</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

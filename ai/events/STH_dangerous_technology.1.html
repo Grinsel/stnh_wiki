@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Omega Molecule - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Omega Molecule</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dangerous_technology.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dangerous-technology.html">Events &gt; STH_dangerous_technology</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dangerous_technology&amp;selectedEvent=STH_dangerous_technology.1">https://www.stnewhorizons.org/events.html?namespace=STH_dangerous_technology&amp;selectedEvent=STH_dangerous_technology.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dangerous_technology</code> (faction: generic, category: misc, 14 events)</li>
+<li><strong>Title:</strong> Omega Molecule (text key <code>STH_dangerous_technology.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:OmegaFacilityDisaster</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starshipExplosion</code> (<a href="https://www.stnewhorizons.org/pictures/starshipExplosion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dangerous_technology.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>An outpost within the [OmegaFacilityDisaster.GetName] has reported instability with the recently discovered Omega particle, and so far all attempts to safely shut down the reactor have failed.</p>
+
+<p>With only minutes to spare before the facility undergoes a catastrophe, what are your orders?</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Years passed: more than 1</li>
+<li>Is a normal country</li>
+<li>Is player-controlled</li>
+<li>Has Normal Events: <strong>yes</strong></li>
+<li>Last Increased Tech: Omega Molecule</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random System Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Inside Border: ROOT</li>
+    <li>starbase exists</li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is a colony</li></ul></li></ul></li></ul></li>
+  <li>Remember this as target <em>"OmegaFacilityDisaster"</em></li></ul></li>
+<li>Set country flag <em>"omega_disaster_started"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Save the data!</li>
+<li>Evacuate as many as possible!</li>
+</ol>
+
+<h2>Option 1 of 2: Save the data!</h2>
+
+<p>Button text key: <code>STH_dangerous_technology.1.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Small Scaling Research Reward:</strong><ul>
+    <li>Research Type: Physics Research</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "OmegaFacilityDisaster":</strong><ul>
+    <li><strong>Starbase:</strong><ul>
+      <li><strong>The fleet:</strong><ul>
+        <li>Delete Fleet: This</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Star: <strong>no</strong></li></ul></li>
+      <li>Change Pc: Class D (Geomorteus)</li></ul></li>
+    <li><strong>Create Ambient Object:</strong><ul>
+      <li>Type: Purple Dust Cloud Object Large</li>
+      <li>Location: Event Target:OmegaFacilityDisaster</li></ul></li>
+    <li>Set star flag <em>"Omegadisasterlocation"</em></li></ul></li>
+  <li><strong>Begin event chain:</strong><ul>
+    <li>Event Chain: Omega Destruction Chain</li>
+    <li><strong>Target:</strong> THIS</li></ul></li>
+  <li><strong>Create a point of interest:</strong><ul>
+    <li>Id: Omega Destruction 1</li>
+    <li>Name: Omega Investigation</li>
+    <li>Desc: An investigation into the Omega explosion is warranted. The system is marked on your map.</li>
+    <li>Event Chain: Omega Destruction Chain</li>
+    <li>Location: Event Target:OmegaFacilityDisaster</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>Omegadisasterlocation</code></p>
+
+<h2>Option 2 of 2: Evacuate as many as possible!</h2>
+
+<p>Button text key: <code>STH_dangerous_technology.1.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Small Fixed Crew Reward: <strong>yes</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "OmegaFacilityDisaster":</strong><ul>
+    <li><strong>Starbase:</strong><ul>
+      <li><strong>The fleet:</strong><ul>
+        <li>Delete Fleet: This</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Star: <strong>no</strong></li></ul></li>
+      <li>Change Pc: Class D (Geomorteus)</li></ul></li>
+    <li><strong>Create Ambient Object:</strong><ul>
+      <li>Type: Purple Dust Cloud Object Large</li>
+      <li>Location: Event Target:OmegaFacilityDisaster</li></ul></li>
+    <li>Set star flag <em>"Omegadisasterlocation"</em></li></ul></li>
+  <li><strong>Begin event chain:</strong><ul>
+    <li>Event Chain: Omega Destruction Chain</li>
+    <li><strong>Target:</strong> THIS</li></ul></li>
+  <li><strong>Create a point of interest:</strong><ul>
+    <li>Id: Omega Destruction 1</li>
+    <li>Name: Omega Investigation</li>
+    <li>Desc: An investigation into the Omega explosion is warranted. The system is marked on your map.</li>
+    <li>Event Chain: Omega Destruction Chain</li>
+    <li>Location: Event Target:OmegaFacilityDisaster</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>Omegadisasterlocation</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_tech_increased</code></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>omega_destruction_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_omegaUnstable</code></li>
+<li><strong>Source file:</strong> <code>STH_generic_event_chains.txt</code></li>
+<li><strong>Other events referring to it (1):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.2.html">Omega Investigation</a> (<code>STH_dangerous_technology.2</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>omega_disaster_started</code>, <code>Omegadisasterlocation</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

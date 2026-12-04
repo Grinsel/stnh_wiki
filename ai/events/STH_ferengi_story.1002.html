@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Great Monetary Collapse - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Great Monetary Collapse</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_ferengi_story.1002</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-story.html">Events &gt; STH_ferengi_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_story&amp;selectedEvent=STH_ferengi_story.1002">https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_story&amp;selectedEvent=STH_ferengi_story.1002</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_ferengi_story</code> (faction: ferengi, category: story, 15 events)</li>
+<li><strong>Title:</strong> Great Monetary Collapse (text key <code>STH_ferengi_story.1002.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ferenginar</code> (<a href="https://www.stnewhorizons.org/pictures/ferenginar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_ferengi_story_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName]'s laissez-faire approach to the economic woe that looked set to befall [Root.Capital.GetName] has failed dramatically. The markets failed to calm themselves, and rampant inflation and currency devaluation burn like wildfires through the lush financial foliage of the [Root.GetName].</p>
+
+<p>[Root.GetRulerName]'s mishandling of the economy has drawn sharp criticism and calls for a change of leadership gather strength.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has active modifier <strong>Economic Intervention</strong></li>
+  <li>Has active modifier <strong>Major Economic Intervention</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName]'s light touch approach to the economic woe that looked set to befall [Root.Capital.GetName] has failed dramatically. The markets failed to calm themselves, and rampant inflation and currency devaluation burn like wildfires through the lush financial foliage of the [Root.GetName].</p>
+
+<p>[Root.GetRulerName]'s mishandling of the economy has drawn sharp criticism and calls for a change of leadership gather strength.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has active modifier <strong>Economic Intervention</strong></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName]'s hands on approach to the economic woe that looked set to befall [Root.Capital.GetName] has failed dramatically. The markets failed to calm themselves, and rampant inflation and currency devaluation burn like wildfires through the lush financial foliage of the [Root.GetName].</p>
+
+<p>[Root.GetRulerName]'s mishandling of the economy has drawn sharp criticism and calls for a change of leadership gather strength.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has active modifier <strong>Major Economic Intervention</strong></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Things can only get better...</li>
+<li>[Root.GetRulerTitle] [Root.GetRulerName] must go.</li>
+</ol>
+
+<h2>Option 1 of 2: Things can only get better...</h2>
+
+<p>Button text key: <code>STH_ferengi_story.1002.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply modifier <strong>"Great Monetary Collapse"</strong> for 3600 days</li>
+</ul>
+
+<h2>Option 2 of 2: [Root.GetRulerTitle] [Root.GetRulerName] must go.</h2>
+
+<p>Button text key: <code>STH_ferengi_story.1002.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>[Root.GetRulerTitle] [Root.GetRulerName] is forced to resign.</em> (key <code>STH_ferengi_story.1002.b.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Influence: Amount: at least 100</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The leader:</strong><ul>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li>
+<li>Apply modifier <strong>"Great Monetary Collapse"</strong> for 1800 days</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a normal country</li>
+      <li>Is Borg Empire: <strong>no</strong></li>
+      <li>Has communications with The root scope</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1003.html">STH_ferengi_story.1003</a> after 7 days</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1000.html">Market Troubles</a> (<code>STH_ferengi_story.1000</code>) - via option 1 "Let the market decide winners and losers.", option 2 "Target some small investments.", option 3 "Prepare a large investment package."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1003.html">Ferengi Great Monetary Collapse</a> (<code>STH_ferengi_story.1003</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1000.html">Market Troubles</a> (<code>STH_ferengi_story.1000</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1000.html">Market Troubles</a> (<code>STH_ferengi_story.1000</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.html">Market Troubles Resolved</a> (<code>STH_ferengi_story.1001</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.html">Great Monetary Collapse</a> (<code>STH_ferengi_story.1002</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1003.html">Ferengi Great Monetary Collapse</a> (<code>STH_ferengi_story.1003</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

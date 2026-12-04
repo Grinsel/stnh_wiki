@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Andromeda Invasion Defeated - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1271.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Andromeda Invasion Defeated</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_andromeda.1271</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.html">Events &gt; STH_andromeda</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.1271">https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.1271</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_andromeda</code> (faction: generic, category: misc, 56 events)</li>
+<li><strong>Title:</strong> Andromeda Invasion Defeated (text key <code>STH_andromeda.1271.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_andromeda_defeated</code> (<a href="https://www.stnewhorizons.org/pictures/starfleet_32_victory.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_andromedan_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The last vestiges of the Andromedan invaders have been wiped out, hopefully ridding the galaxy of this threat for good.</p>
+
+<p>Species everywhere are celebrating the news of this great victory, safe at last in the knowledge that they won't be eliminated by this vicious attack after all. Perhaps this is the beginning of a new era of galactic cooperation and friendship?</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>End event chain: <em>"andromeda_invasion_chain"</em></li>
+<li>End event chain: <em>"andromeda_invasion_chain_2"</em></li>
+<li>End event chain: <em>"andromeda_invasion_chain_3"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "32 united federation of planets" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9998.html">STH_andromeda.9998</a></li></ul></li>
+<li><strong>Every War:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any War Participant:</strong><ul>
+      <li>Country flag <em>"andromeda_invaders"</em> is set</li></ul></li></ul></li>
+  <li>End War Effect: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (9)</h2>
+
+<ol>
+<li>Our spiritual armor has weathered yet another storm.</li>
+<li>One day, perhaps we will be the ones invading their realm.</li>
+<li>Unfortunate that no opportunity to study their dimension presented itself.</li>
+<li>If only a peaceful solution has been possible.</li>
+<li>The galactic economy should make a swift recovery.</li>
+<li>Those creatures made a mistake when they invaded our dimension.</li>
+<li>They were a fascinating, if dangerous, form of life.</li>
+<li>A shame they were so aggressive. We could have learned much from each other.</li>
+<li>Resume previous operations.</li>
+</ol>
+
+<h2>Option 1 of 9: Our spiritual armor has weathered yet another storm.</h2>
+
+<p>Button text key: <code>STH_andromeda.1271.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Spiritualist Government: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 48</code></li></ul></li>
+</ul>
+
+<h2>Option 2 of 9: One day, perhaps we will be the ones invading their realm.</h2>
+
+<p>Button text key: <code>STH_andromeda.1271.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Militarist Government: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 48</code></li></ul></li>
+</ul>
+
+<h2>Option 3 of 9: Unfortunate that no opportunity to study their dimension presented itself.</h2>
+
+<p>Button text key: <code>STH_andromeda.1271.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Materialist Government: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 48</code></li></ul></li>
+</ul>
+
+<h2>Option 4 of 9: If only a peaceful solution has been possible.</h2>
+
+<p>Button text key: <code>STH_andromeda.1271.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Pacifist Government: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 48</code></li></ul></li>
+</ul>
+
+<h2>Option 5 of 9: The galactic economy should make a swift recovery.</h2>
+
+<p>Button text key: <code>STH_andromeda.1271.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Government: Megacorporation OR Has Government: Trade League OR Has authority type <strong>Corporate</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 48</code></li></ul></li>
+</ul>
+
+<h2>Option 6 of 9: Those creatures made a mistake when they invaded our dimension.</h2>
+
+<p>Button text key: <code>STH_andromeda.1271.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 48</code></li></ul></li>
+</ul>
+
+<h2>Option 7 of 9: They were a fascinating, if dangerous, form of life.</h2>
+
+<p>Button text key: <code>STH_andromeda.1271.g</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 48</code></li></ul></li>
+</ul>
+
+<h2>Option 8 of 9: A shame they were so aggressive. We could have learned much from each other.</h2>
+
+<p>Button text key: <code>STH_andromeda.1271.h</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 48</code></li></ul></li>
+</ul>
+
+<h2>Option 9 of 9: Resume previous operations.</h2>
+
+<p>Button text key: <code>STH_andromeda.1271.i</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"the_borg_collective"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 48</code></li></ul></li>
+</ul>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/observer.40.html">Invasion Defeated</a> (<code>observer.40</code>) - via option 1 "OK"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1269.html"><code>STH_andromeda.1269</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1270.html"><code>STH_andromeda.1270</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9998.html">The Future is safe</a> (<code>STH_andromeda.9998</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1269.html"><code>STH_andromeda.1269</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1269.html"><code>STH_andromeda.1269</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1271.html">Andromeda Invasion Defeated</a> (<code>STH_andromeda.1271</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9998.html">The Future is safe</a> (<code>STH_andromeda.9998</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1270.html"><code>STH_andromeda.1270</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/observer.40.html">Invasion Defeated</a> (<code>observer.40</code>)</li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>andromeda_invasion_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>dimensional_anchors_1</code> (goal ), <code>andromeda_kills_us_1</code> (goal ), <code>andromeda_kills_others_1</code> (goal ), <code>andromeda_victims_1</code> (goal ), <code>andromeda_planets_1</code> (goal )</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_andromeda</code></li>
+<li><strong>Source file:</strong> <code>STH_generic_event_chains.txt</code></li>
+<li><strong>Other events referring to it (7):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1007.html">Andromedan Invasion</a> (<code>STH_andromeda.1007</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1009.html">Andromedan Invasion</a> (<code>STH_andromeda.1009</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1280.html"><code>STH_andromeda.1280</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1281.html"><code>STH_andromeda.1281</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1282.html"><code>STH_andromeda.1282</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1283.html"><code>STH_andromeda.1283</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1321.html"><code>STH_andromeda.1321</code></a></li>
+</ul>
+
+<h3><code>andromeda_invasion_chain_2</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>dimensional_anchors_2</code> (goal ), <code>andromeda_kills_us_2</code> (goal ), <code>andromeda_kills_others_2</code> (goal ), <code>andromeda_victims_2</code> (goal ), <code>andromeda_planets_2</code> (goal )</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_andromeda</code></li>
+<li><strong>Source file:</strong> <code>STH_generic_event_chains.txt</code></li>
+<li><strong>Other events referring to it (6):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1110.html">A second portal</a> (<code>STH_andromeda.1110</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1280.html"><code>STH_andromeda.1280</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1281.html"><code>STH_andromeda.1281</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1282.html"><code>STH_andromeda.1282</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1283.html"><code>STH_andromeda.1283</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1321.html"><code>STH_andromeda.1321</code></a></li>
+</ul>
+
+<h3><code>andromeda_invasion_chain_3</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>dimensional_anchors_3</code> (goal ), <code>andromeda_kills_us_3</code> (goal ), <code>andromeda_kills_others_3</code> (goal ), <code>andromeda_victims_3</code> (goal ), <code>andromeda_planets_3</code> (goal )</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_andromeda</code></li>
+<li><strong>Source file:</strong> <code>STH_generic_event_chains.txt</code></li>
+<li><strong>Other events referring to it (6):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1210.html">Third Portal</a> (<code>STH_andromeda.1210</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1280.html"><code>STH_andromeda.1280</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1281.html"><code>STH_andromeda.1281</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1282.html"><code>STH_andromeda.1282</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1283.html"><code>STH_andromeda.1283</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1321.html"><code>STH_andromeda.1321</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

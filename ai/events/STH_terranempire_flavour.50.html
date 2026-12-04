@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Interregnum - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.50.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Interregnum</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_terranempire_flavour.50</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-terranempire-flavour.html">Events &gt; STH_terranempire_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&amp;selectedEvent=STH_terranempire_flavour.50">https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&amp;selectedEvent=STH_terranempire_flavour.50</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_terranempire_flavour</code> (faction: mirror, category: misc, 30 events)</li>
+<li><strong>Title:</strong> The Interregnum (text key <code>STH_terranempire_flavour.50.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>STH_emperorAssassination4</code> (<a href="https://www.stnewhorizons.org/pictures/emperorAssassination4.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_terranempire_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The change in power after the death of a powerful monarch often offers a short period where schemes are placed into motion and those oppressed by the previous ruler make their moves.</p>
+
+<p>As [terranEmperor.GetTitle] [terranEmperor.GetName] ascends to the throne of the [Root.GetName], the first goal should be to quell the internal threats to their rule.</p>
+
+<p>Think carefully, as the reign of [terranEmperor.GetTitle] [terranEmperor.GetName] depends upon it.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"terran_empire"</em> is set</li>
+<li>ruler exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"sth_emperorAssassination_cooldown"</em> (30 days)</li>
+<li><strong>Ruler:</strong><ul>
+  <li>Remember this as target <em>"terranEmperor"</em></li></ul></li>
+</ul>
+
+<h2>Options (9)</h2>
+
+<ol>
+<li>Bribe opponents with gifts.</li>
+<li>Lavish opponents with gifts.</li>
+<li>Assassinate major rival.</li>
+<li>Orate to the whole [Root.GetName].</li>
+<li>Execute prominent rebels with Zefram Cochrane's Shotgun.</li>
+<li>Great monuments should be built to my greatness.</li>
+<li>Reform Terran military structure.</li>
+<li>Political Backstabbing.</li>
+<li>Activate the Tantalus Field.</li>
+</ol>
+
+<h2>Option 1 of 9: Bribe opponents with gifts.</h2>
+
+<p>Button text key: <code>STH_terranempire_flavour.50.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>This action will bribe the enemies of [terranEmperor.GetName], and has a higher chance of success if [terranEmperor.GetTitle] [terranEmperor.GetName] has any of the following traits: From the Ranks, Deep Connections, Investor</em> (key <code>interregnum_disperse_gifts_tooltip.name</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Latinum</li>
+  <li>Value: more than 999</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Latinum Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>4:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>From the Ranks</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 8</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Deep Connections</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Investor</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.25</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Logistic Understanding</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.60.html">STH_terranempire_flavour.60</a> after 90 days (random delay up to 180 days)</li></ul></li>
+    <li><strong>4:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.61.html">STH_terranempire_flavour.61</a> after 90 days (random delay up to 180 days)</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.62.html">STH_terranempire_flavour.62</a> after 90 days (random delay up to 180 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.60.html">The Interregnum</a> (<code>STH_terranempire_flavour.60</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.61.html">The Interregnum</a> (<code>STH_terranempire_flavour.61</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.62.html">The Interregnum</a> (<code>STH_terranempire_flavour.62</code>)</li>
+</ul>
+
+<h2>Option 2 of 9: Lavish opponents with gifts.</h2>
+
+<p>Button text key: <code>STH_terranempire_flavour.50.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>This action will bribe the enemies of [terranEmperor.GetName] with a large amount of resources, offering a high base chance of success and has an even higher chance of success if [terranEmperor.GetTitle] [terranEmperor.GetName] has any of the following traits: From the Ranks, Deep Connections, Investor</em> (key <code>interregnum_disperse_gifts2_tooltip.name</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Latinum</li>
+  <li>Value: more than 9999</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Luxuries</li>
+  <li>Value: more than 999</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum -10000, Luxuries -1000</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>14:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>From the Ranks</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Deep Connections</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Investor</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.25</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Nervous</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.60.html">STH_terranempire_flavour.60</a> after 90 days (random delay up to 180 days)</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.62.html">STH_terranempire_flavour.62</a> after 90 days (random delay up to 180 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.60.html">The Interregnum</a> (<code>STH_terranempire_flavour.60</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.62.html">The Interregnum</a> (<code>STH_terranempire_flavour.62</code>)</li>
+</ul>
+
+<h2>Option 3 of 9: Assassinate major rival.</h2>
+
+<p>Button text key: <code>STH_terranempire_flavour.50.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>This action will attempt to assassinate a major rival of [terranEmperor.GetName], and has a larger chance of success if [terranEmperor.GetTitle] [terranEmperor.GetName] has any of the following traits: Eye for Talent, Deep Connections, Warlike The chance is reduced if [terranEmperor.GetTitle] has come From the Ranks.</em> (key <code>interregnum_assassination_tooltip.name</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>2:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Eye for Talent</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Deep Connections</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Warlike</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.25</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Logistic Understanding</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.65.html">STH_terranempire_flavour.65</a> after 90 days (random delay up to 180 days)</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>From the Ranks</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.66.html">STH_terranempire_flavour.66</a> after 90 days (random delay up to 180 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.65.html">The Interregnum</a> (<code>STH_terranempire_flavour.65</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.66.html">The Interregnum</a> (<code>STH_terranempire_flavour.66</code>)</li>
+</ul>
+
+<h2>Option 4 of 9: Orate to the whole [Root.GetName].</h2>
+
+<p>Button text key: <code>STH_terranempire_flavour.50.d</code></p>
+
+<p><strong>Tooltip:</strong> <em>This action will host a great event where [terranEmperor.GetTitle] [terranEmperor.GetName] will orate to the entire [Root.GetName], and has a larger chance of success if [terranEmperor.GetTitle] [terranEmperor.GetName] has any of the following traits: Charismatic, Champion of the People, Reformer, Recruiter, From the Ranks. The chance is reduced if [terranEmperor.GetTitle] is Nervous.</em> (key <code>interregnum_orate_event_tooltip.name</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Charismatic</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Champion of the People</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>From the Ranks</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Recruiter</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Reformer</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Nervous</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.67.html">STH_terranempire_flavour.67</a> after 90 days (random delay up to 180 days)</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.68.html">STH_terranempire_flavour.68</a> after 90 days (random delay up to 180 days)</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 9</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Nervous</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.69.html">STH_terranempire_flavour.69</a> after 90 days (random delay up to 180 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.67.html">The Interregnum</a> (<code>STH_terranempire_flavour.67</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.68.html">The Interregnum</a> (<code>STH_terranempire_flavour.68</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.69.html">The Interregnum</a> (<code>STH_terranempire_flavour.69</code>)</li>
+</ul>
+
+<h2>Option 5 of 9: Execute prominent rebels with Zefram Cochrane's Shotgun.</h2>
+
+<p>Button text key: <code>STH_terranempire_flavour.50.e</code></p>
+
+<p><strong>Tooltip:</strong> <em>This action will host a execution where [terranEmperor.GetTitle] [terranEmperor.GetName] will execute prominent rebels and promise they will protect the [Root.GetName], and has a larger chance of success if [terranEmperor.GetTitle] [terranEmperor.GetName] has any of the following traits: Warlike, Fortifier, Charismatic. This is available only if no relic is on cooldown, and will put all relics onto cooldown for 10 years. Failure may spark a wider rebellion.</em> (key <code>interregnum_zefram_shotgun_tooltip.name</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Relic: Zefram Cochrane's Shotgun</li>
+<li><strong>Not:</strong> Has active modifier <strong>Relic Activation Cooldown</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Apply modifier <strong>"Relic Activation Cooldown"</strong> for 3600 days</li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>5:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Charismatic</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Warlike</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Fortifier</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.25</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Nervous</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.70.html">STH_terranempire_flavour.70</a> after 90 days (random delay up to 180 days)</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.71.html">STH_terranempire_flavour.71</a> after 90 days (random delay up to 180 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.70.html">The Interregnum</a> (<code>STH_terranempire_flavour.70</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.71.html">The Interregnum</a> (<code>STH_terranempire_flavour.71</code>)</li>
+</ul>
+
+<h2>Option 6 of 9: Great monuments should be built to my greatness.</h2>
+
+<p>Button text key: <code>STH_terranempire_flavour.50.f</code></p>
+
+<p><strong>Tooltip:</strong> <em>The old icons of the previous Emperor will be torn down and replaced by new icons featuring [terranEmperor.GetTitle] [terranEmperor.GetName], and has a larger chance of success if [terranEmperor.GetTitle] [terranEmperor.GetName] has any of the following traits: Urbaniser, Art Aficionado, Learned, Investor, Architectural Sense, World Shaperr, Mining Rush.</em> (key <code>interregnum_iconoclasm_tooltip.name</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Minerals</li>
+  <li>Value: more than 1999</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Minerals -2000</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>2:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 8</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Urbaniser</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 18</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Art Aficionado</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 4</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Learned</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Architectural Sense</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 8</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>World Shaper</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 8</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Mining Rush</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 4</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Investor</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.25</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Nervous</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.72.html">STH_terranempire_flavour.72</a> after 90 days (random delay up to 180 days)</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.73.html">STH_terranempire_flavour.73</a> after 90 days (random delay up to 180 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.72.html">The Interregnum</a> (<code>STH_terranempire_flavour.72</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.73.html">The Interregnum</a> (<code>STH_terranempire_flavour.73</code>)</li>
+</ul>
+
+<h2>Option 7 of 9: Reform Terran military structure.</h2>
+
+<p>Button text key: <code>STH_terranempire_flavour.50.g</code></p>
+
+<p><strong>Tooltip:</strong> <em>This military is too powerful, but [terranEmperor.GetTitle] [terranEmperor.GetName] could reform it, removing enemies from positions of power. This has a larger chance of success if [terranEmperor.GetTitle] [terranEmperor.GetName] has any of the following traits: Any Ship Focus, Reformer, Fleet Organizer, Military Pioneer, Logistic Understanding.</em> (key <code>interregnum_terran_reform_tooltip.name</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>2:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 4</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Logistic Understanding</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 8</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Military Pioneer</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 4</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Fleet Organizer</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 8</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Reformer</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Destroyer Production Focus</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Cruiser Production Focus</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Battleship Production Focus</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Patrol Frigate Focus</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Nervous</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.74.html">STH_terranempire_flavour.74</a> after 90 days (random delay up to 180 days)</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.75.html">STH_terranempire_flavour.75</a> after 90 days (random delay up to 180 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.74.html">The Interregnum</a> (<code>STH_terranempire_flavour.74</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.75.html">The Interregnum</a> (<code>STH_terranempire_flavour.75</code>)</li>
+</ul>
+
+<h2>Option 8 of 9: Political Backstabbing.</h2>
+
+<p>Button text key: <code>STH_terranempire_flavour.50.h</code></p>
+
+<p><strong>Tooltip:</strong> <em>The aristocracy is too powerful, but [terranEmperor.GetTitle] [terranEmperor.GetName] can use them against each other, removing enemies from positions of power. This has a larger chance of success if [terranEmperor.GetTitle] [terranEmperor.GetName] has any of the following traits: Deep Connections, Charismatic, Champion of the People. The chance is reduced if they have come From the Ranks or are known to be Nervous</em> (key <code>interregnum_political_wiles_tooltip.name</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: more than 199</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Charismatic</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Champion of the People</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Deep Connections</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Nervous</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.76.html">STH_terranempire_flavour.76</a> after 90 days (random delay up to 180 days)</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>From the Ranks</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>Target "terranEmperor":</strong><ul>
+          <li>Has trait <strong>Nervous</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.77.html">STH_terranempire_flavour.77</a> after 90 days (random delay up to 180 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.76.html">The Interregnum</a> (<code>STH_terranempire_flavour.76</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.77.html">The Interregnum</a> (<code>STH_terranempire_flavour.77</code>)</li>
+</ul>
+
+<h2>Option 9 of 9: Activate the Tantalus Field.</h2>
+
+<p>Button text key: <code>STH_terranempire_flavour.50.i</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Tantalus device ensures your political and military opponents are dealt with quickly and conveniently. This option always succeeds.</em> (key <code>interregnum_tantalus_device_tooltip.name</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Relic: Tantalus Device</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.78.html">STH_terranempire_flavour.78</a> after 90 days (random delay up to 180 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.78.html">The Interregnum</a> (<code>STH_terranempire_flavour.78</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.html"><code>STH_terranempire_flavour.45</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (17)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.60.html">The Interregnum</a> (<code>STH_terranempire_flavour.60</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.61.html">The Interregnum</a> (<code>STH_terranempire_flavour.61</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.62.html">The Interregnum</a> (<code>STH_terranempire_flavour.62</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.65.html">The Interregnum</a> (<code>STH_terranempire_flavour.65</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.66.html">The Interregnum</a> (<code>STH_terranempire_flavour.66</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.67.html">The Interregnum</a> (<code>STH_terranempire_flavour.67</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.68.html">The Interregnum</a> (<code>STH_terranempire_flavour.68</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.69.html">The Interregnum</a> (<code>STH_terranempire_flavour.69</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.70.html">The Interregnum</a> (<code>STH_terranempire_flavour.70</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.71.html">The Interregnum</a> (<code>STH_terranempire_flavour.71</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.72.html">The Interregnum</a> (<code>STH_terranempire_flavour.72</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.73.html">The Interregnum</a> (<code>STH_terranempire_flavour.73</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.74.html">The Interregnum</a> (<code>STH_terranempire_flavour.74</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.75.html">The Interregnum</a> (<code>STH_terranempire_flavour.75</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.76.html">The Interregnum</a> (<code>STH_terranempire_flavour.76</code>) - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.77.html">The Interregnum</a> (<code>STH_terranempire_flavour.77</code>) - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.78.html">The Interregnum</a> (<code>STH_terranempire_flavour.78</code>) - from option 9</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 27 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.html"><code>STH_terranempire_flavour.45</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.html"><code>STH_terranempire_flavour.45</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.50.html">The Interregnum</a> (<code>STH_terranempire_flavour.50</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_emperorAssassination_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

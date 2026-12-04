@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Terok Nor - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.40.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Terok Nor</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_occupation_situation.40</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.html">Events &gt; STH_occupation_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.40">https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.40</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_occupation_situation</code> (faction: dominion, category: misc, 95 events)</li>
+<li><strong>Title:</strong> Terok Nor (text key <code>STH_occupation_situation.40.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>dominion_room</code> (<a href="https://www.stnewhorizons.org/pictures/dominion_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_occupation_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Legates and honourable members of Central Command, I bring to you a suggestion on how we can boost our dwindling gains from Bajor, our industrialists propose the construction of a new Nor-Class starbase in Orbit of the planet, with state-of-the-art ore processing facilities. What better way of constructing the station than using the most expendable resources in the system... the Bajorans themselves!</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+<li>Bajoran Occupation Delayed Event Can Fire: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+  <li>Remember this as target <em>"bajor_target"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Bajoran Prefect: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"bajoran_occupation_prefect"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Construct Terok Nor.</li>
+</ol>
+
+<h2>Option 1 of 1: Construct Terok Nor.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.40.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+  <li>Remember this as target <em>"terok_nor_location"</em></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Spawn Megastructure:</strong><ul>
+      <li>Type: Terok Nor</li>
+      <li>Name: Terok Nor</li>
+      <li>Owner: Event Target:Cardassian Union</li>
+      <li>Planet: Event Target:Terok Nor Location</li>
+      <li>Graphical Culture: Root</li>
+      <li>+10 Orbit Distance</li>
+      <li>+50 Orbit Angle</li>
+      <li><strong>Init Effect:</strong><ul>
+        <li>Set Megastructure Flag: Terok Nor Station</li></ul></li></ul></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.41.html">STH_occupation_situation.41</a> after 6 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.41.html">Terok Nor</a> (<code>STH_occupation_situation.41</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>terok_nor_station</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.41.html">Terok Nor</a> (<code>STH_occupation_situation.41</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.40.html">Terok Nor</a> (<code>STH_occupation_situation.40</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.40.html">Terok Nor</a> (<code>STH_occupation_situation.40</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.41.html">Terok Nor</a> (<code>STH_occupation_situation.41</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.42.html">Terok Nor</a> (<code>STH_occupation_situation.42</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.43.html">Labor Camps Open</a> (<code>STH_occupation_situation.43</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.44.html">Labor Camps Open</a> (<code>STH_occupation_situation.44</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>terok_nor_station</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

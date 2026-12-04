@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Warning! Non-Alpha/Beta Quadrant race selected! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_start.40.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Warning! Non-Alpha/Beta Quadrant race selected!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_start.40</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-start.html">Events &gt; sth_start</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.40">https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.40</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_start</code> (faction: generic, category: misc, 67 events)</li>
+<li><strong>Title:</strong> Warning! Non-Alpha/Beta Quadrant race selected! (text key <code>sth_start.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_ship_in_orbit</code> (<a href="https://www.stnewhorizons.org/pictures/ship_in_orbit.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_start.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>You have selected a race that is not placed in the Alpha/Beta quadrant map. This is not supported and may lead to buggy situations.</p>
+
+<p>If you wish to know which races are located in the Alpha and Beta Quadrants, either choose one of the blue or red empires from the empire selection screen or open the in-game ST:NH Wiki by pressing the '?' icon at the bottom of the UI.</p>
+
+<p>If you would prefer to continue to play as this race, we strongly advise you to start a new game either using the main galaxy maps or full quadrant maps.</p>
+
+<p>Alternatively you may proceed at your own risk.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Sth Alphabeta Maps: <strong>yes</strong></li>
+<li><strong>Not:</strong> Country flag <em>"alpha_beta_empire"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>You have selected a race that is not placed in the Delta Quadrant map. This is not supported and may lead to buggy situations.</p>
+
+<p>If you wish to know which races are located in the Delta Quadrant, either choose the Borg or one of the other green empires on the selection screen, or open the in-game ST:NH Wiki by pressing the '?' icon at the bottom of the UI.</p>
+
+<p>If you would prefer to continue to play as this race, we strongly advise you to start a new game either using the main galaxy maps or full quadrant maps.</p>
+
+<p>Alternatively you may proceed at your own risk.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Sth Delta Maps: <strong>yes</strong></li>
+<li><strong>Not:</strong> Country flag <em>"delta_empire"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>You have selected a race that is not placed in the Gamma Quadrant map. This is not supported and may lead to buggy situations.</p>
+
+<p>If you wish to know which races are located in the Gamma Quadrant, either choose the Dominion or one of the other purple empires on the selection screen, or open the in-game ST:NH Wiki by pressing the '?' icon at the bottom of the UI.</p>
+
+<p>If you would prefer to continue to play as this race, we strongly advise you to start a new game either using the main galaxy maps or full quadrant maps.</p>
+
+<p>Alternatively you may proceed at your own risk.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Sth Gamma Maps: <strong>yes</strong></li>
+<li><strong>Not:</strong> Country flag <em>"gamma_empire"</em> is set</li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>You have selected a minor race that is not placed in the 900 star Milky Way map.</p>
+
+<p>This is not supported and may lead to buggy situations.</p>
+
+<p>Proceed at your own risk.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Sth Medium Galaxy Maps: <strong>yes</strong></li>
+<li><strong>Not:</strong> Country flag <em>"sth_medium_galaxy"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Sth Alphabeta Maps: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Country flag <em>"alpha_beta_empire"</em> is set</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Sth Delta Maps: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Country flag <em>"delta_empire"</em> is set</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Sth Gamma Maps: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Country flag <em>"gamma_empire"</em> is set</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Sth Medium Galaxy Maps: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Country flag <em>"sth_medium_galaxy"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_start.5.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Game may still be playable, but some bugs could occur. Your start location is unoptimised and random.</em> (key <code>sth_start.5.b.tooltip</code>)</p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

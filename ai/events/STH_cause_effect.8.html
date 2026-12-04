@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Deja Vu - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.8.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Deja Vu</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_cause_effect.8</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-cause-effect.html">Events &gt; STH_cause_effect</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&amp;selectedEvent=STH_cause_effect.8">https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&amp;selectedEvent=STH_cause_effect.8</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_cause_effect</code> (faction: generic, category: anomaly, 23 events)</li>
+<li><strong>Title:</strong> Deja Vu (text key <code>STH_cause_effect.8.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>Root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_fedshipDestroyed</code> (<a href="https://www.stnewhorizons.org/pictures/fedshipDestroyed.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_causeEffect.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Putting the ship into full reverse fails, as the ship is unable to move in time, the second ship unable to stop ploughs straight into [cause_effect_ship.GetName] causing devastating damage. The [cause_effect_ship.GetName] is in dire straits, with the starboard warp nacelle having suffered extreme damage from an impact. As casualty reports flood in and the ship's systems start failing, The Commander orders all hands to escape pods as the Engineering chief tries desperately to shut down the warp engines. At that moment, the nacelle completely blows out, sending the [cause_effect_ship.GetName] into a helpless spin. The engine shutdown failed, ejection systems are offline, and a warp core breach is imminent. As a fire engulfs the bridge, [cause_effect_leader.GetName] orders all hands to abandon ship. Alas, it is too late, as the ship explodes, killing everybody aboard.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The ship emits a tractor beam it is too late - the ship, unable to change course, collides with the starboard warp nacelle, causing it to explode and resulting in devastating damage. The [cause_effect_ship.GetName] is in dire straits, with the starboard warp nacelle having suffered extreme damage from an impact. As casualty reports flood in and the ship's systems start failing, The Commander orders all hands to escape pods as the Engineering chief tries desperately to shut down the warp engines. At that moment, the nacelle completely blows out, sending the [cause_effect_ship.GetName] into a helpless spin. The engine shutdown failed, ejection systems are offline, and a warp core breach is imminent. As a fire engulfs the bridge, [cause_effect_leader.GetName] orders all hands to abandon ship. Alas, it is too late, as the ship explodes, killing everybody aboard.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>The ship is once again destroyed.</li>
+</ol>
+
+<h2>Option 1 of 1: The ship is once again destroyed.</h2>
+
+<p>Button text key: <code>STH_cause_effect.8.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.9.html">STH_cause_effect.9</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.9.html">Caught in a time loop</a> (<code>STH_cause_effect.9</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.7.html">Deja Vu</a> (<code>STH_cause_effect.7</code>) - via option 1 "Order full reverse.", option 2 "Order the tractor beam."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.9.html">Caught in a time loop</a> (<code>STH_cause_effect.9</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 17 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.html">Cause and Effect</a> (<code>STH_cause_effect.4</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.html">Cause and Effect</a> (<code>STH_cause_effect.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.5.html">Cause and Effect</a> (<code>STH_cause_effect.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.6.html">Deja Vu</a> (<code>STH_cause_effect.6</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.7.html">Deja Vu</a> (<code>STH_cause_effect.7</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.8.html">Deja Vu</a> (<code>STH_cause_effect.8</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

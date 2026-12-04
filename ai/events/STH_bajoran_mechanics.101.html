@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Vedek Assembly - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.101.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Vedek Assembly</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_bajoran_mechanics.101</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-mechanics.html">Events &gt; STH_bajoran_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&amp;selectedEvent=STH_bajoran_mechanics.101">https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&amp;selectedEvent=STH_bajoran_mechanics.101</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_bajoran_mechanics</code> (faction: bajoran, category: misc, 36 events)</li>
+<li><strong>Title:</strong> Vedek Assembly (text key <code>STH_bajoran_mechanics.101.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_vedekAssembly</code> (<a href="https://www.stnewhorizons.org/pictures/vedekAssembly.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_mechanics_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName]'s request for a private audience with a member of the Faith has been provisionally granted. Scheduling is difficult, but a number of potential appointments are offered.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Bajoran Spiritual Events: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"bajoranKai"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"bajoranKai"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>IsBajoranReligiousLeader: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Leader flag <em>"bajoranKai"</em> is set</li>
+    <li><strong>Not:</strong> Is the same as Target "bajoranKai"</li>
+    <li><strong>Not:</strong> Leader flag <em>"bajoran_assembly_option"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"bajoranVedek1"</em></li>
+  <li><strong>Set Timed Leader Flag:</strong><ul>
+    <li>Flag: Bajoran Assembly Option</li>
+    <li><code>days = 1</code></li></ul></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>IsBajoranReligiousLeader: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Leader flag <em>"bajoranKai"</em> is set</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as Target "bajoranKai"</li>
+      <li>Is the same as Target "bajoranVedek1"</li></ul></li>
+    <li><strong>Not:</strong> Leader flag <em>"bajoran_assembly_option"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"bajoranVedek2"</em></li>
+  <li><strong>Set Timed Leader Flag:</strong><ul>
+    <li>Flag: Bajoran Assembly Option</li>
+    <li><code>days = 1</code></li></ul></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>IsBajoranReligiousLeader: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Leader flag <em>"bajoranKai"</em> is set</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as Target "bajoranKai"</li>
+      <li>Is the same as Target "bajoranVedek1"</li>
+      <li>Is the same as Target "bajoranVedek2"</li></ul></li>
+    <li><strong>Not:</strong> Leader flag <em>"bajoran_assembly_option"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"bajoranVedek3"</em></li>
+  <li><strong>Set Timed Leader Flag:</strong><ul>
+    <li>Flag: Bajoran Assembly Option</li>
+    <li><code>days = 1</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>Humbly request a new list.</li>
+<li>Kai [bajoranKai.GetName].</li>
+<li>Vedek [bajoranVedek1.GetName].</li>
+<li>Vedek [bajoranVedek2.GetName].</li>
+<li>Vedek [bajoranVedek3.GetName].</li>
+<li>Back.</li>
+<li>OK</li>
+</ol>
+
+<h2>Option 1 of 7: Humbly request a new list.</h2>
+
+<p>Button text key: <code>STH_bajoran_mechanics.101.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.101.html">STH_bajoran_mechanics.101</a></li></ul></li>
+<li>Gain Influence -5</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.101.html">Vedek Assembly</a> (<code>STH_bajoran_mechanics.101</code>)</li>
+</ul>
+
+<h2>Option 2 of 7: Kai [bajoranKai.GetName].</h2>
+
+<p>Button text key: <code>STH_bajoran_mechanics.101.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "bajoranKai" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.html">STH_bajoran_mechanics.110</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Not:</strong> Target "bajoranKai" exists</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.html"><code>STH_bajoran_mechanics.110</code></a></li>
+</ul>
+
+<h2>Option 3 of 7: Vedek [bajoranVedek1.GetName].</h2>
+
+<p>Button text key: <code>STH_bajoran_mechanics.101.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "bajoranVedek1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.html">STH_bajoran_mechanics.110</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.html"><code>STH_bajoran_mechanics.110</code></a></li>
+</ul>
+
+<h2>Option 4 of 7: Vedek [bajoranVedek2.GetName].</h2>
+
+<p>Button text key: <code>STH_bajoran_mechanics.101.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "bajoranVedek2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.html">STH_bajoran_mechanics.110</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.html"><code>STH_bajoran_mechanics.110</code></a></li>
+</ul>
+
+<h2>Option 5 of 7: Vedek [bajoranVedek3.GetName].</h2>
+
+<p>Button text key: <code>STH_bajoran_mechanics.101.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "bajoranVedek3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.html">STH_bajoran_mechanics.110</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.html"><code>STH_bajoran_mechanics.110</code></a></li>
+</ul>
+
+<h2>Option 6 of 7: Back.</h2>
+
+<p>Button text key: <code>STH_bajoran_mechanics.101.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.html">STH_bajoran_mechanics.100</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.html">Vedek Assembly</a> (<code>STH_bajoran_mechanics.100</code>)</li>
+</ul>
+
+<h2>Option 7 of 7: OK</h2>
+
+<p>Button text key: <code>OK</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.html">Vedek Assembly</a> (<code>STH_bajoran_mechanics.100</code>) - via option 1 "Seek spiritual guidance."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.101.html">Vedek Assembly</a> (<code>STH_bajoran_mechanics.101</code>) - via option 1 "Humbly request a new list."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.html">Vedek Assembly</a> (<code>STH_bajoran_mechanics.100</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.101.html">Vedek Assembly</a> (<code>STH_bajoran_mechanics.101</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.html"><code>STH_bajoran_mechanics.110</code></a> - from option 2, option 3, option 4, option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.102.html">Vedek Assembly</a> (<code>STH_bajoran_mechanics.102</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.102.html">Vedek Assembly</a> (<code>STH_bajoran_mechanics.102</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.html">Vedek Assembly</a> (<code>STH_bajoran_mechanics.100</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.101.html">Vedek Assembly</a> (<code>STH_bajoran_mechanics.101</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.103.html">Vedek Assembly</a> (<code>STH_bajoran_mechanics.103</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.html"><code>STH_bajoran_mechanics.110</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.111.html">Vedek Assembly</a> (<code>STH_bajoran_mechanics.111</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.112.html">Vedek Assembly</a> (<code>STH_bajoran_mechanics.112</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>bajoran_assembly_option</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

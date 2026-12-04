@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fleet Transfer - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.305.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fleet Transfer</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics_new.305</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.html">Events &gt; STH_klingon_mechanics_new</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.305">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.305</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics_new</code> (faction: klingon, category: misc, 54 events)</li>
+<li><strong>Title:</strong> Fleet Transfer (text key <code>STH_klingon_mechanics_new.305.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our noble House gladly accepted any spare ships that you have to offer to ensure that we continue to grow strong!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"factionCountryTempfleet"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"factionCountryTempfleet"</em></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+  <li>Remember this as target <em>"fleetChoice1"</em></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Target "fleetChoice1" exists AND Is the same as Target "fleetChoice1"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"fleetChoice2"</em></li></ul></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Target "fleetChoice1" exists AND Is the same as Target "fleetChoice1"</li>
+      <li>Target "fleetChoice2" exists AND Is the same as Target "fleetChoice2"</li></ul></li></ul></li>
+  <li>Remember this as target <em>"fleetChoice3"</em></li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Transfer [fleetChoice1.GetName].</li>
+<li>Transfer [fleetChoice2.GetName].</li>
+<li>Transfer [fleetChoice3.GetName].</li>
+<li>Request a revised list.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 5: Transfer [fleetChoice1.GetName].</h2>
+
+<p>Button text key: <code>theFederation.1202.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: more than 99</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Unity</li>
+  <li>Value: more than 49</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "fleetChoice1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"great_house_fleet_cooldown"</em> (2000 days)</li>
+<li>Gain Influence -100, Unity -50</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "fleetChoice1":</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>The leader exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Unassign leader</li></ul></li></ul></li>
+    <li>Set fleet flag <em>"great_house_acquired_fleet"</em></li>
+    <li>Set Location: Event Target:FactionCountryTempfleet.Overlord.Capital Scope</li>
+    <li>Transfer ownership to: Target "factionCountryTempfleet"</li></ul></li>
+  <li><strong>Target "factionCountryTempfleet":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_honourable_action"</em> towards The root scope</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_acquired_fleet</code>, <code>great_house_fleet_cooldown</code></p>
+
+<h2>Option 2 of 5: Transfer [fleetChoice2.GetName].</h2>
+
+<p>Button text key: <code>theFederation.1202.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: more than 99</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Unity</li>
+  <li>Value: more than 49</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "fleetChoice2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"great_house_fleet_cooldown"</em> (2000 days)</li>
+<li>Gain Influence -100, Unity -50</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "fleetChoice2":</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>The leader exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Unassign leader</li></ul></li></ul></li>
+    <li>Set fleet flag <em>"great_house_acquired_fleet"</em></li>
+    <li>Set Location: Event Target:FactionCountryTempfleet.Overlord.Capital Scope</li>
+    <li>Transfer ownership to: Target "factionCountryTempfleet"</li></ul></li>
+  <li><strong>Target "factionCountryTempfleet":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_honourable_action"</em> towards The root scope</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_acquired_fleet</code>, <code>great_house_fleet_cooldown</code></p>
+
+<h2>Option 3 of 5: Transfer [fleetChoice3.GetName].</h2>
+
+<p>Button text key: <code>theFederation.1202.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: more than 99</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Unity</li>
+  <li>Value: more than 49</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "fleetChoice3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"great_house_fleet_cooldown"</em> (2000 days)</li>
+<li>Gain Influence -100, Unity -50</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "fleetChoice3":</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>The leader exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Unassign leader</li></ul></li></ul></li>
+    <li>Set fleet flag <em>"great_house_acquired_fleet"</em></li>
+    <li>Set Location: Event Target:FactionCountryTempfleet.Overlord.Capital Scope</li>
+    <li>Transfer ownership to: Target "factionCountryTempfleet"</li></ul></li>
+  <li><strong>Target "factionCountryTempfleet":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_house_honourable_action"</em> towards The root scope</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_acquired_fleet</code>, <code>great_house_fleet_cooldown</code></p>
+
+<h2>Option 4 of 5: Request a revised list.</h2>
+
+<p>Button text key: <code>theFederation.170.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.305.html">STH_klingon_mechanics_new.305</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.305.html">Fleet Transfer</a> (<code>STH_klingon_mechanics_new.305</code>)</li>
+</ul>
+
+<h2>Option 5 of 5: Back.</h2>
+
+<p>Button text key: <code>theFederation.170.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.300.html">STH_klingon_mechanics_new.300</a></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"factionCountryTempfleet"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"factionCountryTempfleet"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.300.html">Incoming Message</a> (<code>STH_klingon_mechanics_new.300</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.300.html">Incoming Message</a> (<code>STH_klingon_mechanics_new.300</code>) - via option 7 "Transfer a fleet to this house."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.305.html">Fleet Transfer</a> (<code>STH_klingon_mechanics_new.305</code>) - via option 4 "Request a revised list."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.300.html">Incoming Message</a> (<code>STH_klingon_mechanics_new.300</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.305.html">Fleet Transfer</a> (<code>STH_klingon_mechanics_new.305</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 46 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.html">Planet Administration</a> (<code>STH_klingon_mechanics_new.101</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">The [Root.GetName]</a> (<code>STH_klingon_mechanics_new.100</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.90.html"><code>STH_klingon_mechanics_new.90</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.300.html">Incoming Message</a> (<code>STH_klingon_mechanics_new.300</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.305.html">Fleet Transfer</a> (<code>STH_klingon_mechanics_new.305</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>great_house_acquired_fleet</code>, <code>great_house_fleet_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

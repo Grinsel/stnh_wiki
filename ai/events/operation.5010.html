@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Apprehended by [patrol_drone.GetNamePlural] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.5010.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Apprehended by [patrol_drone.GetNamePlural]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.5010</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5010">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5010</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Apprehended by [patrol_drone.GetNamePlural] (text key <code>operation.5010.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [from.target.GetName] has just been alerted to our presence. It seems we lacked sufficient intelligence on the local area, and our operatives have earned the attention of local [patrol_drone.GetNamePlural].</p>
+
+<p>Operation [from.GetName] is not truly jeopardized yet, but Spymaster [from.spynetwork.leader.GetName] requires speedy assistance.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+<li>Is not a Machine Empire</li>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Is a Gestalt Consciousness</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>yes</strong></li>
+  <li><strong>Target:</strong><ul>
+    <li>Set country flag <em>"drones_apprehended_operatives"</em></li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+<li>Set country flag <em>"recent_op_apprehended_by_drones"</em> (600 days)</li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>We must trust in diplomacy.</li>
+<li>We must trust in diplomacy.</li>
+<li>We must trust in diplomacy.</li>
+<li>Deploy our Asset.</li>
+</ol>
+
+<h2>Option 1 of 4: We must trust in diplomacy.</h2>
+
+<p>Button text key: <code>operation.5010.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Exclusive Trigger:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Opinion Level:</strong><ul>
+      <li>Who: From.Target</li>
+      <li>Level: at least excellent</li></ul></li>
+    <li>Is Improving Relations With: From.Target</li></ul></li></ul></li>
+<li><strong>Locked Random List:</strong><ul>
+  <li><strong>8:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.5011.html">operation.5011</a> after 4 days</li></ul></li>
+  <li><strong>2:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li>Operation Random Events Coverblown: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5011.html">A Diplomatic Solution</a> (<code>operation.5011</code>)</li>
+</ul>
+
+<h2>Option 2 of 4: We must trust in diplomacy.</h2>
+
+<p>Button text key: <code>operation.5010.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Exclusive Trigger:</strong><ul>
+  <li><strong>Opinion Level:</strong><ul>
+    <li>Who: From.Target</li>
+    <li>Level: at least neutral</li></ul></li></ul></li>
+<li><strong>Locked Random List:</strong><ul>
+  <li><strong>6:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.5011.html">operation.5011</a> after 4 days</li></ul></li>
+  <li><strong>4:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li>Operation Random Events Coverblown: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5011.html">A Diplomatic Solution</a> (<code>operation.5011</code>)</li>
+</ul>
+
+<h2>Option 3 of 4: We must trust in diplomacy.</h2>
+
+<p>Button text key: <code>operation.5010.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Exclusive Trigger:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Opinion Level:</strong><ul>
+      <li>Who: From.Target</li>
+      <li>Level: fewer than neutral</li></ul></li>
+    <li><strong>The source -&gt; Target:</strong><ul>
+      <li>Country flag <em>"drones_apprehended_operatives"</em> is set</li>
+      <li><em>@root = true</em></li></ul></li></ul></li></ul></li>
+<li><strong>Locked Random List:</strong><ul>
+  <li><strong>4:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.5011.html">operation.5011</a> after 4 days</li></ul></li>
+  <li><strong>6:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li>Operation Random Events Coverblown: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5011.html">A Diplomatic Solution</a> (<code>operation.5011</code>)</li>
+</ul>
+
+<h2>Option 4 of 4: Deploy our Asset.</h2>
+
+<p>Button text key: <code>operation.5010.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Expending our Spy Network Asset will allow progress to resume.</em> (key <code>tooltip_espionage_asset_guaranteed_resume</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Has Espionage Category: Manipulation AND Has Espionage Asset Manipulation:</li>
+    <li>Has Espionage Category: Sabotage AND Has Espionage Asset Sabotage:</li>
+    <li>Has Espionage Category: Subterfuge AND Has Espionage Asset Subterfuge:</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Espionage Category: Manipulation</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Spynetwork:</strong><ul>
+      <li>Destroy Espionage Asset Manipulation: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Has Espionage Category: Sabotage</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Spynetwork:</strong><ul>
+      <li>Destroy Espionage Asset Sabotage: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Has Espionage Category: Subterfuge</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Spynetwork:</strong><ul>
+      <li>Destroy Espionage Asset Subterfuge: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.5011.html">operation.5011</a> after 4 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5011.html">A Diplomatic Solution</a> (<code>operation.5011</code>)</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5011.html">A Diplomatic Solution</a> (<code>operation.5011</code>) - from option 1, option 2, option 3, option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.5010.html">Apprehended by [patrol_drone.GetNamePlural]</a> (<code>operation.5010</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.5010.html">Apprehended by [patrol_drone.GetNamePlural]</a> (<code>operation.5010</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.5011.html">A Diplomatic Solution</a> (<code>operation.5011</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>drones_apprehended_operatives</code>, <code>recent_op_apprehended_by_drones</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Tal Shiar Infiltration - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_observation.200.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Tal Shiar Infiltration</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_observation.200</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-observation.html">Events &gt; STH_observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_observation&amp;selectedEvent=STH_observation.200">https://www.stnewhorizons.org/events.html?namespace=STH_observation&amp;selectedEvent=STH_observation.200</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_observation</code> (faction: generic, category: misc, 12 events)</li>
+<li><strong>Title:</strong> Tal Shiar Infiltration (text key <code>STH_observation.200.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanScoutShip</code> (<a href="https://www.stnewhorizons.org/pictures/romulanScoutShip.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_observation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>After infiltrating every facet of the ruling body on [From.GetName], the operatives of the Tal Shiar have successfully convinced the provisional government of the [primitive_civ.GetName] that joining the Romulan Star Empire is in their best interests for a safe and stable future.</p>
+
+<p>As subjects of the [Root.GetName], they will become second class citizens and subject to [Root.GetSpeciesName] rule. Dissent is not an option.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>FROM -&gt; The capital planet:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remember this as target <em>"primitive_civ"</em></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Species class is <strong>REP</strong></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Species class is <strong>HUM</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The root scope:</strong><ul>
+        <li>Set country flag <em>"reverse_v"</em></li></ul></li></ul></li></ul></li>
+  <li>Apply modifier <strong>"Annexation Fever"</strong> for 7300 days</li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li>Remember this as target <em>"prim_species"</em></li></ul></li>
+  <li><strong>Observation Outpost:</strong><ul>
+    <li>Dismantle: <strong>yes</strong></li></ul></li>
+  <li>Transfer ownership to: ROOT</li>
+  <li>Remove All Armies: <strong>yes</strong></li>
+  <li><strong>Create a new army:</strong><ul>
+    <li>Name:</li>
+    <li>Owner: ROOT</li>
+    <li>Species: Owner Species</li>
+    <li>Type: Defense Army</li></ul></li>
+  <li>Demolish: <strong>Primitive Dwellings</strong></li>
+  <li>Demolish: <strong>Stone Palaces</strong></li>
+  <li>Demolish: <strong>Primitive Farms</strong></li>
+  <li>Demolish: <strong>Basic Factories</strong></li>
+  <li>Demolish: <strong>Regional Capitals</strong></li>
+  <li>Demolish: <strong>Urban Dwellings</strong></li>
+  <li>Add district: <strong>City</strong></li>
+  <li>Add district: <strong>Agricultural District</strong></li>
+  <li>Add district: <strong>Industrial District</strong></li>
+  <li>Add district: <strong>Commercial District</strong></li>
+  <li>Build: <strong>Administration Complex</strong></li>
+  <li><strong>Target "primitive civ":</strong><ul>
+    <li>Destroy country: yes</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Romulan rule is absolute.</li>
+</ol>
+
+<h2>Option 1 of 1: Romulan rule is absolute.</h2>
+
+<p>Button text key: <code>STH_observation.200.a</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>reverse_v</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

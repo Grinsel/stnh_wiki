@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Fumes Lie Thick - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4105.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Fumes Lie Thick</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4105</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4105">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4105</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> The Fumes Lie Thick (text key <code>anomaly.4105.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_toxic</code> (<a href="https://www.stnewhorizons.org/pictures/toxic_planet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The planet [From.GetName] is a toxic wasteland, but our scans unveil that it has not always been so. A now extinct civilization seems to have destroyed its home planet, via a heavy reliance on climate altering fuels and toxins.</p>
+
+<p>On a remote hill, close to a major city, we have found a lone active facility. A robot assembly plant, desolated and surrounded by military vehicles, so deteriorated they break upon touch.</p>
+
+<p>The facility is alien and mysterious, but could provide us with ample study material.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has authority type <strong>Machine Intelligence</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The planet [From.GetName] is a toxic, corrosive wasteland, but our scans unveil that it has not always been so. A now extinct organic civilization seems to have destroyed its home planet, via a heavy reliance on climate altering fuels and toxins.</p>
+
+<p>On a remote hill, close to a major city, we have found a lone active facility. A robot assembly plant, desolated and surrounded by military vehicles, so deteriorated they break upon touch.</p>
+
+<p>The facility is alien and mysterious, but could provide us with ample study material.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has authority type <strong>Machine Intelligence</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Gain trait: <strong>Expertise: Propulsion</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/story.5.html">story.5</a> after 30 days</li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Clear Deposits: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Scrap it for materials.</li>
+<li>A cautionary tale.</li>
+<li>Organics are often short-sighted.</li>
+</ol>
+
+<h2>Option 1 of 3: Scrap it for materials.</h2>
+
+<p>Button text key: <code>SCRAPIT</code></p>
+
+<p><strong>Tooltip:</strong> <em>Adds the Fallen Robotic Society modifier to [From.GetName]: +6</em> (key <code>anomaly.4105.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"edict_renewable_energy"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Add deposit: <strong>Ancient Wreckage</strong></li>
+    <li>Add deposit: <strong>Ancient Wreckage</strong></li>
+    <li>Apply modifier <strong>"Robotic Remains"</strong> for -1 days</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: A cautionary tale.</h2>
+
+<p>Button text key: <code>anomaly.4105.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Gives access to the Improved Energy Initiative Empire Edict. Adds the Fallen Robotic Society modifier to [From.GetName]: +6</em> (key <code>anomaly.4105.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"edict_renewable_energy"</em> is set</li>
+  <li><strong>Not:</strong> Has authority type <strong>Machine Intelligence</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"edict_renewable_energy"</em></li></ul></li>
+  <li><strong>The source:</strong><ul>
+    <li>Add deposit: <strong>Ancient Wreckage</strong></li>
+    <li>Add deposit: <strong>Ancient Wreckage</strong></li>
+    <li>Apply modifier <strong>"Robotic Remains"</strong> for -1 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>edict_renewable_energy</code></p>
+
+<h2>Option 3 of 3: Organics are often short-sighted.</h2>
+
+<p>Button text key: <code>anomaly.4105.a.mach</code></p>
+
+<p><strong>Tooltip:</strong> <em>Gives access to the Improved Energy Initiative Empire Edict. Adds the Fallen Robotic Society modifier to [From.GetName]: +6</em> (key <code>anomaly.4105.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"edict_renewable_energy"</em> is set</li>
+  <li>Has authority type <strong>Machine Intelligence</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"edict_renewable_energy"</em></li></ul></li>
+  <li><strong>The source:</strong><ul>
+    <li>Add deposit: <strong>Ancient Wreckage</strong></li>
+    <li>Add deposit: <strong>Ancient Wreckage</strong></li>
+    <li>Apply modifier <strong>"Robotic Remains"</strong> for -1 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>edict_renewable_energy</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 79 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4105.html">The Fumes Lie Thick</a> (<code>anomaly.4105</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>edict_renewable_energy</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

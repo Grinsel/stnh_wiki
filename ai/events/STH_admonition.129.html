@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Children of [romulan_nova_rescue_planet.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.129.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Children of [romulan_nova_rescue_planet.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.129</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.129">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.129</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Children of [romulan_nova_rescue_planet.GetName] (text key <code>STH_admonition.129.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_marsAttack3</code> (<a href="https://www.stnewhorizons.org/pictures/marsAttack3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>The empire rages with fury at the devastation wrought on one of its major colonies, the howls warning the dead of new warriors approaching the gates of Sto-vo-Kor fill the air. Whilst the synthetic units lie defeated at the hands of our warriors, there is little honour to be found in defeating enemies that have no soul or no honour of their own. Many within the High Council chambers are calling for the immediate destruction of all remaining synthetic units and the destruction of the remaining research.</p>
+
+<p>Time has come to start looking at repairing and healing the damage done.</p>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>The red plains of Mars are still on fire, the once proud world lies in tatters as a result of the rogue synths devastating attack against the planet and the Utopia Planitia fleet yards. The death toll continues to rise, and with each passing day more fatalities come in. Outpouring of grief and anger come in from across the Federation worlds. A motion to ban the use of synthetic life is already being whispered in the streets of Paris, London and in the icy caves on Andoria.</p>
+
+<p>Before any further actions can be taken, we must look to start the repair work, sending any available Heroic Engineer should speed up the process.</p>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>All of Cardassian mourns the lives lost on [romulan_nova_rescue_planet.GetName], the once proud facilities and shipyards, the pride of Cardassian engineering still burn and the fires on the surface still rage with a fury that matches the Cardassian peoples hurt pride. The streets on Cardassia prime bristle with the topic of synthetic use and a call for a blanket ban on this technology and a complete removal of all remaining units.</p>
+
+<p>Our next action should be to begin the repair work and mend the damage.</p>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>The Tholian worlds are use to fire and the heat, but even by the standards seen on Tholia Prime the destruction caused by the A500 synth attack was particularly devastating. The fury and anger from across the Tholian Assembly burns hot and the anger towards artificial life is simmering.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_nova_rescue_country"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Romulan Nova Rescue Planet</li></ul></li></ul></li>
+  <li>Apply modifier <strong>"This Planet Burns"</strong> for 1800 days</li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>We will survive.</li>
+<li>Fund a major recovery project.</li>
+<li>Fund a small recovery project.</li>
+<li>We must reform the UFP to survive.</li>
+</ol>
+
+<h2>Option 1 of 4: We will survive.</h2>
+
+<p>Button text key: <code>STH_admonition.129.a</code></p>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 50</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.150.html">Children of [romulan_nova_rescue_planet.GetName] Aftermath</a> (<code>STH_admonition.150</code>)</li>
+</ul>
+
+<h2>Option 2 of 4: Fund a major recovery project.</h2>
+
+<p>Button text key: <code>STH_admonition.129.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Stnh Commander: <strong>yes</strong></li>
+  <li>Has trait <strong>Heroic Engineer</strong></li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 10000</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Minerals</li>
+  <li>Value: at least 5000</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Food</li>
+  <li>Value: at least 5000</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -10000, Minerals -5000, Latinum -100, Food -5000</li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid to attacked planet</li>
+  <li>Location: Event Target:Romulan Nova Rescue Planet</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 60</code></li>
+</ul>
+
+<h2>Option 3 of 4: Fund a small recovery project.</h2>
+
+<p>Button text key: <code>STH_admonition.129.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Has trait <strong>Heroic Engineer</strong> OR Has trait <strong>Engineer</strong> OR Has trait <strong>Miracle Worker</strong></li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 2000</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Minerals</li>
+  <li>Value: at least 2000</li></ul></li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Food</li>
+  <li>Value: at least 2000</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -2000, Minerals -2000, Latinum -50, Food -2000</li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid to attacked planet</li>
+  <li>Location: Event Target:Romulan Nova Rescue Planet</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid to attacked planet</li>
+  <li>Location: Event Target:Romulan Nova Rescue Planet</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 50</code></li>
+</ul>
+
+<h2>Option 4 of 4: We must reform the UFP to survive.</h2>
+
+<p>Button text key: <code>STH_admonition.129.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.130.html">STH_admonition.130</a> after 30 days</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.130.html">Major United Federation of Planet Reforms</a> (<code>STH_admonition.130</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.128.html"><code>STH_admonition.128</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.130.html">Major United Federation of Planet Reforms</a> (<code>STH_admonition.130</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.150.html">Children of [romulan_nova_rescue_planet.GetName] Aftermath</a> (<code>STH_admonition.150</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 27 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.107.html">The Romulan Empire requires aid</a> (<code>STH_admonition.107</code>); this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.107.html">The Romulan Empire requires aid</a> (<code>STH_admonition.107</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.108.html">Romulan Sun Supernova</a> (<code>STH_admonition.108</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.112.html"><code>STH_admonition.112</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.113.html">Romulan Sun Supernova</a> (<code>STH_admonition.113</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.155.html">Supernova Refugee Crisis</a> (<code>STH_admonition.155</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.152.html">Synthetics Expert Resigns</a> (<code>STH_admonition.152</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.150.html">Children of [romulan_nova_rescue_planet.GetName] Aftermath</a> (<code>STH_admonition.150</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.129.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.129</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

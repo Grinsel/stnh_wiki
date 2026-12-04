@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_klingon_mechanics.152 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.152.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_klingon_mechanics.152</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics.152</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.html">Events &gt; STH_klingon_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.152">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.152</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics</code> (faction: klingon, category: misc, 58 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The owner exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Has valid civic: <strong>Great Houses</strong></li></ul></li>
+<li>Is Great House Country: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"houseCountry:@root"</em> is set</li>
+    <li>Is Great House Country: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"houseCountry"</em></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Is Fleet Idle: <strong>yes</strong></li>
+      <li>The star system exists</li></ul></li>
+    <li>Remember this as target <em>"houseFleet"</em></li>
+    <li><strong>The star system:</strong><ul>
+      <li>Remember this as target <em>"houseFleetSystem"</em></li></ul></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Random System Within Border:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Target "houseFleetSystem" exists</li>
+      <li>Star flag <em>"houseOwner:@Root"</em> is set</li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is a colony</li></ul></li>
+      <li><strong>Not:</strong> Is the same as Target "houseFleetSystem"</li></ul></li>
+    <li><strong>Random System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is a colony</li></ul></li>
+      <li>Remember this as target <em>"houseFleetTarget"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "houseCountry" exists</li>
+  <li><strong>Target "houseCountry":</strong><ul>
+    <li>Is at peace</li></ul></li>
+  <li>Target "houseFleet" exists</li>
+  <li>Target "houseFleetSystem" exists</li>
+  <li>Target "houseFleetTarget" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "houseFleet":</strong><ul>
+    <li><strong>Queue Actions:</strong><ul>
+      <li>Move To: Event Target:House Fleet Target</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Id: STH Klingon Mechanics.152.Effect.1</li>
+        <li>Clear Fleet Actions: This</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Target "houseCountry" exists</li>
+  <li>Target "houseFleet" exists</li>
+  <li><strong>Target "houseCountry":</strong><ul>
+    <li>Is at war</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "houseFleet":</strong><ul>
+    <li><strong>Closest System:</strong><ul>
+      <li>+0 Min Steps</li>
+      <li><strong>Where:</strong><ul>
+        <li>space_owner exists</li>
+        <li><strong>Space Owner:</strong><ul>
+          <li>Is the same as The root scope -&gt; The owner</li></ul></li>
+        <li><strong>For any fleet in system where:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li>Is at war with Target "houseCountry"</li></ul></li></ul></li></ul></li>
+      <li><strong>Random Fleet In System:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li>Is at war with Target "houseCountry"</li></ul></li></ul></li>
+        <li>Remember this as target <em>"house_fleet_target"</em></li></ul></li></ul></li>
+    <li><strong>Queue Actions:</strong><ul>
+      <li>Move To: Event Target:House Fleet Target</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Id: STH Klingon Mechanics.152.Effect.2</li>
+        <li>Clear Fleet Actions: This</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

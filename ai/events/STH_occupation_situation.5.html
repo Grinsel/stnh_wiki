@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Invitation to join Cardassia - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Invitation to join Cardassia</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_occupation_situation.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.html">Events &gt; STH_occupation_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.5">https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_occupation_situation</code> (faction: dominion, category: misc, 95 events)</li>
+<li><strong>Title:</strong> Invitation to join Cardassia (text key <code>STH_occupation_situation.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>cardassian_room</code> (<a href="https://www.stnewhorizons.org/pictures/cardassian_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_occupation_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The audacity of the Bajoran government! They have reject our gracious offer. For their own good we have no choice but to provide our protection we must take what is ours by force.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"cardassian_contact"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"bajoran_contact"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>What if we say no?</li>
+<li>Bajor will never submit to Cardassia.</li>
+<li>We accept your offer.</li>
+</ol>
+
+<h2>Option 1 of 3: What if we say no?</h2>
+
+<p>Button text key: <code>STH_occupation_situation.5.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> We would strongly recommend that you do not reject out very generous offer.</li>
+</ul>
+
+<h2>Option 2 of 3: Bajor will never submit to Cardassia.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.5.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Welcome to the great Cardassian Union.</li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Bajor</li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Occupation Target</li></ul></li>
+  <li>Remember this as target <em>"occupation_target"</em></li></ul></li>
+<li>Apply opinion modifier <em>"opinion_occupation_target"</em> towards Target "cardassian union"</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li>Set country flag <em>"world_occupier"</em></li>
+  <li>Apply opinion modifier <em>"opinion_cardassians_disdain"</em> towards Target "bajor occupation country"</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.5.html">STH_occupation_situation.5</a> after 3 days</li>
+  <li><strong>Add Casus Belli:</strong><ul>
+    <li>Type: Cb Occupation</li>
+    <li>Who: Event Target:Bajoran Republic</li>
+    <li><code>days = 600</code></li></ul></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has communications with Target "cardassian union"</li>
+    <li><strong>Not:</strong> Is the same as Target "cardassian union"</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.10.html">STH_occupation_situation.10</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 80</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.5.html">Invitation to join Cardassia</a> (<code>STH_occupation_situation.5</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.10.html">Cardassia wishes to annex Bajor</a> (<code>STH_occupation_situation.10</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>world_occupier</code></p>
+
+<h2>Option 3 of 3: We accept your offer.</h2>
+
+<p>Button text key: <code>STH_occupation_situation.5.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"occupation_target"</em></li>
+<li><strong>Response text:</strong> STH Occupation Situation.5.C.Response</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+  <li><strong>Set Subject Of:</strong><ul>
+    <li>Preset: Cardassian Annexation</li>
+    <li>Who: Event Target:Cardassian Union</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>occupation_target</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.4.html">Resources low on Cardassia</a> (<code>STH_occupation_situation.4</code>) - via option 1 "Target Bajor."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.5.html">Invitation to join Cardassia</a> (<code>STH_occupation_situation.5</code>) - via option 2 "Bajor will never submit to Cardassia."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.5.html">Invitation to join Cardassia</a> (<code>STH_occupation_situation.5</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.10.html">Cardassia wishes to annex Bajor</a> (<code>STH_occupation_situation.10</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.1.html">Starvation strikes Cardassia Prime</a> (<code>STH_occupation_situation.1</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.1.html">Starvation strikes Cardassia Prime</a> (<code>STH_occupation_situation.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.4.html">Resources low on Cardassia</a> (<code>STH_occupation_situation.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.10.html">Cardassia wishes to annex Bajor</a> (<code>STH_occupation_situation.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.5.html">Invitation to join Cardassia</a> (<code>STH_occupation_situation.5</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>occupation_target</code>, <code>world_occupier</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

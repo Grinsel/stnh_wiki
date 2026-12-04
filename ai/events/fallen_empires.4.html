@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Communication from [From.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/fallen_empires.4.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Communication from [From.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>fallen_empires.4</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/fallen-empires.html">Events &gt; fallen_empires</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=fallen_empires&amp;selectedEvent=fallen_empires.4">https://www.stnewhorizons.org/events.html?namespace=fallen_empires&amp;selectedEvent=fallen_empires.4</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>fallen_empires</code> (faction: generic, category: misc, 12 events)</li>
+<li><strong>Title:</strong> Communication from [From.GetName] (text key <code>fallen_empires.4.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>fallen_empire_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Arrogant little wretch! Did you think that the [Root.GetSpeciesName] colonists sullying our holy places would go unnoticed? Leave our worlds immediately or face the might of our fleets!</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>We have no choice but to accept...</li>
+<li>The [Root.GetName] will not be bullied!</li>
+</ol>
+
+<h2>Option 1 of 2: We have no choice but to accept...</h2>
+
+<p>Button text key: <code>fallen_empires.4.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"fallen_empire_humiliator"</em></li></ul></li>
+<li>Fallen Empire Cleanse Holy Worlds Effect: <strong>yes</strong></li>
+<li>Fallen Empire Humiliate Effect: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"fe_demand_made"</em></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 90</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Fleet power: more than 100000</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: The [Root.GetName] will not be bullied!</h2>
+
+<p>Button text key: <code>fallen_empires.4.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>[From.GetName] will be very angry, and are likely to attack us.</em> (key <code>fallen_empire_refuse_tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_refused_fallen_empire_demand"</em> towards The root scope</li></ul></li>
+  <li>Remove country flag <em>"fe_demand_made"</em></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/fallen_empires.3.html"><code>fallen_empires.3</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.3.html"><code>fallen_empires.3</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.3.html"><code>fallen_empires.3</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.4.html">Communication from [From.GetName]</a> (<code>fallen_empires.4</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.5.html">Communication from [From.GetName]</a> (<code>fallen_empires.5</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.6.html">Communication from [From.GetName]</a> (<code>fallen_empires.6</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.7.html">Communication from [From.GetName]</a> (<code>fallen_empires.7</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.8.html">Communication from [From.GetName]</a> (<code>fallen_empires.8</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

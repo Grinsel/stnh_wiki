@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Triumph in Peril - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_terran_story.112.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Triumph in Peril</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_terran_story.112</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.html">Events &gt; STH_terran_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.112">https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.112</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_terran_story</code> (faction: mirror, category: story, 29 events)</li>
+<li><strong>Title:</strong> Triumph in Peril (text key <code>STH_terran_story.112.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>STH_GFX_terran_nx_02_closetobeready</code> (<a href="https://www.stnewhorizons.org/pictures/terran_nx_02_closetobeready.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_terran_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>As the NX-02, named ISS Columbia, nears completion a disturbing rumor has reached Imperial Intelligence. The rebels have learned about the NX Project and are now activating their sleeper operatives within the [Root.GetName], planning to sabotage both the Columbia and the NX-03 ISS Avenger, which is currently still in later stages of construction.</p>
+
+<p>With a constant flow of alien slaves on [Root.Capital.GetName] spacedocks there is no way to determine if any of them are the operatives in question.</p>
+
+<p>The Intelligence is proposing to tighten security measures around the construction tenfold by conducting constant internal sensor sweeps on both ships, expanding MACO guard personnel and restricting access areas for the aliens.</p>
+
+<p>This will undoubtedly delay the Project, but make a incident far less likely.</p>
+
+<p>An alternative course of actions has been suggested by lead engineers, who believe that with additional resources the remaining ships can be finished much sooner. This would no doubt make it far more difficult for any sabouters to set their plans into motion.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"terran_NX_needs_testing"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>As the NX-02, named ISS Columbia, is nearing completion, a disturbing rumor has reached the Imperial Intelligence. Having witnessed the Enterprise's performance in battle, the rebels are now activating their sleeper operatives within the [Root.GetName], planning to sabotage both the Columbia and the NX-03 - ISS Avenger, which is currently still in later stages of construction.</p>
+
+<p>With a constant flow of alien slaves on [Root.Capital.GetName] spacedocks there is no way to determine if any of them are the operatives in question.</p>
+
+<p>The Intelligence is proposing to tighten security measures around the construction tenfold by conducting constant internal sensor sweeps on both ships, expanding MACO guard personnel and restricting access areas for the aliens.</p>
+
+<p>This will undoubtedly delay the Project, but make a incident far less likely.</p>
+
+<p>An alternative course of actions has been suggested by lead engineers, who believe that with additional resources the remaining ships can be finished much sooner. This would no doubt make it far more difficult for any sabouters to set their plans into motion.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"terran_NX_needs_testing"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"builtNXterran"</em> is set</li>
+<li>Country flag <em>"terran_empire"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"terran_nx_destroyed"</em> is set</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Accelerate the Project.</li>
+<li>Improve security.</li>
+<li>The [Root.GetName] will not be intimidated!</li>
+</ol>
+
+<h2>Option 1 of 3: Accelerate the Project.</h2>
+
+<p>Button text key: <code>STH_terran_story.112.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Minerals: Amount: at least 250</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Minerals -250</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.115.html">STH_terran_story.115</a> after 7 days</li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.116.html">STH_terran_story.116</a> after 7 days</li></ul></li>
+    <li><strong>60:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.114.html">STH_terran_story.114</a> after 7 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.114.html">To Boldly Conquer</a> (<code>STH_terran_story.114</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.115.html">Intruders!</a> (<code>STH_terran_story.115</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.116.html">Mutiny!</a> (<code>STH_terran_story.116</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Improve security.</h2>
+
+<p>Button text key: <code>STH_terran_story.112.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Delayed Triumph</li>
+  <li>Owner: Root</li>
+  <li>Location: Root.Capital Scope</li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: The [Root.GetName] will not be intimidated!</h2>
+
+<p>Button text key: <code>STH_terran_story.112.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.115.html">STH_terran_story.115</a> after 7 days</li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.116.html">STH_terran_story.116</a> after 7 days</li></ul></li>
+    <li><strong>40:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.114.html">STH_terran_story.114</a> after 7 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.114.html">To Boldly Conquer</a> (<code>STH_terran_story.114</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.115.html">Intruders!</a> (<code>STH_terran_story.115</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.116.html">Mutiny!</a> (<code>STH_terran_story.116</code>)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.114.html">To Boldly Conquer</a> (<code>STH_terran_story.114</code>) - from option 1, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.115.html">Intruders!</a> (<code>STH_terran_story.115</code>) - from option 1, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.116.html">Mutiny!</a> (<code>STH_terran_story.116</code>) - from option 1, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 24 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.7</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.7</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.html">New Intelligence</a> (<code>STH_MirrorUniverse_event.35</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.html">Last Hope</a> (<code>STH_MirrorUniverse_event.5</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.125.html">The NX No More</a> (<code>STH_terran_story.125</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.116.html">Mutiny!</a> (<code>STH_terran_story.116</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.112.html">Triumph in Peril</a> (<code>STH_terran_story.112</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

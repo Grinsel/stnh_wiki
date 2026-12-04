@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Federation War Council Emergency Session - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_council.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Federation War Council Emergency Session</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_council.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-council.html">Events &gt; STH_federation_council</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&amp;selectedEvent=STH_federation_council.10">https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&amp;selectedEvent=STH_federation_council.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_council</code> (faction: federation, category: misc, 38 events)</li>
+<li><strong>Title:</strong> Federation War Council Emergency Session (text key <code>STH_federation_council.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:council_member.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationEarth</code> (<a href="https://www.stnewhorizons.org/pictures/federationEarth.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_council_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The emergency council session on [ufp_member_war_concerns.capital_scope.GetName] was a success thanks in part to the efforts of [ufp_envoy.GetName] and [ufp_ship_leader.GetName]. The experience of the team was able to convince the politicians that whilst war is never the desired result sometimes a stance must be taken. The Federation council is once again united.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+  <li>Is at war</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"fed_council_request_war_bad"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"ufp_member_war_concerns"</em></li></ul></li>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"ufp_ship_leader"</em></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader Class: Envoy</li></ul></li>
+    <li>Remember this as target <em>"ufp_envoy"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Close the council session.</li>
+</ol>
+
+<h2>Option 1 of 1: Close the council session.</h2>
+
+<p>Button text key: <code>STH_federation_council.10.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Apply modifier <strong>"UFP War Morale Boost"</strong> for 360 days</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"fed_council_request_war_bad"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"fed_council_request_war_bad"</em></li>
+  <li><strong>Remove Opinion Modifier:</strong><ul>
+    <li>Who: Root.Owner</li>
+    <li>Modifier: Unhappy at being dismissed by the UFP Council</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

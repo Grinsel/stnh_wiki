@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Pirate den found - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_militaryship.176.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Pirate den found</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_militaryship.176</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.html">Events &gt; STH_militaryship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.176">https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.176</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_militaryship</code> (faction: generic, category: misc, 92 events)</li>
+<li><strong>Title:</strong> Pirate den found (text key <code>STH_militaryship.176.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_doomsday_remnant</code> (<a href="https://www.stnewhorizons.org/pictures/doomsdayRemnant.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_military_ship_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have tracked down the location of the pirate base of operations to an abandoned mining outpost on an asteroid within our borders. It is clear the pirates were not expecting our arrival as they have not fled. This leaves us with two opportunities to eradicate these pests. Our first officer recommends a clean strike from orbit to blow the pirates away, but this would result in their deaths and the loss of most of their stolen treasures. Our security officer recommends calling in a military transport and one of our generals to lead a ground assault allowing us to capture prisoners and recover more goods.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Controlled Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Pirate Hideout 1</li></ul></li>
+  <li>Remove planet flag <em>"pirate_hideout_1"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Send in the troops.</li>
+<li>Strike from orbit.</li>
+<li>Annihilate them and show the power of [Root.GetName].</li>
+</ol>
+
+<h2>Option 1 of 3: Send in the troops.</h2>
+
+<p>Button text key: <code>STH_militaryship.176.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Raid Pirate stronghold</li>
+  <li>Location: Event Target:Pirate Hideout 1</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Strike from orbit.</h2>
+
+<p>Button text key: <code>STH_militaryship.176.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+  <li>Has <strong>Militarist</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"militaryMission_pirate_country"</em> is set</li></ul></li>
+  <li>Destroy country: yes</li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Annihilate them and show the power of [Root.GetName].</h2>
+
+<p>Button text key: <code>STH_militaryship.176.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Militarist</strong> ethic</li>
+<li>Has <strong>Militarist</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Massive Fixed Influence Reward: <strong>yes</strong></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"militaryMission_pirate_country"</em> is set</li></ul></li>
+  <li>Destroy country: yes</li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

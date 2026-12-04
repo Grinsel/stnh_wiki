@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Curation Complete - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.110.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Curation Complete</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relic_hunters.110</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.html">Events &gt; STH_relic_hunters</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.110">https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.110</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relic_hunters</code> (faction: generic, category: misc, 146 events)</li>
+<li><strong>Title:</strong> Curation Complete (text key <code>STH_relic_hunters.110.title</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:STH_relic_hunters_curating_pop_planet</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_memorial1</code> (<a href="https://www.stnewhorizons.org/pictures/memorial1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_relic_hunters_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have finished curating the [STH_relic_hunters_curating_pop.GetSpeciesNamePlural] on [STH_relic_hunters_curating_pop_planet.GetName] for maximum viability. We recovered what relics we could from the extraneous exhibits. Our Curators have decided on this exhibit description based on the species' appearance, culture, and former civilization:</p>
+
+<p>[STH_relic_hunters_curating_pop.GetSpeciesMuseumDescription]</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>For the might of the Empire!</li>
+</ol>
+
+<h2>Option 1 of 1: For the might of the Empire!</h2>
+
+<p>Button text key: <code>STH_relic_hunters.110.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "STH relic hunters curating pop planet":</strong><ul>
+  <li><strong>Every Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Has active modifier <strong>Curated for Maximum Museum Viability</strong></li>
+      <li>Is Exact Same Species: Event Target:STH Relic Hunters Curating Pop Species</li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Gain monthly resources (scaled):</strong><ul>
+        <li>Resource: Society Research</li>
+        <li><code>value = 3</code></li></ul></li>
+      <li><strong>Gain monthly resources (scaled):</strong><ul>
+        <li>Resource: Unity</li>
+        <li><code>value = 3</code></li></ul></li>
+      <li>Tiny Fixed Artifacts Reward: <strong>yes</strong></li></ul></li>
+    <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Target "STH relic hunters curating pop":</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong> OR Species class is <strong>Humanoid</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any playable country where:</strong><ul>
+        <li>Country flag <em>"tellarian_technocracy"</em> is set OR Country flag <em>"andorian_empire"</em> is set</li>
+        <li>Has Relic: colAndor Scrolls</li></ul></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Not:</strong> Has Relic: colAndor Scrolls</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.111.html">STH_relic_hunters.111</a> after 7 days (random delay up to 3 days)</li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any playable country where:</strong><ul>
+        <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+        <li>Has Relic: Rules of Acquisition</li></ul></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Not:</strong> Has Relic: Rules of Acquisition</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.112.html">STH_relic_hunters.112</a> after 7 days (random delay up to 3 days)</li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any playable country where:</strong><ul>
+        <li>Country flag <em>"betazoid_houses"</em> is set</li>
+        <li>Has Relic: Sacred Chalice of Rixx</li></ul></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Not:</strong> Has Relic: Sacred Chalice of Rixx</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.113.html">STH_relic_hunters.113</a> after 7 days (random delay up to 3 days)</li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any playable country where:</strong><ul>
+        <li>Country flag <em>"vulcan_high_command"</em> is set OR Country flag <em>"confederacy_of_surak"</em> is set</li>
+        <li>Has Relic: Kir'Shara</li></ul></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Not:</strong> Has Relic: Kir'Shara</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.114.html">STH_relic_hunters.114</a> after 7 days (random delay up to 3 days)</li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any playable country where:</strong><ul>
+        <li>Country flag <em>"cardassian_union"</em> is set</li>
+        <li>Has Relic: The Never Ending Sacrifice OR Has Relic: Enigma Tales OR Has Relic: Meditations on a Crimson Shadow</li></ul></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Has Relic: The Never Ending Sacrifice</li>
+        <li>Has Relic: Enigma Tales</li>
+        <li>Has Relic: Meditations on a Crimson Shadow</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.115.html">STH_relic_hunters.115</a> after 7 days (random delay up to 3 days)</li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any playable country where:</strong><ul>
+        <li>Country flag <em>"bajoran_republic"</em> is set</li>
+        <li><strong>Any one of:</strong><ul>
+          <li>Has Relic: Orb of Contemplation</li>
+          <li>Has Relic: Orb of Memory</li>
+          <li>Has Relic: Orb of Peace</li>
+          <li>Has Relic: Orb of Prophecy</li>
+          <li>Has Relic: Orb of Souls</li>
+          <li>Has Relic: Orb of Time</li>
+          <li>Has Relic: Orb of Unity</li>
+          <li>Has Relic: Orb of Wisdom</li></ul></li></ul></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Has Relic: Orb of Contemplation</li>
+        <li>Has Relic: Orb of Memory</li>
+        <li>Has Relic: Orb of Peace</li>
+        <li>Has Relic: Orb of Prophecy</li>
+        <li>Has Relic: Orb of Souls</li>
+        <li>Has Relic: Orb of Time</li>
+        <li>Has Relic: Orb of Unity</li>
+        <li>Has Relic: Orb of Wisdom</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.116.html">STH_relic_hunters.116</a> after 7 days (random delay up to 3 days)</li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any playable country where:</strong><ul>
+        <li>Country flag <em>"klingon_empire"</em> is set</li>
+        <li><strong>Any one of:</strong><ul>
+          <li>Has Relic: Hand of Kull</li>
+          <li>Has Relic: Torch of G'boj</li>
+          <li>Has Relic: Sabak's Armour</li>
+          <li>Has Relic: Order of the Basai</li>
+          <li>Has Relic: Order of the Bat'leth</li>
+          <li>Has Relic: Yan-Isleth</li></ul></li></ul></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Has Relic: Hand of Kull</li>
+        <li>Has Relic: Torch of G'boj</li>
+        <li>Has Relic: Sabak's Armour</li>
+        <li>Has Relic: Order of the Basai</li>
+        <li>Has Relic: Order of the Bat'leth</li>
+        <li>Has Relic: Yan-Isleth</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.117.html">STH_relic_hunters.117</a> after 7 days (random delay up to 3 days)</li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any playable country where:</strong><ul>
+        <li>Country flag <em>"klingon_empire"</em> is set</li>
+        <li>Has Relic: Sword of Kahless</li></ul></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Not:</strong> Has Relic: Sword of Kahless</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.118.html">STH_relic_hunters.118</a> after 7 days (random delay up to 3 days)</li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any playable country where:</strong><ul>
+        <li>Is United Or UFP Earth: <strong>yes</strong></li>
+        <li>Has Relic: Terran Combadge</li></ul></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Not:</strong> Has Relic: Terran Combadge</li>
+      <li>Global flag <em>"mirror_universe_crisis"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.119.html">STH_relic_hunters.119</a> after 7 days (random delay up to 3 days)</li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong> OR Species class is <strong>Humanoid</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any playable country where:</strong><ul>
+        <li>Country flag <em>"klingon_empire"</em> is set OR Country flag <em>"cardassian_union"</em> is set</li>
+        <li>Has Relic: Klingon-Cardassian Alliance Symbol</li></ul></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Not:</strong> Has Relic: Klingon-Cardassian Alliance Symbol</li>
+      <li>Global flag <em>"mirror_universe_crisis"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.120.html">STH_relic_hunters.120</a> after 7 days (random delay up to 3 days)</li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any playable country where:</strong><ul>
+        <li>Country flag <em>"terran_empire"</em> is set</li>
+        <li>Has Relic: Terran Sword of State OR Has Relic: Zefram Cochrane's Shotgun</li></ul></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Has Relic: Terran Sword of State</li>
+        <li>Has Relic: Zefram Cochrane's Shotgun</li></ul></li>
+      <li>Sth Mirror Maps: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.121.html">STH_relic_hunters.121</a> after 7 days (random delay up to 3 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.111.html">We have recovered the colAndor Scrolls!</a> (<code>STH_relic_hunters.111</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.112.html">We have recovered the Rules of Acquisition!</a> (<code>STH_relic_hunters.112</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.113.html">We have recovered the Sacred Chalice of Rixx!</a> (<code>STH_relic_hunters.113</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.114.html">We have recovered the Kir'Shara!</a> (<code>STH_relic_hunters.114</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.115.html">We have recovered several works of Cardassian literature!</a> (<code>STH_relic_hunters.115</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.116.html">We have recovered many orbs of a dangerous nature!</a> (<code>STH_relic_hunters.116</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.117.html">We have recovered several intriguing weapons and armor!</a> (<code>STH_relic_hunters.117</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.118.html">We have recovered an intriguing artifact!</a> (<code>STH_relic_hunters.118</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.119.html">We have recovered an intriguing artifact!</a> (<code>STH_relic_hunters.119</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.120.html">We have recovered an intriguing artifact!</a> (<code>STH_relic_hunters.120</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.121.html">We have recovered an intriguing pair of weapons!</a> (<code>STH_relic_hunters.121</code>)</li>
+</ul>
+
+<h2>Triggers (11)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.111.html">We have recovered the colAndor Scrolls!</a> (<code>STH_relic_hunters.111</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.112.html">We have recovered the Rules of Acquisition!</a> (<code>STH_relic_hunters.112</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.113.html">We have recovered the Sacred Chalice of Rixx!</a> (<code>STH_relic_hunters.113</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.114.html">We have recovered the Kir'Shara!</a> (<code>STH_relic_hunters.114</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.115.html">We have recovered several works of Cardassian literature!</a> (<code>STH_relic_hunters.115</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.116.html">We have recovered many orbs of a dangerous nature!</a> (<code>STH_relic_hunters.116</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.117.html">We have recovered several intriguing weapons and armor!</a> (<code>STH_relic_hunters.117</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.118.html">We have recovered an intriguing artifact!</a> (<code>STH_relic_hunters.118</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.119.html">We have recovered an intriguing artifact!</a> (<code>STH_relic_hunters.119</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.120.html">We have recovered an intriguing artifact!</a> (<code>STH_relic_hunters.120</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.121.html">We have recovered an intriguing pair of weapons!</a> (<code>STH_relic_hunters.121</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 12 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.110.html">Curation Complete</a> (<code>STH_relic_hunters.110</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.110.html">Curation Complete</a> (<code>STH_relic_hunters.110</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.111.html">We have recovered the colAndor Scrolls!</a> (<code>STH_relic_hunters.111</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.112.html">We have recovered the Rules of Acquisition!</a> (<code>STH_relic_hunters.112</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.113.html">We have recovered the Sacred Chalice of Rixx!</a> (<code>STH_relic_hunters.113</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.114.html">We have recovered the Kir'Shara!</a> (<code>STH_relic_hunters.114</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.115.html">We have recovered several works of Cardassian literature!</a> (<code>STH_relic_hunters.115</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.116.html">We have recovered many orbs of a dangerous nature!</a> (<code>STH_relic_hunters.116</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.117.html">We have recovered several intriguing weapons and armor!</a> (<code>STH_relic_hunters.117</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.118.html">We have recovered an intriguing artifact!</a> (<code>STH_relic_hunters.118</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.119.html">We have recovered an intriguing artifact!</a> (<code>STH_relic_hunters.119</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.120.html">We have recovered an intriguing artifact!</a> (<code>STH_relic_hunters.120</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.121.html">We have recovered an intriguing pair of weapons!</a> (<code>STH_relic_hunters.121</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

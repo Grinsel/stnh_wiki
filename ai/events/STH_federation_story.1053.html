@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Undiscovered Country - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1053.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Undiscovered Country</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.1053</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1053">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1053</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> The Undiscovered Country (text key <code>STH_federation_story.1053.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_khitomer1</code> (<a href="https://www.stnewhorizons.org/pictures/KhitomerPlanet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>With [ufp_undiscovered_country_leader_rura_penthe.GetName] safely back in the command chair and with the evidence of the plot against the Federation and Klingon Empire in hand, all that remains is to make best speed for Khitomer and expose this plot before it is too late.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"rura_penthe_leader_saved"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Attempting to pursade the Klingon and Federation leaders of a plot against them will be much more difficult without [ufp_undiscovered_country_leader_rura_penthe.GetName] but we must attempt it none the less. The future of both countries could we be at stake.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"rura_penthe_leader_died"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>With evidence in hand of something suspicious going on at Khitomer, sending a ship to investigate the conference is the only logical course of action. Hopefully we can uncover whatever is going on at the summit before it is too late.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"no_rura_penthe"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Has Carrier Flag: Khitomer V</li></ul></li></ul></li>
+  <li>Set star flag <em>"khitomer_star"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Khitomer V</li></ul></li>
+  <li>Remember this as target <em>"khitomer_planet"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Once more into the breach.</li>
+<li>Once more into the breach.</li>
+</ol>
+
+<h2>Option 1 of 2: Once more into the breach.</h2>
+
+<p>Button text key: <code>STH_federation_story.1053.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>Any System:</strong><ul>
+  <li>Star flag <em>"khitomer_star"</em> is set</li>
+  <li>Has Access Fleet: Root</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The Khitomer Plot</li>
+  <li>Location: Event Target:Khitomer Planet</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Once more into the breach.</h2>
+
+<p>Button text key: <code>STH_federation_story.1053.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>Any System:</strong><ul>
+  <li>Star flag <em>"khitomer_star"</em> is set</li>
+  <li><strong>Not:</strong> Has Access Fleet: Root</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"rura_penthe_survivor"</em> is set</li></ul></li>
+  <li><strong>The fleet:</strong><ul>
+    <li><strong>Pick a random owned ship:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1035.html">STH_federation_story.1035</a> after 15 days (random delay up to 5 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1035.html">The Khitomer Conference</a> (<code>STH_federation_story.1035</code>)</li>
+</ul>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1029.html"><code>STH_federation_story.1029</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1031.html">Escape from Rura Penthe</a> (<code>STH_federation_story.1031</code>) - via option 1 "Onwards to Khitomer."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1033.html">Rescue attempt fails</a> (<code>STH_federation_story.1033</code>) - via option 1 "Onwards to Khitomer."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1035.html">The Khitomer Conference</a> (<code>STH_federation_story.1035</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 49 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a>; this event is at depth 11.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.html">A new beginning for the Empire</a> (<code>STH_federation_story.1001</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.html">General Chang</a> (<code>STH_federation_story.1002</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1003.html">A Brave New World</a> (<code>STH_federation_story.1003</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1010.html">The Undiscovered Country</a> (<code>STH_federation_story.1010</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1011.html">Guess who's coming to dinner?</a> (<code>STH_federation_story.1011</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.html">Federation Hospitality</a> (<code>STH_federation_story.1012</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1013.html">The Undiscovered Country</a> (<code>STH_federation_story.1013</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.html"><code>STH_federation_story.1014</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1027.html">Asassination attempted foiled</a> (<code>STH_federation_story.1027</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1029.html"><code>STH_federation_story.1029</code></a></li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1053.html">The Undiscovered Country</a> (<code>STH_federation_story.1053</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>khitomer_star</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

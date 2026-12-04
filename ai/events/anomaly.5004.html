@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Special Project Completed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.5004.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Special Project Completed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.5004</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.5004">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.5004</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Special Project Completed (text key <code>PROJECT_COMPLETE</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROMFROMFROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_cargoship_caravan</code> (<a href="https://www.stnewhorizons.org/pictures/cargoship_caravan.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Science Officer [Root.GetLeaderName] has finished supervising the relocation of the Dathnak to their new home. A convoy of civilian freighters equipped with massive pressurized gas tanks ferried the gaseous beings across space and deposited them into the gas giant's atmosphere. Their ancient transmitter and scanner array were also brought along.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Hail them.</li>
+</ol>
+
+<h2>Option 1 of 1: Hail them.</h2>
+
+<p>Button text key: <code>anomaly.5004.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.5006.html">anomaly.5006</a></li></ul></li>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Baldarak</li></ul></li>
+    <li><strong>Set Surveyed:</strong><ul>
+      <li>Surveyed: <strong>yes</strong></li>
+      <li>Surveyor: Root.Owner</li></ul></li>
+    <li>Rename to <strong>"NAME Baldarak"</strong></li>
+    <li>Apply modifier <strong>"Dathnak Capital"</strong> for -1 days</li>
+    <li>Clear Deposits: <strong>yes</strong></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has Mining Station: <strong>yes</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Mining Station:</strong><ul>
+        <li>Dismantle: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Baldarak</li></ul></li>
+  <li>Set Deposit: Ancient Ruins</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.5006.html">Incoming Transmission</a> (<code>anomaly.5006</code>)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.5006.html">Incoming Transmission</a> (<code>anomaly.5006</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/anomaly.5004.html">Special Project Completed</a> (<code>anomaly.5004</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/anomaly.5004.html">Special Project Completed</a> (<code>anomaly.5004</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.5006.html">Incoming Transmission</a> (<code>anomaly.5006</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

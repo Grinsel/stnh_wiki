@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ancient Mining Drones - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/story.301.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ancient Mining Drones</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>story.301</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/story.html">Events &gt; story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.301">https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.301</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>story</code> (faction: generic, category: story, 28 events)</li>
+<li><strong>Title:</strong> Ancient Mining Drones (text key <code>story.301.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_mining_station</code> (<a href="https://www.stnewhorizons.org/pictures/mining_station.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>story_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Reports of deep-space drone vessels unattached to the [Root.GetName] in certain systems have been investigated. These drones appear to be the workers and custodians of an autonomous orbital mining operation, established millennia ago and then soon abandoned by all but the drones themselves, judging by the state of the processing equipment.</p>
+
+<p>The drones seem to lack any comms protocols - at least any decipherable by the [Root.GetName] - and react with hostility to [Root.GetSpeciesAdj] ships entering the system.</p>
+
+<p>Their presence in the [From.From.GetName] system is an inconvenience.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is an Assimilator empire</li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Reports of deep-space drones in certain systems have been investigated. The drones appear to be the workers and custodians of an autonomous orbital mining operation, established millennia ago and then soon abandoned by all but the drones themselves, judging by the state of the processing equipment. Their purpose is obvious enough - mining - but who it is that tasked them is not immediately apparent. What is obvious is that no shipment of minerals has been retrieved from this system in hundreds, if not thousands of years.</p>
+
+<p>They may only be old drones, but they should be kept under close watch by the [Root.Owner.GetName].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Materialist</strong> ethic OR Has <strong>Fanatic Materialist</strong> ethic</li>
+<li>Has Normal Events: <strong>yes</strong></li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Reports of deep-space drones in certain systems have been investigated. The drones appear to be the workers and custodians of an autonomous orbital mining operation, established millennia ago and then soon abandoned by all but the drones themselves, judging by the state of the processing equipment.</p>
+
+<p>The drones seem to lack any diplomatic comms protocols - at least any decipherable by the [Root.Owner.GetName] - and react with hostility to [Root.Owner.GetSpeciesAdj] ships entering the system.</p>
+
+<p>Their presence in the [Root.System.GetName] system is intriguing, and we should attempt to learn more about them.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has <strong>Pacifist</strong> ethic OR Has <strong>Fanatic Pacifist</strong> ethic</li>
+<li>Has Normal Events: <strong>yes</strong></li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Reports of deep-space drones in certain systems have been investigated. The drones appear to be the workers and custodians of an autonomous orbital mining operation, established millennia ago and then soon abandoned by all but the drones themselves, judging by the state of the processing equipment. The drones possess powerful mining lasers and make obviously threatening, if not outright hostile, overtures toward [Root.Owner.GetSpeciesAdj] vessels when approached.</p>
+
+<p>They may only be old drones, but they should be kept under close watch by the [Root.Owner.GetName].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li>Has <strong>Materialist</strong> ethic</li>
+  <li>Has <strong>Fanatic Materialist</strong> ethic</li>
+  <li>Has <strong>Pacifist</strong> ethic</li>
+  <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li>
+<li>Has Normal Events: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Establish a listening post on [Root.Capital.GetName].</li>
+</ol>
+
+<h2>Option 1 of 1: Establish a listening post on [Root.Capital.GetName].</h2>
+
+<p>Button text key: <code>story.301.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The capital planet:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Drone Study</li>
+    <li>Location: This</li>
+    <li>Owner: Root</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/story.300.html"><code>story.300</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/story.300.html"><code>story.300</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/story.300.html"><code>story.300</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.301.html">Ancient Mining Drones</a> (<code>story.301</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Invaders Ship Destroyed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_andromeda.7.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Invaders Ship Destroyed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_andromeda.7</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.html">Events &gt; STH_andromeda</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.7">https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.7</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_andromeda</code> (faction: generic, category: misc, 56 events)</li>
+<li><strong>Title:</strong> Invaders Ship Destroyed (text key <code>STH_andromeda.7.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_exploding_ship</code> (<a href="https://www.stnewhorizons.org/pictures/exploding_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_andromedan_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Despite putting up a tough fight the mysterious ship has finally been destroyed thanks to the brilliant efforts of our fleets. Maybe this will bring justice for those who lost their lives and provide the answers we need to understand why we are under attack.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Global flag <em>"andromeda_invasion_started"</em> is set</li>
+<li>The source exists</li>
+<li><strong>The source:</strong><ul>
+  <li>Country flag <em>"andromeda_vanguard_attack_country"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "STH_andromeda.7 - Andromedan Destroyed"</em></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any owned fleet where:</strong><ul>
+        <li><em>Always</em></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Destroy country: yes</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Time for answers.</li>
+<li>Time for answers.</li>
+</ol>
+
+<h2>Option 1 of 2: Time for answers.</h2>
+
+<p>Button text key: <code>STH_andromeda.7.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.8.html">STH_andromeda.8</a> after 1 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.8.html">Incoming hail from Starfleet?</a> (<code>STH_andromeda.8</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Time for answers.</h2>
+
+<p>Button text key: <code>STH_andromeda.7.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9.html">STH_andromeda.9</a> after 1 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9.html">Incoming hail from Starfleet</a> (<code>STH_andromeda.9</code>)</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_fleet_destroyed_perp</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.8.html">Incoming hail from Starfleet?</a> (<code>STH_andromeda.8</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9.html">Incoming hail from Starfleet</a> (<code>STH_andromeda.9</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.2.html">Attackers Flee</a> (<code>STH_andromeda.2</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.2.html">Attackers Flee</a> (<code>STH_andromeda.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.4.html">[andromeda_pre_planet_2.GetName] destroyed by attackers</a> (<code>STH_andromeda.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.8.html">Incoming hail from Starfleet?</a> (<code>STH_andromeda.8</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.7.html">Invaders Ship Destroyed</a> (<code>STH_andromeda.7</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

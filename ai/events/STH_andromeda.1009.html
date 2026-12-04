@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Andromedan Invasion - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1009.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Andromedan Invasion</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_andromeda.1009</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.html">Events &gt; STH_andromeda</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.1009">https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.1009</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_andromeda</code> (faction: generic, category: misc, 56 events)</li>
+<li><strong>Title:</strong> Andromedan Invasion (text key <code>STH_andromeda.1007.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_andromeda</code> (<a href="https://www.stnewhorizons.org/pictures/andromeda.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_andromedan_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The source of the massive power surge we detected earlier has been identified. It comes from some kind of gigantic subspace tear in the [andromeda_origin_system.GetName] system. Fleets of strange spacecraft are pouring out of this portal, and early reports speak of indiscriminate attacks against everyone coming into contact with them.</p>
+
+<p>We have intercepted a powerful signal being sent from the arriving vessels to somewhere on the other side of the portal. It sounds like... a war cry.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"andromeda_origin_system"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"andromeda_origin_system"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This cannot be good.</li>
+</ol>
+
+<h2>Option 1 of 1: This cannot be good.</h2>
+
+<p>Button text key: <code>STH_andromeda.1009.a</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Begin event chain:</strong><ul>
+  <li>Event Chain: Andromeda Invasion Chain</li>
+  <li><strong>Target:</strong> ROOT</li></ul></li>
+<li><strong>Create a point of interest:</strong><ul>
+  <li>Id: Extradimensional Invasion Poi.1</li>
+  <li>Name: The Dimensional Portal</li>
+  <li>Desc: The portal from which the extradimensional invaders are spilling forth has been detected in the [extradimensional_system.GetName] system. They will be able to continuously reinforce their numbers until it has been destroyed.</li>
+  <li>Event Chain: Andromeda Invasion Chain</li>
+  <li>Location: Event Target:Andromeda Origin System</li></ul></li>
+<li><strong>Create a point of interest:</strong><ul>
+  <li>Id: Extradimensional Invasion Poi.4</li>
+  <li>Name: Dimensional Anchors</li>
+  <li>Desc: The invaders are building some kind of large space stations that act as dimensional "anchors" - conduits that increase their ability to move ships through their wormhole. The more of these Anchors they bring online, the more often they will be able to bring in reinforcements from their own realm. These Anchors also appear to significantly strengthen the subspace integrity of the Dimensional Portal. The Portal will effectively be invulnerable to weapons as long as there are any active Anchors!</li>
+  <li>Event Chain: Andromeda Invasion Chain</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Add Event Chain Counter:</strong><ul>
+    <li>Event Chain: Andromeda Invasion Chain</li>
+    <li>Counter: Dimensional Anchors Active</li>
+    <li><code>amount = 1</code></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1010.html">STH_andromeda.1010</a></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1008.html">Galactic Power Surge</a> (<code>STH_andromeda.1008</code>) - via option 1 "Keep at it."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1010.html">Intercepted Transmission</a> (<code>STH_andromeda.1010</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.2.html">Attackers Flee</a> (<code>STH_andromeda.2</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.2.html">Attackers Flee</a> (<code>STH_andromeda.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.4.html">[andromeda_pre_planet_2.GetName] destroyed by attackers</a> (<code>STH_andromeda.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.8.html">Incoming hail from Starfleet?</a> (<code>STH_andromeda.8</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.11.html">The Invasion Begins</a> (<code>STH_andromeda.11</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1008.html">Galactic Power Surge</a> (<code>STH_andromeda.1008</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1009.html">Andromedan Invasion</a> (<code>STH_andromeda.1009</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>andromeda_invasion_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>dimensional_anchors_1</code> (goal ), <code>andromeda_kills_us_1</code> (goal ), <code>andromeda_kills_others_1</code> (goal ), <code>andromeda_victims_1</code> (goal ), <code>andromeda_planets_1</code> (goal )</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_andromeda</code></li>
+<li><strong>Source file:</strong> <code>STH_generic_event_chains.txt</code></li>
+<li><strong>Other events referring to it (7):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1007.html">Andromedan Invasion</a> (<code>STH_andromeda.1007</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1271.html">Andromeda Invasion Defeated</a> (<code>STH_andromeda.1271</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1280.html"><code>STH_andromeda.1280</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1281.html"><code>STH_andromeda.1281</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1282.html"><code>STH_andromeda.1282</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1283.html"><code>STH_andromeda.1283</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1321.html"><code>STH_andromeda.1321</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

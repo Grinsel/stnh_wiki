@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Federation-Cardassian Border Tension - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Federation-Cardassian Border Tension</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.11</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.11">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.11</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> Federation-Cardassian Border Tension (text key <code>STH_galactic_war.11.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_cardassiaPrime</code> (<a href="https://www.stnewhorizons.org/pictures/cardassiaPrime.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>After years of over zealous expansion those soft-skinned fools in the United Federation of Planets have finally pushed and bullied themselves into a position that puts them in contact with our borders, colonising several worlds that by rights should belong to us.</p>
+
+<p>Many senior figures back on Cardassia Prime believe we have been too passive for too long, whilst this Federation clearly builds up a military presence along our borders and within striking distance of our worlds.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Are Story Events Allowed: <strong>yes</strong></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>no</strong></li>
+    <li>Years passed: at least 185</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Has Tng Era Scenario: <strong>yes</strong></li>
+    <li>Years passed: at least 46</li></ul></li></ul></li>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"cardassian_federation_border_war_reject"</em> is set</li>
+<li><strong>For any rival where:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Is In Federation With: Root</li>
+    <li>Has Defensive Pact: Root</li>
+    <li>Has Overlord: Root</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>It is time we acted.</li>
+<li>We should review this decision in a year.</li>
+<li>A war is not in our interests.</li>
+</ol>
+
+<h2>Option 1 of 3: It is time we acted.</h2>
+
+<p>Button text key: <code>STH_galactic_war.11.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"cardassian_federation_border_war_start"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.html">STH_galactic_war.12</a> after 60 days (random delay up to 40 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Set country flag <em>"cardassian_federation_border_war_start"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Country flag <em>"cardassian_union"</em> is set</li>
+      <li>Is player-controlled</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Start Situation:</strong><ul>
+      <li>Type: Federation - Cardassian Border Tension.</li>
+      <li><strong>Target:</strong> root</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Remember this globally as target <em>"situation_federation_cardassian_border_situation"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+      <li><strong>Start Situation:</strong><ul>
+        <li>Type: Federation - Cardassian Border Tension.</li>
+        <li><strong>Target:</strong> root</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Remember this globally as target <em>"situation_federation_cardassian_border_situation"</em></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li><strong>More likely (x1000)</strong> if Global flag <em>"galactic_war_YES"</em> is set</li>
+<li><strong>More likely (x1000)</strong> if Global flag <em>"STH_canon_mode_on"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.html">Federation War Conference</a> (<code>STH_galactic_war.12</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cardassian_federation_border_war_start</code></p>
+
+<h2>Option 2 of 3: We should review this decision in a year.</h2>
+
+<p>Button text key: <code>STH_galactic_war.11.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.html">STH_galactic_war.11</a> after 360 days (random delay up to 10 days)</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.11</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: A war is not in our interests.</h2>
+
+<p>Button text key: <code>STH_galactic_war.11.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"cardassian_federation_border_war_reject"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Set country flag <em>"cardassian_federation_border_war_reject"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cardassian_federation_border_war_reject</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.html"><code>STH_galactic_war.10</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.11</code>) - via option 2 "We should review this decision in a year."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.11</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.html">Federation War Conference</a> (<code>STH_galactic_war.12</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.html"><code>STH_galactic_war.10</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.html"><code>STH_galactic_war.10</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.html">Federation-Cardassian Border Tension</a> (<code>STH_galactic_war.11</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>cardassian_federation_border_war_reject</code>, <code>cardassian_federation_border_war_start</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

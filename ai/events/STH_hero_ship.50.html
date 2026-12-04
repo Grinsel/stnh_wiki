@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The NX Project - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.50.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The NX Project</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_ship.50</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship.html">Events &gt; STH_hero_ship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&amp;selectedEvent=STH_hero_ship.50">https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&amp;selectedEvent=STH_hero_ship.50</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_ship</code> (faction: generic, category: misc, 25 events)</li>
+<li><strong>Title:</strong> The NX Project (text key <code>STH_hero_ship.50.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_nxAlpha</code> (<a href="https://www.stnewhorizons.org/pictures/nxAlpha.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_ship_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The NX Project, the [Root.GetName]'s ambitious plan to create a Warp V vessel, is still struggling. The original vision of Zefram Cochrane, which began in 2119 with the foundation of the new Faster-Than-Light research complex in Bozeman, Montana, is now several decades old, and yet most of Humanity's ships still crawl between the stars at Warp II.</p>
+
+<p>Admiral Maxwell Forrest stares with distaste at the Vulcan Ambassador Soval. Earlier today he was elated with the news of the successful launch of the earliest prototype of the NX project. Now it seems his day was becoming worse.</p>
+
+<p>'With all due respect Ambassador, [Root.Capital.GetName] has a fleet now. Our Warp IV engine was recently installed on the USS Franklin and -' the Admiral began, before being cut off.</p>
+
+<p>'It was less than a decade ago when your Commander Robinson almost lost his life because of this reckless pursuit, Admiral. We simply advise caution' Soval intoned. 'We still feel the NX project should be suspended. Not forever. Just for a few more years'.</p>
+
+<p>'I will pass your suggestion to [Root.GetRulerTitle] [Root.GetRulerName].'</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>When Zefram Cochrane and Henry Archer set about making the dream of Adam Soong come true, this dream had been reaffirmed a few years earlier when Cochrane and his General Sloane, gave her life, to fend off the attempted Vulcan invasion. Both knew that the only way for humankind to end up on top was to build a superior fleet. The construction of the new Soong Warp Complex had a single goal to build a vessel to push Earth's interests out into the stars and establish a dominance the lasts for centuries.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Tng Era Scenario: <strong>no</strong></li>
+<li>Has Tng Era Mirror Scenario: <strong>no</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"builtNX"</em> is set</li>
+  <li>Country flag <em>"xindi_crisis_started"</em> is set</li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"nx_01"</em> is set</li></ul></li></ul></li>
+<li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"confederacy_of_earth"</em> is set</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Proceed with the NX Project.</li>
+</ol>
+
+<h2>Option 1 of 1: Proceed with the NX Project.</h2>
+
+<p>Button text key: <code>STH_hero_ship.50.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.51.html">STH_hero_ship.51</a> after 250 days (random delay up to 45 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.51.html">The NX Project</a> (<code>STH_hero_ship.51</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.49.html"><code>STH_hero_ship.49</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.51.html">The NX Project</a> (<code>STH_hero_ship.51</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.49.html"><code>STH_hero_ship.49</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.49.html"><code>STH_hero_ship.49</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.50.html">The NX Project</a> (<code>STH_hero_ship.50</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.51.html">The NX Project</a> (<code>STH_hero_ship.51</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.200.html">Getting from there to here</a> (<code>STH_hero_ship.200</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.52.html">The NX Project</a> (<code>STH_hero_ship.52</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.201.html"><code>STH_hero_ship.201</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.202.html"><code>STH_hero_ship.202</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The United Federation of Planets - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/theFederation.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The United Federation of Planets</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>theFederation.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/thefederation.html">Events &gt; theFederation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.3">https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>theFederation</code> (faction: federation, category: misc, 119 events)</li>
+<li><strong>Title:</strong> The United Federation of Planets (text key <code>theFederation.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationAndor</code> (<a href="https://www.stnewhorizons.org/pictures/federationAndor.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Our alliances have changed the Empire. Gone are the days of endless quarreling and suspicion, now the [Root.GetName] stands at the top of a powerful alliance of worlds, and the potential of this arrangement has caught the public imagination.</p>
+
+<p>This coalition of planets protects us, but there are many who wish for further integration to better secure ourselves against hostile powers further afield. Debate is split as to the shape of this project, whether it should be a true Federation of equals or a Union focused on [Root.Capital.GetName].</p>
+
+<p>Politicians across the alliance's member worlds have signaled a desire to start this process, all that is needed is for [Root.Capital.GetName] to step forth and make the proposal...</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Our alliance with the Pinkskins has changed the Empire. Gone are the days of endless quarreling and suspicion, and the potential of this arrangement has caught the public imagination. No longer is Andoria on constant alert against her neighbours, but a central component in a powerful block of shared values and interests.</p>
+
+<p>This coalition of planets protects us, but there are many who wish for further integration to better secure ourselves against hostile powers further afield. Politicians on all four worlds have signaled a desire to start this process, all that is needed is for one leader to step forth and make the proposal...</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+  <li>Global flag <em>"federation_in_progress"</em> is set</li></ul></li>
+<li>Country flag <em>"andorian_empire"</em> is set</li>
+<li>Has Prefed Crisis In Progress: <strong>no</strong></li>
+<li>Valid Federation Formation: OR Valid Isu Formation:</li>
+<li><strong>Not:</strong> Country flag <em>"option_for_federation"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"option_for_federation"</em></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>[Root.Capital.GetName] supports a Federation of equals.</li>
+<li>[Root.Capital.GetName] supports an [Root.GetSpeciesName]-dominated Union.</li>
+<li>Now is not the time.</li>
+</ol>
+
+<h2>Option 1 of 3: [Root.Capital.GetName] supports a Federation of equals.</h2>
+
+<p>Button text key: <code>theFederation.3.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1004.html">theFederation.1004</a> after 28 days</li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is In Federation With: Root</li>
+      <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+    <li>Set country flag <em>"considering_federation"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1000.html">theFederation.1000</a> after 14 days (random delay up to 7 days)</li></ul></li>
+  <li>Set country flag <em>"wants_federation"</em></li>
+  <li>Set country flag <em>"federation_leader"</em></li>
+  <li>Set global flag <em>"federation_in_progress"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1000.html">The United Federation of Planets</a> (<code>theFederation.1000</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1004.html"><code>theFederation.1004</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>considering_federation</code>, <code>federation_in_progress</code>, <code>federation_leader</code>, <code>wants_federation</code></p>
+
+<h2>Option 2 of 3: [Root.Capital.GetName] supports an [Root.GetSpeciesName]-dominated Union.</h2>
+
+<p>Button text key: <code>theFederation.3.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Valid Isu Formation: <strong>yes</strong></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Valid Isu Formation: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1104.html">theFederation.1104</a> after 28 days</li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is In Federation With: Root</li>
+      <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+    <li>Set country flag <em>"considering_isu"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1100.html">theFederation.1100</a> after 14 days (random delay up to 7 days)</li></ul></li>
+  <li>Set country flag <em>"wants_isu"</em></li>
+  <li>Set country flag <em>"isu_leader"</em></li>
+  <li>Set global flag <em>"isu_in_progress"</em></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1100.html">The Interstellar Union</a> (<code>theFederation.1100</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1104.html"><code>theFederation.1104</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>considering_isu</code>, <code>isu_in_progress</code>, <code>isu_leader</code>, <code>wants_isu</code></p>
+
+<h2>Option 3 of 3: Now is not the time.</h2>
+
+<p>Button text key: <code>theFederation.3.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.3.html">theFederation.3</a> after 7000 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.3.html">The United Federation of Planets</a> (<code>theFederation.3</code>)</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Remove country flag <em>"option_for_federation"</em></li>
+</ul>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.0.html"><code>theFederation.0</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.3.html">The United Federation of Planets</a> (<code>theFederation.3</code>) - via option 3 "Now is not the time."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.999.html"><code>theFederation.999</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (5)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.3.html">The United Federation of Planets</a> (<code>theFederation.3</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1000.html">The United Federation of Planets</a> (<code>theFederation.1000</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1004.html"><code>theFederation.1004</code></a> - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1100.html">The Interstellar Union</a> (<code>theFederation.1100</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1104.html"><code>theFederation.1104</code></a> - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 16.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.11.html">An invitation to join the peace summit at Babel One</a> (<code>STH_babel.11</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.30.html"><code>STH_babel.30</code></a></li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.31.html"><code>STH_babel.31</code></a></li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.32.html"><code>STH_babel.32</code></a></li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.13.html">The Coalition of Planets Formed</a> (<code>STH_babel.13</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/theFederation.999.html"><code>theFederation.999</code></a></li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/theFederation.3.html">The United Federation of Planets</a> (<code>theFederation.3</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>considering_federation</code>, <code>considering_isu</code>, <code>federation_in_progress</code>, <code>federation_leader</code>, <code>isu_in_progress</code>, <code>isu_leader</code>, <code>option_for_federation</code>, <code>wants_federation</code>, <code>wants_isu</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

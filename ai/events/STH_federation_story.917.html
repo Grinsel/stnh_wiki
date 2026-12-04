@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Khaaaannnn - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.917.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Khaaaannnn</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.917</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.917">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.917</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Khaaaannnn (text key <code>STH_federation_story.917.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>generic_science_room</code> (<a href="https://www.stnewhorizons.org/pictures/generic_science_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Ah [wrath_of_khan_fed_leader.GetName] my old friend, I Mean To Avenge Myself Upon You, Admiral. I Deprive Your Ship Of Power, And, When I Swing Around, I Mean To Deprive You Of Your Life, But I Wanted You To Know First Who It Was Who Had Beaten You!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Create a new species:</strong><ul>
+  <li>Name: Human</li>
+  <li>Class: TREKHEROES</li>
+  <li>Portrait: Khan Noonien Singh</li>
+  <li>Traits:</li></ul></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Last Created Species</li>
+  <li>Name: Khan Noonien Singh</li>
+  <li>+60 Set Age</li>
+  <li>+1 Skill</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Genetically Augmented</li>
+    <li>Trait: Army Veteran</li>
+    <li>Trait: Retired Fleet Officer</li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Set Gender: Male</li>
+  <li>Change Leader Portrait: Khan Noonien Singh 2</li>
+  <li>Set leader flag <em>"khan_noonien_singh"</em></li>
+  <li>Remember this globally as target <em>"khan_noonien_singh"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>How did you end up with a Starfleet ship?</li>
+<li>What of the Genesis Project Team?</li>
+<li>You cannot be allowed to keep Genesis!</li>
+</ol>
+
+<h2>Option 1 of 3: How did you end up with a Starfleet ship?</h2>
+
+<p>Button text key: <code>STH_federation_story.917.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Capturing your vessel was easy once we had access to your science ship, have you ever heard the tale of the Trojan Horse Admiral?</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 3: What of the Genesis Project Team?</h2>
+
+<p>Button text key: <code>STH_federation_story.917.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> The team and its valuable research is now our and in our pocession we have a device capable of creating and ending life.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 3: You cannot be allowed to keep Genesis!</h2>
+
+<p>Button text key: <code>STH_federation_story.917.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Do You Know The Klingon Proverb Which Tells Us Revenge Is A Dish That Is Best Served Cold? It Is Very Cold... In Space!</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.918.html">STH_federation_story.918</a> after 4 days</li>
+<li>Set global flag <em>"khans_war_wok"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.918.html">Round Perdition's Flames</a> (<code>STH_federation_story.918</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>khans_war_wok</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"khan_noonien_singh"</em> is set</li></ul></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.918.html">Round Perdition's Flames</a> (<code>STH_federation_story.918</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.917.html">Khaaaannnn</a> (<code>STH_federation_story.917</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.917.html">Khaaaannnn</a> (<code>STH_federation_story.917</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.918.html">Round Perdition's Flames</a> (<code>STH_federation_story.918</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>khan_noonien_singh</code>, <code>khans_war_wok</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

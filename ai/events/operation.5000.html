@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Contact Lost - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.5000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Contact Lost</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.5000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5000">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Contact Lost (text key <code>operation.5000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Spymaster [from.spynetwork.leader.GetName] reports having lost contact with [from.spynetwork.leader.GetHisHer] operatives on active deployment in the [from.spynetwork.target.GetName]. They have missed a number of their most recent, scheduled check-ins.</p>
+
+<p>In accordance with standard procedure, we must now decide whether or not to track down our own operatives.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+<li>Is not a Gestalt Consciousness</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>yes</strong></li></ul></li>
+<li>Set country flag <em>"recent_op_contact_lost"</em> (600 days)</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Find our operatives.</li>
+<li>Disavow.</li>
+<li>Call in our local Asset.</li>
+</ol>
+
+<h2>Option 1 of 3: Find our operatives.</h2>
+
+<p>Button text key: <code>operation.5000.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Pauses Operation [from.GetName] for about a month. Our chances of success depend on the target's Encryption level.</em> (key <code>operation.5000.a.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li>Has Available Spy Power: at least 10</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li>-10 Add Spy Network Level</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>8:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.5001.html">operation.5001</a> after 34 days</li></ul></li>
+    <li><strong>2:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li><strong>The source:</strong><ul>
+          <li>Has Espionage Category: Sabotage OR Has Espionage Category: Provocation</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 4</code></li>
+        <li><strong>The source -&gt; Target:</strong><ul>
+          <li><strong>Relative Encryption Decryption:</strong><ul>
+            <li><strong>Target:</strong> root</li>
+            <li>Value: more than 1.2</li></ul></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.5002.html">operation.5002</a> after 34 days</li>
+      <li><strong>The source -&gt; Target:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>Any Spynetwork:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li>Is the same as The previous scope</li></ul></li>
+            <li><strong>Target:</strong><ul>
+              <li>Is the same as The root scope</li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Set country flag <em>"espionage_caught_spies"</em> (20 days)</li>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">espionage.1040</a> after 15 days</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>More likely (x10)</strong> if<ul>
+  <li><strong>The source -&gt; Spynetwork:</strong><ul>
+    <li>Has Available Spy Power: more than 40</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5001.html">Contact Re-Established</a> (<code>operation.5001</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5002.html">Contact Confirmed Lost</a> (<code>operation.5002</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>espionage_caught_spies</code></p>
+
+<h2>Option 2 of 3: Disavow.</h2>
+
+<p>Button text key: <code>DISAVOW</code></p>
+
+<p><strong>Tooltip:</strong> <em>Silently cancel this operation. Any unspent Assets will not be consumed.</em> (key <code>operation.5000.b.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The root scope:</strong><ul>
+    <li>Set country flag <em>"has_disavowed_operative"</em> (36000 days)</li>
+    <li>Set country flag <em>"burn_notice_achievement"</em></li></ul></li>
+  <li><strong>The source:</strong><ul>
+    <li>Set Espionage Operation Progress Locked: <strong>no</strong></li>
+    <li>Destroy Espionage Operation: This</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x20)</strong> if<ul>
+  <li><strong>The source -&gt; Target:</strong><ul>
+    <li><strong>Relative Encryption Decryption:</strong><ul>
+      <li><strong>Target:</strong> root</li>
+      <li>Value: fewer than 1</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>burn_notice_achievement</code>, <code>has_disavowed_operative</code></p>
+
+<h2>Option 3 of 3: Call in our local Asset.</h2>
+
+<p>Button text key: <code>operation.5000.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Has Espionage Asset: Clerk</li>
+    <li>Has Espionage Asset: Attache</li>
+    <li>Has Espionage Asset: Newscaster</li>
+    <li>Has Espionage Asset: Synapse Drone</li>
+    <li>Has Espionage Asset: Resource Distribution Node</li>
+    <li>Has Espionage Asset: Coordination System</li>
+    <li>Has Espionage Asset: Logistics System</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Locked Random List:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Not:</strong> Has Espionage Asset: Clerk</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Has Espionage Category: Subterfuge OR Has Espionage Category: Diplomacy</li></ul></li>
+      <li>Destroy Espionage Asset: Clerk</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Not:</strong> Has Espionage Asset: Attache</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Has Espionage Category: Sabotage OR Has Espionage Category: Diplomacy</li></ul></li>
+      <li>Destroy Espionage Asset: Attache</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Not:</strong> Has Espionage Asset: Newscaster</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Has Espionage Category: Manipulation OR Has Espionage Category: Diplomacy</li></ul></li>
+      <li>Destroy Espionage Asset: Newscaster</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Not:</strong> Has Espionage Asset: Synapse Drone</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Has Espionage Category: Subterfuge OR Has Espionage Category: Government</li></ul></li>
+      <li>Destroy Espionage Asset: Synapse Drone</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Not:</strong> Has Espionage Asset: Resource Distribution Node</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Has Espionage Category: Manipulation OR Has Espionage Category: Economy</li></ul></li>
+      <li>Destroy Espionage Asset: Resource Distribution Node</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Not:</strong> Has Espionage Asset: Coordination System</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Has Espionage Category: Subterfuge OR Has Espionage Category: Government</li></ul></li>
+      <li>Destroy Espionage Asset: Coordination System</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Not:</strong> Has Espionage Asset: Logistics System</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Has Espionage Category: Subterfuge OR Has Espionage Category: Economy</li></ul></li>
+      <li>Destroy Espionage Asset: Logistics System</li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/operation.5001.html">operation.5001</a> after 4 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 20</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5001.html">Contact Re-Established</a> (<code>operation.5001</code>)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5001.html">Contact Re-Established</a> (<code>operation.5001</code>) - from option 1, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5002.html">Contact Confirmed Lost</a> (<code>operation.5002</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/operation.5000.html">Contact Lost</a> (<code>operation.5000</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>burn_notice_achievement</code>, <code>espionage_caught_spies</code>, <code>has_disavowed_operative</code>, <code>recent_op_contact_lost</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

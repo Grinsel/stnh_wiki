@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Population Controls - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/population_controls.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Population Controls</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>population_controls</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=population_controls">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=population_controls</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 2</li>
+<li><strong>File:</strong> <code>00_policies.txt</code></li>
+<li><strong>Name key:</strong> <code>policy_population_controls</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We can decide whether or not selective population controls should be legal in our empire.</p>
+
+<p>(Text from localisation key <code>policy_population_controls_desc</code>; the interactive page looks up <code>population_controls_desc</code> and shows no description for this entry.)</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: Prohibited</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>population_controls_not_allowed</code></li>
+<li><strong>Policy flags:</strong> <code>population_controls_not_allowed</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>To reproduce and propagate their species is the inalienable right of all our citizens. Cannot use non-voluntary Species or Planetary Population Controls Cannot selectively Grow/Decline Species</p>
+
+<p>No modifiers listed.</p>
+
+<h3>Option 2: Allowed</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>population_controls_allowed</code></li>
+<li><strong>Policy flags:</strong> <code>population_controls_allowed</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Long-term demographics is too important a matter to be left solely in the hands of individual actors. Can use non-voluntary Species and Planetary Population Controls Can selectively Grow/Decline Species</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Allowed</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has <strong>Egalitarian</strong> ethic OR Has <strong>Fanatic Egalitarian</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic OR Country flag <em>"the_dominion"</em> is set</li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if Has civic <strong>Tal Shiar</strong></li>
+</ul>
+
+<h2>Mentioned in this entry (1)</h2>
+
+<p>Other wiki entries whose IDs appear in this entry's conditions, effects or weights:</p>
+
+<h3>Civics (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_born_of_order.html">Tal Shiar</a> (<code>civic_born_of_order</code>) - in: policy options</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

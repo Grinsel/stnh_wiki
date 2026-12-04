@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_dominion_flavour.7501 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.7501.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_dominion_flavour.7501</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_flavour.7501</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.html">Events &gt; STH_dominion_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.7501">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.7501</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_flavour</code> (faction: dominion, category: misc, 120 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_dominion_flavour_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Leader flag <em>"keevanIvorta"</em> is set</li>
+    <li>Leader flag <em>"keevan2vorta"</em> is set</li>
+    <li>Leader flag <em>"keevan3vorta"</em> is set</li>
+    <li>Leader flag <em>"keevan4vorta"</em> is set</li>
+    <li>Leader flag <em>"keevan5vorta"</em> is set</li>
+    <li>Leader flag <em>"keevan6vorta"</em> is set</li>
+    <li>Leader flag <em>"keevan7vorta"</em> is set</li>
+    <li>Leader flag <em>"keevan8vorta"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Pop Group:</strong><ul>
+    <li>Species class is <strong>Gene-Engineered</strong></li></ul></li>
+  <li>Target "vortaSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"keevanIvorta"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:VortaSpecies</li>
+    <li>Name: Keevan II</li>
+    <li>Gender: Male</li>
+    <li>+2 Set Age</li>
+    <li>+3 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Righteous</li>
+      <li>Trait: Renowned Clone</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"keevan2vorta"</em></li>
+      <li>Vorta Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Pop Group:</strong><ul>
+    <li>Species class is <strong>Gene-Engineered</strong></li></ul></li>
+  <li>Target "vortaSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"weyoun2vorta"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:VortaSpecies</li>
+    <li>Name: Keevan III</li>
+    <li>Gender: Male</li>
+    <li>+2 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Logician</li>
+      <li>Trait: Meticulous</li>
+      <li>Trait: Trickster</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"keevan3vorta"</em></li>
+      <li>Vorta Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Pop Group:</strong><ul>
+    <li>Species class is <strong>Gene-Engineered</strong></li></ul></li>
+  <li>Target "vortaSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"keevan3vorta"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:VortaSpecies</li>
+    <li>Name: Keevan IV</li>
+    <li>Gender: Male</li>
+    <li>+2 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Righteous</li>
+      <li>Trait: Renowned Clone</li>
+      <li>Trait: First Contact Specialist</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"keevan4vorta"</em></li>
+      <li>Vorta Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Pop Group:</strong><ul>
+    <li>Species class is <strong>Gene-Engineered</strong></li></ul></li>
+  <li>Target "vortaSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"keevan4vorta"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:VortaSpecies</li>
+    <li>Name: Keevan V</li>
+    <li>Gender: Male</li>
+    <li>+2 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Righteous</li>
+      <li>Trait: Renowned Clone</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"keevan5vorta"</em></li>
+      <li>Vorta Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Pop Group:</strong><ul>
+    <li>Species class is <strong>Gene-Engineered</strong></li></ul></li>
+  <li>Target "vortaSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"keevan5vorta"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:VortaSpecies</li>
+    <li>Name: Keevan VI</li>
+    <li>Gender: Male</li>
+    <li>+2 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Logician</li>
+      <li>Trait: Meticulous</li>
+      <li>Trait: Trickster</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"keevan6vorta"</em></li>
+      <li>Vorta Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Pop Group:</strong><ul>
+    <li>Species class is <strong>Gene-Engineered</strong></li></ul></li>
+  <li>Target "vortaSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"keevan6vorta"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:VortaSpecies</li>
+    <li>Name: Keevan VII</li>
+    <li>Gender: Male</li>
+    <li>+2 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Logician</li>
+      <li>Trait: Hero</li>
+      <li>Trait: Renowned Clone</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"keevan7vorta"</em></li>
+      <li>Vorta Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Pop Group:</strong><ul>
+    <li>Species class is <strong>Gene-Engineered</strong></li></ul></li>
+  <li>Target "vortaSpecies" exists</li>
+  <li><strong>The source:</strong><ul>
+    <li>Leader flag <em>"keevan7vorta"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:VortaSpecies</li>
+    <li>Name: Keevan VIII</li>
+    <li>Gender: Male</li>
+    <li>+2 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Logician</li>
+      <li>Trait: Meticulous</li>
+      <li>Trait: Trickster</li>
+      <li>Trait: Renowned Clone</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"keevan8vorta"</em></li>
+      <li>Vorta Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_leader_death</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>keevan2vorta</code>, <code>keevan3vorta</code>, <code>keevan4vorta</code>, <code>keevan5vorta</code>, <code>keevan6vorta</code>, <code>keevan7vorta</code>, <code>keevan8vorta</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

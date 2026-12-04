@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Message - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1050.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Message</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_andromeda.1050</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.html">Events &gt; STH_andromeda</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.1050">https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.1050</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_andromeda</code> (faction: generic, category: misc, 56 events)</li>
+<li><strong>Title:</strong> Incoming Message (text key <code>STH_andromeda.1050.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>extradimensional_room</code></li>
+<li><strong>Source file:</strong> <code>STH_andromedan_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>...behold... the glory... of the Andromedan race ... the last race you will ever see before you are destroyed.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Country type is <strong>Extradimensional</strong></li></ul></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>End Transmission.</li>
+<li>Can there be peace between us?</li>
+<li>You picked the wrong galaxy to invade!</li>
+<li>You will be another stain under the boot of [Root.GetName].</li>
+<li>Help us to understand you.</li>
+<li>You will be assimilated, resistance is futile.</li>
+<li>The weak shall perish.</li>
+</ol>
+
+<h2>Option 1 of 7: End Transmission.</h2>
+
+<p>Button text key: <code>STH_andromeda.1050.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Meet your doom.</li>
+</ul>
+
+<h2>Option 2 of 7: Can there be peace between us?</h2>
+
+<p>Button text key: <code>STH_andromeda.1050.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Pacifist</strong> ethic OR Has <strong>Fanatic Pacifist</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> ...peace... no peace... only your destruction.</li>
+</ul>
+
+<h2>Option 3 of 7: You picked the wrong galaxy to invade!</h2>
+
+<p>Button text key: <code>STH_andromeda.1050.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Militarist</strong> ethic OR Has <strong>Fanatic Militarist</strong> ethic OR Has authority type <strong>Machine Intelligence</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Meet your doom.</li>
+</ul>
+
+<h2>Option 4 of 7: You will be another stain under the boot of [Root.GetName].</h2>
+
+<p>Button text key: <code>STH_andromeda.1050.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Your threats are meaningless.</li>
+</ul>
+
+<h2>Option 5 of 7: Help us to understand you.</h2>
+
+<p>Button text key: <code>STH_andromeda.1050.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Owner Species:</strong><ul>
+    <li>Has trait <strong>Mechanical</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> No understanding, only destruction.</li>
+</ul>
+
+<h2>Option 6 of 7: You will be assimilated, resistance is futile.</h2>
+
+<p>Button text key: <code>STH_andromeda.1050.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is an Assimilator empire</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You shall meet your end.</li>
+</ul>
+
+<h2>Option 7 of 7: The weak shall perish.</h2>
+
+<p>Button text key: <code>STH_andromeda.1050.g</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Undine Empire:</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You shall meet your end.</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_custom_diplomacy</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

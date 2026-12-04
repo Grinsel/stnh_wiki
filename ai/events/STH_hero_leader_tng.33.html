@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_hero_leader.name - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.33.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_hero_leader.name</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_leader_tng.33</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader-tng.html">Events &gt; STH_hero_leader_tng</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&amp;selectedEvent=STH_hero_leader_tng.33">https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&amp;selectedEvent=STH_hero_leader_tng.33</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_leader_tng</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> STH_hero_leader.name (as shown in the wiki's event list; text key <code>STH_hero_leader.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_sirenaCrew</code> (<a href="https://www.stnewhorizons.org/pictures/sirenaCrew.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tng_scenario_hero_leader_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Seven of Nine (full designation: Seven of Nine, Tertiary Adjunct of Unimatrix 01) was a former Borg drone, born Annika Hansen, a Human female. Assimilated by the Borg at the age of six, Seven was liberated by the crew of the USS Voyager in 2374. She was both a brilliant scientific mind and possessed considerable leadership skills forged through her service within the Fenris Rangers. Should Seven of Nine become a Scientist or an Admiral?</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "STH_hero_leader_tng.33 - 7of9 Choice"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Heroic Admiral</li>
+<li>Heroic Scientist</li>
+</ol>
+
+<h2>Option 1 of 2: Heroic Admiral</h2>
+
+<p>Button text key: <code>sth_heroic_admiral</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: Seven Of Nine</li>
+  <li>Gender: Female</li>
+  <li>+35 Set Age</li>
+  <li>+3 Skill</li>
+  <li>Custom Description: As a young girl Annika Hanson was captured and assimilated by the Borg, following her liberation she has become a strong-willed and brilliant individual.</li>
+  <li>Background Planet: Event Target:EarthPlanet</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Ex-Borg</li>
+    <li>Trait: Hero</li>
+    <li>Trait: Wizkid</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set leader flag <em>"sevenofnine"</em></li>
+    <li>Change Leader Portrait: CharSevenofNine 02</li>
+    <li>Change Background Job: Ex Borg</li>
+    <li><strong>Change Leader Birthday2:</strong><ul>
+      <li>BIRTHDAY: 2344</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sevenofnine</code></p>
+
+<h2>Option 2 of 2: Heroic Scientist</h2>
+
+<p>Button text key: <code>sth_heroic_scientist</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Scientist</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: Seven Of Nine</li>
+  <li>Gender: Female</li>
+  <li>+35 Set Age</li>
+  <li>+3 Skill</li>
+  <li>Custom Description: As a young girl Annika Hanson was captured and assimilated by the Borg, following her liberation she has become a strong-willed and brilliant individual.</li>
+  <li>Background Planet: Event Target:EarthPlanet</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Ex-Borg</li>
+    <li>Trait: Spark of Genius</li>
+    <li>Trait: Meticulous</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set leader flag <em>"sevenofnine"</em></li>
+    <li>Set leader flag <em>"sthero1"</em></li>
+    <li>Change Leader Portrait: CharSevenofNine 02</li>
+    <li>Change Background Job: Ex Borg</li>
+    <li><strong>Change Leader Birthday2:</strong><ul>
+      <li>BIRTHDAY: 2344</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sevenofnine</code>, <code>sthero1</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sevenofnine</code>, <code>sthero1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

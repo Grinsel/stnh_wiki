@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Operative Spooked - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.5005.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Operative Spooked</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.5005</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5005">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5005</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Operative Spooked (text key <code>operation.5005.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_operative_chase</code> (<a href="https://www.stnewhorizons.org/pictures/operative_chase.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Despite having taken every precaution prescribed in their training, one of our operatives in the [from.target.GetName] has raised concerns that their cover may be blown. Apparently this comes at a critical time for Operation [from.GetName] - as such, Spymaster [from.spynetwork.leader.GetName] requests more resources with which [from.spynetwork.leader.GetHeShe] might prevent disruptions further down the line.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+<li>Is not a Gestalt Consciousness</li>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Is not a Gestalt Consciousness</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>yes</strong></li></ul></li>
+<li>Set country flag <em>"recent_op_operative_spooked"</em> (600 days)</li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Such risks are normal. Denied.</li>
+<li>You shall have your extra resources.</li>
+<li>Perhaps bribery would be more effective?</li>
+<li>Perhaps bribery would be more effective?</li>
+<li>Perhaps bribery would be more effective?</li>
+<li>Have our Asset handle this problem.</li>
+</ol>
+
+<h2>Option 1 of 6: Such risks are normal. Denied.</h2>
+
+<p>Button text key: <code>operation.5005.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>6:</strong></li>
+    <li><strong>4:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li><strong>The source:</strong><ul>
+          <li><strong>None of these:</strong><ul>
+            <li>Has Espionage Category: Subterfuge</li>
+            <li>Has Espionage Category: Provocation</li></ul></li></ul></li></ul></li>
+      <li><strong>The source:</strong><ul>
+        <li>Operation Random Events Coverblown: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h2>Option 2 of 6: You shall have your extra resources.</h2>
+
+<p>Button text key: <code>operation.5005.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li>Has Available Spy Power: at least 10</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li>-10 Add Spy Network Level</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>9:</strong></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 3</code></li>
+        <li><strong>The source:</strong><ul>
+          <li>Has Espionage Category: Subterfuge OR Has Espionage Category: Provocation</li></ul></li></ul></li>
+      <li><strong>The source:</strong><ul>
+        <li>Operation Random Events Coverblown: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x10)</strong> if<ul>
+  <li><strong>The source -&gt; Spynetwork:</strong><ul>
+    <li>Is Spynetwork Level: more than 50</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 6: Perhaps bribery would be more effective?</h2>
+
+<p>Button text key: <code>operation.5005.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 800</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Has Monthly Income:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 40</li></ul></li>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Authoritarian</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -800</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>Less likely (x0.4)</strong> if<ul>
+  <li><strong>Has Monthly Income:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: fewer than 60</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 6: Perhaps bribery would be more effective?</h2>
+
+<p>Button text key: <code>operation.5005.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 600</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Has Monthly Income:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 10</li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Has Monthly Income:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 40</li></ul></li></ul></li>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Authoritarian</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -600</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>Less likely (x0.4)</strong> if<ul>
+  <li><strong>Has Monthly Income:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: fewer than 40</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 6: Perhaps bribery would be more effective?</h2>
+
+<p>Button text key: <code>operation.5005.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 400</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Has Monthly Income:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: fewer than 10</li></ul></li>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Authoritarian</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -400</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li><strong>Has Monthly Income:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: fewer than 25</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 6 of 6: Have our Asset handle this problem.</h2>
+
+<p>Button text key: <code>operation.5005.d</code></p>
+
+<p><strong>Tooltip:</strong> <em>Expending our Spy Network Asset will allow progress to resume.</em> (key <code>tooltip_espionage_asset_guaranteed_resume</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Has Espionage Asset Subterfuge: OR Has Espionage Asset Diplomacy:</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Espionage Asset Subterfuge: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Destroy Espionage Asset Subterfuge: <strong>yes</strong></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Has Espionage Asset Diplomacy: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Destroy Espionage Asset Diplomacy: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 20</code></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_op_operative_spooked</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

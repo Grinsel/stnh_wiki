@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Troublesome Tribbles - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tribbles.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Troublesome Tribbles</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tribbles.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tribbles.html">Events &gt; STH_tribbles</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&amp;selectedEvent=STH_tribbles.2">https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&amp;selectedEvent=STH_tribbles.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tribbles</code> (faction: generic, category: anomaly, 17 events)</li>
+<li><strong>Title:</strong> Troublesome Tribbles (text key <code>STH_tribbles.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_tribbleExperiment</code> (<a href="https://www.stnewhorizons.org/pictures/tribbleExperiment.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_TroubleWithTribbles.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetLeaderTitle] [Root.GetLeaderName], we have had word from our colony on [tribble_invasion_planet.GetName] it appears the local Tribble population has begun breeding uncontrollable and has started destroying our harvests. It is predicted that if they continue to breed at this rate they will do significant damage to our food reserves on the planet. They may be cute and fluffy, but they most be stopped!</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"the_borg_collective"</em> is set</li>
+  <li>Country flag <em>"undine_vanguard"</em> is set</li>
+  <li>Country flag <em>"tribble_hunt_started"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"tribble_hunt_started"</em> (3600 days)</li>
+<li>Set global flag <em>"tribbles_tribbles"</em> (400 days)</li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li>Has active modifier <strong>Class M (Prairie)</strong></li>
+      <li>Has active modifier <strong>Class M (Tropical)</strong></li>
+      <li>Has active modifier <strong>Class Q (Variable)</strong></li>
+      <li>Has active modifier <strong>Class M (Steppe)</strong></li>
+      <li>Has active modifier <strong>Class M (Subtropical)</strong></li>
+      <li>Has active modifier <strong>Class M (Oasis)</strong></li>
+      <li>Has active modifier <strong>Class M (Savannah)</strong></li>
+      <li>Has active modifier <strong>Class M (Mediterranean)</strong></li></ul></li>
+    <li>Is not the capital</li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Tribble Invasion</li></ul></li>
+  <li>Apply modifier <strong>"Wild Tribbles Detected"</strong> for 2500 days</li>
+  <li>Remember this as target <em>"tribble_invasion_planet"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Send in a team.</li>
+<li>A Tribble never harmed anyone.</li>
+</ol>
+
+<h2>Option 1 of 2: Send in a team.</h2>
+
+<p>Button text key: <code>STH_tribbles.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Tribble Clean up Operation</li>
+  <li>Location: Event Target:Tribble Invasion Planet</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Tribble Clean up Operation</li>
+  <li>Location: Event Target:Tribble Invasion Planet</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: A Tribble never harmed anyone.</h2>
+
+<p>Button text key: <code>STH_tribbles.2.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence +50, Unity +10</li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Tribble Invasion</li></ul></li></ul></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Remove planet flag <em>"tribble_invasion"</em></li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>50:</strong></li>
+      <li><strong>50:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li><strong>Carrier Event:</strong><ul>
+            <li>Id: STH Tribbles.6</li>
+            <li><code>days = 100</code></li>
+            <li>+60</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.1.html"><code>STH_tribbles.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.1.html"><code>STH_tribbles.1</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.1.html"><code>STH_tribbles.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tribbles.2.html">Troublesome Tribbles</a> (<code>STH_tribbles.2</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>tribble_hunt_started</code>, <code>tribbles_tribbles</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

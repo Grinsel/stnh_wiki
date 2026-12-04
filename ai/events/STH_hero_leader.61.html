@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>I'm a Lanthanite. I've lived for thousands of years - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.61.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>I'm a Lanthanite. I've lived for thousands of years</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_leader.61</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader.html">Events &gt; STH_hero_leader</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader&amp;selectedEvent=STH_hero_leader.61">https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader&amp;selectedEvent=STH_hero_leader.61</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_leader</code> (faction: generic, category: misc, 42 events)</li>
+<li><strong>Title:</strong> I'm a Lanthanite. I've lived for thousands of years (text key <code>STH_hero_leader.61.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_enterprise_snw</code> (<a href="https://www.stnewhorizons.org/pictures/enterprise_snw.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_leader_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Commander Pelia was a female Lanthanite Starfleet officer who lived on Earth from the 6th century BC through at least the 23rd century. She served as an instructor at Starfleet Academy before being assigned to Operational Support Services as chief fleet inspector, and later transferred to the USS Enterprise as chief engineer.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "STH_hero_leader.61 - Pelia"</em></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Recruit Pelia.</li>
+<li>A new mad scientist sounds perfect.</li>
+<li>Reject Pelia.</li>
+</ol>
+
+<h2>Option 1 of 3: Recruit Pelia.</h2>
+
+<p>Button text key: <code>STH_hero_leader.61.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Selecting this option will unlock a new decision on [Root.capital_scope.GetName], which will create the Daystrom Institute deposit.</em> (key <code>STH_hero_leader.50.a.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Unity: Amount: more than 20</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Evil Earth Empire: <strong>no</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Scientist</li>
+  <li>Species: Event Target:LanthaniteSpecies</li>
+  <li>Name: Pelia</li>
+  <li>Gender: Female</li>
+  <li>+2500 Set Age</li>
+  <li>+3 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Background Planet: Event Target:EarthPlanet</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Miracle Worker</li>
+    <li>Trait: Commander Pelia</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"fixPortrait"</em></li>
+    <li>Change Leader Portrait: CharPelia</li>
+    <li>Set leader flag <em>"pelia"</em></li>
+    <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+    <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fixPortrait</code>, <code>pelia</code>, <code>stnh_hero_leader</code></p>
+
+<h2>Option 2 of 3: A new mad scientist sounds perfect.</h2>
+
+<p>Button text key: <code>STH_hero_leader.61.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Selecting this option will unlock a new decision on [Root.capital_scope.GetName], which will create the Daystrom Institute deposit.</em> (key <code>STH_hero_leader.50.a.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Unity: Amount: more than 20</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Evil Earth Empire: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Scientist</li>
+  <li>Species: Event Target:LanthaniteSpecies</li>
+  <li>Name: Pelia</li>
+  <li>Gender: Female</li>
+  <li>+2500 Set Age</li>
+  <li>+3 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Background Planet: Event Target:EarthPlanet</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Miracle Worker</li>
+    <li>Trait: Taskmaster</li>
+    <li>Trait: Wild Experiments</li>
+    <li>Trait: Commander Pelia</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"fixPortrait"</em></li>
+    <li>Change Leader Portrait: CharPelia</li>
+    <li>Set leader flag <em>"pelia"</em></li>
+    <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+    <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fixPortrait</code>, <code>pelia</code>, <code>stnh_hero_leader</code></p>
+
+<h2>Option 3 of 3: Reject Pelia.</h2>
+
+<p>Button text key: <code>STH_hero_leader.61.c</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.60.html">Lanthanites Revealed</a> (<code>STH_hero_leader.60</code>) - via option 1 "They are welcome to remain with us."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.60.html">Lanthanites Revealed</a> (<code>STH_hero_leader.60</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.60.html">Lanthanites Revealed</a> (<code>STH_hero_leader.60</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.61.html">I'm a Lanthanite. I've lived for thousands of years</a> (<code>STH_hero_leader.61</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fixPortrait</code>, <code>pelia</code>, <code>stnh_hero_leader</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

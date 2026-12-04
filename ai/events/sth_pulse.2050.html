@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_pulse.2050 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_pulse.2050.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_pulse.2050</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_pulse.2050</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-pulse.html">Events &gt; sth_pulse</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_pulse&amp;selectedEvent=sth_pulse.2050">https://www.stnewhorizons.org/events.html?namespace=sth_pulse&amp;selectedEvent=sth_pulse.2050</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_pulse</code> (faction: generic, category: misc, 37 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_pulse_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a normal country</li>
+<li>Is AI-controlled</li>
+<li><strong>Count Owned Fleet:</strong><ul>
+  <li>Count: more than 0</li>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet power: more than 4000</li>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li><strong>Not:</strong> The leader exists</li></ul></li></ul></li>
+<li><strong>Count Owned Leader:</strong><ul>
+  <li>Count: fewer than 6</li>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>For every owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet power: more than 4000</li>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li><strong>Not:</strong> The leader exists</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.2051.html">sth_pulse.2051</a></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.2051.html">sth_pulse.2051</a> after 1 days</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.2051.html">sth_pulse.2051</a> after 2 days</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.2051.html">sth_pulse.2051</a> after 3 days</li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_five_year_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_pulse.2051.html"><code>sth_pulse.2051</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.2050.html"><code>sth_pulse.2050</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.2050.html"><code>sth_pulse.2050</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.2051.html"><code>sth_pulse.2051</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

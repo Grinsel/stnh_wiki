@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Weak Shall Perish - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.58.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Weak Shall Perish</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.58</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.58">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.58</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> The Weak Shall Perish (text key <code>STH_undine_story.58.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_kaminar1</code> (<a href="https://www.stnewhorizons.org/pictures/kaminar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have gathered enough information on these inferior biological creatures, we can see that they pollute biology with chemicals and technology. The are unclean and pose too great a risk to remain a threat to our home.</p>
+
+<p>Using the DNA we have collected from the worlds we have scanned our genetic modifiers have created a virus which should break down their biology and slowly convert it to our superior biomass. We shall infest their worlds and purify them in our image.</p>
+
+<p>Our infestation class ships will be unstoppable. The commune must conviene to decide our next actions.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"undine_vanguard"</em> is set</li>
+<li>Country flag <em>"undine_planet_investigation"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"undine_planet_investigation_complete"</em> is set</li>
+<li>Country flag <em>"undine_planet_inv_1"</em> is set OR Country flag <em>"undine_planet_inv_2"</em> is set OR Country flag <em>"undine_planet_inv_3"</em> is set</li>
+<li>Country flag <em>"undine_planet_inv_1"</em> is set OR Country flag <em>"undine_planet_inv_4"</em> is set OR Country flag <em>"undine_planet_inv_5"</em> is set</li>
+<li>Country flag <em>"undine_planet_inv_1"</em> is set OR Country flag <em>"undine_planet_inv_3"</em> is set OR Country flag <em>"undine_planet_inv_5"</em> is set</li>
+<li>Country flag <em>"undine_planet_inv_2"</em> is set OR Country flag <em>"undine_planet_inv_4"</em> is set OR Country flag <em>"undine_planet_inv_5"</em> is set</li>
+<li>Country flag <em>"undine_planet_inv_3"</em> is set OR Country flag <em>"undine_planet_inv_4"</em> is set OR Country flag <em>"undine_planet_inv_5"</em> is set</li>
+<li>Country flag <em>"undine_planet_inv_2"</em> is set OR Country flag <em>"undine_planet_inv_3"</em> is set OR Country flag <em>"undine_planet_inv_4"</em> is set OR Country flag <em>"undine_planet_inv_5"</em> is set</li>
+<li>Country flag <em>"undine_planet_inv_1"</em> is set OR Country flag <em>"undine_planet_inv_2"</em> is set OR Country flag <em>"undine_planet_inv_3"</em> is set OR Country flag <em>"undine_planet_inv_4"</em> is set OR Country flag <em>"undine_planet_inv_5"</em> is set</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>The Weak Shall Perish</li>
+</ol>
+
+<h2>Option 1 of 1: The Weak Shall Perish</h2>
+
+<p>Button text key: <code>STH_weak_shall_perish</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"undine_planet_investigation_complete"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Abort Special Project:</strong><ul>
+    <li>Type: Investigate [undine_target_1.GetName]</li></ul></li>
+  <li><strong>Abort Special Project:</strong><ul>
+    <li>Type: Investigate [undine_target_2.GetName]</li></ul></li>
+  <li><strong>Abort Special Project:</strong><ul>
+    <li>Type: Investigate [undine_target_3.GetName]</li></ul></li>
+  <li><strong>Abort Special Project:</strong><ul>
+    <li>Type: Investigate [undine_target_4.GetName]</li></ul></li>
+  <li><strong>Abort Special Project:</strong><ul>
+    <li>Type: Investigate [undine_target_5.GetName]</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: The Mutating Death</li>
+    <li>Message: <strong>yes</strong></li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Undine Biological Infestation</li>
+    <li>Message: <strong>yes</strong></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.59.html">STH_undine_story.59</a> after 5 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.59.html">The Weak Shall Perish</a> (<code>STH_undine_story.59</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>undine_planet_investigation_complete</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggered By (5)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.53.html">Planetary Investigation Complete</a> (<code>STH_undine_story.53</code>) - via option 1 "The Weak Shall Perish"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.54.html">Planetary Investigation Complete</a> (<code>STH_undine_story.54</code>) - via option 1 "The Weak Shall Perish"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.55.html">Planetary Investigation Complete</a> (<code>STH_undine_story.55</code>) - via option 1 "The Weak Shall Perish"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.56.html">Planetary Investigation Complete</a> (<code>STH_undine_story.56</code>) - via option 1 "The Weak Shall Perish"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.57.html">Planetary Investigation Complete</a> (<code>STH_undine_story.57</code>) - via option 1 "The Weak Shall Perish"</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.59.html">The Weak Shall Perish</a> (<code>STH_undine_story.59</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 15 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.11.html">Encounter in [From.From.From.GetName]</a> (<code>STH_onaction.11</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.11.html">Encounter in [From.From.From.GetName]</a> (<code>STH_onaction.11</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.html">Incoming Transmission</a> (<code>STH_undine_crisis.101</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.29.html"><code>STH_fix.29</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.59.html">The Weak Shall Perish</a> (<code>STH_undine_story.59</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.58.html">The Weak Shall Perish</a> (<code>STH_undine_story.58</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>undine_planet_investigation_complete</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

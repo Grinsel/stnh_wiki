@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>observation.13011 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/observation.13011.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>observation.13011</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>observation.13011</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/observation.html">Events &gt; observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.13011">https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.13011</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>observation</code> (faction: generic, category: misc, 105 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>observation_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "pre ftl country":</strong><ul>
+  <li>+10 Add Awareness</li>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Country Flag</li>
+    <li><strong>Xenophobe:</strong><ul>
+      <li>Shift Ethic: Xenophobe</li>
+      <li><strong>Every Owned Pop Group:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Has Any Ethic: <strong>yes</strong></li>
+          <li><strong>Not:</strong> Has <strong>Xenophobe</strong> ethic</li></ul></li>
+        <li><strong>Pop Group Transfer Ethic:</strong><ul>
+          <li>$CURRENT$: This</li>
+          <li>ETHOS: Xenophobe</li>
+          <li>+0.5 PERCENTAGE</li></ul></li></ul></li></ul></li>
+    <li><strong>Xenophile:</strong><ul>
+      <li>Shift Ethic: Xenophile</li>
+      <li><strong>Every Owned Pop Group:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Has Any Ethic: <strong>yes</strong></li>
+          <li><strong>Not:</strong> Has <strong>Xenophile</strong> ethic</li></ul></li>
+        <li><strong>Pop Group Transfer Ethic:</strong><ul>
+          <li>$CURRENT$: This</li>
+          <li>ETHOS: Xenophile</li>
+          <li>+0.5 PERCENTAGE</li></ul></li></ul></li></ul></li>
+    <li><strong>Spiritualist:</strong><ul>
+      <li>Shift Ethic: Spiritualist</li>
+      <li><strong>Every Owned Pop Group:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Has Any Ethic: <strong>yes</strong></li>
+          <li><strong>Not:</strong> Has <strong>Spiritualist</strong> ethic</li></ul></li>
+        <li><strong>Pop Group Transfer Ethic:</strong><ul>
+          <li>$CURRENT$: This</li>
+          <li>ETHOS: Spiritualist</li>
+          <li>+0.5 PERCENTAGE</li></ul></li></ul></li></ul></li>
+    <li><strong>Materialist:</strong><ul>
+      <li>Shift Ethic: Materialist</li>
+      <li><strong>Every Owned Pop Group:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Has Any Ethic: <strong>yes</strong></li>
+          <li><strong>Not:</strong> Has <strong>Materialist</strong> ethic</li></ul></li>
+        <li><strong>Pop Group Transfer Ethic:</strong><ul>
+          <li>$CURRENT$: This</li>
+          <li>ETHOS: Materialist</li>
+          <li>+0.5 PERCENTAGE</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.1301.html">[pre_ftl_planet.GetName]: Ethic Changes</a> (<code>observation.1301</code>) - via option 1 "Interesting."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/observation.1300.html"><code>observation.1300</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/observation.1300.html"><code>observation.1300</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.1301.html">[pre_ftl_planet.GetName]: Ethic Changes</a> (<code>observation.1301</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/observation.13011.html"><code>observation.13011</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

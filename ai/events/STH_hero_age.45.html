@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Lt Ortegas - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_age.45.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Lt Ortegas</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_age.45</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-age.html">Events &gt; STH_hero_age</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_age&amp;selectedEvent=STH_hero_age.45">https://www.stnewhorizons.org/events.html?namespace=STH_hero_age&amp;selectedEvent=STH_hero_age.45</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_age</code> (faction: generic, category: misc, 38 events)</li>
+<li><strong>Title:</strong> Lt Ortegas (text key <code>STH_hero_age.45.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_enterprise_snw</code> (<a href="https://www.stnewhorizons.org/pictures/enterprise_snw.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_leader_age_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Having served with distinction during the expedition alongside their commanding officer [From.GetName], Lt Ortegas has excelled in her duties and has been recommended for a promotion form [From.GetName] and a command of their own on her return to Earth.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Years passed: more than 108</li>
+<li>Years passed: fewer than 130</li>
+<li>Is United Or UFP Earth: <strong>yes</strong></li>
+<li><strong>Not:</strong> Country flag <em>"enterprise_leader_cooldown"</em> is set</li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader flag <em>"christopherPike"</em> is set OR Leader flag <em>"una_chin_riley"</em> is set OR Leader flag <em>"april"</em> is set</li>
+  <li>Has trait <strong>On an Expedition</strong></li>
+  <li>Has Total Skill: at least 3</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"enterprise_leader_cooldown"</em> (90 days)</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>A good idea.</li>
+<li>Ask Ortegas to remain on the ship.</li>
+</ol>
+
+<h2>Option 1 of 2: A good idea.</h2>
+
+<p>Button text key: <code>STH_hero_age.45.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: Erica Ortegas</li>
+  <li>Gender: Female</li>
+  <li>+23 Set Age</li>
+  <li>+2 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Custom Description: During her time at Starfleet Academy, Ortegas would brag that she was going to be the best pilot ever to graduate the academy. She would later demonstrate this by inventing her own maneuvers, such as evasive pattern 'Ortegas Gamma Three'.</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Squadron Leader</li>
+    <li>Trait: Carefree</li>
+    <li>Trait: Gale-Speed</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"fixPortrait"</em></li>
+    <li>Set leader flag <em>"ericaOrtegas"</em></li>
+    <li>Change Leader Portrait: Erika Ortegas</li>
+    <li>Hero Recruit Message: <strong>yes</strong></li>
+    <li>Change Background Job: Starfleet Pilot</li>
+    <li><strong>Change Leader Birthday:</strong><ul>
+      <li>BIRTHDAY: 2233</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ericaOrtegas</code>, <code>fixPortrait</code></p>
+
+<h2>Option 2 of 2: Ask Ortegas to remain on the ship.</h2>
+
+<p>Button text key: <code>STH_hero_age.45.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>+150 Add Experience</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.html"><code>STH_expedition_4.425</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 25 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.html"><code>STH_expedition_4.425</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.html"><code>STH_expedition_4.425</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_age.45.html">Lt Ortegas</a> (<code>STH_hero_age.45</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>enterprise_leader_cooldown</code>, <code>ericaOrtegas</code>, <code>fixPortrait</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

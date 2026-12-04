@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Drone Rebellion Spreading - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.7.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Drone Rebellion Spreading</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.7</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.7">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.7</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> Drone Rebellion Spreading (text key <code>STH_borg_story.7.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgUnicomplex1</code> (<a href="https://www.stnewhorizons.org/pictures/borgUnicomplex1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As our operation to quell the rebellious drones drags on, we have become aware of additional pockets of individuality that have taken root in nodes across the Collective. Resource storage units in multiple spatial grids have been lost. Analysis indicates a 98.995% probability that these resources are now under the control of [borgRebelCountry.GetName]. Increase priority of security subcommands in all critical unimatrix grids.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"the_borg_collective"</em> is set</li>
+<li>Target "borgRebelCountry" exists</li>
+<li>Is at war with Target "borgRebelCountry"</li>
+<li><strong>Not:</strong> Country flag <em>"recent_borg_rebellion_boost"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"recent_borg_rebellion_boost"</em> (360 days)</li>
+<li>Gain Energy Credits -500, Minerals -500, Supplies -250, Dilithium -125</li>
+<li><strong>The capital planet:</strong><ul>
+  <li><strong>The star system:</strong><ul>
+    <li>Remember this as target <em>"homeSystem"</em></li></ul></li></ul></li>
+<li><strong>For every owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>Not:</strong> Is the same as Target "homeSystem"</li></ul></li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>15:</strong><ul>
+      <li><strong>Repeat while:</strong><ul>
+        <li>Count: Root.Base Rebel Strength</li>
+        <li><strong>Create a new army:</strong><ul>
+          <li>Owner: Event Target:BorgRebelCountry</li>
+          <li>Species: Owner Species</li>
+          <li>Type: Rebel Slave Company</li></ul></li></ul></li>
+      <li><strong>Every Owned Pop Group:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li><strong>Create a new army:</strong><ul>
+            <li>Owner: Event Target:BorgRebelCountry</li>
+            <li>Species: Owner Species</li>
+            <li>Type: Rebel Slave Company</li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>85:</strong></li></ul></li></ul></li>
+<li><strong>Target "borgRebelCountry":</strong><ul>
+  <li>Apply modifier <strong>"Rebel Borg Supply Cache"</strong> for 400 days</li>
+  <li>Apply modifier <strong>"The Borg Rebels"</strong> for 400 days</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Operational focus shift to new parameters!</li>
+</ol>
+
+<h2>Option 1 of 1: Operational focus shift to new parameters!</h2>
+
+<p>Button text key: <code>BORG_DISASTER</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_borg_rebellion_boost</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

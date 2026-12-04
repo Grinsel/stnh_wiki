@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Message from Q'onoS - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.63.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Message from Q'onoS</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.63</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.63">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.63</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> Incoming Message from Q'onoS (text key <code>STH_galactic_war.63.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings honoured ally from your friends in the Klingon Empire. Today we declared war on the Cardassian Union in a bid to purge their empire of the honourless shapeshifters from The Dominion. We invite you to share in the glory of this conquest so that we can share a bottle of blood wine on Cardassian soil. Will you join us?</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"cardassian_union"</em> is set</li>
+  <li>Is the same as Target "klingon empire"</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this globally as target <em>"war_ally_target"</em></li>
+<li><strong>Every War:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any War Participant:</strong><ul>
+      <li>Is the same as Target "klingon empire"</li></ul></li>
+    <li><strong>Any War Participant:</strong><ul>
+      <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li></ul></li>
+  <li>Remember this globally as target <em>"kdf_card_war"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Why should we believe you?</li>
+<li>We will join you in the war.</li>
+<li>We will not join you in war.</li>
+</ol>
+
+<h2>Option 1 of 3: Why should we believe you?</h2>
+
+<p>Button text key: <code>STH_galactic_war.63.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> One of our renown Generals was able to obtain blood samples from their leaders which clearly shows they are founders.</li>
+</ul>
+
+<h2>Option 2 of 3: We will join you in the war.</h2>
+
+<p>Button text key: <code>STH_galactic_war.63.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Join War On Side:</strong><ul>
+  <li>War: Event Target:Kdf Card War</li>
+  <li>Side: Event Target:Klingon Empire</li></ul></li>
+<li><strong>Add Trust:</strong><ul>
+  <li><code>amount = 100</code></li>
+  <li>Who: Event Target:Klingon Empire</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has communications with Target "war ally target"</li>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same as Target "klingon empire"</li>
+        <li>Is the same as Target "war ally target"</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.64.html">STH_galactic_war.64</a></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.64.html">Ally joins the War</a> (<code>STH_galactic_war.64</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: We will not join you in war.</h2>
+
+<p>Button text key: <code>STH_galactic_war.63.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> One of our renown Generals was able to obtain blood samples from their leaders which clearly shows they are founders.</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.59.html">STH_galactic_war.59</a> after 4 days</li>
+  <li>Apply opinion modifier <em>"opinion_abandoned"</em> towards Target "war ally target"</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.59.html">Cardassia rejects our demands</a> (<code>STH_galactic_war.59</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.61.html"><code>STH_galactic_war.61</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.62.html">Call ally to war</a> (<code>STH_galactic_war.62</code>) - via option 1 "[war_ally_choice_1.GetName].", option 2 "[war_ally_choice_2.GetName].", option 3 "[war_ally_choice_3.GetName].", option 4 "[war_ally_choice_4.GetName].", option 5 "[war_ally_choice_5.GetName]."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.59.html">Cardassia rejects our demands</a> (<code>STH_galactic_war.59</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.64.html">Ally joins the War</a> (<code>STH_galactic_war.64</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 22.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.html"><code>STH_dominion_story.323</code></a></li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.html">Passage through the wormhole granted</a> (<code>STH_dominion_story.305</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.html">A Time to Stand</a> (<code>STH_dominion_story.306</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.html">Tal Shiar Report</a> (<code>STH_dominion_story.230</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.244.html">Jem'Hadar Ambushed Defeated</a> (<code>STH_dominion_story.244</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.224.html">Contact from the Cardassian Union</a> (<code>STH_dominion_story.224</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.225.html">Contact from The Dominion</a> (<code>STH_dominion_story.225</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.502.html">[Root.Capital.GetName] Will Rise Again</a> (<code>STH_cardassian_story.502</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.501.html">[From.GetName] Interests</a> (<code>STH_cardassian_story.501</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.500.html">[Root.Capital.GetName] Will Rise Again</a> (<code>STH_cardassian_story.500</code>)</li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.0.html"><code>STH_cardassian_story.0</code></a></li>
+<li>depth 20: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.52.html">Incoming Message from Q'onoS</a> (<code>STH_galactic_war.52</code>)</li>
+<li>depth 21: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.59.html">Cardassia rejects our demands</a> (<code>STH_galactic_war.59</code>)</li>
+<li>depth 22: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.63.html">Incoming Message from Q'onoS</a> (<code>STH_galactic_war.63</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

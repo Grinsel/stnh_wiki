@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Excess Noise - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.5030.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Excess Noise</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.5030</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5030">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.5030</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Excess Noise (text key <code>operation.5030.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_sapient_AI</code> (<a href="https://www.stnewhorizons.org/pictures/sapient_AI.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The environment on [excess_noise_country.GetAdj] worlds has become riddled with electrostatic noise - far more than we had anticipated. The disguised drones we have assigned to Operation [from.GetName] are experiencing patchy data loss as a result. This poses significant risks to our data-gathering, and increases our chances of exposure.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"excess_noise_studied_by"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The environment on [excess_noise_country.GetAdj] worlds has once again become riddled with electrostatic noise, in frequencies we are not yet accustomed to. The disguised drones we have assigned to Operation [from.GetName] are experiencing patchy data loss as a result. This poses significant risks to our data-gathering, and increases our chances of exposure.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Country flag <em>"excess_noise_studied_by"</em> is set</li>
+  <li><em>@root = true</em></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>yes</strong></li>
+  <li>Remember this as target <em>"excess_noise_operation"</em></li>
+  <li><strong>Target:</strong><ul>
+    <li>Remember this as target <em>"excess_noise_country"</em></li></ul></li></ul></li>
+<li>Set country flag <em>"recent_op_excess_noise"</em> (1000 days)</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li><code>operation.5030.a</code></li>
+<li><code>operation.5030.b</code></li>
+</ol>
+
+<p>An option name shown in code is the localisation key of the button text; that key has no text in the game's localisation files.</p>
+
+<h2>Option 1 of 2: <code>operation.5030.a</code></h2>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Excess Noise</li>
+  <li>Location: Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h2>Option 2 of 2: <code>operation.5030.b</code></h2>
+
+<p><strong>Tooltip:</strong> <em>There is a risk that all Operations conducted in the [excess_noise_country.GetName] may become more difficult for a time, until we can adapt our hardware.</em> (key <code>operation.5030.b.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>2:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.6</code></li>
+        <li>Has trait <strong>Custom-Made</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.3</code></li>
+        <li>Has trait <strong>Recycled</strong></li></ul></li>
+      <li><strong>The source:</strong><ul>
+        <li><strong>Spynetwork:</strong><ul>
+          <li>Apply modifier <strong>"Excess Noise"</strong> for 920 days</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Set country flag <em>"excess_noise_studied_by"</em></li>
+          <li><em>@root = true</em></li></ul></li></ul></li></ul></li>
+    <li><strong>3:</strong></li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Set Espionage Operation Progress Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>excess_noise_studied_by</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>excess_noise_studied_by</code>, <code>recent_op_excess_noise</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

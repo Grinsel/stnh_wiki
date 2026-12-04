@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Special Project Completed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.501.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Special Project Completed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_minor_anomaly.501</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-minor-anomaly.html">Events &gt; STH_minor_anomaly</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&amp;selectedEvent=STH_minor_anomaly.501">https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&amp;selectedEvent=STH_minor_anomaly.501</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_minor_anomaly</code> (faction: generic, category: anomaly, 43 events)</li>
+<li><strong>Title:</strong> Special Project Completed (text key <code>PROJECT_COMPLETE</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_alien_virus</code> (<a href="https://www.stnewhorizons.org/pictures/alien_virus.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_minor_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The crew of the derelict ship has been found dead, many from life support failure, but others seemingly acted suicidally in their final moments. Some members of our away team have begun to act strangely on their return, and scientist [Root.GetLeaderName] has discovered what looks like a brain parasite in one of the scans of the dead.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"anomaly_501_leader"</em></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Is the same as The leader</li>
+      <li>Is Medical Leader: <strong>yes</strong></li></ul></li>
+    <li>Remember this as target <em>"derelictship_doctor"</em></li>
+    <li>Remember this globally as target <em>"derelictship_doctor"</em></li>
+    <li>Set leader flag <em>"derelict_ship_doctor"</em></li></ul></li></ul></li>
+<li><strong>The fleet:</strong><ul>
+  <li>Set Event Locked: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Investigate a cure.</li>
+<li>Send Doctor [derelictship_doctor.GetName].</li>
+<li>Send a doctor!</li>
+<li>Quarantine the infected.</li>
+</ol>
+
+<h2>Option 1 of 4: Investigate a cure.</h2>
+
+<p>Button text key: <code>STH_minor_anomaly.501.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The leader:</strong><ul>
+      <li>Is Medical Leader: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.html">STH_minor_anomaly.503</a> after 10 days</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Is Medical Leader: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>50:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.html">STH_minor_anomaly.503</a> after 5 days</li></ul></li>
+      <li><strong>30:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.505.html">STH_minor_anomaly.505</a> after 7 days</li></ul></li>
+      <li><strong>20:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.506.html">STH_minor_anomaly.506</a> after 9 days</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.html">Chaos Clothed</a> (<code>STH_minor_anomaly.503</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.505.html">Scarred by Chaos</a> (<code>STH_minor_anomaly.505</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.506.html">Consumed by Chaos</a> (<code>STH_minor_anomaly.506</code>)</li>
+</ul>
+
+<h2>Option 2 of 4: Send Doctor [derelictship_doctor.GetName].</h2>
+
+<p>Button text key: <code>STH_minor_anomaly.501.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li><strong>Not:</strong> Is the same as Target "anomaly 501 leader"</li>
+    <li>Is Medical Leader: <strong>yes</strong></li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: more than 200</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"derelict_ship_doctor"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Medium Fixed Energy Cost: <strong>yes</strong></li>
+  <li><strong>Give Specimen:</strong><ul>
+    <li>Key: Decayed Megathrusters</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.html">STH_minor_anomaly.503</a> after 5 days</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li><strong>For any owned leader where:</strong><ul>
+          <li>Leader flag <em>"derelict_ship_doctor"</em> is set</li></ul></li></ul></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li><strong>Not:</strong> Is the same as Target "anomaly 501 leader"</li>
+        <li>Is Medical Leader: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Pick a random owned leader:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>Not:</strong> Is the same as The leader</li>
+          <li>Is Medical Leader: <strong>yes</strong></li></ul></li>
+        <li>Remember this as target <em>"derelictship_doctor"</em></li>
+        <li>Remember this globally as target <em>"derelictship_doctor"</em></li>
+        <li>Set leader flag <em>"derelict_ship_doctor"</em></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.html">Chaos Clothed</a> (<code>STH_minor_anomaly.503</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>derelict_ship_doctor</code></p>
+
+<h2>Option 3 of 4: Send a doctor!</h2>
+
+<p>Button text key: <code>STH_minor_anomaly.501.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li><strong>Not:</strong> Is the same as Target "anomaly 501 leader"</li>
+    <li>Is Medical Leader: <strong>yes</strong></li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: more than 200</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"derelict_ship_doctor"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Medium Fixed Energy Cost: <strong>yes</strong></li>
+  <li><strong>Give Specimen:</strong><ul>
+    <li>Key: Decayed Megathrusters</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.html">STH_minor_anomaly.503</a> after 5 days</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li><strong>For any owned leader where:</strong><ul>
+          <li>Leader flag <em>"derelict_ship_doctor"</em> is set</li></ul></li></ul></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li><strong>Not:</strong> Is the same as Target "anomaly 501 leader"</li>
+        <li>Is Medical Leader: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Pick a random owned leader:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>Not:</strong> Is the same as The leader</li>
+          <li>Is Medical Leader: <strong>yes</strong></li></ul></li>
+        <li>Remember this as target <em>"derelictship_doctor"</em></li>
+        <li>Remember this globally as target <em>"derelictship_doctor"</em></li>
+        <li>Set leader flag <em>"derelict_ship_doctor"</em></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.html">Chaos Clothed</a> (<code>STH_minor_anomaly.503</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>derelict_ship_doctor</code></p>
+
+<h2>Option 4 of 4: Quarantine the infected.</h2>
+
+<p>Button text key: <code>STH_minor_anomaly.501.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.504.html">STH_minor_anomaly.504</a> after 5 days</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Give Specimen:</strong><ul>
+    <li>Key: Decayed Megathrusters</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.504.html">Severed Chaos</a> (<code>STH_minor_anomaly.504</code>)</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.html">Chaos Clothed</a> (<code>STH_minor_anomaly.503</code>) - from option 1, option 2, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.504.html">Severed Chaos</a> (<code>STH_minor_anomaly.504</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.505.html">Scarred by Chaos</a> (<code>STH_minor_anomaly.505</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.506.html">Consumed by Chaos</a> (<code>STH_minor_anomaly.506</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.501.html">Special Project Completed</a> (<code>STH_minor_anomaly.501</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.501.html">Special Project Completed</a> (<code>STH_minor_anomaly.501</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.html">Chaos Clothed</a> (<code>STH_minor_anomaly.503</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.504.html">Severed Chaos</a> (<code>STH_minor_anomaly.504</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.505.html">Scarred by Chaos</a> (<code>STH_minor_anomaly.505</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.506.html">Consumed by Chaos</a> (<code>STH_minor_anomaly.506</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>derelict_ship_doctor</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

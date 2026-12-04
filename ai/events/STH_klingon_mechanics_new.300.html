@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Message - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.300.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Message</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics_new.300</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.html">Events &gt; STH_klingon_mechanics_new</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.300">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.300</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics_new</code> (faction: klingon, category: misc, 54 events)</li>
+<li><strong>Title:</strong> Incoming Message (text key <code>STH_klingon_mechanics_new.300.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics2.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Greetings, [ROOT.GetName], you stand before the noble [factionCountryTemp.GetName], what is it that you require?</p>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Honoured greetings to our friends in [ROOT.GetName] from the noble [factionCountryTemp.GetName], how can we aid you today?</p>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>You dare stand in front of the mighty [factionCountryTemp.GetName]? Hahaha What can we do for your honourless empire?</p>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>nuq DaneH, qatlh bIpumchoH? nuq DaneH, qatlh bIpumchoH?! nuq DaneH, qatlh bIpumchoH??!</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"klingon_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"factionCountryEngaged"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"factionCountryTemp"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>The leader exists</li>
+    <li><strong>This scope -&gt; The leader:</strong><ul>
+      <li><strong>Not:</strong> Is the same as The root scope -&gt; The leader</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"great_house_temp"</em> (1 days)</li>
+    <li><strong>The leader:</strong><ul>
+      <li>Remember this as target <em>"houseLeader"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Target "factionCountryEngaged" exists</li>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader flag <em>"houseSecondLeader"</em> is set</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Pick a random owned leader:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Leader flag <em>"houseSecondLeader"</em> is set</li></ul></li>
+        <li>Remember this as target <em>"houseLeader"</em></li></ul></li>
+      <li>Set country flag <em>"great_house_temp"</em> (1 days)</li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li>Target "factionCountryTemp" exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Set country flag <em>"great_house_temp"</em> (1 days)</li>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Name:</li>
+        <li>Class: Official</li>
+        <li>Gender: Male</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Remember this as target <em>"houseLeader"</em></li>
+          <li>Set leader flag <em>"houseSecondLeader"</em></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (8)</h2>
+
+<ol>
+<li>We Close our borders to you.</li>
+<li>We Open our borders to you.</li>
+<li>We do not understand you.</li>
+<li>Offer a bribe to improve relations.</li>
+<li>Attempt to purchase a cloaking device.</li>
+<li>Convince them to betray the Empire.</li>
+<li>Transfer a fleet to this house.</li>
+<li>Close channel.</li>
+</ol>
+
+<h2>Option 1 of 8: We Close our borders to you.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.300.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has Closed Borders: Event Target:FactionCountryTemp</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any relation where:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Set Closed Borders:</strong><ul>
+  <li>Who: Event Target:FactionCountryTemp</li>
+  <li>Status: <strong>yes</strong></li>
+  <li>+0 Forced</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h2>Option 2 of 8: We Open our borders to you.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.300.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has Closed Borders: Event Target:FactionCountryTemp</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any relation where:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Set Closed Borders:</strong><ul>
+  <li>Who: Event Target:FactionCountryTemp</li>
+  <li>Status: <strong>no</strong></li>
+  <li>+0 Forced</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0.1</code></li>
+</ul>
+
+<h2>Option 3 of 8: We do not understand you.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.300.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>For any relation where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> tlhIngan wo' voDleH laHlIj tlhIngan wo'.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 4 of 8: Offer a bribe to improve relations.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.300.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Latinum: Amount: at least 500</li>
+<li><strong>Not:</strong> Country flag <em>"klingon_houses_bribe_cooldown"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any relation where:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"klingon_houses_bribe_country"</em> (10 days)</li>
+<li>Large Fixed Latinum Cost: <strong>yes</strong></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Massive Fixed Latinum Reward: <strong>yes</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>20:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li><strong>Target "factionCountryTemp":</strong><ul>
+          <li><strong>Opinion Level:</strong><ul>
+            <li>Who: Root</li>
+            <li>Level: at least good</li></ul></li></ul></li></ul></li>
+      <li><strong>Target "factionCountryTemp":</strong><ul>
+        <li>Set country flag <em>"factionCountryTempBribe"</em> (5 days)</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.301.html">STH_klingon_mechanics_new.301</a> after 2 days</li>
+      <li>Set country flag <em>"klingon_houses_bribe_cooldown"</em> (900 days)</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li><strong>Target "factionCountryTemp":</strong><ul>
+          <li><strong>Opinion Level:</strong><ul>
+            <li>Who: Root</li>
+            <li>Level: at most poor</li></ul></li></ul></li></ul></li>
+      <li><strong>Target "factionCountryTemp":</strong><ul>
+        <li>Set country flag <em>"factionCountryTempBribe"</em> (5 days)</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.302.html">STH_klingon_mechanics_new.302</a> after 2 days</li>
+      <li>Set country flag <em>"klingon_houses_bribe_cooldown"</em> (360 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.301.html">Donation has been accepted</a> (<code>STH_klingon_mechanics_new.301</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.302.html">Donation has been rejected</a> (<code>STH_klingon_mechanics_new.302</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>factionCountryTempBribe</code>, <code>klingon_houses_bribe_cooldown</code>, <code>klingon_houses_bribe_country</code></p>
+
+<h2>Option 5 of 8: Attempt to purchase a cloaking device.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.300.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Influence: Amount: at least 300</li>
+<li>Has Unity: Amount: at least 100</li>
+<li><strong>Not:</strong> Has active modifier <strong>Borrowed Cloaking Device</strong></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li><strong>Opinion Level:</strong><ul>
+    <li>Who: THIS</li>
+    <li>Level: more than neutral</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any relation where:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li>Medium Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Massive Fixed Influence Reward: <strong>yes</strong></li>
+  <li>Large Fixed Unity Reward: <strong>yes</strong></li>
+  <li>Apply opinion modifier <em>"opinion_house_dishonourable_action"</em> towards The root scope</li></ul></li>
+<li>Apply modifier <strong>"Borrowed Cloaking Device"</strong> for 5000 days</li>
+</ul>
+
+<h2>Option 6 of 8: Convince them to betray the Empire.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.300.i</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Influence: Amount: at least 300</li>
+<li>Has Unity: Amount: at least 150</li>
+<li><strong>Not:</strong> Country flag <em>"great_house_betrayal_cooldown"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any relation where:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li>Gain Unity -150</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>5:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li><strong>Target "factionCountryTemp":</strong><ul>
+          <li><strong>Opinion Level:</strong><ul>
+            <li>Who: Event Target:Klingon Empire</li>
+            <li>Level: at most poor</li></ul></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 30</code></li>
+        <li><strong>Target "factionCountryTemp":</strong><ul>
+          <li>Is Dishonourable House: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 0</code></li>
+        <li><strong>Target "factionCountryTemp":</strong><ul>
+          <li>Country flag <em>"klingon_ruling_house"</em> is set</li></ul></li></ul></li>
+      <li><strong>Target "factionCountryTemp":</strong><ul>
+        <li>Set country flag <em>"factionCountryBetrayal"</em> (5 days)</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.306.html">STH_klingon_mechanics_new.306</a> after 2 days</li>
+      <li>Set country flag <em>"klingon_houses_bribe_cooldown"</em> (900 days)</li>
+      <li>Set country flag <em>"klingon_houses_betray_country"</em> (30 days)</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li><strong>Target "factionCountryTemp":</strong><ul>
+          <li><strong>Opinion Level:</strong><ul>
+            <li>Who: Event Target:Klingon Empire</li>
+            <li>Level: at least neutral</li></ul></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 30</code></li>
+        <li><strong>Target "factionCountryTemp":</strong><ul>
+          <li>Is Honourable House: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Target "factionCountryTemp":</strong><ul>
+        <li>Set country flag <em>"factionCountryBetrayal"</em> (5 days)</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.307.html">STH_klingon_mechanics_new.307</a> after 2 days</li>
+      <li>Set country flag <em>"great_house_betrayal_cooldown"</em> (600 days)</li>
+      <li>Set country flag <em>"klingon_houses_betray_country"</em> (30 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.306.html">House Turns on the Empire</a> (<code>STH_klingon_mechanics_new.306</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.307.html">House Remains loyal</a> (<code>STH_klingon_mechanics_new.307</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>factionCountryBetrayal</code>, <code>great_house_betrayal_cooldown</code>, <code>klingon_houses_betray_country</code>, <code>klingon_houses_bribe_cooldown</code></p>
+
+<h2>Option 7 of 8: Transfer a fleet to this house.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.300.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"great_house_fleet_cooldown"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any relation where:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "factionCountryTemp":</strong><ul>
+  <li>Set country flag <em>"factionCountryTempfleet"</em> (1 days)</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.305.html">STH_klingon_mechanics_new.305</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.305.html">Fleet Transfer</a> (<code>STH_klingon_mechanics_new.305</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>factionCountryTempfleet</code></p>
+
+<h2>Option 8 of 8: Close channel.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.100.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"factionCountryTemp"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"factionCountryTemp"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.90.html"><code>STH_klingon_mechanics_new.90</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.305.html">Fleet Transfer</a> (<code>STH_klingon_mechanics_new.305</code>) - via option 5 "Back."</li>
+</ul>
+
+<h2>Triggers (5)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.301.html">Donation has been accepted</a> (<code>STH_klingon_mechanics_new.301</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.302.html">Donation has been rejected</a> (<code>STH_klingon_mechanics_new.302</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.305.html">Fleet Transfer</a> (<code>STH_klingon_mechanics_new.305</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.306.html">House Turns on the Empire</a> (<code>STH_klingon_mechanics_new.306</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.307.html">House Remains loyal</a> (<code>STH_klingon_mechanics_new.307</code>) - from option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 46 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.html">Planet Administration</a> (<code>STH_klingon_mechanics_new.101</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">The [Root.GetName]</a> (<code>STH_klingon_mechanics_new.100</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.90.html"><code>STH_klingon_mechanics_new.90</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.300.html">Incoming Message</a> (<code>STH_klingon_mechanics_new.300</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>factionCountryBetrayal</code>, <code>factionCountryTempBribe</code>, <code>factionCountryTempfleet</code>, <code>great_house_betrayal_cooldown</code>, <code>great_house_temp</code>, <code>houseSecondLeader</code>, <code>klingon_houses_betray_country</code>, <code>klingon_houses_bribe_cooldown</code>, <code>klingon_houses_bribe_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

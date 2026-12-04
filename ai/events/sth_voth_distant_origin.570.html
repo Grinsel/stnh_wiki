@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Cradle Already Held - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.570.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Cradle Already Held</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_voth_distant_origin.570</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.html">Events &gt; sth_voth_distant_origin</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.570">https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.570</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_voth_distant_origin</code> (faction: generic, category: misc, 41 events)</li>
+<li><strong>Title:</strong> The Cradle Already Held (text key <code>sth_voth_distant_origin.570.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_voth_origin</code> (<a href="https://www.stnewhorizons.org/pictures/voth_origin.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_voth_distant_origin_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The final meaning of the Distant Origin settles over the Ministry with unusual force. The cradle that might have sparked a distant crusade is already within Voth custody. Earth does not lie beyond the Great Journey. It lies beneath our stewardship already.</p>
+
+<p>What once seemed like a question of recovery now becomes a question of interpretation: whether this moment is to be marked as completion, sanctification, or disciplined study.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Voth Distant Origin Country: <strong>yes</strong></li>
+<li>Country flag <em>"sth_voth_already_held_cradle_resolved"</em> is set</li>
+<li>Country flag <em>"sth_voth_cradle_reclaimed"</em> is set</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Then the Great Journey has already reached its origin.</li>
+<li>Let the Ministry sanctify Earth as the recovered cradle.</li>
+<li>Study the cradle before declaring victory.</li>
+</ol>
+
+<h2>Option 1 of 3: Then the Great Journey has already reached its origin.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.570.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove country flag <em>"sth_voth_cradle_sanctified"</em></li>
+<li>Remove country flag <em>"sth_voth_cradle_study_mandate"</em></li>
+<li>Remove modifier <strong>"Already Holds the Cradle"</strong></li>
+<li>Remove modifier <strong>"Sanctified Cradle"</strong></li>
+<li>Remove modifier <strong>"Cradle Study Mandate"</strong></li>
+<li>Apply modifier <strong>"Already Holds the Cradle"</strong> for -1 days</li>
+<li>Gain Unity +150</li>
+</ul>
+
+<h2>Option 2 of 3: Let the Ministry sanctify Earth as the recovered cradle.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.570.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_voth_cradle_sanctified"</em></li>
+<li>Remove country flag <em>"sth_voth_cradle_study_mandate"</em></li>
+<li>Remove modifier <strong>"Already Holds the Cradle"</strong></li>
+<li>Remove modifier <strong>"Sanctified Cradle"</strong></li>
+<li>Remove modifier <strong>"Cradle Study Mandate"</strong></li>
+<li>Apply modifier <strong>"Already Holds the Cradle"</strong> for -1 days</li>
+<li>Gain Unity +200</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_cradle_sanctified</code></p>
+
+<h2>Option 3 of 3: Study the cradle before declaring victory.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.570.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_voth_cradle_study_mandate"</em></li>
+<li>Remove country flag <em>"sth_voth_cradle_sanctified"</em></li>
+<li>Remove modifier <strong>"Already Holds the Cradle"</strong></li>
+<li>Remove modifier <strong>"Sanctified Cradle"</strong></li>
+<li>Remove modifier <strong>"Cradle Study Mandate"</strong></li>
+<li>Apply modifier <strong>"Already Holds the Cradle"</strong> for -1 days</li>
+<li>Gain Society Research +300, Unity +100</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_cradle_study_mandate</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_voth_cradle_sanctified</code>, <code>sth_voth_cradle_study_mandate</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

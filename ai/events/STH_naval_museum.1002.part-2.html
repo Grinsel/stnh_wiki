@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Starfleet Historical Society (part 2 of 2) - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1002.part-2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Starfleet Historical Society (part 2 of 2)</h1>
+
+<p>Continuation of <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1002.html">Starfleet Historical Society</a>. Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1002.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1002.part-2.html">2</a></p>
+
+<h2>Option 21 of 24: Recommission Reliant-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1001.u</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_fed_light_cruiser_reliant"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Starfleet Historical Society</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_reliant_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_fed_light_cruiser_reliant
+    OR = {
+        AND = {
+            has_technology = tech_starfleet_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_starfleet_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_reliant_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Typhon Class Carrier</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_light_cruiser_reliant"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_fed_light_cruiser_reliant"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1001.html">STH_naval_museum.1001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1001.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1001</code>)</li>
+</ul>
+
+<h2>Option 22 of 24: Retire Reliant-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1001.v</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_fed_light_cruiser_reliant"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Typhon Class Carrier</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_fed_light_cruiser_reliant"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_fed_light_cruiser_reliant"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1001.html">STH_naval_museum.1001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1001.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_fed_light_cruiser_reliant</code></p>
+
+<h2>Option 23 of 24: Back.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1002.y</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">STH_naval_museum.1000</a></li>
+  <li>Remove country flag <em>"naval_museum_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">Naval Museum</a> (<code>STH_naval_museum.1000</code>)</li>
+</ul>
+
+<h2>Option 24 of 24: Goodbye.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1002.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"naval_museum_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">Naval Museum</a> (<code>STH_naval_museum.1000</code>) - via option 6 "Show Light Cruisers."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1002.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1002</code>) - via option 1 "Recommission Intrepid-Type.", option 2 "Retire Intrepid-Type.", option 3 "Recommission Bonaventure-Class.", option 4 "Retire Bonaventure-Class.", option 5 "Recommission Shepard-Class.", option 6 "Retire Shepard-Class.", option 7 "Recommission Kelvin-Class.", option 8 "Retire Kelvin-Class.", option 9 "Recommission Centaur-Class.", option 10 "Retire Centaur-Class.", option 11 "Recommission Curry-Class.", option 12 "Retire Curry-Class.", option 13 "Recommission Niagara-Class.", option 14 "Retire Niagara-Class.", option 15 "Recommission Steamrunner-Class.", option 16 "Retire Steamrunner-Class."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">Naval Museum</a> (<code>STH_naval_museum.1000</code>) - from option 23</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1001.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1001</code>) - from option 17, option 18, option 19, option 20, option 21, option 22</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1002.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1002</code>) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9, option 10, option 11, option 12, option 13, option 14, option 15, option 16</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.html">Naval Museum</a> (<code>STH_naval_museum.1000</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1002.html">Starfleet Historical Society</a> (<code>STH_naval_museum.1002</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>drydock_fed_light_cruiser_bonaventure</code>, <code>drydock_fed_light_cruiser_centaur</code>, <code>drydock_fed_light_cruiser_curry_type</code>, <code>drydock_fed_light_cruiser_intrepid_type</code>, <code>drydock_fed_light_cruiser_kelvin</code>, <code>drydock_fed_light_cruiser_niagara</code>, <code>drydock_fed_light_cruiser_parliament</code>, <code>drydock_fed_light_cruiser_reliant</code>, <code>drydock_fed_light_cruiser_saber</code>, <code>drydock_fed_light_cruiser_shepard</code>, <code>drydock_fed_light_cruiser_steamrunner</code>, <code>naval_museum_diplomacy_engaged</code></p>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1002.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1002.part-2.html">2</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Insidious Plot Uncovered - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/espionage.1081.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Insidious Plot Uncovered</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>espionage.1081</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/espionage.html">Events &gt; espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1081">https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1081</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>espionage</code> (faction: generic, category: misc, 33 events)</li>
+<li><strong>Title:</strong> Insidious Plot Uncovered (text key <code>espionage.1081.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_decryption</code> (<a href="https://www.stnewhorizons.org/pictures/decryption.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_espionage_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Our operatives in the [insidious_plot_spynetwork.GetName] have uncovered something unusual: credible hints that the [insidious_plot_country.GetName] are plotting to deceive us! We have no exact details of the apparent scheme yet, but it's said to involve manipulation of our existing relationships - undermining agreements of trust and our very way of life.</p>
+
+<p>Quite how this information came to be known by the [insidious_plot_spynetwork.GetSpeciesName] is unclear. Our own operatives' efforts to tail suspected [insidious_plot_spynetwork.GetAdj] intelligence operatives seem to have paid off, though. If this intelligence is genuine, the [insidious_plot_spynetwork.GetSpeciesName] may just have done the hard work of gathering it for us.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Unfriendly: <strong>yes</strong></li>
+  <li>Country flag <em>"insidious_plot_samecountry"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Our operatives in the [insidious_plot_spynetwork.GetName] have uncovered rumors that the [insidious_plot_country.GetName] are plotting to deceive us. We have no exact details of their apparent scheme yet, but it seems set to try and undermine us and our way of life.</p>
+
+<p>Quite how this information came to be known by the [insidious_plot_spynetwork.GetSpeciesName] is unclear. Our own operatives' efforts to tail suspected [insidious_plot_spynetwork.GetAdj] intelligence operatives seem to have paid off, though. If this intelligence is genuine, the [insidious_plot_spynetwork.GetSpeciesName] may just have done the hard work of gathering it for us.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Unfriendly:</li>
+<li><strong>Not:</strong> Country flag <em>"insidious_plot_samecountry"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Our operatives in the [insidious_plot_spynetwork.GetName] have uncovered credible rumors of a local plot against us. It seems their [insidious_plot_country.GetAdj] counterparts are somewhat careless about their own operational secrecy.</p>
+
+<p>We have no exact details for their apparent scheme yet, but it's said to involve a manipulation of our existing relationships - undermining agreements of trust and our very way of life.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"insidious_plot_samecountry"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "insidious plot country" exists</li>
+<li>Target "insidious plot spynetwork" exists</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Those fiends!</li>
+<li>Disconcerting.</li>
+</ol>
+
+<h2>Option 1 of 2: Those fiends!</h2>
+
+<p>Button text: Those fiends! (key <code>espionage.1081.a</code>)</p>
+
+<p>This button text is used if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Unfriendly: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Federation: <strong>yes</strong></li>
+  <li><strong>Target "insidious plot country":</strong><ul>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li><strong>The federation:</strong><ul>
+      <li>Is the same as The root scope -&gt; The federation</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The federation:</strong><ul>
+    <li>-30 Add Cohesion</li></ul></li></ul></li>
+<li>Apply opinion modifier <em>"opinion_smear_campaign_deceived"</em> towards Target "insidious plot country"</li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 6</code></li>
+  <li><code>min = 100</code></li>
+  <li><code>max = 500</code></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x8)</strong> if<ul>
+  <li>Has Ai Personality: Honorbound Warriors OR Has Ai Personality: Xenophobic Isolationists OR Has Ai Personality: Evangelising Zealots OR Has Ai Personality: Slaving Despots</li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Influence</li>
+    <li>Value: at least 10</li></ul></li>
+  <li>Has Ai Personality: Fanatic Befrienders OR Has Ai Personality: Spiritual Seekers OR Has Ai Personality: Hive Mind OR Has Ai Personality: Peaceful Traders</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Disconcerting.</h2>
+
+<p>Button text key: <code>DISCONCERTING</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The root scope:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Influence</li>
+    <li>Value: at least 10</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Has Ai Personality: Fanatic Befrienders</li>
+  <li>Has Ai Personality: Spiritual Seekers</li>
+  <li>Has Ai Personality: Hive Mind</li>
+  <li>Has Ai Personality: Peaceful Traders</li>
+  <li><strong>Target "insidious plot country":</strong><ul>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li><strong>The federation:</strong><ul>
+      <li>Is the same as The root scope -&gt; The federation</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The root scope:</strong><ul>
+  <li>Gain Influence -10</li>
+  <li>Apply opinion modifier <em>"opinion_smear_campaign_deceived"</em> towards Target "insidious plot country"</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Remove country flag <em>"insidious_plot_samecountry"</em></li>
+<li><strong>Target "insidious plot country":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1085.html">espionage.1085</a> after 1 days</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1080.html"><code>espionage.1080</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1085.html">Implicated in a Plot</a> (<code>espionage.1085</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/espionage.1080.html"><code>espionage.1080</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1081.html">Insidious Plot Uncovered</a> (<code>espionage.1081</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

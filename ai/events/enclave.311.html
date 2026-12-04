@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>enclave.311 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/enclave.311.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>enclave.311</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>enclave.311</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/enclave.html">Events &gt; enclave</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.311">https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.311</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>enclave</code> (faction: generic, category: misc, 68 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>overlord_enclaves_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>The leader exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Unassign leader</li></ul></li></ul></li>
+<li>Transfer ownership to: Target "salvager enclave country"</li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Ship size is <strong>Space Amoeba</strong> OR Ship size is <strong>Space Amoeba Mother</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>3:</strong></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>The source:</strong><ul>
+          <li>Has active modifier <strong>Amoeba Hunter</strong></li></ul></li></ul></li>
+      <li><strong>Target "salvager enclave country":</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.312.html">enclave.312</a> after 200 days</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Queue Actions:</strong><ul>
+  <li>Move To: Event Target:Salvager Enclave Starbase</li>
+  <li><strong>Wait:</strong><ul>
+    <li>+5 Duration</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Id: Salvager Scrap Fleet Effect</li>
+    <li><em>@from = true</em></li>
+    <li><strong>The root scope:</strong><ul>
+      <li>Destroy Fleet: This</li></ul></li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.360.html">enclave.360</a> after 120 days (random delay up to 40 days)</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.310.html">[salvager_enclave_country.GetName]</a> (<code>enclave.310</code>) - via option 2 "Scrap the [scrappable_fleet_1.GetName].", option 3 "Scrap the [scrappable_fleet_2.GetName].", option 4 "Scrap the [scrappable_fleet_3.GetName].", option 5 "Scrap the [scrappable_fleet_4.GetName]."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.312.html"><code>enclave.312</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.360.html">Reclaimed Bounty</a> (<code>enclave.360</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/enclave.300.html"><code>enclave.300</code></a>; this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/enclave.300.html"><code>enclave.300</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/enclave.310.html">[salvager_enclave_country.GetName]</a> (<code>enclave.310</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/enclave.311.html"><code>enclave.311</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

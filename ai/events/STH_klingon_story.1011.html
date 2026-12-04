@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Augmented Realities - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1011.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Augmented Realities</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_story.1011</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.html">Events &gt; STH_klingon_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.1011">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&amp;selectedEvent=STH_klingon_story.1011</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_story</code> (faction: klingon, category: story, 88 events)</li>
+<li><strong>Title:</strong> Augmented Realities (text key <code>STH_klingon_story.1011.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_qoNos</code> (<a href="https://www.stnewhorizons.org/pictures/qoNos.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>In the aftermath of the anger from the Human Augment virus that has rampaged across [Root.GetName] space, the [rebelHouseCountry.GetName] have declared open revolt, vowing to overthrow [Root.GetRulerTitle] [Root.GetRulerName].</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Every Pop Faction:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Faction: <strong>yes</strong></li>
+    <li>The leader exists</li>
+    <li><strong>The leader:</strong><ul>
+      <li>Is the same as The root scope -&gt; The leader</li></ul></li></ul></li>
+  <li>Remember this as target <em>"leaderHouse"</em></li>
+  <li>Get Faction Country Temp: <strong>yes</strong></li>
+  <li><strong>Target "factionCountryTemp":</strong><ul>
+    <li>Remember this as target <em>"leaderHouseCountry"</em></li></ul></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Is the same as Target "leaderHouseCountry"</li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 10</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 100</code></li>
+      <li><strong>Has Relation Flag:</strong><ul>
+        <li>Flag: HouseFeud</li>
+        <li>Who: Event Target:LeaderHouseCountry</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -5</code></li>
+      <li><strong>Has Relation Flag:</strong><ul>
+        <li>Flag: HouseAlliance</li>
+        <li>Who: Event Target:LeaderHouseCountry</li></ul></li></ul></li></ul></li>
+  <li>Remember this as target <em>"rebelHouseCountry"</em></li>
+  <li>Get Faction Country Temp: <strong>yes</strong></li></ul></li>
+<li><strong>Target "rebelHouseCountry":</strong><ul>
+  <li><strong>Add Casus Belli:</strong><ul>
+    <li>Type: Cb House Feud</li>
+    <li>Who: Event Target:LeaderHouseCountry</li>
+    <li><code>days = 360</code></li></ul></li>
+  <li><strong>Declare War:</strong><ul>
+    <li><strong>Target:</strong> event_target:leaderHouseCountry</li>
+    <li>Attacker War Goal: Wg House Feud</li></ul></li></ul></li>
+<li><strong>Every Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as Target "leaderHouseCountry"</li>
+      <li>Is the same as Target "rebelHouseCountry"</li></ul></li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 100</code></li>
+        <li><strong>Has Relation Flag:</strong><ul>
+          <li>Flag: HouseFeud</li>
+          <li>Who: Event Target:RebelHouseCountry</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 50</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Has Relation Flag:</strong><ul>
+            <li>Flag: HouseAlliance</li>
+            <li>Who: Event Target:RebelHouseCountry</li></ul></li></ul></li></ul></li>
+      <li>Join War: Event Target:RebelHouseCountry</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 100</code></li>
+        <li><strong>Has Relation Flag:</strong><ul>
+          <li>Flag: HouseFeud</li>
+          <li>Who: Event Target:LeaderHouseCountry</li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 50</code></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>Has Relation Flag:</strong><ul>
+            <li>Flag: HouseAlliance</li>
+            <li>Who: Event Target:LeaderHouseCountry</li></ul></li></ul></li></ul></li>
+      <li>Join War: Event Target:LeaderHouseCountry</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Traitors!</li>
+</ol>
+
+<h2>Option 1 of 1: Traitors!</h2>
+
+<p>Button text key: <code>STH_klingon_story.1011.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>[Root.GetName] stands divided with some of the Great Houses supporting [rebelHouseCountry.GetName], and others pledging their loyalty to [Root.GetRulerTitle] [Root.GetRulerName]. Civil War begins.</em> (key <code>STH_klingon_story.1011.a.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Great House Country: <strong>yes</strong></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same as Target "leaderHouseCountry"</li>
+        <li>Is the same as Target "rebelHouseCountry"</li></ul></li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>1:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>add = 100</code></li>
+          <li><strong>Has Relation Flag:</strong><ul>
+            <li>Flag: HouseFeud</li>
+            <li>Who: Event Target:RebelHouseCountry</li></ul></li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>add = 50</code></li>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>Has Relation Flag:</strong><ul>
+              <li>Flag: HouseAlliance</li>
+              <li>Who: Event Target:RebelHouseCountry</li></ul></li></ul></li></ul></li>
+        <li>Join War: Event Target:RebelHouseCountry</li></ul></li>
+      <li><strong>1:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>add = 100</code></li>
+          <li><strong>Has Relation Flag:</strong><ul>
+            <li>Flag: HouseFeud</li>
+            <li>Who: Event Target:LeaderHouseCountry</li></ul></li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>add = 50</code></li>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>Has Relation Flag:</strong><ul>
+              <li>Flag: HouseAlliance</li>
+              <li>Who: Event Target:LeaderHouseCountry</li></ul></li></ul></li></ul></li>
+        <li>Join War: Event Target:LeaderHouseCountry</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Join War: Event Target:LeaderHouseCountry</li></ul></li>
+<li><strong>Every Owned Ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Remember this as target <em>"cloneShipTempFleet"</em></li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Great House Country: <strong>yes</strong></li>
+      <li>Is at war with The root scope</li></ul></li>
+    <li>Remember this as target <em>"defectingHouse"</em></li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>15:</strong></li>
+    <li><strong>10:</strong><ul>
+      <li>Remember this as target <em>"cloneShipTemp"</em></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li>Name: [DefectingHouse.GetName] Militia</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: Target "defectingHouse"</li>
+          <li>Set Location: Event Target:CloneShipTempFleet</li>
+          <li>CloneShipEffect: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Target "cloneShipTemp":</strong><ul>
+        <li>Delete Ship: This</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1007.html">Augmented Realities</a> (<code>STH_klingon_story.1007</code>) - via option 1 "Understood."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 12 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1000.html">Incoming Transmission - Doctor Antaak</a> (<code>STH_klingon_story.1000</code>); this event is at depth 5.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1000.html">Incoming Transmission - Doctor Antaak</a> (<code>STH_klingon_story.1000</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1001.html">Incoming Transmission - Doctor Antaak</a> (<code>STH_klingon_story.1001</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1002.html"><code>STH_klingon_story.1002</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1003.html">Incoming Transmission - Doctor Antaak</a> (<code>STH_klingon_story.1003</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1005.html">Incoming Transmission - Doctor Antaak</a> (<code>STH_klingon_story.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1006.html">Incoming Transmission - Doctor Antaak</a> (<code>STH_klingon_story.1006</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1007.html">Augmented Realities</a> (<code>STH_klingon_story.1007</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1008.html">Augmented Realities</a> (<code>STH_klingon_story.1008</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1011.html">Augmented Realities</a> (<code>STH_klingon_story.1011</code>) &lt;- <strong>this event</strong></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1012.html">Augmented Realities</a> (<code>STH_klingon_story.1012</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1013.html">Augmented Realities</a> (<code>STH_klingon_story.1013</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_story.1010.html">Augmented Realities</a> (<code>STH_klingon_story.1010</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

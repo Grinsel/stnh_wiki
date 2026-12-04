@@ -2,9 +2,10 @@
 """Local test server for the AI mirror (update/ai/).
 
 Serves the repo root on 127.0.0.1 like the production Caddy (see /Caddyfile) does for the
-mirror: *.md as "text/markdown; charset=utf-8", *.txt as "text/plain; charset=utf-8", so a
-chatbot or browser pointed at http://127.0.0.1:<port>/ai/index.md decodes UTF-8 correctly.
-Python's plain "python -m http.server" sends text/markdown WITHOUT a charset.
+mirror: the mirror pages (*.html) as "text/html; charset=utf-8", llms.txt/robots.txt as
+"text/plain; charset=utf-8", so a chatbot or browser pointed at
+http://127.0.0.1:<port>/ai/index.html decodes UTF-8 correctly. For links that stay local, build
+with --base-url http://127.0.0.1:<port>/ (see update/ai/README.md).
 
 Usage:  python update/ai/serve_local.py [port]      (default port 8765; Ctrl+C stops it)
 
@@ -46,7 +47,7 @@ def main(argv):
     port = int(argv[1]) if len(argv) > 1 else DEFAULT_PORT
     handler = functools.partial(Handler, directory=str(REPO_ROOT))
     with ThreadingHTTPServer(("127.0.0.1", port), handler) as httpd:
-        print(f"Serving {REPO_ROOT} at http://127.0.0.1:{port}/ai/index.md (Ctrl+C to stop)")
+        print(f"Serving {REPO_ROOT} at http://127.0.0.1:{port}/ai/index.html (Ctrl+C to stop)")
         try:
             httpd.serve_forever()
         except KeyboardInterrupt:

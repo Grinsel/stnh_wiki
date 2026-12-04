@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Hiding in Vivid Sight - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/espionage.1030.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Hiding in Vivid Sight</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>espionage.1030</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/espionage.html">Events &gt; espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1030">https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1030</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>espionage</code> (faction: generic, category: misc, 33 events)</li>
+<li><strong>Title:</strong> Hiding in Vivid Sight (text key <code>espionage.1030.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_espionage_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Some of the operatives we control in the [vividsight_country.GetName] are beginning to draw unusual amounts of attention; they are regarded as somehow... attractive?</p>
+
+<p>We have no reason to believe their cover identities are in jeopardy, but their growing notoriety and influence put strain on the deniability of our Spy Network.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>Not:</strong> Country flag <em>"vividsight_recent"</em> is set</li>
+<li>Is a Gestalt Consciousness</li>
+<li>Has Spynetwork: <strong>yes</strong></li>
+<li><strong>Any Spynetwork:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is the same as The root scope</li></ul></li>
+  <li>Is Spynetwork Level: more than 0</li>
+  <li><strong>Target:</strong><ul>
+    <li>Country type is <strong>Fail text</strong></li>
+    <li>Is not a Gestalt Consciousness</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random spy network:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as The root scope</li></ul></li>
+    <li>Is Spynetwork Level: more than 0</li>
+    <li><strong>Target:</strong><ul>
+      <li>Country type is <strong>Fail text</strong></li>
+      <li>Is not a Gestalt Consciousness</li></ul></li></ul></li>
+  <li><strong>Target:</strong><ul>
+    <li>Remember this as target <em>"vividsight_country"</em></li></ul></li></ul></li>
+<li>Set country flag <em>"vividsight_recent"</em> (28800 days)</li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>1:</strong><ul>
+    <li>Set country flag <em>"vividsight_10yr"</em></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li>Set country flag <em>"vividsight_9yr"</em></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li>Set country flag <em>"vividsight_7yr"</em></li></ul></li>
+  <li><strong>2:</strong><ul>
+    <li>Set country flag <em>"vividsight_4yr"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>This could be advantageous, if managed well.</li>
+<li>This will not do. Arrange for 'adjustments'.</li>
+</ol>
+
+<h2>Option 1 of 2: This could be advantageous, if managed well.</h2>
+
+<p>Button text key: <code>espionage.1030.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random spy network:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as The root scope</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "vividsight country"</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Country flag <em>"vividsight_10yr"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>-5 Add Spy Network Level</li>
+    <li>Apply modifier <strong>"Influential Operatives"</strong> for 3460 days</li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Country flag <em>"vividsight_9yr"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>-5 Add Spy Network Level</li>
+    <li>Apply modifier <strong>"Influential Operatives"</strong> for 3210 days</li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Country flag <em>"vividsight_7yr"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>-5 Add Spy Network Level</li>
+    <li>Apply modifier <strong>"Influential Operatives"</strong> for 2490 days</li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>-5 Add Spy Network Level</li>
+    <li>Apply modifier <strong>"Influential Operatives"</strong> for 1480 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h2>Option 2 of 2: This will not do. Arrange for 'adjustments'.</h2>
+
+<p>Button text: This will not do. Arrange for 'adjustments'. (key <code>espionage.1030.b.hive</code>)</p>
+
+<p>This button text is used if:</p>
+
+<ul>
+<li>Has authority type <strong>Hive Mind</strong></li>
+</ul>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 600</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The root scope:</strong><ul>
+  <li>Large Fixed Energy Cost: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 3</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.2.html"><code>espionage.2</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/espionage.2.html"><code>espionage.2</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/espionage.1030.html">Hiding in Vivid Sight</a> (<code>espionage.1030</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>vividsight_10yr</code>, <code>vividsight_4yr</code>, <code>vividsight_7yr</code>, <code>vividsight_9yr</code>, <code>vividsight_recent</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

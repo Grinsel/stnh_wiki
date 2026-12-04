@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Station in Danger - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_militaryship.141.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Station in Danger</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_militaryship.141</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.html">Events &gt; STH_militaryship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.141">https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.141</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_militaryship</code> (faction: generic, category: misc, 92 events)</li>
+<li><strong>Title:</strong> Station in Danger (text key <code>STH_militaryship.131.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_satellite_in_orbit</code> (<a href="https://www.stnewhorizons.org/pictures/satellite_in_orbit.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_military_ship_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName] we have received a distress call from one of our research outposts which has been working on breakthrough technologies. It appears there has been a reactor accident and the station is in danger of exploding, destroying the research and the crew of 200. We must send a ship to investigate and stabilize the situation and save the research.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship size is <strong>Research Station</strong></li></ul></li>
+  <li>Remember this as target <em>"research_target_2"</em></li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Send a ship.</li>
+<li>Send in a Heroic Leader.</li>
+<li>Send in one of our best engineers.</li>
+<li>Send the Tal Shiar.</li>
+<li>Abandon the Research Station.</li>
+</ol>
+
+<h2>Option 1 of 5: Send a ship.</h2>
+
+<p>Button text key: <code>STH_militaryship.131.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Massive Fixed Influence Reward: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Research station distress call</li>
+  <li>Location: Event Target:Research Target 2</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h2>Option 2 of 5: Send in a Heroic Leader.</h2>
+
+<p>Button text key: <code>STH_militaryship.131.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Heroic Leader: OR Has trait <strong>Hero</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Massive Fixed Influence Reward: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Research station distress call</li>
+  <li>Location: Event Target:Research Target 2</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Research station distress call</li>
+  <li>Location: Event Target:Research Target 2</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h2>Option 3 of 5: Send in one of our best engineers.</h2>
+
+<p>Button text key: <code>STH_militaryship.131.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Has trait <strong>Heroic Engineer</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Massive Fixed Influence Reward: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Research station distress call</li>
+  <li>Location: Event Target:Research Target 2</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h2>Option 4 of 5: Send the Tal Shiar.</h2>
+
+<p>Button text key: <code>STH_militaryship.131.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Has trait <strong>Tal Shiar Operative</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Massive Fixed Influence Reward: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Research station distress call</li>
+  <li>Location: Event Target:Research Target 2</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h2>Option 5 of 5: Abandon the Research Station.</h2>
+
+<p>Button text key: <code>STH_militaryship.131.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.132.html">STH_militaryship.132</a> after 4 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.132.html">Station Abandoned</a> (<code>STH_militaryship.132</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.130.html"><code>STH_militaryship.130</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.132.html">Station Abandoned</a> (<code>STH_militaryship.132</code>) - from option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 16 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.100.html"><code>STH_militaryship.100</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.100.html"><code>STH_militaryship.100</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.130.html"><code>STH_militaryship.130</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.141.html">Station in Danger</a> (<code>STH_militaryship.141</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

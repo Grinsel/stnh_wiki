@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Klingon High Council - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Klingon High Council</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics.1013</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.html">Events &gt; STH_klingon_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1013">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1013</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics</code> (faction: klingon, category: misc, 58 events)</li>
+<li><strong>Title:</strong> Klingon High Council (text key <code>STH_klingon_mechanics.1012.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [Root.GetName] is strengthened by our houses working together. You have my gratitude for naming me as your successor, [Root.GetRulerName].</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has valid civic: <strong>Great Houses</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Get Faction Country Temp: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Qapla'.</li>
+</ol>
+
+<h2>Option 1 of 1: Qapla'.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1012.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Assign leader: The source -&gt; The leader</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Target "faction country temp" exists</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Has Relation Flag:</strong><ul>
+          <li>Flag: HouseFeud</li>
+          <li>Who: Event Target:Faction Country Temp</li></ul></li></ul></li></ul></li>
+    <li>Add Medium House Loyalty: <strong>yes</strong></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Target "faction country temp" exists</li>
+      <li><strong>Has Relation Flag:</strong><ul>
+        <li>Flag: HouseFeud</li>
+        <li>Who: Event Target:Faction Country Temp</li></ul></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>25:</strong></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_low"</em> towards Target "faction country temp"</li>
+          <li>Add Small House Disloyalty: <strong>yes</strong></li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_med"</em> towards Target "faction country temp"</li></ul></li>
+        <li><strong>25:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_unfairly_favoured_high"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Target "faction country temp" exists</li>
+      <li><strong>Has Relation Flag:</strong><ul>
+        <li>Flag: HouseAlliance</li>
+        <li>Who: Event Target:Faction Country Temp</li></ul></li></ul></li>
+    <li>Add Small House Loyalty: <strong>yes</strong></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>60:</strong></li>
+        <li><strong>40:</strong><ul>
+          <li>Apply opinion modifier <em>"opinion_house_loyalty"</em> towards Target "faction country temp"</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1011.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1011</code>) - via option 4 "Nominate [greatHouse1.GetName].", option 5 "Nominate [greatHouse2.GetName].", option 6 "Nominate [greatHouse3.GetName]."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1600</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1011.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1011</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1013</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

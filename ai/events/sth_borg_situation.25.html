@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Planetary Populace Assimilation - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_borg_situation.25.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Planetary Populace Assimilation</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_borg_situation.25</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-situation.html">Events &gt; sth_borg_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_borg_situation&amp;selectedEvent=sth_borg_situation.25">https://www.stnewhorizons.org/events.html?namespace=sth_borg_situation&amp;selectedEvent=sth_borg_situation.25</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_borg_situation</code> (faction: borg, category: misc, 15 events)</li>
+<li><strong>Title:</strong> Planetary Populace Assimilation (text key <code>sth_borg_situation.25.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>target</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgAssimilation1</code> (<a href="https://www.stnewhorizons.org/pictures/borgAssimilation1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Assimilation protocol modified, resources focused to prioritise the assimilation of the population of targeted planet.</p>
+
+<p>Input planet for assimilation drive to increase conversion to drone units.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is an Assimilator empire</li></ul></li>
+<li>Current Situation Approach: Assimilate Targeted Planet populace.</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li>Has trait <strong>Partially Assimilated</strong></li></ul></li>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li><strong>None of these:</strong><ul>
+            <li>Has trait <strong>Partially Assimilated</strong></li>
+            <li>Has trait <strong>Assimilated</strong></li>
+            <li>Has trait <strong>Holographic Lifeform</strong></li></ul></li>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The species:</strong><ul>
+              <li>Species flag <em>"non_corporeal"</em> is set</li></ul></li></ul></li>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The species:</strong><ul>
+              <li>Species flag <em>"fluidic_upkeep"</em> is set</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li>Remember this as target <em>"borg_assimilation_target_1"</em></li></ul></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li>Has trait <strong>Partially Assimilated</strong></li></ul></li>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li><strong>None of these:</strong><ul>
+            <li>Has trait <strong>Partially Assimilated</strong></li>
+            <li>Has trait <strong>Assimilated</strong></li>
+            <li>Has trait <strong>Holographic Lifeform</strong></li></ul></li>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The species:</strong><ul>
+              <li>Species flag <em>"non_corporeal"</em> is set</li></ul></li></ul></li>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The species:</strong><ul>
+              <li>Species flag <em>"fluidic_upkeep"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>Not:</strong> Is the same as Target "borg assimilation target 1"</li></ul></li>
+    <li>Remember this as target <em>"borg_assimilation_target_2"</em></li></ul></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li>Has trait <strong>Partially Assimilated</strong></li></ul></li>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li><strong>None of these:</strong><ul>
+            <li>Has trait <strong>Partially Assimilated</strong></li>
+            <li>Has trait <strong>Assimilated</strong></li>
+            <li>Has trait <strong>Holographic Lifeform</strong></li></ul></li>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The species:</strong><ul>
+              <li>Species flag <em>"non_corporeal"</em> is set</li></ul></li></ul></li>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The species:</strong><ul>
+              <li>Species flag <em>"fluidic_upkeep"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same as Target "borg assimilation target 1"</li>
+        <li>Is the same as Target "borg assimilation target 2"</li></ul></li></ul></li>
+    <li>Remember this as target <em>"borg_assimilation_target_3"</em></li></ul></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li>
+      <li><strong>Any one of:</strong><ul>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li>Has trait <strong>Partially Assimilated</strong></li></ul></li>
+        <li><strong>Any Owned Pop Group:</strong><ul>
+          <li><strong>None of these:</strong><ul>
+            <li>Has trait <strong>Partially Assimilated</strong></li>
+            <li>Has trait <strong>Assimilated</strong></li>
+            <li>Has trait <strong>Holographic Lifeform</strong></li></ul></li>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The species:</strong><ul>
+              <li>Species flag <em>"non_corporeal"</em> is set</li></ul></li></ul></li>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The species:</strong><ul>
+              <li>Species flag <em>"fluidic_upkeep"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same as Target "borg assimilation target 1"</li>
+        <li>Is the same as Target "borg assimilation target 2"</li>
+        <li>Is the same as Target "borg assimilation target 3"</li></ul></li></ul></li>
+    <li>Remember this as target <em>"borg_assimilation_target_4"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>[borg_assimilation_target_1.GetName].</li>
+<li>[borg_assimilation_target_2.GetName].</li>
+<li>[borg_assimilation_target_3.GetName].</li>
+<li>[borg_assimilation_target_4.GetName].</li>
+<li>Resume Standard Protocols.</li>
+<li>Cancel Drive.</li>
+</ol>
+
+<h2>Option 1 of 6: [borg_assimilation_target_1.GetName].</h2>
+
+<p>Button text key: <code>sth_borg_situation.25.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Target "borg assimilation target 1" exists</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Borg Assimilation Target Planet Situation</li></ul></li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Remove planet flag <em>"borg_assimilation_target_planet_situation"</em></li></ul></li></ul></li>
+  <li><strong>Target "borg assimilation target 1":</strong><ul>
+    <li>Set Carrier Flag: Borg Assimilation Target Planet Situation</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 6: [borg_assimilation_target_2.GetName].</h2>
+
+<p>Button text key: <code>sth_borg_situation.25.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Target "borg assimilation target 2" exists</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Borg Assimilation Target Planet Situation</li></ul></li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Remove planet flag <em>"borg_assimilation_target_planet_situation"</em></li></ul></li></ul></li>
+  <li><strong>Target "borg assimilation target 2":</strong><ul>
+    <li>Set Carrier Flag: Borg Assimilation Target Planet Situation</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 6: [borg_assimilation_target_3.GetName].</h2>
+
+<p>Button text key: <code>sth_borg_situation.25.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Target "borg assimilation target 3" exists</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Borg Assimilation Target Planet Situation</li></ul></li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Remove planet flag <em>"borg_assimilation_target_planet_situation"</em></li></ul></li></ul></li>
+  <li><strong>Target "borg assimilation target 3":</strong><ul>
+    <li>Set Carrier Flag: Borg Assimilation Target Planet Situation</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 6: [borg_assimilation_target_4.GetName].</h2>
+
+<p>Button text key: <code>sth_borg_situation.25.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Target "borg assimilation target 4" exists</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Borg Assimilation Target Planet Situation</li></ul></li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Remove planet flag <em>"borg_assimilation_target_planet_situation"</em></li></ul></li></ul></li>
+  <li><strong>Target "borg assimilation target 4":</strong><ul>
+    <li>Set Carrier Flag: Borg Assimilation Target Planet Situation</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 6: Resume Standard Protocols.</h2>
+
+<p>Button text key: <code>sth_borg_situation.25.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Borg Assimilation Target Planet Situation</li></ul></li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Remove planet flag <em>"borg_assimilation_target_planet_situation"</em></li></ul></li></ul></li></ul></li>
+<li>Set Situation Approach: Resistance is Futile</li>
+</ul>
+
+<h2>Option 6 of 6: Cancel Drive.</h2>
+
+<p>Button text key: <code>sth_borg_situation.25.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For every owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Borg Assimilation Target Planet Situation</li></ul></li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Remove planet flag <em>"borg_assimilation_target_planet_situation"</em></li></ul></li></ul></li></ul></li>
+<li>Set Situation Approach: Resistance is Futile</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

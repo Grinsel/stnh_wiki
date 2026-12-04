@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Mine diffused! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.657.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Mine diffused!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_romulan_story.657</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-romulan-story.html">Events &gt; STH_romulan_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&amp;selectedEvent=STH_romulan_story.657">https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&amp;selectedEvent=STH_romulan_story.657</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_romulan_story</code> (faction: romulan, category: story, 33 events)</li>
+<li><strong>Title:</strong> Mine diffused! (text key <code>STH_romulan_story.657.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanStarfleet</code> (<a href="https://www.stnewhorizons.org/pictures/romulan_starfleet_standoff.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_romulan_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The mine gives a final beep before going dark and powering down, the captain has successfully diffused the mine and freed it from the hull, with the immediate danger over, the Captain looks out across space to see the Romulan Warbird shimmer out of view.</p>
+
+<p>It is clear that the Romulan Star Empire will be an ongoing threat.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The mine gives a final beep before going dark and powering down, the captain has successfully diffused the mine and freed it from the hull, with the immediate danger over, the Captain looks out across space to see the alien ship shimmer out of view.</p>
+
+<p>It is clear that we have an enemy out there who wishes to see us come to harm.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>A huge relief.</li>
+</ol>
+
+<h2>Option 1 of 1: A huge relief.</h2>
+
+<p>Button text key: <code>STH_romulan_story.657.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The fleet:</strong><ul>
+  <li>Set Event Locked: <strong>no</strong></li></ul></li>
+<li><strong>The leader:</strong><ul>
+  <li>+50 Add Experience</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Small Scaling Unity Reward: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has Established Contact: Event Target:Romulan Star Empire</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "romulan star empire"</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.656.html">Minefield</a> (<code>STH_romulan_story.656</code>) - via option 1 "Attempt to diffuse the mine."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.650.html">External threats to the Empire</a> (<code>STH_romulan_story.650</code>); this event is at depth 5.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.650.html">External threats to the Empire</a> (<code>STH_romulan_story.650</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.651.html">Mysterious signal detected</a> (<code>STH_romulan_story.651</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.652.html">Minefield</a> (<code>STH_romulan_story.652</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.653.html">Minefield</a> (<code>STH_romulan_story.653</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.654.html">Enemy caught in minefield</a> (<code>STH_romulan_story.654</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.655.html">Enemy caught in minefield</a> (<code>STH_romulan_story.655</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.656.html">Minefield</a> (<code>STH_romulan_story.656</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.657.html">Mine diffused!</a> (<code>STH_romulan_story.657</code>) &lt;- <strong>this event</strong></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.658.html">Mine explodes!</a> (<code>STH_romulan_story.658</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.659.html">Mine explodes destroying the ship</a> (<code>STH_romulan_story.659</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

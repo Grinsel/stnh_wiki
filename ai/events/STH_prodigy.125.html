@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A message of Peace from Solum - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_prodigy.125.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A message of Peace from Solum</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_prodigy.125</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.html">Events &gt; STH_prodigy</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.125">https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.125</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_prodigy</code> (faction: generic, category: story, 89 events)</li>
+<li><strong>Title:</strong> A message of Peace from Solum (text key <code>STH_prodigy.125.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_prodigy_wormhole</code> (<a href="https://www.stnewhorizons.org/pictures/prodigy_wormhole.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_prodigy_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As the preverbal dust settles in the aftermath of the Diviners attack on our fleets, a message comes in from Solum, it appears our Captain's message of peace has, for now, reached calmer ears. The Order appears to be content to leave us in peace for the moment.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.126.html">STH_prodigy.126</a> after 4 days</li>
+<li>Set country flag <em>"fallen_empire_target"</em> (600 days)</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"vau_nakat_order"</em> is set</li>
+    <li>Is a Fallen Empire</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"vau_nakat_order"</em> is set</li></ul></li>
+    <li>Stnh Make Awakened Giant: <strong>yes</strong></li>
+    <li>Gain Minerals +20000, Energy Credits +5000, Influence +1000</li>
+    <li>Apply opinion modifier <em>"opinion_refused_fallen_empire_demand"</em> towards Target "prodigy target country"</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.13.html">fallen_empires.13</a></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>For any country where:</strong><ul>
+        <li>Is a normal country</li>
+        <li>Relative power: [{"who":"root"},{"category":"fleet"},{"value":{"&gt;=":"superior"}}]</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.13.html">fallen_empires.13</a></li></ul></li>
+    <li><strong>Add Casus Belli:</strong><ul>
+      <li>Type: Cb Fe Punishment</li>
+      <li>Who: Event Target:Prodigy Target Country</li>
+      <li><code>days = 600</code></li></ul></li>
+    <li><strong>For every country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is a normal country OR Country type is <strong>Unaffected Race</strong> OR Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+        <li><strong>Not:</strong> Has communications with The root scope</li></ul></li>
+      <li>Establish Communications No Message: Root</li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Remember this as target <em>"contact_empire"</em></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/action.1.html">action.1</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/action.1.html">First Contact</a> (<code>action.1</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/fallen_empires.13.html">OK</a> (<code>fallen_empires.13</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.126.html"><code>STH_prodigy.126</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fallen_empire_target</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.120.html"><code>STH_prodigy.120</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/action.1.html">First Contact</a> (<code>action.1</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/fallen_empires.13.html">OK</a> (<code>fallen_empires.13</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.126.html"><code>STH_prodigy.126</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 58 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/action.1.html">First Contact</a> (<code>action.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.125.html">A message of Peace from Solum</a> (<code>STH_prodigy.125</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fallen_empire_target</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

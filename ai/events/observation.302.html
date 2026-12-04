@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Raid on Smugglers - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/observation.302.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Raid on Smugglers</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>observation.302</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/observation.html">Events &gt; observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.302">https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.302</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>observation</code> (faction: generic, category: misc, 105 events)</li>
+<li><strong>Title:</strong> Raid on Smugglers (text key <code>observation.302.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROMFROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_ground_combat</code> (<a href="https://www.stnewhorizons.org/pictures/ground_combat.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>observation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>In a lightning raid, our ground forces stormed the smuggler outpost on [pre_ftl_planet.GetName]. After a brief firefight, the surviving criminals were arrested and transported into orbit. The empty building was then vaporized by demolition charges.</p>
+
+<p>Cultural contamination is believed to have been minimal, and our forces also confiscated a large amount of illegal contraband. The profits from this seizure have been added to our treasury.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>FROMFROM:</strong><ul>
+  <li>Remove planet flag <em>"smuggler_outpost_planet"</em></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Random Situation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Situation Type: Technological Progression</li></ul></li>
+      <li>Remove Situation Flag: Has Ongoing Observation Event Chain</li></ul></li>
+    <li><strong>The capital planet -&gt; Observation Outpost:</strong><ul>
+      <li>Set Event Locked: <strong>no</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>A significant victory.</li>
+</ol>
+
+<h2>Option 1 of 1: A significant victory.</h2>
+
+<p>Button text key: <code>observation.302.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li><code>value = 12</code></li>
+    <li><code>min = 150</code></li>
+    <li><code>max = 2000</code></li></ul></li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Minerals</li>
+    <li><code>value = 12</code></li>
+    <li><code>min = 150</code></li>
+    <li><code>max = 2000</code></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

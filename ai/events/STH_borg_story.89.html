@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The flight of the Phoenix - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.89.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The flight of the Phoenix</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.89</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.89">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.89</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> The flight of the Phoenix (text key <code>STH_borg_story.89.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_phoenix_1</code> (<a href="https://www.stnewhorizons.org/pictures/phoenix_1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description (6 variants)</h2>
+
+<p>The event text has 6 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 6</h2>
+
+<p>The decision to maintain the cover story appears to have worked for now, as Zefram Cochrane sits somewhat skeptically in the pilot seat of the Warp Ship. The countdown clock starts up as the heavy blast doors open up exposing the Warp Ship to the cool sunlight of the April morning. The ignition sequence is started and the massive rockets attached to the former missile propels the Phoenix into the sky on its date with history.</p>
+
+<h2>Description variant 2 of 6</h2>
+
+<p>As feared Cochrane did not believe the words from the Captain and fearing an attempt on his life fled the small settlement in the early hours of the morning leaving the team without the historical figure on the eve of humanities most important achievement. The Captain cannot let this interfere with the mission opting to lead the mission personally. There is no doubt the loss of Cochrane will prove a massive blow to the success of the mission, but the launch must proceed.</p>
+
+<h2>Description variant 3 of 6</h2>
+
+<p>As feared Cochrane did not believe the words from the Commander and fearing an attempt on his life fled the small settlement in the early hours of the morning leaving the team without the historical figure on the eve of humanities most important achievement. The Commander cannot let this interfere with the mission opting to lead the mission personally. There is no doubt the loss of Cochrane will prove a massive blow to the success of the mission, but the launch must proceed.</p>
+
+<h2>Description variant 4 of 6</h2>
+
+<p>Cochrane sits in the pilot's chair in the small cramped cockpit of the Phoenix wondering whether it was the hangover or the shock of discovering the truth about these strange folks on this 'Star Trek'. However, Cochrane knew that his life's work was invested in getting the Phoenix into space, whether it was for the sake of history as these space men claim or for his own personal advancement he could not be sure, but here he is strapped into his ship ready to launch.</p>
+
+<h2>Description variant 5 of 6</h2>
+
+<p>It is easy to forget that many conditions of the past have been eliminated by modern medicine and whether it was the untreated conditions or the psychological traumas inflicted on the people who lived through World War III, but the truth of the undertaken was too much for Cochrane who fled the settlement overnight.</p>
+
+<p>Leaving the crew with the unenviable task of completing the mission without the doctor.</p>
+
+<h2>Description variant 6 of 6</h2>
+
+<p>With the great Zefram Cochrane dead, humanities hopes rest on the three man crew ready to take the Warp ship on its historic mission. Whilst warp field mechanics were a basic requirement for any officer graduating from the academy, there is nothing like having the understanding of a ship built by your own hands.The Phoenix a collection of assembled pieces and scavenged parts held together by the genius of Cochrane and his assistant Lily Sloane. However there is a mission to complete and the future of humanity at stake.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Time to make history.</li>
+<li>Launch the Phoenix.</li>
+</ol>
+
+<h2>Option 1 of 2: Time to make history.</h2>
+
+<p>Button text key: <code>STH_borg_story.89.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"first_contact_commander_lie_good"</em> is set OR Country flag <em>"first_contact_captain_reveal_good"</em> is set OR Country flag <em>"first_contact_commander_reveal_good"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"first_contact_cochrane_dead"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.90.html">STH_borg_story.90</a></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>80:</strong><ul>
+      <li>Set country flag <em>"first_contact_phoneix_good"</em></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Set country flag <em>"first_contact_phoneix_bad"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.90.html">The flight of the Phoenix</a> (<code>STH_borg_story.90</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>first_contact_phoneix_bad</code>, <code>first_contact_phoneix_good</code></p>
+
+<h2>Option 2 of 2: Launch the Phoenix.</h2>
+
+<p>Button text key: <code>STH_borg_story.89.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.90.html">STH_borg_story.90</a></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"first_contact_commander_lie_bad"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>70:</strong><ul>
+        <li>Set country flag <em>"first_contact_phoneix_good"</em></li></ul></li>
+      <li><strong>30:</strong><ul>
+        <li>Set country flag <em>"first_contact_phoneix_bad"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Set country flag <em>"first_contact_phoneix_bad"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.90.html">The flight of the Phoenix</a> (<code>STH_borg_story.90</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>first_contact_phoneix_bad</code>, <code>first_contact_phoneix_good</code></p>
+
+<h2>Triggered By (5)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.84.html">The Interplexing Beacon destroyed</a> (<code>STH_borg_story.84</code>) - via option 1 "Assimilate This!"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.85.html">The Interplexing Beacon destroyed but ship takes damage</a> (<code>STH_borg_story.85</code>) - via option 1 "The ship takes damage."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.86.html">Starship destroyed</a> (<code>STH_borg_story.86</code>) - via option 1 "The Phoenix is on its own."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.87.html">The Interplexing Beacon destroyed</a> (<code>STH_borg_story.87</code>) - via option 1 "Assimilate This!"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.88.html">Unable to destroy the beacon</a> (<code>STH_borg_story.88</code>) - via option 1 "Retreat."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.90.html">The flight of the Phoenix</a> (<code>STH_borg_story.90</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 43 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>); this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.73.html">They went back and assimilated Earth</a> (<code>STH_borg_story.73</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.112.html">Borg Invasion successful</a> (<code>STH_borg_story.112</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.107.html">First Contact Failed</a> (<code>STH_borg_story.107</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.102.html"><code>STH_borg_story.102</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.95.html">This far, no further!</a> (<code>STH_borg_story.95</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.91.html">Warp speed achieved</a> (<code>STH_borg_story.91</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.90.html">The flight of the Phoenix</a> (<code>STH_borg_story.90</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.89.html">The flight of the Phoenix</a> (<code>STH_borg_story.89</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>first_contact_phoneix_bad</code>, <code>first_contact_phoneix_good</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

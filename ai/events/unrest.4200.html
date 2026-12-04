@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Unrest: Revolt on [Root.Target.GetName]! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/unrest.4200.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Unrest: Revolt on [Root.Target.GetName]!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>unrest.4200</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/unrest.html">Events &gt; unrest</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=unrest&amp;selectedEvent=unrest.4200">https://www.stnewhorizons.org/events.html?namespace=unrest&amp;selectedEvent=unrest.4200</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>unrest</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> Unrest: Revolt on [Root.Target.GetName]! (text key <code>unrest.4200.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>root.target</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_surrender</code> (<a href="https://www.stnewhorizons.org/pictures/surrender.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>unrest_events.txt</code></li>
+</ul>
+
+<h2>Description (10 variants)</h2>
+
+<p>The event text has 10 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 10</h2>
+
+<p>The populace on [Target.GetName] are rebelling! They have cast off our rule and now style themselves the [rebel_empire.GetName]. We can only hope this instability does not spread further...</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a regular empire</li></ul></li>
+<li><strong>Not:</strong> Target "new owner empire" exists</li>
+<li><strong>Not:</strong> Has Situation Flag: Slave Revolt</li>
+</ul>
+
+<h2>Description variant 2 of 10</h2>
+
+<p>[Target.GetName] has been seized by revanchist elements! They have cast off our rule and united with the [new_owner_empire.GetName].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a regular empire</li></ul></li>
+<li>Target "new owner empire" exists</li>
+<li><strong>Not:</strong> Has Situation Flag: Slave Revolt</li>
+</ul>
+
+<h2>Description variant 3 of 10</h2>
+
+<p>The unthinkable has happened. The slave population on [Root.Target.GetName] has united and risen in open, armed revolt against the local leadership. The situation escalated quickly, as rebel forces struck against and disabled several key targets simultaneously. Our forces have been routed and our last loyal subjects executed mercilessly by the slave rebels, who have now declared independence. It is a dark day in the history of [Root.GetSpeciesName]kind.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a regular empire</li></ul></li>
+<li><strong>Not:</strong> Target "new owner empire" exists</li>
+<li>Has Situation Flag: Slave Revolt</li>
+</ul>
+
+<h2>Description variant 4 of 10</h2>
+
+<p>The unthinkable has happened. The slave population on [Root.Target.GetName] has united and risen in open, armed revolt against the local leadership. The situation escalated quickly, as rebel forces struck against and disabled several key targets simultaneously. Our forces have been routed and our last loyal subjects executed mercilessly by the slave rebels, who have thrown themselves at the mercy of the [new_owner_empire.GetName]. It is a dark day in the history of [Root.GetSpeciesName]kind.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a regular empire</li></ul></li>
+<li>Target "new owner empire" exists</li>
+<li>Has Situation Flag: Slave Revolt</li>
+</ul>
+
+<h2>Description variant 5 of 10</h2>
+
+<p>Deviant elements on [Target.GetName] have seized the [Target.GetPlanetMoon] from us! They have isolated their thoughts and formed a new, independent Hive Mind, which is now calling itself the [rebel_empire.GetName]. We can only hope this perversion does not spread further through our synapses...</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Hive Mind</li></ul></li>
+<li><strong>Not:</strong> Target "new owner empire" exists</li>
+<li><strong>Target "rebel empire":</strong><ul>
+  <li>Is a Hive Mind</li></ul></li>
+</ul>
+
+<h2>Description variant 6 of 10</h2>
+
+<p>Unaligned elements on [Target.GetName] have seized the [Target.GetPlanetMoon] from us! They have cast out our synapses and drones, and declared themselves the [rebel_empire.GetName]. We can only wonder at this dangerous display of independent thought.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Hive Mind</li></ul></li>
+<li><strong>Not:</strong> Target "new owner empire" exists</li>
+<li><strong>Target "rebel empire":</strong><ul>
+  <li>Is not a Hive Mind</li></ul></li>
+</ul>
+
+<h2>Description variant 7 of 10</h2>
+
+<p>Unaligned elements on [Target.GetName] have seized the [Target.GetPlanetMoon] from us! They have isolated themselves from our thoughts and sought union with the [new_owner_empire.GetName].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Hive Mind</li></ul></li>
+<li>Target "new owner empire" exists</li>
+</ul>
+
+<h2>Description variant 8 of 10</h2>
+
+<p>Rebellious elements on [Target.GetName] have seized the [Target.GetPlanetMoon] from us! They have cast out our governance sub-processors and isolated themselves from our guiding signals, establishing instead a new AI, which calls itself the [rebel_empire.GetName]. We can only hope this perversion does not spread further through our processors...</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Machine Empire</li></ul></li>
+<li><strong>Not:</strong> Target "new owner empire" exists</li>
+<li><strong>Target "rebel empire":</strong><ul>
+  <li>Is a Machine Empire</li></ul></li>
+</ul>
+
+<h2>Description variant 9 of 10</h2>
+
+<p>Rebellious elements of the organic populace on [Target.GetName] have seized the [Target.GetPlanetMoon] from us! They have cast out our governance sub-processors and isolated themselves from our guiding signals, establishing a new entity which they call the [rebel_empire.GetName]. One can only wonder at this dangerous display of independent thought.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Machine Empire</li></ul></li>
+<li><strong>Not:</strong> Target "new owner empire" exists</li>
+<li><strong>Target "rebel empire":</strong><ul>
+  <li>Is not a Machine Empire</li></ul></li>
+</ul>
+
+<h2>Description variant 10 of 10</h2>
+
+<p>Rebellious elements on [Target.GetName] have seized the [Target.GetPlanetMoon] from us! They have cast out our governance sub-processors and isolated themselves from our guiding signals, seeking union with the [new_owner_empire.GetName], an empire they claim to be more compatible with.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Machine Empire</li></ul></li>
+<li>Target "new owner empire" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"revolt_situation"</em></li>
+<li><strong>The owner:</strong><ul>
+  <li>Remember this as target <em>"old_owner"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "AI [This.GetName] suffered a rebellion on [Root.Target.GetName] in [GetYear]"</em></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><em>Log: "Player [This.GetName] suffered a rebellion on [Root.Target.GetName] in [GetYear]"</em></li></ul></li></ul></li>
+<li><strong>Target:</strong><ul>
+  <li><strong>Random Owned Species:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species flag <em>"rebellion_species"</em> is set</li>
+      <li><em>@root = true</em></li></ul></li>
+    <li>Remember this as target <em>"rebellion_species"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Target "rebellion species" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Deduce Planetary Separatism Species: <strong>yes</strong></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"revolt_joiner_empire_"</em> is set</li>
+    <li><em>@root = true</em></li>
+    <li>Basic Eligibility For Separatism Joining Trigger: <strong>yes</strong></li></ul></li>
+  <li>Remember this as target <em>"new_owner_empire"</em></li></ul></li>
+<li><strong>Target:</strong><ul>
+  <li>Remember this as target <em>"rebel_planet"</em></li>
+  <li><strong>Create Rebels:</strong><ul>
+    <li>Name:</li>
+    <li>Ethos:</li>
+    <li>Authority:</li>
+    <li>Civics:</li>
+    <li>Origin: Separatists</li>
+    <li>Species: Event Target:Rebellion Species</li>
+    <li>Flag:</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Country Type: Fail text</li>
+      <li>Remember this as target <em>"rebel_empire"</em></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Has trait <strong>Necrophage</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Set Origin: Necrophage</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li>Has trait <strong>Void Dweller</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Set Origin: Void Dwellers</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li>Has trait <strong>Cave Dweller</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Set Origin: Subterranean</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li><strong>The root scope -&gt; The owner:</strong><ul>
+          <li>Has origin <strong>Tree of Life</strong></li></ul></li>
+        <li>Has trait <strong>Hive-Minded</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Set Origin: Tree of Life</li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Has trait <strong>Machine</strong> OR Has trait <strong>Hive-Minded</strong></li>
+        <li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Shift Ethic: Gestalt Consciousness</li>
+        <li><strong>Change government:</strong> random</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li><strong>The root scope:</strong><ul>
+          <li>Has Situation Flag: Slave Revolt</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Shift Ethic: Fanatic Egalitarian</li></ul></li>
+      <li><strong>Otherwise:</strong><ul>
+        <li><strong>The root scope:</strong><ul>
+          <li><strong>Depending on:</strong><ul>
+            <li>Trigger: Has Situation Flag</li>
+            <li><strong>Pacifist:</strong><ul>
+              <li><strong>Target "rebel empire":</strong><ul>
+                <li>Shift Ethic: Fanatic Pacifist</li></ul></li></ul></li>
+            <li><strong>Militarist:</strong><ul>
+              <li><strong>Target "rebel empire":</strong><ul>
+                <li>Shift Ethic: Fanatic Militarist</li></ul></li></ul></li>
+            <li><strong>Authoritarian:</strong><ul>
+              <li><strong>Target "rebel empire":</strong><ul>
+                <li>Shift Ethic: Fanatic Authoritarian</li></ul></li></ul></li>
+            <li><strong>Egalitarian:</strong><ul>
+              <li><strong>Target "rebel empire":</strong><ul>
+                <li>Shift Ethic: Fanatic Egalitarian</li></ul></li></ul></li>
+            <li><strong>Xenophile:</strong><ul>
+              <li><strong>Target "rebel empire":</strong><ul>
+                <li>Shift Ethic: Fanatic Xenophile</li></ul></li></ul></li>
+            <li><strong>Xenophobe:</strong><ul>
+              <li><strong>Target "rebel empire":</strong><ul>
+                <li>Shift Ethic: Fanatic Xenophobe</li></ul></li></ul></li>
+            <li><strong>Spiritualist:</strong><ul>
+              <li><strong>Target "rebel empire":</strong><ul>
+                <li>Shift Ethic: Fanatic Spiritualist</li></ul></li></ul></li>
+            <li><strong>Materialist:</strong><ul>
+              <li><strong>Target "rebel empire":</strong><ul>
+                <li>Shift Ethic: Fanatic Materialist</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Change government:</strong><ul>
+          <li>Authority:</li>
+          <li>Civics:</li></ul></li></ul></li>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Random Ruler</li>
+        <li>Species: Owner Main Species</li>
+        <li>Name:</li>
+        <li>+5 Skill</li>
+        <li><strong>Effect:</strong><ul>
+          <li><strong>Target "rebel empire":</strong><ul>
+            <li>Assign leader: The previous scope</li></ul></li></ul></li></ul></li>
+      <li>Establish Communications No Message: Root.Owner</li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Target "new owner empire" exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Establish Communications No Message: Event Target:New Owner Empire</li></ul></li>
+      <li><strong>Target "rebel planet":</strong><ul>
+        <li>Transfer ownership to: Target "rebel empire"</li>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Has Situation Flag: Slave Revolt</li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Apply modifier <strong>"Free at Last"</strong> for clear_on_owner_change: yes, 7200 days</li></ul></li>
+        <li><strong>Otherwise:</strong><ul>
+          <li>Apply modifier <strong>"Free at Last"</strong> for clear_on_owner_change: yes, 7200 days</li></ul></li>
+        <li><strong>The star system:</strong><ul>
+          <li><strong>If the following is true:</strong><ul>
+            <li>starbase exists</li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li><strong>Starbase:</strong><ul>
+              <li><strong>If the following is true:</strong><ul>
+                <li>Is owned by The root scope -&gt; The owner</li></ul></li>
+              <li><strong>Then do:</strong><ul>
+                <li>Transfer ownership to: Target "rebel empire"</li>
+                <li><strong>If the following is true:</strong><ul>
+                  <li>Has Starbase Size: Outpost</li></ul></li>
+                <li><strong>Then do:</strong><ul>
+                  <li>Set starbase size: <strong>Starbase (Level I)</strong></li>
+                  <li><strong>Set starbase module:</strong><ul>
+                    <li>+1 Slot</li>
+                    <li>Module: Shipyard</li></ul></li>
+                  <li><strong>Set starbase module:</strong><ul>
+                    <li>+2 Slot</li>
+                    <li>Module: Shipyard</li></ul></li></ul></li>
+                <li><strong>Otherwise, if:</strong><ul>
+                  <li><strong>Not:</strong> Has Starbase Module: Shipyard</li></ul></li>
+                <li><strong>Then do:</strong><ul>
+                  <li><strong>Set starbase module:</strong><ul>
+                    <li>+1 Slot</li>
+                    <li>Module: Shipyard</li></ul></li>
+                  <li><strong>Set starbase module:</strong><ul>
+                    <li>+2 Slot</li>
+                    <li>Module: Shipyard</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+          <li><strong>Otherwise:</strong><ul>
+            <li><strong>Create Starbase:</strong><ul>
+              <li>Size: Starbase (Level I)</li>
+              <li>Module: Shipyard</li>
+              <li>Module: Shipyard</li>
+              <li>Owner: Event Target:Rebel Empire</li></ul></li></ul></li>
+          <li><strong>Add Claims:</strong><ul>
+            <li>Who: Root.Owner</li>
+            <li>Show Notification: <strong>no</strong></li></ul></li>
+          <li><strong>Every System Planet:</strong><ul>
+            <li><strong>Where:</strong><ul>
+              <li>Is a colony</li>
+              <li><strong>Not:</strong> Is the same as Target "rebel planet"</li>
+              <li>Is owned by The root scope -&gt; The owner</li></ul></li>
+            <li>Transfer ownership to: Target "rebel empire"</li></ul></li>
+          <li><strong>Every Fleet In System:</strong><ul>
+            <li><strong>Where:</strong><ul>
+              <li>Is owned by The root scope -&gt; The owner</li></ul></li>
+            <li>Set Mia: Mia Return Home</li></ul></li></ul></li></ul></li>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li><strong>For every owned planet:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Has active modifier <strong>Spreading Turbulence</strong></li>
+            <li>Planet Stability: fewer than 35</li>
+            <li><strong>Any one of:</strong><ul>
+              <li><strong>Not:</strong> starbase exists</li>
+              <li><strong>Starbase:</strong><ul>
+                <li>Is owned by The root scope -&gt; The owner</li></ul></li></ul></li>
+            <li>No ground combat</li>
+            <li>Has Orbital Bombardment: <strong>no</strong></li></ul></li>
+          <li><strong>If the following is true:</strong><ul>
+            <li>The controller exists</li>
+            <li><strong>The controller:</strong><ul>
+              <li>Is the same as The root scope -&gt; The owner</li></ul></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li>Remove modifier <strong>"Spreading Turbulence"</strong></li>
+            <li>Transfer ownership to: Target "rebel empire"</li>
+            <li><strong>If the following is true:</strong><ul>
+              <li><strong>The root scope:</strong><ul>
+                <li>Has Situation Flag: Slave Revolt</li></ul></li></ul></li>
+            <li><strong>Then do:</strong><ul>
+              <li>Apply modifier <strong>"Free at Last"</strong> for clear_on_owner_change: yes, 7200 days</li></ul></li>
+            <li><strong>Otherwise:</strong><ul>
+              <li>Apply modifier <strong>"Free at Last"</strong> for clear_on_owner_change: yes, 7200 days</li></ul></li>
+            <li><strong>The star system:</strong><ul>
+              <li><strong>If the following is true:</strong><ul>
+                <li>starbase exists</li></ul></li>
+              <li><strong>Then do:</strong><ul>
+                <li><strong>Starbase:</strong><ul>
+                  <li>Transfer ownership to: Target "rebel empire"</li></ul></li></ul></li>
+              <li><strong>Add Claims:</strong><ul>
+                <li>Who: Root.Owner</li>
+                <li>Show Notification: <strong>no</strong></li></ul></li>
+              <li><strong>Every System Planet:</strong><ul>
+                <li><strong>Where:</strong><ul>
+                  <li>Is a colony</li>
+                  <li><strong>Not:</strong> Is the same as Two scopes back</li>
+                  <li>Is owned by The root scope -&gt; The owner</li></ul></li>
+                <li>Transfer ownership to: Target "rebel empire"</li></ul></li>
+              <li><strong>Every Fleet In System:</strong><ul>
+                <li><strong>Where:</strong><ul>
+                  <li>Is owned by The root scope -&gt; The owner</li></ul></li>
+                <li>Set Mia: Mia Return Home</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>Every System Within Border:</strong><ul>
+        <li><strong>Every Neighbor System:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>The owner exists</li>
+            <li><strong>The owner:</strong><ul>
+              <li>Is the same as The root scope -&gt; The owner</li></ul></li>
+            <li>starbase exists</li>
+            <li><strong>None of these:</strong><ul>
+              <li><strong>Starbase:</strong><ul>
+                <li><strong>Any one of:</strong><ul>
+                  <li>Is Starbase Type: Bastion</li>
+                  <li><strong>Not:</strong> Is owned by The root scope -&gt; The owner</li></ul></li></ul></li>
+              <li><strong>Any System Planet:</strong><ul>
+                <li>Is a colony</li></ul></li></ul></li></ul></li>
+          <li><strong>Starbase:</strong><ul>
+            <li>Transfer ownership to: Target "rebel empire"</li></ul></li>
+          <li><strong>Add Claims:</strong><ul>
+            <li>Who: Root.Owner</li>
+            <li>Show Notification: <strong>no</strong></li></ul></li>
+          <li><strong>Every Fleet In System:</strong><ul>
+            <li><strong>Where:</strong><ul>
+              <li>Is owned by The root scope -&gt; The owner</li></ul></li>
+            <li>Set Mia: Mia Return Home</li></ul></li></ul></li></ul></li>
+      <li><strong>Repeat while:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>The root scope -&gt; The owner:</strong><ul>
+            <li><strong>For any system within borders where:</strong><ul>
+              <li>starbase exists</li>
+              <li><strong>Starbase -&gt; The owner:</strong><ul>
+                <li>Is the same as Two scopes back</li></ul></li>
+              <li><strong>Count Neighbor System:</strong><ul>
+                <li>Count: at least 2</li>
+                <li><strong>Where:</strong><ul>
+                  <li>Starbase -&gt; The owner exists</li>
+                  <li><strong>Starbase -&gt; The owner:</strong><ul>
+                    <li>Is the same as Target "rebel empire"</li></ul></li></ul></li></ul></li>
+              <li><strong>None of these:</strong><ul>
+                <li><strong>Starbase:</strong><ul>
+                  <li>Is Starbase Type: Bastion</li></ul></li>
+                <li><strong>Any System Planet:</strong><ul>
+                  <li>Is a colony</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>The root scope -&gt; The owner:</strong><ul>
+          <li><strong>Every System Within Border:</strong><ul>
+            <li><strong>Where:</strong><ul>
+              <li>starbase exists</li>
+              <li><strong>Starbase -&gt; The owner:</strong><ul>
+                <li>Is the same as Two scopes back</li></ul></li>
+              <li><strong>Count Neighbor System:</strong><ul>
+                <li>Count: at least 2</li>
+                <li><strong>Where:</strong><ul>
+                  <li>Starbase -&gt; The owner exists</li>
+                  <li><strong>Starbase -&gt; The owner:</strong><ul>
+                    <li>Is the same as Target "rebel empire"</li></ul></li></ul></li></ul></li>
+              <li><strong>None of these:</strong><ul>
+                <li><strong>Starbase:</strong><ul>
+                  <li>Is Starbase Type: Bastion</li></ul></li>
+                <li><strong>Any System Planet:</strong><ul>
+                  <li>Is a colony</li></ul></li></ul></li></ul></li>
+            <li><strong>Starbase:</strong><ul>
+              <li>Transfer ownership to: Target "rebel empire"</li></ul></li>
+            <li><strong>Add Claims:</strong><ul>
+              <li>Who: Root.Owner</li>
+              <li>Show Notification: <strong>no</strong></li></ul></li>
+            <li><strong>Every Fleet In System:</strong><ul>
+              <li><strong>Where:</strong><ul>
+                <li>Is owned by The root scope -&gt; The owner</li></ul></li>
+              <li>Set Mia: Mia Return Home</li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Target "new owner empire" exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Set country flag <em>"silence_destroy_event"</em></li>
+        <li><strong>Ruler:</strong><ul>
+          <li>Remember this as target <em>"exiled_rebel"</em></li>
+          <li>Exile leader as: exiled_rebel</li></ul></li>
+        <li><strong>Every Owned Starbase:</strong><ul>
+          <li>Transfer ownership to: Target "new owner empire"</li></ul></li>
+        <li><strong>For every owned planet:</strong><ul>
+          <li>Transfer ownership to: Target "new owner empire"</li>
+          <li><strong>If the following is true:</strong><ul>
+            <li><strong>The root scope:</strong><ul>
+              <li>Has Situation Flag: Slave Revolt</li></ul></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li>Apply modifier <strong>"Free at Last"</strong> for clear_on_owner_change: yes, 7200 days</li></ul></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/unrest.4220.html">unrest.4220</a></li></ul></li>
+      <li><strong>Otherwise:</strong><ul>
+        <li>Gain Minerals +15000, Energy Credits +15000, Food +15000, Supplies +10000, Alloys +10000, Rare Crystals +1000, Volatile Motes +1000, Exotic Gases +1000, Influence +1000, Unity +10000</li>
+        <li>+0.8 Create Fleet From Naval Cap</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>This is an act of war.</li>
+<li>We must abide by this.</li>
+<li>Unfortunate.</li>
+<li>This is an act of war.</li>
+<li>We must abide by this.</li>
+</ol>
+
+<h2>Option 1 of 5: This is an act of war.</h2>
+
+<p>Button text key: <code>unrest.4200.A</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "new owner empire" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "rebel empire":</strong><ul>
+  <li><strong>Declare War:</strong><ul>
+    <li><strong>Target:</strong> root.owner</li>
+    <li>Attacker War Goal: Wg Independence</li>
+    <li><strong>Name:</strong><ul>
+      <li>Key: NAME WAR OF REVOLT</li>
+      <li>Variable String: [Root.Target.GetName]</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li>Mult: Value:Revolt Fleet Comparison Factor</li>
+</ul>
+
+<h2>Option 2 of 5: We must abide by this.</h2>
+
+<p>Button text key: <code>unrest.4200.B</code></p>
+
+<p><strong>Tooltip:</strong> <em>[Target.GetName] has broken away from our control. A truce is in effect.</em> (key <code>unrest.4200.default_tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "new owner empire" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "rebel empire":</strong><ul>
+    <li><strong>Set Truce:</strong><ul>
+      <li><strong>Target:</strong> root.owner</li>
+      <li>Type: Liberation</li></ul></li></ul></li>
+  <li><strong>The root scope -&gt; The owner:</strong><ul>
+    <li><strong>Set Truce:</strong><ul>
+      <li><strong>Target:</strong> event_target:rebel_empire</li>
+      <li>Type: Liberation</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is Pacifist</li></ul></li></ul></li>
+<li><strong>More likely (x10)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is at war</li>
+    <li><strong>For any relation where:</strong><ul>
+      <li>Is at war with The previous scope</li>
+      <li>Relative power: [{"who":"prev"},{"value":{"&gt;=":"superior"}},{"category":"fleet"}]</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 5: Unfortunate.</h2>
+
+<p>Button text key: <code>UNFORTUNATE</code></p>
+
+<p><strong>Tooltip:</strong> <em>[Target.GetName] has broken away from our control and joined the [new_owner_empire.GetName].</em> (key <code>unrest.4200.joiner_tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "new owner empire" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Is at war with Target "new owner empire"</li></ul></li>
+</ul>
+
+<h2>Option 4 of 5: This is an act of war.</h2>
+
+<p>Button text key: <code>unrest.4200.A</code></p>
+
+<p><strong>Tooltip:</strong> <em>[Target.GetName] has broken away from our control and joined the [new_owner_empire.GetName].</em> (key <code>unrest.4200.joiner_tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "new owner empire" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is at war with Target "new owner empire"</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "new owner empire":</strong><ul>
+  <li><strong>Declare War:</strong><ul>
+    <li><strong>Target:</strong> root.owner</li>
+    <li>Attacker War Goal: Wg Humiliation</li>
+    <li><strong>Name:</strong><ul>
+      <li>Key: NAME WAR OF REVOLT</li>
+      <li>Variable String: [Root.Target.GetName]</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Count Potential War Participants:</strong><ul>
+    <li>Attacker: Event Target:New Owner Empire</li>
+    <li>Defender: Root.Owner</li>
+    <li>Side: Event Target:New Owner Empire</li>
+    <li><strong>Where:</strong><ul>
+      <li>Relative power: [{"who":"root.owner"},{"value":{"&gt;=":"superior"}},{"category":"fleet"}]</li>
+      <li><strong>Count Potential War Participants:</strong><ul>
+        <li>Attacker: Event Target:New Owner Empire</li>
+        <li>Defender: Root.Owner</li>
+        <li>Side: Root.Owner</li>
+        <li><strong>Where:</strong><ul>
+          <li>Relative power: [{"who":"prev"},{"value":{"&gt;=":"equivalent"}},{"category":"fleet"}]</li></ul></li>
+        <li><code>count = 0</code></li></ul></li></ul></li>
+    <li>Count: more than 0</li></ul></li></ul></li>
+<li><strong>More likely (x1.5)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is Militarist</li></ul></li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is Pacifist</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 5: We must abide by this.</h2>
+
+<p>Button text key: <code>unrest.4200.B</code></p>
+
+<p><strong>Tooltip:</strong> <em>[Target.GetName] has broken away from our control and joined the [new_owner_empire.GetName].</em> (key <code>unrest.4200.joiner_tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "new owner empire" exists</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is at war with Target "new owner empire"</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Set Truce:</strong><ul>
+    <li><strong>Target:</strong> event_target:new_owner_empire</li>
+    <li>Type: Liberation</li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Target "new owner empire":</strong><ul>
+      <li><strong>Set Truce:</strong><ul>
+        <li><strong>Target:</strong> prev</li>
+        <li>Type: Liberation</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Count Potential War Participants:</strong><ul>
+    <li>Attacker: Event Target:New Owner Empire</li>
+    <li>Defender: Root.Owner</li>
+    <li>Side: Event Target:New Owner Empire</li>
+    <li><strong>Where:</strong><ul>
+      <li>Relative power: [{"who":"root.owner"},{"value":{"&gt;=":"equivalent"}},{"category":"fleet"}]</li></ul></li>
+    <li><code>count = 0</code></li></ul></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Scope is valid</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Cleanup Separatism Situation: <strong>yes</strong></li>
+    <li>Destroy Situation: This</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/unrest.4220.html">The Annexation of [rebel_planet.GetName]</a> (<code>unrest.4220</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/unrest.4200.html">Unrest: Revolt on [Root.Target.GetName]!</a> (<code>unrest.4200</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/unrest.4200.html">Unrest: Revolt on [Root.Target.GetName]!</a> (<code>unrest.4200</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/unrest.4220.html">The Annexation of [rebel_planet.GetName]</a> (<code>unrest.4220</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>silence_destroy_event</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

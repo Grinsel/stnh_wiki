@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_gamma.103 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gamma.103.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_gamma.103</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gamma.103</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gamma.html">Events &gt; STH_gamma</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.103">https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.103</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gamma</code> (faction: generic, category: misc, 73 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_expedition_gamma_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"gamma_missions_recalled"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The fleet:</strong><ul>
+  <li>Set fleet flag <em>"gamma_mission_1"</em></li></ul></li>
+<li>Log: [THIS.GetName] - Gamma Quadrant Fleet 3</li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>15:</strong><ul>
+    <li><em>Log: "Gamma - planet survey"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.110.html">STH_gamma.110</a> after 30 days (random delay up to 10 days)</li></ul></li>
+  <li><strong>2:</strong><ul>
+    <li><em>Log: "Gamma - Teplan survey"</em></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li><strong>The owner:</strong><ul>
+        <li>Country flag <em>"gamma_mission_teplan"</em> is set</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.120.html">STH_gamma.120</a> after 30 days (random delay up to 10 days)</li></ul></li>
+  <li><strong>15:</strong><ul>
+    <li><em>Log: "Gamma - Asteroid survey"</em></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>25:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Set country flag <em>"asteroid_abandoned_mine"</em> (60 days)</li></ul></li></ul></li>
+      <li><strong>25:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Set country flag <em>"asteroid_abandoned_facility"</em> (60 days)</li></ul></li></ul></li>
+      <li><strong>25:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Set country flag <em>"asteroid_abandoned_colony_good"</em> (60 days)</li></ul></li></ul></li>
+      <li><strong>25:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Set country flag <em>"asteroid_abandoned_colony_bad"</em> (60 days)</li></ul></li></ul></li>
+      <li><strong>25:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Set country flag <em>"asteroid_abandoned_angry"</em> (60 days)</li></ul></li></ul></li>
+      <li><strong>25:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Set country flag <em>"asteroid_abandoned_smugglers"</em> (60 days)</li></ul></li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.130.html">STH_gamma.130</a> (random delay up to 30 days)</li></ul></li>
+  <li><strong>15:</strong><ul>
+    <li><em>Log: "Gamma - Nebula survey"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.140.html">STH_gamma.140</a> (random delay up to 30 days)</li></ul></li>
+  <li><strong>15:</strong><ul>
+    <li><em>Log: "Gamma - Ambush"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.150.html">STH_gamma.150</a> (random delay up to 30 days)</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>) - via option 3 "Travel beyond the Chamra Vortex."</li>
+</ul>
+
+<h2>Triggers (5)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.110.html">Gamma Quadrant... Intresting Planet on sensors</a> (<code>STH_gamma.110</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.120.html">The Quickening</a> (<code>STH_gamma.120</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.130.html">Unusual Asteroid Detected</a> (<code>STH_gamma.130</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.140.html"><code>STH_gamma.140</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.150.html">Fleet Under Attack</a> (<code>STH_gamma.150</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 66 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>); this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.103.html"><code>STH_gamma.103</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>asteroid_abandoned_angry</code>, <code>asteroid_abandoned_colony_bad</code>, <code>asteroid_abandoned_colony_good</code>, <code>asteroid_abandoned_facility</code>, <code>asteroid_abandoned_mine</code>, <code>asteroid_abandoned_smugglers</code>, <code>gamma_mission_1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

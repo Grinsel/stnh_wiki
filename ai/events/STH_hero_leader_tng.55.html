@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_hero_leader_tng.55 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.55.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_hero_leader_tng.55</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_leader_tng.55</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader-tng.html">Events &gt; STH_hero_leader_tng</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&amp;selectedEvent=STH_hero_leader_tng.55">https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&amp;selectedEvent=STH_hero_leader_tng.55</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_leader_tng</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_tng_scenario_hero_leader_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"ferengi_alliance"</em> is set</li>
+<li>Is Member World: <strong>no</strong></li>
+<li>Target "ferengiSpecies" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 29</li>
+  <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "ferengiSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"zek_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Zek</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+3 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Energy Tycoon</li>
+      <li>Trait: Resilient</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"zek"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharZek</li></ul></li></ul></li>
+  <li>Set country flag <em>"zek_spawned"</em></li>
+  <li><em>Log: "Zek Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 40</li>
+  <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "ferengiSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"brunt_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Brunt</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Iron Fist</li>
+      <li>Trait: Corrupt</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"brunt"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"brunt_spawned"</em></li>
+  <li><em>Log: "Brunt Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 35</li>
+  <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "ferengiSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"ishka_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Ishka</li>
+    <li>Gender: Female</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Trading Background</li>
+      <li>Trait: Agrarian Upbringing</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"ishka"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"ishka_spawned"</em></li>
+  <li><em>Log: "Moogie Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 60</li>
+  <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "ferengiSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"fergaila_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Gaila</li>
+    <li>Gender: Male</li>
+    <li>+23 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Decisive Action</li>
+      <li>Trait: Suspected Arms Dealer</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fergaila"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"fergaila_spawned"</em></li>
+  <li><em>Log: "Gaila Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 55</li>
+  <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "ferengiSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"rom_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Rom</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Background Ethic: Materialist</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Eager</li>
+      <li>Trait: Expertise: Computing</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"stengineer"</em></li>
+      <li>Set leader flag <em>"rom"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"rom_spawned"</em></li>
+  <li><em>Log: "Rom Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 51</li>
+  <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "ferengiSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"quark_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Quark</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Background Ethic: Materialist</li>
+    <li>Custom Catch Phrase: Every once in a while, declare peace. It confuses the hell out of your enemies.</li>
+    <li>Custom Description: Quark was born on Ferenginar to Keldar and Ishka; he had one younger brother, Rom.</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Trading Background</li>
+      <li>Trait: Energy Tycoon</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"quark"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Ship Chef</li>
+      <li>Change Leader Portrait: CharQuark</li></ul></li></ul></li>
+  <li>Set country flag <em>"quark_spawned"</em></li>
+  <li><em>Log: "Quark Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 180</li>
+  <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "ferengiSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Bok</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Unyielding</li>
+      <li>Trait: Mercenary Warrior</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"bok"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"bok_spawned"</em></li>
+  <li><em>Log: "Bok Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 60</li>
+  <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "ferengiSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"bractor_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Bractor</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Gale-Speed</li>
+      <li>Trait: Mercenary Warrior</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"bractor"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"bractor_spawned"</em></li>
+  <li><em>Log: "Bractor Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 77</li>
+  <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "ferengiSpecies" exists</li>
+  <li><strong>Not:</strong> Country flag <em>"sneed_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Sneed</li>
+    <li>Gender: Male</li>
+    <li>+25 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Suspected Arms Dealer</li>
+      <li>Trait: Trading Background</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"sneed"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"sneed_spawned"</em></li>
+  <li><em>Log: "Sneed Spawned"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.1.html"><code>STH_hero_leader_tng.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 55 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a>; this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.html"><code>STH_hero_leader.10</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_cause_effect.102.html">Mysterious Signal Detected</a> (<code>STH_cause_effect.102</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.html"><code>STH_hero_leader_tng.10</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.1.html"><code>STH_hero_leader_tng.1</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.55.html"><code>STH_hero_leader_tng.55</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>bok</code>, <code>bok_spawned</code>, <code>bractor</code>, <code>bractor_spawned</code>, <code>brunt</code>, <code>brunt_spawned</code>, <code>fergaila</code>, <code>fergaila_spawned</code>, <code>ishka</code>, <code>ishka_spawned</code>, <code>quark</code>, <code>quark_spawned</code>, <code>rom</code>, <code>rom_spawned</code>, <code>sneed</code>, <code>sneed_spawned</code>, <code>stengineer</code>, <code>zek</code>, <code>zek_spawned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

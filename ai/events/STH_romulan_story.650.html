@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>External threats to the Empire - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.650.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>External threats to the Empire</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_romulan_story.650</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-romulan-story.html">Events &gt; STH_romulan_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&amp;selectedEvent=STH_romulan_story.650">https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&amp;selectedEvent=STH_romulan_story.650</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_romulan_story</code> (faction: romulan, category: story, 33 events)</li>
+<li><strong>Title:</strong> External threats to the Empire (text key <code>STH_romulan_story.650.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanStarfleet</code> (<a href="https://www.stnewhorizons.org/pictures/romulan_starfleet_standoff.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_romulan_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our spies are reporting that new powers are rising in the Alpha and Beta Quadrants, new species such as the Humans are expanding rapidly and closing in on our borders. The senate is pushing for the military to deliver a clear message to all these races to keep clear of our borders.</p>
+
+<p>To this regard the Imperial Navy has recommended a plan to begin laying cloake mines along key systems as a hidden threat and reminder to stay out of our way.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+<li>Has Tng Era Scenario: <strong>no</strong></li>
+<li>Years passed: more than 6</li>
+<li>Enterprise Era: OR Franklin Era:</li>
+<li>Known empires: more than 2</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Begin the plan.</li>
+<li>This does not serve our interests.</li>
+</ol>
+
+<h2>Option 1 of 2: Begin the plan.</h2>
+
+<p>Button text key: <code>STH_romulan_story.650.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li>Country flag <em>"united_earth"</em> is set</li>
+        <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+        <li>Country flag <em>"klingon_empire"</em> is set</li>
+        <li>Country flag <em>"suliban_cabal"</em> is set</li>
+        <li>Country flag <em>"morali_states"</em> is set</li>
+        <li>Country flag <em>"medusan_corporium"</em> is set</li>
+        <li>Country flag <em>"husnock_ascendency"</em> is set</li>
+        <li>Country flag <em>"vulcan_high_command"</em> is set</li>
+        <li>Country flag <em>"andorian_empire"</em> is set</li>
+        <li>Country flag <em>"tellarian_technocracy"</em> is set</li></ul></li></ul></li>
+    <li><strong>Weights:</strong><ul>
+      <li><code>base = 1</code></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 1000</code></li>
+        <li>Is player-controlled</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.651.html">STH_romulan_story.651</a> after 90 days (random delay up to 10 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.651.html">Mysterious signal detected</a> (<code>STH_romulan_story.651</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: This does not serve our interests.</h2>
+
+<p>Button text key: <code>STH_romulan_story.650.b</code></p>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.651.html">Mysterious signal detected</a> (<code>STH_romulan_story.651</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.650.html">External threats to the Empire</a> (<code>STH_romulan_story.650</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.650.html">External threats to the Empire</a> (<code>STH_romulan_story.650</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.651.html">Mysterious signal detected</a> (<code>STH_romulan_story.651</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.652.html">Minefield</a> (<code>STH_romulan_story.652</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.653.html">Minefield</a> (<code>STH_romulan_story.653</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.654.html">Enemy caught in minefield</a> (<code>STH_romulan_story.654</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.655.html">Enemy caught in minefield</a> (<code>STH_romulan_story.655</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.656.html">Minefield</a> (<code>STH_romulan_story.656</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.657.html">Mine diffused!</a> (<code>STH_romulan_story.657</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.658.html">Mine explodes!</a> (<code>STH_romulan_story.658</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_story.659.html">Mine explodes destroying the ship</a> (<code>STH_romulan_story.659</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

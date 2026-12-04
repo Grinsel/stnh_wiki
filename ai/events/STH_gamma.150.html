@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fleet Under Attack - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gamma.150.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fleet Under Attack</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gamma.150</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gamma.html">Events &gt; STH_gamma</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.150">https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.150</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gamma</code> (faction: generic, category: misc, 73 events)</li>
+<li><strong>Title:</strong> Fleet Under Attack (text key <code>STH_gamma.150.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_spaceBattle3</code> (<a href="https://www.stnewhorizons.org/pictures/spaceBattle3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_gamma_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>[Root.GetRulerName] we have had reports that our fleet in the Gamma Quadrant is under attack by a group claiming to be rogue Jem'Hadar rebelling against the Founders and Vorta. It looks like they are suffering from some form of withdrawal. They have opened fire on our ships with a savage aggression.</p>
+
+<p>The fleet is prepared to defend itself or attempt to flee.</p>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Our fleet in the Gamma Quadrant has reported that they are under attack by unidentified assailants, they are deliberately targetting the lead vessel.</p>
+
+<p>Should we order the fleet to stand their ground or escape whilst they can.</p>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Our fleets are under attack whilst on expedition in the Gamma Quadrant, it appears that they have been tracking our ships for a number of weeks waiting for the right moment to strike.</p>
+
+<p>The pirates have us out flanked and out gunned, but lack our officers training and co-ordination.</p>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>[Root.GetRulerName] our fleets in the Gamma Quadrant are under attack by the Magisterial Cheka Kingdom, slavers from the planet Cheka deep within the Quadrant. It looks like they are eager to add [Root.GetSpeciesName] to their ranks of enslaved species.</p>
+
+<p>Crushing their fleets here will do a great deal to ease the slavery rackets terrorizing this sector.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"gamma_missions_recalled"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"gamma_ship_name"</em></li>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"gamma_leader_name"</em></li></ul></li>
+<li><strong>The fleet:</strong><ul>
+  <li>Remember this as target <em>"gamma_fleet_name"</em></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>25:</strong><ul>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: Gamma Attack Option 1</li>
+      <li><code>days = 20</code></li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: Gamma Attack Option 2</li>
+      <li><code>days = 20</code></li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: Gamma Attack Option 3</li>
+      <li><code>days = 20</code></li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: Gamma Attack Option 4</li>
+      <li><code>days = 20</code></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Stand and Fight.</li>
+<li>Retreat.</li>
+</ol>
+
+<h2>Option 1 of 2: Stand and Fight.</h2>
+
+<p>Button text key: <code>STH_gamma.150.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+50 Add Experience</li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>75:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 5</code></li>
+      <li><strong>The leader:</strong><ul>
+        <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Has active modifier <strong>Dedicated Named Vessel</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Ship flag <em>"legend_ship"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.151.html">STH_gamma.151</a> after 3 days</li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><strong>The leader:</strong><ul>
+        <li>Is Hero: <strong>no</strong></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Ship size is <strong>Science Ship</strong></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.152.html">STH_gamma.152</a> after 3 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.151.html">Fleet Victory</a> (<code>STH_gamma.151</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.152.html">Fleet Defeated</a> (<code>STH_gamma.152</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Retreat.</h2>
+
+<p>Button text key: <code>STH_gamma.150.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>-50 Add Experience</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_1"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 2: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_2"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 3: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_3"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">STH_gamma.400</a> after 360 days (random delay up to 30 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>)</li>
+</ul>
+
+<h2>Triggered By (9)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.101.html"><code>STH_gamma.101</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.102.html"><code>STH_gamma.102</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.103.html"><code>STH_gamma.103</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.201.html"><code>STH_gamma.201</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.202.html"><code>STH_gamma.202</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.203.html"><code>STH_gamma.203</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.301.html"><code>STH_gamma.301</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.302.html"><code>STH_gamma.302</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.303.html"><code>STH_gamma.303</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.151.html">Fleet Victory</a> (<code>STH_gamma.151</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.152.html">Fleet Defeated</a> (<code>STH_gamma.152</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 66 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.102.html"><code>STH_gamma.102</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.150.html">Fleet Under Attack</a> (<code>STH_gamma.150</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>gamma_attack_option_1</code>, <code>gamma_attack_option_2</code>, <code>gamma_attack_option_3</code>, <code>gamma_attack_option_4</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

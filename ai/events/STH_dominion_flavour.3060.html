@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Solid Frontiers - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3060.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Solid Frontiers</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_flavour.3060</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.html">Events &gt; STH_dominion_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.3060">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.3060</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_flavour</code> (faction: dominion, category: misc, 120 events)</li>
+<li><strong>Title:</strong> Solid Frontiers (text key <code>STH_dominion_flavour.3060.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_empireDominion</code> (<a href="https://www.stnewhorizons.org/pictures/dominion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Dominion has not endured for ten thousand years because we have expanded recklessly across the stars. The Jem'Hadar do not understand this - they wish for us to subject all, bring them to heel. In time, they will get their desire - but as always, we must do so carefully.</p>
+
+<p>To keep our borders secure, we must show restraint, and teach our citizens similar restraint. Growth and expansion must be carefully maintained, and when needed, trimmed.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Changeling Empire: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Random System Within Border:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Is a colony</li></ul></li></ul></li>
+      <li>starbase exists</li>
+      <li><strong>Starbase:</strong><ul>
+        <li>Has Starbase Size: at least starbase_outpost</li></ul></li></ul></li>
+    <li>Remember this as target <em>"MemberOutpostSystem1"</em></li></ul></li>
+  <li><strong>Random System Within Border:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>starbase exists</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Is a colony</li></ul></li></ul></li>
+      <li><strong>Starbase:</strong><ul>
+        <li>Has Starbase Size: at least starbase_outpost</li></ul></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same as Target "MemberOutpostSystem1"</li></ul></li></ul></li>
+    <li>Remember this as target <em>"MemberOutpostSystem2"</em></li></ul></li>
+  <li><strong>Random System Within Border:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>starbase exists</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Is a colony</li></ul></li></ul></li>
+      <li><strong>Starbase:</strong><ul>
+        <li>Has Starbase Size: at least starbase_outpost</li></ul></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same as Target "MemberOutpostSystem1"</li>
+        <li>Is the same as Target "MemberOutpostSystem2"</li></ul></li></ul></li>
+    <li>Remember this as target <em>"MemberOutpostSystem3"</em></li></ul></li>
+  <li><strong>Random System Within Border:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>starbase exists</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Is a colony</li></ul></li></ul></li>
+      <li><strong>Starbase:</strong><ul>
+        <li>Has Starbase Size: at least starbase_outpost</li></ul></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same as Target "MemberOutpostSystem1"</li>
+        <li>Is the same as Target "MemberOutpostSystem2"</li>
+        <li>Is the same as Target "MemberOutpostSystem3"</li></ul></li></ul></li>
+    <li>Remember this as target <em>"MemberOutpostSystem4"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Demand Deconstruction of the [MemberOutpostSystem1.GetName].</li>
+<li>Demand Deconstruction of the [MemberOutpostSystem2.GetName].</li>
+<li>Demand Deconstruction of the [MemberOutpostSystem3.GetName].</li>
+<li>Demand Deconstruction of the [MemberOutpostSystem4.GetName].</li>
+<li>Revise List.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 6: Demand Deconstruction of the [MemberOutpostSystem1.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3060.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Order the disbandment of the [From.GetName]'s Frontier Outpost in the [MemberOutpostSystem1.GetName] system. This will sour our relations with the [From.GetName] and cause -50 Opinion with them. However, we will gain +25 Influence and Unity.</em> (key <code>STH_dominion_flavour.3060.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "MemberOutpostSystem1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "MemberOutpostSystem1":</strong><ul>
+  <li><strong>Starbase:</strong><ul>
+    <li><strong>The fleet:</strong><ul>
+      <li>Delete Fleet: This</li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Small Political Bundle: <strong>yes</strong></li>
+  <li><strong>The source:</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_demanded_outpost_deconstruction"</em> towards The root scope</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 6: Demand Deconstruction of the [MemberOutpostSystem2.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3060.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Order the disbandment of the [From.GetName]'s Frontier Outpost in the [MemberOutpostSystem2.GetName] system. This will sour our relations with the [From.GetName] and cause -50 Opinion with them. However, we will gain +25 Influence and Unity.</em> (key <code>STH_dominion_flavour.3060.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "MemberOutpostSystem2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "MemberOutpostSystem2":</strong><ul>
+  <li><strong>Starbase:</strong><ul>
+    <li><strong>The fleet:</strong><ul>
+      <li>Delete Fleet: This</li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Small Political Bundle: <strong>yes</strong></li>
+  <li><strong>The source:</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_demanded_outpost_deconstruction"</em> towards The root scope</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 6: Demand Deconstruction of the [MemberOutpostSystem3.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3060.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>Order the disbandment of the [From.GetName]'s Frontier Outpost in the [MemberOutpostSystem3.GetName] system. This will sour our relations with the [From.GetName] and cause -50 Opinion with them. However, we will gain +25 Influence and Unity.</em> (key <code>STH_dominion_flavour.3060.c.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "MemberOutpostSystem3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "MemberOutpostSystem3":</strong><ul>
+  <li><strong>Starbase:</strong><ul>
+    <li><strong>The fleet:</strong><ul>
+      <li>Delete Fleet: This</li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Small Political Bundle: <strong>yes</strong></li>
+  <li><strong>The source:</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_demanded_outpost_deconstruction"</em> towards The root scope</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 6: Demand Deconstruction of the [MemberOutpostSystem4.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3060.d</code></p>
+
+<p><strong>Tooltip:</strong> <em>Order the disbandment of the [From.GetName]'s Frontier Outpost in the [MemberOutpostSystem4.GetName] system. This will sour our relations with the [From.GetName] and cause -50 Opinion with them. However, we will gain +25 Influence and Unity.</em> (key <code>STH_dominion_flavour.3060.d.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "MemberOutpostSystem4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "MemberOutpostSystem4":</strong><ul>
+  <li><strong>Starbase:</strong><ul>
+    <li><strong>The fleet:</strong><ul>
+      <li>Delete Fleet: This</li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Small Political Bundle: <strong>yes</strong></li>
+  <li><strong>The source:</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_demanded_outpost_deconstruction"</em> towards The root scope</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 6: Revise List.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3060.y</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3060.html">STH_dominion_flavour.3060</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3060.html">Solid Frontiers</a> (<code>STH_dominion_flavour.3060</code>)</li>
+</ul>
+
+<h2>Option 6 of 6: Back.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.3060.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">STH_dominion_flavour.3001</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>) - via option 4 "Demand Deconstruction of Outpost Stations."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3060.html">Solid Frontiers</a> (<code>STH_dominion_flavour.3060</code>) - via option 5 "Revise List."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3060.html">Solid Frontiers</a> (<code>STH_dominion_flavour.3060</code>) - from option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 14.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.550.html"><code>STH_onaction.550</code></a></li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.html">The Great Link</a> (<code>STH_dominion_flavour.1001</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3000.html">On the Subject of Solids</a> (<code>STH_dominion_flavour.3000</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.html">Solid Administration</a> (<code>STH_dominion_flavour.3001</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3060.html">Solid Frontiers</a> (<code>STH_dominion_flavour.3060</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

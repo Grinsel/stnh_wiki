@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Expedition to the Lembatta Cluster - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_expedition_situations.50.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Expedition to the Lembatta Cluster</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_expedition_situations.50</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-expedition-situations.html">Events &gt; STH_expedition_situations</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_expedition_situations&amp;selectedEvent=STH_expedition_situations.50">https://www.stnewhorizons.org/events.html?namespace=STH_expedition_situations&amp;selectedEvent=STH_expedition_situations.50</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_expedition_situations</code> (faction: generic, category: misc, 6 events)</li>
+<li><strong>Title:</strong> Expedition to the Lembatta Cluster (text key <code>STH_expedition_situations.50.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>this</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_StarCluster</code> (<a href="https://www.stnewhorizons.org/pictures/star_cluster.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_situation_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The [This.GetName] stands ready to join the ongoing expedition into the Lembatta Cluster to begin the survey mission across the cluster to chart the space and investigate the mysteries of this area of the galaxy.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The [This.GetName] stands at the gateway system to the Lembatta Cluster, ready to begin the expedition into the heart of the Cluster on behalf of the [This.Owner.GetName]. Over the course of the expedition new missions will be available and exciting content will unlock.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The star system:</strong><ul>
+  <li>Remember this as target <em>"solar_system_temp"</em></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Export Modifier To Variable:</strong><ul>
+    <li>Modifier: Survey Speed</li>
+    <li>Variable: Survey Speed</li></ul></li></ul></li>
+<li><strong>Export Modifier To Variable:</strong><ul>
+  <li>Modifier: Survey Speed</li>
+  <li>Variable: Survey Speed</li></ul></li>
+<li><strong>Subtract Variable:</strong><ul>
+  <li>Which: Survey Speed</li>
+  <li>Value: Owner.Science Ship Survey Speed</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Join the Expedition.</li>
+<li>Start the Expedition.</li>
+</ol>
+
+<h2>Option 1 of 2: Join the Expedition.</h2>
+
+<p>Button text key: <code>STH_expedition_situations.50.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Any Situation:</strong><ul>
+    <li>Is Situation Type: Expedition to the Lembatta Cluster</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set Event Locked: <strong>yes</strong></li>
+<li>Set Expedition Lc Fleet Number: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>The leader exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Gain trait: <strong>On an Expedition</strong></li>
+    <li>Set leader flag <em>"expedition_lc_fleet_leader"</em></li>
+    <li>Set Expedition Lc Leader Number: <strong>yes</strong></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set variable <em>"expedition_ship_count"</em> = 1</li>
+  <li>Update Count Expedition Ships: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>expedition_lc_fleet_leader</code></p>
+
+<h2>Option 2 of 2: Start the Expedition.</h2>
+
+<p>Button text key: <code>STH_expedition_situations.50.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Any Situation:</strong><ul>
+      <li>Is Situation Type: Expedition to the Lembatta Cluster</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set Event Locked: <strong>yes</strong></li>
+<li>Set Expedition Lc Fleet Number: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>The leader exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Gain trait: <strong>On an Expedition</strong></li>
+    <li>Set leader flag <em>"expedition_lc_fleet_leader"</em></li>
+    <li>Set Expedition Lc Leader Number: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Remove country flag <em>"lembatta_expedition_trained_survey_team"</em></li>
+  <li>Remove country flag <em>"lembatta_expedition_advanced_survey_team"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Set variable <em>"science_ship_survey_speed"</em> = [object Object]</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"lembatta_expedition_advanced_survey_team"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Set variable <em>"science_ship_survey_speed"</em> = [object Object]</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Set country flag <em>"lembatta_expedition_trained_survey_team"</em></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Start Situation:</strong><ul>
+    <li>Type: Expedition to the Lembatta Cluster</li>
+    <li><strong>Target:</strong> event_target:solar_system_temp</li>
+    <li><strong>Effect:</strong><ul>
+      <li><em><strong>Behind the scenes:</strong></em><ul>
+        <li>Set variable <em>"expedition_ship_count"</em> = 1</li>
+        <li>Update Count Expedition Ships: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.1.html">STH_lembatta.1</a> after 5 days</li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entries shown above as "[object Object]" (the wiki's readable view cannot display these values):</p>
+
+<pre><code>if = {
+    limit = {
+        check_variable = {
+            which = science_ship_survey_speed
+            value &gt; 0.24
+        }
+    }
+    owner = {
+        set_country_flag = lembatta_expedition_advanced_survey_team
+    }
+}
+else_if = {
+    limit = {
+        check_variable = {
+            which = science_ship_survey_speed
+            value &gt; 0.09
+        }
+    }
+    owner = {
+        set_country_flag = lembatta_expedition_trained_survey_team
+    }
+}</code></pre>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.1.html">The Acheron Signal</a> (<code>STH_lembatta.1</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>expedition_lc_fleet_leader</code>, <code>lembatta_expedition_advanced_survey_team</code>, <code>lembatta_expedition_trained_survey_team</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.1.html">The Acheron Signal</a> (<code>STH_lembatta.1</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_situations.50.html">Expedition to the Lembatta Cluster</a> (<code>STH_expedition_situations.50</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_situations.50.html">Expedition to the Lembatta Cluster</a> (<code>STH_expedition_situations.50</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.1.html">The Acheron Signal</a> (<code>STH_lembatta.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.100.html"><code>STH_lembatta.100</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>expedition_lc_fleet_leader</code>, <code>lembatta_expedition_advanced_survey_team</code>, <code>lembatta_expedition_trained_survey_team</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

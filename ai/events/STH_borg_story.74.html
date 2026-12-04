@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_borg_story.74 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.74.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_borg_story.74</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.74</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.74">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.74</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set ship flag <em>"sth_first_contact_ship"</em></li>
+<li><strong>The fleet:</strong><ul>
+  <li>Set fleet flag <em>"sth_first_contact_fleet"</em></li>
+  <li>Set Event Locked: <strong>yes</strong></li></ul></li>
+<li>Remember this globally as target <em>"sth_first_contact_ship"</em></li>
+<li><strong>The fleet:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Set leader flag <em>"sth_first_contact_leader"</em></li>
+    <li>+200 Add Experience</li>
+    <li>Remember this globally as target <em>"sth_first_contact_leader"</em></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.75.html">STH_borg_story.75</a></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.75.html">April fourth, two thousand sixty-three</a> (<code>STH_borg_story.75</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 43 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>); this event is at depth 17.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.73.html">They went back and assimilated Earth</a> (<code>STH_borg_story.73</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.112.html">Borg Invasion successful</a> (<code>STH_borg_story.112</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.107.html">First Contact Failed</a> (<code>STH_borg_story.107</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.102.html"><code>STH_borg_story.102</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.95.html">This far, no further!</a> (<code>STH_borg_story.95</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.91.html">Warp speed achieved</a> (<code>STH_borg_story.91</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.90.html">The flight of the Phoenix</a> (<code>STH_borg_story.90</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.89.html">The flight of the Phoenix</a> (<code>STH_borg_story.89</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.84.html">The Interplexing Beacon destroyed</a> (<code>STH_borg_story.84</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.83.html">The outer hull</a> (<code>STH_borg_story.83</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.82.html">The Borg advance</a> (<code>STH_borg_story.82</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.80.html">Borg on [sth_first_contact_ship.GetName]</a> (<code>STH_borg_story.80</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.79.html">Borg on [sth_first_contact_ship.GetName]</a> (<code>STH_borg_story.79</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.78.html">The voice of the collective</a> (<code>STH_borg_story.78</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.76.html">Bozeman, Montana</a> (<code>STH_borg_story.76</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.75.html">April fourth, two thousand sixty-three</a> (<code>STH_borg_story.75</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.74.html"><code>STH_borg_story.74</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_first_contact_fleet</code>, <code>sth_first_contact_leader</code>, <code>sth_first_contact_ship</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

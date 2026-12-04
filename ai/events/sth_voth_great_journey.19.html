@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_voth_great_journey.19 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.19.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_voth_great_journey.19</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_voth_great_journey.19</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-voth-great-journey.html">Events &gt; sth_voth_great_journey</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_voth_great_journey&amp;selectedEvent=sth_voth_great_journey.19">https://www.stnewhorizons.org/events.html?namespace=sth_voth_great_journey&amp;selectedEvent=sth_voth_great_journey.19</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_voth_great_journey</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_voth_nomad_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Nomads Dlc: <strong>yes</strong></li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"sth_voth_hybrid_conversion_done"</em> is set</li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Has origin <strong>The Great Journey</strong></li></ul></li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"voth_theocracy"</em> is set</li></ul></li>
+  <li><strong>Any Galaxy Planet:</strong><ul>
+    <li>Planet flag <em>"voth_city_ship"</em> is set OR Has Carrier Flag: Voth City Ship</li>
+    <li><strong>Not:</strong> The owner exists</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "VOTH DEBUG: attempting to launch hybrid Voth conversion from sth_start.1001"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"voth_theocracy"</em> is set</li>
+    <li>Is Nomadic: <strong>no</strong></li>
+    <li><strong>Not:</strong> Has origin <strong>The Great Journey</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"voth_theocracy"</em> is set</li>
+      <li>Is Nomadic: <strong>no</strong></li>
+      <li><strong>Not:</strong> Has origin <strong>The Great Journey</strong></li></ul></li>
+    <li>Remember this as target <em>"sth_voth_hybrid_old_country"</em></li>
+    <li><strong>The capital planet:</strong><ul>
+      <li>Remember this as target <em>"sth_voth_hybrid_spawn_planet"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Target "sth voth hybrid spawn planet" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Planet flag <em>"voth_city_ship"</em> is set OR Has Carrier Flag: Voth City Ship</li>
+      <li><strong>Not:</strong> The owner exists</li></ul></li>
+    <li>Remember this as target <em>"sth_voth_hybrid_spawn_planet"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "sth voth hybrid spawn planet" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "sth voth hybrid spawn planet":</strong><ul>
+    <li><strong>Create a new species:</strong><ul>
+      <li>Name: Voth</li>
+      <li>Class: Saurian</li>
+      <li>Portrait: Voth</li>
+      <li>Homeworld: THIS</li>
+      <li>Namelist: Voth</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Reptilian</li>
+        <li>Trait: Venerable</li>
+        <li>Trait: Natural Physicists</li>
+        <li>Trait: Orthodox</li>
+        <li>Trait: Sedentary</li>
+        <li>Ideal Planet Class: Arkship</li></ul></li></ul></li>
+    <li><strong>Create a new country:</strong><ul>
+      <li>Name: Voth Theocracy</li>
+      <li>Type: Fail text</li>
+      <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+      <li><strong>Civics:</strong><ul>
+        <li>Civic: Circle of Elders</li>
+        <li>Civic: Distant Origins</li>
+        <li>Civic: Sleeping Giants</li></ul></li>
+      <li>Authority: Oligarchic</li>
+      <li>Origin: The Great Journey</li>
+      <li>Name List: Voth</li>
+      <li><strong>Ethos:</strong><ul>
+        <li>Ethic: Fanatic Spiritualist</li>
+        <li>Ethic: Xenophobe</li></ul></li>
+      <li>Species: Last Created Species</li>
+      <li><strong>Flag:</strong><ul>
+        <li><strong>Icon:</strong><ul>
+          <li>Category: Trek</li>
+          <li>File: Voth.Dds</li></ul></li>
+        <li><strong>Background:</strong><ul>
+          <li>Category: Backgrounds</li>
+          <li>File: Circle.Dds</li></ul></li>
+        <li><strong>Colors:</strong><ul>
+          <li>customcolor343</li>
+          <li>customcolor1942</li>
+          <li>null</li>
+          <li>null</li></ul></li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set Graphical Culture: Voth 01</li>
+        <li>Set City Graphical Culture: Reptilian 01</li>
+        <li>Set country flag <em>"voth_theocracy"</em></li>
+        <li>Set country flag <em>"custom_start_screen"</em></li>
+        <li>Set country flag <em>"generic_ent"</em></li>
+        <li>Set country flag <em>"delta_empire"</em></li>
+        <li>Set country flag <em>"init_spawned"</em></li>
+        <li>Set country flag <em>"first_alien_life"</em></li>
+        <li>Set country flag <em>"first_contact_event"</em></li>
+        <li>Set country flag <em>"is_stnh_fallen_empire"</em></li>
+        <li>Set country flag <em>"stnh_sleeping_giant"</em></li>
+        <li>Set country flag <em>"voth_theocracy_nomad"</em></li>
+        <li>Set country flag <em>"sth_voth_hybrid_conversion_done"</em></li>
+        <li>Set country flag <em>"sth_medium_galaxy"</em></li>
+        <li>Set country flag <em>"significant_power"</em></li>
+        <li>Remember this globally as target <em>"voth_theocracy"</em></li>
+        <li>Add Global Ship Design: NAME FE Starbase</li></ul></li></ul></li>
+    <li>Transfer ownership to: Target "voth theocracy"</li>
+    <li>Set Capital: <strong>yes</strong></li>
+    <li>Apply modifier <strong>"The City Ship"</strong> for -1 days</li>
+    <li>Clear Deposits: <strong>yes</strong></li>
+    <li>Add deposit: <strong>Bridge</strong></li>
+    <li>Add deposit: <strong>Hangar Bay</strong></li>
+    <li>Add deposit: <strong>Shield Generators</strong></li>
+    <li>Add deposit: <strong>Ship Central Reactor</strong></li>
+    <li>Add deposit: <strong>Onboard Lab</strong></li>
+    <li>Add deposit: <strong>Onboard Industrial Replicator</strong></li>
+    <li>Add deposit: <strong>Residential District</strong></li>
+    <li>Add deposit: <strong>Storage Bay</strong></li>
+    <li>Add deposit: <strong>Deck 1 Park</strong></li>
+    <li><strong>Generate Starting Pops:</strong><ul>
+      <li>+6000 Pops Species 1</li>
+      <li>Pops Ethic 1: Spiritualist</li></ul></li>
+    <li>Generate Voth Start Buildings: <strong>yes</strong></li>
+    <li>Set Carrier Flag: Voth City Ship</li>
+    <li>Set planet flag <em>"voth_city_ship"</em></li>
+    <li>Set Carrier Flag: Voth Starting Planets Added</li>
+    <li>Set planet flag <em>"voth_starting_planets_added"</em></li>
+    <li>Rename to <strong>"City Ship"</strong></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Remember this globally as target <em>"voth_theocracy"</em></li>
+      <li>Add Appropriate Start Techs: <strong>yes</strong></li>
+      <li><strong>Owner Species:</strong><ul>
+        <li>Set Species Homeworld: Prevprev</li>
+        <li><strong>Modify Species:</strong><ul>
+          <li>Species: This</li>
+          <li>Ideal Planet Class: Arkship</li></ul></li></ul></li></ul></li>
+    <li><strong>Target "voth theocracy":</strong><ul>
+      <li>Set Graphical Culture: Voth 01</li>
+      <li><strong>Set Country As Nomad Effect:</strong><ul>
+        <li>IS NOMAD: <strong>yes</strong></li></ul></li>
+      <li>Set Resource Converter: Nomadic Operational Reserves</li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/nomads.25.html">nomads.25</a></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.21.html">sth_voth_great_journey.21</a></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.1.html">sth_voth_great_journey.1</a> after 1 days</li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.10.html">sth_voth_great_journey.10</a> after 2 days</li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.12.html">sth_voth_great_journey.12</a> after 3 days</li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.13.html">sth_voth_great_journey.13</a> after 90 days</li></ul></li>
+    <li><em>Log: "VOTH DEBUG: hybrid launcher created clean Great Journey Voth country"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "sth voth hybrid old country" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "sth voth hybrid old country":</strong><ul>
+    <li><strong>Every Owned Starbase:</strong><ul>
+      <li>Transfer ownership to: Target "voth theocracy"</li></ul></li>
+    <li><em>Log: "VOTH DEBUG: transferred old Voth starbase to hybrid Great Journey country"</em></li>
+    <li><em>Log: "VOTH DEBUG: destroying old non-nomad Voth shell after clean hybrid recreation"</em></li>
+    <li>Destroy country: yes</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>) - via option 2 "Hybrid Voth Start."</li>
+</ul>
+
+<h2>Triggers (6)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/nomads.25.html"><code>nomads.25</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.1.html"><code>sth_voth_great_journey.1</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.10.html"><code>sth_voth_great_journey.10</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.12.html"><code>sth_voth_great_journey.12</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.13.html"><code>sth_voth_great_journey.13</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.21.html"><code>sth_voth_great_journey.21</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.19.html"><code>sth_voth_great_journey.19</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>custom_start_screen</code>, <code>delta_empire</code>, <code>first_alien_life</code>, <code>first_contact_event</code>, <code>generic_ent</code>, <code>init_spawned</code>, <code>is_stnh_fallen_empire</code>, <code>significant_power</code>, <code>sth_medium_galaxy</code>, <code>sth_voth_hybrid_conversion_done</code>, <code>stnh_sleeping_giant</code>, <code>voth_city_ship</code>, <code>voth_starting_planets_added</code>, <code>voth_theocracy</code>, <code>voth_theocracy_nomad</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

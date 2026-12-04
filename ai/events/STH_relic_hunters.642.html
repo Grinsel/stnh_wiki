@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Auction Concluded - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.642.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Auction Concluded</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relic_hunters.642</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.html">Events &gt; STH_relic_hunters</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.642">https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.642</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relic_hunters</code> (faction: generic, category: misc, 146 events)</li>
+<li><strong>Title:</strong> Auction Concluded (text key <code>STH_relic_hunters.relic_auction.title</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_smugglers_in_bar</code> (<a href="https://www.stnewhorizons.org/pictures/smugglers_in_bar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_relic_hunters_mechanics.txt</code></li>
+</ul>
+
+<h2>Description (6 variants)</h2>
+
+<p>The event text has 6 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 6</h2>
+
+<p>The auction has concluded! The [STH_relic_hunters_winning_bidder_country_cultural_owner.GetName] is now the proud owner of the [STH_relic_hunters_selling_country.GetAuctionedRelicName]. The [STH_relic_hunters_winning_bidder_country_cultural_owner.GetSpeciesNamePlural] people are grateful for the return of their heritage! This auction has improved our influence in the financial world, as well as making a tidy profit!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Target "STH relic hunters broker country" exists</li>
+<li>Target "STH relic hunters winning bidder country cultural owner" exists</li>
+</ul>
+
+<h2>Description variant 2 of 6</h2>
+
+<p>The auction has concluded! The [STH_relic_hunters_winning_bidder_country.GetName] is now the proud owner of the [STH_relic_hunters_selling_country.GetAuctionedRelicName]. This auction has improved our influence in the financial world, as well as making a tidy profit!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Target "STH relic hunters broker country" exists</li>
+<li><strong>Not:</strong> Target "STH relic hunters cultural owner country" exists</li>
+<li>Target "STH relic hunters winning bidder country" exists</li>
+</ul>
+
+<h2>Description variant 3 of 6</h2>
+
+<p>The auction has concluded! The [STH_relic_hunters_winning_bidder_country.GetName] is now the proud owner of the [STH_relic_hunters_selling_country.GetAuctionedRelicName]. The [STH_relic_hunters_cultural_owner_country.GetName] have learned of the auction and are angered at the sale of their cultural heritage (and of being outbid)! This auction has improved our influence in the financial world, as well as making a tidy profit!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Target "STH relic hunters broker country" exists</li>
+<li>Target "STH relic hunters cultural owner country" exists</li>
+<li>Target "STH relic hunters winning bidder country" exists</li>
+</ul>
+
+<h2>Description variant 4 of 6</h2>
+
+<p>The auction has concluded! The [STH_relic_hunters_winning_bidder_country_cultural_owner.GetName] is now the proud owner of the [STH_relic_hunters_selling_country.GetAuctionedRelicName]. The [STH_relic_hunters_winning_bidder_country_cultural_owner.GetSpeciesNamePlural] people are grateful for the return of their heritage! This auction has improved the influence of the [STH_relic_hunters_broker_country.GetName] in the financial world, as well as making them a tidy profit.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "STH relic hunters broker country" exists</li>
+<li>Target "STH relic hunters winning bidder country cultural owner" exists</li>
+</ul>
+
+<h2>Description variant 5 of 6</h2>
+
+<p>The auction has concluded! The [STH_relic_hunters_winning_bidder_country.GetName] is now the proud owner of the [STH_relic_hunters_selling_country.GetAuctionedRelicName]. This auction has improved the influence of the [STH_relic_hunters_broker_country.GetName] in the financial world, as well as making them a tidy profit.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "STH relic hunters broker country" exists</li>
+<li><strong>Not:</strong> Target "STH relic hunters cultural owner country" exists</li>
+<li>Target "STH relic hunters winning bidder country" exists</li>
+</ul>
+
+<h2>Description variant 6 of 6</h2>
+
+<p>The auction has concluded! The [STH_relic_hunters_winning_bidder_country.GetName] is now the proud owner of the [STH_relic_hunters_selling_country.GetAuctionedRelicName]. The [STH_relic_hunters_cultural_owner_country.GetName] have learned of the auction and are angered at the sale of their cultural heritage(and of being outbid)! This auction has improved the influence of the [STH_relic_hunters_broker_country.GetName] in the financial world, as well as making them a tidy profit.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "STH relic hunters broker country" exists</li>
+<li>Target "STH relic hunters winning bidder country" exists</li>
+<li>Target "STH relic hunters cultural owner country" exists</li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>This has been very profitable for us, and good for the [STH_relic_hunters_winning_bidder_country_cultural_owner.GetSpeciesNamePlural]!</li>
+<li>This has been very profitable for us!</li>
+<li>This has been very profitable! The [STH_relic_hunters_cultural_owner_country.GetName] should have bid higher.</li>
+<li>Excellent, and good for the [STH_relic_hunters_winning_bidder_country_cultural_owner.GetSpeciesNamePlural]!</li>
+<li>Excellent!</li>
+<li>Good that we got rid of the [STH_relic_hunters_selling_country.GetAuctionedRelicName] then...</li>
+</ol>
+
+<h2>Option 1 of 6: This has been very profitable for us, and good for the [STH_relic_hunters_winning_bidder_country_cultural_owner.GetSpeciesNamePlural]!</h2>
+
+<p>Button text key: <code>STH_relic_hunters.relic_auction.nobroker_relic_returned</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "STH relic hunters broker country" exists</li>
+<li>Target "STH relic hunters winning bidder country cultural owner" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "STH relic hunters winning bidder country cultural owner":</strong><ul>
+  <li>Gain Latinum -10</li>
+  <li>Add Relic: Yan-Isleth</li>
+  <li>Apply opinion modifier <em>"opinion_allowed_heritage_recovery"</em> towards Target "STH relic hunters selling country"</li></ul></li>
+<li>Gain Latinum +10</li>
+<li>Remove Relic: Yan-Isleth</li>
+<li>Large Fixed Influence Reward: <strong>yes</strong></li>
+<li>Large Scaling Unity Reward: <strong>yes</strong></li>
+<li>Small Scaling Latinum Reward: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 2 of 6: This has been very profitable for us!</h2>
+
+<p>Button text key: <code>STH_relic_hunters.relic_auction.nobroker_relic_bought</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "STH relic hunters broker country" exists</li>
+<li><strong>Not:</strong> Target "STH relic hunters cultural owner country" exists</li>
+<li>Target "STH relic hunters winning bidder country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "STH relic hunters winning bidder country":</strong><ul>
+  <li>Gain Latinum -10</li>
+  <li>Add Relic: Yan-Isleth</li></ul></li>
+<li>Gain Latinum +10</li>
+<li>Remove Relic: Yan-Isleth</li>
+<li>Large Fixed Influence Reward: <strong>yes</strong></li>
+<li>Large Scaling Unity Reward: <strong>yes</strong></li>
+<li>Small Scaling Latinum Reward: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 3 of 6: This has been very profitable! The [STH_relic_hunters_cultural_owner_country.GetName] should have bid higher.</h2>
+
+<p>Button text key: <code>STH_relic_hunters.relic_auction.nobroker_relic_bought_owner_angry</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "STH relic hunters broker country" exists</li>
+<li>Target "STH relic hunters winning bidder country" exists</li>
+<li>Target "STH relic hunters cultural owner country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "STH relic hunters winning bidder country":</strong><ul>
+  <li>Gain Latinum -10</li>
+  <li>Add Relic: Yan-Isleth</li></ul></li>
+<li>Gain Latinum +10</li>
+<li>Remove Relic: Yan-Isleth</li>
+<li>Large Fixed Influence Reward: <strong>yes</strong></li>
+<li>Large Scaling Unity Reward: <strong>yes</strong></li>
+<li>Small Scaling Latinum Reward: <strong>yes</strong></li>
+<li><strong>Target "STH relic hunters cultural owner country":</strong><ul>
+  <li>Set country flag <em>"STH_relic_hunters_relic_thief_known"</em></li>
+  <li>Apply opinion modifier <em>"opinion_sold_off_heritage"</em> towards Target "STH relic hunters selling country"</li>
+  <li>Apply opinion modifier <em>"opinion_sold_off_heritage"</em> towards Target "STH relic hunters winning bidder country"</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_relic_hunters_relic_thief_known</code></p>
+
+<h2>Option 4 of 6: Excellent, and good for the [STH_relic_hunters_winning_bidder_country_cultural_owner.GetSpeciesNamePlural]!</h2>
+
+<p>Button text key: <code>STH_relic_hunters.relic_auction.hasbroker_relic_returned</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "STH relic hunters broker country" exists</li>
+<li>Target "STH relic hunters winning bidder country cultural owner" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "STH relic hunters winning bidder country cultural owner":</strong><ul>
+  <li>Gain Latinum -10</li>
+  <li>Add Relic: Yan-Isleth</li>
+  <li>Apply opinion modifier <em>"opinion_allowed_heritage_recovery"</em> towards Target "STH relic hunters selling country"</li>
+  <li>Apply opinion modifier <em>"opinion_allowed_heritage_recovery"</em> towards Target "STH relic hunters broker country"</li></ul></li>
+<li><strong>Target "STH relic hunters broker country":</strong><ul>
+  <li>Large Fixed Influence Reward: <strong>yes</strong></li>
+  <li>Large Scaling Unity Reward: <strong>yes</strong></li>
+  <li>Small Scaling Latinum Reward: <strong>yes</strong></li></ul></li>
+<li>Gain Latinum +10</li>
+<li>Remove Relic: Yan-Isleth</li>
+</ul>
+
+<h2>Option 5 of 6: Excellent!</h2>
+
+<p>Button text key: <code>STH_relic_hunters.relic_auction.hasbroker_relic_bought</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "STH relic hunters broker country" exists</li>
+<li><strong>Not:</strong> Target "STH relic hunters cultural owner country" exists</li>
+<li>Target "STH relic hunters winning bidder country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "STH relic hunters winning bidder country":</strong><ul>
+  <li>Gain Latinum -10</li>
+  <li>Add Relic: Yan-Isleth</li></ul></li>
+<li><strong>Target "STH relic hunters broker country":</strong><ul>
+  <li>Large Fixed Influence Reward: <strong>yes</strong></li>
+  <li>Large Scaling Unity Reward: <strong>yes</strong></li>
+  <li>Small Scaling Latinum Reward: <strong>yes</strong></li></ul></li>
+<li>Gain Latinum +10</li>
+<li>Remove Relic: Yan-Isleth</li>
+</ul>
+
+<h2>Option 6 of 6: Good that we got rid of the [STH_relic_hunters_selling_country.GetAuctionedRelicName] then...</h2>
+
+<p>Button text key: <code>STH_relic_hunters.relic_auction.hasbroker_relic_bought_owner_angry</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "STH relic hunters broker country" exists</li>
+<li>Target "STH relic hunters winning bidder country" exists</li>
+<li>Target "STH relic hunters cultural owner country" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "STH relic hunters winning bidder country":</strong><ul>
+  <li>Gain Latinum -10</li>
+  <li>Add Relic: Yan-Isleth</li></ul></li>
+<li><strong>Target "STH relic hunters broker country":</strong><ul>
+  <li>Large Fixed Influence Reward: <strong>yes</strong></li>
+  <li>Large Scaling Unity Reward: <strong>yes</strong></li>
+  <li>Small Scaling Latinum Reward: <strong>yes</strong></li></ul></li>
+<li>Gain Latinum +10</li>
+<li>Remove Relic: Yan-Isleth</li>
+<li><strong>Target "STH relic hunters cultural owner country":</strong><ul>
+  <li>Set country flag <em>"STH_relic_hunters_relic_thief_known"</em></li>
+  <li>Apply opinion modifier <em>"opinion_sold_off_heritage"</em> towards Target "STH relic hunters selling country"</li>
+  <li>Apply opinion modifier <em>"opinion_sold_off_heritage"</em> towards Target "STH relic hunters winning bidder country"</li>
+  <li>Apply opinion modifier <em>"opinion_sold_off_heritage"</em> towards Target "STH relic hunters broker country"</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_relic_hunters_relic_thief_known</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.641.html"><code>STH_relic_hunters.641</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 54 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.600.html">Auctioning A Relic</a> (<code>STH_relic_hunters.600</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.600.html">Auctioning A Relic</a> (<code>STH_relic_hunters.600</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.641.html"><code>STH_relic_hunters.641</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.642.html">Auction Concluded</a> (<code>STH_relic_hunters.642</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>STH_relic_hunters_relic_thief_known</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

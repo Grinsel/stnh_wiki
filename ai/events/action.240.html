@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>action.240 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/action.240.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>action.240</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>action.240</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/action.html">Events &gt; action</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.240">https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.240</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>action</code> (faction: generic, category: misc, 78 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>on_action_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country type is <strong>Fail text</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Is the same as The root scope</li>
+        <li>Has communications with The root scope</li>
+        <li>Country flag <em>"suppress_first_contact_comms"</em> is set</li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li>Has Established Contact: Prev</li>
+        <li><strong>None of these:</strong><ul>
+          <li>Has Active First Contact With: Prev</li>
+          <li><strong>Has Relation Flag:</strong><ul>
+            <li>Who: Prev</li>
+            <li>Flag: Has Logged First Contact Error</li></ul></li>
+          <li><strong>Has Relation Flag:</strong><ul>
+            <li>Who: Prev</li>
+            <li>Flag: Just Encountered</li></ul></li></ul></li>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li>Is Amoeba Country Type: <strong>yes</strong></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>Any Active First Contact:</strong><ul>
+              <li><strong>Contact Country:</strong><ul>
+                <li>Is Amoeba Country Type: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li>Is Tiyanki Country Type: <strong>yes</strong></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>Any Active First Contact:</strong><ul>
+              <li><strong>Contact Country:</strong><ul>
+                <li>Is Tiyanki Country Type: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li>Is Crystal Country Type: <strong>yes</strong></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>Any Active First Contact:</strong><ul>
+              <li><strong>Contact Country:</strong><ul>
+                <li>Is Crystal Country Type: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li>Is Drone Country Type: <strong>yes</strong></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>Any Active First Contact:</strong><ul>
+              <li><strong>Contact Country:</strong><ul>
+                <li>Is Drone Country Type: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li>Country type is <strong>Cloud</strong></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>Any Active First Contact:</strong><ul>
+              <li><strong>Contact Country:</strong><ul>
+                <li>Country type is <strong>Cloud</strong></li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>The previous scope:</strong><ul>
+            <li>Country type is <strong>Caravaneer Fleet</strong> OR Country type is <strong>Caravaneer Home</strong></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>Any Active First Contact:</strong><ul>
+              <li><strong>Contact Country:</strong><ul>
+                <li>Country type is <strong>Caravaneer Fleet</strong> OR Country type is <strong>Caravaneer Home</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+    <li>Log Error: [Root.GetRealName] Has Encountered [This.GetRealName] (Country Type: [This.GetCountryType]) But Has Neither Communications With Them Nor An Active First Contact Site To Do So.</li>
+    <li><strong>The root scope:</strong><ul>
+      <li><strong>Set Relation Flag:</strong><ul>
+        <li>Who: Prev</li>
+        <li>Flag: Has Logged First Contact Error</li></ul></li>
+      <li>Establish Communications No Message: Prev</li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

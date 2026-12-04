@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Restored Faith - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Restored Faith</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_event.17</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.html">Events &gt; STH_MirrorUniverse_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.17">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.17</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_event</code> (faction: mirror, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Restored Faith (text key <code>STH_MirrorUniverse_event.17.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_defiant_escape_base</code> (<a href="https://www.stnewhorizons.org/pictures/defiant_escape_base.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "terran empire":</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"defiant_project_2_failed"</em> is set</li></ul></li>
+<li>Having no way to retreat - and not intending to, anyway - the Captain and his strike team have engaged in brutal and desperate fight with the [tholian_assembly.GetSpeciesName] defenders. The [tholian_assembly.GetSpeciesNamePlural] aboard the ship and facility where the ship was being held were no match for the [Root.Owner.GetName] forces that boarded the starship and liberated her from the [tholian_assembly.GetSpeciesNamePlural]. The futuristic weapons on the USS Defiant have made quick work of destroying the station where it was being held. Hopefully, they will soon make quick work of the Rebels, and the [Root.Owner.GetName] will soon be able to crush the Rebellion once and for all. The Captain has assumed command of the Defiant and has been ordered to take the ship back to Earth, with the hope that the weapons and technology aboard the ship will help the [Root.Owner.GetName] win the war. But several of the crew think they should take the Defiant to [coalition_of_hope.Capital.GetName] and wipe out the Rebellion's base and its fleet there.</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "terran empire":</strong><ul>
+  <li>Country flag <em>"defiant_project_2_failed"</em> is set</li></ul></li>
+<li>Having no way to retreat - and not intending to, anyway - the Captain and his strike team have engaged in brutal and desperate fight with the [tholian_assembly.GetSpeciesName] defenders. However, the [tholian_assembly.GetSpeciesNamePlural] aboard the ship and facility where the ship was being held were too powerful for the [Root.Owner.GetName] forces that boarded the starship and failed to liberate her from the [tholian_assembly.GetSpeciesNamePlural]. Aware of their defeat, the Captain triggered the self-destruct aboard the USS Defiant destroying the Tholian base in the process. Failing to acquire the futuristic starship for the [Root.Owner.GetName] will severely hamper their war effort, not to mention the loss of one of their most decorated officers.</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "MW Test"</em></li>
+<li><strong>Target "tholianBaseFaction":</strong><ul>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship flag <em>"tholianBaseStation"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"tholianBasePos"</em></li></ul></li>
+  <li><strong>Every Controlled Fleet:</strong><ul>
+    <li>Destroy Fleet: This</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Target "terran empire":</strong><ul>
+      <li>Country flag <em>"defiant_project_2_failed"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "terran empire":</strong><ul>
+    <li>Set country flag <em>"drydock_fed_hero_ship_nx"</em></li></ul></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Set leader flag <em>"defiant_leader"</em></li>
+    <li>Remember this globally as target <em>"defiant_leader"</em></li>
+    <li>Gain trait: <strong>Defiant Captain</strong></li>
+    <li>Gain trait: <strong>Legendary Admiral</strong></li>
+    <li>Set leader flag <em>"sthero"</em></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: USS Defiant</li>
+    <li><strong>Settings:</strong><ul>
+      <li>Can Upgrade: <strong>yes</strong></li>
+      <li>Can Change Composition: <strong>yes</strong></li>
+      <li>Uses Naval Capacity: <strong>no</strong></li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The root scope -&gt; The owner</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: USS Defiant NCC-1764</li>
+        <li>Design: Constitution-Class</li>
+        <li>Graphical Culture: In Federation</li>
+        <li>Prefix: <strong>no</strong></li>
+        <li><strong>Effect:</strong><ul>
+          <li>Set ship flag <em>"preset_reg"</em></li></ul></li></ul></li>
+      <li><strong>The newly created ship:</strong><ul>
+        <li>Set ship flag <em>"hero_ship"</em></li>
+        <li>Set ship flag <em>"USS_Defiant"</em></li>
+        <li>Remember this globally as target <em>"USS_Defiant"</em></li></ul></li>
+      <li>Assign leader: Target "defiant leader"</li>
+      <li>Set Location: Root</li>
+      <li>Set fleet flag <em>"TerranUSSDefiant"</em></li>
+      <li>Set fleet flag <em>"flag_ship"</em></li>
+      <li>Set fleet flag <em>"flag_ship_constitution"</em></li></ul></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Pick a random owned ship:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Ship flag <em>"USS_Defiant"</em> is set</li></ul></li>
+      <li>Apply modifier <strong>"TOS"</strong> for -1 days</li>
+      <li>Apply modifier <strong>"Enterprise"</strong> for -1 days</li></ul></li></ul></li></ul></li>
+<li>Destroy Ship: This</li>
+<li><strong>Target "coalition of hope":</strong><ul>
+  <li>Remember this as target <em>"coalition_of_hope"</em></li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li>Remember this as target <em>"rebelSpecies"</em></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:RebelSpecies</li>
+    <li>Name:</li>
+    <li>+3 Skill</li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Coalition Defence Fleet</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "coalition of hope"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Kumari</li>
+        <li>Graphical Culture: Andorian 01</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Andorian Attack Ship</li>
+        <li>Graphical Culture: Andorian 01</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Seleya</li>
+        <li>Graphical Culture: Vulcan 01</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Vulcan Attack Ship</li>
+        <li>Graphical Culture: Vulcan 01</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Skev</li>
+        <li>Graphical Culture: Tellarite 01</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Tellarite Attack Ship</li>
+        <li>Graphical Culture: Tellarite 01</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li>Assign leader: last_created_leader</li>
+      <li>Set Location: Owner.Capital Scope</li>
+      <li>Set Fleet Stance: Aggressive</li>
+      <li>Set Aggro Range Measure From: Self</li>
+      <li>+150 Set Aggro Range</li>
+      <li><strong>Queue Actions:</strong><ul>
+        <li><strong>Repeat:</strong><ul>
+          <li><strong>Find Closest Planet:</strong><ul>
+            <li><strong>Trigger:</strong><ul>
+              <li>Id: Rebeldef2.Trigger.1</li>
+              <li>Is Planet: Event Target:Coalition Of Hope.Capital Scope</li></ul></li>
+            <li><strong>Found Planet:</strong><ul>
+              <li>Orbit Planet: THIS</li>
+              <li><strong>Wait:</strong><ul>
+                <li>+20 Duration</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Set a course for [Root.Owner.Capital.GetName].</li>
+<li>Set a course for [coalition_of_hope.Capital.GetName].</li>
+<li>We will fight to the end!</li>
+</ol>
+
+<h2>Option 1 of 3: Set a course for [Root.Owner.Capital.GetName].</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.17.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"defiant_project_2_failed"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Study the Defiant</li>
+    <li>Location: Event Target:Terran Empire.Capital Scope</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.html">STH_MirrorUniverse_event.18</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.html">Dented Morale</a> (<code>STH_MirrorUniverse_event.18</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Set a course for [coalition_of_hope.Capital.GetName].</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.17.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "coalition of hope" exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"defiant_project_2_failed"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Crush the Rebellion</li>
+    <li>Location: Event Target:Coalition Of Hope.Capital Scope</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.19.html">STH_MirrorUniverse_event.19</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.19.html">Disobeyed Orders</a> (<code>STH_MirrorUniverse_event.19</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: We will fight to the end!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.17.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"defiant_project_2_failed"</em> is set</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.html">The Mirror Darkens</a> (<code>STH_MirrorUniverse_event.51</code>) - via option 1 "The [Root.Owner.GetName] will not be denied!"</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.html">Dented Morale</a> (<code>STH_MirrorUniverse_event.18</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.19.html">Disobeyed Orders</a> (<code>STH_MirrorUniverse_event.19</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 19 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.html">The Mirror Darkens</a> (<code>STH_MirrorUniverse_event.51</code>); this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.html">The Mirror Darkens</a> (<code>STH_MirrorUniverse_event.51</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.html">Restored Faith</a> (<code>STH_MirrorUniverse_event.17</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>defiant_leader</code>, <code>drydock_fed_hero_ship_nx</code>, <code>flag_ship</code>, <code>flag_ship_constitution</code>, <code>hero_ship</code>, <code>preset_reg</code>, <code>sthero</code>, <code>TerranUSSDefiant</code>, <code>USS_Defiant</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

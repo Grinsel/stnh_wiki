@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Duras Sisters Defeated - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3033.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Duras Sisters Defeated</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.3033</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3033">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.3033</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Duras Sisters Defeated (text key <code>STH_galactic_features.3033.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starshipExplosion</code> (<a href="https://www.stnewhorizons.org/pictures/starshipExplosion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As the Duras Sister's ship explodes in a fireball, the [veridian_ship.GetName] begins to access the damage, the first shot having previously taken the shields down resulting in extensive damage across the ship's key systems.</p>
+
+<p>The Chief Engineer frantically calls the bridge about the last torpedo which hit the ship.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"lursa_betor_defeated"</em> is set</li>
+  <li>Global flag <em>"lursa_betor_defeated_flag_complete"</em> is set</li></ul></li>
+<li>Country flag <em>"generations_battle_flag"</em> is set</li>
+<li><strong>FROM:</strong><ul>
+  <li>Country flag <em>"duras_rebellion_country"</em> is set</li></ul></li>
+<li><strong>FromFromFrom:</strong><ul>
+  <li>Fleet flag <em>"duras_rebellion_fleet"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"lursa_betor_defeated"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"duras_rebellion_country"</em> is set</li></ul></li>
+  <li>Destroy country: yes</li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>80:</strong><ul>
+    <li>Set country flag <em>"enterpriseD_crash"</em></li></ul></li>
+  <li><strong>20:</strong><ul>
+    <li>Set country flag <em>"enterpriseD_lives"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>The Warp Core is going critical.</li>
+<li>The Warp Core is going critical.</li>
+</ol>
+
+<h2>Option 1 of 2: The Warp Core is going critical.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3033.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"enterpriseD_crash"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.html">STH_galactic_features.3036</a> after 1 days</li>
+<li>Set global flag <em>"lursa_betor_defeated_flag_complete"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.html">Time is the fire in which we burn</a> (<code>STH_galactic_features.3036</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>lursa_betor_defeated_flag_complete</code></p>
+
+<h2>Option 2 of 2: The Warp Core is going critical.</h2>
+
+<p>Button text key: <code>STH_galactic_features.3033.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"enterpriseD_lives"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.html">STH_galactic_features.3036</a> after 1 days</li>
+<li>Set global flag <em>"lursa_betor_defeated_flag_complete"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.html">Time is the fire in which we burn</a> (<code>STH_galactic_features.3036</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>lursa_betor_defeated_flag_complete</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_fleet_destroyed_perp</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.html">Time is the fire in which we burn</a> (<code>STH_galactic_features.3036</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3033.html">Duras Sisters Defeated</a> (<code>STH_galactic_features.3033</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3033.html">Duras Sisters Defeated</a> (<code>STH_galactic_features.3033</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.html">Time is the fire in which we burn</a> (<code>STH_galactic_features.3036</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3037.html">So many things unfinished in our lives</a> (<code>STH_galactic_features.3037</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3038.html">Time has no meaning there</a> (<code>STH_galactic_features.3038</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3039.html">Time has no meaning there</a> (<code>STH_galactic_features.3039</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3040.html">You could stay forever...</a> (<code>STH_galactic_features.3040</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3041.html">Who am I to argue with history?</a> (<code>STH_galactic_features.3041</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3042.html">Sometimes it takes courage to try</a> (<code>STH_galactic_features.3042</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3045.html">History Repeats itself</a> (<code>STH_galactic_features.3045</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3043.html">Never let them take you off the bridge of that ship</a> (<code>STH_galactic_features.3043</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3044.html">Never let them take you off the bridge of that ship</a> (<code>STH_galactic_features.3044</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3046.html">Crash Landing</a> (<code>STH_galactic_features.3046</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3035.html">Duras Sisters Victorious</a> (<code>STH_galactic_features.3035</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>enterpriseD_crash</code>, <code>enterpriseD_lives</code>, <code>lursa_betor_defeated</code>, <code>lursa_betor_defeated_flag_complete</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Klingon Great Houses - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.6.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Klingon Great Houses</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_houses.6</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.html">Events &gt; STH_klingon_houses</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.6">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.6</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_houses</code> (faction: klingon, category: misc, 88 events)</li>
+<li><strong>Title:</strong> The Klingon Great Houses (text key <code>STH_klingon_mechanics.1500.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_qoNos</code> (<a href="https://www.stnewhorizons.org/pictures/qoNos.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_houses.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Klingon Empire has always been led by powerful houses, but every so often a new house reaches the level of greatness and worthy of a position at the top of Klingon society. The [great_house_target.GetName] has battled their way to the top and are ready to make their mark within the Klingon Empire.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+<li>Is independent</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"federation_integration_kdf_great_houses_integrate"</em> is set</li>
+  <li>Country flag <em>"federation_integration_kdf_great_houses_pirate"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_house_kor"</em> is set</li>
+    <li>Country type is <strong>Great House</strong></li></ul></li>
+  <li>Remember this as target <em>"klingon_kor"</em></li>
+  <li>Remember this as target <em>"great_house_target"</em></li>
+  <li>Set country flag <em>"new_created_great_house"</em> (30 days)</li></ul></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Official</li>
+  <li>Species: Event Target:KlingonSpecies</li>
+  <li>Name: Rynar</li>
+  <li>Gender: Male</li>
+  <li>+19 Set Age</li>
+  <li>+3 Skill</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Adaptable</li>
+    <li>Trait: Fortifier</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"fixPortrait"</em></li>
+    <li>Set leader flag <em>"sth_klingon_ho_kor"</em></li>
+    <li>Set leader flag <em>"leader_klingon_house_kor"</em></li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Remember this as target <em>"factionLeader"</em></li>
+  <li>Transfer ownership to: Target "klingon kor"</li></ul></li>
+<li>Gain 100 intel on Target "klingon kor"</li>
+<li><strong>Random System Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is the capital world</li></ul></li></ul></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 100</code></li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is a colony</li></ul></li></ul></li></ul></li>
+  <li>Set star flag <em>"great_houseOwned"</em></li>
+  <li>Set star flag <em>"great_houseOwner:@root"</em></li>
+  <li>Remember this as target <em>"great_house_hq_new"</em></li>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Weights:</strong><ul>
+      <li><code>base = 1</code></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 100</code></li>
+        <li>Is Star: <strong>no</strong></li>
+        <li>Is Moon: <strong>no</strong></li>
+        <li>Is Asteroid: <strong>no</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 50</code></li>
+        <li>Is a colony</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li>Is Star: <strong>no</strong></li></ul></li></ul></li>
+    <li>Remember this as target <em>"kdf_great_house_hq"</em></li></ul></li>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Great House HQ</li>
+    <li>Type: The Great Houses of the Klingon Empire</li>
+    <li>+299 Orbit Distance</li>
+    <li>+100 Orbit Angle</li>
+    <li>Owner: Event Target:Klingon Kor</li>
+    <li>Graphical Culture: Klingon</li>
+    <li>Random Pos: <strong>yes</strong></li>
+    <li><strong>Init Effect:</strong><ul>
+      <li>Rename to <strong>"House Of Kor HQ"</strong></li>
+      <li>Set Megastructure Flag: Klingon House Kor Hq</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set global flag <em>"gh_kor_exists"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_house_kor"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"new_great_house"</em></li>
+  <li>Assign leader: Target "factionLeader"</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>gh_kor_exists</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1502.html"><code>STH_klingon_mechanics.1502</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 12 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1502.html"><code>STH_klingon_mechanics.1502</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1502.html"><code>STH_klingon_mechanics.1502</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.1.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.10.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.10</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.11.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.11</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.2.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.4.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.5.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.5</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.6.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.6</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.7.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.7</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.8.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.8</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.9.html">The Klingon Great Houses</a> (<code>STH_klingon_houses.9</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fixPortrait</code>, <code>gh_kor_exists</code>, <code>great_houseOwned</code>, <code>great_houseOwner:@root</code>, <code>klingon_house_kor_hq</code>, <code>leader_klingon_house_kor</code>, <code>new_created_great_house</code>, <code>sth_klingon_ho_kor</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

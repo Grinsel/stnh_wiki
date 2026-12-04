@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_tng_mu.13 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.13.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_tng_mu.13</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tng_mu.13</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tng-mu.html">Events &gt; STH_tng_mu</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tng_mu&amp;selectedEvent=STH_tng_mu.13">https://www.stnewhorizons.org/events.html?namespace=STH_tng_mu&amp;selectedEvent=STH_tng_mu.13</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tng_mu</code> (faction: generic, category: misc, 12 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_tng_mu_scenario_mechanics.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "TNG Start - Create Fleets"</em></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a normal country OR Country type is <strong>Ufp Member World</strong> OR Country flag <em>"undine_vanguard"</em> is set OR Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong> OR Ship class is <strong>Science Ship</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>The leader exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Unassign leader</li></ul></li></ul></li>
+    <li>Delete Fleet: This</li></ul></li>
+  <li>Remember this as target <em>"temp_owner"</em></li>
+  <li>+0.00005 Create Fleet From Naval Cap</li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "temp owner"</li>
+      <li>Set Location: Event Target:Temp Owner.Capital Scope.Star</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Construction Ship</li>
+        <li>Graphical Culture: Event Target:Temp Owner</li>
+        <li>Prefix: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "temp owner"</li>
+      <li>Set Location: Event Target:Temp Owner.Capital Scope.Star</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Science Ship</li>
+        <li>Graphical Culture: Event Target:Temp Owner</li>
+        <li>Prefix: <strong>yes</strong></li></ul></li>
+      <li><strong>The owner:</strong><ul>
+        <li><strong>Create a new leader:</strong><ul>
+          <li>Name:</li>
+          <li>Species: Owner Species</li>
+          <li>Class: Scientist</li>
+          <li>Skill:</li></ul></li></ul></li>
+      <li>Assign leader: last_created_leader</li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_cardassian_alliance"</em> is set</li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Heavy Raider Blueprints</li>
+    <li>Message: <strong>no</strong></li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Battleship Blueprints</li>
+    <li>Message: <strong>no</strong></li></ul></li>
+  <li>+0.000005 Create Fleet From Naval Cap</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"coalition_of_hope_tng"</em> is set</li></ul></li>
+  <li>+0.000002 Create Fleet From Naval Cap</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>) - via option 5 "Create all Minors and Warp-Capables."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.13.html"><code>STH_tng_mu.13</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

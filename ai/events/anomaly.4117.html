@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Lurking in the Dark - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4117.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Lurking in the Dark</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4117</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4117">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4117</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Lurking in the Dark (text key <code>anomaly.4115.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>fromfrom</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_interior_battle</code> (<a href="https://www.stnewhorizons.org/pictures/interior_battle.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Our rescue force has been successful in gunning down the beast aboard the [From.From.GetName]. Sadly they didn't make it in time to save Science Officer [From.From.GetLeaderName] who died while trying to protect the crew.</p>
+
+<p>At least the ship is intact and the crew says they can go back to work soon. Our homeworld becomes abuzz about our military's bravery in handling the situation.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has authority type <strong>Machine Intelligence</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Our rescue force has been successful in gunning down the beast aboard the [From.From.GetName]. Unfortunately, they didn't make it in time to save Science Officer [From.From.GetLeaderName], who took terminal damage while trying to protect the crew units.</p>
+
+<p>At least the ship is intact and the crew informs us they can resume normal functions soon. Our homeworld's circuits are abuzz with updates on our military's efficacy in handling the situation.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has authority type <strong>Machine Intelligence</strong></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Unfortunate.</li>
+<li>Unfortunate.</li>
+</ol>
+
+<h2>Option 1 of 2: Unfortunate.</h2>
+
+<p>Button text key: <code>UNFORTUNATE</code></p>
+
+<p><strong>Tooltip:</strong> <em>Lose the ship's Science Leader. Your Empire gains the Inspired Army Recruits modifier.</em> (key <code>anomaly.4117.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has authority type <strong>Machine Intelligence</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Pick a random owned ship:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The fleet:</strong><ul>
+          <li>Fleet flag <em>"monster_infested_ship"</em> is set</li></ul></li></ul></li>
+      <li>Set Disabled: <strong>no</strong></li>
+      <li><strong>Kill leader:</strong><ul>
+        <li>Class: Scientist</li>
+        <li>Show Notification: <strong>no</strong></li></ul></li>
+      <li><strong>The fleet:</strong><ul>
+        <li>Remove fleet flag <em>"monster_infested_ship"</em></li></ul></li></ul></li>
+    <li>Apply modifier <strong>"Inspired Army Recruits"</strong> for 360 days</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Unfortunate.</h2>
+
+<p>Button text key: <code>UNFORTUNATE</code></p>
+
+<p><strong>Tooltip:</strong> <em>Lose the ship's Science Leader. Your Empire gains the Focused Army Unit Assemblers modifier.</em> (key <code>anomaly.4117.a.mach.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has authority type <strong>Machine Intelligence</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Pick a random owned ship:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The fleet:</strong><ul>
+          <li>Fleet flag <em>"monster_infested_ship"</em> is set</li></ul></li></ul></li>
+      <li>Set Disabled: <strong>no</strong></li>
+      <li><strong>Kill leader:</strong><ul>
+        <li>Class: Scientist</li>
+        <li>Show Notification: <strong>no</strong></li></ul></li>
+      <li><strong>The fleet:</strong><ul>
+        <li>Remove fleet flag <em>"monster_infested_ship"</em></li></ul></li></ul></li>
+    <li>Apply modifier <strong>"Focused Army Unit Assemblers"</strong> for 360 days</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

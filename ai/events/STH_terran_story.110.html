@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The New Enterprise - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_terran_story.110.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The New Enterprise</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_terran_story.110</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.html">Events &gt; STH_terran_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.110">https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.110</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_terran_story</code> (faction: mirror, category: story, 29 events)</li>
+<li><strong>Title:</strong> The New Enterprise (text key <code>STH_terran_story.110.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>STH_GFX_terran_nx_combatready</code> (<a href="https://www.stnewhorizons.org/pictures/terran_nx_combatready.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_terran_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A testament to the Starfleet's power and an incarnation of the [Root.GetName]'s glory, the NX-01, now known as the ISS Enterprise, leaves spacedock with a grace appropriate for her status as the [Root.GetSpeciesName] flagship.</p>
+
+<p>This vessel's unique weaponry is expected to be beyond anything the rebels have to offer, and top-of-the-line tactical systems will ensure that the enemy will have nowhere to hide.</p>
+
+<p>However, there is always room for improvement. While the [Root.GetName] can proceed with the remainder of the NX Project right away, some high-ranking Starfleet officers believe that the Enterprise should be taken to the frontlines first so that the prototype's performance can be evaluated in combat, as a basis for crew training and equipment configuration on her upcoming sisterships.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"builtNXterran"</em> is set</li>
+<li>Country flag <em>"terran_empire"</em> is set</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>She will prove her worth in battle!</li>
+<li>The [Root.GetName] needs those ships!</li>
+</ol>
+
+<h2>Option 1 of 2: She will prove her worth in battle!</h2>
+
+<p>Button text key: <code>STH_terran_story.110.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"terran_NX_needs_testing"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>terran_NX_needs_testing</code></p>
+
+<h2>Option 2 of 2: The [Root.GetName] needs those ships!</h2>
+
+<p>Button text key: <code>STH_terran_story.110.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The Honour Guard</li>
+  <li>Owner: Root</li>
+  <li>Location: Root.Capital Scope</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Add Research Option: The NX Project</li>
+  <li><strong>Add Tech Progress:</strong><ul>
+    <li>Tech: The NX Project</li>
+    <li>+0.5 Progress</li></ul></li>
+  <li>Add Research Option: YPS Antimatter Intermix Warp Reactor</li>
+  <li><strong>Add Tech Progress:</strong><ul>
+    <li>Tech: YPS Antimatter Intermix Warp Reactor</li>
+    <li>+0.5 Progress</li></ul></li>
+  <li>Add Research Option: Shuttlepod</li>
+  <li><strong>Add Tech Progress:</strong><ul>
+    <li>Tech: Shuttlepod</li>
+    <li>+0.5 Progress</li></ul></li>
+  <li>Add Research Option: Polarised Hull Plating</li>
+  <li><strong>Add Tech Progress:</strong><ul>
+    <li>Tech: Polarised Hull Plating</li>
+    <li>+0.5 Progress</li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>terran_NX_needs_testing</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

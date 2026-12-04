@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Alien Probe - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.14.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Alien Probe</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_united_earth_story.14</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.html">Events &gt; STH_united_earth_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&amp;selectedEvent=STH_united_earth_story.14">https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&amp;selectedEvent=STH_united_earth_story.14</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_united_earth_story</code> (faction: federation, category: story, 97 events)</li>
+<li><strong>Title:</strong> Alien Probe (text key <code>STH_united_earth_story.14.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_xindiProbe3</code> (<a href="https://www.stnewhorizons.org/pictures/xindiProbe3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_united_earth_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Engineering teams have successfully analysed the wreckage of the Alien probe.</p>
+
+<p>Certain quantum markers in the hull material indicate exposure to a class of subspace anomalies frequent to the Delphic Expanse, a turbulent region coreward.</p>
+
+<p>The vessel's damaged computer core reveals almost nothing short of the name of the alien race - Xindi.</p>
+
+<p>Determined to prevent further incursions into [Root.Owner.GetName] space, the Admiralty have proposed a mission into the Delphic Expanse to gain additional intelligence.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"xindi_crisis_wreckage_analysed"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"xindi_probe_target_country"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"xindi_probe_target_country"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Acknowledged.</li>
+</ol>
+
+<h2>Option 1 of 1: Acknowledged.</h2>
+
+<p>Button text key: <code>STH_united_earth_story.14.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"xindi_probe_target_country"</em> is set</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is player-controlled</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Enable special project:</strong><ul>
+        <li>Name: Select Expedition Leader</li>
+        <li>Location: Event Target:Xindi Probe Target Country.Capital Scope</li>
+        <li>Owner: Event Target:Xindi Probe Target Country</li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is AI-controlled</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Pick a random owned ship:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Ship class is <strong>Science Ship</strong></li>
+          <li>The leader exists</li></ul></li>
+        <li><strong>Weights:</strong><ul>
+          <li><code>base = 1</code></li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 1000</code></li>
+            <li>Ship flag <em>"flag_ship_nx"</em> is set OR Ship flag <em>"flag_ship"</em> is set</li></ul></li></ul></li>
+        <li><strong>The fleet:</strong><ul>
+          <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.15.html">STH_united_earth_story.15</a> after 15 days</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.15.html">The Expanse</a> (<code>STH_united_earth_story.15</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.html"><code>STH_united_earth_story.10</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.15.html">The Expanse</a> (<code>STH_united_earth_story.15</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 43 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.html"><code>STH_united_earth_story.10</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.html"><code>STH_united_earth_story.10</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.14.html">Alien Probe</a> (<code>STH_united_earth_story.14</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>xindi_crisis_wreckage_analysed</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

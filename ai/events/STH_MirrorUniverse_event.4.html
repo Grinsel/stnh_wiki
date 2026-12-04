@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Rebellion! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.4.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Rebellion!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_event.4</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.html">Events &gt; STH_MirrorUniverse_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.4">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.4</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_event</code> (faction: mirror, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Rebellion! (text key <code>STH_MirrorUniverse_event.4.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_rebels_attack_empire</code> (<a href="https://www.stnewhorizons.org/pictures/rebels_attack_empire.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [Root.GetName] has been oppressing the alien races they've subjugated for too long and they are now beginning to rise up against their [Root.GetSpeciesName] masters in the [coalition_of_hope.Capital.GetName] system.</p>
+
+<p>The planet has been taken over by these rebellious aliens and they have ships in orbit ready to strike against the [Root.GetName].</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Create Rebels:</strong><ul>
+    <li>Name: Coalition of Hope</li>
+    <li>Authority: Democratic</li>
+    <li>Civics:</li>
+    <li>Species: Event Target:VulcanSpecies</li>
+    <li><strong>Ethos:</strong><ul>
+      <li>Ethic: Xenophile</li>
+      <li>Ethic: Militarist</li>
+      <li>Ethic: Egalitarian</li></ul></li>
+    <li><strong>Flag:</strong><ul>
+      <li><strong>Icon:</strong><ul>
+        <li>Category: Trek</li>
+        <li>File: Coalition Of Hope.Dds</li></ul></li>
+      <li><strong>Background:</strong><ul>
+        <li>Category: Backgrounds</li>
+        <li>File: 00 Solid.Dds</li></ul></li>
+      <li><strong>Colors:</strong><ul>
+        <li>blue</li>
+        <li>blue</li>
+        <li>null</li>
+        <li>null</li></ul></li></ul></li>
+    <li>Released From Country: Root</li>
+    <li>Name List: Vulcan</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Remember this globally as target <em>"coalition_of_hope"</em></li>
+      <li>Set country flag <em>"coalition_of_hope"</em></li>
+      <li>Set Graphical Culture: Vulcan 01</li>
+      <li>Set Country Type: Fail text</li>
+      <li>Medium Economy Bundle: <strong>yes</strong></li>
+      <li><strong>The root scope -&gt; The source:</strong><ul>
+        <li>Transfer ownership to: Target "coalition of hope"</li>
+        <li>Transfer control to: Target "coalition of hope"</li>
+        <li>Remember this as target <em>"alien_rebellion_planet"</em></li>
+        <li><strong>The star system:</strong><ul>
+          <li><strong>If the following is true:</strong><ul>
+            <li>starbase exists</li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li><strong>Starbase:</strong><ul>
+              <li>Transfer ownership to: Target "coalition of hope"</li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>The root scope -&gt; The source's source:</strong><ul>
+        <li>Transfer ownership to: Target "coalition of hope"</li>
+        <li>Transfer control to: Target "coalition of hope"</li>
+        <li><strong>The star system:</strong><ul>
+          <li><strong>If the following is true:</strong><ul>
+            <li>starbase exists</li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li><strong>Starbase:</strong><ul>
+              <li>Transfer ownership to: Target "coalition of hope"</li></ul></li></ul></li></ul></li></ul></li>
+      <li>Establish Communications No Message: Event Target:Terran Empire</li>
+      <li>Establish Communications No Message: Event Target:Andorian Empire</li>
+      <li>Establish Communications No Message: Event Target:Tellarian Technocracy</li>
+      <li>Establish Communications No Message: Event Target:Vulcan High Command</li>
+      <li>Establish Communications No Message: Event Target:Denobulan Unity</li>
+      <li><strong>Give Technology:</strong><ul>
+        <li>Tech: Advanced Field Manipulations</li>
+        <li>Message: <strong>no</strong></li></ul></li>
+      <li><strong>Give Technology:</strong><ul>
+        <li>Tech: Defensive Force Fields</li>
+        <li>Message: <strong>no</strong></li></ul></li>
+      <li><strong>Give Technology:</strong><ul>
+        <li>Tech: YPS Antimatter Intermix Warp Reactor</li>
+        <li>Message: <strong>no</strong></li></ul></li>
+      <li><strong>Give Technology:</strong><ul>
+        <li>Tech: Gravity Manipulations</li>
+        <li>Message: <strong>no</strong></li></ul></li>
+      <li><strong>Give Technology:</strong><ul>
+        <li>Tech: Vulcan Gravimetric Sensor Techniques</li>
+        <li>Message: <strong>no</strong></li></ul></li>
+      <li><strong>Give Technology:</strong><ul>
+        <li>Tech: Tellarite Force Field Techniques</li>
+        <li>Message: <strong>no</strong></li></ul></li>
+      <li><strong>Give Technology:</strong><ul>
+        <li>Tech: Particle Phasers</li>
+        <li>Message: <strong>no</strong></li></ul></li>
+      <li><strong>Give Technology:</strong><ul>
+        <li>Tech: Nadion Coherent Particle-Weaponry</li>
+        <li>Message: <strong>no</strong></li></ul></li>
+      <li><strong>Give Technology:</strong><ul>
+        <li>Tech: Co-Efficient Phasers</li>
+        <li>Message: <strong>no</strong></li></ul></li>
+      <li><strong>Give Technology:</strong><ul>
+        <li>Tech: Advanced Co-Efficient Phasers</li>
+        <li>Message: <strong>no</strong></li></ul></li>
+      <li><strong>Give Technology:</strong><ul>
+        <li>Tech: Vulcan Expeditionary Group</li>
+        <li>Message: <strong>no</strong></li></ul></li>
+      <li><strong>Give Technology:</strong><ul>
+        <li>Tech: Destroyer Blueprints</li>
+        <li>Message: <strong>no</strong></li></ul></li>
+      <li>Apply modifier <strong>"Rebellion Advantage Naval Capacity Bonus"</strong></li>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Commander</li>
+        <li>Species: Event Target:VulcanSpecies</li>
+        <li>Name:</li>
+        <li>Skill:</li></ul></li>
+      <li><strong>The newly created leader:</strong><ul>
+        <li>Remember this as target <em>"coalition_of_hope_leader"</em></li></ul></li>
+      <li>Assign leader: Target "coalition of hope leader"</li>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Scientist</li>
+        <li>Species: Event Target:TellariteSpecies</li>
+        <li>Name:</li>
+        <li>Skill:</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Set leader flag <em>"stnh_hero_leader"</em></li></ul></li></ul></li>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Commander</li>
+        <li>Species: Event Target:AndorianSpecies</li>
+        <li>Name:</li>
+        <li>Skill:</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Set leader flag <em>"stnh_hero_leader"</em></li></ul></li></ul></li>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Commander</li>
+        <li>Species: Event Target:TellariteSpecies</li>
+        <li>Name:</li>
+        <li>Skill:</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Set leader flag <em>"stnh_hero_leader"</em></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Target "coalition of hope":</strong><ul>
+    <li>Sth Effect Mu Start Rebel War: <strong>yes</strong></li>
+    <li><strong>The root scope:</strong><ul>
+      <li>Set country flag <em>"alien_rebellion_begun"</em></li>
+      <li>Apply opinion modifier <em>"opinion_alien_rebels"</em> towards Target "coalition of hope"</li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li><strong>Effect:</strong><ul>
+        <li>Transfer ownership to: Target "coalition of hope"</li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Random Existing Design: Science Ship</li></ul></li>
+        <li>Set Location: Root.From</li></ul></li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li><strong>Effect:</strong><ul>
+        <li>Transfer ownership to: Target "coalition of hope"</li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name:</li>
+          <li>Random Existing Design: Construction Ship</li></ul></li>
+        <li>Set Location: Root.From</li></ul></li></ul></li>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Species: Event Target:AndorianSpecies</li>
+      <li>Name:</li>
+      <li>+3 Skill</li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: First Coalition Fleet</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Sth Effect Mu Rebel Fleet Setup: <strong>yes</strong></li>
+        <li>Set Location: Root.From</li></ul></li></ul></li>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Species: Event Target:VulcanSpecies</li>
+      <li>Name:</li>
+      <li>+3 Skill</li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Second Coalition Fleet</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Sth Effect Mu Rebel Fleet Setup: <strong>yes</strong></li>
+        <li>Set Location: Root.Fromfrom</li></ul></li></ul></li>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Species: Event Target:TellariteSpecies</li>
+      <li>Name:</li>
+      <li>+3 Skill</li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Third Coalition Fleet</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Sth Effect Mu Rebel Fleet Setup: <strong>yes</strong></li>
+        <li>Set Location: Root.Fromfrom</li></ul></li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Fouth Coalition Fleet</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Sth Effect Mu Rebel Fleet Setup: <strong>yes</strong></li>
+        <li>Set Location: Root.Fromfrom</li></ul></li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Fifth Coalition Fleet</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Sth Effect Mu Rebel Fleet Setup: <strong>yes</strong></li>
+        <li>Set Location: Root.Fromfrom</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Target "coalition of hope":</strong><ul>
+  <li><strong>Every Owned Starbase:</strong><ul>
+    <li>Set starbase size: <strong>Starbase (Level I)</strong></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.100.html">STH_terran_story.100</a> after 180 days (random delay up to 180 days)</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Wipe these aliens out!</li>
+<li>Become the [coalition_of_hope.GetName].</li>
+</ol>
+
+<h2>Option 1 of 2: Wipe these aliens out!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.4.a</code></p>
+
+<h2>Option 2 of 2: Become the [coalition_of_hope.GetName].</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.4.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "coalition of hope":</strong><ul>
+  <li>Set Player: Root</li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Every Controlled Fleet:</strong><ul>
+      <li>Clear Fleet Actions: This</li></ul></li>
+    <li>Remove modifier <strong>"Rebellion Advantage Naval Capacity Bonus"</strong></li>
+    <li>Apply modifier <strong>"Rebellion Advantage Naval Capacity Bonus"</strong> for 3650 days</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.60.html">STH_MirrorUniverse_event.60</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.60.html">Formation of the Alliance</a> (<code>STH_MirrorUniverse_event.60</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.3.html"><code>STH_MirrorUniverse_event.3</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.60.html">Formation of the Alliance</a> (<code>STH_MirrorUniverse_event.60</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.100.html">The NX Project</a> (<code>STH_terran_story.100</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.3.html"><code>STH_MirrorUniverse_event.3</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.3.html"><code>STH_MirrorUniverse_event.3</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.4.html">Rebellion!</a> (<code>STH_MirrorUniverse_event.4</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.60.html">Formation of the Alliance</a> (<code>STH_MirrorUniverse_event.60</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.100.html">The NX Project</a> (<code>STH_terran_story.100</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.101.html">The NX Project</a> (<code>STH_terran_story.101</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>alien_rebellion_begun</code>, <code>coalition_of_hope</code>, <code>stnh_hero_leader</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

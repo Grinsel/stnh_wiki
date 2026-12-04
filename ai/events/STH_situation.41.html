@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Statement from the Dominion - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_situation.41.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Statement from the Dominion</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_situation.41</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-situation.html">Events &gt; STH_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_situation&amp;selectedEvent=STH_situation.41">https://www.stnewhorizons.org/events.html?namespace=STH_situation&amp;selectedEvent=STH_situation.41</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_situation</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> Incoming Statement from the Dominion (text key <code>STH_situation.41.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings, I regret to inform you that one of your ships has crossed into our territory without authorization, I am sure you did not mean any insult and are more than happy to pay the price of their cargo in order for our Jem'Hadar official to release your citizens and no doubt you will be doing everything in your power to ensure, such an event does not happen again...</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"insult_target_country"</em></li>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is not the ruler</li></ul></li>
+      <li><strong>Weights:</strong><ul>
+        <li><code>base = 1</code></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 10000</code></li>
+          <li>Leader flag <em>"weyoun7vorta"</em> is set</li></ul></li></ul></li>
+      <li>Remember this as target <em>"insult_leader"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Thre is no record of this being your territory.</li>
+<li>We wil not accept this!</li>
+<li>Pay the fee.</li>
+</ol>
+
+<h2>Option 1 of 3: Thre is no record of this being your territory.</h2>
+
+<p>Button text key: <code>STH_situation.41.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> As we have mentioned borders can shift, I am sure you didn't mean to suggest we have lied.</li>
+</ul>
+
+<h2>Option 2 of 3: We wil not accept this!</h2>
+
+<p>Button text key: <code>STH_situation.41.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>+10 Add Situation Progress</li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+    <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "united federation of planets"</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Pay the fee.</h2>
+
+<p>Button text key: <code>STH_situation.41.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>-5 Add Situation Progress</li>
+<li><strong>The owner:</strong><ul>
+  <li>Massive Fixed Alloys Cost: <strong>yes</strong></li>
+  <li>Gain Latinum -200</li>
+  <li>Large Fixed Minerals Cost: <strong>yes</strong></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+    <li>Large Fixed Alloys Reward: <strong>yes</strong></li>
+    <li>Large Fixed Latinum Reward: <strong>yes</strong></li>
+    <li>Medium Plus Fixed Minerals Reward: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

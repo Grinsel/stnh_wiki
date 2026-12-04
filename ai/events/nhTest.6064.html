@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>nhTest.6064 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/nhTest.6064.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>nhTest.6064</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>nhTest.6064</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/nhtest.html">Events &gt; nhTest</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=nhTest&amp;selectedEvent=nhTest.6064">https://www.stnewhorizons.org/events.html?namespace=nhTest&amp;selectedEvent=nhTest.6064</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>nhTest</code> (faction: generic, category: misc, 28 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_test_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>+6 Is Difficulty</li>
+    <li>Global flag <em>"stnh_challenge_mode_on"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "Game difficulty is Grand Admiral + Challenge Mode"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>+6 Is Difficulty</li>
+      <li><strong>Not:</strong> Global flag <em>"stnh_challenge_mode_on"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "Game difficulty is Grand Admiral"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>+5 Is Difficulty</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "Game difficulty is Admiral"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>+4 Is Difficulty</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "Game difficulty is Commodore"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>+3 Is Difficulty</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "Game difficulty is Captain"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>+2 Is Difficulty</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "Game difficulty is Ensign"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>+1 Is Difficulty</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "Game difficulty is Cadet"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>+0 Is Difficulty</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "Game difficulty is Civilian"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/nhTest.6075.html"><code>nhTest.6075</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/nhTest.6080.html"><code>nhTest.6080</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6075.html"><code>nhTest.6075</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6075.html"><code>nhTest.6075</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6061.html"><code>nhTest.6061</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6062.html"><code>nhTest.6062</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6063.html"><code>nhTest.6063</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6064.html"><code>nhTest.6064</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6065.html"><code>nhTest.6065</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6080.html"><code>nhTest.6080</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

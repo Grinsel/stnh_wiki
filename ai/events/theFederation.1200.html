@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Manage Member World - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/theFederation.1200.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Manage Member World</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>theFederation.1200</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/thefederation.html">Events &gt; theFederation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.1200">https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.1200</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>theFederation</code> (faction: federation, category: misc, 119 events)</li>
+<li><strong>Title:</strong> Manage Member World (text key <code>theFederation.1200.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationFlag</code> (<a href="https://www.stnewhorizons.org/pictures/federationFlag.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Federation Member Worlds stand ready to attend the Federation council session to discuss a number of options with the Federation Council and Starfleet Command.</p>
+
+<p>Please invite a member world.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Ufp Member World</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"member_world_management_cooldown"</em> is set</li>
+      <li>Country flag <em>"member_world_seen_already"</em> is set</li></ul></li></ul></li>
+  <li>Set country flag <em>"member_world_manage_01"</em> (1 days)</li>
+  <li>Set country flag <em>"member_world_seen_already"</em> (30 days)</li>
+  <li>Remember this as target <em>"member_world_manage_01"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Ufp Member World</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"member_world_manage_01"</em> is set</li>
+      <li>Country flag <em>"member_world_manage_03"</em> is set</li>
+      <li>Country flag <em>"member_world_manage_04"</em> is set</li>
+      <li>Country flag <em>"member_world_manage_05"</em> is set</li>
+      <li>Country flag <em>"member_world_management_cooldown"</em> is set</li>
+      <li>Country flag <em>"member_world_seen_already"</em> is set</li></ul></li></ul></li>
+  <li>Set country flag <em>"member_world_manage_02"</em> (1 days)</li>
+  <li>Set country flag <em>"member_world_seen_already"</em> (30 days)</li>
+  <li>Remember this as target <em>"member_world_manage_02"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Ufp Member World</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"member_world_manage_01"</em> is set</li>
+      <li>Country flag <em>"member_world_manage_02"</em> is set</li>
+      <li>Country flag <em>"member_world_manage_04"</em> is set</li>
+      <li>Country flag <em>"member_world_manage_05"</em> is set</li>
+      <li>Country flag <em>"member_world_management_cooldown"</em> is set</li>
+      <li>Country flag <em>"member_world_seen_already"</em> is set</li></ul></li></ul></li>
+  <li>Set country flag <em>"member_world_manage_03"</em> (1 days)</li>
+  <li>Set country flag <em>"member_world_seen_already"</em> (30 days)</li>
+  <li>Remember this as target <em>"member_world_manage_03"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Ufp Member World</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"member_world_manage_01"</em> is set</li>
+      <li>Country flag <em>"member_world_manage_03"</em> is set</li>
+      <li>Country flag <em>"member_world_manage_02"</em> is set</li>
+      <li>Country flag <em>"member_world_manage_05"</em> is set</li>
+      <li>Country flag <em>"member_world_management_cooldown"</em> is set</li>
+      <li>Country flag <em>"member_world_seen_already"</em> is set</li></ul></li></ul></li>
+  <li>Set country flag <em>"member_world_manage_04"</em> (1 days)</li>
+  <li>Set country flag <em>"member_world_seen_already"</em> (30 days)</li>
+  <li>Remember this as target <em>"member_world_manage_04"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Ufp Member World</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"member_world_manage_01"</em> is set</li>
+      <li>Country flag <em>"member_world_manage_03"</em> is set</li>
+      <li>Country flag <em>"member_world_manage_04"</em> is set</li>
+      <li>Country flag <em>"member_world_manage_02"</em> is set</li>
+      <li>Country flag <em>"member_world_management_cooldown"</em> is set</li>
+      <li>Country flag <em>"member_world_seen_already"</em> is set</li></ul></li></ul></li>
+  <li>Set country flag <em>"member_world_manage_05"</em> (1 days)</li>
+  <li>Set country flag <em>"member_world_seen_already"</em> (30 days)</li>
+  <li>Remember this as target <em>"member_world_manage_05"</em></li></ul></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>Invite [member_world_manage_01.GetName].</li>
+<li>Invite [member_world_manage_02.GetName].</li>
+<li>Invite [member_world_manage_03.GetName].</li>
+<li>Invite [member_world_manage_04.GetName].</li>
+<li>Invite [member_world_manage_05.GetName].</li>
+<li>Request a revised list.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 7: Invite [member_world_manage_01.GetName].</h2>
+
+<p>Button text key: <code>theFederation.1200.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"member_world_manage_01"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"member_world_manage_01"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_01"</em> is set</li></ul></li>
+  <li>Set country flag <em>"selected_member_world"</em> (30 days)</li>
+  <li>Remember this as target <em>"selected_member_world"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">theFederation.1201</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">Manage Member World</a> (<code>theFederation.1201</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>selected_member_world</code></p>
+
+<h2>Option 2 of 7: Invite [member_world_manage_02.GetName].</h2>
+
+<p>Button text key: <code>theFederation.1200.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"member_world_manage_02"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"member_world_manage_02"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_02"</em> is set</li></ul></li>
+  <li>Set country flag <em>"selected_member_world"</em> (30 days)</li>
+  <li>Remember this as target <em>"selected_member_world"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">theFederation.1201</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">Manage Member World</a> (<code>theFederation.1201</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>selected_member_world</code></p>
+
+<h2>Option 3 of 7: Invite [member_world_manage_03.GetName].</h2>
+
+<p>Button text key: <code>theFederation.1200.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"member_world_manage_03"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"member_world_manage_03"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_03"</em> is set</li></ul></li>
+  <li>Set country flag <em>"selected_member_world"</em> (30 days)</li>
+  <li>Remember this as target <em>"selected_member_world"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">theFederation.1201</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">Manage Member World</a> (<code>theFederation.1201</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>selected_member_world</code></p>
+
+<h2>Option 4 of 7: Invite [member_world_manage_04.GetName].</h2>
+
+<p>Button text key: <code>theFederation.1200.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"member_world_manage_04"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"member_world_manage_04"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_04"</em> is set</li></ul></li>
+  <li>Set country flag <em>"selected_member_world"</em> (30 days)</li>
+  <li>Remember this as target <em>"selected_member_world"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">theFederation.1201</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">Manage Member World</a> (<code>theFederation.1201</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>selected_member_world</code></p>
+
+<h2>Option 5 of 7: Invite [member_world_manage_05.GetName].</h2>
+
+<p>Button text key: <code>theFederation.1200.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"member_world_manage_05"</em> is set</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"member_world_manage_05"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_05"</em> is set</li></ul></li>
+  <li>Set country flag <em>"selected_member_world"</em> (30 days)</li>
+  <li>Remember this as target <em>"selected_member_world"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">theFederation.1201</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">Manage Member World</a> (<code>theFederation.1201</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>selected_member_world</code></p>
+
+<h2>Option 6 of 7: Request a revised list.</h2>
+
+<p>Button text key: <code>theFederation.170.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country type is <strong>Ufp Member World</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"member_world_seen_already"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"member_world_manage_01"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"member_world_manage_01"</em></li></ul></li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"member_world_manage_02"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"member_world_manage_02"</em></li></ul></li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"member_world_manage_03"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"member_world_manage_03"</em></li></ul></li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"member_world_manage_04"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"member_world_manage_04"</em></li></ul></li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"member_world_manage_05"</em> is set</li></ul></li>
+    <li>Remove country flag <em>"member_world_manage_05"</em></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/theFederation.1200.html">theFederation.1200</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1200.html">Manage Member World</a> (<code>theFederation.1200</code>)</li>
+</ul>
+
+<h2>Option 7 of 7: Back.</h2>
+
+<p>Button text key: <code>theFederation.170.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">STH_federation_council.102</a></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_01"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"member_world_manage_01"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_02"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"member_world_manage_02"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_03"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"member_world_manage_03"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_04"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"member_world_manage_04"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_manage_05"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"member_world_manage_05"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"member_world_seen_already"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"member_world_seen_already"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"selected_member_world"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"selected_member_world"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>) - via option 2 "Manage Member Worlds."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1200.html">Manage Member World</a> (<code>theFederation.1200</code>) - via option 6 "Request a revised list."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1200.html">Manage Member World</a> (<code>theFederation.1200</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">Manage Member World</a> (<code>theFederation.1201</code>) - from option 1, option 2, option 3, option 4, option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1200.html">Manage Member World</a> (<code>theFederation.1200</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>member_world_manage_01</code>, <code>member_world_manage_02</code>, <code>member_world_manage_03</code>, <code>member_world_manage_04</code>, <code>member_world_manage_05</code>, <code>member_world_seen_already</code>, <code>selected_member_world</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

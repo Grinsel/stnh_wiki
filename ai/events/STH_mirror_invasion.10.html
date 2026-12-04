@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Broken Mirror - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Broken Mirror</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_mirror_invasion.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirror-invasion.html">Events &gt; STH_mirror_invasion</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&amp;selectedEvent=STH_mirror_invasion.10">https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&amp;selectedEvent=STH_mirror_invasion.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_mirror_invasion</code> (faction: mirror, category: misc, 44 events)</li>
+<li><strong>Title:</strong> Broken Mirror (text key <code>STH_mirror_invasion.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_MirrorUniverse1</code> (<a href="https://www.stnewhorizons.org/pictures/mirrorCrisis1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_mirror_invasion_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Apparently confirming [mirror_universe_escapee.GetName]'s story, the [Root.GetName] reports the detection of a large number of ships near the [mirror_universe_portal_system_1.GetName] black hole. The designs are Starfleet!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"mirror_universe_crisis_escapee_met"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The [Root.GetName] reports the detection of a large number of ships near the [mirror_universe_portal_system_1.GetName] black hole. The designs are Starfleet!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"mirror_universe_crisis_escapee_met"</em> is set</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Star flag <em>"mirror_universe_portal_system_1"</em> is set</li>
+  <li>Star flag <em>"terranInvasion"</em> is set</li></ul></li>
+<li>The owner exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"mirror_universe_crisis"</em> is set</li>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"united_earth"</em> is set</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"mirror_universe_crisis_resolved_won"</em> is set</li>
+    <li>Country flag <em>"mirror_universe_crisis_first_portal_seen"</em> is set</li>
+    <li>Country flag <em>"mirror_universe_crisis_full_invasion"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"mirror_universe_crisis_first_portal_seen"</em></li>
+  <li>Establish Communications No Message: Event Target:Terran Empire Vanguard</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Open a channel.</li>
+<li>Red alert!</li>
+</ol>
+
+<h2>Option 1 of 2: Open a channel.</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.10.a</code></p>
+
+<h2>Option 2 of 2: Red alert!</h2>
+
+<p>Button text key: <code>STH_mirror_invasion.10.b</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Not:</strong> Country flag <em>"terran_empire_vanguard_leader_met"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.11.html">STH_mirror_invasion.11</a> after 2 days</li></ul></li>
+    <li>Remove Point Of Interest: Mirror Universe Fed Spawn 1</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_entering_system_fleet</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.11.html">Broken Mirror</a> (<code>STH_mirror_invasion.11</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.10.html">Broken Mirror</a> (<code>STH_mirror_invasion.10</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.10.html">Broken Mirror</a> (<code>STH_mirror_invasion.10</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.11.html">Broken Mirror</a> (<code>STH_mirror_invasion.11</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>mirror_universe_crisis_first_portal_seen</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

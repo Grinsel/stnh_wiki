@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>crime.0 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/crime.0.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>crime.0</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>crime.0</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/crime.html">Events &gt; crime</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=crime&amp;selectedEvent=crime.0">https://www.stnewhorizons.org/events.html?namespace=crime&amp;selectedEvent=crime.0</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>crime</code> (faction: generic, category: misc, 5 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>crime_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Normal Events: <strong>yes</strong></li>
+<li>Is a normal country</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>For every owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a colony</li>
+    <li>Is Under Colonization: <strong>no</strong></li>
+    <li>Pops on planet: more than 4</li>
+    <li><strong>None of these:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Criminal Underworld Event Up</li></ul></li>
+      <li>Has active modifier <strong>Increased Benefits</strong></li>
+      <li>Has active modifier <strong>Activity Program</strong></li>
+      <li>Has active modifier <strong>Standby Mode</strong></li>
+      <li>Has active modifier <strong>Criminal Underworld</strong></li>
+      <li>Has active modifier <strong>Drone Deviancy</strong></li>
+      <li>Has active modifier <strong>Drone Corruption</strong></li>
+      <li>Has active modifier <strong>Gang Wars</strong></li>
+      <li>Has active modifier <strong>Center of Drug Trade</strong></li>
+      <li>Has active modifier <strong>Mob Rule</strong></li></ul></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Criminal Underworld Disappeared</li></ul></li></ul></li>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>All of:</strong><ul>
+        <li><strong>Count Owned Pop Amount:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Is Unemployed: <strong>yes</strong></li>
+            <li><strong>None of these:</strong><ul>
+              <li><strong>Has Living Standard:</strong><ul>
+                <li>Type: Utopian Abundance</li></ul></li>
+              <li><strong>Has Living Standard:</strong><ul>
+                <li>Type: Social Welfare</li></ul></li>
+              <li><strong>Has Living Standard:</strong><ul>
+                <li>Type: Shared Burdens</li></ul></li></ul></li></ul></li>
+          <li>Count: more than 300</li></ul></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is not a Gestalt Consciousness</li></ul></li></ul></li>
+      <li><strong>All of:</strong><ul>
+        <li><strong>Count Owned Pop Amount:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Is Unemployed: <strong>yes</strong></li>
+            <li><strong>None of the following:</strong><ul>
+              <li><strong>Has Living Standard:</strong><ul>
+                <li>Type: A Perfect State</li></ul></li></ul></li></ul></li>
+          <li>Count: more than 1000</li></ul></li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is a Gestalt Consciousness</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Carrier Event:</strong><ul>
+    <li>Id: Crime.1</li>
+    <li><code>days = 30</code></li>
+    <li>+10</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

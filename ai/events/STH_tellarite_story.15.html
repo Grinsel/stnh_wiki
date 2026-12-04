@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The colAndor Scrolls - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.15.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The colAndor Scrolls</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tellarite_story.15</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tellarite-story.html">Events &gt; STH_tellarite_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&amp;selectedEvent=STH_tellarite_story.15">https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&amp;selectedEvent=STH_tellarite_story.15</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tellarite_story</code> (faction: generic, category: story, 26 events)</li>
+<li><strong>Title:</strong> The colAndor Scrolls (text key <code>STH_tellarite_story.15.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationTellar</code> (<a href="https://www.stnewhorizons.org/pictures/federationTellar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tellarite_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Rogue elements within the [Root.GetName] military structure have taken it upon themselves to strike at [From.Capital.GetName] to force the return of the colAndor scrolls. While the [Root.GetRulerTitle] has condemned the attacks, many on [Root.Capital.GetName] wish to see them succeed swiftly.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"colAndorScrollsAttackTellar"</em> (720 days)</li>
+<li>Remember this globally as target <em>"triggered_colAndor_attack"</em></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Andorian Nationalists</li>
+  <li>Type: Faction</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Andorian.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: New Dawn.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>black</li>
+      <li>black</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set country flag <em>"andorianNationalists_colAndor"</em></li>
+    <li>Set country flag <em>"sth_event_country"</em></li>
+    <li>Remember this globally as target <em>"andorianNationalists_colAndor"</em></li>
+    <li><strong>Copy Techs From:</strong><ul>
+      <li><strong>Target:</strong> event_target:andorian_empire</li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Phaser Technology Principles</li>
+      <li>Message: <strong>no</strong></li></ul></li>
+    <li><strong>Give Technology:</strong><ul>
+      <li>Tech: Co-Efficient Phasers</li>
+      <li>Message: <strong>no</strong></li></ul></li>
+    <li><strong>For every country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>Any one of:</strong><ul>
+          <li>Has communications with The root scope AND Has communications with The root scope -&gt; The source</li>
+          <li>Is the same as The root scope</li>
+          <li>Is the same as The root scope -&gt; The source</li></ul></li></ul></li>
+      <li>Establish Communications No Message: Event Target:AndorianNationalists ColAndor</li></ul></li>
+    <li><strong>Create a new fleet:</strong><ul>
+      <li>Name: Andorian Nationalists</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Transfer ownership to: Target "andorianNationalists colAndor"</li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: IGS Shantherin Th'Clane</li>
+          <li>Design: Thris</li>
+          <li>Graphical Culture: Andorian 01</li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: IGS Thejal</li>
+          <li>Design: Thris</li>
+          <li>Graphical Culture: Andorian 01</li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: IGS Umarev</li>
+          <li>Design: Thris</li>
+          <li>Graphical Culture: Andorian 01</li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: IGS Tal Th'Shen</li>
+          <li>Design: Thris</li>
+          <li>Graphical Culture: Andorian 01</li></ul></li>
+        <li><strong>Create a new ship:</strong><ul>
+          <li>Name: IGS Shreevas</li>
+          <li>Design: Charal</li>
+          <li>Graphical Culture: Andorian 01</li></ul></li>
+        <li><strong>Set Location:</strong><ul>
+          <li><strong>Target:</strong> root.from.capital_scope</li>
+          <li>+400 Distance</li>
+          <li>+100 Angle</li></ul></li>
+        <li><strong>Queue Actions:</strong><ul>
+          <li>Move To: Root.From.Capital Scope</li>
+          <li>Orbit Planet: Root.From.Capital Scope</li>
+          <li>+30 Wait</li>
+          <li><strong>Effect:</strong><ul>
+            <li>Id: STH Tellarite Story.15.Effect.1</li>
+            <li><strong>ROOT:</strong><ul>
+              <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.17.html">STH_tellarite_story.17</a></li></ul></li>
+            <li><strong>ROOT -&gt; FROM:</strong><ul>
+              <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.19.html">STH_tellarite_story.19</a></li></ul></li>
+            <li><strong>For every country:</strong><ul>
+              <li><strong>Where:</strong><ul>
+                <li>Has communications with The root scope</li>
+                <li>Has communications with The root scope -&gt; The source</li>
+                <li><strong>None of these:</strong><ul>
+                  <li>Is the same as The root scope</li>
+                  <li>Is the same as The root scope -&gt; The source</li></ul></li></ul></li>
+              <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.23.html">STH_tellarite_story.23</a></li></ul></li></ul></li>
+          <li><strong>Effect:</strong><ul>
+            <li>Id: STH Tellarite Story.15.Effect.2</li>
+            <li>Delete Fleet: This</li>
+            <li><strong>Target "andorianNationalists colAndor":</strong><ul>
+              <li>Destroy country: yes</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>The source -&gt; The capital planet:</strong><ul>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Every Fleet In System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Ship class is <strong>Starbase</strong></li></ul></li></ul></li>
+      <li>Apply modifier <strong>"Disabled Starbase"</strong> for 480 days</li></ul></li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.16.html">STH_tellarite_story.16</a></li>
+  <li>Apply opinion modifier <em>"triggered_colAndor_attack"</em> towards Target "triggered colAndor attack"</li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has communications with The root scope</li>
+    <li>Has communications with The root scope -&gt; The source</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as The root scope</li>
+      <li>Is the same as The root scope -&gt; The source</li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.7.html">STH_tellarite_story.7</a></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Worrying!</li>
+</ol>
+
+<h2>Option 1 of 1: Worrying!</h2>
+
+<p>Button text key: <code>STH_tellarite_story.15.a</code></p>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.10.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.10</code>) - via option 4 "Worrying."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.13.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.13</code>) - via option 1 "Unfortunate."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.14.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.14</code>) - via option 1 "This is intolerable!"</li>
+</ul>
+
+<h2>Triggers (5)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.7.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.7</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.16.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.16</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.17.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.17</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.19.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.19</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.23.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.23</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 22 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.1.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.1</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.1.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.2.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.4.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.4</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.10.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.10</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.15.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.15</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>andorianNationalists_colAndor</code>, <code>colAndorScrollsAttackTellar</code>, <code>sth_event_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

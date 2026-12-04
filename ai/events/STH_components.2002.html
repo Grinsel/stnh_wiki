@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_components.2002 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_components.2002.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_components.2002</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_components.2002</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-components.html">Events &gt; STH_components</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.2002">https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.2002</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_components</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_component_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is In Combat: <strong>yes</strong></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Is an Assimilator empire</li>
+    <li>Country flag <em>"undine_vanguard"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"boarded_ship"</em></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>5:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 25</code></li>
+      <li>Has Hp Percentage: more than 0.95</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.05</code></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>The leader exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The leader:</strong><ul>
+          <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 60</code></li>
+      <li>Ship flag <em>"legend_ship"</em> is set OR Ship flag <em>"flag_ship"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 20</code></li>
+      <li>Is Large Ship Size:</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li>Is Medium Ship Size:</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Is Tiny Ship Size: <strong>yes</strong></li>
+      <li>Has Shield Hp: more than 1000</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Is Small Ship Size: <strong>yes</strong></li>
+      <li>Has Shield Hp: more than 2100</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Is Medium Ship Size: <strong>yes</strong></li>
+      <li>Has Shield Hp: more than 5500</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li>Is Large Ship Size: <strong>yes</strong></li>
+      <li>Has Shield Hp: more than 9000</li></ul></li>
+    <li>Apply modifier <strong>"Shields have held"</strong> for 20 days</li>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2017.html">STH_components.2017</a></li>
+      <li><strong>FromFromFrom:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2018.html">STH_components.2018</a></li></ul></li></ul></li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 5</code></li>
+      <li>+0 Has Shield Hp</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 25</code></li>
+      <li>Has Hp Percentage: fewer than 0.5</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 20</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 30</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li>Has Boarding T1: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -20</code></li>
+      <li>Has Boarding T2: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li>Has Boarding T3: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li>Is Large Ship Size:</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li>Is Medium Ship Size:</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -20</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li>Apply modifier <strong>"Intruder Alert"</strong> for 30 days</li>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: Intruder Alert</li>
+      <li><code>days = 1</code></li></ul></li>
+    <li>+0.25 Reduce Hp Percent</li>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2005.html">STH_components.2005</a></li>
+      <li><strong>FromFromFrom:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2010.html">STH_components.2010</a></li></ul></li></ul></li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 7</code></li>
+      <li>+0 Has Shield Hp</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 25</code></li>
+      <li>Has Hp Percentage: fewer than 0.35</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 20</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 30</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li>Has Boarding T1: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -20</code></li>
+      <li>Has Boarding T2: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li>Has Boarding T3: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li>Is Large Ship Size:</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li>Is Medium Ship Size:</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -20</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li>Apply modifier <strong>"Ship Sabotaged"</strong> for 30 days</li>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: Ship Sabotaged</li>
+      <li><code>days = 1</code></li></ul></li>
+    <li>+0.5 Reduce Hp Percent</li>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2006.html">STH_components.2006</a></li>
+      <li><strong>FromFromFrom:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2011.html">STH_components.2011</a></li></ul></li></ul></li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 20</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 30</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li>Has Boarding T1: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -20</code></li>
+      <li>Has Boarding T2: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li>Has Boarding T3: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li>Is Large Ship Size:</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li>Is Medium Ship Size:</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -20</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li>Apply modifier <strong>"Ship Disabled"</strong> for 30 days</li>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: Ship Disabled</li>
+      <li><code>days = 1</code></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2007.html">STH_components.2007</a></li>
+      <li><strong>FromFromFrom:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2012.html">STH_components.2012</a></li></ul></li></ul></li>
+    <li>+0.75 Reduce Hp Percent</li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li>Has Boarding T1: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 20</code></li>
+      <li>Has Boarding T2: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 30</code></li>
+      <li>Has Boarding T3: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 15</code></li>
+      <li>Has Advanced Ship Systems: <strong>yes</strong></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>For any owned ship where:</strong><ul>
+            <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>For any owned ship where:</strong><ul>
+            <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 25</code></li>
+      <li>Has Cutting Edge Ship Systems: <strong>yes</strong></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>For any owned ship where:</strong><ul>
+            <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>For any owned ship where:</strong><ul>
+            <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li>Has Cutting Edge Ship Systems: <strong>yes</strong></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T2: <strong>yes</strong></li></ul></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>For any owned ship where:</strong><ul>
+            <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.05</code></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>The leader exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The leader:</strong><ul>
+          <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.05</code></li>
+      <li><strong>Any one of:</strong><ul>
+        <li>Ship size is <strong>Flagship I</strong></li>
+        <li>Ship size is <strong>Flagship II</strong></li>
+        <li>Ship size is <strong>Flagship III</strong></li>
+        <li>Ship size is <strong>Flagship IV</strong></li>
+        <li>Ship size is <strong>Flagship VI</strong></li>
+        <li>Ship size is <strong>Flagship VIII</strong></li>
+        <li>Ship size is <strong>Flagship VII</strong></li>
+        <li>Ship size is <strong>Flagship VIIIa</strong></li>
+        <li>Ship size is <strong>Flagship VIIIb</strong></li>
+        <li>Ship size is <strong>Flagship</strong></li>
+        <li>Ship size is <strong>Flagship</strong></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 20</code></li>
+      <li>Is Large Ship Size:</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li>Is Medium Ship Size:</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 20</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 30</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li>Apply modifier <strong>"Intruders Repelled"</strong> for 30 days</li>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: Intruders Repelled</li>
+      <li><code>days = 1</code></li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2008.html">STH_components.2008</a></li>
+      <li><strong>FromFromFrom:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2009.html">STH_components.2009</a></li></ul></li></ul></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 20</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 30</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li>Has Boarding T1: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -20</code></li>
+      <li>Has Boarding T2: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li>Has Boarding T3: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -20</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 50</code></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>The leader exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The leader:</strong><ul>
+          <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li>Is Large Ship Size:</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li>Is Medium Ship Size:</li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2015.html">STH_components.2015</a></li>
+      <li><strong>FromFromFrom:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2016.html">STH_components.2016</a></li></ul></li></ul></li>
+    <li>Destroy Ship: THIS</li></ul></li>
+  <li><strong>5:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li>Num Ships: more than 1</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 20</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 30</code></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li>Has Boarding T1: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -20</code></li>
+      <li>Has Boarding T2: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li>Has Boarding T3: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -20</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li><strong>The fleet:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any one of:</strong><ul>
+          <li>Has active modifier <strong>Ship Sabotaged</strong></li>
+          <li>Has active modifier <strong>Ship Disabled</strong></li>
+          <li>Is Disabled: <strong>yes</strong></li>
+          <li>Has Armor Percentage: fewer than 0.25</li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.4</code></li>
+      <li><strong>Any one of:</strong><ul>
+        <li>Has Component: Shield Generator</li>
+        <li>Has Component: Shield Generator II</li>
+        <li>Has Component: Shield Generator III</li>
+        <li>Has Component: Hyper-Phasic Shield Generator</li>
+        <li>Has Component: Chromodynamic Shield Generator</li>
+        <li>Has Component: Hardened Shields</li>
+        <li>Has Component: Enhanced Hardened Shields</li>
+        <li>Has Component: Refractive Shields</li>
+        <li>Has Component: Spatial Shield Refractor</li>
+        <li>Has Component: Multi-Layered Shielding System</li>
+        <li>Has Component: Borg Central Plexus</li>
+        <li>Has Component: Borg Central Plexus</li>
+        <li>Has Component: Borg Central Plexus</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.25</code></li>
+      <li><strong>Any one of:</strong><ul>
+        <li>Has Component: Hyper-Phasic Shield Generator</li>
+        <li>Has Component: Chromodynamic Shield Generator</li>
+        <li>Has Component: Refractive Shields</li>
+        <li>Has Component: Spatial Shield Refractor</li>
+        <li>Has Component: Multi-Layered Shielding System</li>
+        <li>Has Component: Borg Central Plexus</li>
+        <li>Has Component: Borg Central Plexus</li>
+        <li>Has Component: Borg Central Plexus</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.6</code></li>
+      <li>Has Advanced Ship Systems: <strong>yes</strong></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>For any owned ship where:</strong><ul>
+            <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>For any owned ship where:</strong><ul>
+            <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.4</code></li>
+      <li>Has Cutting Edge Ship Systems: <strong>yes</strong></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T1: <strong>yes</strong></li></ul></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>For any owned ship where:</strong><ul>
+            <li>Has Boarding T2: <strong>yes</strong></li></ul></li></ul></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>For any owned ship where:</strong><ul>
+            <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.7</code></li>
+      <li>Has Cutting Edge Ship Systems: <strong>yes</strong></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Has Boarding T2: <strong>yes</strong></li></ul></li>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>For any owned ship where:</strong><ul>
+            <li>Has Boarding T3: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.05</code></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>The leader exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>The leader:</strong><ul>
+          <li>Is Hero: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0.05</code></li>
+      <li><strong>Any one of:</strong><ul>
+        <li>Ship size is <strong>Flagship I</strong></li>
+        <li>Ship size is <strong>Flagship II</strong></li>
+        <li>Ship size is <strong>Flagship III</strong></li>
+        <li>Ship size is <strong>Flagship IV</strong></li>
+        <li>Ship size is <strong>Flagship VI</strong></li>
+        <li>Ship size is <strong>Flagship VIII</strong></li>
+        <li>Ship size is <strong>Flagship VII</strong></li>
+        <li>Ship size is <strong>Flagship VIIIa</strong></li>
+        <li>Ship size is <strong>Flagship VIIIb</strong></li>
+        <li>Ship size is <strong>Flagship</strong></li>
+        <li>Ship size is <strong>Flagship</strong></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -30</code></li>
+      <li>Is Large Ship Size:</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = -10</code></li>
+      <li>Is Medium Ship Size:</li></ul></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2014.html">STH_components.2014</a></li></ul></li>
+    <li><strong>The source:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2013.html">STH_components.2013</a></li></ul></li>
+    <li><strong>The fleet:</strong><ul>
+      <li>Transfer ownership to: The source</li>
+      <li><strong>Set Timed Fleet Flag:</strong><ul>
+        <li>Flag: Boarding Cooldown</li>
+        <li><code>days = 90</code></li></ul></li>
+      <li><strong>Set Timed Fleet Flag:</strong><ul>
+        <li>Flag: Boarding Prize Fleet</li>
+        <li><code>days = 90</code></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2001.html"><code>STH_components.2001</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (14)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2005.html">Intruders Onboard</a> (<code>STH_components.2005</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2006.html">Ship Sabotaged!</a> (<code>STH_components.2006</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2007.html">Ship Disabled!</a> (<code>STH_components.2007</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2008.html">Ship Defended!</a> (<code>STH_components.2008</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2009.html">Ship Boarding unsuccessful</a> (<code>STH_components.2009</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2010.html">Enemy Ship Successfully Boarded</a> (<code>STH_components.2010</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2011.html">Ship Successfully Sabotaged</a> (<code>STH_components.2011</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2012.html">Ship Successfully Disabled</a> (<code>STH_components.2012</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2013.html">We have captured a ship</a> (<code>STH_components.2013</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2014.html">Ship has been captured</a> (<code>STH_components.2014</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2015.html">Ship has been destroyed</a> (<code>STH_components.2015</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2016.html">Ship has been destroyed</a> (<code>STH_components.2016</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2017.html">Shields hold</a> (<code>STH_components.2017</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2018.html">Enemies Shields Hold</a> (<code>STH_components.2018</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2000.html"><code>STH_components.2000</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2000.html"><code>STH_components.2000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2001.html"><code>STH_components.2001</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2002.html"><code>STH_components.2002</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>boarding_cooldown</code>, <code>boarding_prize_fleet</code>, <code>sh_intruder_alert</code>, <code>sh_invaders_repelled</code>, <code>sh_ship_disabled</code>, <code>sh_ship_sabotaged</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

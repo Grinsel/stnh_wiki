@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Lembatta Expedition Log - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_lembatta.160.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Lembatta Expedition Log</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_lembatta.160</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.html">Events &gt; STH_lembatta</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&amp;selectedEvent=STH_lembatta.160">https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&amp;selectedEvent=STH_lembatta.160</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_lembatta</code> (faction: generic, category: misc, 59 events)</li>
+<li><strong>Title:</strong> Lembatta Expedition Log (text key <code>STH_lembatta.160.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_lembatta_cluster</code> (<a href="https://www.stnewhorizons.org/pictures/Lembatta_Cluster.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_lembatta_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>This ledger records optional work uncovered by the expedition. These projects are not required to reach the Citadel Node, but each turns a recovered site into a lasting part of Lembatta's legacy.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"lembatta_site_outer_buoy_complete"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"lembatta_acheron_observatory_unlocked"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.161.html">STH_lembatta.161</a> after 1 days</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"lembatta_site_veil_relay_complete"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"lembatta_veil_relay_operation_unlocked"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.162.html">STH_lembatta.162</a> after 1 days</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"lembatta_site_quarantine_world_complete"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"lembatta_havenfall_monitor_unlocked"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.163.html">STH_lembatta.163</a> after 1 days</li></ul></li>
+</ul>
+
+<h2>Options (9)</h2>
+
+<ol>
+<li>Acheron Relay Observatory: construction project available.</li>
+<li>Acheron Relay Observatory: operational.</li>
+<li>Sable Moon Archive: archaeological site discovered.</li>
+<li>Sable Moon Archive: excavation complete.</li>
+<li>Veil Relay Stabilization: construction project available.</li>
+<li>Veil Relay Stabilization: complete.</li>
+<li>Havenfall Quarantine Monitor: construction project available.</li>
+<li>Havenfall Quarantine Monitor: operational.</li>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 9: Acheron Relay Observatory: construction project available.</h2>
+
+<p>Button text key: <code>STH_lembatta.160.acheron_available</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"lembatta_acheron_observatory_unlocked"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"lembatta_acheron_observatory_complete"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 9: Acheron Relay Observatory: operational.</h2>
+
+<p>Button text key: <code>STH_lembatta.160.acheron_complete</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"lembatta_acheron_observatory_complete"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 9: Sable Moon Archive: archaeological site discovered.</h2>
+
+<p>Button text key: <code>STH_lembatta.160.sable_available</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"lembatta_sable_moon_digsite_discovered"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"lembatta_sable_moon_digsite_complete"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 4 of 9: Sable Moon Archive: excavation complete.</h2>
+
+<p>Button text key: <code>STH_lembatta.160.sable_complete</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"lembatta_sable_moon_digsite_complete"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 5 of 9: Veil Relay Stabilization: construction project available.</h2>
+
+<p>Button text key: <code>STH_lembatta.160.relay_available</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"lembatta_veil_relay_operation_unlocked"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"lembatta_veil_relay_operation_complete"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 6 of 9: Veil Relay Stabilization: complete.</h2>
+
+<p>Button text key: <code>STH_lembatta.160.relay_complete</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"lembatta_veil_relay_operation_complete"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 7 of 9: Havenfall Quarantine Monitor: construction project available.</h2>
+
+<p>Button text key: <code>STH_lembatta.160.havenfall_available</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"lembatta_havenfall_monitor_unlocked"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"lembatta_havenfall_monitor_complete"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 8 of 9: Havenfall Quarantine Monitor: operational.</h2>
+
+<p>Button text key: <code>STH_lembatta.160.havenfall_complete</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"lembatta_havenfall_monitor_complete"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 9 of 9: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.161.html">Opportunity: Acheron Relay Observatory</a> (<code>STH_lembatta.161</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.162.html">Opportunity: Stabilize the Veil Relay</a> (<code>STH_lembatta.162</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.163.html">Opportunity: Establish a Havenfall Monitor</a> (<code>STH_lembatta.163</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.101.html">The Beacon Speaks</a> (<code>STH_lembatta.101</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.101.html">The Beacon Speaks</a> (<code>STH_lembatta.101</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.161.html">Opportunity: Acheron Relay Observatory</a> (<code>STH_lembatta.161</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_lembatta.160.html">Lembatta Expedition Log</a> (<code>STH_lembatta.160</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

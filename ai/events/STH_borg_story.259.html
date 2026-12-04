@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Advanced Drone Attacking - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.259.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Advanced Drone Attacking</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.259</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.259">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.259</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> Advanced Drone Attacking (text key <code>STH_borg_story.259.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgFutureDrone4</code> (<a href="https://www.stnewhorizons.org/pictures/borgFutureDrone4.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Response from target received: \"You will try.\"</p>
+
+<p>Target engaging tactical drones. Combat capability exceeds baseline predictions. Exo-plating: Poly-deutonic alloy. Force-field: Multi-spatial modulation. Adaptation rate consistent with theoretical multi-dimensional analysis algorithms.</p>
+
+<p>Adaptations ineffective. Unable to compensate.</p>
+
+<p>Reassess strategy.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Ship flag <em>"tried_adaptation_1"</em> is set</li>
+  <li>Ship flag <em>"tried_adaptation_2"</em> is set</li>
+  <li>Ship flag <em>"tried_adaptation_3"</em> is set</li>
+  <li>Ship flag <em>"tried_adaptation_4"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Adaptations ineffective. Unable to compensate.</p>
+
+<p>Reassess strategy.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Ship flag <em>"tried_adaptation_1"</em> is set OR Ship flag <em>"tried_adaptation_2"</em> is set OR Ship flag <em>"tried_adaptation_3"</em> is set OR Ship flag <em>"tried_adaptation_4"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>+0.1 Reduce Hp Percent</li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Transport additional drones to target location. Subdue target.</li>
+<li>Triaxilate internal forcefields. Contain target.</li>
+<li>Isolate target cortical interlink frequency. Override behavior.</li>
+<li>Increase tetryon particle density. Overload target shield capacity.</li>
+<li>Shift operational focus to new parameter: Terminate target.</li>
+</ol>
+
+<h2>Option 1 of 5: Transport additional drones to target location. Subdue target.</h2>
+
+<p>Button text key: <code>STH_borg_story.259.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Ship flag <em>"tried_adaptation_1"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>90:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.259.html">STH_borg_story.259</a></li>
+      <li>Set ship flag <em>"tried_adaptation_1"</em></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.260.html">STH_borg_story.260</a></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.8</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.7</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.6</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.5</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.4</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.3</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.259.html">Advanced Drone Attacking</a> (<code>STH_borg_story.259</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.260.html">Operation Concluded</a> (<code>STH_borg_story.260</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>tried_adaptation_1</code></p>
+
+<h2>Option 2 of 5: Triaxilate internal forcefields. Contain target.</h2>
+
+<p>Button text key: <code>STH_borg_story.259.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Ship flag <em>"tried_adaptation_2"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>90:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.259.html">STH_borg_story.259</a></li>
+      <li>Set ship flag <em>"tried_adaptation_2"</em></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.260.html">STH_borg_story.260</a></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.8</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.7</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.6</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.5</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.4</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.3</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.259.html">Advanced Drone Attacking</a> (<code>STH_borg_story.259</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.260.html">Operation Concluded</a> (<code>STH_borg_story.260</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>tried_adaptation_2</code></p>
+
+<h2>Option 3 of 5: Isolate target cortical interlink frequency. Override behavior.</h2>
+
+<p>Button text key: <code>STH_borg_story.259.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Ship flag <em>"tried_adaptation_3"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>90:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.259.html">STH_borg_story.259</a></li>
+      <li>Set ship flag <em>"tried_adaptation_3"</em></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.260.html">STH_borg_story.260</a></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.8</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.7</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.6</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.5</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.4</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.3</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.259.html">Advanced Drone Attacking</a> (<code>STH_borg_story.259</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.260.html">Operation Concluded</a> (<code>STH_borg_story.260</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>tried_adaptation_3</code></p>
+
+<h2>Option 4 of 5: Increase tetryon particle density. Overload target shield capacity.</h2>
+
+<p>Button text key: <code>STH_borg_story.259.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Ship flag <em>"tried_adaptation_4"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>90:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.259.html">STH_borg_story.259</a></li>
+      <li>Set ship flag <em>"tried_adaptation_4"</em></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.260.html">STH_borg_story.260</a></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.8</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.7</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.6</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.5</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.4</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Has Hp Percentage: fewer than 0.3</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.259.html">Advanced Drone Attacking</a> (<code>STH_borg_story.259</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.260.html">Operation Concluded</a> (<code>STH_borg_story.260</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>tried_adaptation_4</code></p>
+
+<h2>Option 5 of 5: Shift operational focus to new parameter: Terminate target.</h2>
+
+<p>Button text key: <code>STH_borg_story.259.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.260.html">STH_borg_story.260</a></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li>Ship flag <em>"tried_adaptation_1"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li>Ship flag <em>"tried_adaptation_2"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li>Ship flag <em>"tried_adaptation_3"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 5</code></li>
+        <li>Ship flag <em>"tried_adaptation_4"</em> is set</li></ul></li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.257.html">STH_borg_story.257</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.257.html">Operation Failed</a> (<code>STH_borg_story.257</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.260.html">Operation Concluded</a> (<code>STH_borg_story.260</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.258.html">Target Boarded Our Vessel</a> (<code>STH_borg_story.258</code>) - via option 1 "Inform target: \"You will be assimilated. Resistance is futile.\""</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.259.html">Advanced Drone Attacking</a> (<code>STH_borg_story.259</code>) - via option 1 "Transport additional drones to target location. Subdue target.", option 2 "Triaxilate internal forcefields. Contain target.", option 3 "Isolate target cortical interlink frequency. Override behavior.", option 4 "Increase tetryon particle density. Overload target shield capacity."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.257.html">Operation Failed</a> (<code>STH_borg_story.257</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.259.html">Advanced Drone Attacking</a> (<code>STH_borg_story.259</code>) - from option 1, option 2, option 3, option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.260.html">Operation Concluded</a> (<code>STH_borg_story.260</code>) - from option 1, option 2, option 3, option 4, option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.255.html">Vessel Intercepted</a> (<code>STH_borg_story.255</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.255.html">Vessel Intercepted</a> (<code>STH_borg_story.255</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.256.html">Vessel Resisting</a> (<code>STH_borg_story.256</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.257.html">Operation Failed</a> (<code>STH_borg_story.257</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.258.html">Target Boarded Our Vessel</a> (<code>STH_borg_story.258</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.259.html">Advanced Drone Attacking</a> (<code>STH_borg_story.259</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.260.html">Operation Concluded</a> (<code>STH_borg_story.260</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>tried_adaptation_1</code>, <code>tried_adaptation_2</code>, <code>tried_adaptation_3</code>, <code>tried_adaptation_4</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

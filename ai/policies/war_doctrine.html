@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>War Doctrine - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/war_doctrine.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>War Doctrine</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>war_doctrine</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=war_doctrine">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=war_doctrine</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 6</li>
+<li><strong>File:</strong> <code>00_policies.txt</code></li>
+<li><strong>Name key:</strong> <code>policy_war_doctrine</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>There are many ways to prosecute a war to a successful conclusion. We must choose the doctrine that best plays to our strengths and weaknesses.</p>
+
+<p>(Text from localisation key <code>policy_war_doctrine_desc</code>; the interactive page looks up <code>war_doctrine_desc</code> and shows no description for this entry.)</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li>Has adopted tradition <strong>Supremacy Traditions Finished</strong></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: Defense in Depth</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>defense_in_depth_doctrine</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Let the enemy come to us. We shall fight them for every planet, every moon, every asteroid that lies within our space. We shall never surrender.</p>
+
+<h4>Modifiers of Defense in Depth</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+10% Home Territory Fire Rate</li></ul></li>
+</ul>
+
+<h4>AI weight of Defense in Depth</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h3>Option 2: Hit and Run</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>hit_and_run_doctrine</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>A superior foe can be gradually whittled down by repeated hit and run attacks. The killing blow is delivered only when the odds are favorable.</p>
+
+<h4>Modifiers of Hit and Run</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+2 Ship Disengage Opportunities Add</li>
+  <li>+33% Disengage Chance</li>
+  <li>-25% Emergency FTL</li></ul></li>
+</ul>
+
+<h4>AI weight of Hit and Run</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Pacifist</strong> ethic</li>
+    <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<h3>Option 3: Rapid Deployment</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>rapid_deployment_doctrine</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>We must move quickly to strike where the enemy is weakest, and defend where the enemy means to attack. Maneuver is the key to success.</p>
+
+<h4>Modifiers of Rapid Deployment</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+25% Ship Speed</li>
+  <li>+10% Weapon Range</li></ul></li>
+</ul>
+
+<h4>AI weight of Rapid Deployment</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Not:</strong> Is Preferred Weapons: Torpedo</li></ul></li>
+</ul>
+
+<h3>Option 4: No Retreat</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>no_retreat_doctrine</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Our ships are expected to fight to the bitter end. We will tolerate no withdrawals, no retreats, no routs. For our fleet there is only victory or death. Not one step back!</p>
+
+<h4>Modifiers of No Retreat</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+1 Ship Disengage Chance Reduction</li>
+  <li>+50% Ship Emergency Ftl Min Days Mult</li>
+  <li>+33% Fire Rate</li></ul></li>
+</ul>
+
+<h4>AI weight of No Retreat</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has Ai Personality: Honorbound Warriors</li>
+    <li>Has Ai Personality: Devouring Swarm</li></ul></li></ul></li>
+</ul>
+
+<h3>Option 5: Rip and Tear</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>rip_and_tear</code></li>
+<li><strong>Policy flags:</strong> <code>debris_destruction</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>The presence of the Eater of Worlds can be manifested into fleet weaponry itself, with no regard for the safety of the rest of the ship. Destroys any ship debris left behind.</p>
+
+<h4>Modifiers of Rip and Tear</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+7% Fire Rate</li>
+  <li>+7% Weapon Damage</li>
+  <li>-15% Hull Points</li></ul></li>
+</ul>
+
+<h4>Potential of Rip and Tear</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Country flag <em>"hunger_accord"</em> is set</li>
+</ul>
+
+<h4>AI weight of Rip and Tear</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h3>Option 6: Ravenous Onslaught</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>ravenous_onslaught</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>The hunger of the Eater of Worlds drives our fleets into frenzied close quarter engagements. Whatever vessels remain functional in the aftermath of the carnage we claim as our own.</p>
+
+<h4>Modifiers of Ravenous Onslaught</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+0.05 Ship Steal Defeated Ship Chance</li>
+  <li>+33% Disengage Chance</li>
+  <li>-25% Weapon Range</li></ul></li>
+</ul>
+
+<h4>Potential of Ravenous Onslaught</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Country flag <em>"hunger_accord"</em> is set</li>
+</ul>
+
+<h4>AI weight of Ravenous Onslaught</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h2>Mentioned in this entry (1)</h2>
+
+<p>Other wiki entries whose IDs appear in this entry's conditions, effects or weights:</p>
+
+<h3>Traditions (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/traditions/tr_supremacy_finish.html">Supremacy Traditions Finished</a> (<code>tr_supremacy_finish</code>) - in: potential</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

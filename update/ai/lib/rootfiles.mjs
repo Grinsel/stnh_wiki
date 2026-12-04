@@ -3,7 +3,7 @@
 // run recognises it as its own; a same-named file without the mark is never overwritten.
 import fs from 'node:fs';
 import path from 'node:path';
-import { REPO_ROOT, SITE_URL, AI_DIR_NAME, mirrorUrl } from './config.mjs';
+import { REPO_ROOT, SITE_URL, AI_DIR_NAME, PAGE_EXT, mirrorUrl } from './config.mjs';
 import { formatInt } from './markdown.mjs';
 import { asciiTypography } from './typography.mjs';
 
@@ -29,31 +29,31 @@ export function assertRootFilesWritable(dir) {
 
 const aiUrl = mirrorUrl;
 const xmlEsc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-/** Plain text for a Markdown link label / note (no brackets that would break the link). */
+/** Plain text for a link label / note in llms.txt (Markdown syntax; no brackets that would break the link). */
 const plain = (s) => String(s).replace(/\s+/g, ' ').replace(/[[\]]/g, '').trim();
 
 function llmsTxt(modules, itemsByArea, version) {
     const total = modules.reduce((n, m) => n + itemsByArea.get(m.area).length, 0);
     const lines = [];
     lines.push('# Star Trek: New Horizons Wiki', '');
-    lines.push(`> Off-game reference for the Stellaris mod Star Trek: New Horizons (STNH): technologies, ship types and components, buildings, districts, jobs, resources, empires, species traits, civics, traditions, events and more. A plain-text Markdown mirror of all ${formatInt(total)} wiki entries for AI assistants lives under ${SITE_URL}${AI_DIR_NAME}/.`, '');
-    lines.push(`The interactive wiki at ${SITE_URL} builds its pages with JavaScript and shows details in tooltips; the Markdown mirror contains the same information (including tooltip and detail-panel data) as static text, generated from the same data files on every update. English only.`, '');
+    lines.push(`> Off-game reference for the Stellaris mod Star Trek: New Horizons (STNH): technologies, ship types and components, buildings, districts, jobs, resources, empires, species traits, civics, traditions, events and more. A plain-text mirror of all ${formatInt(total)} wiki entries for AI assistants (simple static HTML pages, no JavaScript) lives under ${SITE_URL}${AI_DIR_NAME}/.`, '');
+    lines.push(`The interactive wiki at ${SITE_URL} builds its pages with JavaScript and shows details in tooltips; the mirror contains the same information (including tooltip and detail-panel data) as static text, generated from the same data files on every update. English only.`, '');
     lines.push('How to navigate the mirror:', '');
-    lines.push(`- Start at ${aiUrl('index.md')}; it lists every area with a link to the area index.`);
+    lines.push(`- Start at ${aiUrl(`index${PAGE_EXT}`)}; it lists every area with a link to the area index.`);
     lines.push('- Area indexes list all entries (large ones are split into linked group pages). Each entry has its own page with name, in-game ID, type, properties, requirements, effects and cross-links.');
-    lines.push(`- Every link between mirror pages is a full absolute URL (for example ${aiUrl('ships/index.md')}), so it can be opened exactly as written.`);
-    lines.push(`- Entry pages are named after the in-game ID: ${SITE_URL}${AI_DIR_NAME}/<area>/<id>.md (characters other than A-Z a-z 0-9 . _ - replaced by _). No page is larger than 50 KB; very long entries are split into numbered parts.`);
+    lines.push(`- Every link between mirror pages is a normal HTML link with a full absolute URL (for example ${aiUrl(`ships/index${PAGE_EXT}`)}), so it can be opened exactly as written.`);
+    lines.push(`- Entry pages are named after the in-game ID: ${SITE_URL}${AI_DIR_NAME}/<area>/<id>${PAGE_EXT} (characters other than A-Z a-z 0-9 . _ - replaced by _). No page is larger than 50 KB; very long entries are split into numbered parts.`);
     const ver = [];
     if (version.timestamp) ver.push(`data updated ${version.timestamp.slice(0, 10)}`);
     if (version.build) ver.push(`build ${version.build}`);
     if (ver.length) lines.push(`- Data version: ${ver.join(', ')}.`);
     lines.push('', `This file is ${GENERATED_MARK} on every update.`, '');
     lines.push('## Mirror', '');
-    lines.push(`- [AI mirror start page](${aiUrl('index.md')}): overview of all areas and how the pages are organised`);
+    lines.push(`- [AI mirror start page](${aiUrl(`index${PAGE_EXT}`)}): overview of all areas and how the pages are organised`);
     lines.push('', '## Areas', '');
     for (const mod of modules) {
         const n = itemsByArea.get(mod.area).length;
-        let l = `- [${plain(mod.title)}](${aiUrl(`${mod.area}/index.md`)}): ${formatInt(n)} entries`;
+        let l = `- [${plain(mod.title)}](${aiUrl(`${mod.area}/index${PAGE_EXT}`)}): ${formatInt(n)} entries`;
         if (mod.description) l += `. ${plain(mod.description)}`;
         lines.push(l);
     }
@@ -92,7 +92,7 @@ function listAiPages(aiRoot) {
             if (e.name === '_root' && !rel) continue;
             const r = rel ? `${rel}/${e.name}` : e.name;
             if (e.isDirectory()) walk(path.join(d, e.name), r);
-            else if (e.name.endsWith('.md')) out.push(r);
+            else if (e.name.endsWith(PAGE_EXT)) out.push(r);
         }
     };
     walk(aiRoot, '');
@@ -101,7 +101,7 @@ function listAiPages(aiRoot) {
 
 /**
  * Write llms.txt, robots.txt and sitemap.xml into `dir`. The sitemap lists the HTML pages of
- * the repo root and every .md page under aiRoot as written (so an --only run still lists the
+ * the repo root and every mirror page (.html) under aiRoot as written (so an --only run still lists the
  * other areas' pages already on disk).
  */
 export function writeRootFiles(dir, aiRoot, modules, itemsByArea, version) {

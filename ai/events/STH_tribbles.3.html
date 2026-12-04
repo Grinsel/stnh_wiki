@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>No harm, no Tribble - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tribbles.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>No harm, no Tribble</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tribbles.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tribbles.html">Events &gt; STH_tribbles</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&amp;selectedEvent=STH_tribbles.3">https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&amp;selectedEvent=STH_tribbles.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tribbles</code> (faction: generic, category: anomaly, 17 events)</li>
+<li><strong>Title:</strong> No harm, no Tribble (text key <code>STH_tribbles.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_tribble_quark</code> (<a href="https://www.stnewhorizons.org/pictures/tribbleQuark.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_TroubleWithTribbles.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our teams have successfully rounded up the Tribbles that were causing such a problem to the planet. Some say they were relocated to a safe harbour, others say they made excellent stuffing, others decided it was best not to ask. Either way the problem has been resolved.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Tribble Invasion</li></ul></li></ul></li>
+  <li>Remove modifier <strong>"Wild Tribbles Detected"</strong></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Remove planet flag <em>"tribble_invasion"</em></li></ul></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Tribble Crisis</li></ul></li></ul></li>
+  <li>Remove modifier <strong>"Wild Tribbles Detected"</strong></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Remove planet flag <em>"tribble_crisis"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Fine work.</li>
+<li>Much honour has been won today.</li>
+</ol>
+
+<h2>Option 1 of 2: Fine work.</h2>
+
+<p>Button text key: <code>STH_tribbles.3.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"klingon_empire"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Food +10, Influence +50, Unity +25</li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"tribble_ship_leader"</em> is set</li></ul></li>
+  <li>+50 Add Experience</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Much honour has been won today.</h2>
+
+<p>Button text key: <code>STH_tribbles.3.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Food +30, Influence +100, Unity +25</li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"tribble_ship_leader"</em> is set</li></ul></li>
+  <li>+50 Add Experience</li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

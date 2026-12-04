@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_klingon_mechanics_new.163 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.163.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_klingon_mechanics_new.163</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics_new.163</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.html">Events &gt; STH_klingon_mechanics_new</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.163">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.163</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics_new</code> (faction: klingon, category: misc, 54 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics2.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set OR Has valid civic: <strong>Great Houses</strong></li>
+<li><strong>For any subject where:</strong><ul>
+  <li>Is Great House Country: <strong>yes</strong></li>
+  <li>Is at peace</li></ul></li>
+<li><strong>Count Subject:</strong><ul>
+  <li>Count: at least 2</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is at peace</li></ul></li>
+  <li>Remember this as target <em>"factionCountryTemp"</em></li>
+  <li><strong>Random Relation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Great House Country: <strong>yes</strong></li>
+      <li>Is at peace</li>
+      <li><strong>None of these:</strong><ul>
+        <li><strong>Has Relation Flag:</strong><ul>
+          <li>Who: Event Target:FactionCountryTemp</li>
+          <li>Flag: HouseFeud</li></ul></li>
+        <li><strong>Has Relation Flag:</strong><ul>
+          <li>Who: Event Target:FactionCountryTemp</li>
+          <li>Flag: HouseAlliance</li></ul></li>
+        <li>Is the same as Target "factionCountryTemp"</li></ul></li>
+      <li><strong>Opinion Level:</strong><ul>
+        <li>Who: Event Target:FactionCountryTemp</li>
+        <li>Level: at most neutral</li></ul></li></ul></li>
+    <li>Remember this as target <em>"houseFeudTargetCountry"</em></li>
+    <li>Set country flag <em>"houseFeudTargetCountry_1"</em> (10 days)</li></ul></li>
+  <li>Set country flag <em>"houseFeudTargetCountry_2"</em> (10 days)</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "factionCountryTemp" exists</li>
+  <li>Target "houseFeudTargetCountry" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>33:</strong><ul>
+          <li>Set country flag <em>"house_food_flavour_1"</em> (30 days)</li></ul></li>
+        <li><strong>33:</strong><ul>
+          <li>Set country flag <em>"house_food_flavour_2"</em> (30 days)</li></ul></li>
+        <li><strong>33:</strong><ul>
+          <li>Set country flag <em>"house_food_flavour_3"</em> (30 days)</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.164.html">STH_klingon_mechanics_new.164</a></li></ul></li>
+    <li><strong>30:</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.164.html">Feuding Houses</a> (<code>STH_klingon_mechanics_new.164</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.163.html"><code>STH_klingon_mechanics_new.163</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.163.html"><code>STH_klingon_mechanics_new.163</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.164.html">Feuding Houses</a> (<code>STH_klingon_mechanics_new.164</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.171.html">House feud heats up again</a> (<code>STH_klingon_mechanics_new.171</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>house_food_flavour_1</code>, <code>house_food_flavour_2</code>, <code>house_food_flavour_3</code>, <code>houseFeudTargetCountry_1</code>, <code>houseFeudTargetCountry_2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Great House HQ in our Possession - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.21.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Great House HQ in our Possession</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_houses.21</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.html">Events &gt; STH_klingon_houses</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.21">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.21</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_houses</code> (faction: klingon, category: misc, 88 events)</li>
+<li><strong>Title:</strong> Great House HQ in our Possession (text key <code>STH_klingon_mechanics.1503.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_qoNos</code> (<a href="https://www.stnewhorizons.org/pictures/qoNos.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_houses.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A headquaters belonging to one of Empire's Great Houses has fallen into our possession. It's former owner was unable to keep hold of the property and the shipyard that comes with it. This building comes with a small overhead, we can either keep it or dismantle it for resources.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Megastructure:</strong><ul>
+    <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+    <li>Megastructure flag <em>"gh_mrek_hq"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Megastructure:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+      <li>Megastructure flag <em>"gh_mrek_hq"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"megas_1"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Megastructure:</strong><ul>
+    <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+    <li>Megastructure flag <em>"gh_mogh_hq"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Megastructure:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+      <li>Megastructure flag <em>"gh_mogh_hq"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"megas_2"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Megastructure:</strong><ul>
+    <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+    <li>Megastructure flag <em>"gh_antaak_hq"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Megastructure:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+      <li>Megastructure flag <em>"gh_antaak_hq"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"megas_3"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Megastructure:</strong><ul>
+    <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+    <li>Megastructure flag <em>"gh_duras_hq"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Megastructure:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+      <li>Megastructure flag <em>"gh_duras_hq"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"megas_4"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Megastructure:</strong><ul>
+    <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+    <li>Megastructure flag <em>"gh_gowron_hq"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Megastructure:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+      <li>Megastructure flag <em>"gh_gowron_hq"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"megas_5"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Megastructure:</strong><ul>
+    <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+    <li>Megastructure flag <em>"gh_mokai_hq"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Megastructure:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+      <li>Megastructure flag <em>"gh_mokai_hq"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"megas_6"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Megastructure:</strong><ul>
+    <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+    <li>Megastructure flag <em>"gh_konjah_hq"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Megastructure:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+      <li>Megastructure flag <em>"gh_konjah_hq"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"megas_7"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Megastructure:</strong><ul>
+    <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+    <li>Megastructure flag <em>"gh_koloth_hq"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Megastructure:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+      <li>Megastructure flag <em>"gh_koloth_hq"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"megas_8"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Megastructure:</strong><ul>
+    <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+    <li>Megastructure flag <em>"gh_kor_hq"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Megastructure:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+      <li>Megastructure flag <em>"gh_kor_hq"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"megas_9"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Megastructure:</strong><ul>
+    <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+    <li>Megastructure flag <em>"gh_kang_hq"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Megastructure:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+      <li>Megastructure flag <em>"gh_kang_hq"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"megas_10"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Megastructure:</strong><ul>
+    <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+    <li>Megastructure flag <em>"gh_martok_hq"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Owned Megastructure:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Megastructure Type: The Great Houses of the Klingon Empire</li>
+      <li>Megastructure flag <em>"gh_martok_hq"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"megas_11"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (12)</h2>
+
+<ol>
+<li>Dismantle the House of M'Rek HQ station.</li>
+<li>Dismantle the House of Mogh HQ station.</li>
+<li>Dismantle the House of Antaak HQ station.</li>
+<li>Dismantle the House of Duras HQ station.</li>
+<li>Dismantle the House of Gowron HQ station.</li>
+<li>Dismantle the House of Mo'Kai HQ station.</li>
+<li>Dismantle the House of Konjah HQ station.</li>
+<li>Dismantle the House of Koloth HQ station.</li>
+<li>Dismantle the House of Kor HQ station.</li>
+<li>Dismantle the House of Kang HQ station.</li>
+<li>Dismantle the House of Martok HQ station.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 12: Dismantle the House of M'Rek HQ station.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1503.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "megas 1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Materials Bundle: <strong>yes</strong></li>
+<li><strong>Target "megas 1":</strong><ul>
+  <li>Remove Megastructure: This</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h2>Option 2 of 12: Dismantle the House of Mogh HQ station.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1503.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "megas 2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Materials Bundle: <strong>yes</strong></li>
+<li><strong>Target "megas 2":</strong><ul>
+  <li>Remove Megastructure: This</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h2>Option 3 of 12: Dismantle the House of Antaak HQ station.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1503.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "megas 3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Materials Bundle: <strong>yes</strong></li>
+<li><strong>Target "megas 3":</strong><ul>
+  <li>Remove Megastructure: This</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h2>Option 4 of 12: Dismantle the House of Duras HQ station.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1503.g</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "megas 4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Materials Bundle: <strong>yes</strong></li>
+<li><strong>Target "megas 4":</strong><ul>
+  <li>Remove Megastructure: This</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h2>Option 5 of 12: Dismantle the House of Gowron HQ station.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1503.i</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "megas 5" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Materials Bundle: <strong>yes</strong></li>
+<li><strong>Target "megas 5":</strong><ul>
+  <li>Remove Megastructure: This</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h2>Option 6 of 12: Dismantle the House of Mo'Kai HQ station.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1503.k</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "megas 6" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Materials Bundle: <strong>yes</strong></li>
+<li><strong>Target "megas 6":</strong><ul>
+  <li>Remove Megastructure: This</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h2>Option 7 of 12: Dismantle the House of Konjah HQ station.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1503.m</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "megas 7" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Materials Bundle: <strong>yes</strong></li>
+<li><strong>Target "megas 7":</strong><ul>
+  <li>Remove Megastructure: This</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h2>Option 8 of 12: Dismantle the House of Koloth HQ station.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1503.o</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "megas 8" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Materials Bundle: <strong>yes</strong></li>
+<li><strong>Target "megas 8":</strong><ul>
+  <li>Remove Megastructure: This</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h2>Option 9 of 12: Dismantle the House of Kor HQ station.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1503.q</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "megas 9" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Materials Bundle: <strong>yes</strong></li>
+<li><strong>Target "megas 9":</strong><ul>
+  <li>Remove Megastructure: This</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h2>Option 10 of 12: Dismantle the House of Kang HQ station.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1503.s</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "megas 10" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Materials Bundle: <strong>yes</strong></li>
+<li><strong>Target "megas 10":</strong><ul>
+  <li>Remove Megastructure: This</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h2>Option 11 of 12: Dismantle the House of Martok HQ station.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1503.u</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "megas 11" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Materials Bundle: <strong>yes</strong></li>
+<li><strong>Target "megas 11":</strong><ul>
+  <li>Remove Megastructure: This</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 100</code></li>
+</ul>
+
+<h2>Option 12 of 12: Back.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1504.z</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.20.html"><code>STH_klingon_houses.20</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.20.html"><code>STH_klingon_houses.20</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.20.html"><code>STH_klingon_houses.20</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.21.html">Great House HQ in our Possession</a> (<code>STH_klingon_houses.21</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

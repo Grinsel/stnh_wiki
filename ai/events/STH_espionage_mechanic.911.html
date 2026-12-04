@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_espionage_mechanic.911 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.911.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_espionage_mechanic.911</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_espionage_mechanic.911</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.html">Events &gt; STH_espionage_mechanic</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&amp;selectedEvent=STH_espionage_mechanic.911">https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&amp;selectedEvent=STH_espionage_mechanic.911</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_espionage_mechanic</code> (faction: generic, category: misc, 61 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_espionage_mechanic.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "sth intel operation target" exists</li>
+<li>Target "sth intel operation spynetwork" exists</li>
+<li>Target "sth intel operation leader" exists</li>
+<li><strong>Target "sth intel operation leader":</strong><ul>
+  <li>Is Intel Leader: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "sth intel operation leader":</strong><ul>
+    <li>Has trait <strong>Section 31 Operative</strong> OR Has trait <strong>Tal Shiar Operative</strong> OR Has trait <strong>Zhat Vash Operative</strong> OR Has trait <strong>Obsidian Order Operative</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Add Intel Report:</strong><ul>
+        <li>Category: Government</li>
+        <li>+2 Level</li>
+        <li><code>days = 720</code></li>
+        <li>Who: Event Target:Sth Intel Operation Target</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Add Intel Report:</strong><ul>
+        <li>Category: Technology</li>
+        <li>+2 Level</li>
+        <li><code>days = 720</code></li>
+        <li>Who: Event Target:Sth Intel Operation Target</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Add Intel Report:</strong><ul>
+        <li>Category: Diplomacy</li>
+        <li>+2 Level</li>
+        <li><code>days = 720</code></li>
+        <li>Who: Event Target:Sth Intel Operation Target</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Add Intel Report:</strong><ul>
+        <li>Category: Military</li>
+        <li>+2 Level</li>
+        <li><code>days = 720</code></li>
+        <li>Who: Event Target:Sth Intel Operation Target</li></ul></li></ul></li></ul></li>
+  <li>Gain Society Research +100, Physics Research +50, Unity +25</li>
+  <li><strong>Target "sth intel operation spynetwork":</strong><ul>
+    <li>+4 Add Spy Network Level</li></ul></li>
+  <li><strong>Target "sth intel operation leader":</strong><ul>
+    <li>+90 Add Experience</li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li><strong>Add Intel Report:</strong><ul>
+        <li>Category: Government</li>
+        <li>+1 Level</li>
+        <li><code>days = 540</code></li>
+        <li>Who: Event Target:Sth Intel Operation Target</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Add Intel Report:</strong><ul>
+        <li>Category: Diplomacy</li>
+        <li>+1 Level</li>
+        <li><code>days = 540</code></li>
+        <li>Who: Event Target:Sth Intel Operation Target</li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Add Intel Report:</strong><ul>
+        <li>Category: Military</li>
+        <li>+1 Level</li>
+        <li><code>days = 540</code></li>
+        <li>Who: Event Target:Sth Intel Operation Target</li></ul></li></ul></li></ul></li>
+  <li>Gain Society Research +50, Unity +10</li>
+  <li><strong>Target "sth intel operation spynetwork":</strong><ul>
+    <li>+2 Add Spy Network Level</li></ul></li>
+  <li><strong>Target "sth intel operation leader":</strong><ul>
+    <li>+45 Add Experience</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.910.html"><code>STH_espionage_mechanic.910</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.910.html"><code>STH_espionage_mechanic.910</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.910.html"><code>STH_espionage_mechanic.910</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.911.html"><code>STH_espionage_mechanic.911</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.912.html">Clean Exit</a> (<code>STH_espionage_mechanic.912</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Upgrade Nor Class Facility - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/megastructures/deep_space_station_upgrade_stage_2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Upgrade Nor Class Facility</h1>
+
+<ul>
+<li><strong>Type:</strong> Megastructure</li>
+<li><strong>ID:</strong> <code>deep_space_station_upgrade_stage_2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures &gt; STNH megastructures</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=deep_space_station_upgrade_stage_2">https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=deep_space_station_upgrade_stage_2</a></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Keeping our defences up to date is key to ensuring that our borders are secure. Upgrade a Deep Space Station to the latest design.</p>
+
+<h2>Stats</h2>
+
+<ul>
+<li><strong>Origin:</strong> STNH (shown on the wiki page by default)</li>
+<li><strong>Build Time:</strong> 360 days</li>
+<li><strong>Entity:</strong> <code>fed_ent_naval_museum_entity</code></li>
+<li><strong>Construction entity:</strong> <code>fed_ent_naval_museum_entity</code></li>
+<li><strong>Upgrade From:</strong> none in the data</li>
+<li><strong>Portrait:</strong> <code>GFX_megastructure_construction_background</code></li>
+<li><strong>File:</strong> <code>STH_deep_space_stations.txt</code></li>
+</ul>
+
+<h2>Prerequisites</h2>
+
+<p>No technology prerequisites in the data.</p>
+
+<h2>Resources (cost, upkeep, production)</h2>
+
+<ul>
+<li>Category: Megastructures</li>
+<li><strong>Cost:</strong><ul>
+  <li>+175 Duranium Plates</li>
+  <li>+7000 Alloys</li>
+  <li>+250 Trained Officers</li>
+  <li>+2500 Energy Credits</li>
+  <li>+50 Unity</li></ul></li>
+</ul>
+
+<h2>Potential (when it appears as an option)</h2>
+
+<ul>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+<li>Has researched <strong>Large Scale Space Manufacturing</strong></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"nor_station_1"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"nor_station_2"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"nor_station_3"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"nor_station_4"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"nor_station_5"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>On Build Complete (what happens when finished)</h2>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"nor_space_station_upgrade_cooldown"</em> (7 years)</li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"nor_space_station_upgrade_in_progress"</em> (400 days)</li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"nor_space_station_owner"</em></li></ul></li>
+<li><strong>The source's source -&gt; The planet:</strong><ul>
+  <li>Remember this as target <em>"nor_space_station_upgrade_location"</em></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Random Fleet In System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as Target "nor space station owner"</li></ul></li>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Ship flag <em>"nor_station_1"</em> is set OR Ship flag <em>"nor_station_2"</em> is set OR Ship flag <em>"nor_station_3"</em> is set OR Ship flag <em>"nor_station_4"</em> is set OR Ship flag <em>"nor_station_5"</em> is set</li></ul></li></ul></li>
+      <li><strong>Pick a random owned ship:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Ship flag <em>"nor_station_1"</em> is set OR Ship flag <em>"nor_station_2"</em> is set OR Ship flag <em>"nor_station_3"</em> is set OR Ship flag <em>"nor_station_4"</em> is set OR Ship flag <em>"nor_station_5"</em> is set</li></ul></li>
+        <li>Remember this as target <em>"nor_space_station_upgrade_ship"</em></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "nor space station upgrade ship" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Nor Class Installation</li>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Uses Naval Capacity: <strong>yes</strong></li>
+      <li>Can Change Composition: <strong>no</strong></li>
+      <li>Can Change Leader: <strong>yes</strong></li>
+      <li>Can Upgrade: <strong>no</strong></li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "nor space station owner"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Event Target:Nor Space Station Upgrade Ship</li>
+        <li>Random Existing Design: Nor-Class Station</li>
+        <li>Graphical Culture: Event Target:Nor Space Station Owner</li>
+        <li>Prefix: <strong>yes</strong></li>
+        <li><strong>Effect:</strong><ul>
+          <li>+0.005 Set Disable At Health</li>
+          <li><strong>If the following is true:</strong><ul>
+            <li><strong>Target "nor space station upgrade ship":</strong><ul>
+              <li>Ship flag <em>"nor_station_1"</em> is set</li></ul></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li>Set ship flag <em>"nor_station_1"</em></li>
+            <li><strong>The fleet:</strong><ul>
+              <li>Set fleet flag <em>"nor_fleet_station_1"</em></li></ul></li></ul></li>
+          <li><strong>If the following is true:</strong><ul>
+            <li><strong>Target "nor space station upgrade ship":</strong><ul>
+              <li>Ship flag <em>"nor_station_2"</em> is set</li></ul></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li>Set ship flag <em>"nor_station_2"</em></li>
+            <li><strong>The fleet:</strong><ul>
+              <li>Set fleet flag <em>"nor_fleet_station_2"</em></li></ul></li></ul></li>
+          <li><strong>If the following is true:</strong><ul>
+            <li><strong>Target "nor space station upgrade ship":</strong><ul>
+              <li>Ship flag <em>"nor_station_3"</em> is set</li></ul></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li>Set ship flag <em>"nor_station_3"</em></li>
+            <li><strong>The fleet:</strong><ul>
+              <li>Set fleet flag <em>"nor_fleet_station_3"</em></li></ul></li></ul></li>
+          <li><strong>If the following is true:</strong><ul>
+            <li><strong>Target "nor space station upgrade ship":</strong><ul>
+              <li>Ship flag <em>"nor_station_4"</em> is set</li></ul></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li>Set ship flag <em>"nor_station_4"</em></li>
+            <li><strong>The fleet:</strong><ul>
+              <li>Set fleet flag <em>"nor_fleet_station_4"</em></li></ul></li></ul></li>
+          <li><strong>If the following is true:</strong><ul>
+            <li><strong>Target "nor space station upgrade ship":</strong><ul>
+              <li>Ship flag <em>"nor_station_5"</em> is set</li></ul></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li>Set ship flag <em>"nor_station_5"</em></li>
+            <li><strong>The fleet:</strong><ul>
+              <li>Set fleet flag <em>"nor_fleet_station_5"</em></li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:nor_space_station_upgrade_ship</li>
+        <li>+0 Distance</li></ul></li></ul></li></ul></li>
+  <li><strong>Target "nor space station upgrade ship":</strong><ul>
+    <li><strong>The fleet:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li>The leader exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Unassign leader</li></ul></li>
+      <li>Delete Fleet: This</li></ul></li></ul></li></ul></li>
+<li>Remove Megastructure: Fromfrom</li>
+</ul>
+
+<h2>Upgrade chain and stages</h2>
+
+<p>The data has no explicit "upgrade from" link for this entry; these relations are read from its IDs and effects:</p>
+
+<ul>
+<li>Same series (<code>deep_space_station_upgrade_stage_N</code>, usually the construction stages in order): <a href="https://www.stnewhorizons.org/ai/megastructures/deep_space_station_upgrade_stage_1.html">Upgrade Deep Space Station</a> (<code>deep_space_station_upgrade_stage_1</code>) -&gt; <strong>this entry</strong> (<code>deep_space_station_upgrade_stage_2</code>) -&gt; <a href="https://www.stnewhorizons.org/ai/megastructures/deep_space_station_upgrade_stage_3.html">Upgrade DS9</a> (<code>deep_space_station_upgrade_stage_3</code>)</li>
+</ul>
+
+<h2>Flags set</h2>
+
+<p>Flags that this megastructure's scripts set (useful to find events that check them):</p>
+
+<ul>
+<li><code>nor_fleet_station_1</code></li>
+<li><code>nor_fleet_station_2</code></li>
+<li><code>nor_fleet_station_3</code></li>
+<li><code>nor_fleet_station_4</code></li>
+<li><code>nor_fleet_station_5</code></li>
+<li><code>nor_space_station_upgrade_cooldown</code></li>
+<li><code>nor_space_station_upgrade_in_progress</code></li>
+<li><code>nor_station_1</code></li>
+<li><code>nor_station_2</code></li>
+<li><code>nor_station_3</code></li>
+<li><code>nor_station_4</code></li>
+<li><code>nor_station_5</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

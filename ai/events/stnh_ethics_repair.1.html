@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>stnh_ethics_repair.1 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/stnh_ethics_repair.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>stnh_ethics_repair.1</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>stnh_ethics_repair.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/stnh-ethics-repair.html">Events &gt; stnh_ethics_repair</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=stnh_ethics_repair&amp;selectedEvent=stnh_ethics_repair.1">https://www.stnewhorizons.org/events.html?namespace=stnh_ethics_repair&amp;selectedEvent=stnh_ethics_repair.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>stnh_ethics_repair</code> (faction: generic, category: misc, 2 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_ethics_repair_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"stnh_ethics_repair_done"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Global flag <em>"stnh_ethics_repair_done"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set global flag <em>"stnh_ethics_repair_done"</em></li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"antedian_shoals"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Pacifist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"antican_packs"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"aurelian_parliaments"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Xenophile</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Fanatic Spiritualist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"betazoid_houses"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Fanatic Xenophile</li>
+      <li>Country Add Ethic: Pacifist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"breen_confederacy"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Authoritarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"bynar_domains"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Cybernetic Consensus</li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Fanatic Collectivist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"klingon_house_dgor"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Xenophile</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"klingon_house_noggra"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Spiritualist</li>
+      <li>Country Add Ethic: Authoritarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"klingon_house_gorkon"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Xenophile</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"klingon_house_tkuvma"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Fanatic Xenophobe</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"klingon_house_palkar"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Spiritualist</li>
+      <li>Country Add Ethic: Authoritarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"klingon_house_kruge"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Xenophobe</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"klingon_house_kmpec"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Spiritualist</li>
+      <li>Country Add Ethic: Authoritarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"klingon_house_mowga"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Spiritualist</li>
+      <li>Country Add Ethic: Authoritarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"klingon_house_targesh"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Spiritualist</li>
+      <li>Country Add Ethic: Authoritarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"klingon_house_vrag"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Spiritualist</li>
+      <li>Country Add Ethic: Authoritarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"klingon_house_ktohmaag"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Spiritualist</li>
+      <li>Country Add Ethic: Authoritarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"caitian_union"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"chelarian_sovereignty"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Xenophile</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"deltan_union"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Pacifist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"denobulan_unity"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Pacifist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"kzinti_empire"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Fanatic Militarist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"kessok_heliolatry"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Xenophobe</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"lissepian_parliaments"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"lurian_principality"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Pacifist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"lyran_star_empire"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Authoritarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"hydran_kingdom"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Spiritualist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"saurian_league"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"selay_clutches"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"sheliak_corporate"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Xenophobe</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"talarian_republic"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"tamarian_unity"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Spiritualist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"tellarian_technocracy"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Fanatic Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"tholian_assembly"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"trill_republic"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Pacifist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"tzenkethi_coalition"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Militarist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"valerian_freeholds"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"xepolite_guilds"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"yridian_league"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"acamarian_sovereignty"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"benzarian_commonwealth"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Fanatic Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"bolian_league"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"cheronite_nation"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"flaxian_hegemony"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Militarist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"gorn_empire"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Fanatic Xenophobe</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"husnock_ascendency"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Xenophobe</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"kinshaya_holy_order"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Spiritualist</li>
+      <li>Country Add Ethic: Xenophobe</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"krios_dynasties"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Authoritarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"medusan_corporium"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Pacifist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"morali_states"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"nausicaan_tribes"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Fanatic Militarist</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"orion_free_states"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"pakled_big_clans"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"rigellian_consortium"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Fanatic Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"late_medieval_age"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Fanatic Xenophobe</li>
+      <li>Country Add Ethic: Militarist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"sona_command"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Xenophobe</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"tiburon_alliance"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"valtese_senate"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Spiritualist</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"vulcan_high_command"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"zakdorn_alliance"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"united_congress_of_banea"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"bomar_sovereignty"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"brunali_empire"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Fanatic Pacifist</li>
+      <li>Country Add Ethic: Spiritualist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"cravic_imperative"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Gestalt Consciousness</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"devorian_solidarity"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"elaurian_auditorium"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Pacifist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"fen_domar_states"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Spiritualist</li>
+      <li>Country Add Ethic: Xenophile</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"haakonian_order"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Fanatic Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"hazari_tuatara"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"kazon_sects"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Fanatic Authoritarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"kobali_republic"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"kraylor_republic"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Fanatic Pacifist</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"lyridian_diaspora"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"malon_sanctity"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Fanatic Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"monean_maritime_sovereignty"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"norcadian_harmony"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"pralor_auxiliary"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Gestalt Consciousness</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"talaxian_empire"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Fanatic Pacifist</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"trabe_alliance"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"turei_commonwealth"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Fanatic Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"vidiian_sodality"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Xenophobe</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"zahl_technocracy"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"vau_nakat_order"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Fanatic Xenophobe</li>
+      <li>Country Add Ethic: Spiritualist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"diviner_mercenary_enclave_country"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Fanatic Xenophobe</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"argrathian_commonwealth"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"dosi_confederacy"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Xenophile</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"karemman_foundation"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"nyberrite_alliance"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"oschean_hunters"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"paradan_commonwealth"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Militarist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"rakharian_free_states"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Fanatic Xenophobe</li>
+      <li>Country Add Ethic: Authoritarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"trogoran_empire"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Authoritarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"skrreean_republic"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Fanatic Pacifist</li>
+      <li>Country Add Ethic: Xenophobe</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"wadi_emirates"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"yaderan_republic"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Pacifist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"baku_community"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Fanatic Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"warpcapable_age"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Militarist</li>
+      <li>Country Add Ethic: Spiritualist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"risian_hedony"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Fanatic Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"alydian_empire"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Militarist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"hotari_sovereignty"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"lapeerian_dynasty"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Fanatic Militarist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"early_space_age"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Pacifist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"prewarp_age"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Spiritualist</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"areore_flock"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Pacifist</li>
+      <li>Country Add Ethic: Xenophile</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"brikar_solidarity"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Pacifist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"chalnoth_horde"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Fanatic Militarist</li>
+      <li>Country Add Ethic: Xenophobe</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"brekkian_alliance"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Materialist</li>
+      <li>Country Add Ethic: Authoritarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"edo_unity"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Fanatic Pacifist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"edosian_commission"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Xenophile</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"grazerite_herd_council"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Pacifist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"kreetassan_chancellery"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Spiritualist</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"ktarian_coalition"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Fanatic Pacifist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"miradorn_alliance"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Fanatic Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"tarkalean_republic"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li>Country Add Ethic: Xenophile</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"kelpian_duchies"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Fanatic Pacifist</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"xahean_council"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Fanatic Spiritualist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"xindi_council"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li>Country Add Ethic: Materialist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"xyrillia_alliance"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Clear Ethos: <strong>yes</strong></li>
+      <li>Country Add Ethic: Xenophile</li>
+      <li>Country Add Ethic: Egalitarian</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_game_start_country</code></li>
+<li><code>on_monthly_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>stnh_ethics_repair_done</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>nhTest.6065 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/nhTest.6065.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>nhTest.6065</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>nhTest.6065</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/nhtest.html">Events &gt; nhTest</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=nhTest&amp;selectedEvent=nhTest.6065">https://www.stnewhorizons.org/events.html?namespace=nhTest&amp;selectedEvent=nhTest.6065</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>nhTest</code> (faction: generic, category: misc, 28 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_test_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Resource Revenue Compare</li>
+    <li><strong>Parameters:</strong><ul>
+      <li>Resource: Energy Credits</li></ul></li>
+    <li>Variable: Country Energy Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_energy_revenue_var] energy revenue"</em></li>
+  <li>Clear Variable: Country Energy Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Resource Revenue Compare</li>
+    <li><strong>Parameters:</strong><ul>
+      <li>Resource: Minerals</li></ul></li>
+    <li>Variable: Country Mineral Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_mineral_revenue_var] mineral revenue"</em></li>
+  <li>Clear Variable: Country Mineral Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Resource Revenue Compare</li>
+    <li><strong>Parameters:</strong><ul>
+      <li>Resource: Food</li></ul></li>
+    <li>Variable: Country Food Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_food_revenue_var] food revenue"</em></li>
+  <li>Clear Variable: Country Food Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Resource Revenue Compare</li>
+    <li><strong>Parameters:</strong><ul>
+      <li>Resource: Supplies</li></ul></li>
+    <li>Variable: Country Consumer Goods Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_consumer_goods_revenue_var] consumer goods revenue"</em></li>
+  <li>Clear Variable: Country Consumer Goods Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Resource Revenue Compare</li>
+    <li><strong>Parameters:</strong><ul>
+      <li>Resource: Alloys</li></ul></li>
+    <li>Variable: Country Alloys Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_alloys_revenue_var] alloy revenue"</em></li>
+  <li>Clear Variable: Country Alloys Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Resource Revenue Compare</li>
+    <li><strong>Parameters:</strong><ul>
+      <li>Resource: Unity</li></ul></li>
+    <li>Variable: Country Unity Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_unity_revenue_var] unity revenue"</em></li>
+  <li>Clear Variable: Country Unity Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Resource Revenue Compare</li>
+    <li><strong>Parameters:</strong><ul>
+      <li>Resource: Engineering Research</li></ul></li>
+    <li>Variable: Country Engineering Research Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_engineering_research_revenue_var] engineering research revenue"</em></li>
+  <li>Clear Variable: Country Engineering Research Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Resource Revenue Compare</li>
+    <li><strong>Parameters:</strong><ul>
+      <li>Resource: Physics Research</li></ul></li>
+    <li>Variable: Country Physics Research Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_physics_research_revenue_var] physics_research revenue"</em></li>
+  <li>Clear Variable: Country Physics Research Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Resource Revenue Compare</li>
+    <li><strong>Parameters:</strong><ul>
+      <li>Resource: Society Research</li></ul></li>
+    <li>Variable: Country Society Research Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_society_research_revenue_var] society research revenue"</em></li>
+  <li>Clear Variable: Country Society Research Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Resource Revenue Compare</li>
+    <li><strong>Parameters:</strong><ul>
+      <li>Resource: Dilithium</li></ul></li>
+    <li>Variable: Country Sr Dilithium Variable Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_sr_dilithium_variable_revenue_var] dilithium revenue"</em></li>
+  <li>Clear Variable: Country Sr Dilithium Variable Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Resource Revenue Compare</li>
+    <li><strong>Parameters:</strong><ul>
+      <li>Resource: Trained Officers</li></ul></li>
+    <li>Variable: Country Sr Crew Variable Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_sr_crew_variable_revenue_var] crew revenue"</em></li>
+  <li>Clear Variable: Country Sr Crew Variable Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Resource Revenue Compare</li>
+    <li><strong>Parameters:</strong><ul>
+      <li>Resource: Influence</li></ul></li>
+    <li>Variable: Country Influence Variable Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_influence_variable_revenue_var] influence revenue"</em></li>
+  <li>Clear Variable: Country Influence Variable Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Used Naval Capacity Integer</li>
+    <li>Variable: Country Used Naval Cap Integer Variable Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_used_naval_cap_integer_variable_revenue_var] used naval cap"</em></li>
+  <li>Clear Variable: Country Used Naval Cap Integer Variable Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Used Naval Capacity Percent</li>
+    <li>Variable: Country Used Naval Capacity Percent Variable Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_used_naval_capacity_percent_variable_revenue_var] used naval cap percentage (0.0-1.0)"</em></li>
+  <li>Clear Variable: Country Used Naval Capacity Percent Variable Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Fleet Power</li>
+    <li>Variable: Country Fleet Power Variable Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_fleet_power_variable_revenue_var] fleet power"</em></li>
+  <li>Clear Variable: Country Fleet Power Variable Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Count Owned Planet</li>
+    <li>Variable: Country Count Owned Planet Variable Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_count_owned_planet_variable_revenue_var] owned planets"</em></li>
+  <li>Clear Variable: Country Count Owned Planet Variable Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Num Researched Techs</li>
+    <li>Variable: Country Num Researched Techs Variable Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_num_researched_techs_variable_revenue_var] researched technologies"</em></li>
+  <li>Clear Variable: Country Num Researched Techs Variable Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Num Tradition Categories</li>
+    <li>Variable: Country Num Tradition Categories Variable Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_num_tradition_categories_variable_revenue_var] tradition categories picked"</em></li>
+  <li>Clear Variable: Country Num Tradition Categories Variable Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Count Owned Pop Amount</li>
+    <li>Variable: Country Count Owned Pop Amount Variable Revenue Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_count_owned_pop_amount_variable_revenue_var] owned pops"</em></li>
+  <li>Clear Variable: Country Count Owned Pop Amount Variable Revenue Var</li>
+  <li><strong>Export Trigger Value To Variable:</strong><ul>
+    <li>Trigger: Count Subject</li>
+    <li>Variable: Count Subject Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.count_subject_var] subjects"</em></li>
+  <li>Clear Variable: Count Subject Var</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is at war</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "[This.GetName] is at war"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set OR Country flag <em>"sona_command"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Export Trigger Value To Variable:</strong><ul>
+      <li>Trigger: Resource Revenue Compare</li>
+      <li><strong>Parameters:</strong><ul>
+        <li>Resource: Ketracel White</li></ul></li>
+      <li>Variable: Country Sr Ketracel White Revenue Var</li></ul></li>
+    <li><em>Log: "[This.GetName] [This.country_sr_ketracel_white_revenue_var] ketracel white revenue"</em></li>
+    <li>Clear Variable: Country Sr Ketracel White Revenue Var</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is player-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "[This.GetName] is human player"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"major_faction"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "[This.GetName] is major_faction"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"significant_power"</em> is set AND Is Sth Fallen Empire:</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "[This.GetName] is significant_power"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Sth Fallen Empire: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "[This.GetName] is sth_fallen_empire"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Country flag <em>"sth_medium_country"</em> is set</li>
+      <li><strong>Not:</strong> Country flag <em>"civic_static_empire"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "[This.GetName] is sth_medium_country"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Country flag <em>"sth_minor_country"</em> is set</li>
+      <li><strong>Not:</strong> Country flag <em>"civic_static_empire"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "[This.GetName] is sth_minor_country"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"civic_static_empire"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "[This.GetName] is static_empire"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Variable Set: Sth Game Id Number</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><em>Log: "Game id number is [This.sth_game_id_number]"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/nhTest.6075.html"><code>nhTest.6075</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/nhTest.6080.html"><code>nhTest.6080</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6075.html"><code>nhTest.6075</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6075.html"><code>nhTest.6075</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6061.html"><code>nhTest.6061</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6062.html"><code>nhTest.6062</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6063.html"><code>nhTest.6063</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6064.html"><code>nhTest.6064</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6065.html"><code>nhTest.6065</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6080.html"><code>nhTest.6080</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

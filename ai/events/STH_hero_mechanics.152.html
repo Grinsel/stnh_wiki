@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Message from Cardassia Prime - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.152.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Message from Cardassia Prime</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mechanics.152</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.html">Events &gt; STH_hero_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.152">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.152</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mechanics</code> (faction: generic, category: misc, 60 events)</li>
+<li><strong>Title:</strong> Incoming Message from Cardassia Prime (text key <code>STH_hero_mechanics.152.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings Starfleet, you will no doubt by now be aware of the callous attack on our innocent civilians on the peaceful colony world of [bajoran_rebels_target.GetName].</p>
+
+<p>Our reports suggest that your 'allies' the Bajorans have not moved on from the events of the past and continue to habour a grudge for the missgivings of the past. We invite you to deal with this situation before we send our fleets in to make a more permanent solution.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Bajoran Rebels Target</li></ul></li>
+  <li>Remember this as target <em>"bajoran_rebels_target"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>We shall investigate.</li>
+<li>We do not follow your orders Cardassian.</li>
+<li>We condemn the Bajoran Republic.</li>
+</ol>
+
+<h2>Option 1 of 3: We shall investigate.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.152.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "cardassian union":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.155.html">STH_hero_mechanics.155</a> after 1 days</li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.156.html">STH_hero_mechanics.156</a> after 1 days</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.155.html">Federations wishes to investigate</a> (<code>STH_hero_mechanics.155</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.156.html">Ro Laren</a> (<code>STH_hero_mechanics.156</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: We do not follow your orders Cardassian.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.152.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "cardassian union":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_took_in_rebels"</em> towards Target "united federation of planets"</li>
+  <li><strong>Add Casus Belli:</strong><ul>
+    <li>Type: Cb Revenge</li>
+    <li>Who: Event Target:United Federation Of Planets</li>
+    <li><code>days = 360</code></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.153.html">STH_hero_mechanics.153</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.153.html">Federation refuse our Request</a> (<code>STH_hero_mechanics.153</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: We condemn the Bajoran Republic.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.152.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "bajoran republic":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "united federation of planets"</li>
+  <li><strong>Add Trust:</strong><ul>
+    <li>Who: Event Target:United Federation Of Planets</li>
+    <li><code>amount = -100</code></li></ul></li></ul></li>
+<li><strong>Target "cardassian union":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_large_boost"</em> towards Target "united federation of planets"</li>
+  <li><strong>Add Trust:</strong><ul>
+    <li>Who: Event Target:United Federation Of Planets</li>
+    <li><code>amount = 100</code></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.154.html">STH_hero_mechanics.154</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.154.html">Federation condemns the Bajoran Republic</a> (<code>STH_hero_mechanics.154</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.150.html">Terrorist Attack on [bajoran_rebels_target.GetName]</a> (<code>STH_hero_mechanics.150</code>) - via option 1 "Tell the Federation to keep their pets in line."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.153.html">Federation refuse our Request</a> (<code>STH_hero_mechanics.153</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.154.html">Federation condemns the Bajoran Republic</a> (<code>STH_hero_mechanics.154</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.155.html">Federations wishes to investigate</a> (<code>STH_hero_mechanics.155</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.156.html">Ro Laren</a> (<code>STH_hero_mechanics.156</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.150.html">Terrorist Attack on [bajoran_rebels_target.GetName]</a> (<code>STH_hero_mechanics.150</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.150.html">Terrorist Attack on [bajoran_rebels_target.GetName]</a> (<code>STH_hero_mechanics.150</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.151.html">Cardassian planet attacked</a> (<code>STH_hero_mechanics.151</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.152.html">Incoming Message from Cardassia Prime</a> (<code>STH_hero_mechanics.152</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.153.html">Federation refuse our Request</a> (<code>STH_hero_mechanics.153</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.154.html">Federation condemns the Bajoran Republic</a> (<code>STH_hero_mechanics.154</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.155.html">Federations wishes to investigate</a> (<code>STH_hero_mechanics.155</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.156.html">Ro Laren</a> (<code>STH_hero_mechanics.156</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Vessel Retirement - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_megastructures.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Vessel Retirement</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_megastructures.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-megastructures.html">Events &gt; STH_megastructures</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_megastructures&amp;selectedEvent=STH_megastructures.3">https://www.stnewhorizons.org/events.html?namespace=STH_megastructures&amp;selectedEvent=STH_megastructures.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_megastructures</code> (faction: generic, category: misc, 14 events)</li>
+<li><strong>Title:</strong> Vessel Retirement (text key <code>STH_megastructures.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starship_debris</code> (<a href="https://www.stnewhorizons.org/pictures/starship_debris.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_megastructure_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [disbanded_ship.GetName] has completed its service for the Empire, the vessel will be pulled apart and turned into resources to aid the Empire in it's future battles.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Klingon Graphical Culture: <strong>yes</strong></li>
+<li>Has Recycle Megastructure 1: <strong>yes</strong></li>
+<li><strong>FROM:</strong><ul>
+  <li>Ship class is <strong>Military Ship</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Ship size is <strong>Orbital Cannon</strong></li>
+    <li>Ship size is <strong>Nor-Class Station</strong></li>
+    <li>Ship size is <strong>Deep Space Station</strong></li>
+    <li>Ship size is <strong>War Shuttle</strong></li>
+    <li>Ship size is <strong>Attack Fighter</strong></li>
+    <li>Ship size is <strong>Attack Fighter II</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Remember this as target <em>"disbanded_ship"</em></li></ul></li>
+<li>Remember this as target <em>"disbanding_country"</em></li>
+</ul>
+
+<h2>Options (8)</h2>
+
+<ol>
+<li>An honourable end to the vessel.</li>
+<li>An honourable end to the vessel.</li>
+<li>An honourable end to the vessel.</li>
+<li>An honourable end to the vessel.</li>
+<li>An honourable end to the vessel.</li>
+<li>An honourable end to the vessel.</li>
+<li>An honourable end to the vessel.</li>
+<li>Cancel.</li>
+</ol>
+
+<h2>Option 1 of 8: An honourable end to the vessel.</h2>
+
+<p>Button text key: <code>STH_megastructures.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Is Kdf Gunboat Ship Size: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Kdf Gunboat Refund: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 2 of 8: An honourable end to the vessel.</h2>
+
+<p>Button text key: <code>STH_megastructures.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Is Kdf Bop Ship Size: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Kdf Bop Refund: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 3 of 8: An honourable end to the vessel.</h2>
+
+<p>Button text key: <code>STH_megastructures.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Is Kdf Raptor Ship Size: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Kdf Raptor Refund: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 4 of 8: An honourable end to the vessel.</h2>
+
+<p>Button text key: <code>STH_megastructures.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Is Kdf Strike Ship Size: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Kdf Strike Refund: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 5 of 8: An honourable end to the vessel.</h2>
+
+<p>Button text key: <code>STH_megastructures.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Is Kdf Raider Ship Size: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Kdf Raider Refund: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 6 of 8: An honourable end to the vessel.</h2>
+
+<p>Button text key: <code>STH_megastructures.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Is Kdf Battlecruiser Ship Size: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Kdf Battlecruiser Refund: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 7 of 8: An honourable end to the vessel.</h2>
+
+<p>Button text key: <code>STH_megastructures.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>FROM:</strong><ul>
+  <li>Is Kdf Warship Ship Size: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Kdf Warship Refund: <strong>yes</strong></li>
+</ul>
+
+<h2>Option 8 of 8: Cancel.</h2>
+
+<p>Button text key: <code>STH_megastructures.3.b</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.30.html"><code>STH_megastructures.30</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.31.html"><code>STH_megastructures.31</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 12 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.30.html"><code>STH_megastructures.30</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.30.html"><code>STH_megastructures.30</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.1.html">Starship Reclamation</a> (<code>STH_megastructures.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.10.html">Vessel Recycling Centre</a> (<code>STH_megastructures.10</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.2.html">Starship Reclamation</a> (<code>STH_megastructures.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.3.html">Vessel Retirement</a> (<code>STH_megastructures.3</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.4.html">Vessel Retirement</a> (<code>STH_megastructures.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.5.html">Starship Reclamation</a> (<code>STH_megastructures.5</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.6.html">Starship Reclamation</a> (<code>STH_megastructures.6</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.7.html">Asset Reclamation</a> (<code>STH_megastructures.7</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.8.html">Asset Reclamation</a> (<code>STH_megastructures.8</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.9.html">Vessel Recycling Centre</a> (<code>STH_megastructures.9</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_megastructures.31.html"><code>STH_megastructures.31</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

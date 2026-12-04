@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ship of the Dead recovered - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ship of the Dead recovered</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.131</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.131">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.131</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> Ship of the Dead recovered (text key <code>STH_galactic_war.131.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingon_ship_of_the_dead_1</code> (<a href="https://www.stnewhorizons.org/pictures/kdf_ship_dead_1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Ship of the Dead, the Duj Heg, has been discovered lying abandoned on the surface of some forgotten world. The engineers of the House of T'Kuvma have worked to restore the ancient vessel to its former glory a ship of extreme power ready to restore the glory back to the House and to the Empire.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"ship_of_dead_leader"</em></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Ship Of The Dead Resting Place</li></ul></li>
+    <li>Remember this as target <em>"ship_of_the_dead_resting_place"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Remain Klingon.</li>
+<li>Scrap the ship.</li>
+</ol>
+
+<h2>Option 1 of 2: Remain Klingon.</h2>
+
+<p>Button text key: <code>STH_galactic_war.131.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"ship_of_dead_fleet_yes"</em></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: The Ship Of The Dead Fleet</li>
+  <li><strong>Settings:</strong><ul>
+    <li>Uses Naval Capacity: <strong>no</strong></li>
+    <li>Can Change Composition: <strong>no</strong></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: Target "klingon empire"</li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name: IKS Duj Heg</li>
+      <li>Random Existing Design: Sarcophagus Ship</li>
+      <li>Graphical Culture: Klingon</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Bird-of-Prey II</li>
+      <li>Graphical Culture: Klingon</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Bird-of-Prey II</li>
+      <li>Graphical Culture: Klingon</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Great House Raptor</li>
+      <li>Graphical Culture: Klingon</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Great House Raider</li>
+      <li>Graphical Culture: Klingon</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Great House Battlecruiser</li>
+      <li>Graphical Culture: Klingon</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Great House Warship</li>
+      <li>Graphical Culture: Klingon</li></ul></li>
+    <li>Set Location: Root.Owner.Capital Scope</li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"ship_of_dead_fleet"</em></li>
+  <li>Set Leader: Event Target:Ship Of Dead Leader</li>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship size is <strong>Sarcophagus Ship</strong></li></ul></li>
+    <li>Apply modifier <strong>"Dedicated Named Vessel"</strong></li>
+    <li>Apply modifier <strong>"The Infamous Ship of the Dead"</strong></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.html">STH_galactic_war.102</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.html"><code>STH_galactic_war.102</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ship_of_dead_fleet</code>, <code>ship_of_dead_fleet_yes</code></p>
+
+<h2>Option 2 of 2: Scrap the ship.</h2>
+
+<p>Button text key: <code>STH_galactic_war.131.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is player-controlled</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"ship_of_dead_fleet_no"</em></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Minerals +2500, Alloys +1050, Dilithium +20, Deuterium +50</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ship_of_dead_fleet_no</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fix.133.html"><code>STH_fix.133</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.101.html">An audiance with the House of T'Kuvma</a> (<code>STH_galactic_war.101</code>) - via option 3 "Go recover your relic."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.html"><code>STH_galactic_war.102</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 31 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.133.html"><code>STH_fix.133</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_fix.133.html"><code>STH_fix.133</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.html">Ship of the Dead recovered</a> (<code>STH_galactic_war.131</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ship_of_dead_fleet</code>, <code>ship_of_dead_fleet_no</code>, <code>ship_of_dead_fleet_yes</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

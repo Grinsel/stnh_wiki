@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Klingon High Council - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1056.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Klingon High Council</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics.1056</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.html">Events &gt; STH_klingon_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1056">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1056</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics</code> (faction: klingon, category: misc, 58 events)</li>
+<li><strong>Title:</strong> Klingon High Council (text key <code>STH_klingon_mechanics.1042.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>nuqneH my [Root.GetRulerTitle]! I am [house_leader.GetRulerName] of the [great_house_name.GetName]. What is it that the High Council wants from us?</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has valid civic: <strong>Great Houses</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is House Konjah: <strong>yes</strong></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the ruler</li></ul></li>
+    <li>Remember this as target <em>"house_leader"</em></li></ul></li>
+  <li>Remember this as target <em>"great_house_name"</em></li></ul></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>Demand a small levy.</li>
+<li>Demand a medium levy.</li>
+<li>Demand a large levy.</li>
+<li>Provide a small resource gift.</li>
+<li>Provide a medium resource gift.</li>
+<li>Provide a large resource gift.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 7: Demand a small levy.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1050.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Influence</li>
+    <li>Value: at least 150</li></ul></li>
+  <li>Is House Konjah: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"great_house_cooldown"</em> is set</li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 1000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Minerals</li>
+    <li>Value: at least 1000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1000</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is House Konjah: <strong>yes</strong></li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_house_small_levy_taken"</em> towards Target "klingon empire"</li>
+  <li><strong>Add Trust:</strong><ul>
+    <li><code>amount = -25</code></li>
+    <li>Who: Event Target:Klingon Empire</li></ul></li>
+  <li>Set country flag <em>"great_house_cooldown"</em> (720 days)</li>
+  <li>Gain Energy Credits -1000, Minerals -1000, Alloys -1000</li>
+  <li>Apply modifier <strong>"The Klingon High Council has imposed a small tax on this house for the good of the Empire."</strong> for 720 days</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Gain Energy Credits +1000, Minerals +1000, Alloys +1000, Influence -150</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_cooldown</code></p>
+
+<h2>Option 2 of 7: Demand a medium levy.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1050.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 250</li></ul></li>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Konjah: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"great_house_cooldown"</em> is set</li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 3000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Minerals</li>
+    <li>Value: at least 3000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 3000</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is House Konjah: <strong>yes</strong></li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_house_medium_levy_taken"</em> towards Target "klingon empire"</li>
+  <li><strong>Add Trust:</strong><ul>
+    <li><code>amount = -100</code></li>
+    <li>Who: Event Target:Klingon Empire</li></ul></li>
+  <li>Set country flag <em>"great_house_cooldown"</em> (800 days)</li>
+  <li>Gain Energy Credits -3000, Minerals -3000, Alloys -3000</li>
+  <li>Apply modifier <strong>"The Klingon High Council has imposed a medium tax on this house for the good of the Empire, but at the cost of the loyalty of this house."</strong> for 720 days</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Gain Energy Credits +3000, Minerals +3000, Alloys +3000, Influence -250</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_cooldown</code></p>
+
+<h2>Option 3 of 7: Demand a large levy.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1050.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Influence</li>
+  <li>Value: at least 350</li></ul></li>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Konjah: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"great_house_cooldown"</em> is set</li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 5000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Minerals</li>
+    <li>Value: at least 5000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 5000</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is House Konjah: <strong>yes</strong></li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_house_large_levy_taken"</em> towards Target "klingon empire"</li>
+  <li><strong>Add Trust:</strong><ul>
+    <li><code>amount = -150</code></li>
+    <li>Who: Event Target:Klingon Empire</li></ul></li>
+  <li>Set country flag <em>"great_house_cooldown"</em> (900 days)</li>
+  <li>Gain Energy Credits -5000, Minerals -5000, Alloys -5000</li>
+  <li>Apply modifier <strong>"The Klingon High Council has imposed a heavy tax on this house for the good of the Empire, but at a high cost of the loyalty of this house."</strong> for 720 days</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Gain Energy Credits +5000, Minerals +5000, Alloys +5000, Influence -350</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_cooldown</code></p>
+
+<h2>Option 4 of 7: Provide a small resource gift.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1050.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Konjah: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"great_house_cooldown"</em> is set</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 1000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Minerals</li>
+    <li>Value: at least 1000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 1000</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is House Konjah: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"great_house_received_gift"</em> (3 days)</li>
+  <li>Apply opinion modifier <em>"opinion_house_small_levy_given"</em> towards Target "klingon empire"</li>
+  <li><strong>Add Trust:</strong><ul>
+    <li><code>amount = 25</code></li>
+    <li>Who: Event Target:Klingon Empire</li></ul></li>
+  <li>Set country flag <em>"great_house_cooldown"</em> (720 days)</li>
+  <li>Medium Economy Bundle: <strong>yes</strong></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Gain Energy Credits -1000, Minerals -1000, Alloys -1000</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Is House Konjah:</li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>80:</strong></li>
+    <li><strong>20:</strong><ul>
+      <li>Apply opinion modifier <em>"opinion_rival_house_given_levy"</em> towards Target "klingon house konjah"</li>
+      <li>Apply opinion modifier <em>"opinion_house_unfairly_gave_another_house_levy"</em> towards Target "klingon empire"</li>
+      <li><strong>Add Trust:</strong><ul>
+        <li><code>amount = -25</code></li>
+        <li>Who: Event Target:Klingon Empire</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_cooldown</code>, <code>great_house_received_gift</code></p>
+
+<h2>Option 5 of 7: Provide a medium resource gift.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1050.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Konjah: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"great_house_cooldown"</em> is set</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 3000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Minerals</li>
+    <li>Value: at least 3000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 3000</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is House Konjah: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"great_house_received_gift"</em> (3 days)</li>
+  <li>Apply opinion modifier <em>"opinion_house_medium_levy_given"</em> towards Target "klingon empire"</li>
+  <li><strong>Add Trust:</strong><ul>
+    <li><code>amount = 100</code></li>
+    <li>Who: Event Target:Klingon Empire</li></ul></li>
+  <li>Set country flag <em>"great_house_cooldown"</em> (720 days)</li>
+  <li>Large Economy Bundle: <strong>yes</strong></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Gain Energy Credits -3000, Minerals -3000, Alloys -3000</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Is House Konjah:</li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong></li>
+    <li><strong>40:</strong><ul>
+      <li>Apply opinion modifier <em>"opinion_rival_house_given_levy"</em> towards Target "klingon house konjah"</li>
+      <li>Apply opinion modifier <em>"opinion_house_unfairly_gave_another_house_levy"</em> towards Target "klingon empire"</li>
+      <li><strong>Add Trust:</strong><ul>
+        <li><code>amount = -25</code></li>
+        <li>Who: Event Target:Klingon Empire</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_cooldown</code>, <code>great_house_received_gift</code></p>
+
+<h2>Option 6 of 7: Provide a large resource gift.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1050.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Konjah: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"great_house_cooldown"</em> is set</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: at least 5000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Minerals</li>
+    <li>Value: at least 5000</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: at least 5000</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is House Konjah: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"great_house_received_gift"</em> (3 days)</li>
+  <li>Apply opinion modifier <em>"opinion_house_large_levy_given"</em> towards Target "klingon empire"</li>
+  <li><strong>Add Trust:</strong><ul>
+    <li><code>amount = 150</code></li>
+    <li>Who: Event Target:Klingon Empire</li></ul></li>
+  <li>Set country flag <em>"great_house_cooldown"</em> (900 days)</li>
+  <li>Huge Economy Bundle: <strong>yes</strong></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Gain Energy Credits -5000, Minerals -5000, Alloys -5000</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Is House Konjah:</li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>40:</strong></li>
+    <li><strong>60:</strong><ul>
+      <li>Apply opinion modifier <em>"opinion_rival_house_given_levy"</em> towards Target "klingon house konjah"</li>
+      <li>Apply opinion modifier <em>"opinion_house_unfairly_gave_another_house_levy"</em> towards Target "klingon empire"</li>
+      <li><strong>Add Trust:</strong><ul>
+        <li><code>amount = -25</code></li>
+        <li>Who: Event Target:Klingon Empire</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_cooldown</code>, <code>great_house_received_gift</code></p>
+
+<h2>Option 7 of 7: Back.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1050.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.html">STH_klingon_mechanics.1042</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1042</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1042</code>) - via option 7 "Summon House Konjah."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1042</code>) - from option 7</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1600</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1042</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1056.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1056</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>great_house_cooldown</code>, <code>great_house_received_gift</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

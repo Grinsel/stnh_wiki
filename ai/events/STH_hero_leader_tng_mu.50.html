@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_hero_leader_tng_mu.50 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng_mu.50.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_hero_leader_tng_mu.50</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_leader_tng_mu.50</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader-tng-mu.html">Events &gt; STH_hero_leader_tng_mu</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng_mu&amp;selectedEvent=STH_hero_leader_tng_mu.50">https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng_mu&amp;selectedEvent=STH_hero_leader_tng_mu.50</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_leader_tng_mu</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_tng_mu_scenario_hero_leader_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+<li>Is Member World: <strong>no</strong></li>
+<li><strong>Any Owned Pop Species:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li></ul></li>
+<li>Target "cardassianSpecies" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 5</li>
+  <li><strong>Not:</strong> Country flag <em>"evekrillak_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Evek Rillak</li>
+    <li>Gender: Male</li>
+    <li>+26 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>yes</strong></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"evekrillak"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Admiral</li></ul></li></ul></li>
+  <li>Set country flag <em>"evekrillak_spawned"</em></li>
+  <li><em>Log: "Evek Rillak Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 30</li>
+  <li><strong>Not:</strong> Country flag <em>"enabrantain_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Enabran Tain</li>
+    <li>Gender: Male</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Obsidian Order Operative</li>
+      <li>Trait: Aggressive</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"enabrantain"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Intelligence Officer</li>
+      <li>Remember this globally as target <em>"e_tain_leader"</em></li></ul></li></ul></li>
+  <li>Set country flag <em>"enabrantain_spawned"</em></li>
+  <li><em>Log: "Tain Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 58</li>
+  <li><strong>Not:</strong> Country flag <em>"madred_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Gul Madred</li>
+    <li>Gender: Male</li>
+    <li>+26 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Iron Fist</li>
+      <li>Trait: Army Veteran</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"madred"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharMadred</li></ul></li></ul></li>
+  <li>Set country flag <em>"madred_spawned"</em></li>
+  <li><em>Log: "Gul Madred Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 55</li>
+  <li><strong>Not:</strong> Country flag <em>"macet_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Akellen Macet</li>
+    <li>Gender: Male</li>
+    <li>+23 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Scout</li>
+      <li>Trait: Cautious</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"macet"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharMacet</li></ul></li></ul></li>
+  <li>Set country flag <em>"macet_spawned"</em></li>
+  <li><em>Log: "Gul Macet Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 69</li>
+  <li><strong>Not:</strong> Country flag <em>"damar_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Corat Damar</li>
+    <li>Gender: Male</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Substance Abuser</li>
+      <li>Trait: Righteous</li>
+      <li>Trait: Hero</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"damar"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li>
+      <li>Remember this globally as target <em>"damar_leader"</em></li>
+      <li>Change Leader Portrait: CharDamar</li></ul></li></ul></li>
+  <li>Set country flag <em>"damar_spawned"</em></li>
+  <li><em>Log: "Leget Damar Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 50</li>
+  <li><strong>Not:</strong> Country flag <em>"dukat_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Skrain Dukat</li>
+    <li>Gender: Male</li>
+    <li>+20 Set Age</li>
+    <li>+4 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Ethic: Fanatic Authoritarian</li>
+    <li>Custom Catch Phrase: One man's villain is another man's hero.</li>
+    <li>Custom Description: Dukat, S.G. was a Cardassian military officer who served as Prefect of Bajor in the final years of the Bajoran Occupation driven by an immense personal belief in his own righteous.</li>
+    <li>Background Planet: Event Target:CardassiaPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Trickster</li>
+      <li>Trait: Resilient</li>
+      <li>Trait: Elite Admiral</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"dukat"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharDukat</li>
+      <li>Change Background Job: Commanding Officer</li>
+      <li>Remember this globally as target <em>"dukat_leader"</em></li>
+      <li><strong>Change Leader Birthday2:</strong><ul>
+        <li>BIRTHDAY: 2308</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"dukat_spawned"</em></li>
+  <li><em>Log: "Dukat Spawned"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>For any subject where:</strong><ul>
+      <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.100.html">STH_occupation_situation.100</a> after 1800 days</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: at least 53</li>
+  <li><strong>Not:</strong> Country flag <em>"garak_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Elim Garak</li>
+    <li>Gender: Male</li>
+    <li>+19 Set Age</li>
+    <li>+4 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Ethic: Authoritarian</li>
+    <li>Custom Catch Phrase: Oh, it's just Garak. Plain, simple Garak.</li>
+    <li>Custom Description: Elim Garak was the son of Enabran Tain and an enigmatic character, heralded as a member of the Obsidian Order, a liberator and a very good tailor.</li>
+    <li>Background Planet: Event Target:CardassiaPlanet</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Obsidian Order Operative</li>
+      <li>Trait: Fortifier</li>
+      <li>Trait: Ambassador</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"garak"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharGarak</li>
+      <li>Change Background Job: Intelligence Officer</li>
+      <li>Remember this globally as target <em>"garak_leader"</em></li>
+      <li><strong>Change Leader Birthday2:</strong><ul>
+        <li>BIRTHDAY: 2321</li></ul></li></ul></li></ul></li>
+  <li>Set country flag <em>"garak_spawned"</em></li>
+  <li><em>Log: "Garak Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 38</li>
+  <li><strong>Not:</strong> Country flag <em>"ghemor_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Tekeny Ghemor</li>
+    <li>Gender: Male</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Careful</li>
+      <li>Trait: Hero</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"ghemor"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"ghemor_spawned"</em></li>
+  <li><em>Log: "Ghemor Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 72</li>
+  <li><strong>Not:</strong> Country flag <em>"corbinentek_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Corbin Entek</li>
+    <li>Gender: Male</li>
+    <li>+24 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Butcher</li>
+      <li>Trait: Obsidian Order Operative</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"corbinentek"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"corbinentek_spawned"</em></li>
+  <li><em>Log: "Entek Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 197</li>
+  <li>Country flag <em>"cardassian_union"</em> is set</li>
+  <li>Is Member World: <strong>no</strong></li>
+  <li><strong>Any Owned Pop Species:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Target "cardassianSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Ulani Belor</li>
+    <li>Gender: Female</li>
+    <li>+23 Set Age</li>
+    <li>+2 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Expertise: Voidcraft</li>
+      <li>Trait: Careful</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"ulanibelor"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"ulanibelor_spawned"</em></li>
+  <li><em>Log: "Belor Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 63</li>
+  <li><strong>Not:</strong> Country flag <em>"korinas_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Calvet Korinas</li>
+    <li>Gender: Female</li>
+    <li>+25 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Obsidian Order Initiate</li>
+      <li>Trait: Careful</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"korinas"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"korinas_spawned"</em></li>
+  <li><em>Log: "Korinas Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 51</li>
+  <li><strong>Not:</strong> Country flag <em>"gilorarejal_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Gilora Rejal</li>
+    <li>Gender: Female</li>
+    <li>+22 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Expertise: Particles</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"gilorarejal"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"gilorarejal_spawned"</em></li>
+  <li><em>Log: "Rejal Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 58</li>
+  <li><strong>Not:</strong> Country flag <em>"amanevek_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Aman Evek</li>
+    <li>Gender: Male</li>
+    <li>+23 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Unyielding</li>
+      <li>Trait: Hero</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"amanevek"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"amanevek_spawned"</em></li>
+  <li><em>Log: "Evek Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 62</li>
+  <li><strong>Not:</strong> Country flag <em>"naldejar_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Nal Dejar</li>
+    <li>Gender: Female</li>
+    <li>+27 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Obsidian Order Initiate</li>
+      <li>Trait: Resilient</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"naldejar"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"naldejar_spawned"</em></li>
+  <li><em>Log: "Dejar Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 75</li>
+  <li><strong>Not:</strong> Country flag <em>"iliana_ghemor_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Iliana Ghemor</li>
+    <li>Gender: Female</li>
+    <li>+21 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Obsidian Order Initiate</li>
+      <li>Trait: Hero</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"iliana_ghemor"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"iliana_ghemor_spawned"</em></li>
+  <li><em>Log: "Ghemor Spawned"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Years passed: 70</li>
+  <li><strong>Not:</strong> Country flag <em>"joretdal_spawned"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:CardassianSpecies</li>
+    <li>Name: Joret Dal</li>
+    <li>Gender: Male</li>
+    <li>+24 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Aggressive</li>
+      <li>Trait: Engineer</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"joretdal"</em></li>
+      <li>Terran Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set country flag <em>"joretdal_spawned"</em></li>
+  <li><em>Log: "Joret Dal Spawned"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng_mu.1.html"><code>STH_hero_leader_tng_mu.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.100.html"><code>STH_occupation_situation.100</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 55 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a>; this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.html"><code>STH_hero_leader.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader3.11.html"><code>STH_hero_leader3.11</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.100.html"><code>STH_occupation_situation.100</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng_mu.50.html"><code>STH_hero_leader_tng_mu.50</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>amanevek</code>, <code>amanevek_spawned</code>, <code>corbinentek</code>, <code>corbinentek_spawned</code>, <code>damar</code>, <code>damar_spawned</code>, <code>dukat</code>, <code>dukat_spawned</code>, <code>enabrantain</code>, <code>enabrantain_spawned</code>, <code>evekrillak</code>, <code>evekrillak_spawned</code>, <code>garak</code>, <code>garak_spawned</code>, <code>ghemor</code>, <code>ghemor_spawned</code>, <code>gilorarejal</code>, <code>gilorarejal_spawned</code>, <code>iliana_ghemor</code>, <code>iliana_ghemor_spawned</code>, <code>joretdal</code>, <code>joretdal_spawned</code>, <code>korinas</code>, <code>korinas_spawned</code>, <code>macet</code>, <code>macet_spawned</code>, <code>madred</code>, <code>madred_spawned</code>, <code>naldejar</code>, <code>naldejar_spawned</code>, <code>ulanibelor</code>, <code>ulanibelor_spawned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

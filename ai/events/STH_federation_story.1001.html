@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A new beginning for the Empire - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A new beginning for the Empire</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.1001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1001">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> A new beginning for the Empire (text key <code>STH_federation_story.1001.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings my Chancellor, I am Azetbur of House Makok, I come before the high council with a grave warning, but also a solution.</p>
+
+<p>The destruction of Praxis has left our homeworld in grave danger from the debris that falls towards our home and threatens our atmosphere. Klingons make fine warriors but poor scientists, but solution lies with our former enermies, the United Federation of Planets, for they have the technology to save our world.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Is at war with Target "united federation of planets"</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is player-controlled</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Begin event chain:</strong><ul>
+    <li>Event Chain: Undiscovered Country Event Chain</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:KlingonSpecies</li>
+    <li>Name: Azetbur</li>
+    <li>Gender: Female</li>
+    <li>+30 Set Age</li>
+    <li>+3 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Reformer</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"AzetburLeader"</em></li>
+      <li>Kdf Hero Recruit Message: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this globally as target <em>"AzetburLeader"</em></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:KlingonSpecies</li>
+    <li>Name: Chang</li>
+    <li>Gender: Male</li>
+    <li>+55 Set Age</li>
+    <li>+4 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Order of Kahless</li>
+      <li>Trait: Glory Seeker</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>no</strong></li>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"ChangLeader"</em></li>
+      <li>Kdf Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Leader Portrait: CharChang</li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this globally as target <em>"ChangLeader"</em></li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> The leader exists</li>
+      <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+    <li>Assign leader: Target "ChangLeader"</li></ul></li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any Neighbor System:</strong><ul>
+      <li>Is owned by Target "united federation of planets"</li></ul></li></ul></li>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not a colony</li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Undiscovered Meet Up</li></ul></li>
+    <li>Remember this globally as target <em>"undiscovered_meet_up"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Target "undiscovered meet up" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not a colony</li>
+      <li>Is not the capital</li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set Carrier Flag: Undiscovered Meet Up</li></ul></li>
+    <li>Remember this globally as target <em>"undiscovered_meet_up"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>An interesting proposal.</li>
+<li>You insult us.</li>
+</ol>
+
+<h2>Option 1 of 2: An interesting proposal.</h2>
+
+<p>Button text key: <code>STH_federation_story.1001.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.html">STH_federation_story.1002</a> after 20 days (random delay up to 10 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.html">General Chang</a> (<code>STH_federation_story.1002</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: You insult us.</h2>
+
+<p>Button text key: <code>STH_federation_story.1001.b</code></p>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.html">General Chang</a> (<code>STH_federation_story.1002</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 49 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.html">A new beginning for the Empire</a> (<code>STH_federation_story.1001</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>undiscovered_country_event_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingonTMPEra</code></li>
+<li><strong>Source file:</strong> <code>STH_federation_event_chains.txt</code></li>
+<li><strong>Other events referring to it (7):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1004.html">A Brave New World</a> (<code>STH_federation_story.1004</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1025.html">Assassination attempt prevented</a> (<code>STH_federation_story.1025</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1026.html">Klingons Attacked</a> (<code>STH_federation_story.1026</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1047.html">Will there be peace</a> (<code>STH_federation_story.1047</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1048.html">Klingon's Reject the Accords</a> (<code>STH_federation_story.1048</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1049.html">Khitomer Accords Signed</a> (<code>STH_federation_story.1049</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1051.html">Federation refuse to help</a> (<code>STH_federation_story.1051</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>AzetburLeader</code>, <code>ChangLeader</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

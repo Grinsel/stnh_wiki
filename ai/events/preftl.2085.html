@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Mass Exorcism - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl.2085.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Mass Exorcism</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl.2085</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl.html">Events &gt; preftl</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.2085">https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.2085</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl</code> (faction: generic, category: misc, 111 events)</li>
+<li><strong>Title:</strong> Mass Exorcism (text key <code>preftl.2085.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>target</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_infiltration_failure</code> (<a href="https://www.stnewhorizons.org/pictures/infiltration_failure.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The worst effects of the plague on [Target.GetName] have been contained. However, far from gratitude, the survivors are filled with righteous anger at the 'demonic outsiders' who arrived to pollute their culture. Targeted and stigmatized, our aid workers have been forced to abandon the planet. While not yet fully aware of the truth, the local population now turns a nervous gaze to the stars.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Remove country flag <em>"power_of_faith"</em></li>
+  <li>Set country flag <em>"society_insights"</em></li>
+  <li><strong>Set Predictive Observation Insight:</strong><ul>
+    <li>+10 VALUE</li></ul></li></ul></li>
+<li><strong>Target:</strong><ul>
+  <li><strong>Observation Outpost:</strong><ul>
+    <li>Set Event Locked: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Ungrateful beings.</li>
+</ol>
+
+<h2>Option 1 of 1: Ungrateful beings.</h2>
+
+<p>Button text key: <code>preftl.2085.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>The people of [Target.GetName] have a lowered opinion of us.</em> (key <code>mass_exorcism_tt</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Add Observation Insight Effect:</strong><ul>
+    <li>+10 VALUE</li>
+    <li>OUTPOST: Root.Target.Observation Outpost</li></ul></li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Society Research</li>
+    <li><code>value = 24</code></li>
+    <li><code>min = 500</code></li>
+    <li><code>max = 1000000</code></li></ul></li>
+  <li>Apply modifier <strong>"Righteous Indignation"</strong> for 1080 days</li></ul></li>
+<li><strong>Target -&gt; The owner:</strong><ul>
+  <li>Shift Ethic: Xenophobe</li>
+  <li><strong>Weighted Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Any Ethic: <strong>yes</strong></li>
+      <li><strong>Not:</strong> Has <strong>Spiritualist</strong> ethic</li></ul></li>
+    <li><strong>Pop Group Transfer Ethic:</strong><ul>
+      <li>$CURRENT$: This</li>
+      <li>ETHOS: Spiritualist</li>
+      <li>+100 Amount</li></ul></li></ul></li>
+  <li><strong>Weighted Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Any Ethic: <strong>yes</strong></li>
+      <li><strong>Not:</strong> Has <strong>Xenophobe</strong> ethic</li></ul></li>
+    <li><strong>Pop Group Transfer Ethic:</strong><ul>
+      <li>$CURRENT$: This</li>
+      <li>ETHOS: Xenophobe</li>
+      <li>+100 Amount</li></ul></li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_plague_situation_03"</em> towards The root scope -&gt; The owner</li>
+  <li>+80 Set Awareness</li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Destroy Situation: This</li>
+<li><strong>Target:</strong><ul>
+  <li>Remove planet flag <em>"has_on_going_observation_situation"</em></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>society_insights</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_ferengi_mechanics.902 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.902.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_ferengi_mechanics.902</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_ferengi_mechanics.902</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-mechanics.html">Events &gt; STH_ferengi_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&amp;selectedEvent=STH_ferengi_mechanics.902">https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&amp;selectedEvent=STH_ferengi_mechanics.902</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_ferengi_mechanics</code> (faction: ferengi, category: misc, 27 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_ferengi_mechanics.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+<li>Country flag <em>"ferengi_alliance"</em> is set</li>
+<li>Is at war</li>
+<li>Has Latinum: Amount: at least 400</li>
+<li><strong>Not:</strong> Country flag <em>"sth_ferengi_escape_clause_recent"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"sth_ferengi_escape_clause_recent"</em> (1800 days)</li>
+<li>Gain Latinum -400</li>
+<li>Apply modifier <strong>"Latinum Escape Clauses"</strong> for 1800 days</li>
+<li><em>Log: "FERENGI AI DEBUG: activated latinum escape clauses"</em></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.900.html"><code>STH_ferengi_mechanics.900</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.900.html"><code>STH_ferengi_mechanics.900</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.900.html"><code>STH_ferengi_mechanics.900</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.901.html"><code>STH_ferengi_mechanics.901</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.902.html"><code>STH_ferengi_mechanics.902</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.903.html"><code>STH_ferengi_mechanics.903</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.904.html">A Ferengi Commercial Proposal</a> (<code>STH_ferengi_mechanics.904</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_ferengi_escape_clause_recent</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

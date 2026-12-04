@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_relics_flavour.2200 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2200.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_relics_flavour.2200</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relics_flavour.2200</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.html">Events &gt; STH_relics_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&amp;selectedEvent=STH_relics_flavour.2200">https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&amp;selectedEvent=STH_relics_flavour.2200</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relics_flavour</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_relics_flavour.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>For any owned ship where:</strong><ul>
+  <li>Ship size is <strong>Research Station</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>75:</strong></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li>Country flag <em>"crystalline.jewel_first_use_block"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2201.html">STH_relics_flavour.2201</a> after 30 days (random delay up to 15 days)</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"crystalline.jewel_first_use_block"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove country flag <em>"crystalline.jewel_first_use_block"</em></li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2201.html">Gravimetric disturbances getting severe!</a> (<code>STH_relics_flavour.2201</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2200.html"><code>STH_relics_flavour.2200</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2200.html"><code>STH_relics_flavour.2200</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2201.html">Gravimetric disturbances getting severe!</a> (<code>STH_relics_flavour.2201</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2202.html">The station is ripped apart</a> (<code>STH_relics_flavour.2202</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2203.html">The jewel beamed to space</a> (<code>STH_relics_flavour.2203</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

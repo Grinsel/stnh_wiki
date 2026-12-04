@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Lurking in the Dark - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4115.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Lurking in the Dark</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4115</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4115">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4115</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Lurking in the Dark (text key <code>anomaly.4115.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_interior_battle</code> (<a href="https://www.stnewhorizons.org/pictures/interior_battle.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Catastrophe has struck the [Root.GetName]! After conducting their studies, with no interesting finds, the crew returned to the ship only to find it carrying a beast from the [From.GetPlanetMoon]!</p>
+
+<p>The creature has already killed a crew member and is trying to claw itself through the walls to get to the others. They won't last long at this rate! A Special Project has been issued to save the ship.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has authority type <strong>Machine Intelligence</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Catastrophe has struck the [Root.GetName]! After conducting their studies, with no interesting finds, the crew returned to the ship only to find it carrying an organic beast from the [From.GetPlanetMoon]!</p>
+
+<p>The creature has already rendered one crew member unit inoperable, and is trying to claw itself through the walls to get to the others. They won't last long at this rate! A Special Project has been issued to save the ship.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has authority type <strong>Machine Intelligence</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/story.3.html">story.3</a> after 30 days</li></ul></li></ul></li>
+<li><strong>The root scope:</strong><ul>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Set Disabled: <strong>yes</strong></li>
+    <li><strong>The fleet:</strong><ul>
+      <li>Set fleet flag <em>"monster_infested_ship"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Assemble a rescue force!</li>
+<li>Leave them to their fate.</li>
+</ol>
+
+<h2>Option 1 of 2: Assemble a rescue force!</h2>
+
+<p>Button text key: <code>anomaly.4115.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Alien Beast Onboard</li>
+  <li>Owner: Root</li>
+  <li>Location: Root</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Leave them to their fate.</h2>
+
+<p>Button text key: <code>anomaly.4115.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>The [Root.GetName] is destroyed.</em> (key <code>anomaly.4115.b.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Class: Scientist</li>
+      <li>Show Notification: <strong>no</strong></li></ul></li>
+    <li>Destroy Fleet: This</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/story.3.html">Contact Report: Planetary Animalia</a> (<code>story.3</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 79 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4000.html">Life Finds a Way</a> (<code>anomaly.4000</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/story.3.html">Contact Report: Planetary Animalia</a> (<code>story.3</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4115.html">Lurking in the Dark</a> (<code>anomaly.4115</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>monster_infested_ship</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

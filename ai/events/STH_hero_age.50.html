@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Logical Next Step - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_age.50.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Logical Next Step</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_age.50</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-age.html">Events &gt; STH_hero_age</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_age&amp;selectedEvent=STH_hero_age.50">https://www.stnewhorizons.org/events.html?namespace=STH_hero_age&amp;selectedEvent=STH_hero_age.50</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_age</code> (faction: generic, category: misc, 38 events)</li>
+<li><strong>Title:</strong> The Logical Next Step (text key <code>STH_hero_age.50.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ambassador_spock</code> (<a href="https://www.stnewhorizons.org/pictures/ambassador_spock.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_leader_age_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Admiral Spock has served Starfleet with distinction for more years than almost any other commander in the fleet. As a distinguished officer, it is time for him to make the career decision that he has earnt.</p>
+
+<p>Remain within Starfleet, use his considerable political might as an Ambassador (governor) or retire from public life. The needs of the many really do outweigh the needs of the few... or the one.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Years passed: more than 209</li>
+<li>Has Tng Era Scenario: <strong>no</strong></li>
+<li>Is Any Starfleet Empire: <strong>yes</strong></li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader flag <em>"spock"</em> is set</li>
+  <li>Leader Age: at least 140</li>
+  <li>Has Total Skill: more than 5</li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Remain in Starfleet.</li>
+<li>Become an Ambassador.</li>
+<li>Retire from public life.</li>
+</ol>
+
+<h2>Option 1 of 3: Remain in Starfleet.</h2>
+
+<p>Button text key: <code>STH_hero_age.50.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"spock"</em> is set</li></ul></li>
+  <li>+100 Add Experience</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has trait <strong>Rear Admiral</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Gain trait: <strong>Fleet Admiral</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Become an Ambassador.</h2>
+
+<p>Button text key: <code>STH_hero_age.50.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"spock"</em> is set</li></ul></li>
+  <li>Change Leader Class: Official</li>
+  <li>Remove All Traits: <strong>yes</strong></li>
+  <li>Gain trait: <strong>Ambassador</strong></li>
+  <li>Gain trait: <strong>Diplomat</strong></li>
+  <li>Gain trait: <strong>Retired Hero</strong></li>
+  <li>Gain trait: <strong>Fleet Admiral</strong></li>
+  <li>Gain trait: <strong>Legendary Admiral</strong></li>
+  <li>Change Leader Portrait: CharSpock 04</li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Retire from public life.</h2>
+
+<p>Button text key: <code>STH_hero_age.50.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Unity Reward: <strong>yes</strong></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"spock"</em> is set</li></ul></li>
+  <li>Set leader flag <em>"silentDeath"</em></li>
+  <li>Set leader flag <em>"retirement_is_default"</em></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>retirement_is_default</code>, <code>silentDeath</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>retirement_is_default</code>, <code>silentDeath</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

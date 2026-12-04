@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Et in Arcadia Ego - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.45.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Et in Arcadia Ego</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.45</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.45">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.45</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> Et in Arcadia Ego (text key <code>STH_synthetics.45.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_coppeliusPlanet</code> (<a href="https://www.stnewhorizons.org/pictures/coppeliusPlanet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>With the battle above the planet concluding with the bombing of the colony, the battle for the hearts and minds of the Androids of Coppelius has only just begun. Many see the attack as the final straw and believe now is the time to unleash the armageddon that the Zhat Vash feared, whilst many more believe that violence is not the way and through peace and cooperation comes the safety and life that is longed for. All we can do now is hope that calmer heads prevail.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"synthetic_revolution_country"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_outcome_worst"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>99:</strong><ul>
+      <li>Set country flag <em>"la_sirena_outcome_endgame_yes"</em></li>
+      <li>Set country flag <em>"la_sirena_outcome_endbattle_yes"</em></li></ul></li>
+    <li><strong>99:</strong><ul>
+      <li>Set country flag <em>"la_sirena_outcome_endgame_no"</em></li>
+      <li>Set country flag <em>"la_sirena_outcome_endbattle_no"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_outcome_bad"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li>Set country flag <em>"la_sirena_outcome_endgame_yes"</em></li>
+      <li>Set country flag <em>"la_sirena_outcome_endbattle_yes"</em></li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li>Set country flag <em>"la_sirena_outcome_endgame_no"</em></li>
+      <li>Set country flag <em>"la_sirena_outcome_endbattle_no"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_outcome_good"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>35:</strong><ul>
+      <li>Set country flag <em>"la_sirena_outcome_endgame_yes"</em></li>
+      <li>Set country flag <em>"la_sirena_outcome_endbattle_yes"</em></li></ul></li>
+    <li><strong>65:</strong><ul>
+      <li>Set country flag <em>"la_sirena_outcome_endgame_no"</em></li>
+      <li>Set country flag <em>"la_sirena_outcome_endbattle_no"</em></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_outcome_best"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>20:</strong><ul>
+      <li>Set country flag <em>"la_sirena_outcome_endgame_yes"</em></li>
+      <li>Set country flag <em>"la_sirena_outcome_endbattle_yes"</em></li></ul></li>
+    <li><strong>80:</strong><ul>
+      <li>Set country flag <em>"la_sirena_outcome_endgame_no"</em></li>
+      <li>Set country flag <em>"la_sirena_outcome_endbattle_no"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>la_sirena_outcome_endbattle_no</code>, <code>la_sirena_outcome_endbattle_yes</code>, <code>la_sirena_outcome_endgame_no</code>, <code>la_sirena_outcome_endgame_yes</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

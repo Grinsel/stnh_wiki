@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Cloaking Technology - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tomed.41.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Cloaking Technology</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tomed.41</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tomed.html">Events &gt; STH_tomed</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tomed&amp;selectedEvent=STH_tomed.41">https://www.stnewhorizons.org/events.html?namespace=STH_tomed&amp;selectedEvent=STH_tomed.41</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tomed</code> (faction: romulan, category: misc, 45 events)</li>
+<li><strong>Title:</strong> Cloaking Technology (text key <code>STH_tomed.41.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>romulan_room</code> (<a href="https://www.stnewhorizons.org/pictures/romulan_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tomed_incident_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Hi, I am [fed_science_leader.GetName] our science division has come to me with an exciting new proposal. Since we first engaged the Romulans and Klingon's we have been in fear and awe of their cloaking devices.</p>
+
+<p>Our scientists believe we have uncovered its secrets and with some investment could replicate this technology to bring us onto a level playing field. It is remiss of me to mention that proceeding with this line of research could be seen as an act of aggression towards the Romulan or Klingon Empires...</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader Class: Scientist</li></ul></li>
+  <li>Remember this globally as target <em>"fed_science_leader"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Begin the research.</li>
+<li>It is not worth the risk.</li>
+</ol>
+
+<h2>Option 1 of 2: Begin the research.</h2>
+
+<p>Button text key: <code>STH_tomed.41.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Influence: Amount: more than 24</li>
+<li>Has Energy Credits: Amount: more than 249</li>
+<li>Has Minerals: Amount: more than 99</li>
+<li>Has Dilithium: Amount: more than 9</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence -25, Energy Credits -250, Minerals -100, Dilithium -10</li>
+<li>Set country flag <em>"romulan_tomed_fed_cloaking_yes"</em></li>
+<li>Set global flag <em>"romulan_tomed_fed_cloaking_yes"</em></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Research Cloaking Technology</li>
+  <li>Location: Root.Capital Scope</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li><strong>More likely (x100)</strong> if Global flag <em>"STH_canon_mode_on"</em> is set</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>romulan_tomed_fed_cloaking_yes</code></p>
+
+<h2>Option 2 of 2: It is not worth the risk.</h2>
+
+<p>Button text key: <code>STH_tomed.41.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"romulan_tomed_fed_cloaking_no"</em></li>
+<li>Set global flag <em>"romulan_tomed_fed_cloaking_no"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>romulan_tomed_fed_cloaking_no</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>romulan_tomed_fed_cloaking_no</code>, <code>romulan_tomed_fed_cloaking_yes</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

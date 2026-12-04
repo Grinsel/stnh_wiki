@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Attackers Flee - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_andromeda.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Attackers Flee</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_andromeda.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.html">Events &gt; STH_andromeda</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.2">https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_andromeda</code> (faction: generic, category: misc, 56 events)</li>
+<li><strong>Title:</strong> Attackers Flee (text key <code>STH_andromeda.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_marsAttack3</code> (<a href="https://www.stnewhorizons.org/pictures/marsAttack3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_andromedan_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As the fleet enters orbit of [andromeda_pre_planet_1.GetName] the devastation can be seen by all. Vast regions of the planet's surface reduced to charred debris and the casulty reports make concerning reading.</p>
+
+<p>More worrying is that the attackers fled the scene before they could be ID.</p>
+
+<p>Whomever poccesses this much firepower and speed is a considerable threat. Our scientists recommend we remain in orbit to look for any clues on who might be behind this attack, whilst our military commanders recommend suring up our defences.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set STH Andromeda Stage 1: <strong>yes</strong></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Andromeda Pre Planet 1</li></ul></li></ul></li>
+  <li>Remember this as target <em>"andromeda_pre_planet_1"</em></li>
+  <li>Remove modifier <strong>"This Planet Burns"</strong></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Study the attack.</li>
+<li>Return the fleets to patrol.</li>
+</ol>
+
+<h2>Option 1 of 2: Study the attack.</h2>
+
+<p>Button text key: <code>STH_andromeda.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.3.html">STH_andromeda.3</a> after 30 days (random delay up to 10 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.4.html">STH_andromeda.4</a> after 90 days (random delay up to 10 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.3.html">Clues found</a> (<code>STH_andromeda.3</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.4.html">[andromeda_pre_planet_2.GetName] destroyed by attackers</a> (<code>STH_andromeda.4</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Return the fleets to patrol.</h2>
+
+<p>Button text key: <code>STH_andromeda.2.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate another planet under siege</li>
+  <li>Location: Event Target:Andromeda Pre Planet 1</li></ul></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.3.html">Clues found</a> (<code>STH_andromeda.3</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.4.html">[andromeda_pre_planet_2.GetName] destroyed by attackers</a> (<code>STH_andromeda.4</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.2.html">Attackers Flee</a> (<code>STH_andromeda.2</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.2.html">Attackers Flee</a> (<code>STH_andromeda.2</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.3.html">Clues found</a> (<code>STH_andromeda.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.4.html">[andromeda_pre_planet_2.GetName] destroyed by attackers</a> (<code>STH_andromeda.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.5.html">[andromeda_pre_planet_3.GetName] under attack</a> (<code>STH_andromeda.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.8.html">Incoming hail from Starfleet?</a> (<code>STH_andromeda.8</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9.html">Incoming hail from Starfleet</a> (<code>STH_andromeda.9</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.2000.html"><code>STH_andromeda.2000</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.6.html">There is another ship entering the battle</a> (<code>STH_andromeda.6</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.10.html">Future Starfleet base set up</a> (<code>STH_andromeda.10</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.11.html">The Invasion Begins</a> (<code>STH_andromeda.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9999.html"><code>STH_andromeda.9999</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1003.html"><code>STH_andromeda.1003</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1006.html"><code>STH_andromeda.1006</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1007.html">Andromedan Invasion</a> (<code>STH_andromeda.1007</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1008.html">Galactic Power Surge</a> (<code>STH_andromeda.1008</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1260.html"><code>STH_andromeda.1260</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1280.html"><code>STH_andromeda.1280</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1010.html">Intercepted Transmission</a> (<code>STH_andromeda.1010</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1009.html">Andromedan Invasion</a> (<code>STH_andromeda.1009</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1265.html"><code>STH_andromeda.1265</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1266.html"><code>STH_andromeda.1266</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.7.html">Invaders Ship Destroyed</a> (<code>STH_andromeda.7</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1100.html"><code>STH_andromeda.1100</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1200.html"><code>STH_andromeda.1200</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1301.html"><code>STH_andromeda.1301</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1267.html"><code>STH_andromeda.1267</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1103.html"><code>STH_andromeda.1103</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1106.html"><code>STH_andromeda.1106</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1110.html">A second portal</a> (<code>STH_andromeda.1110</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1203.html"><code>STH_andromeda.1203</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1206.html"><code>STH_andromeda.1206</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1210.html">Third Portal</a> (<code>STH_andromeda.1210</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1300.html"><code>STH_andromeda.1300</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1310.html"><code>STH_andromeda.1310</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1211.html">Incoming Transmission</a> (<code>STH_andromeda.1211</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

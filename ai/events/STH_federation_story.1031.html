@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Escape from Rura Penthe - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1031.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Escape from Rura Penthe</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.1031</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1031">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1031</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Escape from Rura Penthe (text key <code>STH_federation_story.1031.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_rura_penthe_2</code> (<a href="https://www.stnewhorizons.org/pictures/rura_penthe_2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Life on the frozen prison world is every bit as challenging as the Klingon's stated it would be, the cold, the guards and the gruelling manual labour are all potential killers. However [ufp_undiscovered_country_leader_rura_penthe.GetName] has faced challenged throughout their career. Managing to join forces with another inmate the prisoners were able to escape to the frozen surface of the planet and just as all hope of escape was about to be lost, the familiar tingle of a transporter beam and freedom.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+500 Add Experience</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"rura_penthe_leader_saved"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Onwards to Khitomer.</li>
+</ol>
+
+<h2>Option 1 of 1: Onwards to Khitomer.</h2>
+
+<p>Button text key: <code>STH_federation_story.1031.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Unassign leader</li></ul></li>
+  <li><strong>Target "ufp undiscovered country leader rura penthe":</strong><ul>
+    <li>Transfer ownership to: The root scope -&gt; The owner</li>
+    <li>+250 Add Experience</li>
+    <li>Set leader flag <em>"rura_penthe_survivor"</em></li></ul></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Assign leader: Target "ufp undiscovered country leader rura penthe"</li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Target "ufp undiscovered country leader rura penthe":</strong><ul>
+    <li>Transfer ownership to: The root scope -&gt; The owner</li>
+    <li>+250 Add Experience</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1032.html">STH_federation_story.1032</a> after 3 days</li></ul></li>
+<li><strong>The root scope -&gt; The owner:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1053.html">STH_federation_story.1053</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1032.html">Prisoners escape Rura Penthe</a> (<code>STH_federation_story.1032</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1053.html">The Undiscovered Country</a> (<code>STH_federation_story.1053</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>rura_penthe_survivor</code></p>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1032.html">Prisoners escape Rura Penthe</a> (<code>STH_federation_story.1032</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1053.html">The Undiscovered Country</a> (<code>STH_federation_story.1053</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 49 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a>; this event is at depth 12.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.html">A new beginning for the Empire</a> (<code>STH_federation_story.1001</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.html">General Chang</a> (<code>STH_federation_story.1002</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1003.html">A Brave New World</a> (<code>STH_federation_story.1003</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1010.html">The Undiscovered Country</a> (<code>STH_federation_story.1010</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1011.html">Guess who's coming to dinner?</a> (<code>STH_federation_story.1011</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.html">Federation Hospitality</a> (<code>STH_federation_story.1012</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1013.html">The Undiscovered Country</a> (<code>STH_federation_story.1013</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.html"><code>STH_federation_story.1014</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1027.html">Asassination attempted foiled</a> (<code>STH_federation_story.1027</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1029.html"><code>STH_federation_story.1029</code></a></li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1053.html">The Undiscovered Country</a> (<code>STH_federation_story.1053</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1031.html">Escape from Rura Penthe</a> (<code>STH_federation_story.1031</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>rura_penthe_leader_saved</code>, <code>rura_penthe_survivor</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

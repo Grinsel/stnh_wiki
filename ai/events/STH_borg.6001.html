@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Hostile vessel captured - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg.6001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Hostile vessel captured</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg.6001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg.html">Events &gt; STH_borg</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.6001">https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.6001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg</code> (faction: borg, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Hostile vessel captured (text key <code>STH_borg.6001.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_assimilationShip2</code> (<a href="https://www.stnewhorizons.org/pictures/assimilation2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_mechanics_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Tactical drones from [borg_assimilator_vessel.GetName] have successfully overrun the [borg_invaded_ship.GetName]'s defenses and will soon have complete control over its systems. The ship, crew, and technology will adapt to service us. Resistance is futile. Full assimilation of the vessel will take place at [Root.Capital.GetName], giving the collective access to a new tactical asset. Alternatively we can disassemble the vessel and use the core components to service the Collective. Combining the parts with further assimilated vessels could allow creation of a Borg cube. We await further instruction.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "borg invaded ship":</strong><ul>
+  <li><strong>Not:</strong> Ship flag <em>"marked_for_assimilation"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The recently captured alien vessel designated [borg_invaded_ship.GetName] is now ready for full assimilation. The ship, crew, and technology will adapt to service us. Resistance is futile. Full assimilation of the vessel will take place at [Root.Capital.GetName], giving the collective access to a new tactical asset. Alternatively we can disassemble the vessel and use the core components to service the Collective. Combining the parts with further assimilated vessels could allow creation of a Borg cube. We await further instruction.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "borg invaded ship":</strong><ul>
+  <li>Ship flag <em>"marked_for_assimilation"</em> is set</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Borg Empire: <strong>yes</strong></li>
+<li>Is an Assimilator empire</li>
+<li><strong>For any owned ship where:</strong><ul>
+  <li>Ship flag <em>"marked_for_assimilation"</em> is set</li>
+  <li><strong>Not:</strong> Ship flag <em>"marked_assimilation_delay"</em> is set</li>
+  <li>Is In Combat: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "STH_borg.6001 = ship assimilation"</em></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"marked_for_assimilation"</em> is set</li>
+    <li><strong>Not:</strong> Ship flag <em>"marked_assimilation_delay"</em> is set</li>
+    <li>Is In Combat: <strong>no</strong></li></ul></li>
+  <li><em>Log: "STH_borg.6001 - [THIS.GetName]"</em></li>
+  <li>Remember this as target <em>"borg_invaded_ship"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Not:</strong> Is the same as The root scope</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>33:</strong><ul>
+        <li><strong>Assimilate Leader:</strong><ul>
+          <li>Assimilator: Root</li></ul></li></ul></li>
+      <li><strong>67:</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (8)</h2>
+
+<ol>
+<li>The vessel will service us.</li>
+<li>Disassemble the vessel.</li>
+<li>Assimilate the vessel's technology and crew.</li>
+<li>Finish construction of new Cube.</li>
+<li>Continue construction of new Cube. Completion draws near.</li>
+<li>Continue construction of new Cube.</li>
+<li>Prepare for construction of a Cube.</li>
+<li>Prepare for construction of a Cube.</li>
+</ol>
+
+<h2>Option 1 of 8: The vessel will service us.</h2>
+
+<p>Button text key: <code>STH_borg.6001.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "borg invaded ship":</strong><ul>
+    <li>Is Large Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "borg invaded ship":</strong><ul>
+    <li>Destroy Ship: THIS</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.60021.html">STH_borg.60021</a> after 30 days (random delay up to 10 days)</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>Target "borg invaded ship":</strong><ul>
+    <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "borg invaded ship":</strong><ul>
+    <li>Destroy Ship: THIS</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.60020.html">STH_borg.60020</a> after 30 days (random delay up to 10 days)</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Target "borg invaded ship":</strong><ul>
+    <li>Destroy Ship: THIS</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6002.html">STH_borg.6002</a> after 30 days (random delay up to 10 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.6002.html">Vessel has been assimilated</a> (<code>STH_borg.6002</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.60020.html">Vessel has been assimilated</a> (<code>STH_borg.60020</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.60021.html">Vessel has been assimilated</a> (<code>STH_borg.60021</code>)</li>
+</ul>
+
+<h2>Option 2 of 8: Disassemble the vessel.</h2>
+
+<p>Button text key: <code>STH_borg.6001.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "borg invaded ship":</strong><ul>
+    <li>Is Large Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Gain Alloys +500, Dilithium +150, Trained Officers +200</li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Engineering Research</li>
+    <li><code>value = 1</code></li>
+    <li><code>min = 1000</code></li>
+    <li><code>max = 1000</code></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>Target "borg invaded ship":</strong><ul>
+    <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Gain Alloys +250, Dilithium +75, Trained Officers +100</li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Engineering Research</li>
+    <li><code>value = 1</code></li>
+    <li><code>min = 500</code></li>
+    <li><code>max = 500</code></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Gain Alloys +100, Dilithium +25, Trained Officers +50</li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Engineering Research</li>
+    <li><code>value = 1</code></li>
+    <li><code>min = 200</code></li>
+    <li><code>max = 200</code></li></ul></li></ul></li>
+<li><strong>Target "borg invaded ship":</strong><ul>
+  <li>Destroy Ship: THIS</li></ul></li>
+</ul>
+
+<h2>Option 3 of 8: Assimilate the vessel's technology and crew.</h2>
+
+<p>Button text key: <code>STH_borg.6001.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "borg invaded ship":</strong><ul>
+    <li>Is Large Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Engineering Research</li>
+    <li><code>value = 1</code></li>
+    <li><code>min = 1000</code></li>
+    <li><code>max = 1000</code></li></ul></li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Society Research</li>
+    <li><code>value = 1</code></li>
+    <li><code>min = 500</code></li>
+    <li><code>max = 500</code></li></ul></li>
+  <li>Gain Trained Officers +100</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>Target "borg invaded ship":</strong><ul>
+    <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Engineering Research</li>
+    <li><code>value = 1</code></li>
+    <li><code>min = 500</code></li>
+    <li><code>max = 500</code></li></ul></li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Society Research</li>
+    <li><code>value = 1</code></li>
+    <li><code>min = 250</code></li>
+    <li><code>max = 250</code></li></ul></li>
+  <li>Gain Trained Officers +50</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Engineering Research</li>
+    <li><code>value = 1</code></li>
+    <li><code>min = 250</code></li>
+    <li><code>max = 250</code></li></ul></li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Society Research</li>
+    <li><code>value = 1</code></li>
+    <li><code>min = 100</code></li>
+    <li><code>max = 100</code></li></ul></li>
+  <li>Gain Trained Officers +25</li></ul></li>
+<li><strong>Target "borg invaded ship":</strong><ul>
+  <li>Destroy Ship: THIS</li></ul></li>
+</ul>
+
+<h2>Option 4 of 8: Finish construction of new Cube.</h2>
+
+<p>Button text key: <code>STH_borg.6001.g</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>The Solidity of the Cube</strong></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li>
+    <li><strong>Target "borg invaded ship":</strong><ul>
+      <li>Is Large Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li>
+    <li><strong>Target "borg invaded ship":</strong><ul>
+      <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li>
+    <li><strong>Target "borg invaded ship":</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Is Large Ship Size: <strong>yes</strong></li>
+        <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>OR = {
+    AND = {
+        check_variable = {
+            which = borg_cube_assembly_progress
+            value &gt;= 16
+        }
+        event_target:borg_invaded_ship = {
+            is_large_ship_size = yes
+        }
+    }
+    AND = {
+        check_variable = {
+            which = borg_cube_assembly_progress
+            value &gt;= 18
+        }
+        event_target:borg_invaded_ship = {
+            is_medium_ship_size = yes
+        }
+    }
+    AND = {
+        check_variable = {
+            which = borg_cube_assembly_progress
+            value &gt;= 19
+        }
+        event_target:borg_invaded_ship = {
+            NOR = {
+                is_large_ship_size = yes
+                is_medium_ship_size = yes
+            }
+        }
+    }
+}</code></pre>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6009.html">STH_borg.6009</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.6009.html"><code>STH_borg.6009</code></a></li>
+</ul>
+
+<h2>Option 5 of 8: Continue construction of new Cube. Completion draws near.</h2>
+
+<p>Button text key: <code>STH_borg.6001.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>The Solidity of the Cube</strong></li>
+<li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li>
+      <li><strong>Target "borg invaded ship":</strong><ul>
+        <li>Is Large Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li>
+      <li><strong>Target "borg invaded ship":</strong><ul>
+        <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li>
+      <li><strong>Target "borg invaded ship":</strong><ul>
+        <li><strong>None of these:</strong><ul>
+          <li>Is Large Ship Size: <strong>yes</strong></li>
+          <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entries shown above as "[object Object]" (the wiki's readable view cannot display these values):</p>
+
+<pre><code>check_variable = {
+    which = borg_cube_assembly_progress
+    value &gt;= 10
+}
+NOT = {
+    OR = {
+        AND = {
+            check_variable = {
+                which = borg_cube_assembly_progress
+                value &gt;= 16
+            }
+            event_target:borg_invaded_ship = {
+                is_large_ship_size = yes
+            }
+        }
+        AND = {
+            check_variable = {
+                which = borg_cube_assembly_progress
+                value &gt;= 18
+            }
+            event_target:borg_invaded_ship = {
+                is_medium_ship_size = yes
+            }
+        }
+        AND = {
+            check_variable = {
+                which = borg_cube_assembly_progress
+                value &gt;= 19
+            }
+            event_target:borg_invaded_ship = {
+                NOR = {
+                    is_large_ship_size = yes
+                    is_medium_ship_size = yes
+                }
+            }
+        }
+    }
+}</code></pre>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6009.html">STH_borg.6009</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.6009.html"><code>STH_borg.6009</code></a></li>
+</ul>
+
+<h2>Option 6 of 8: Continue construction of new Cube.</h2>
+
+<p>Button text key: <code>STH_borg.6001.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>The Solidity of the Cube</strong></li>
+<li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li>
+<li><strong>None of the following:</strong><ul>
+  <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li>
+      <li><strong>Target "borg invaded ship":</strong><ul>
+        <li>Is Large Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li>
+      <li><strong>Target "borg invaded ship":</strong><ul>
+        <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li>
+      <li><strong>Target "borg invaded ship":</strong><ul>
+        <li><strong>None of these:</strong><ul>
+          <li>Is Large Ship Size: <strong>yes</strong></li>
+          <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entries shown above as "[object Object]" (the wiki's readable view cannot display these values):</p>
+
+<pre><code>check_variable = {
+    which = borg_cube_assembly_progress
+    value &gt;= 5
+}
+NOT = {
+    check_variable = {
+        which = borg_cube_assembly_progress
+        value &gt;= 10
+    }
+}
+NOT = {
+    OR = {
+        AND = {
+            check_variable = {
+                which = borg_cube_assembly_progress
+                value &gt;= 16
+            }
+            event_target:borg_invaded_ship = {
+                is_large_ship_size = yes
+            }
+        }
+        AND = {
+            check_variable = {
+                which = borg_cube_assembly_progress
+                value &gt;= 18
+            }
+            event_target:borg_invaded_ship = {
+                is_medium_ship_size = yes
+            }
+        }
+        AND = {
+            check_variable = {
+                which = borg_cube_assembly_progress
+                value &gt;= 19
+            }
+            event_target:borg_invaded_ship = {
+                NOR = {
+                    is_large_ship_size = yes
+                    is_medium_ship_size = yes
+                }
+            }
+        }
+    }
+}</code></pre>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6009.html">STH_borg.6009</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.6009.html"><code>STH_borg.6009</code></a></li>
+</ul>
+
+<h2>Option 7 of 8: Prepare for construction of a Cube.</h2>
+
+<p>Button text key: <code>STH_borg.6001.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>The Solidity of the Cube</strong></li>
+<li>Is Variable Set: Borg Cube Assembly Progress</li>
+<li><strong>None of the following:</strong><ul>
+  <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li>
+      <li><strong>Target "borg invaded ship":</strong><ul>
+        <li>Is Large Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li>
+      <li><strong>Target "borg invaded ship":</strong><ul>
+        <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li>Set variable <em>"borg_cube_assembly_progress"</em> = [object Object]</li>
+      <li><strong>Target "borg invaded ship":</strong><ul>
+        <li><strong>None of these:</strong><ul>
+          <li>Is Large Ship Size: <strong>yes</strong></li>
+          <li>Is Medium Ship Size: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entries shown above as "[object Object]" (the wiki's readable view cannot display these values):</p>
+
+<pre><code>NOT = {
+    check_variable = {
+        which = borg_cube_assembly_progress
+        value &gt;= 5
+    }
+}
+NOT = {
+    OR = {
+        AND = {
+            check_variable = {
+                which = borg_cube_assembly_progress
+                value &gt;= 16
+            }
+            event_target:borg_invaded_ship = {
+                is_large_ship_size = yes
+            }
+        }
+        AND = {
+            check_variable = {
+                which = borg_cube_assembly_progress
+                value &gt;= 18
+            }
+            event_target:borg_invaded_ship = {
+                is_medium_ship_size = yes
+            }
+        }
+        AND = {
+            check_variable = {
+                which = borg_cube_assembly_progress
+                value &gt;= 19
+            }
+            event_target:borg_invaded_ship = {
+                NOR = {
+                    is_large_ship_size = yes
+                    is_medium_ship_size = yes
+                }
+            }
+        }
+    }
+}</code></pre>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6009.html">STH_borg.6009</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.6009.html"><code>STH_borg.6009</code></a></li>
+</ul>
+
+<h2>Option 8 of 8: Prepare for construction of a Cube.</h2>
+
+<p>Button text key: <code>STH_borg.6001.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>The Solidity of the Cube</strong></li>
+<li><strong>Not:</strong> Is Variable Set: Borg Cube Assembly Progress</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6009.html">STH_borg.6009</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.6009.html"><code>STH_borg.6009</code></a></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.7051.html">[This.GetName] Under Assimilation</a> (<code>STH_borg.7051</code>) - via option 1 "Engage Assimilation Directive."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_borg_situation.20.html"><code>sth_borg_situation.20</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.6002.html">Vessel has been assimilated</a> (<code>STH_borg.6002</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.6009.html"><code>STH_borg.6009</code></a> - from option 4, option 5, option 6, option 7, option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.60020.html">Vessel has been assimilated</a> (<code>STH_borg.60020</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg.60021.html">Vessel has been assimilated</a> (<code>STH_borg.60021</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_borg_situation.20.html"><code>sth_borg_situation.20</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_borg_situation.20.html"><code>sth_borg_situation.20</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6001.html">Hostile vessel captured</a> (<code>STH_borg.6001</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6002.html">Vessel has been assimilated</a> (<code>STH_borg.6002</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.60020.html">Vessel has been assimilated</a> (<code>STH_borg.60020</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.60021.html">Vessel has been assimilated</a> (<code>STH_borg.60021</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6009.html"><code>STH_borg.6009</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6004.html">Cube ready for deployment</a> (<code>STH_borg.6004</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.7051.html">[This.GetName] Under Assimilation</a> (<code>STH_borg.7051</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.7050.html"><code>STH_borg.7050</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.7052.html">[This.GetName] Destroyed</a> (<code>STH_borg.7052</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

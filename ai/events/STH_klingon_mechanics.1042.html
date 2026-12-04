@@ -1,0 +1,949 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Klingon High Council - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Klingon High Council</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics.1042</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.html">Events &gt; STH_klingon_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1042">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&amp;selectedEvent=STH_klingon_mechanics.1042</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics</code> (faction: klingon, category: misc, 58 events)</li>
+<li><strong>Title:</strong> Klingon High Council (text key <code>STH_klingon_mechanics.1042.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>On what scale do you wish to seize control of the House's war material?</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has valid civic: <strong>Great Houses</strong></li>
+</ul>
+
+<h2>Options (23)</h2>
+
+<ol>
+<li>Summon House M'Rek.</li>
+<li>Summon House Mogh.</li>
+<li>Summon House Duras.</li>
+<li>Summon House Martok.</li>
+<li>Summon House Antaak.</li>
+<li>Summon House Kor.</li>
+<li>Summon House Konjah.</li>
+<li>Summon House Mo'Kai.</li>
+<li>Summon House Gowron.</li>
+<li>Summon House Kang.</li>
+<li>Summon House Koloth.</li>
+<li>Summon House K'Mpec.</li>
+<li>Summon House D'Ghor.</li>
+<li>Summon House T'Kuvma.</li>
+<li>Summon House Mowga.</li>
+<li>Summon House Gorkon.</li>
+<li>Summon House K'Toh-maag.</li>
+<li>Summon House Kruge.</li>
+<li>Summon House Vrag.</li>
+<li>Summon House Palkar.</li>
+<li>Summon House Noggra.</li>
+<li>Summon House Targesh.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 23: Summon House M'Rek.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.mrek</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Mrek: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Mrek: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_mrek"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1050.html">STH_klingon_mechanics.1050</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1050.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1050</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_mrek</code></p>
+
+<h2>Option 2 of 23: Summon House Mogh.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.mogh</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Mogh: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Mogh: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_mogh"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1051.html">STH_klingon_mechanics.1051</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1051.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1051</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_mogh</code></p>
+
+<h2>Option 3 of 23: Summon House Duras.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.duras</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Duras: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Duras: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_duras"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1052.html">STH_klingon_mechanics.1052</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1052.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1052</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_duras</code></p>
+
+<h2>Option 4 of 23: Summon House Martok.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.martok</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Martok: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Martok: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_martok"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1053.html">STH_klingon_mechanics.1053</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1053.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1053</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_martok</code></p>
+
+<h2>Option 5 of 23: Summon House Antaak.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.antaak</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Antaak: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Antaak: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_antaak"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1054.html">STH_klingon_mechanics.1054</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1054.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1054</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_antaak</code></p>
+
+<h2>Option 6 of 23: Summon House Kor.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.kor</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Kor: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Kor: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_kor"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1055.html">STH_klingon_mechanics.1055</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1055.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1055</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_kor</code></p>
+
+<h2>Option 7 of 23: Summon House Konjah.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.konjah</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Konjah: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Konjah: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_konjah"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1056.html">STH_klingon_mechanics.1056</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1056.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1056</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_konjah</code></p>
+
+<h2>Option 8 of 23: Summon House Mo'Kai.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.mokai</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Mokai: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Mokai: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_mokai"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1057.html">STH_klingon_mechanics.1057</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1057.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1057</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_mokai</code></p>
+
+<h2>Option 9 of 23: Summon House Gowron.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.gowron</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Gowron: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Gowron: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_gowron"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1058.html">STH_klingon_mechanics.1058</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1058.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1058</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_gowron</code></p>
+
+<h2>Option 10 of 23: Summon House Kang.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.kang</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Kang: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Kang: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_kang"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1059.html">STH_klingon_mechanics.1059</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1059.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1059</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_kang</code></p>
+
+<h2>Option 11 of 23: Summon House Koloth.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.koloth</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Koloth: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Koloth: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_koloth"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1060.html">STH_klingon_mechanics.1060</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1060.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1060</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_koloth</code></p>
+
+<h2>Option 12 of 23: Summon House K'Mpec.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.kmpec</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Kmpec: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Kmpec: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_levy_select"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">STH_klingon_mechanics.1061</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1061</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_levy_select</code></p>
+
+<h2>Option 13 of 23: Summon House D'Ghor.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.dgor</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Dgor: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Dgor: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_levy_select"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">STH_klingon_mechanics.1061</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1061</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_levy_select</code></p>
+
+<h2>Option 14 of 23: Summon House T'Kuvma.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.tkuvma</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Tkuvma: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Tkuvma: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_levy_select"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">STH_klingon_mechanics.1061</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1061</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_levy_select</code></p>
+
+<h2>Option 15 of 23: Summon House Mowga.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.mowga</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Mowga: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Mowga: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_levy_select"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">STH_klingon_mechanics.1061</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1061</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_levy_select</code></p>
+
+<h2>Option 16 of 23: Summon House Gorkon.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.gorkon</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Gorkon: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Gorkon: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_levy_select"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">STH_klingon_mechanics.1061</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1061</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_levy_select</code></p>
+
+<h2>Option 17 of 23: Summon House K'Toh-maag.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.ktohmaag</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Ktohmaag: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Ktohmaag: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_levy_select"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">STH_klingon_mechanics.1061</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1061</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_levy_select</code></p>
+
+<h2>Option 18 of 23: Summon House Kruge.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.kruge</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Kruge: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Kruge: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_levy_select"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">STH_klingon_mechanics.1061</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1061</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_levy_select</code></p>
+
+<h2>Option 19 of 23: Summon House Vrag.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.vrag</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Vrag: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Vrag: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_levy_select"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">STH_klingon_mechanics.1061</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1061</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_levy_select</code></p>
+
+<h2>Option 20 of 23: Summon House Palkar.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.palkar</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Palkar: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Palkar: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_levy_select"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">STH_klingon_mechanics.1061</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1061</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_levy_select</code></p>
+
+<h2>Option 21 of 23: Summon House Noggra.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.noggra</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Noggra: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Noggra: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_levy_select"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">STH_klingon_mechanics.1061</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1061</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_levy_select</code></p>
+
+<h2>Option 22 of 23: Summon House Targesh.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.targesh</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is House Targesh: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Is House Targesh: <strong>yes</strong></li></ul></li>
+  <li>Set country flag <em>"klingon_house_levy_select"</em> (5 days)</li></ul></li>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">STH_klingon_mechanics.1061</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1061</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_house_levy_select</code></p>
+
+<h2>Option 23 of 23: Back.</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics.1042.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Yellow Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1040.html">STH_klingon_mechanics.1040</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1040.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1040</code>)</li>
+</ul>
+
+<h2>Triggered By (14)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>) - via option 4 "Administer war levies."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1040.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1040</code>) - via option 1 "Contribute resources to the militias.", option 2 "Withdraw resources for the Imperial Fleet."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1050.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1050</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1051.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1051</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1052.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1052</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1053.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1053</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1054.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1054</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1055.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1055</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1056.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1056</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1057.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1057</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1058.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1058</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1059.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1059</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1060.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1060</code>) - via option 7 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1061</code>) - via option 7 "Back."</li>
+</ul>
+
+<h2>Triggers (13)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1040.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1040</code>) - from option 23</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1050.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1050</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1051.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1051</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1052.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1052</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1053.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1053</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1054.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1054</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1055.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1055</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1056.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1056</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1057.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1057</code>) - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1058.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1058</code>) - from option 9</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1059.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1059</code>) - from option 10</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1060.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1060</code>) - from option 11</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1061</code>) - from option 12, option 13, option 14, option 15, option 16, option 17, option 18, option 19, option 20, option 21, option 22</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1601</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.html">The Rite of Succession</a> (<code>STH_klingon_mechanics.1600</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1010</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.html">Klingon High Council</a> (<code>STH_klingon_mechanics.1042</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>klingon_house_antaak</code>, <code>klingon_house_duras</code>, <code>klingon_house_gowron</code>, <code>klingon_house_kang</code>, <code>klingon_house_koloth</code>, <code>klingon_house_konjah</code>, <code>klingon_house_kor</code>, <code>klingon_house_levy_select</code>, <code>klingon_house_martok</code>, <code>klingon_house_mogh</code>, <code>klingon_house_mokai</code>, <code>klingon_house_mrek</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

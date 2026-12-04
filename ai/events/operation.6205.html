@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Privateers Active - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.6205.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Privateers Active</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.6205</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.6205">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.6205</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Privateers Active (text key <code>operation.6205.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:privateer_system</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_pirates_attacking_cargo</code> (<a href="https://www.stnewhorizons.org/pictures/pirates_attacking_cargo.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>The privateers we armed have established themselves in the [privateer_system.GetName] system, and they have immediately begun targeting local shipping. Our analysts expect that the [target_country.GetName] will soon have to divert forces to deal with this destabilizing threat within their borders.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "target country":</strong><ul>
+  <li>Is not a Hive Mind</li>
+  <li>Is not a Machine Empire</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>The rogue [target_country.GetSpeciesNamePlural] that we supplied with ships and weapons have established themselves in the [privateer_system.GetName] system. They are designating everything in the system that does not belong to them as a threat, and our analysts expect that the [target_country.GetName] will soon have to divert forces to deal with this destabilizing element.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "target country":</strong><ul>
+  <li>Is a Machine Empire</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>The [target_country.GetSpeciesName] mutants that we supplied with ships and weapons have established themselves in the [privateer_system.GetName] system. From there they are preying on everything within their reach in their struggle for resources and nutrients. Our analysts expect that the central hive consciousness of the [target_country.GetName] will soon have to divert forces to deal with this destabilizing threat within its borders.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "target country":</strong><ul>
+  <li>Is a Hive Mind</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any playable country where:</strong><ul>
+    <li><strong>Count Espionage Operation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Espionage Type: Arm Privateers</li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "target country"</li></ul></li></ul></li>
+      <li>Count: at least 1</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Every Playable Country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Count Espionage Operation:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Has Espionage Type: Arm Privateers</li>
+          <li><strong>Target:</strong><ul>
+            <li>Is the same as Target "target country"</li></ul></li></ul></li>
+        <li>Count: at least 1</li></ul></li></ul></li>
+    <li><strong>Random Espionage Operation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Espionage Type: Arm Privateers</li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "target country"</li></ul></li></ul></li>
+      <li><strong>Espionage Operation Event:</strong><ul>
+        <li>Id: Operation.6207</li>
+        <li><code>days = 2</code></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>Not:</strong> Country flag <em>"operation_complete_arm_privateers"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Set variable <em>"tinker_tailor_soldier_blorg_achievement_count"</em> = 1</li>
+      <li>Set country flag <em>"operation_complete_arm_privateers"</em></li></ul></li></ul></li></ul></li>
+<li>Destroy Espionage Operation: Fromfrom</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.6204.html"><code>operation.6204</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.6204.html"><code>operation.6204</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.6204.html"><code>operation.6204</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.6205.html">Privateers Active</a> (<code>operation.6205</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.6206.html">Hostiles in [privateer_system.GetName]!</a> (<code>operation.6206</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>operation_complete_arm_privateers</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

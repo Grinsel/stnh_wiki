@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Unicomplex Reclamation - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg.1004.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Unicomplex Reclamation</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg.1004</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg.html">Events &gt; STH_borg</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.1004">https://www.stnewhorizons.org/events.html?namespace=STH_borg&amp;selectedEvent=STH_borg.1004</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg</code> (faction: borg, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Unicomplex Reclamation (text key <code>STH_borg.1004.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgUnicomplex1</code> (<a href="https://www.stnewhorizons.org/pictures/borgUnicomplex1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_mechanics_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The recent capture of [FromFrom.GetName] cannot be sustained so long as the Unicomplex remains intact. Too many security systems may lie dormant before potentially assimilating our personnel aboard the facility.</p>
+
+<p>To eliminate this risk we must demolish [From.GetName]. We can do so in a way that will maximise our recovered resource potential, or in a way that will increase reverse-engineering potential from the remaining Borg technology.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"plundered_unimatrix_"</em> is set</li>
+  <li><em>@FROM = true</em></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Planet flag <em>"sth_borg_unicomplex_reclamation_complete"</em> is set</li>
+    <li>Has Carrier Flag: Sth Borg Unicomplex Reclamation Complete</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Recover resources.</li>
+<li>Preserve technology.</li>
+</ol>
+
+<h2>Option 1 of 2: Recover resources.</h2>
+
+<p>Button text key: <code>STH_borg.1004.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Economy Bundle: <strong>yes</strong></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Relic: Skull of Borg Queen</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Gain Energy Credits +5000, Engineering Research +2000</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Add Relic: Skull of Borg Queen</li></ul></li>
+<li>Set country flag <em>"plundered_unimatrix_"</em></li>
+<li><em>@FROM = true</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>plundered_unimatrix_</code></p>
+
+<h2>Option 2 of 2: Preserve technology.</h2>
+
+<p>Button text key: <code>STH_borg.1004.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Large Scaling Research Reward:</strong><ul>
+  <li>Research Type: Engineering Research</li></ul></li>
+<li><strong>Medium Scaling Research Reward:</strong><ul>
+  <li>Research Type: Physics Research</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Relic: Skull of Borg Queen</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Gain Energy Credits +5000, Engineering Research +2000</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Add Relic: Skull of Borg Queen</li></ul></li>
+<li>Set country flag <em>"plundered_unimatrix_"</em></li>
+<li><em>@FROM = true</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>plundered_unimatrix_</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set planet flag <em>"sth_borg_unicomplex_reclamation_complete"</em></li>
+  <li>Set Carrier Flag: Sth Borg Unicomplex Reclamation Complete</li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Every System Ambient Object:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Ambient Object Flag: UnicomplexAmbientFor:@From</li></ul></li>
+      <li>Destroy Ambient Object: This</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has active modifier <strong>Main Unicomplex</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove modifier <strong>"Main Unicomplex"</strong></li></ul></li>
+  <li>Remove Carrier Flag: Borg Unicomplex Expansion 1</li>
+  <li>Remove Carrier Flag: Borg Unicomplex Expansion 2</li>
+  <li>Remove Carrier Flag: Borg Unicomplex Expansion 3</li>
+  <li>Remove Carrier Flag: UnicomplexBlue</li>
+  <li>Remove Carrier Flag: UnicomplexYellow</li>
+  <li>Remove Carrier Flag: UnicomplexOrange</li>
+  <li>Remove Carrier Flag: UnicomplexGreen</li>
+  <li>Clear Deposits: <strong>yes</strong></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is a colony</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Remove All Buildings: <strong>yes</strong></li>
+    <li>Remove All Districts: <strong>yes</strong></li>
+    <li>Destroy Colony: <strong>yes</strong></li></ul></li>
+  <li>Change Pc: Broken Planet</li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>plundered_unimatrix_</code>, <code>sth_borg_unicomplex_reclamation_complete</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,1194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Diplomatic Stance - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/diplomatic_stance.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Diplomatic Stance</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>diplomatic_stance</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=diplomatic_stance">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=diplomatic_stance</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 23</li>
+<li><strong>File:</strong> <code>00_policies.txt</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_belligerent</code></li>
+<li><strong>Name key:</strong> <code>policy_diplomatic_stance</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We can set our general diplomatic agenda, changing how we interact with the rest of the galaxy.</p>
+
+<p>(Text from localisation key <code>policy_diplomatic_stance_desc</code>; the interactive page looks up <code>diplomatic_stance_desc</code> and shows no description for this entry.)</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Is a normal country</li>
+  <li>Country type is <strong>Unaffected Race</strong></li>
+  <li>Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+  <li>Country type is <strong>Primitive</strong></li>
+  <li>Country type is <strong>Static Primitive</strong></li>
+  <li>Country type is <strong>Rebel</strong></li>
+  <li>Is Member World: <strong>yes</strong></li>
+  <li>Country type is <strong>Great House</strong></li>
+  <li>Has civic <strong>The Ocean becomes the Drop</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country type is <strong>Construct</strong></li>
+    <li>Country type is <strong>Pirate</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Allow</h2>
+
+<p>Conditions to change this policy (allow; not shown on the interactive page):</p>
+
+<ul>
+<li>Is at peace</li>
+</ul>
+
+<h2>Options (23)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: Belligerent</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_belligerent</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_belligerent</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_belligerent</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire will attempt to bully weaker empires into submission to their will. Sending an envoy to Improve Relations costs 0.25 per month.</p>
+
+<h4>Modifiers of Belligerent</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>-10% War Exhaustion</li>
+  <li>+5% Naval Capacity</li>
+  <li>-10% Claim Influence Cost</li>
+  <li>-1 External Leader Pool Add</li></ul></li>
+</ul>
+
+<h4>Potential of Belligerent</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li><em>Always</em></li>
+<li>Is not homicidal</li>
+<li>Is Nomadic: <strong>no</strong></li>
+</ul>
+
+<h4>AI weight of Belligerent</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Not:</strong> Country flag <em>"has_encountered_other_empire"</em> is set</li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has <strong>Fanatic Pacifist</strong> ethic</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Is at war</li>
+    <li><strong>For any neighboring country where:</strong><ul>
+      <li>Is Rival: Root</li></ul></li></ul></li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li>Has <strong>Pacifist</strong> ethic</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Is at war</li>
+    <li><strong>For any neighboring country where:</strong><ul>
+      <li>Is Rival: Root</li></ul></li></ul></li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if Is Pacifist</li>
+<li><strong>More likely (x2)</strong> if Has <strong>Fanatic Militarist</strong> ethic</li>
+<li><strong>More likely (x1.5)</strong> if Has <strong>Militarist</strong> ethic</li>
+<li><strong>More likely (x1.5)</strong> if Has <strong>Fanatic Authoritarian</strong> ethic</li>
+<li><strong>More likely (x1.25)</strong> if Has <strong>Authoritarian</strong> ethic</li>
+<li><strong>More likely (x5)</strong> if Is Slaver:</li>
+<li><strong>More likely (x1.5)</strong> if Has valid civic: <strong>Nationalistic Zeal</strong></li>
+<li><strong>More likely (x1.5)</strong> if<ul>
+  <li>Has valid civic: <strong>Strength of Legions</strong> OR Has valid civic: <strong>Warbots</strong> OR Has valid civic: <strong>Private Military Companies</strong> OR Has valid civic: <strong>Warrior Culture</strong></li></ul></li>
+<li><strong>More likely (x1.5)</strong> if Has Ai Personality Behaviour: Conqueror</li>
+<li><strong>More likely (x1.5)</strong> if Has Ai Personality Behaviour: Subjugator</li>
+<li><strong>More likely (x3)</strong> if Has Ai Expansion Plan: AND Has Ai Personality Behaviour: Propagator</li>
+</ul>
+
+<h3>Option 2: Cooperative</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_cooperative</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_cooperative</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_cooperative</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire will attempt to find common ground and negotiate with other empires in the name of friendship. Sending an envoy to Harm Relations costs 0.25 per month.</p>
+
+<h4>Modifiers of Cooperative</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+25% Diplomatic Weight</li>
+  <li>+50% Improve Relations Speed</li>
+  <li>-50% Border Friction</li>
+  <li>+25% Operations Cost</li>
+  <li>+25% Operations Upkeep</li>
+  <li>+1 External Leader Pool Add</li></ul></li>
+</ul>
+
+<h4>Potential of Cooperative</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Is Unfriendly: <strong>no</strong></li>
+<li><strong>Not:</strong> Has valid civic: <strong>Inward Perfection</strong></li>
+<li>Is Nomadic: <strong>no</strong></li>
+</ul>
+
+<h4>AI weight of Cooperative</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Not:</strong> Country flag <em>"has_encountered_other_empire"</em> is set</li></ul></li>
+<li><strong>Blocked</strong> if Has <strong>Fanatic Xenophobe</strong> ethic</li>
+<li><strong>Less likely (x0.1)</strong> if Has <strong>Xenophobe</strong> ethic</li>
+<li><strong>Less likely (x0.5)</strong> if Has <strong>Fanatic Authoritarian</strong> ethic</li>
+<li><strong>Less likely (x0.75)</strong> if Has <strong>Authoritarian</strong> ethic</li>
+<li><strong>More likely (x2)</strong> if Has <strong>Fanatic Xenophile</strong> ethic</li>
+<li><strong>More likely (x1.5)</strong> if Has <strong>Xenophile</strong> ethic</li>
+<li><strong>More likely (x1.3)</strong> if Has <strong>Fanatic Pacifist</strong> ethic</li>
+<li><strong>More likely (x1.15)</strong> if Has <strong>Pacifist</strong> ethic</li>
+<li><strong>More likely (x1.3)</strong> if Has <strong>Fanatic Egalitarian</strong> ethic</li>
+<li><strong>More likely (x1.15)</strong> if Has <strong>Egalitarian</strong> ethic</li>
+<li><strong>More likely (x1.1)</strong> if Has <strong>Fanatic Materialist</strong> ethic</li>
+<li><strong>More likely (x1.05)</strong> if Has <strong>Materialist</strong> ethic</li>
+<li><strong>More likely (x1.25)</strong> if Has Ai Personality Behaviour: Multispecies</li>
+<li><strong>More likely (x3)</strong> if Has Ai Personality: Federation Builders</li>
+<li><strong>More likely (x3.5)</strong> if Has Ai Personality: Federation Founders</li>
+</ul>
+
+<h3>Option 3: Isolationist</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_isolationist</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_isolationist</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_isolationist</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire wishes to be left alone to their own affairs. Sending an envoy to Improve Relations or Harm Relations costs 0.25 per month.</p>
+
+<h4>Modifiers of Isolationist</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+10% Unity Production</li>
+  <li>-25% Diplomatic Weight</li>
+  <li>+100% Diplomacy Upkeep</li>
+  <li>+0.25 Governing Ethics Attraction</li>
+  <li>+200% Border Friction</li>
+  <li>-2 External Leader Pool Add</li></ul></li>
+</ul>
+
+<h4>Potential of Isolationist</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Is a normal country</li>
+  <li>Country type is <strong>Unaffected Race</strong></li>
+  <li>Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+  <li>Country type is <strong>Primitive</strong></li>
+  <li>Country type is <strong>Static Primitive</strong></li>
+  <li>Country type is <strong>Rebel</strong></li>
+  <li>Is Member World: <strong>yes</strong></li>
+  <li>Country type is <strong>Great House</strong></li></ul></li>
+<li>Is not homicidal</li>
+<li>Is not a Megacorp</li>
+<li>Is Nomadic: <strong>no</strong></li>
+</ul>
+
+<h4>AI weight of Isolationist</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li><strong>Less likely (x0.25)</strong> if<ul>
+  <li><strong>Not:</strong> Country flag <em>"has_encountered_other_empire"</em> is set</li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has Ai Personality: Federation Builders OR Has Ai Personality: Fanatic Befrienders</li></ul></li>
+<li><strong>More likely (x100)</strong> if Has valid civic: <strong>Inward Perfection</strong></li>
+<li><strong>More likely (x3)</strong> if Has Ai Personality Behaviour: Isolationist</li>
+<li><strong>More likely (x2)</strong> if Is Xenophobe AND Is not Militarist AND Is not Authoritarian</li>
+</ul>
+
+<h3>Option 4: Expansionist</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_expansionist</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_expansionist</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_expansionist</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire seeks to grow peacefully, but has no specific diplomatic focus.</p>
+
+<h4>Modifiers of Expansionist</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>-10% Outpost Cost</li>
+  <li>+15% Planet Colony Development Speed</li>
+  <li>+100% Border Friction</li></ul></li>
+</ul>
+
+<h4>Potential of Expansionist</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Is a normal country OR Country type is <strong>Unaffected Race</strong> OR Country flag <em>"stnh_sleeping_giant"</em> is set OR Has civic <strong>The Ocean becomes the Drop</strong></li>
+<li>Is Nomadic: <strong>no</strong></li>
+</ul>
+
+<h4>AI weight of Expansionist</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>Not:</strong> Country flag <em>"has_encountered_other_empire"</em> is set</li></ul></li>
+</ul>
+
+<h3>Option 5: Mercantile</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_mercantile</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_mercantile</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_mercantile</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire desires the facilitation of trade above all else. Using the Close Borders diplomatic action against non-Rivals costs 0.25 per month.</p>
+
+<h4>Modifiers of Mercantile</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+25% Diplomatic Weight (Economy)</li>
+  <li>+10% Trade Value</li>
+  <li>+1 External Leader Pool Add</li></ul></li>
+</ul>
+
+<h4>Potential of Mercantile</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Country type is <strong>Fail text</strong> OR Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+<li>Is a Megacorp OR Has civic <strong>Corporate Dominion</strong> OR Has civic <strong>Merchant Guilds</strong></li>
+<li><strong>Not:</strong> Has valid civic: <strong>Inward Perfection</strong></li>
+</ul>
+
+<h4>AI weight of Mercantile</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li><strong>More likely (x3)</strong> if Is a Megacorp</li>
+<li><strong>More likely (x1.25)</strong> if Has valid civic: <strong>Free Traders</strong></li>
+<li><strong>Less likely (x0.65)</strong> if<ul>
+  <li>Has valid civic: <strong>Private Prospectors</strong> OR Has valid civic: <strong>Private Military Companies</strong></li></ul></li>
+</ul>
+
+<h3>Option 6: Supremacist</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_supremacist</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_supremacist</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_supremacy</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire demands that all will bow before them. This Diplomatic Stance will harm relations with all other Empires in the Supremacist Diplomatic Stance. Restrictions on the Rival action are relaxed both for and against us. Sending an envoy to Improve Relations costs 0.25 per month.</p>
+
+<h4>Modifiers of Supremacist</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+100% Diplomatic Weight (Fleet)</li>
+  <li>-20% War Exhaustion</li>
+  <li>-50% Diplomatic Weight (Economy)</li>
+  <li>-50% Diplomatic Weight (Technology)</li>
+  <li>+10% Naval Capacity</li>
+  <li>-10% Claim Influence Cost</li></ul></li>
+</ul>
+
+<h4>Potential of Supremacist</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Is a normal country OR Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+<li>Has adopted tradition <strong>Supremacy Traditions Finished</strong></li>
+<li>Is not homicidal</li>
+<li>Is Nomadic: <strong>no</strong></li>
+<li><strong>Not:</strong> Has valid civic: <strong>Inward Perfection</strong></li>
+</ul>
+
+<h4>AI weight of Supremacist</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Not:</strong> Country flag <em>"has_encountered_other_empire"</em> is set</li></ul></li>
+<li><strong>Blocked</strong> if Is Pacifist</li>
+<li><strong>More likely (x10)</strong> if Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+<li><strong>More likely (x2)</strong> if Has <strong>Fanatic Militarist</strong> ethic</li>
+<li><strong>More likely (x1.5)</strong> if Has <strong>Militarist</strong> ethic</li>
+<li><strong>More likely (x1.5)</strong> if Has <strong>Fanatic Authoritarian</strong> ethic</li>
+<li><strong>More likely (x1.25)</strong> if Has <strong>Authoritarian</strong> ethic</li>
+<li><strong>More likely (x1.25)</strong> if Is Slaver:</li>
+<li><strong>More likely (x2)</strong> if Has valid civic: <strong>Nationalistic Zeal</strong></li>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li>Has valid civic: <strong>Strength of Legions</strong> OR Has valid civic: <strong>Warbots</strong> OR Has valid civic: <strong>Private Military Companies</strong> OR Has valid civic: <strong>Warrior Culture</strong></li></ul></li>
+<li><strong>More likely (x1.5)</strong> if Has Ai Personality Behaviour: Conqueror</li>
+<li><strong>More likely (x1.5)</strong> if Has Ai Personality Behaviour: Subjugator</li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>For any relation where:</strong><ul>
+    <li>Has communications with The root scope</li>
+    <li>Has policy: <em>"diplo_stance_supremacist"</em></li>
+    <li>Country type is <strong>Fail text</strong></li>
+    <li>Is independent</li>
+    <li>Relative power: [{"who":"root"},{"category":"fleet"},{"value":"overwhelming"}]</li></ul></li></ul></li>
+<li><strong>Less likely (x0.25)</strong> if<ul>
+  <li><strong>For any neighboring country where:</strong><ul>
+    <li>Has communications with The root scope</li>
+    <li>Country type is <strong>Fail text</strong></li>
+    <li>Is independent</li>
+    <li>Relative power: [{"who":"root"},{"category":"fleet"},{"value":{"&gt;":"equivalent"}}]</li></ul></li></ul></li>
+</ul>
+
+<h3>Option 7: Antagonistic</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_animosity</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_animosity</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_animosity</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire wants to compete against all possible rivals. This Diplomatic Stance will increase the Negative Opinion impact of being Rivals by 100. Restrictions on the Rival action against empires more powerful than us are removed. Restrictions on the Rival action are relaxed both for and against us.</p>
+
+<h4>Modifiers of Antagonistic</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+2 Max Rivalries</li>
+  <li>+10% Rivalries Influence Production</li>
+  <li>+100% Border Friction</li>
+  <li>+5% Diplo Weight Rivals Mult</li></ul></li>
+</ul>
+
+<h4>Potential of Antagonistic</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Country type is <strong>Fail text</strong></li>
+<li>Is Nomadic: <strong>no</strong></li>
+</ul>
+
+<h4>AI weight of Antagonistic</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Not:</strong> Country flag <em>"has_encountered_other_empire"</em> is set</li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has <strong>Fanatic Xenophile</strong> ethic OR Has valid civic: <strong>Empath</strong></li></ul></li>
+<li><strong>Blocked</strong> if +0 Num Rivals</li>
+<li><strong>More likely (x2)</strong> if Is Fanatic:</li>
+<li><strong>More likely (x1.5)</strong> if Has <strong>Militarist</strong> ethic</li>
+<li><strong>More likely (x1.25)</strong> if Has <strong>Authoritarian</strong> ethic</li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li>Has valid civic: <strong>Nationalistic Zeal</strong> OR Has valid civic: <strong>Pompous Purists</strong></li></ul></li>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li>Has valid civic: <strong>Strength of Legions</strong> OR Has valid civic: <strong>Warbots</strong> OR Has valid civic: <strong>Private Military Companies</strong> OR Has valid civic: <strong>Warrior Culture</strong></li></ul></li>
+<li><strong>More likely (x1.5)</strong> if<ul>
+  <li>Has Ai Personality Behaviour: Subjugator OR Has Ai Personality Behaviour: Opportunist OR Has Ai Personality Behaviour: Propagator</li></ul></li>
+<li><strong>More likely (x20)</strong> if Has Ai Personality: Metalhead</li>
+</ul>
+
+<h3>Option 8: Hunger</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_hunger</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_hunger</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_rest</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire hungers and consumes.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Hunger</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Has valid civic: <strong>Devouring Swarm</strong></li>
+</ul>
+
+<h4>AI weight of Hunger</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 100</li>
+</ul>
+
+<h3>Option 9: Extermination</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_extermination</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_extermination</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_recompiling</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire's purpose is to destroy all biological life.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Extermination</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Has valid civic: <strong>Determined Exterminator</strong></li>
+</ul>
+
+<h4>AI weight of Extermination</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 100</li>
+</ul>
+
+<h3>Option 10: Purification</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_purification</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_purification</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_withdrawn</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire believes that enemies exist solely to be destroyed, and that they are the ones chosen to do so.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Purification</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Has valid civic: <strong>Fanatic Purifiers</strong></li>
+</ul>
+
+<h4>AI weight of Purification</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 100</li>
+</ul>
+
+<h3>Option 11: Dormant</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_isolationist_fallen_empire</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_isolationist_fallen_empire</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_isolationist</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire fell into a dark age long ago, and largely isolates itself from the rest of the galaxy.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Dormant</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Country type is <strong>Unaffected Race</strong></li>
+</ul>
+
+<h4>AI weight of Dormant</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 100</li>
+</ul>
+
+<h3>Option 12: Ignorant</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_ignorant</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_ignorant</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_isolationist</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This pre-FTL civilization is ignorant of the reality that exists beyond its gravity well.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Ignorant</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Country type is <strong>Primitive</strong></li>
+<li>Current Awareness Level: fewer than medium</li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li>Is the capital world</li>
+  <li><strong>Not:</strong> Has active modifier <strong>Stellar Culture Shock</strong></li></ul></li>
+</ul>
+
+<h4>AI weight of Ignorant</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 1</li>
+</ul>
+
+<h3>Option 13: Questioning</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_questioning</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_questioning</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_expansionist</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This pre-FTL civilization is beginning to question what might exist beyond their star system.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Questioning</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Country type is <strong>Primitive</strong></li>
+<li>Current Awareness Level: Medium</li>
+<li><strong>The capital planet:</strong><ul>
+  <li><strong>Not:</strong> Has active modifier <strong>Stellar Culture Shock</strong></li></ul></li>
+</ul>
+
+<h4>AI weight of Questioning</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 1</li>
+</ul>
+
+<h3>Option 14: Eager</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_eager</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_eager</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_cooperative</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This pre-FTL civilization is eager to set out to the stars and meet the rest of the galaxy.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Eager</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Country type is <strong>Primitive</strong></li>
+<li>Current Awareness Level: at least high</li>
+<li>Is Xenophile</li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li>Is the capital world</li>
+  <li><strong>Not:</strong> Has active modifier <strong>Stellar Culture Shock</strong></li></ul></li>
+</ul>
+
+<h4>AI weight of Eager</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 1</li>
+</ul>
+
+<h3>Option 15: Fearful</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_fearful</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_fearful</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_withdrawn</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This pre-FTL civilization is afraid of the alien dangers that exist in the galaxy.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Fearful</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Country type is <strong>Primitive</strong></li>
+<li>Current Awareness Level: at least high</li>
+<li>Is Xenophobe</li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li>Is the capital world</li>
+  <li><strong>Not:</strong> Has active modifier <strong>Stellar Culture Shock</strong></li></ul></li>
+</ul>
+
+<h4>AI weight of Fearful</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 1</li>
+</ul>
+
+<h3>Option 16: Uncertain</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_uncertain</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_uncertain</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_isolationist</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This pre-FTL civilization is uncertain as to how to approach alien societies.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Uncertain</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Country type is <strong>Primitive</strong></li>
+<li>Current Awareness Level: at least high</li>
+<li>Is not Xenophile</li>
+<li>Is not Xenophobe</li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li>Is the capital world</li>
+  <li>Has active modifier <strong>Stellar Culture Shock</strong></li></ul></li>
+</ul>
+
+<h4>AI weight of Uncertain</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 1</li>
+</ul>
+
+<h3>Option 17: Stellar Culture Shock</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_culture_shock</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_culture_shock</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_belligerent</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This pre-FTL civilization is still adjusting to the knowledge that they are not alone in the galaxy.</p>
+
+<h4>Modifiers of Stellar Culture Shock</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>-100 Diplo Action Acceptance Add</li></ul></li>
+</ul>
+
+<h4>Potential of Stellar Culture Shock</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Country type is <strong>Primitive</strong></li>
+<li><strong>Not:</strong> Country flag <em>"coppelius_council"</em> is set</li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li>Is the capital world</li>
+  <li>Has active modifier <strong>Stellar Culture Shock</strong></li></ul></li>
+</ul>
+
+<h4>AI weight of Stellar Culture Shock</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 100</li>
+</ul>
+
+<h3>Option 18: Devastators</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_devastators</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_purification</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_devastators</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire seeks to thoroughly devastate alien planets.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of Devastators</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Has valid civic: <strong>Scorched World Heralds</strong> OR Has valid civic: <strong>Pyromanic Instinct</strong></li>
+</ul>
+
+<h4>AI weight of Devastators</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 100</li>
+</ul>
+
+<h3>Option 19: Belligerent</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_belligerent_nomad</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_belligerent</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_belligerent</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire will attempt to bully weaker empires into submission to their will. Sending an envoy to Improve Relations costs 0.25 per month.</p>
+
+<h4>Modifiers of Belligerent</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>-10% War Exhaustion</li>
+  <li>+10% Naval Capacity</li>
+  <li>-20% Waystations Upkeep</li>
+  <li>-20% Waystation Modules Upkeep</li>
+  <li>-1 External Leader Pool Add</li></ul></li>
+</ul>
+
+<h4>Potential of Belligerent</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Is Nomadic: <strong>yes</strong></li>
+</ul>
+
+<h4>AI weight of Belligerent</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Not:</strong> Country flag <em>"has_encountered_other_empire"</em> is set</li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has <strong>Fanatic Pacifist</strong> ethic</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any neighboring country where:</strong><ul>
+      <li>Is Rival: Root</li></ul></li></ul></li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li>Has <strong>Pacifist</strong> ethic</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any neighboring country where:</strong><ul>
+      <li>Is Rival: Root</li></ul></li></ul></li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if Is Pacifist</li>
+<li><strong>More likely (x2)</strong> if Has <strong>Fanatic Militarist</strong> ethic</li>
+<li><strong>More likely (x1.5)</strong> if Has <strong>Militarist</strong> ethic</li>
+<li><strong>More likely (x1.5)</strong> if Has <strong>Fanatic Authoritarian</strong> ethic</li>
+<li><strong>More likely (x1.25)</strong> if Has <strong>Authoritarian</strong> ethic</li>
+<li><strong>More likely (x5)</strong> if Is Slaver:</li>
+<li><strong>More likely (x1.5)</strong> if Has valid civic: <strong>Nationalistic Zeal</strong></li>
+<li><strong>More likely (x1.5)</strong> if<ul>
+  <li>Has valid civic: <strong>Strength of Legions</strong> OR Has valid civic: <strong>Warbots</strong> OR Has valid civic: <strong>Private Military Companies</strong> OR Has valid civic: <strong>Warrior Culture</strong></li></ul></li>
+<li><strong>More likely (x1.5)</strong> if Has Ai Personality Behaviour: Conqueror</li>
+<li><strong>More likely (x1.5)</strong> if Has Ai Personality Behaviour: Subjugator</li>
+<li><strong>More likely (x3)</strong> if Has Ai Expansion Plan: AND Has Ai Personality Behaviour: Propagator</li>
+</ul>
+
+<h3>Option 20: Cooperative</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_cooperative_nomad</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_cooperative</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_cooperative</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire will attempt to find common ground and negotiate with other empires in the name of friendship. Sending an envoy to Harm Relations costs 0.25 per month.</p>
+
+<h4>Modifiers of Cooperative</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+25% Diplomatic Weight</li>
+  <li>+50% Improve Relations Speed</li>
+  <li>-50% Unlicensed Waystations Scaling Mult</li>
+  <li>+25% Operations Cost</li>
+  <li>+25% Operations Upkeep</li>
+  <li>+1 External Leader Pool Add</li></ul></li>
+</ul>
+
+<h4>Potential of Cooperative</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Is Nomadic: <strong>yes</strong></li>
+</ul>
+
+<h4>AI weight of Cooperative</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li><strong>Less likely (x0.01)</strong> if Has ascension perk <strong>The Weak will Perish</strong></li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Not:</strong> Country flag <em>"has_encountered_other_empire"</em> is set</li></ul></li>
+<li><strong>Blocked</strong> if Is Fanatic Xenophobe:</li>
+<li><strong>Less likely (x0.1)</strong> if Has <strong>Xenophobe</strong> ethic</li>
+<li><strong>Less likely (x0.5)</strong> if Has <strong>Fanatic Authoritarian</strong> ethic</li>
+<li><strong>Less likely (x0.75)</strong> if Has <strong>Authoritarian</strong> ethic</li>
+<li><strong>More likely (x2)</strong> if Has <strong>Fanatic Xenophile</strong> ethic</li>
+<li><strong>More likely (x1.5)</strong> if Has <strong>Xenophile</strong> ethic</li>
+<li><strong>More likely (x1.3)</strong> if Has valid civic: <strong>Exploration Protocols</strong></li>
+<li><strong>More likely (x1.3)</strong> if Has <strong>Fanatic Pacifist</strong> ethic</li>
+<li><strong>More likely (x1.15)</strong> if Has <strong>Pacifist</strong> ethic</li>
+<li><strong>More likely (x1.3)</strong> if Has <strong>Fanatic Egalitarian</strong> ethic</li>
+<li><strong>More likely (x1.15)</strong> if Has <strong>Egalitarian</strong> ethic</li>
+<li><strong>More likely (x1.1)</strong> if Has <strong>Fanatic Materialist</strong> ethic</li>
+<li><strong>More likely (x1.05)</strong> if Has <strong>Materialist</strong> ethic</li>
+<li><strong>More likely (x1.25)</strong> if Has Ai Personality Behaviour: Multispecies</li>
+<li><strong>More likely (x3)</strong> if Has Ai Personality: Federation Builders</li>
+<li><strong>More likely (x3)</strong> if Has Ai Personality: Hive Mind Friend</li>
+<li><strong>More likely (x3)</strong> if Country flag <em>"fallen_empire_hive_control"</em> is set</li>
+</ul>
+
+<h3>Option 21: Isolationist</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_isolationist_nomad</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_isolationist</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_isolationist</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire wishes to be left alone to their own affairs. Sending an envoy to Improve Relations or Harm Relations costs 0.25 per month.</p>
+
+<h4>Modifiers of Isolationist</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+10% Unity Production</li>
+  <li>-25% Diplomatic Weight</li>
+  <li>+100% Diplomacy Upkeep</li>
+  <li>+0.25 Governing Ethics Attraction</li>
+  <li>+200% Unlicensed Waystations Scaling Mult</li>
+  <li>-2 External Leader Pool Add</li></ul></li>
+</ul>
+
+<h4>Potential of Isolationist</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Is Nomadic: <strong>yes</strong></li>
+</ul>
+
+<h4>AI weight of Isolationist</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li><strong>Less likely (x0.01)</strong> if Has ascension perk <strong>The Weak will Perish</strong></li>
+<li><strong>Less likely (x0.25)</strong> if<ul>
+  <li><strong>Not:</strong> Country flag <em>"has_encountered_other_empire"</em> is set</li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has Ai Personality: Federation Builders OR Has Ai Personality: Fanatic Befrienders</li></ul></li>
+<li><strong>More likely (x100)</strong> if Has valid civic: <strong>Inward Perfection</strong></li>
+<li><strong>More likely (x3)</strong> if Has Ai Personality Behaviour: Isolationist</li>
+<li><strong>More likely (x2)</strong> if Is Xenophobe AND Is not Militarist AND Is not Authoritarian</li>
+</ul>
+
+<h3>Option 22: Supremacist</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_supremacist_nomad</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_supremacist</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_supremacy</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire demands that all will bow before them. This Diplomatic Stance will harm relations with all other Empires in the Supremacist Diplomatic Stance. Restrictions on the Rival action are relaxed both for and against us. Sending an envoy to Improve Relations costs 0.25 per month.</p>
+
+<h4>Modifiers of Supremacist</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+100% Diplomatic Weight (Fleet)</li>
+  <li>-50% Diplomatic Weight (Economy)</li>
+  <li>-50% Diplomatic Weight (Technology)</li>
+  <li>-20% War Exhaustion</li>
+  <li>+20% Naval Capacity</li>
+  <li>-20% Waystations Upkeep</li>
+  <li>-20% Waystation Modules Upkeep</li></ul></li>
+</ul>
+
+<h4>Potential of Supremacist</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Country type is <strong>Unaffected Race</strong> OR Country type is <strong>Awakened Marauders</strong> OR Country type is <strong>Fail text</strong> OR Country type is <strong>Mirrored Country</strong></li>
+<li>Is Nomadic: <strong>yes</strong></li>
+</ul>
+
+<h4>AI weight of Supremacist</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Not:</strong> Country flag <em>"has_encountered_other_empire"</em> is set</li></ul></li>
+<li><strong>Blocked</strong> if Is Pacifist</li>
+<li><strong>More likely (x10)</strong> if<ul>
+  <li>Country type is <strong>Unaffected Race</strong> OR Country type is <strong>Awakened Marauders</strong></li></ul></li>
+<li><strong>More likely (x2)</strong> if Has <strong>Fanatic Militarist</strong> ethic</li>
+<li><strong>More likely (x1.5)</strong> if Has <strong>Militarist</strong> ethic</li>
+<li><strong>More likely (x1.5)</strong> if Has <strong>Fanatic Authoritarian</strong> ethic</li>
+<li><strong>More likely (x1.25)</strong> if Has <strong>Authoritarian</strong> ethic</li>
+<li><strong>More likely (x1.25)</strong> if Is Slaver:</li>
+<li><strong>More likely (x2)</strong> if Has valid civic: <strong>Nationalistic Zeal</strong></li>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li>Has valid civic: <strong>Strength of Legions</strong> OR Has valid civic: <strong>Warbots</strong> OR Has valid civic: <strong>Private Military Companies</strong> OR Has valid civic: <strong>Warrior Culture</strong> OR Country flag <em>"fallen_empire_hive_war"</em> is set</li></ul></li>
+<li><strong>More likely (x1.5)</strong> if Has Ai Personality Behaviour: Conqueror</li>
+<li><strong>More likely (x1.5)</strong> if Has Ai Personality Behaviour: Subjugator</li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>For any relation where:</strong><ul>
+    <li>Has communications with The root scope</li>
+    <li>Has policy: <em>"diplo_stance_supremacist"</em></li>
+    <li>Country type is <strong>Fail text</strong></li>
+    <li>Is independent</li>
+    <li>Relative power: [{"who":"root"},{"category":"fleet"},{"value":"overwhelming"}]</li></ul></li></ul></li>
+<li><strong>Less likely (x0.25)</strong> if<ul>
+  <li><strong>For any neighboring country where:</strong><ul>
+    <li>Has communications with The root scope</li>
+    <li>Country type is <strong>Fail text</strong></li>
+    <li>Is independent</li>
+    <li>Relative power: [{"who":"root"},{"category":"fleet"},{"value":{"&gt;":"equivalent"}}]</li></ul></li></ul></li>
+</ul>
+
+<h3>Option 23: Antagonistic</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>diplo_stance_animosity_nomad</code></li>
+<li><strong>Policy flags:</strong> <code>diplo_stance_animosity</code></li>
+<li><strong>Icon:</strong> <code>diplomatic_stance_animosity</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>This empire wants to compete against all possible rivals. This Diplomatic Stance will increase the Negative Opinion impact of being Rivals by 100. Restrictions on the Rival action against empires more powerful than us are removed. Restrictions on the Rival action are relaxed both for and against us.</p>
+
+<h4>Modifiers of Antagonistic</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+2 Max Rivalries</li>
+  <li>+10 Rivalries Unity Production</li>
+  <li>+100% Unlicensed Waystations Scaling Mult</li>
+  <li>+5% Diplo Weight Rivals Mult</li></ul></li>
+</ul>
+
+<h4>Potential of Antagonistic</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li>Country type is <strong>Fail text</strong></li>
+<li>Is Nomadic: <strong>yes</strong></li>
+</ul>
+
+<h4>AI weight of Antagonistic</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>Not:</strong> Country flag <em>"has_encountered_other_empire"</em> is set</li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Is Fanatic Xenophile: OR Has valid civic: <strong>Empath</strong></li></ul></li>
+<li><strong>Blocked</strong> if +0 Num Rivals</li>
+<li><strong>More likely (x2)</strong> if Is Fanatic:</li>
+<li><strong>More likely (x1.5)</strong> if Has <strong>Militarist</strong> ethic</li>
+<li><strong>More likely (x1.25)</strong> if Has <strong>Authoritarian</strong> ethic</li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li>Has valid civic: <strong>Nationalistic Zeal</strong> OR Has valid civic: <strong>Pompous Purists</strong></li></ul></li>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li>Has valid civic: <strong>Strength of Legions</strong> OR Has valid civic: <strong>Warbots</strong> OR Has valid civic: <strong>Private Military Companies</strong> OR Has valid civic: <strong>Warrior Culture</strong> OR Has origin <strong>Payback</strong></li></ul></li>
+<li><strong>More likely (x1.5)</strong> if<ul>
+  <li>Has Ai Personality Behaviour: Subjugator OR Has Ai Personality Behaviour: Opportunist OR Has Ai Personality Behaviour: Propagator</li></ul></li>
+<li><strong>More likely (x20)</strong> if Has Ai Personality: Metalhead</li>
+</ul>
+
+<h2>Mentioned in this entry (22)</h2>
+
+<p>Other wiki entries whose IDs appear in this entry's conditions, effects or weights:</p>
+
+<h3>Civics (19)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_corporate_dominion.html">Corporate Dominion</a> (<code>civic_corporate_dominion</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_machine_terminator.html">Determined Exterminator</a> (<code>civic_machine_terminator</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_hive_devouring_swarm.html">Devouring Swarm</a> (<code>civic_hive_devouring_swarm</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_hive_empath.html">Empath</a> (<code>civic_hive_empath</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_machine_exploration_protocol.html">Exploration Protocols</a> (<code>civic_machine_exploration_protocol</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.html">Fanatic Purifiers</a> (<code>civic_fanatic_purifiers</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_free_traders.html">Free Traders</a> (<code>civic_free_traders</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_inwards_perfection.html">Inward Perfection</a> (<code>civic_inwards_perfection</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_merchant_guilds.html">Merchant Guilds</a> (<code>civic_merchant_guilds</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.html">Nationalistic Zeal</a> (<code>civic_nationalistic_zeal</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_pompous_purists.html">Pompous Purists</a> (<code>civic_pompous_purists</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_private_military_companies.html">Private Military Companies</a> (<code>civic_private_military_companies</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_private_prospectors.html">Private Prospectors</a> (<code>civic_private_prospectors</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_hive_scorched_earth.html">Pyromanic Instinct</a> (<code>civic_hive_scorched_earth</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_scorched_earth.html">Scorched World Heralds</a> (<code>civic_scorched_earth</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_hive_strength_of_legions.html">Strength of Legions</a> (<code>civic_hive_strength_of_legions</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_river_1.html">The Ocean becomes the Drop</a> (<code>civic_river_1</code>) - in: policy options, potential</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_machine_warbots.html">Warbots</a> (<code>civic_machine_warbots</code>) - in: policy options</li>
+<li><a href="https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.html">Warrior Culture</a> (<code>civic_warrior_culture</code>) - in: policy options</li>
+</ul>
+
+<h3>Traditions (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/traditions/tr_supremacy_finish.html">Supremacy Traditions Finished</a> (<code>tr_supremacy_finish</code>) - in: policy options</li>
+</ul>
+
+<h3>Ascension perks (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/ascension_perks/ap_become_the_crisis.html">The Weak will Perish</a> (<code>ap_become_the_crisis</code>) - in: policy options</li>
+</ul>
+
+<h3>Ship types (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/ships/edo_god.html">Construct</a> (<code>edo_god</code>) - in: potential</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

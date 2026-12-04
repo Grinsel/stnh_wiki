@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_trill_mechanics.201 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.201.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_trill_mechanics.201</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_trill_mechanics.201</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-trill-mechanics.html">Events &gt; STH_trill_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&amp;selectedEvent=STH_trill_mechanics.201">https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&amp;selectedEvent=STH_trill_mechanics.201</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_trill_mechanics</code> (faction: generic, category: misc, 32 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_trill_mechanics.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"temp_trill_flag"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"random_host"</em></li></ul></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Name:</li>
+  <li>Species: Event Target:SymbiontSpecies</li>
+  <li>Class: Envoy</li>
+  <li>Event Leader: <strong>yes</strong></li>
+  <li>Skip Background Generation: <strong>yes</strong></li>
+  <li>Can Manually Change Location: <strong>no</strong></li>
+  <li>Hide Leader: <strong>yes</strong></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Remember this as target <em>"symbiont"</em></li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Remember this as target <em>"random_symbiont"</em></li></ul></li>
+<li><strong>Target "random host":</strong><ul>
+  <li>Set leader flag <em>"joinedWith@event_target:random_symbiont"</em></li>
+  <li>Set leader flag <em>"trill_host_joined"</em></li>
+  <li>Gain trait: <strong>Joined Trill</strong></li>
+  <li><strong>Rename:</strong><ul>
+    <li>Key: [This.GetFirstName] [Root.From.GetName]</li>
+    <li>Variable String: [This.GetFirstName]</li>
+    <li>Variable String: [Root.From.GetName]</li></ul></li></ul></li>
+<li><strong>Target "random symbiont":</strong><ul>
+  <li>Set leader flag <em>"symbiont_host_joined"</em></li>
+  <li>Set leader flag <em>"joinedTo@event_target:replacement_host"</em></li>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Has Total Skill</li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Target "newHost":</strong><ul>
+        <li>+1 Add Skill</li></ul></li></ul></li>
+    <li><strong>2:</strong><ul>
+      <li><strong>Target "newHost":</strong><ul>
+        <li>+2 Add Skill</li></ul></li></ul></li>
+    <li><strong>3:</strong><ul>
+      <li><strong>Target "newHost":</strong><ul>
+        <li>+3 Add Skill</li></ul></li></ul></li>
+    <li><strong>4:</strong><ul>
+      <li><strong>Target "newHost":</strong><ul>
+        <li>+4 Add Skill</li></ul></li></ul></li>
+    <li><strong>5:</strong><ul>
+      <li><strong>Target "newHost":</strong><ul>
+        <li>+5 Add Skill</li></ul></li></ul></li>
+    <li><strong>6:</strong><ul>
+      <li><strong>Target "newHost":</strong><ul>
+        <li>+6 Add Skill</li></ul></li></ul></li>
+    <li><strong>7:</strong><ul>
+      <li><strong>Target "newHost":</strong><ul>
+        <li>+7 Add Skill</li></ul></li></ul></li>
+    <li><strong>8:</strong><ul>
+      <li><strong>Target "newHost":</strong><ul>
+        <li>+8 Add Skill</li></ul></li></ul></li>
+    <li><strong>9:</strong><ul>
+      <li><strong>Target "newHost":</strong><ul>
+        <li>+9 Add Skill</li></ul></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Target "newHost":</strong><ul>
+        <li>+10 Add Skill</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.200.html"><code>STH_trill_mechanics.200</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.200.html"><code>STH_trill_mechanics.200</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.200.html"><code>STH_trill_mechanics.200</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.201.html"><code>STH_trill_mechanics.201</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>joinedTo@event_target:replacement_host</code>, <code>joinedWith@event_target:random_symbiont</code>, <code>symbiont_host_joined</code>, <code>trill_host_joined</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

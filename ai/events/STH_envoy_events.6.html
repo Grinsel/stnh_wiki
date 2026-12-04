@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_envoy_events.6 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.6.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_envoy_events.6</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_envoy_events.6</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-envoy-events.html">Events &gt; STH_envoy_events</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_envoy_events&amp;selectedEvent=STH_envoy_events.6">https://www.stnewhorizons.org/events.html?namespace=STH_envoy_events&amp;selectedEvent=STH_envoy_events.6</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_envoy_events</code> (faction: generic, category: misc, 10 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_envoy_flavour.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 20</code></li>
+      <li>Has Counter Espionage 1: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 30</code></li>
+      <li>Has Counter Espionage 2: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 40</code></li>
+      <li>Has Counter Espionage 3: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 45</code></li>
+      <li>Has Counter Espionage Special: <strong>yes</strong></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.7.html">STH_envoy_events.7</a> after 1 days</li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"envoy_assassins"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.8.html">STH_envoy_events.8</a> after 2 days</li></ul></li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 50</code></li>
+      <li>Has Counter Espionage: <strong>no</strong></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.9.html">STH_envoy_events.9</a> after 1 days</li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"envoy_assassins"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.10.html">STH_envoy_events.10</a> after 2 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.5.html">Envoy Assassination</a> (<code>STH_envoy_events.5</code>) - via option 1 "Kill Envoy [envoy_target_1.GetName] from [envoy_target_1.owner.GetName].", option 2 "Kill Envoy [envoy_target_2.GetName] from [envoy_target_2.owner.GetName].", option 3 "Kill Envoy [envoy_target_3.GetName] from [envoy_target_3.owner.GetName].", option 4 "Kill Envoy [envoy_target_4.GetName] from [envoy_target_4.owner.GetName].", option 5 "Kill Envoy [envoy_target_5.GetName] from [envoy_target_5.owner.GetName]."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.7.html">Envoy Assassination</a> (<code>STH_envoy_events.7</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.8.html">Envoy Assassination Complete</a> (<code>STH_envoy_events.8</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.9.html">Envoy Escaped Death</a> (<code>STH_envoy_events.9</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.10.html">Envoy Escaped Death</a> (<code>STH_envoy_events.10</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.5.html">Envoy Assassination</a> (<code>STH_envoy_events.5</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.5.html">Envoy Assassination</a> (<code>STH_envoy_events.5</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.6.html"><code>STH_envoy_events.6</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.10.html">Envoy Escaped Death</a> (<code>STH_envoy_events.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.7.html">Envoy Assassination</a> (<code>STH_envoy_events.7</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.8.html">Envoy Assassination Complete</a> (<code>STH_envoy_events.8</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_envoy_events.9.html">Envoy Escaped Death</a> (<code>STH_envoy_events.9</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

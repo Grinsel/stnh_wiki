@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_fix.156 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_fix.156.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_fix.156</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_fix.156</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-fix.html">Events &gt; STH_fix</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_fix&amp;selectedEvent=STH_fix.156">https://www.stnewhorizons.org/events.html?namespace=STH_fix&amp;selectedEvent=STH_fix.156</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_fix</code> (faction: generic, category: misc, 241 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_fixes.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: William Riker</li>
+  <li>Gender: Male</li>
+  <li>+49 Set Age</li>
+  <li>+7 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Background Ethic: Egalitarian</li>
+  <li>Custom Description: Hailing from Alaska on Earth William T Riker, was once described as 'simply the finest officer with whom I have ever served' by Starfleet legend Admiral Picard.</li>
+  <li>Background Planet: Event Target:EarthPlanet</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Squadron Leader</li>
+    <li>Trait: Resilient</li>
+    <li>Trait: Elite Admiral</li>
+    <li>Trait: Rear Admiral</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>no</strong></li>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"willriker"</em></li>
+    <li>Change Leader Portrait: Will Riker</li>
+    <li>Hero Recruit Message: <strong>yes</strong></li>
+    <li>Change Background Job: Starfleet Commander</li>
+    <li><strong>Change Leader Birthday:</strong><ul>
+      <li>BIRTHDAY: 2335</li></ul></li></ul></li></ul></li>
+<li>Set country flag <em>"riker_spawned"</em></li>
+<li><em>Log: "Riker Spawned"</em></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>riker_spawned</code>, <code>willriker</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

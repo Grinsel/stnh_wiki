@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A structure found on the planet's surface - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_the_royale.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A structure found on the planet's surface</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_the_royale.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-the-royale.html">Events &gt; STH_the_royale</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_the_royale&amp;selectedEvent=STH_the_royale.2">https://www.stnewhorizons.org/events.html?namespace=STH_the_royale&amp;selectedEvent=STH_the_royale.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_the_royale</code> (faction: generic, category: anomaly, 19 events)</li>
+<li><strong>Title:</strong> A structure found on the planet's surface (text key <code>STH_the_royale.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_structure_on_the_surface1</code> (<a href="https://www.stnewhorizons.org/pictures/structure_on_the_surface1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_the_royale.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The analysis of the old ship debris turns up to be parts from an old Earth space ship. In addition some kind of structure is also detected on the surface of [FromFrom.GetName] with an atmosphere inside of it noticeably different from the planet's. However our scans cannot penetrate the walls of the structure to reveal what is inside of it. What should we do?</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The fleet:</strong><ul>
+  <li>Set Event Locked: <strong>yes</strong></li></ul></li>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"the_royal_leader"</em></li></ul></li>
+<li><em>Log: "STH_the_royale.2 fired.[Root.GetName] human"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Send an away team to find out what is inside.</li>
+<li>Leave orbit.</li>
+</ol>
+
+<h2>Option 1 of 2: Send an away team to find out what is inside.</h2>
+
+<p>Button text key: <code>STH_the_royale.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_the_royale.3.html">STH_the_royale.3</a> after 10 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_the_royale.3.html">The structure on the surface</a> (<code>STH_the_royale.3</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Leave orbit.</h2>
+
+<p>Button text key: <code>STH_the_royale.2.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The fleet:</strong><ul>
+  <li>Set Event Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_the_royale.1.html"><code>STH_the_royale.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_the_royale.3.html">The structure on the surface</a> (<code>STH_the_royale.3</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 19 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_the_royale.1.html"><code>STH_the_royale.1</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_the_royale.1.html"><code>STH_the_royale.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_the_royale.2.html">A structure found on the planet's surface</a> (<code>STH_the_royale.2</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

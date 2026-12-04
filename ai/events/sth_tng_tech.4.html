@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_tng_tech.4 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_tng_tech.4.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_tng_tech.4</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_tng_tech.4</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tng-tech.html">Events &gt; sth_tng_tech</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_tng_tech&amp;selectedEvent=sth_tng_tech.4">https://www.stnewhorizons.org/events.html?namespace=sth_tng_tech&amp;selectedEvent=sth_tng_tech.4</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_tng_tech</code> (faction: generic, category: misc, 8 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_tng_scenario_tech.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Tng Era: OR Has Tng Era Mirror Scenario:</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "sth_tng_tech.4"</em></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li>Is not primitive</li>
+    <li>Is Minor Country: <strong>yes</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"starting_techs_added_via_start"</em> is set</li>
+      <li>Country flag <em>"tng_techs_added"</em> is set</li>
+      <li>Country flag <em>"tng_init_start"</em> is set</li></ul></li></ul></li>
+  <li>Grant All Tier 4 5: <strong>yes</strong></li>
+  <li>Set country flag <em>"tng_techs_added"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"sheliak_corporate"</em> is set</li>
+    <li><strong>Not:</strong> Country flag <em>"tng_sheliak_techs_added"</em> is set</li></ul></li>
+  <li>Add Tng Sheliak Tech: <strong>yes</strong></li>
+  <li>Set country flag <em>"tng_sheliak_techs_added"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"tholian_assembly"</em> is set</li>
+    <li><strong>Not:</strong> Country flag <em>"tng_tholian_techs_added"</em> is set</li></ul></li>
+  <li>Add Tng Tholian Tech: <strong>yes</strong></li>
+  <li>Set country flag <em>"tng_tholian_techs_added"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"haakonian_order"</em> is set</li>
+    <li><strong>Not:</strong> Country flag <em>"tng_haakonian_techs_added"</em> is set</li></ul></li>
+  <li>Add Tng Haakonian Tech: <strong>yes</strong></li>
+  <li>Set country flag <em>"tng_haakonian_techs_added"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"ferengi_alliance"</em> is set</li>
+    <li><strong>Not:</strong> Country flag <em>"tng_ferengi_techs_added"</em> is set</li></ul></li>
+  <li>Add Tng Ferengi Tech: <strong>yes</strong></li>
+  <li>Set country flag <em>"tng_ferengi_techs_added"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"krenim_imperium"</em> is set</li>
+    <li><strong>Not:</strong> Country flag <em>"tng_krenim_techs_added"</em> is set</li></ul></li>
+  <li>Add Tng Krenim Tech: <strong>yes</strong></li>
+  <li>Set country flag <em>"tng_krenim_techs_added"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"suliban_cabal"</em> is set</li>
+    <li><strong>Not:</strong> Country flag <em>"tng_suliban_techs_added"</em> is set</li></ul></li>
+  <li>Add Tng Suliban Tech: <strong>yes</strong></li>
+  <li>Set country flag <em>"tng_suliban_techs_added"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Romulan Tech Empire: <strong>yes</strong></li>
+    <li><strong>Not:</strong> Country flag <em>"tng_rom_techs_added"</em> is set</li></ul></li>
+  <li>Add Tng Romulan Tech Empire Tech: <strong>yes</strong></li>
+  <li>Set country flag <em>"tng_rom_techs_added"</em></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has a drone authority</li>
+    <li><strong>Not:</strong> Country flag <em>"tng_drone_techs_added"</em> is set</li></ul></li>
+  <li>Add Tng Drone Tech: <strong>yes</strong></li>
+  <li>Set country flag <em>"tng_drone_techs_added"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.html"><code>sth_tng_tech.3</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.html"><code>sth_tng_tech.3</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/sth_tng_tech.4.html"><code>sth_tng_tech.4</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>tng_drone_techs_added</code>, <code>tng_ferengi_techs_added</code>, <code>tng_haakonian_techs_added</code>, <code>tng_krenim_techs_added</code>, <code>tng_rom_techs_added</code>, <code>tng_sheliak_techs_added</code>, <code>tng_suliban_techs_added</code>, <code>tng_techs_added</code>, <code>tng_tholian_techs_added</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

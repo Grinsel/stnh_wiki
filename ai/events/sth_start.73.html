@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_start.73 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_start.73.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_start.73</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_start.73</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-start.html">Events &gt; sth_start</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.73">https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.73</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_start</code> (faction: generic, category: misc, 67 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_start.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Random Start Empire: <strong>yes</strong></li>
+    <li>Is AI-controlled</li>
+    <li><strong>Not:</strong> Has Pre Ftl Age: Warp-capable Age</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"garidian_republic"</em> is set</li>
+      <li>Country flag <em>"vulcan_high_command"</em> is set</li>
+      <li>Country flag <em>"andorian_empire"</em> is set</li>
+      <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+      <li>Country flag <em>"pralor_auxiliary"</em> is set</li>
+      <li>Country flag <em>"cravic_imperative"</em> is set</li>
+      <li>Country flag <em>"kazon_sects"</em> is set</li>
+      <li>Country flag <em>"trabe_alliance"</em> is set</li>
+      <li>Country flag <em>"undine_vanguard"</em> is set</li>
+      <li>Country flag <em>"andine_illuminatus"</em> is set</li>
+      <li>Country flag <em>"malon_sanctity"</em> is set</li>
+      <li>Country flag <em>"vidiian_sodality"</em> is set</li>
+      <li>Country flag <em>"lyran_star_empire"</em> is set</li>
+      <li>Country flag <em>"hydran_kingdom"</em> is set</li>
+      <li>Country flag <em>"devorian_solidarity"</em> is set</li>
+      <li>Country flag <em>"tholian_assembly"</em> is set</li>
+      <li>Country flag <em>"teplan_union"</em> is set</li>
+      <li>Country flag <em>"elaurian_auditorium"</em> is set</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"sth_minor_country"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set Starting Resources: <strong>yes</strong></li>
+    <li><em>Log: "Minor to Static Civic: [This.GetName] - [This.Capital.GetName]"</em></li>
+    <li>Force Add Civic: Domestic Focus</li>
+    <li>Set country flag <em>"start_73_static_minor"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.50.html">Good. Let them keep watching the wrong stars.</a> (<code>sth_start.50</code>) - via option 11 "(Randomly Convert:) Minor Empires to Static Empires."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_pulse.400.html"><code>sth_pulse.400</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/sth_start.50.html">Good. Let them keep watching the wrong stars.</a> (<code>sth_start.50</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/sth_start.73.html"><code>sth_start.73</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>start_73_static_minor</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

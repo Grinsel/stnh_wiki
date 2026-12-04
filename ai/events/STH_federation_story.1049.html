@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Khitomer Accords Signed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1049.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Khitomer Accords Signed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.1049</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1049">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1049</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Khitomer Accords Signed (text key <code>STH_federation_story.1049.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federation_klingon</code> (<a href="https://www.stnewhorizons.org/pictures/federation_klingon.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>This is a historic day for all members of the Federation and warriors of the Klingon Empire! After years of open hostility and fierce wars both countries have signed the Khitomer Accords, which will bring each empire closer together and open the way to forge a peaceful future together.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Event chain <em>"undiscovered_country_event_chain"</em> is active</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>End event chain: <em>"undiscovered_country_event_chain"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>To the Undiscovered Country.</li>
+</ol>
+
+<h2>Option 1 of 1: To the Undiscovered Country.</h2>
+
+<p>Button text key: <code>STH_federation_story.1049.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply opinion modifier <em>"opinion_khitomer_accords"</em> towards The source</li>
+<li><strong>Add Trust:</strong><ul>
+  <li><code>amount = 35</code></li>
+  <li>Who: From</li></ul></li>
+<li><strong>Remove Opinion Modifier:</strong><ul>
+  <li>Who: From</li>
+  <li>Modifier: Our Rival</li></ul></li>
+<li><strong>Remove Opinion Modifier:</strong><ul>
+  <li>Who: From</li>
+  <li>Modifier: Insulted</li></ul></li>
+<li>End Rivalry: From</li>
+<li><strong>The source:</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_khitomer_accords"</em> towards The root scope</li>
+  <li><strong>Remove Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Our Rival</li></ul></li>
+  <li><strong>Remove Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Insulted</li></ul></li>
+  <li><strong>Add Trust:</strong><ul>
+    <li><code>amount = 35</code></li>
+    <li>Who: Root</li></ul></li>
+  <li>End Rivalry: Root</li>
+  <li><strong>Set Truce:</strong><ul>
+    <li><strong>Target:</strong> root</li>
+    <li>Type: Alliance</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by The root scope OR Is owned by The source</li></ul></li>
+    <li><strong>Remove Claims:</strong><ul>
+      <li>Who: From</li></ul></li>
+    <li><strong>Remove Claims:</strong><ul>
+      <li>Who: Root</li></ul></li></ul></li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has communications with The root scope</li>
+      <li><strong>Not:</strong> Is the same as The source</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1050.html">STH_federation_story.1050</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1050.html">Historic Agreement between Federation and Klingons</a> (<code>STH_federation_story.1050</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1047.html">Will there be peace</a> (<code>STH_federation_story.1047</code>) - via option 1 "Sign the Accords."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1050.html">Historic Agreement between Federation and Klingons</a> (<code>STH_federation_story.1050</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1058.html"><code>STH_federation_story.1058</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1058.html"><code>STH_federation_story.1058</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1046.html">General Chang defeated</a> (<code>STH_federation_story.1046</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1047.html">Will there be peace</a> (<code>STH_federation_story.1047</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1048.html">Klingon's Reject the Accords</a> (<code>STH_federation_story.1048</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1049.html">Khitomer Accords Signed</a> (<code>STH_federation_story.1049</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1050.html">Historic Agreement between Federation and Klingons</a> (<code>STH_federation_story.1050</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1059.html"><code>STH_federation_story.1059</code></a></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>undiscovered_country_event_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingonTMPEra</code></li>
+<li><strong>Source file:</strong> <code>STH_federation_event_chains.txt</code></li>
+<li><strong>Other events referring to it (7):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.html">A new beginning for the Empire</a> (<code>STH_federation_story.1001</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1004.html">A Brave New World</a> (<code>STH_federation_story.1004</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1025.html">Assassination attempt prevented</a> (<code>STH_federation_story.1025</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1026.html">Klingons Attacked</a> (<code>STH_federation_story.1026</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1047.html">Will there be peace</a> (<code>STH_federation_story.1047</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1048.html">Klingon's Reject the Accords</a> (<code>STH_federation_story.1048</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1051.html">Federation refuse to help</a> (<code>STH_federation_story.1051</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

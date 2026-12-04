@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Technician Drone - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/jobs/technician_drone.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Technician Drone</h1>
+
+<ul>
+<li><strong>Type:</strong> Job</li>
+<li><strong>ID:</strong> <code>technician_drone</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/jobs/groups/simple-drone.html">Jobs &gt; simple_drone</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=technician_drone">https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=technician_drone</a></li>
+</ul>
+
+<h2>Info</h2>
+
+<ul>
+<li><strong>Category:</strong> <code>simple_drone</code></li>
+<li><strong>Capped by Modifier:</strong> No</li>
+<li><strong>Icon:</strong> <code>job_technician</code></li>
+<li><strong>File:</strong> <code>STH_gestalt_jobs.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Energy monitoring and flow processing sensors are part of the Technician Drones specialised equipment.</p>
+
+<h2>Resources</h2>
+
+<p>What this job produces and consumes:</p>
+
+<ul>
+<li>Category: Technician Jobs</li>
+<li><strong>Produces:</strong><ul>
+  <li>+10 Energy Credits</li></ul></li>
+</ul>
+
+<h2>Resource links</h2>
+
+<p>How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):</p>
+
+<ul>
+<li><strong>Produces:</strong> <a href="https://www.stnewhorizons.org/ai/resources/energy.html">Energy Credits</a> (<code>energy</code>) +10</li>
+</ul>
+
+<h2>Possible (pre-triggers)</h2>
+
+<p>Basic conditions a pop must meet to take this job (<code>possible_pre_triggers</code>):</p>
+
+<ul>
+<li>Has an owner</li>
+<li>Is free</li>
+<li>Is not being purged</li>
+<li>Is not being assimilated</li>
+<li>Is sapient</li>
+</ul>
+
+<h2>Weight</h2>
+
+<p>How strongly pops are drawn to this job (<code>weight</code>):</p>
+
+<ul>
+<li>Base priority: 5</li>
+<li>Mult: Value:Job Weights Modifier</li>
+<li><code>JOB = true</code></li>
+<li><code>technician_drone = true</code></li>
+<li><code>RESOURCE = true</code></li>
+<li><code>energy = true</code></li>
+<li><strong>Less likely (x0.9)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Has Monthly Income:</strong><ul>
+      <li>Resource: Energy Credits</li>
+      <li>Value: more than 50</li></ul></li></ul></li></ul></li>
+<li><strong>More likely (x1.1)</strong> if<ul>
+  <li>The owner exists</li>
+  <li>Years passed: fewer than 1</li>
+  <li><strong>The owner:</strong><ul>
+    <li>Has valid civic: <strong>Assimilators</strong></li></ul></li>
+  <li>Has trait <strong>Assimilated</strong></li></ul></li>
+</ul>
+
+<h2>Provided by (18)</h2>
+
+<p>Buildings, districts and deposits whose modifiers add this job (<code>job_technician_drone_add</code>):</p>
+
+<h3>Buildings (15)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_borg_capital_2.html">Local Node</a> (<code>building_borg_capital_2</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_borg_capital_3.html">Prime Node</a> (<code>building_borg_capital_3</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_borg_capital_4.html">Central Node</a> (<code>building_borg_capital_4</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_borg_capital_5.html">Nexus Node</a> (<code>building_borg_capital_5</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_fighter_hangar_1.html">Fighter Hangar</a> (<code>building_fighter_hangar_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_geothermal_power_plant_1.html">Geothermal Power Station</a> (<code>building_geothermal_power_plant_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_omega_facility_2.html">Omega Facility</a> (<code>building_omega_facility_2</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_pergium_power_plant_1.html">Pergium Power Station</a> (<code>building_pergium_power_plant_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_planetary_inhibitor_1.html">Planetary Warp Field Nullifier</a> (<code>building_planetary_inhibitor_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_planetary_inhibitor_1_tholian.html">Planetary Warp Inhibitor</a> (<code>building_planetary_inhibitor_1_tholian</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_2.html">Active Planetary Defense System</a> (<code>building_planetary_shield_2</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_3.html">Planetary Shield Generator</a> (<code>building_planetary_shield_3</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_4.html">Aldea Planetary Cloak</a> (<code>building_planetary_shield_4</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_polaric_ion_1.html">Polaric Ion Power Station</a> (<code>building_polaric_ion_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/space_building_temporal_1.html">Temporal Communication Centre</a> (<code>space_building_temporal_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+</ul>
+
+<h3>Districts (3)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/districts/district_energy_node.html">Energy Node</a> (<code>district_energy_node</code>): +200 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/districts/district_generator.html">Commercial District</a> (<code>district_generator</code>): +200 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/districts/district_generator_underground.html">Underground Reactor</a> (<code>district_generator_underground</code>): +200 (triggered planet modifier, only while its condition is met)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/jobs/index.html">Jobs index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

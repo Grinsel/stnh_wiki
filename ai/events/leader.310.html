@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>leader.310 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/leader.310.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>leader.310</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>leader.310</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/leader.html">Events &gt; leader</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=leader&amp;selectedEvent=leader.310">https://www.stnewhorizons.org/events.html?namespace=leader&amp;selectedEvent=leader.310</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>leader</code> (faction: generic, category: misc, 20 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>leader_events_2.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Position On Last Resolution: Support</li>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Has trait <strong>Mutual Support</strong></li>
+      <li>Is Assigned To Galcom: <strong>yes</strong></li></ul></li>
+    <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has trait <strong>Mutual Support</strong></li>
+      <li>Is Assigned To Galcom: <strong>yes</strong></li></ul></li>
+    <li>Remember this as target <em>"galcom_delegate"</em></li></ul></li>
+  <li><strong>Add Favors:</strong><ul>
+    <li><strong>Target:</strong> prev</li>
+    <li><code>value = 1</code></li></ul></li>
+  <li><strong>The root scope:</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li><code>amount = 5</code></li>
+      <li>Who: Prev</li></ul></li></ul></li>
+  <li><strong>Create Message:</strong><ul>
+    <li>Type: Favor Gained</li>
+    <li>Localization: Thanks to the skill of Leader, we have managed to gain a Favor and 5 Trust with the $WHO|Y$.</li>
+    <li><code>days = 30</code></li>
+    <li><strong>Target:</strong> root.capital_scope</li>
+    <li><strong>Variable:</strong><ul>
+      <li>Type: Name</li>
+      <li>Localization: WHO</li>
+      <li>Scope: Root</li></ul></li>
+    <li><strong>Variable:</strong><ul>
+      <li>Type: Name</li>
+      <li>Localization: Leader</li>
+      <li>Scope: Event Target:Galcom Delegate</li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

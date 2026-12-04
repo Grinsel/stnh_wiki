@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Build Orbital Research Starbase - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/megastructures/STH_research_starbase_1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Build Orbital Research Starbase</h1>
+
+<ul>
+<li><strong>Type:</strong> Megastructure</li>
+<li><strong>ID:</strong> <code>STH_research_starbase_1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures &gt; STNH megastructures</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_research_starbase_1">https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=STH_research_starbase_1</a></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Builds a dedicated Scientific Starbase in orbit of this planetary body to conduct and produce research.</p>
+
+<h2>Stats</h2>
+
+<ul>
+<li><strong>Origin:</strong> STNH (shown on the wiki page by default)</li>
+<li><strong>Build Time:</strong> 600 days</li>
+<li><strong>Entity:</strong> <code>research_station_frame_entity</code></li>
+<li><strong>Construction entity:</strong> <code>research_station_frame_entity</code></li>
+<li><strong>Upgrade From:</strong> none in the data</li>
+<li><strong>Portrait:</strong> <code>GFX_megastructure_orbital_battery_background</code></li>
+<li><strong>File:</strong> <code>STH_science.txt</code></li>
+</ul>
+
+<h2>Prerequisites</h2>
+
+<p>No technology prerequisites in the data.</p>
+
+<h2>Resources (cost, upkeep, production)</h2>
+
+<ul>
+<li>Category: Megastructures</li>
+<li><strong>Cost:</strong><ul>
+  <li>+150 Duranium Plates</li>
+  <li>+3000 Alloys</li>
+  <li>+50 Trained Officers</li>
+  <li>+200 Unity</li></ul></li>
+</ul>
+
+<h2>Potential (when it appears as an option)</h2>
+
+<ul>
+<li>Is Medium Country: <strong>no</strong></li>
+<li>Has researched <strong>Large Scale Space Manufacturing</strong></li>
+</ul>
+
+<h2>Possible (conditions to build)</h2>
+
+<ul>
+<li>Is Inside Border: From</li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"research_starbase_cooldown"</em> is set</li></ul></li>
+</ul>
+
+<h2>On Build Complete (what happens when finished)</h2>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"reearch_starbase_owner"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"research_starbase_cooldown"</em> (45 years)</li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Set country flag <em>"research_starbase_cooldown"</em> (5 years)</li></ul></li></ul></li>
+<li><strong>The source's source -&gt; The planet:</strong><ul>
+  <li>Remember this as target <em>"reearch_starbase_fleet_location"</em></li></ul></li>
+<li><strong>The source's source -&gt; The planet:</strong><ul>
+  <li>Set Carrier Flag: Reearch Starbase Fleet</li>
+  <li><em>@this = true</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target "reearch starbase fleet location":</strong><ul>
+    <li>Is Inside Border: Event Target:Reearch Starbase Owner</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: Research Starbase</li>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Uses Naval Capacity: <strong>no</strong></li>
+      <li>Can Change Composition: <strong>no</strong></li>
+      <li>Can Change Leader: <strong>yes</strong></li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "reearch starbase owner"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Random Existing Design: Science Station</li>
+        <li>Graphical Culture: Fromfrom.Owner</li>
+        <li>Prefix: <strong>yes</strong></li>
+        <li><strong>Effect:</strong><ul>
+          <li>+0.005 Set Disable At Health</li>
+          <li><strong>Rename:</strong><ul>
+            <li>Key: [ROOT.GetName] Research Facility</li>
+            <li>Variable String: [ROOT.GetName]</li></ul></li></ul></li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:reearch_starbase_fleet_location</li>
+        <li>+10 Distance</li></ul></li>
+      <li>Set fleet flag <em>"reearch_starbase_fleet"</em></li>
+      <li>Set fleet flag <em>"reearch_starbase_fleet"</em></li>
+      <li><em>@fromfrom = true</em></li>
+      <li><code>planet = true</code></li>
+      <li>Set fleet flag <em>"research_starbase_station"</em></li>
+      <li><em>@event_target = true</em></li>
+      <li><code>reearch_starbase_fleet_location = true</code></li></ul></li></ul></li></ul></li>
+<li>Remove Megastructure: Fromfrom</li>
+</ul>
+
+<h2>Flags set</h2>
+
+<p>Flags that this megastructure's scripts set (useful to find events that check them):</p>
+
+<ul>
+<li><code>reearch_starbase_fleet</code></li>
+<li><code>research_starbase_cooldown</code></li>
+<li><code>research_starbase_station</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

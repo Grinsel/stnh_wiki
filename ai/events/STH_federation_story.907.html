@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Communication - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.907.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Communication</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.907</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.907">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.907</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Incoming Communication (text key <code>STH_federation_story.907.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings [wok_2_leader.GetName], my name is Khan Noonien Singh and I appear to have stumbled on your galaxy via a bizare anomaly, which seems to have been produced via the ignition of a substance we call Red Matter, whilst in produce of this ship here. The USS Enterprise is wanted for crimes against my people and they shall be destroyed.</p>
+
+<p>We respectfully ask that you stay well out of our way, for your own sakes.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Create a new species:</strong><ul>
+  <li>Name: Human Augment</li>
+  <li>Class: Humanoid</li>
+  <li>Portrait: HumanAugment</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Strong</li>
+    <li>Trait: Resilient</li>
+    <li>Trait: Intelligent</li>
+    <li>Ideal Planet Class: Class M-O (Temperate)</li></ul></li></ul></li>
+<li><strong>Last Created Species:</strong><ul>
+  <li>Set species flag <em>"augment_khanate"</em></li>
+  <li>Remember this as target <em>"humanAugmentSpecies"</em></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Augment Khanate</li>
+  <li>Ship Prefix: KV</li>
+  <li>Type: Augments</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li>Species: Last Created Species</li>
+  <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+  <li>Authority: Dictatorial</li>
+  <li>Civics:</li>
+  <li>Name List: Terran</li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Xenophobe</li>
+    <li>Ethic: Authoritarian</li></ul></li>
+  <li>Flag:</li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Remember this globally as target <em>"AugmentsCountryKhan"</em></li>
+  <li>Set Graphical Culture: Terran</li>
+  <li><strong>Change Country Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Khanate.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: Flame Circle.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>red</li>
+      <li>orange</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li>Establish Communications No Message: Root</li>
+  <li>Set country flag <em>"AugmentsCountryKhan"</em></li>
+  <li>Set country flag <em>"augment_khanate"</em></li>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"AugmentsCountryKhan"</em> is set</li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanAugmentSpecies</li>
+    <li>Name: Khan Noonien Singh</li>
+    <li>+2 Skill</li>
+    <li>Gender: Male</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Genetically Augmented</li>
+      <li>Trait: Army Veteran</li>
+      <li>Trait: Retired Fleet Officer</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Leader Portrait: Khan Noonien Singh (Kelvin)</li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"augment_khanate_on_loan"</em></li>
+      <li>Set leader flag <em>"khan_noonien_singh"</em></li>
+      <li>Set leader flag <em>"khan_noonien_singh_alt"</em></li>
+      <li>Remember this globally as target <em>"khan_noonien_singh_alt"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Capital punishment is not tolerated within the Federation.</li>
+<li>We cannot allow you to destroy this ship.</li>
+</ol>
+
+<h2>Option 1 of 2: Capital punishment is not tolerated within the Federation.</h2>
+
+<p>Button text key: <code>STH_federation_story.907.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> A superior being such as myself cares not what the likes of you want. Turn around or you shall be next.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 2: We cannot allow you to destroy this ship.</h2>
+
+<p>Button text key: <code>STH_federation_story.907.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> So be it.</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.908.html">STH_federation_story.908</a> after 1 days (random delay up to 3 days)</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.909.html">STH_federation_story.909</a> after 4 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.908.html">The Vengeance turns its weapons on us</a> (<code>STH_federation_story.908</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.909.html">Send a crew to the Enterprise</a> (<code>STH_federation_story.909</code>)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.908.html">The Vengeance turns its weapons on us</a> (<code>STH_federation_story.908</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.909.html">Send a crew to the Enterprise</a> (<code>STH_federation_story.909</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.907.html">Incoming Communication</a> (<code>STH_federation_story.907</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.907.html">Incoming Communication</a> (<code>STH_federation_story.907</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.908.html">The Vengeance turns its weapons on us</a> (<code>STH_federation_story.908</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.909.html">Send a crew to the Enterprise</a> (<code>STH_federation_story.909</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>augment_khanate</code>, <code>augment_khanate_on_loan</code>, <code>AugmentsCountryKhan</code>, <code>fixPortrait</code>, <code>khan_noonien_singh</code>, <code>khan_noonien_singh_alt</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ethical changes on [pre_ftl_planet.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/observation.2030.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ethical changes on [pre_ftl_planet.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>observation.2030</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/observation.html">Events &gt; observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.2030">https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.2030</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>observation</code> (faction: generic, category: misc, 105 events)</li>
+<li><strong>Title:</strong> Ethical changes on [pre_ftl_planet.GetName] (text key <code>observation.2030.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:pre_ftl_planet</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_friendly_enlightenment</code> (<a href="https://www.stnewhorizons.org/pictures/friendly_enlightenment.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>observation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Prolonged contact with our scientific advisors on [pre_ftl_planet.GetName] seems to have made the natives more accepting of other species and cultures. The [pre_ftl_species.GetNamePlural] are no longer so quick to react with revulsion when they look upon something that is alien to them.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Any Observed Pre Ftl Within Border:</strong><ul>
+  <li>Is Under Societal Enlightenment: Root OR Country flag <em>"espionage_operation_targeted_by"</em> is set OR @Root = true</li>
+  <li>Is Xenophobe</li>
+  <li><strong>Not:</strong> Country flag <em>"xenophile_development"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Observed Pre Ftl Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Under Societal Enlightenment: Root OR Country flag <em>"espionage_operation_targeted_by"</em> is set OR @Root = true</li>
+    <li>Is Xenophobe</li>
+    <li><strong>Not:</strong> Country flag <em>"xenophile_development"</em> is set</li></ul></li>
+  <li><strong>The species:</strong><ul>
+    <li>Remember this as target <em>"pre_ftl_species"</em></li></ul></li>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Remember this as target <em>"pre_ftl_planet"</em></li></ul></li>
+  <li>Set country flag <em>"xenophile_development"</em></li>
+  <li>Shift Ethic: Xenophile</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Interesting.</li>
+</ol>
+
+<h2>Option 1 of 1: Interesting.</h2>
+
+<p>Button text key: <code>INTERESTING</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/observation.2029.html"><code>observation.2029</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 15 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/observation.2029.html"><code>observation.2029</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/observation.2029.html"><code>observation.2029</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/observation.2030.html">Ethical changes on [pre_ftl_planet.GetName]</a> (<code>observation.2030</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>xenophile_development</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

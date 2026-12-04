@@ -1,0 +1,1448 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Manually add Minors - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_setup.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Manually add Minors</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_setup.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-setup.html">Events &gt; sth_setup</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_setup&amp;selectedEvent=sth_setup.3">https://www.stnewhorizons.org/events.html?namespace=sth_setup&amp;selectedEvent=sth_setup.3</a></li>
+</ul>
+
+<p>This entry is split into 2 parts. Parts: <a href="https://www.stnewhorizons.org/ai/events/sth_setup.3.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/sth_setup.3.part-2.html">2</a></p>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_setup</code> (faction: generic, category: misc, 7 events)</li>
+<li><strong>Title:</strong> Manually add Minors (text key <code>sth_setup.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>q_room</code> (<a href="https://www.stnewhorizons.org/pictures/q_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_start_setup.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>These empires represent a trivia master's guide to Star Trek! Add these empires to your galaxy to flesh out your galaxy.</p>
+
+<p>Select them all or add each empire individually.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li>Set country flag <em>"q_start_dummy"</em></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Q</li>
+    <li>Gender: Male</li>
+    <li>+55 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Leader Portrait: CharQ</li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"the_q"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (39)</h2>
+
+<ol>
+<li>Return to previous screen.</li>
+<li>Add all Well Knowns.</li>
+<li>Ardanan Republic.</li>
+<li>Ventaxians.</li>
+<li>Draylaxian Federation.</li>
+<li>Akritirian Regime.</li>
+<li>Kressari Trading League.</li>
+<li>Elas and Troy.</li>
+<li>Antosian Republic.</li>
+<li>Arbazian Federation.</li>
+<li>Dozaria Syndicate.</li>
+<li>Tarl Syndication.</li>
+<li>Onlies Civilisation.</li>
+<li>Mintakans.</li>
+<li>Draconian Empire.</li>
+<li>Coalition of Madena.</li>
+<li>The Menk and Valakis.</li>
+<li>Dorvan V.</li>
+<li>Ekos and Zeon.</li>
+<li>Atreides.</li>
+<li>Lapeerian Dynasty.</li>
+<li>Galardonian High Council.</li>
+<li>Veridian IV.</li>
+<li>Iotian Familes.</li>
+<li>Hill People.</li>
+<li>Torothian Clans.</li>
+<li>Kelis' Species.</li>
+<li>Akaali Republic.</li>
+<li>Kiley Establishment.</li>
+<li>Terralysium.</li>
+<li>Altairian Confederacy.</li>
+<li>Areore Flock.</li>
+<li>Argelian Hedonisy.</li>
+<li>Bandi Culture.</li>
+<li>Doopler Duplacy.</li>
+<li>Evora Regency.</li>
+<li>Tarkalean Republic.</li>
+<li>Caldonian Republic.</li>
+<li>Xahean Regency Council.</li>
+</ol>
+
+<h2>Option 1 of 39: Return to previous screen.</h2>
+
+<p>Button text key: <code>sth_setup.1.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_setup.1.html">sth_setup.1</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.1.html">Manually add Minors</a> (<code>sth_setup.1</code>)</li>
+</ul>
+
+<h2>Option 2 of 39: Add all Well Knowns.</h2>
+
+<p>Button text key: <code>sth_setup.2.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Ardanan Republic: <strong>yes</strong></li>
+  <li>Create Ventax Republic: <strong>yes</strong></li>
+  <li>Create Draylaxian Federation: <strong>yes</strong></li>
+  <li>Create Akritirian Regime: <strong>yes</strong></li>
+  <li>Create Kressari Trading League: <strong>yes</strong></li>
+  <li>Create Elas Troy: <strong>yes</strong></li>
+  <li>Create Antosian Republic: <strong>yes</strong></li>
+  <li>Create Arbazian Federation: <strong>yes</strong></li>
+  <li>Create Dozaria Syndicate: <strong>yes</strong></li>
+  <li>Create Tarl Syndication: <strong>yes</strong></li>
+  <li>Create Onlies Civ: <strong>yes</strong></li>
+  <li>Create Mintakan Nations: <strong>yes</strong></li>
+  <li>Create Draconian Empire: <strong>yes</strong></li>
+  <li>Create Madena Coalition: <strong>yes</strong></li>
+  <li>Create Menk Valakis: <strong>yes</strong></li>
+  <li>Create Dorvan Nations: <strong>yes</strong></li>
+  <li>Create Ekos Zeon Civ: <strong>yes</strong></li>
+  <li>Create Atreides Empire: <strong>yes</strong></li>
+  <li>Create Lapeerian Dynasty: <strong>yes</strong></li>
+  <li>Create Galardonian High Council: <strong>yes</strong></li>
+  <li>Create Veridian Nation: <strong>yes</strong></li>
+  <li>Create Iotian Families: <strong>yes</strong></li>
+  <li>Create Hill Nations: <strong>yes</strong></li>
+  <li>Create Torothian Clans: <strong>yes</strong></li>
+  <li>Create Kelis Species: <strong>yes</strong></li>
+  <li>Create Akaali Republic: <strong>yes</strong></li>
+  <li>Create Kiley Establishment: <strong>yes</strong></li>
+  <li>Create Terralysium: <strong>yes</strong></li>
+  <li>Create Altairian Confederacy: <strong>yes</strong></li>
+  <li>Create Areore Flock: <strong>yes</strong></li>
+  <li>Create Argelian Hedonisy: <strong>yes</strong></li>
+  <li>Create Denebian Union: <strong>yes</strong></li>
+  <li>Create Doopler Duplacy: <strong>yes</strong></li>
+  <li>Create Evora Regency: <strong>yes</strong></li>
+  <li>Create Tarkalean Republic: <strong>yes</strong></li>
+  <li>Create Caldonian Republic: <strong>yes</strong></li>
+  <li>Create Xahean Council: <strong>yes</strong></li>
+  <li>Create Axanari Republic: <strong>yes</strong></li>
+  <li>Set global flag <em>"ardanan_republic_started"</em></li>
+  <li>Set global flag <em>"ventax_republic_started"</em></li>
+  <li>Set global flag <em>"draylaxian_federation_started"</em></li>
+  <li>Set global flag <em>"akritirian_regime_started"</em></li>
+  <li>Set global flag <em>"kressari_trading_league_started"</em></li>
+  <li>Set global flag <em>"elas_troy_started"</em></li>
+  <li>Set global flag <em>"antosian_republic_started"</em></li>
+  <li>Set global flag <em>"mari_cooperative_started"</em></li>
+  <li>Set global flag <em>"arbazian_federation_started"</em></li>
+  <li>Set global flag <em>"create_dozaria_syndicate_started"</em></li>
+  <li>Set global flag <em>"tarl_syndication_started"</em></li>
+  <li>Set global flag <em>"onlies_civ_started"</em></li>
+  <li>Set global flag <em>"mintakan_nations_started"</em></li>
+  <li>Set global flag <em>"draconian_empire_started"</em></li>
+  <li>Set global flag <em>"madena_coalition_started"</em></li>
+  <li>Set global flag <em>"menk_valakis_started"</em></li>
+  <li>Set global flag <em>"dorvan_nations_started"</em></li>
+  <li>Set global flag <em>"ekos_zeon_civ_started"</em></li>
+  <li>Set global flag <em>"atreides_empire_started"</em></li>
+  <li>Set global flag <em>"lapeerian_dynasty_started"</em></li>
+  <li>Set global flag <em>"galardonian_high_council_started"</em></li>
+  <li>Set global flag <em>"veridian_nation_started"</em></li>
+  <li>Set global flag <em>"iotian_families_started"</em></li>
+  <li>Set global flag <em>"hill_nations_started"</em></li>
+  <li>Set global flag <em>"torothian_clans_started"</em></li>
+  <li>Set global flag <em>"kelis_species_started"</em></li>
+  <li>Set global flag <em>"akaali_republic_started"</em></li>
+  <li>Set global flag <em>"kiley_establishment_started"</em></li>
+  <li>Set global flag <em>"terralysium_started"</em></li>
+  <li>Set global flag <em>"altairian_confederacy_started"</em></li>
+  <li>Set global flag <em>"areore_flock_started"</em></li>
+  <li>Set global flag <em>"argelian_hedonisy_started"</em></li>
+  <li>Set global flag <em>"denebian_union_started"</em></li>
+  <li>Set global flag <em>"doopler_duplacy_started"</em></li>
+  <li>Set global flag <em>"evora_regency_started"</em></li>
+  <li>Set global flag <em>"tarkalean_republic_started"</em></li>
+  <li>Set global flag <em>"caldonian_republic_started"</em></li>
+  <li>Set global flag <em>"xahean_council_started"</em></li>
+  <li>Set global flag <em>"set_any_minor_manually"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>akaali_republic_started</code>, <code>akritirian_regime_started</code>, <code>altairian_confederacy_started</code>, <code>antosian_republic_started</code>, <code>arbazian_federation_started</code>, <code>ardanan_republic_started</code>, <code>areore_flock_started</code>, <code>argelian_hedonisy_started</code>, <code>atreides_empire_started</code>, <code>caldonian_republic_started</code>, <code>create_dozaria_syndicate_started</code>, <code>denebian_union_started</code>, <code>doopler_duplacy_started</code>, <code>dorvan_nations_started</code>, <code>draconian_empire_started</code>, <code>draylaxian_federation_started</code>, <code>ekos_zeon_civ_started</code>, <code>elas_troy_started</code>, <code>evora_regency_started</code>, <code>galardonian_high_council_started</code>, <code>hill_nations_started</code>, <code>iotian_families_started</code>, <code>kelis_species_started</code>, <code>kiley_establishment_started</code>, <code>kressari_trading_league_started</code>, <code>lapeerian_dynasty_started</code>, <code>madena_coalition_started</code>, <code>mari_cooperative_started</code>, <code>menk_valakis_started</code>, <code>mintakan_nations_started</code>, <code>onlies_civ_started</code>, <code>set_any_minor_manually</code>, <code>tarkalean_republic_started</code>, <code>tarl_syndication_started</code>, <code>terralysium_started</code>, <code>torothian_clans_started</code>, <code>ventax_republic_started</code>, <code>veridian_nation_started</code>, <code>xahean_council_started</code></p>
+
+<h2>Option 3 of 39: Ardanan Republic.</h2>
+
+<p>Button text key: <code>sth_setup.3.ard</code></p>
+
+<p><strong>Tooltip:</strong> <em>Famed for the Anti-Grav city of Stratos in the TOS episode 'The Cloud Minders'.</em> (key <code>sth_setup.3.ard.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"ardanan_republic_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Ardana</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Ardanan Republic: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"ardanan_republic_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ardanan_republic_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 4 of 39: Ventaxians.</h2>
+
+<p>Button text key: <code>sth_setup.3.ven</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"ventax_republic_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Ventax II</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Sth Setup.2.Ven.Response</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Ventax Republic: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"ventax_republic_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_minor_manually</code>, <code>ventax_republic_started</code></p>
+
+<h2>Option 5 of 39: Draylaxian Federation.</h2>
+
+<p>Button text key: <code>sth_setup.3.dra</code></p>
+
+<p><strong>Tooltip:</strong> <em>Feline species famous for perhaps, 1,2 or 3 things in particular.</em> (key <code>sth_setup.3.dra.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"draylaxian_federation_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Draylax</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Feline species famous for perhaps, 1,2 or 3 things in particular.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Draylaxian Federation: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"draylaxian_federation_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>draylaxian_federation_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 6 of 39: Akritirian Regime.</h2>
+
+<p>Button text key: <code>sth_setup.3.akr</code></p>
+
+<p><strong>Tooltip:</strong> <em>Delta Quadrant empire with a harsh draconian justice system.</em> (key <code>sth_setup.3.akr.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"akritirian_regime_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Akritiri</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Delta Quadrant empire with a harsh draconian justice system.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Akritirian Regime: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"akritirian_regime_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>akritirian_regime_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 7 of 39: Kressari Trading League.</h2>
+
+<p>Button text key: <code>sth_setup.3.kre</code></p>
+
+<p><strong>Tooltip:</strong> <em>Reptillian species close to the Cardassian Border known for selling Botanical DNA.</em> (key <code>sth_setup.3.kre.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"kressari_trading_league_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Kressari Prime</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Reptillian species close to the Cardassian Border known for selling Botanical DNA.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Kressari Trading League: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"kressari_trading_league_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kressari_trading_league_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 8 of 39: Elas and Troy.</h2>
+
+<p>Button text key: <code>sth_setup.3.elt</code></p>
+
+<p><strong>Tooltip:</strong> <em>Think Greek mythology, but with more TOS era Trek!</em> (key <code>sth_setup.3.elt.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"elas_troy_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Elas</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Think Greek mythology, but with more TOS era Trek!</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Elas Troy: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"elas_troy_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>elas_troy_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 9 of 39: Antosian Republic.</h2>
+
+<p>Button text key: <code>sth_setup.3.ant</code></p>
+
+<p><strong>Tooltip:</strong> <em>Native to the planet Antos IV and famous for their benevolence and peaceful pursuits... according to Spock.</em> (key <code>sth_setup.3.ant.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"antosian_republic_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Dorofane</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Native to the planet Antos IV and famous for their benevolence and peaceful pursuits... according to Spock.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Antosian Republic: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"antosian_republic_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>antosian_republic_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 10 of 39: Arbazian Federation.</h2>
+
+<p>Button text key: <code>sth_setup.3.arba</code></p>
+
+<p><strong>Tooltip:</strong> <em>A Federation member world with whom the Bolian Ambassador Vadosia described as rather repressed.</em> (key <code>sth_setup.3.arba.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"arbazian_federation_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Arbazan</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> A Federation member world with whom the Bolian Ambassador Vadosia described as rather repressed.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Arbazian Federation: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"arbazian_federation_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>arbazian_federation_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 11 of 39: Dozaria Syndicate.</h2>
+
+<p>Button text key: <code>sth_setup.3.doz</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"dozaria_syndicate_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Dozaria2</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Sth Setup.2.Doz.Tooltip</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Dozaria Syndicate: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"dozaria_syndicate_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dozaria_syndicate_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 12 of 39: Tarl Syndication.</h2>
+
+<p>Button text key: <code>sth_setup.3.tarl</code></p>
+
+<p><strong>Tooltip:</strong> <em>Green skilled race featuring in the TOS novel, Planet of Judgment.</em> (key <code>sth_setup.3.tarl.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"tarl_syndication_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Tarl</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Green skilled race featuring in the TOS novel, Planet of Judgment.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Tarl Syndication: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"tarl_syndication_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_minor_manually</code>, <code>tarl_syndication_started</code></p>
+
+<h2>Option 13 of 39: Onlies Civilisation.</h2>
+
+<p>Button text key: <code>sth_setup.3.onlies</code></p>
+
+<p><strong>Tooltip:</strong> <em>Earth-like planet that was devastated by a horrific degenerative disease and is now populated entirely by impossibly old children.</em> (key <code>sth_setup.3.onlies.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"onlies_civ_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Miri</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Earth-like planet that was devastated by a horrific degenerative disease and is now populated entirely by impossibly old children.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Onlies Civ: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"onlies_civ_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>onlies_civ_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 14 of 39: Mintakans.</h2>
+
+<p>Button text key: <code>sth_setup.3.min</code></p>
+
+<p><strong>Tooltip:</strong> <em>You should ask yourself, Who Watches the Watchers?</em> (key <code>sth_setup.3.min.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"mintakan_nations_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Mintaka</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> You should ask yourself, Who Watches the Watchers?</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Mintakan Nations: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"mintakan_nations_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>mintakan_nations_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 15 of 39: Draconian Empire.</h2>
+
+<p>Button text key: <code>sth_setup.3.drac</code></p>
+
+<p><strong>Tooltip:</strong> <em>Reptilian species from Draconia, may have also appeared on Doctor Who.</em> (key <code>sth_setup.3.drac.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"draconian_empire_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Sigma Draconis</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Reptilian species from Draconia, may have also appeared on Doctor Who.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Draconian Empire: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"draconian_empire_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>draconian_empire_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 16 of 39: Coalition of Madena.</h2>
+
+<p>Button text key: <code>sth_setup.3.mad</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Coalition of Madena was an interplanetary alliance of two inhabited planets in the Omega Sagitta system, Atlec and Straleb. Both worlds were populated by a humanoid race who colonized the system during the 22nd century, and co-existed, according to Jean-Luc Picard, 'under a precarious but successful treaty'.</em> (key <code>sth_setup.3.mad.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"madena_coalition_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Atlec</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Coalition of Madena was an interplanetary alliance of two inhabited planets in the Omega Sagitta system, Atlec and Straleb. Both worlds were populated by a humanoid race who colonized the system during the 22nd century, and co-existed, according to Jean-Luc Picard, 'under a precarious but successful treaty'.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Madena Coalition: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"madena_coalition_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>madena_coalition_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 17 of 39: The Menk and Valakis.</h2>
+
+<p>Button text key: <code>sth_setup.3.menk</code></p>
+
+<p><strong>Tooltip:</strong> <em>Appeared in Enterprise Series 1. In which Phlox faced a moral dilemma.</em> (key <code>sth_setup.3.menk.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"menk_valakis_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Valakis Prime</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Menk Valakis: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"menk_valakis_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>menk_valakis_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 18 of 39: Dorvan V.</h2>
+
+<p>Button text key: <code>sth_setup.3.dor</code></p>
+
+<p><strong>Tooltip:</strong> <em>North American Indian tribe who settled on the planet of Dorvan V, in what would later become the DMZ.</em> (key <code>sth_setup.3.dor.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"dorvan_nations_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Dorvan</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> North American Indian tribe who settled on the planet of Dorvan V, in what would later become the DMZ.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Dorvan Nations: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"dorvan_nations_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dorvan_nations_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 19 of 39: Ekos and Zeon.</h2>
+
+<p>Button text key: <code>sth_setup.3.ekos</code></p>
+
+<p><strong>Tooltip:</strong> <em>The result of non-interference gone very wrong. From the TOS episode 'Patterns of Force'.</em> (key <code>sth_setup.3.ekos.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"ekos_zeon_civ_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Ekos</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The result of non-interference gone very wrong. From the TOS episode 'Patterns of Force'.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Ekos Zeon Civ: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"ekos_zeon_civ_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ekos_zeon_civ_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 20 of 39: Atreides.</h2>
+
+<p>Button text key: <code>sth_setup.3.atr</code></p>
+
+<p><strong>Tooltip:</strong> <em>A tip of the hat to Frank Herbert's Dune novels.</em> (key <code>sth_setup.3.atr.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"atreides_empire_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Arrakis</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Atreides Empire: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"atreides_empire_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>atreides_empire_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 21 of 39: Lapeerian Dynasty.</h2>
+
+<p>Button text key: <code>sth_setup.3.lap</code></p>
+
+<p><strong>Tooltip:</strong> <em>The empire involved in Carol Freeman's First First Contact.</em> (key <code>sth_setup.3.lap.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"lapeerian_dynasty_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Laaperia Planet</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The empire involved in Carol Freeman's First First Contact.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Lapeerian Dynasty: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"lapeerian_dynasty_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>lapeerian_dynasty_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 22 of 39: Galardonian High Council.</h2>
+
+<p>Button text key: <code>sth_setup.3.gal</code></p>
+
+<p><strong>Tooltip:</strong> <em>First seen in the pilot of Lower Decks, friendly culture... mind the spiders and bugs!</em> (key <code>sth_setup.3.gal.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"galardonian_high_council_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Galardon Planet</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> First seen in the pilot of Lower Decks, friendly culture... mind the spiders and bugs!</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Galardonian High Council: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"galardonian_high_council_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>galardonian_high_council_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 23 of 39: Veridian IV.</h2>
+
+<p>Button text key: <code>sth_setup.3.ver</code></p>
+
+<p><strong>Tooltip:</strong> <em>A famous Starship was once hot-dropped onto a planet in their neighborhood during Star Trek Generations.</em> (key <code>sth_setup.3.ver.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"veridian_nation_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Veridian Iv</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> A famous Starship was once hot-dropped onto a planet in their neighborhood during Star Trek Generations.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Veridian Nation: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"veridian_nation_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_minor_manually</code>, <code>veridian_nation_started</code></p>
+
+<h2>Option 24 of 39: Iotian Familes.</h2>
+
+<p>Button text key: <code>sth_setup.3.iot</code></p>
+
+<p><strong>Tooltip:</strong> <em>The result of leaving Chicago Mobs of the Twenties unattended during a visit to the planet in TOS 'A Piece of the Action'.</em> (key <code>sth_setup.3.iot.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"iotian_families_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Iotia</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The result of leaving Chicago Mobs of the Twenties unattended during a visit to the planet in TOS 'A Piece of the Action'.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Iotian Families: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"iotian_families_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>iotian_families_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 25 of 39: Hill People.</h2>
+
+<p>Button text key: <code>sth_setup.3.hill</code></p>
+
+<p><strong>Tooltip:</strong> <em>Home of a pre-warp civilisation and the Mugatos.</em> (key <code>sth_setup.3.hill.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"hill_nations_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Neural</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Home of a pre-warp civilisation and the Mugatos.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Hill Nations: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"hill_nations_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>hill_nations_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 26 of 39: Torothian Clans.</h2>
+
+<p>Button text key: <code>sth_setup.3.tor</code></p>
+
+<p><strong>Tooltip:</strong> <em>One of several clans of an unnamed race native to an unnamed planet. They were the ruling caste on the planet, where they lived in Torothan City, and were opposed by Zobral's clan of rebels.</em> (key <code>sth_setup.3.tor.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"torothian_clans_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Toroth Prime</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> One of several clans of an unnamed race native to an unnamed planet. They were the ruling caste on the planet, where they lived in Torothan City, and were opposed by Zobral's clan of rebels.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Torothian Clans: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"torothian_clans_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_minor_manually</code>, <code>torothian_clans_started</code></p>
+
+<h2>Option 27 of 39: Kelis' Species.</h2>
+
+<p>Button text key: <code>sth_setup.3.kel</code></p>
+
+<p><strong>Tooltip:</strong> <em>Humanoid species native to Kelis' homeworld, a Class L planet located in the Delta Quadrant. Individuals of the species believed in the existence of beings whom they referred to as Eternals.</em> (key <code>sth_setup.3.kel.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"kelis_species_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Kelis Prime</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Humanoid species native to Kelis' homeworld, a Class L planet located in the Delta Quadrant. Individuals of the species believed in the existence of beings whom they referred to as Eternals.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Kelis Species: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"kelis_species_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kelis_species_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 28 of 39: Akaali Republic.</h2>
+
+<p>Button text key: <code>sth_setup.3.akaa</code></p>
+
+<p><strong>Tooltip:</strong> <em>Pre-industrial civilisation seen in ENT 'Civilization' who later achieve warp travel by the 32nd Century.</em> (key <code>sth_setup.3.akaa.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"akaali_republic_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Akaali</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Pre-industrial civilisation seen in ENT 'Civilization' who later achieve warp travel by the 32nd Century.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Akaali Republic: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"akaali_republic_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>akaali_republic_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 29 of 39: Kiley Establishment.</h2>
+
+<p>Button text key: <code>sth_setup.3.kil</code></p>
+
+<p><strong>Tooltip:</strong> <em>Natives of Kiley 279 as seen in ST SNW opening episode.</em> (key <code>sth_setup.3.kil.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"kiley_establishment_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Kiley 279</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Natives of Kiley 279 as seen in ST SNW opening episode.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Kiley Establishment: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"kiley_establishment_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kiley_establishment_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 30 of 39: Terralysium.</h2>
+
+<p>Button text key: <code>sth_setup.3.ter</code></p>
+
+<p><strong>Tooltip:</strong> <em>It was inhabited by Humans transplanted there by time traveler Gabrielle Burnham, who they revered as the Red Angel.</em> (key <code>sth_setup.3.ter.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"terralysium_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Terralysium</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> It was inhabited by Humans transplanted there by time traveler Gabrielle Burnham, who they revered as the Red Angel.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Terralysium: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"terralysium_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_minor_manually</code>, <code>terralysium_started</code></p>
+
+<h2>Option 31 of 39: Altairian Confederacy.</h2>
+
+<p>Button text key: <code>sth_setup.3.alt</code></p>
+
+<p><strong>Tooltip:</strong> <em>Referenced across Star Trek in particular in the 'Amok Time' episode.</em> (key <code>sth_setup.3.alt.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"altairian_confederacy_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Altairian Homeworld</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> New Species Added to Map.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Altairian Confederacy: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"altairian_confederacy_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>altairian_confederacy_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 32 of 39: Areore Flock.</h2>
+
+<p>Button text key: <code>sth_setup.3.are</code></p>
+
+<p><strong>Tooltip:</strong> <em>Debuting in 'ST Lower Decks' when Peanut Hamper crash lands on their planet to her dismay.</em> (key <code>sth_setup.3.are.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"areore_flock_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Areolus</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Debuting in 'ST Lower Decks' when Peanut Hamper crash lands on their planet to her dismay.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Areore Flock: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"areore_flock_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>areore_flock_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 33 of 39: Argelian Hedonisy.</h2>
+
+<p>Button text key: <code>sth_setup.3.arg</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Argelians are a humanoid species from the planet Argelius II in the Beta Quadrant. Some Argelians distinguish themselves by the street they lived on. From TOS 'Wolf in the Fold'.</em> (key <code>sth_setup.3.arg.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"argelian_hedonisy_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Nelpia</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Argelians are a humanoid species from the planet Argelius II in the Beta Quadrant. Some Argelians distinguish themselves by the street they lived on. From TOS 'Wolf in the Fold'.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Argelian Hedonisy: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"argelian_hedonisy_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>argelian_hedonisy_started</code>, <code>set_any_minor_manually</code></p>
+
+<h2>Option 34 of 39: Bandi Culture.</h2>
+
+<p>Button text key: <code>sth_setup.3.dene</code></p>
+
+<p><strong>Tooltip:</strong> <em>Humanoid natives, the Bandi culture were referenced in 'Encounter at Farpoint'.</em> (key <code>sth_setup.3.dene.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"denebian_union_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Khlaha Homeworld</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Humanoid natives, the Bandi culture were referenced in 'Encounter at Farpoint'.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Denebian Union: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"denebian_union_started"</em></li>
+<li>Set global flag <em>"set_any_minor_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>denebian_union_started</code>, <code>set_any_minor_manually</code></p>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/sth_setup.3.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/sth_setup.3.part-2.html">2</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

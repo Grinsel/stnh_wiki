@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Scientist rescued, hostiles in pursuit! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_resolute.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Scientist rescued, hostiles in pursuit!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_resolute.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-resolute.html">Events &gt; STH_resolute</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_resolute&amp;selectedEvent=STH_resolute.10">https://www.stnewhorizons.org/events.html?namespace=STH_resolute&amp;selectedEvent=STH_resolute.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_resolute</code> (faction: generic, category: misc, 17 events)</li>
+<li><strong>Title:</strong> Scientist rescued, hostiles in pursuit! (text key <code>STH_resolute.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_fedshipDestroyed</code> (<a href="https://www.stnewhorizons.org/pictures/fedshipDestroyed.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_resolute_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Report coming in from [resolute_rescue_ship_leader.GetName], they have managed to retrieve [resolute_science_leader.GetName], but not without alerting the attention of hostile forces in the region.</p>
+
+<p>The [resolute_rescue_ship.GetName] could only escape the attack, but has sustained damage to its weapons and defensive systems.</p>
+
+<p>With little option remaining [resolute_science_leader.GetName], suggests using the untested Dilithium crystals to propel the ship to safety.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "resolute science leader exiled":</strong><ul>
+  <li>Remember this globally as target <em>"resolute_science_leader"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>The leader exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Remember this globally as target <em>"resolute_rescue_ship_leader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Take the risk.</li>
+<li>Take the risk.</li>
+<li>It is too risky.</li>
+</ol>
+
+<h2>Option 1 of 3: Take the risk.</h2>
+
+<p>Button text key: <code>STH_resolute.10.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Ship flag <em>"legend_resolute"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>65:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.14.html">STH_resolute.14</a> after 1 days</li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.13.html">STH_resolute.13</a> after 1 days</li></ul></li>
+    <li><strong>5:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.15.html">STH_resolute.15</a> after 1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_resolute.13.html">Minor damage sustained</a> (<code>STH_resolute.13</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_resolute.14.html">Critical damage sustained</a> (<code>STH_resolute.14</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_resolute.15.html">Ship destroyed</a> (<code>STH_resolute.15</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Take the risk.</h2>
+
+<p>Button text key: <code>STH_resolute.10.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Ship flag <em>"legend_resolute"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>33:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.14.html">STH_resolute.14</a> after 1 days</li></ul></li>
+    <li><strong>33:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.13.html">STH_resolute.13</a> after 1 days</li></ul></li>
+    <li><strong>33:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.15.html">STH_resolute.15</a> after 1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_resolute.13.html">Minor damage sustained</a> (<code>STH_resolute.13</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_resolute.14.html">Critical damage sustained</a> (<code>STH_resolute.14</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_resolute.15.html">Ship destroyed</a> (<code>STH_resolute.15</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: It is too risky.</h2>
+
+<p>Button text key: <code>STH_resolute.10.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>80:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.11.html">STH_resolute.11</a></li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.12.html">STH_resolute.12</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_resolute.11.html">Ship and Crew Lost</a> (<code>STH_resolute.11</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_resolute.12.html">Ship and Crew Safe</a> (<code>STH_resolute.12</code>)</li>
+</ul>
+
+<h2>Triggers (5)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_resolute.11.html">Ship and Crew Lost</a> (<code>STH_resolute.11</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_resolute.12.html">Ship and Crew Safe</a> (<code>STH_resolute.12</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_resolute.13.html">Minor damage sustained</a> (<code>STH_resolute.13</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_resolute.14.html">Critical damage sustained</a> (<code>STH_resolute.14</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_resolute.15.html">Ship destroyed</a> (<code>STH_resolute.15</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.10.html">Scientist rescued, hostiles in pursuit!</a> (<code>STH_resolute.10</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.10.html">Scientist rescued, hostiles in pursuit!</a> (<code>STH_resolute.10</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.11.html">Ship and Crew Lost</a> (<code>STH_resolute.11</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.12.html">Ship and Crew Safe</a> (<code>STH_resolute.12</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.13.html">Minor damage sustained</a> (<code>STH_resolute.13</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.14.html">Critical damage sustained</a> (<code>STH_resolute.14</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.15.html">Ship destroyed</a> (<code>STH_resolute.15</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.530.html">USS Resolute Refit Complete</a> (<code>STH_shipyards.530</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.8.html">Incoming Message</a> (<code>STH_resolute.8</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.7.html">Scientist has een Rescued Successfully</a> (<code>STH_resolute.7</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_resolute.9.html">Incoming Message</a> (<code>STH_resolute.9</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

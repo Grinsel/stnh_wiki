@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_occupation_situation.2000 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.2000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_occupation_situation.2000</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_occupation_situation.2000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.html">Events &gt; STH_occupation_situation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.2000">https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&amp;selectedEvent=STH_occupation_situation.2000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_occupation_situation</code> (faction: dominion, category: misc, 95 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_occupation_situation_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: Bajoran Occupational Government</li>
+    <li>Type: Fail text</li>
+    <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+    <li><strong>Civics:</strong><ul>
+      <li>Civic: Words of the Prophets</li>
+      <li>Civic: D'jarra Caste System</li></ul></li>
+    <li>Authority: Oligarchic</li>
+    <li>Name List: Bajoran</li>
+    <li><strong>Ethos:</strong><ul>
+      <li>Ethic: Xenophile</li>
+      <li>Ethic: Fanatic Spiritualist</li></ul></li>
+    <li>Origin: Spiritual Origins</li>
+    <li>Species: Event Target:BajoranSpecies</li>
+    <li><strong>Flag:</strong><ul>
+      <li><strong>Icon:</strong><ul>
+        <li>Category: Trek</li>
+        <li>File: Bajor.Dds</li></ul></li>
+      <li><strong>Background:</strong><ul>
+        <li>Category: Backgrounds</li>
+        <li>File: Circle.Dds</li></ul></li>
+      <li><strong>Colors:</strong><ul>
+        <li>customcolor1454</li>
+        <li>customcolor1806</li>
+        <li>null</li>
+        <li>null</li></ul></li></ul></li>
+    <li>Ship Prefix: BV</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Graphical Culture: Bajoran 01</li>
+      <li>Set country flag <em>"bajoran_republic"</em></li>
+      <li>Set country flag <em>"bajoran_occupational_gov"</em></li>
+      <li>Set country flag <em>"custom_start_screen"</em></li>
+      <li>Set country flag <em>"generic_ent"</em></li>
+      <li>Set country flag <em>"alpha_beta_empire"</em></li>
+      <li>Set country flag <em>"init_spawned"</em></li>
+      <li>Set country flag <em>"event_spawned"</em></li>
+      <li>Set country flag <em>"sth_medium_galaxy"</em></li>
+      <li>Set country flag <em>"botf_minor"</em></li>
+      <li>Remember this globally as target <em>"bajoran_republic"</em></li></ul></li></ul></li>
+  <li>Transfer ownership to: Target "bajoran republic"</li>
+  <li>Remove modifier <strong>"Bajoran Resistance Cells"</strong></li>
+  <li>Remove modifier <strong>"Heavily Armed Bajoran Resistance Cells"</strong></li>
+  <li>Remove modifier <strong>"Occupation"</strong></li>
+  <li>Remove modifier <strong>"Gallitep Labour Camp"</strong></li>
+  <li>Remove modifier <strong>"Labor Camps"</strong></li>
+  <li>+35 Add Planet Devastation</li>
+  <li>Add deposit: <strong>City Ruins</strong></li>
+  <li>Apply modifier <strong>"Liberation Fever"</strong> for 1000 days</li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Starbase:</strong><ul>
+      <li>Transfer ownership to: Target "bajoran republic"</li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li>
+  <li><strong>Set Subject Of:</strong><ul>
+    <li>Preset: Cardassian Annexation</li>
+    <li>Who: Event Target:Cardassian Union</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.html">STH_occupation_situation.11</a> after 30 days</li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.html">A Prefect for Bajor</a> (<code>STH_occupation_situation.11</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 65 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.html">Time to put the Bajoran's to Work</a> (<code>STH_occupation_situation.3</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.html">Time to put the Bajoran's to Work</a> (<code>STH_occupation_situation.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.html">A Prefect for Bajor</a> (<code>STH_occupation_situation.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_occupation_situation.2000.html"><code>STH_occupation_situation.2000</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>alpha_beta_empire</code>, <code>bajoran_occupational_gov</code>, <code>bajoran_republic</code>, <code>botf_minor</code>, <code>custom_start_screen</code>, <code>event_spawned</code>, <code>generic_ent</code>, <code>init_spawned</code>, <code>sth_medium_galaxy</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Rulers of the Water Plains - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Rulers of the Water Plains</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4100">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> The Rulers of the Water Plains (text key <code>anomaly.4100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_continental</code> (<a href="https://www.stnewhorizons.org/pictures/continental_planet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>On [From.GetName], Science Officer [Root.GetLeaderName] has discovered a race of quadruped mammalians who appear very strong and physically resilient. They run across shallow plains of water, with lush plants reaching for their legs. The dark scales of the creatures are rock hard, and they are very skittish when approached.</p>
+
+<p>It might be possible to domesticate the beasts and have them assist in potential future colonization of the planet. However, we might however happen across some interesting revelations by studying them first.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Has trait <strong>Expertise: Statecraft</strong></li>
+    <li>Has trait <strong>Expertise: Biology</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>On [From.GetName], Science Officer [Root.GetLeaderName] has discovered a race of quadruped mammalians who appear very strong and physically resilient. They run across shallow plains of water, with lush plants reaching for their legs.</p>
+
+<p>[Root.GetLeaderName] have been able to deduce that the animals have some sort of psionic ability, as changes in their demeanor indicates that they are able to intuitively sense our intentions.</p>
+
+<p>It might be possible to domesticate the beasts and have them assist in potential future colonization of the planet. However, we might however happen across some interesting revelations by studying them first.</p>
+
+<p>[Root.GetLeaderName] claims that the indigenous creatures seem to "respond negatively to thoughts that indicate any sort of threat."</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Has trait <strong>Expertise: Statecraft</strong> OR Has trait <strong>Expertise: Biology</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/story.3.html">story.3</a> after 30 days</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Study them to find out more.</li>
+<li>Try to domesticate them right away.</li>
+<li>Let them roam free.</li>
+</ol>
+
+<h2>Option 1 of 3: Study them to find out more.</h2>
+
+<p>Button text key: <code>anomaly.4100.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has policy: <em>"interference_not_allowed"</em></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The Rulers of the Plains</li>
+  <li>Owner: Root</li>
+  <li>Location: From</li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Try to domesticate them right away.</h2>
+
+<p>Button text key: <code>anomaly.4100.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has policy: <em>"interference_not_allowed"</em></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Fanatic Militarist</strong> ethic OR Has <strong>Fanatic Egalitarian</strong> ethic OR Has <strong>Xenophobe</strong> ethic OR Has <strong>Militarist</strong> ethic</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.4103.html">anomaly.4103</a> after 14 days</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+        <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+        <li>Has <strong>Fanatic Egalitarian</strong> ethic</li>
+        <li>Has <strong>Xenophobe</strong> ethic</li>
+        <li>Has <strong>Militarist</strong> ethic</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.4104.html">anomaly.4104</a> after 14 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4103.html">The Rulers of the Water Plains</a> (<code>anomaly.4103</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4104.html">The Rulers of the Water Plains</a> (<code>anomaly.4104</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Let them roam free.</h2>
+
+<p>Button text key: <code>anomaly.4100.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has policy: <em>"interference_not_allowed"</em></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Apply modifier <strong>"Odd Animal Life"</strong> for 1000 days</li></ul></li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4103.html">The Rulers of the Water Plains</a> (<code>anomaly.4103</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4104.html">The Rulers of the Water Plains</a> (<code>anomaly.4104</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/story.3.html">Contact Report: Planetary Animalia</a> (<code>story.3</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 79 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4000.html">Life Finds a Way</a> (<code>anomaly.4000</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/story.3.html">Contact Report: Planetary Animalia</a> (<code>story.3</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4100.html">The Rulers of the Water Plains</a> (<code>anomaly.4100</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

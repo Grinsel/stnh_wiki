@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[borg_target_invasion.GetName] Defense Perimeter Breached - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.53.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[borg_target_invasion.GetName] Defense Perimeter Breached</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.53</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.53">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.53</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> [borg_target_invasion.GetName] Defense Perimeter Breached (text key <code>STH_borg_story.53.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgTMPEra</code> (<a href="https://www.stnewhorizons.org/pictures/borgTMPEra.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Assimilation Cube 100359 has arrived at [borg_target_invasion_destination.solar_system.GetName] and is now on final approach trajectory to [borg_planet_target.GetName]. Sensors indicate a high probability of elevated [borg_target_invasion.owner_species.GetName] resistance. These obstacles will be neutralized. [borg_target_invasion.owner_species.GetName] culture will adapt to service us.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"the_borg_collective"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"borg_w365_cooldown"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "assimilation cube country":</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"wolf359_locutus"</em> is set</li>
+      <li>Leader flag <em>"borg_counterpart"</em> is set</li>
+      <li><em>@event_target = true</em></li>
+      <li><code>borg_target_invasion = true</code></li></ul></li>
+    <li>Remember this as target <em>"current_locutus"</em></li></ul></li>
+  <li>Set variable <em>"cube_power_level"</em> = 0</li>
+  <li>Establish Communications No Message: Event Target:Borg Target Invasion</li></ul></li>
+<li><strong>Target "borg target invasion":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.57.html">STH_borg_story.57</a> after 1 days</li>
+  <li>Set variable <em>"wolf359_level"</em> = trigger:fleet_power</li>
+  <li><strong>Depending on:</strong><ul>
+    <li>Trigger: Is Difficulty</li>
+    <li><strong>0:</strong><ul>
+      <li><strong>Multiply Variable:</strong><ul>
+        <li>Which: Wolf359 Level</li>
+        <li><code>value = 0.05</code></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li><strong>Multiply Variable:</strong><ul>
+        <li>Which: Wolf359 Level</li>
+        <li><code>value = 0.1</code></li></ul></li></ul></li>
+    <li><strong>2:</strong><ul>
+      <li><strong>Multiply Variable:</strong><ul>
+        <li>Which: Wolf359 Level</li>
+        <li><code>value = 0.15</code></li></ul></li></ul></li>
+    <li><strong>3:</strong><ul>
+      <li><strong>Multiply Variable:</strong><ul>
+        <li>Which: Wolf359 Level</li>
+        <li><code>value = 0.2</code></li></ul></li></ul></li>
+    <li><strong>4:</strong><ul>
+      <li><strong>Multiply Variable:</strong><ul>
+        <li>Which: Wolf359 Level</li>
+        <li><code>value = 0.3</code></li></ul></li></ul></li>
+    <li><strong>5:</strong><ul>
+      <li><strong>Multiply Variable:</strong><ul>
+        <li>Which: Wolf359 Level</li>
+        <li><code>value = 0.4</code></li></ul></li></ul></li>
+    <li><strong>6:</strong><ul>
+      <li><strong>Multiply Variable:</strong><ul>
+        <li>Which: Wolf359 Level</li>
+        <li><code>value = 0.5</code></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li><strong>Settings:</strong><ul>
+    <li>Spawn Debris: <strong>no</strong></li>
+    <li>Is Boss: <strong>yes</strong></li>
+    <li>Can Upgrade: <strong>no</strong></li>
+    <li>Can Disband: <strong>no</strong></li>
+    <li>Can Change Composition: <strong>no</strong></li>
+    <li>Can Change Leader: <strong>no</strong></li>
+    <li>Uses Naval Capacity: <strong>no</strong></li></ul></li>
+  <li>Name: Assimilation Cube</li>
+  <li><strong>Effect:</strong><ul>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name: 100359</li>
+      <li>Design: Borg Assimilation Cube</li>
+      <li>Graphical Culture: Borg 01</li>
+      <li>Upgradable: <strong>no</strong></li></ul></li>
+    <li><strong>The newly created ship:</strong><ul>
+      <li>Apply modifier <strong>"Assimilation Cube"</strong></li>
+      <li>Apply modifier <strong>"Borg Assimilation Cube Size"</strong> for mult: value:borg_invasion_cube_power_mult</li>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>Target "borg target invasion":</strong><ul>
+          <li>Country flag <em>"previous_borg_victim"</em> is set</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Apply modifier <strong>"Assimilation Cube Power"</strong></li></ul></li>
+      <li>Set ship flag <em>"borg_target_invasion_ship"</em></li></ul></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:borg_target_invasion_destination</li>
+      <li>+100 Distance</li>
+      <li>+100 Angle</li></ul></li>
+    <li>Set fleet flag <em>"borg_assimilation_fleet_1"</em></li>
+    <li>Remember this globally as target <em>"borg_assimilation_fleet_1"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.115.html">STH_borg_story.115</a></li>
+    <li>Transfer ownership to: Target "assimilation cube country"</li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Target "current locutus" exists</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Assign leader: Target "current locutus"</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>We are the Borg.</li>
+</ol>
+
+<h2>Option 1 of 1: We are the Borg.</h2>
+
+<p>Button text key: <code>STH_borg_story.53.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Begin event chain:</strong><ul>
+  <li>Event Chain: Borg Invasion Chain</li>
+  <li><strong>Target:</strong> THIS</li></ul></li>
+<li>Set country flag <em>"borg_w365_cooldown"</em> (360 days)</li>
+<li><strong>Create a point of interest:</strong><ul>
+  <li>Id: Assimilate Planet Target</li>
+  <li>Name: Assimilate [borg_target_invasion.owner_species.GetName] Homeworld</li>
+  <li>Desc: The Assimilation Cube must reach the planet designated [borg_planet_target.GetName] to begin assimilation operations.</li>
+  <li>Event Chain: Borg Invasion Chain</li>
+  <li>Location: Event Target:Borg Planet Target</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>borg_w365_cooldown</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.117.html">Invasion Imminent</a> (<code>STH_borg_story.117</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fix.5.html"><code>STH_fix.5</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.57.html">Borg Cube on Direct Course for [Root.capital_scope.GetName]</a> (<code>STH_borg_story.57</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.115.html"><code>STH_borg_story.115</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 24 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1022.html"><code>STH_borg.1022</code></a>; this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1022.html"><code>STH_borg.1022</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1023.html"><code>STH_borg.1023</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.50.html">Assimilation Target Identified</a> (<code>STH_borg_story.50</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.51.html"><code>STH_borg_story.51</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.52.html">Construct Assimilation Cube</a> (<code>STH_borg_story.52</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.56.html">Assimilation Cube Ready</a> (<code>STH_borg_story.56</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.117.html">Invasion Imminent</a> (<code>STH_borg_story.117</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.53.html">[borg_target_invasion.GetName] Defense Perimeter Breached</a> (<code>STH_borg_story.53</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>borg_invasion_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgTMPEra</code></li>
+<li><strong>Source file:</strong> <code>STH_generic_event_chains.txt</code></li>
+<li><strong>Other events referring to it (5):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.62.html">Borg Cube Defeated!</a> (<code>STH_borg_story.62</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.65.html">Planetary Assimilation Underway</a> (<code>STH_borg_story.65</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.69.html">Assimilation of [borg_planet_target.GetName] Failed</a> (<code>STH_borg_story.69</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.110.html">Borg Invasion defeated</a> (<code>STH_borg_story.110</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.111.html">Borg Invasion defeated</a> (<code>STH_borg_story.111</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>borg_assimilation_fleet_1</code>, <code>borg_target_invasion_ship</code>, <code>borg_w365_cooldown</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

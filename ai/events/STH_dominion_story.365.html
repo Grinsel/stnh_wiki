@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Dogs of War - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.365.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Dogs of War</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.365</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.365">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.365</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> The Dogs of War (text key <code>STH_dominion_story.365.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>conference_room</code> (<a href="https://www.stnewhorizons.org/pictures/conference_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Cardassia! You must understand that in order to win this war your sacrifices are needed. As the Jem'Hadar know, victory is life, and this is a lesson you Cardassians must accept if we are to be victorious. Once more we ask you to show your devotion to the cause and to the Founders will serve in all things.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Species: Gene-Engineered</li></ul></li>
+    <li>Remember this as target <em>"selected_vorta"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Whatever you need Vorta.</li>
+<li>Cardassia will not stand for this.</li>
+</ol>
+
+<h2>Option 1 of 2: Whatever you need Vorta.</h2>
+
+<p>Button text key: <code>STH_dominion_story.365.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set global flag <em>"cardassian_rebellion_3a"</em></li>
+<li>Medium Economy Bundle: <strong>yes</strong></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+  <li><strong>Add Trust:</strong><ul>
+    <li><code>amount = 20</code></li>
+    <li>Who: Event Target:Cardassian Union</li></ul></li></ul></li>
+<li>Apply opinion modifier <em>"opinion_very_concerned"</em> towards Target "cardassian union"</li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "the dominion"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "cardassian union"</li></ul></li></ul></li>
+  <li>+10 Add Loyalty</li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Capital System: <strong>no</strong></li>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Is not a colony</li></ul></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Star flag <em>"cardassian_homeworld"</em> is set</li>
+      <li>Star flag <em>"cardassian_satellite_1"</em> is set</li>
+      <li>Star flag <em>"cardassian_satellite_2"</em> is set</li></ul></li></ul></li>
+  <li>Set star flag <em>"former_cardassian_union_system"</em></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Starbase:</strong><ul>
+      <li><strong>The fleet:</strong><ul>
+        <li>Destroy Fleet: This</li></ul></li></ul></li>
+    <li><strong>Create Starbase:</strong><ul>
+      <li>Size: Starbase (Level III)</li>
+      <li>Owner: Root.Owner</li>
+      <li>Module: Gun Battery</li>
+      <li>Module: Shipyard</li>
+      <li>Module: Module Armor</li>
+      <li>Building: Ore Refinery</li>
+      <li>Building: Facility Armor Plating</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Transfer ownership to: Target "the dominion"</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cardassian_rebellion_3a</code>, <code>former_cardassian_union_system</code></p>
+
+<h2>Option 2 of 2: Cardassia will not stand for this.</h2>
+
+<p>Button text key: <code>STH_dominion_story.365.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity +500, Influence +500</li>
+<li>Set global flag <em>"cardassian_rebellion_3b"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+  <li><strong>Add Trust:</strong><ul>
+    <li><code>amount = -33</code></li>
+    <li>Who: Event Target:Cardassian Union</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_very_concerned"</em> towards Target "the dominion"</li></ul></li>
+<li><strong>Random Agreement:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as Target "the dominion"</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "cardassian union"</li></ul></li></ul></li>
+  <li>-50 Add Loyalty</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.370.html">STH_dominion_story.370</a> after 120 days (random delay up to 5 days)</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>More likely (x10)</strong> if Global flag <em>"galactic_war_YES"</em> is set</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.370.html">For Cardassia!</a> (<code>STH_dominion_story.370</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cardassian_rebellion_3b</code></p>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.361.html">The Dogs of War</a> (<code>STH_dominion_story.361</code>) - via option 1 "We serve the Founders in all things.", option 2 "Cardassia does not support this."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.363.html">The Dogs of War</a> (<code>STH_dominion_story.363</code>) - via option 1 "We ... we will obey the will of the Founders.", option 2 "Hands off our territory."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.364.html">The Dogs of War</a> (<code>STH_dominion_story.364</code>) - via option 1 "Make the demand."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.370.html">For Cardassia!</a> (<code>STH_dominion_story.370</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 14.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.html"><code>STH_dominion_story.323</code></a></li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.308</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.309.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.309</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.360.html">Alpha Quadrant Expansion</a> (<code>STH_dominion_story.360</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.361.html">The Dogs of War</a> (<code>STH_dominion_story.361</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.365.html">The Dogs of War</a> (<code>STH_dominion_story.365</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>cardassian_rebellion_3a</code>, <code>cardassian_rebellion_3b</code>, <code>former_cardassian_union_system</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

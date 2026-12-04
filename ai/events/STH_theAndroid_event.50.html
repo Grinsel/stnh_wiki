@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Android - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.50.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Android</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_theAndroid_event.50</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-theandroid-event.html">Events &gt; STH_theAndroid_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_theAndroid_event&amp;selectedEvent=STH_theAndroid_event.50">https://www.stnewhorizons.org/events.html?namespace=STH_theAndroid_event&amp;selectedEvent=STH_theAndroid_event.50</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_theAndroid_event</code> (faction: generic, category: anomaly, 11 events)</li>
+<li><strong>Title:</strong> The Android (text key <code>STH_theAndroid_event.32.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Location scope:</strong> <code>Root.Capital_Scope</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_theAndroid3</code> (<a href="https://www.stnewhorizons.org/pictures/theAndroid3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_theAndroid.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>One of our long-range probes has picked up a positronic signal coming from an uninhabited world. Positronic signals are most commonly associated with synthetic life. This could present an excellent scientific discovery. We should send a research team.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li>Next Generation Era: <strong>yes</strong></li>
+<li><strong>Not:</strong> Country flag <em>"STH_theAndroid_started"</em> is set</li>
+<li><strong>Any Planet Within Border:</strong><ul>
+  <li>Planet class is <strong>Class D (Geomorteus)</strong></li>
+  <li>Is not a colony</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"STH_theAndroid_started"</em></li>
+<li><strong>Random Planet Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Is the same as The root scope -&gt; The capital planet</li></ul></li></ul></li></ul></li>
+    <li>Is not a colony</li>
+    <li>Is Star: <strong>no</strong></li></ul></li>
+  <li>Remember this as target <em>"android_planet_backup"</em></li>
+  <li>Set Carrier Flag: Android Planet Backup</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Send a team.</li>
+<li>Ignore the readings.</li>
+</ol>
+
+<h2>Option 1 of 2: Send a team.</h2>
+
+<p>Button text key: <code>STH_theAndroid_event.50.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate Positronic Readings</li>
+  <li>Location: Event Target:Android Planet Backup</li></ul></li>
+<li>Set global flag <em>"android_planet_backup"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>android_planet_backup</code></p>
+
+<h2>Option 2 of 2: Ignore the readings.</h2>
+
+<p>Button text key: <code>STH_theAndroid_event.50.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set global flag <em>"android_planet_backup"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>android_planet_backup</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>android_planet_backup</code>, <code>STH_theAndroid_started</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

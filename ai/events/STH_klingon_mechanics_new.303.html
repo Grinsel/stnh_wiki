@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A Great House has rejected a bribe - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.303.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A Great House has rejected a bribe</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_mechanics_new.303</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.html">Events &gt; STH_klingon_mechanics_new</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.303">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&amp;selectedEvent=STH_klingon_mechanics_new.303</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_mechanics_new</code> (faction: klingon, category: misc, 54 events)</li>
+<li><strong>Title:</strong> A Great House has rejected a bribe (text key <code>STH_klingon_mechanics_new.303.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_qoNos</code> (<a href="https://www.stnewhorizons.org/pictures/qoNos.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_mechanics2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>It appears that a foreign power is attempting to forge a closer relationship with [factionCountryTempBribe.GetName].</p>
+
+<p>The dishonourable fools of [klingon_houses_bribe_country.GetName] underestimated the loyalty of [factionCountryTempBribe.GetName] and the unity of the Klingon Empire!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"bribe_country"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"factionCountryTempBribe"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"factionCountryTempBribe"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_houses_bribe_country"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"klingon_houses_bribe_country"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Reward [factionCountryTempBribe.GetName].</li>
+<li>The Empire is strong!</li>
+</ol>
+
+<h2>Option 1 of 2: Reward [factionCountryTempBribe.GetName].</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.303.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Alloys: Amount: at least 500</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Alloys Cost: <strong>yes</strong></li>
+<li>Apply opinion modifier <em>"opinion_house_sided_with_us"</em> towards Target "factionCountryTempBribe"</li>
+<li>Apply opinion modifier <em>"opinion_house_dishonourable_action"</em> towards Target "klingon houses bribe country"</li>
+<li><strong>Target "factionCountryTempBribe":</strong><ul>
+  <li>Medium Plus Fixed Alloys Reward: <strong>yes</strong></li>
+  <li>Apply opinion modifier <em>"opinion_house_sided_with_us"</em> towards Target "klingon empire"</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: The Empire is strong!</h2>
+
+<p>Button text key: <code>STH_klingon_mechanics_new.303.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply opinion modifier <em>"opinion_house_dishonourable_action"</em> towards Target "klingon houses bribe country"</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.302.html">Donation has been rejected</a> (<code>STH_klingon_mechanics_new.302</code>) - via option 1 "A wise decision."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 46 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>); this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.html">Planet Administration</a> (<code>STH_klingon_mechanics_new.101</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.html">The [Root.GetName]</a> (<code>STH_klingon_mechanics_new.100</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.90.html"><code>STH_klingon_mechanics_new.90</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.300.html">Incoming Message</a> (<code>STH_klingon_mechanics_new.300</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.302.html">Donation has been rejected</a> (<code>STH_klingon_mechanics_new.302</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.303.html">A Great House has rejected a bribe</a> (<code>STH_klingon_mechanics_new.303</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

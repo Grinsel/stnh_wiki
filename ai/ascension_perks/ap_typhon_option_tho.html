@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Typhon Option - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/ascension_perks/ap_typhon_option_tho.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Typhon Option</h1>
+
+<ul>
+<li><strong>Type:</strong> Ascension perk</li>
+<li><strong>ID:</strong> <code>ap_typhon_option_tho</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/ascension_perks/index.html">Ascension perks</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=perks&amp;select=ap_typhon_option_tho">https://www.stnewhorizons.org/governments.html?tab=perks&amp;select=ap_typhon_option_tho</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>File:</strong> <code>00_ascension_perks.txt</code></li>
+<li><strong>Icon:</strong> <code>ap_typhon_option_tho</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The time has come to seek closer ties with empires that share similar objectives and ambitions to counter the threat the many alien alliances pose for us. Adds +150 to diplomatic relationship with the following empires: The Tholian Assembly, The Breen Confederacy, The Tzenkethi Coalition, The Gorn Hegenomy and The Kinshayan Holy Order. Ends rivalries between the aforementioned (AI controlled) empires and grants diplomacy intel visibility with them. Also available for the Tholians. Not available when at war against aforementioned empires.</p>
+
+<h2>Requirements</h2>
+
+<p>Conditions to pick this perk (possible):</p>
+
+<ul>
+<li>Requires more than <strong>3</strong> Ascension Perks</li>
+</ul>
+
+<h2>Potential</h2>
+
+<p>Conditions for this perk to be shown at all (potential):</p>
+
+<ul>
+<li>Country flag <em>"tholian_assembly"</em> is set</li>
+<li>Has Established Contact: Event Target:Romulan Star Empire OR Has Established Contact: Event Target:Tzenkethi Coalition OR Has Established Contact: Event Target:Gorn Empire</li>
+<li><strong>None of these:</strong><ul>
+  <li>Is at war with Target "breen confederacy"</li>
+  <li>Is at war with Target "tzenkethi coalition"</li>
+  <li>Is at war with Target "romulan star empire"</li>
+  <li>Is at war with Target "gorn empire"</li>
+  <li>Is at war with Target "kinshayaHolyOrder"</li></ul></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"ap_typhon_option_enabled"</em> is set</li>
+  <li>Has ascension perk <strong>Typhon Option</strong></li></ul></li>
+</ul>
+
+<h2>Required ascension perks</h2>
+
+<p>4+ already activated (number of ascension perks the empire must already have).</p>
+
+<h2>Required empire</h2>
+
+<p>Only for empires with these country flags:</p>
+
+<ul>
+<li><code>tholian_assembly</code></li>
+</ul>
+
+<h2>On enabled</h2>
+
+<p>Happens when this perk is picked:</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_typhon_option_event.3.html">STH_typhon_option_event.3</a></li></ul></li>
+</ul>
+
+<h2>AI weight</h2>
+
+<p>How strongly the AI prefers this perk (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 4</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"romulan_star_empire"</em> is set</li>
+    <li>Is player-controlled</li></ul></li></ul></li>
+<li><strong>More likely (x8)</strong> if<ul>
+  <li>Is hostile to Target "klingon empire" OR Is hostile to Target "united federation of planets"</li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+    <li>Is In Federation With: Event Target:Klingon Empire</li></ul></li></ul></li>
+<li><strong>More likely (x5)</strong> if<ul>
+  <li>Is hostile to Target "cardassian union" OR Is hostile to Target "united federation of planets"</li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+    <li>Is In Federation With: Event Target:Cardassian Union</li></ul></li></ul></li>
+</ul>
+
+<h2>Mentioned in this entry (1)</h2>
+
+<p>Other wiki entries whose IDs appear in this entry's conditions, effects or weights:</p>
+
+<h3>Events (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_typhon_option_event.3.html"><code>STH_typhon_option_event.3</code></a> - in: on enabled</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/ascension_perks/index.html">Ascension perks index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

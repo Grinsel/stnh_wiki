@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Enlightenment Completed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl.1105.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Enlightenment Completed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl.1105</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl.html">Events &gt; preftl</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.1105">https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.1105</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl</code> (faction: generic, category: misc, 111 events)</li>
+<li><strong>Title:</strong> Enlightenment Completed (text key <code>observation.2000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_early_space_age</code> (<a href="https://www.stnewhorizons.org/pictures/early_space_age.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The thousands of scientists and advisors we sent to [From.home_planet.GetName] have finally completed the arduous task of bringing the local civilization up to an early FTL level of technology. Under their new unified government, the aliens now style themselves as the "[From.GetName]" and they have offered to become our vassals.</p>
+
+<p>We have ceded full control of the system and dismantled our Observation Post, as per the conditions of our treaty with them. All that remains is deciding if we shall guide them further on in the stellar trek.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"recent_enlightenment_timed"</em> (7200 days)</li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>FROM:</strong><ul>
+    <li>Country flag <em>"started_enlightening_from_ancient_era"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>FROM:</strong><ul>
+    <li>Remove country flag <em>"started_enlightening_from_ancient_era"</em></li></ul></li>
+  <li>Set country flag <em>"uplifted_ancient_age_preftl"</em></li></ul></li>
+<li><strong>FROM:</strong><ul>
+  <li>Remember this as target <em>"new_ftl_country"</em></li>
+  <li>Establish Communications No Message: Root</li>
+  <li>Remove Pre Ftl Flags: <strong>yes</strong></li>
+  <li>Set country flag <em>"was_enlightened"</em></li>
+  <li>Apply opinion modifier <em>"opinion_enlightened_us"</em> towards The root scope</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Country flag <em>"stnh_sleeping_giant"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The root scope:</strong><ul>
+        <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Set Subject Of:</strong><ul>
+        <li>Who: Root</li>
+        <li>Preset: Thrall</li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The root scope:</strong><ul>
+        <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Set Subject Of:</strong><ul>
+        <li>Who: Root</li>
+        <li>Preset: Signatory</li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The root scope:</strong><ul>
+        <li>Has <strong>Fanatic Spiritualist</strong> ethic</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Set Subject Of:</strong><ul>
+        <li>Who: Root</li>
+        <li>Preset: Dominion</li></ul></li>
+      <li>Shift Ethic: Fanatic Spiritualist</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The root scope:</strong><ul>
+        <li>Has <strong>Fanatic Materialist</strong> ethic</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Set Subject Of:</strong><ul>
+        <li>Who: Root</li>
+        <li>Preset: Satellite</li></ul></li></ul></li></ul></li>
+  <li><strong>Random Agreement:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as Target "new ftl country"</li></ul></li></ul></li>
+    <li>+100 Add Loyalty</li></ul></li>
+  <li><strong>The capital planet:</strong><ul>
+    <li><strong>Observation Outpost:</strong><ul>
+      <li>Dismantle: <strong>yes</strong></li></ul></li>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>Starbase:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li>Is the same as The root scope</li></ul></li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Starbase:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li>Remember this as target <em>"previous_system_owner"</em></li></ul></li>
+          <li>Transfer ownership to: Target "new ftl country"</li>
+          <li><strong>If the following is true:</strong><ul>
+            <li>Has Starbase Size: Outpost</li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li>Set starbase size: <strong>Starbase (Level I)</strong></li></ul></li></ul></li></ul></li>
+      <li><strong>Every System Planet:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>The owner exists</li>
+          <li><strong>The owner:</strong><ul>
+            <li>Is the same as The root scope</li></ul></li></ul></li>
+        <li>Transfer ownership to: Target "new ftl country"</li></ul></li></ul></li></ul></li>
+  <li><strong>Target "new ftl country":</strong><ul>
+    <li>Stnh Achieve Ftl Effect: <strong>yes</strong></li></ul></li></ul></li>
+<li>Establish Communications No Message: From</li>
+<li><strong>Establish Contact:</strong><ul>
+  <li>Who: From</li>
+  <li>Location: FROM.Capital Scope.Solar System</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>This is a great day.</li>
+<li>You are ready to face the galaxy alone.</li>
+</ol>
+
+<h2>Option 1 of 2: This is a great day.</h2>
+
+<p>Button text key: <code>observation.2000.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Gain [From.GetName] as a Subject.</em> (key <code>observation.2000.a.tt</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"vassalized_the_pre_ftl"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The root scope:</strong><ul>
+    <li>Country flag <em>"stnh_sleeping_giant"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Set Subject Of:</strong><ul>
+      <li>Who: Root</li>
+      <li>Preset: Thrall</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Set Subject Of:</strong><ul>
+      <li>Who: Root</li>
+      <li>Preset: Signatory</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Has <strong>Fanatic Spiritualist</strong> ethic</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Set Subject Of:</strong><ul>
+      <li>Who: Root</li>
+      <li>Preset: Dominion</li></ul></li>
+    <li>Shift Ethic: Fanatic Spiritualist</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Has <strong>Fanatic Materialist</strong> ethic</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Set Subject Of:</strong><ul>
+      <li>Who: Root</li>
+      <li>Preset: Satellite</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>vassalized_the_pre_ftl</code></p>
+
+<h2>Option 2 of 2: You are ready to face the galaxy alone.</h2>
+
+<p>Button text key: <code>observation.2000.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Unity</li>
+  <li><code>value = 18</code></li>
+  <li><code>min = 250</code></li>
+  <li><code>max = 1500</code></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"vassalized_the_pre_ftl"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>FROM:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>The root scope:</strong><ul>
+        <li>Country type is <strong>Fail text</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>The root scope:</strong><ul>
+          <li>Has valid civic: <strong>Inward Perfection</strong></li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Set Subject Of:</strong><ul>
+          <li>Who: Root</li>
+          <li>Preset: Tributary</li>
+          <li>Allow Instant Negotiation: <strong>yes</strong></li></ul></li></ul></li>
+      <li><strong>Otherwise:</strong><ul>
+        <li><strong>Set Subject Of:</strong><ul>
+          <li>Who: Root</li>
+          <li>Preset: Protectorate</li>
+          <li>Allow Instant Negotiation: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li>Establish Communications No Message: From</li>
+<li><strong>Establish Contact:</strong><ul>
+  <li>Who: From</li>
+  <li>Location: FROM.Capital Scope.Solar System</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl.1099.html"><code>preftl.1099</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 30 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/preftl.0.html"><code>preftl.0</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/preftl.0.html"><code>preftl.0</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl.1099.html"><code>preftl.1099</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/preftl.1105.html">Enlightenment Completed</a> (<code>preftl.1105</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_enlightenment_timed</code>, <code>uplifted_ancient_age_preftl</code>, <code>vassalized_the_pre_ftl</code>, <code>was_enlightened</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

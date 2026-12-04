@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Weytahn Demilitarised - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.33.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Weytahn Demilitarised</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_andorian_flavour.33</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-andorian-flavour.html">Events &gt; STH_andorian_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&amp;selectedEvent=STH_andorian_flavour.33">https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&amp;selectedEvent=STH_andorian_flavour.33</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_andorian_flavour</code> (faction: andorian, category: misc, 31 events)</li>
+<li><strong>Title:</strong> Weytahn Demilitarised (text key <code>STH_andorian_flavour.33.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_andor_weytahn_3</code> (<a href="https://www.stnewhorizons.org/pictures/andor_weytahn3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_andorian_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>As agreed we have enforced the Demilitarisation of Weytahn, all military installations on the planet and system have been removed and Starfleet will enforce this agreement for the next 25 years.</p>
+
+<p>The Andorians cooperated with the Starfleet officers and even though the Vulcan's didn't openly express any gratidude most believe they were thankful.</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>As agreed we have allowed the Demilitarisation of Weytahn and Starfleet has carried out the action as agreed. No military or army installations will be allowed to be built within the system for the next 25 years.</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Starfleet has successfully fulfilled their duty and removed all weapons from the Andorian Imperial Guard facilities on Paan Mokar. This provides us with a certain degree of assurance that both United Earth and Andor can be trusted. However the High Command will continue to monitor the situation.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"vulcan_high_command"</em> is set OR Country flag <em>"united_earth"</em> is set OR Country flag <em>"andorian_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_earth"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"tct_earth"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"vulcan_high_command"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"tct_vulcan"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"tct_andor"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Logical.</li>
+<li>Understood.</li>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 3: Logical.</h2>
+
+<p>Button text key: <code>STH_andorian_flavour.33.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is a Vulcan story empire</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"vulcan_high_command"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_medium_boost"</em> towards Target "tct earth"</li>
+  <li><strong>Add Trust:</strong><ul>
+    <li><code>amount = 5</code></li>
+    <li>Who: Event Target:Tct Earth</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"andorian_empire"</em> is set</li>
+</ul>
+
+<h2>Option 3 of 3: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is an Earth story empire</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply opinion modifier <em>"opinion_small_boost"</em> towards Target "tct vulcan"</li>
+<li>Apply opinion modifier <em>"opinion_small_boost"</em> towards Target "tct andor"</li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Weytahn</li></ul></li>
+  <li>Remove modifier <strong>"Andorian Siege of Weytahn"</strong></li>
+  <li>Apply modifier <strong>"Demilitarised Planet"</strong> for 9000 days</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.28.html">Andoria to keep Weytahn</a> (<code>STH_andorian_flavour.28</code>) - via option 3 "Demilitarise Weytahn."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 25 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.html"><code>STH_andorian_flavour.10</code></a>; this event is at depth 9.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.html"><code>STH_andorian_flavour.10</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.11.html">Weytahn</a> (<code>STH_andorian_flavour.11</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.12.html">Incoming Message from Andorian Empire</a> (<code>STH_andorian_flavour.12</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.13.html">Weytahn request rejected</a> (<code>STH_andorian_flavour.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.14.html">Andorian troops on Paan Mokar</a> (<code>STH_andorian_flavour.14</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.24.html">Incoming communication from Vulcan</a> (<code>STH_andorian_flavour.24</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.25.html"><code>STH_andorian_flavour.25</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.27.html"><code>STH_andorian_flavour.27</code></a></li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.28.html">Andoria to keep Weytahn</a> (<code>STH_andorian_flavour.28</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.33.html">Weytahn Demilitarised</a> (<code>STH_andorian_flavour.33</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

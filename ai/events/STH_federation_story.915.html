@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Hail - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.915.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Hail</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.915</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.915">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.915</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Incoming Hail (text key <code>STH_federation_story.915.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>generic_science_room</code> (<a href="https://www.stnewhorizons.org/pictures/generic_science_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle], I am contacting you from the Genesis Project research station, forgive the intrusion but I must speak to you on an important matter. I must formally complain about the conduct of your Starfleet officers. As you know this projet, codenamed Genesis is a top secret highly important project to the United Federation of Planets and yet one of your ships is interfering with our operation.</p>
+
+<p>You need to take action to allow us to continue our research undisturbed.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Are Story Events Allowed: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader Class: Scientist</li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10000</code></li>
+      <li>Leader flag <em>"carolmarcus"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"genesis_leader"</em></li></ul></li>
+<li><strong>Random Planet Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Wok Planet</li></ul></li>
+  <li>Remember this as target <em>"wok_planet2"</em></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Refresh us on the Genesis Project.</li>
+<li>Send a ship to investigate.</li>
+<li>Send a Science Flagship.</li>
+<li>We have more important things to focus on.</li>
+</ol>
+
+<h2>Option 1 of 4: Refresh us on the Genesis Project.</h2>
+
+<p>Button text key: <code>STH_federation_story.915.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> This is a top secret project investigating the unique effects of protomatter, the art of creating life from nothing.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 4: Send a ship to investigate.</h2>
+
+<p>Button text key: <code>STH_federation_story.915.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate Project Genesis</li>
+  <li>Location: Event Target:Wok Planet2</li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: Send a Science Flagship.</h2>
+
+<p>Button text key: <code>STH_federation_story.915.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate Project Genesis</li>
+  <li>Location: Event Target:Wok Planet2</li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: We have more important things to focus on.</h2>
+
+<p>Button text key: <code>STH_federation_story.915.c</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.903.html">Contact lost with [wok_ship.GetName]</a> (<code>STH_federation_story.903</code>) - via option 1 "Request an update shortly."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.903.html">Contact lost with [wok_ship.GetName]</a> (<code>STH_federation_story.903</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.903.html">Contact lost with [wok_ship.GetName]</a> (<code>STH_federation_story.903</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.915.html">Incoming Hail</a> (<code>STH_federation_story.915</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

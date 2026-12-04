@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>game_start.72 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/game_start.72.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>game_start.72</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>game_start.72</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/game-start.html">Events &gt; game_start</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=game_start&amp;selectedEvent=game_start.72">https://www.stnewhorizons.org/events.html?namespace=game_start&amp;selectedEvent=game_start.72</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>game_start</code> (faction: generic, category: misc, 12 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>game_start.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+<li><strong>Not:</strong> Country type is <strong>Primitive</strong></li>
+<li>Is not a Gestalt Consciousness</li>
+<li>Is Nomadic: <strong>no</strong></li>
+<li>Is not an Assimilator</li>
+<li>ruler exists</li>
+<li>Is All Countries And Primitives: OR Country type is <strong>Unaffected Race</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "[THIS.GetName] councils positions unlocked"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Has Councilor:</strong><ul>
+      <li>Councilor: Minister of Defense</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has War Council: <strong>no</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>+1 Unlock Council Slots</li>
+    <li>Set Council Position To Council: Minister of Defense</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader Class: Commander</li>
+      <li>Is Councilor: <strong>no</strong></li>
+      <li>Is not the ruler</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader Class: Commander</li>
+        <li>Is Councilor: <strong>no</strong></li>
+        <li>Is not the ruler</li></ul></li>
+      <li>Set Council Position: Minister of Defense</li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Name:</li>
+      <li>Species: Owner Main Species</li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Has Base Skill: more than 1</li>
+        <li>+0 Num Traits</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Gain trait: <strong>Random Common</strong></li></ul></li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li>Set Council Position: Minister of Defense</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has War Council: <strong>yes</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>+1 Unlock Council Slots</li>
+  <li>Set Council Position To Council: Minister of War</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader Class: Commander</li>
+      <li>Is Councilor: <strong>no</strong></li>
+      <li>Is not the ruler</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader Class: Commander</li>
+        <li>Is Councilor: <strong>no</strong></li>
+        <li>Is not the ruler</li></ul></li>
+      <li>Set Council Position: Minister of War</li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Name:</li>
+      <li>Species: Owner Main Species</li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Has Base Skill: more than 1</li>
+        <li>+0 Num Traits</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Gain trait: <strong>Random Common</strong></li></ul></li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li>Set Council Position: Minister of War</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Has Councilor:</strong><ul>
+      <li>Councilor: Head of Research</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Requires Paragon DLC</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>+1 Unlock Council Slots</li>
+    <li>Set Council Position To Council: Head of Research</li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader Class: Scientist</li>
+        <li>Is Councilor: <strong>no</strong></li>
+        <li>Is not the ruler</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Pick a random owned leader:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Leader Class: Scientist</li>
+          <li>Is Councilor: <strong>no</strong></li>
+          <li>Is not the ruler</li></ul></li>
+        <li>Set Council Position: Head of Research</li></ul></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Scientist</li>
+        <li>Name:</li>
+        <li>Species: Owner Main Species</li></ul></li>
+      <li><strong>The newly created leader:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li>Has Base Skill: more than 1</li>
+          <li>+0 Num Traits</li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Gain trait: <strong>Random Common</strong></li></ul></li></ul></li>
+      <li><strong>The newly created leader:</strong><ul>
+        <li>Set Council Position: Head of Research</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li>Requires Paragon DLC</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>Has Councilor:</strong><ul>
+      <li>Councilor: Minister of War Production</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>+1 Unlock Council Slots</li>
+  <li>Set Council Position To Council: Minister of War Production</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader Class: Commander</li>
+      <li>Is Councilor: <strong>no</strong></li>
+      <li>Is not the ruler</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader Class: Commander</li>
+        <li>Is Councilor: <strong>no</strong></li>
+        <li>Is not the ruler</li></ul></li>
+      <li>Set Council Position: Minister of War Production</li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Name:</li>
+      <li>Species: Owner Main Species</li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Has Base Skill: more than 1</li>
+        <li>+0 Num Traits</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Gain trait: <strong>Random Common</strong></li></ul></li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li>Set Council Position: Minister of War Production</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.10014.html"><code>sth_start.10014</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_start.10016.html"><code>sth_start.10016</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_start.10016.html"><code>sth_start.10016</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_start.10014.html"><code>sth_start.10014</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/game_start.72.html"><code>game_start.72</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/game_start.73.html"><code>game_start.73</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.12.html"><code>sth_start.12</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.8.html"><code>sth_start.8</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

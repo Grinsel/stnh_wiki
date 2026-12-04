@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>North West Passage - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_caretaker.78.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>North West Passage</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_caretaker.78</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.html">Events &gt; STH_caretaker</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.78">https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&amp;selectedEvent=STH_caretaker.78</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_caretaker</code> (faction: generic, category: misc, 137 events)</li>
+<li><strong>Title:</strong> North West Passage (text key <code>STH_caretaker.78.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineBorg1</code> (<a href="https://www.stnewhorizons.org/pictures/undineBorg1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_caretaker_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>As the ship moves away from the alien vessel, in sickbay the ship's doctor examines the stricken officer, who appears to be in the process of being consumed alive by whatever the alien contaminant is. The doctor believes that he can save the crewman, but it will take time and resources to complete, but the dying science officer has little of either.</p>
+
+<p>Luckily the Science Officers scanner managed to pick up a few vital details - This 'Species' is a tripedal species who do not possess vocal cords, however do possess eyes which serve as their sensory organs. They appear to be telepathic which they use to great effect in scanning the minds of other races, vitally they possess a near flawless immune system that attacks and destroys any form of 'infection'; both biological and technological.</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>As the ship moves away from the alien vessel, in sickbay the ship's doctor examines the security officer, who appears to be in the process of being consumed alive by whatever the alien contaminant is. The doctor believes that he can save the crewman, but it will take time and resources to complete, but the dying woman has little of either.</p>
+
+<p>Luckily the Security Officers tactical assessment picked up a few vital details - This 'Species' is a tripedal species and appear capable of surviving in the vacuum of space without any form of protection; which suggests that they do not respire as humanoids do, the appear to process far superior strength and reflexes, beyond that of anything encountered the Alpha Quadrant.</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Investigate the cure.</li>
+<li>Let the Science Officer die.</li>
+<li>Let the Security Chief die.</li>
+</ol>
+
+<h2>Option 1 of 3: Investigate the cure.</h2>
+
+<p>Button text key: <code>STH_caretaker.78.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The Weak Will Perish.</li>
+  <li>Location: Root.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Small Fixed Minerals Cost: <strong>yes</strong></li></ul></li>
+<li>Set country flag <em>"VOY_crew_security_scorpion"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>VOY_crew_security_scorpion</code></p>
+
+<h2>Option 2 of 3: Let the Science Officer die.</h2>
+
+<p>Button text key: <code>STH_caretaker.78.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"VOY_crew_science_scorpion"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.79.html">STH_caretaker.79</a> after 5 days</li></ul></li>
+<li>Set country flag <em>"VOY_crew_science_dead"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.79.html">Science Officer's death</a> (<code>STH_caretaker.79</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>VOY_crew_science_dead</code></p>
+
+<h2>Option 3 of 3: Let the Security Chief die.</h2>
+
+<p>Button text key: <code>STH_caretaker.78.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"VOY_crew_security_scorpion"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.80.html">STH_caretaker.80</a> after 5 days</li></ul></li>
+<li>Set country flag <em>"VOY_crew_security_dead"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.80.html">Security Officer's death</a> (<code>STH_caretaker.80</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>VOY_crew_security_dead</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.77.html">North West Passage</a> (<code>STH_caretaker.77</code>) - via option 1 "Beam the away team back."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.79.html">Science Officer's death</a> (<code>STH_caretaker.79</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.80.html">Security Officer's death</a> (<code>STH_caretaker.80</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 151 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>); this event is at depth 14.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.3.html">... Far as the human eye could see</a> (<code>STH_caretaker.3</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.10.html">Welcome to the Delta Quadrant</a> (<code>STH_caretaker.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.11.html">Aunt Adah's Farm</a> (<code>STH_caretaker.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.13.html">An intervention</a> (<code>STH_caretaker.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.14.html">A debt that can never be repaid</a> (<code>STH_caretaker.14</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.15.html"><code>STH_caretaker.15</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.16.html">Incoming Transmission from [delta_quadrant_hostile_1.GetSpeciesName].</a> (<code>STH_caretaker.16</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.17.html"><code>STH_caretaker.17</code></a></li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.18.html">The adventure continues</a> (<code>STH_caretaker.18</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.40.html">Basics</a> (<code>STH_caretaker.40</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.73.html">The next adventure awaits</a> (<code>STH_caretaker.73</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.74.html">North West Passage</a> (<code>STH_caretaker.74</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.75.html">A Derelict Ship</a> (<code>STH_caretaker.75</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.77.html">North West Passage</a> (<code>STH_caretaker.77</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_caretaker.78.html">North West Passage</a> (<code>STH_caretaker.78</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>VOY_crew_science_dead</code>, <code>VOY_crew_security_dead</code>, <code>VOY_crew_security_scorpion</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

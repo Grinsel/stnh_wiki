@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Jem'Hadar - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.406.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Jem'Hadar</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.406</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.406">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.406</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> The Jem'Hadar (text key <code>STH_dominion_story.406.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_dominionWar1</code> (<a href="https://www.stnewhorizons.org/pictures/dominionWar1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As the science team makes the jump to warp, the Jem'Hadar focus their attention on [gamma_quadrant_rescue_ship.GeName] with multiple direct hits to the ship's right nacelle, which takes serious damage. The Chief Engineer reports that [gamma_quadrant_rescue_ship.GetName] will be unable to escape to warp until they can bring the nacelle back on time.</p>
+
+<p>We must hold out against these Jem'Hadar ships.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Situation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Situation Type: The Gamma Quadrant.</li></ul></li>
+  <li>Set Situation Locked: <strong>no</strong></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+  <li>Remember this as target <em>"location_planet_bajor"</em></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Gamma Quadrant Survey Planet</li></ul></li>
+  <li>Remember this as target <em>"gamma_quadrant_survey_planet"</em></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"gamma_quadrant_rescue_ship"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"gamma_quadrant_rescue_ship"</em></li>
+  <li>Apply modifier <strong>"Disabled Warp"</strong> for 100 days</li>
+  <li>Apply modifier <strong>"Rescue Ship"</strong> for 360 days</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Battle stations.</li>
+</ol>
+
+<h2>Option 1 of 1: Battle stations.</h2>
+
+<p>Button text key: <code>STH_dominion_story.406.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set global flag <em>"gamma_quadrant_survey_started"</em></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Jem'Hadar Ambush</li>
+  <li>Type: Enclave</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li>Species: Event Target:JemHadarSpecies</li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Dominion.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: 00 Solid.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>customcolor1793</li>
+      <li>customcolor1793</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Militarist</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set country flag <em>"sth_event_country"</em></li>
+    <li>Set country flag <em>"jem_hadar_ambush_country"</em></li>
+    <li>Remember this globally as target <em>"jem_hadar_ambush_country"</em></li>
+    <li><strong>Set Faction Hostility:</strong><ul>
+      <li>Become hostile towards yes</li></ul></li>
+    <li>Establish Communications No Message: Event Target:United Federation Of Planets</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"jem_hadar_ambush_country"</em> is set</li></ul></li>
+  <li><strong>Copy Techs From:</strong><ul>
+    <li><strong>Target:</strong> event_target:the_dominion</li></ul></li>
+  <li>Establish Communications No Message: Event Target:The Dominion</li>
+  <li>+0.1 Create Fleet From Naval Cap</li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li>Set fleet flag <em>"jem_hadar_ambush_fleet"</em></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set Location: Event Target:Gamma Quadrant Survey Planet</li>
+  <li>Set fleet flag <em>"jem_hadar_ambush_fleet"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>gamma_quadrant_survey_started</code>, <code>jem_hadar_ambush_country</code>, <code>jem_hadar_ambush_fleet</code>, <code>sth_event_country</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.405.html">The Jem'Hadar</a> (<code>STH_dominion_story.405</code>) - via option 1 "Continue trying to reach them."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.405.html">The Jem'Hadar</a> (<code>STH_dominion_story.405</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.405.html">The Jem'Hadar</a> (<code>STH_dominion_story.405</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.406.html">The Jem'Hadar</a> (<code>STH_dominion_story.406</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>gamma_quadrant_survey_started</code>, <code>jem_hadar_ambush_country</code>, <code>jem_hadar_ambush_fleet</code>, <code>sth_event_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

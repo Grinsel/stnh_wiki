@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Augmented Realities - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.10.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Augmented Realities</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.10</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.10">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.10</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Augmented Realities (text key <code>STH_federation_story.10.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:augment_research_target_2</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_Augments2</code> (<a href="https://www.stnewhorizons.org/pictures/augments2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Having arrived at the research station orbiting [augment_research_target_2.GetName], it is quickly apparent that all is not well on the station.</p>
+
+<p>Several hull breaches are detected, and a number of bodies float dead alongside the station.</p>
+
+<p>As a security team prepares to board the station, proximity alerts trigger. Vessels of an alien design swarm from their position on the far side of the station, weapons engaged.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this globally as target <em>"augmentTargetCountry"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"augmentStolenVesselCountry"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Normal Events: <strong>yes</strong></li>
+      <li>Country type is <strong>Fail text</strong></li></ul></li>
+    <li>Remember this as target <em>"augmentStolenVesselCountry"</em></li></ul></li></ul></li>
+<li><strong>Create a new species:</strong><ul>
+  <li>Name: Human Augment</li>
+  <li>Class: Humanoid</li>
+  <li>Portrait: HumanAugment</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Strong</li>
+    <li>Trait: Resilient</li>
+    <li>Trait: Intelligent</li>
+    <li>Ideal Planet Class: Class M-O (Temperate)</li></ul></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Augment Khanate</li>
+  <li>Ship Prefix: KV</li>
+  <li>Type: Augments</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li>Species: Last Created Species</li>
+  <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+  <li>Authority: Dictatorial</li>
+  <li>Civics:</li>
+  <li>Name List: Human</li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Xenophobe</li>
+    <li>Ethic: Authoritarian</li></ul></li>
+  <li>Flag:</li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Remember this as target <em>"augmentKhanate"</em></li>
+  <li><strong>Change Country Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Khanate.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: Flame Circle.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>red</li>
+      <li>orange</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li>Establish Communications No Message: Root</li>
+  <li>Set country flag <em>"AugmentsCountry2"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Red alert, weapons online!</li>
+</ol>
+
+<h2>Option 1 of 1: Red alert, weapons online!</h2>
+
+<p>Button text key: <code>STH_federation_story.10.a</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "augmentKhanate":</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Species: Owner Species</li>
+      <li>Name:</li>
+      <li>+5 Skill</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Unyielding</li></ul></li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li>Remember this as target <em>"augmentAdmiral"</em></li></ul></li></ul></li>
+  <li>Create Augment Fleet: <strong>yes</strong></li>
+  <li><strong>The newly created fleet:</strong><ul>
+    <li>Set Location: Event Target:Augment Research Target 2</li>
+    <li>Transfer ownership to: Target "augmentKhanate"</li>
+    <li>Transfer control to: Target "augmentKhanate"</li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.12.html">STH_federation_story.12</a> after 360 days (random delay up to 30 days)</li>
+    <li>Assign leader: Target "augmentAdmiral"</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.8.html">Augmented Realities</a> (<code>STH_federation_story.8</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.12.html"><code>STH_federation_story.12</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 15 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1.html">Unusual Activity</a> (<code>STH_federation_story.1</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1.html">Unusual Activity</a> (<code>STH_federation_story.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2.html">Augmented Realities</a> (<code>STH_federation_story.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3.html">Augmented Realities</a> (<code>STH_federation_story.3</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.8.html">Augmented Realities</a> (<code>STH_federation_story.8</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.10.html">Augmented Realities</a> (<code>STH_federation_story.10</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>AugmentsCountry2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

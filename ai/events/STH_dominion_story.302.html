@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Apocalypse Rising - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Apocalypse Rising</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.302</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.302">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.302</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> Apocalypse Rising (text key <code>STH_dominion_story.302.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>dominion_room</code> (<a href="https://www.stnewhorizons.org/pictures/dominion_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Greetings [Root.GetLeaderTitle] [Root.GetLeaderName] from your neighbours in the Gamma Quadrant. We offer hearty greetings and respect from the Dominion, as you maybe aware our valued friends the Cardassians have recently been attacked without provocation and have asked us to speak with [cardassian_dom_enemy.GetName] to help resolve any animosity. All we request is access via your territory and should you like an invitation to join our mighty family.</p>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Greetings [Root.GetLeaderTitle] [Root.GetLeaderName] from your neighbours in the Gamma Quadrant. We offer hearty greetings and respect from the Dominion, as you maybe aware our valued friends the Cardassians have recently been attacked without provocation and have asked us to speak with [cardassian_dom_enemy.GetName] to help resolve any animosity, we are sure an empire as powerful as yourselves can appreciate the damage done to the Cardassian pride. All we request is free access via your territory and should you like what you see in the Dominion, you are welcome to apply to join our ranks.</p>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Greetings [Root.GetLeaderTitle] [Root.GetLeaderName] from your neighbours in the Gamma Quadrant. We offer hearty greetings and respect from the Dominion and offer a warm hand of friendship to the United Federation of Planets, as you maybe aware our valued friends the Cardassians have recently been attacked without provocation and have asked us to speak with [cardassian_dom_enemy.GetName] to help resolve any animosity, we are sure an empire as powerful as yourselves can appreciate the damage done to the Cardassian pride.</p>
+
+<p>All we request is free access via your territory and should you like what you see in the Dominion, you are welcome to apply to join our ranks.</p>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Greetings to our Cardassian members, we are ready to being our offensive against [cardassian_dom_enemy.GetName], we are pleased that you have already secured access via the wormhole in the Bajoran system. Our forces will arrive shortly.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this globally as target <em>"quadrant_invasion_gatekeeper"</em></li>
+<li>Set global flag <em>"the_dominion_war_arc"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_dom_enemy"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"cardassian_dom_enemy"</em></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>What do you want from us Vorta?</li>
+<li>What are your plans for [cardassian_dom_enemy.GetName]?</li>
+<li>Safe passage?</li>
+<li>We shall join the Dominion.</li>
+<li>We shall grant safe passage.</li>
+<li>You are not welcome in our space.</li>
+</ol>
+
+<h2>Option 1 of 6: What do you want from us Vorta?</h2>
+
+<p>Button text key: <code>STH_dominion_story.302.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> All we ask for is safe passage for a few envoy ships. Our intent is peaceful.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 6: What are your plans for [cardassian_dom_enemy.GetName]?</h2>
+
+<p>Button text key: <code>STH_dominion_story.302.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We mean to only bring peace... these battleships are peacekeeping ships. We promise.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 6: Safe passage?</h2>
+
+<p>Button text key: <code>STH_dominion_story.302.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Yes, we need access to aid our poor Cardassian fellows out.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 4 of 6: We shall join the Dominion.</h2>
+
+<p>Button text key: <code>STH_dominion_story.302.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"dominion_recruit"</em> (100 days)</li>
+<li><strong>Response text:</strong> You would be a most welcomed member of the Dominion.</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.303.html">STH_dominion_story.303</a> after 4 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li></ul></li>
+<li><strong>Less likely (x0.1)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has civic <strong>Warriors of Kahless</strong> OR Has <strong>Fanatic Militarist</strong> ethic OR Has <strong>Militarist</strong> ethic OR Has <strong>Fanatic Authoritarian</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.303.html">[quadrant_invasion_gatekeeper.GetName] joins the Dominion</a> (<code>STH_dominion_story.303</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dominion_recruit</code></p>
+
+<h2>Option 5 of 6: We shall grant safe passage.</h2>
+
+<p>Button text key: <code>STH_dominion_story.302.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You will not regret this decision.</li>
+<li>Set country flag <em>"quadrant_invasion_gatekeeper_access_granted"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.html">STH_dominion_story.305</a> after 4 days</li></ul></li>
+<li><strong>Set Closed Borders:</strong><ul>
+  <li>Who: Event Target:The Dominion</li>
+  <li>Status: <strong>no</strong></li>
+  <li>+2000 Forced</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li>Factor 1 if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has civic <strong>Warriors of Kahless</strong> OR Has <strong>Fanatic Militarist</strong> ethic OR Has <strong>Militarist</strong> ethic OR Has <strong>Fanatic Authoritarian</strong> ethic</li></ul></li></ul></li>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>For any rival where:</strong><ul>
+      <li>Country flag <em>"cardassian_dom_enemy"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has civic <strong>Warriors of Kahless</strong> OR Has <strong>Pacifist</strong> ethic OR Has <strong>Fanatic Pacifist</strong> ethic OR Has <strong>Materialist</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.html">Passage through the wormhole granted</a> (<code>STH_dominion_story.305</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>quadrant_invasion_gatekeeper_access_granted</code></p>
+
+<h2>Option 6 of 6: You are not welcome in our space.</h2>
+
+<p>Button text key: <code>STH_dominion_story.302.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You will regret this rash action.</li>
+<li>Set country flag <em>"quadrant_invasion_gatekeeper_access_denied"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">STH_dominion_story.308</a> after 4 days</li>
+  <li>Apply opinion modifier <em>"opinion_threat_order"</em> towards Target "quadrant invasion gatekeeper"</li>
+  <li>Apply opinion modifier <em>"opinion_threat_order"</em> towards Target "cardassian dom enemy"</li></ul></li>
+<li><strong>Set Closed Borders:</strong><ul>
+  <li>Who: Event Target:The Dominion</li>
+  <li>Status: <strong>yes</strong></li>
+  <li>+2000 Forced</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li>Factor 1 if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"bajoran_republic"</em> is set</li></ul></li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has civic <strong>Warriors of Kahless</strong> OR Has <strong>Fanatic Militarist</strong> ethic OR Has <strong>Militarist</strong> ethic OR Has <strong>Fanatic Authoritarian</strong> ethic</li></ul></li></ul></li>
+<li><strong>More likely (x5)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>For any federation ally where:</strong><ul>
+      <li>Country flag <em>"cardassian_dom_enemy"</em> is set</li></ul></li></ul></li></ul></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has civic <strong>Warriors of Kahless</strong> OR Has <strong>Pacifist</strong> ethic OR Has <strong>Fanatic Pacifist</strong> ethic OR Has <strong>Materialist</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.308</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>quadrant_invasion_gatekeeper_access_denied</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.301.html">Apocalypse Rising</a> (<code>STH_dominion_story.301</code>) - via option 1 "Approach [bajor_independant.GetName].", option 2 "Approach [bajor_overlord_owned.GetName].", option 3 "Approach the Federation.", option 4 "Approach the Federation.", option 5 "Prepare the assault.", option 6 "Approach the Federation."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.303.html">[quadrant_invasion_gatekeeper.GetName] joins the Dominion</a> (<code>STH_dominion_story.303</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.html">Passage through the wormhole granted</a> (<code>STH_dominion_story.305</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.308</code>) - from option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 11.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.html"><code>STH_dominion_story.323</code></a></li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.html">Passage through the wormhole granted</a> (<code>STH_dominion_story.305</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">Apocalypse Rising</a> (<code>STH_dominion_story.302</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>dominion_recruit</code>, <code>quadrant_invasion_gatekeeper_access_denied</code>, <code>quadrant_invasion_gatekeeper_access_granted</code>, <code>the_dominion_war_arc</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

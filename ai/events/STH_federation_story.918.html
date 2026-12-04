@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Round Perdition's Flames - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.918.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Round Perdition's Flames</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.918</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.918">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.918</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Round Perdition's Flames (text key <code>STH_federation_story.918.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_reliant</code> (<a href="https://www.stnewhorizons.org/pictures/reliant.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Khan's ambush has left our fleets vulnerable and [wrath_of_khan_fed_leader.GetName] knows that if Khan destroys them there will be nothing stopping them from using the weapon and setting up their own empire with the potential to strike out at the heart of the Federation. Khan and his followers must be stopped here and now.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "wok completed project planet" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "wok completed project planet":</strong><ul>
+    <li>Remember this as target <em>"federation_khan_invasion"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Target "wok planet2" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "wok planet2":</strong><ul>
+    <li>Remember this as target <em>"federation_khan_invasion"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Wok Planet</li></ul></li>
+    <li>Remember this as target <em>"federation_khan_invasion"</em></li></ul></li></ul></li>
+<li>Set country flag <em>"federation_khan_war"</em></li>
+<li><strong>Create a new species:</strong><ul>
+  <li>Name: Human Augment</li>
+  <li>Class: Humanoid</li>
+  <li>Portrait: HumanAugment</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Strong</li>
+    <li>Trait: Resilient</li>
+    <li>Trait: Intelligent</li>
+    <li>Ideal Planet Class: Class M-O (Temperate)</li></ul></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Khan'S Wrath</li>
+  <li>Ship Prefix: KV</li>
+  <li>Type: Augments</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li>Species: Last Created Species</li>
+  <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+  <li>Authority: Dictatorial</li>
+  <li>Civics:</li>
+  <li>Name List: Human</li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Xenophobe</li>
+    <li>Ethic: Authoritarian</li></ul></li>
+  <li>Flag:</li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Remember this globally as target <em>"AugmentsCountryKhan"</em></li>
+  <li>Set Graphical Culture: Generic 01</li>
+  <li><strong>Change Country Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Khanate.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: Flame Circle.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>red</li>
+      <li>orange</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li>Establish Communications No Message: Root</li>
+  <li>Set country flag <em>"AugmentsCountryKhan"</em></li>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li>Become hostile towards yes</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"AugmentsCountryKhan"</em> is set</li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Last Created Species</li>
+    <li>Name: Khan Noonien Singh</li>
+    <li>+5 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Genetically Augmented</li>
+      <li>Trait: Army Veteran</li>
+      <li>Trait: Retired Fleet Officer</li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Set Gender: Male</li>
+    <li>Change Leader Portrait: Khan Noonien Singh 2</li>
+    <li>Set leader flag <em>"khan_noonien_singh"</em></li>
+    <li>Remember this globally as target <em>"khan_noonien_singh"</em></li></ul></li></ul></li>
+<li>Create Reliant Fleet: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"reliant_fleet_khan"</em></li>
+  <li>Set Location: Event Target:Federation Khan Invasion</li>
+  <li>Transfer ownership to: Target "AugmentsCountryKhan"</li>
+  <li>Transfer control to: Target "AugmentsCountryKhan"</li>
+  <li>Assign leader: Target "khan noonien singh"</li></ul></li>
+<li>Create Augment Fleet: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set Location: Event Target:Federation Khan Invasion</li>
+  <li>Transfer ownership to: Target "AugmentsCountryKhan"</li>
+  <li>Transfer control to: Target "AugmentsCountryKhan"</li></ul></li>
+<li>Create Augment Fleet: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set Location: Event Target:Federation Khan Invasion</li>
+  <li>Transfer ownership to: Target "AugmentsCountryKhan"</li>
+  <li>Transfer control to: Target "AugmentsCountryKhan"</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Battle Stations.</li>
+</ol>
+
+<h2>Option 1 of 1: Battle Stations.</h2>
+
+<p>Button text key: <code>STH_federation_story.918.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Defeat Khan aboard the Reliant to end the threat of Khan Noonien Singh once and for all, but should he defeat and kill your admiral's ship, they will claim this system and use the Genesis device.</em> (key <code>STH_federation_story.918.a.tooltip</code>)</p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.917.html">Khaaaannnn</a> (<code>STH_federation_story.917</code>) - via option 3 "You cannot be allowed to keep Genesis!"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.917.html">Khaaaannnn</a> (<code>STH_federation_story.917</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.917.html">Khaaaannnn</a> (<code>STH_federation_story.917</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.918.html">Round Perdition's Flames</a> (<code>STH_federation_story.918</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>AugmentsCountryKhan</code>, <code>federation_khan_war</code>, <code>khan_noonien_singh</code>, <code>reliant_fleet_khan</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

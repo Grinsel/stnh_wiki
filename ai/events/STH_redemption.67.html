@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fleet Detected! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_redemption.67.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fleet Detected!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_redemption.67</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-redemption.html">Events &gt; STH_redemption</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.67">https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.67</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_redemption</code> (faction: klingon, category: misc, 74 events)</li>
+<li><strong>Title:</strong> Fleet Detected! (text key <code>STH_redemption.67.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_redemption_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Starfleet ships are locking weapons onto our cloak fleets, they must have detected us with that Tachyon Grid. Continuing to press on could result on them firing on us whilst our shields are down!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"sela"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"sela"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Hail the lead vessel.</li>
+<li>Full Retreat.</li>
+</ol>
+
+<h2>Option 1 of 2: Hail the lead vessel.</h2>
+
+<p>Button text key: <code>STH_redemption.67.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.68.html">STH_redemption.68</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>More likely (x100000)</strong> if Canon Mode Activated:</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.68.html">... Tasha?</a> (<code>STH_redemption.68</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Full Retreat.</h2>
+
+<p>Button text key: <code>STH_redemption.67.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.69.html">STH_redemption.69</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.69.html">Cloaked Fleet Retreats</a> (<code>STH_redemption.69</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.64.html">Cloak Ship Detected</a> (<code>STH_redemption.64</code>) - via option 1 "Lock weapons on target."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.68.html">... Tasha?</a> (<code>STH_redemption.68</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.69.html">Cloaked Fleet Retreats</a> (<code>STH_redemption.69</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.64.html">Cloak Ship Detected</a> (<code>STH_redemption.64</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.64.html">Cloak Ship Detected</a> (<code>STH_redemption.64</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.67.html">Fleet Detected!</a> (<code>STH_redemption.67</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.68.html">... Tasha?</a> (<code>STH_redemption.68</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.69.html">Cloaked Fleet Retreats</a> (<code>STH_redemption.69</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.71.html">Starfleet Backs Down</a> (<code>STH_redemption.71</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.73.html">Incoming Message</a> (<code>STH_redemption.73</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.72.html">Starfleet Backs Down</a> (<code>STH_redemption.72</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.74.html">Romulans Backs Down</a> (<code>STH_redemption.74</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.75.html">Starfleet Exposes a Romulan theat</a> (<code>STH_redemption.75</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.70.html">Federation Repel Romulans</a> (<code>STH_redemption.70</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

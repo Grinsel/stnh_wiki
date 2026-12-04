@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Apocalypse Rising - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.301.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Apocalypse Rising</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.301</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.301">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.301</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> Apocalypse Rising (text key <code>STH_dominion_story.301.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_dominionWar2</code> (<a href="https://www.stnewhorizons.org/pictures/dominionWar2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Our first step in conquering the Alpha Quadrant is capturing and securing the anomaly also known as the Bajoran Wormhole.</p>
+
+<p>Our spies within the Alpha Quadrant have confirmed that the system is owned by a the [bajor_overlord_owned.GetName] who are the overlords to a primitive race known as the Bajorans. Our Jem'Hadar forces are confident that they could best this race in open combat, however the Vorta advise reaching out in an attempt to negotiate access.</p>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Our first step in conquering the Alpha Quadrant is capturing and securing the anomaly also known as the Bajoran Wormhole.</p>
+
+<p>Our spies within the Alpha Quadrant have confirmed that the system is owned by a primitive race of religious fanatics known as the Bajorans. Their military might is nothing in comparison to the force of our Jem'Hadar warriors. We should contact them and demand access via the wormhole.</p>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Our first step in conquering the Alpha Quadrant is capturing and securing the anomaly also known as the Bajoran Wormhole.</p>
+
+<p>Our Founders within the Alpha Quadrant have confirmed that the system is owned by a government who call themselves the United Federation of Planets an organisation that pride themselves in interfering in affairs that should not concern them. They would make a fine challenge for the Jem'Hadar, but we should open communications to avoid a war on multiple fronts.</p>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Our envoys to the Cardassian Union confirm that they have already secured the anomaly within the Bajoran system, which will give us access to the Alpha Quadrant and make an important staging ground for our assault.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"quadrant_invasion_invader"</em></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is a subject/vassal</li>
+      <li><strong>Not:</strong> Has authority type <strong>Federation Sector</strong></li>
+      <li><strong>The overlord:</strong><ul>
+        <li><strong>Not:</strong> Country flag <em>"cardassian_union"</em> is set</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Remember this as target <em>"bajor_overlord_owned"</em></li>
+      <li>Set country flag <em>"gatekeeper_bajor_overlord_owned"</em></li>
+      <li>Set country flag <em>"quadrant_invasion_gatekeeper"</em></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is independent</li>
+      <li>Country flag <em>"bajoran_republic"</em> is set</li>
+      <li><strong>Not:</strong> Country type is <strong>Ufp Member World</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Remember this as target <em>"bajor_independant"</em></li>
+      <li>Set country flag <em>"gatekeeper_bajor_independant"</em></li>
+      <li>Set country flag <em>"quadrant_invasion_gatekeeper"</em></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country type is <strong>Ufp Member World</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Remember this as target <em>"bajor_ufp"</em></li>
+      <li>Set country flag <em>"gatekeeper_bajor_ufp"</em></li>
+      <li>Set country flag <em>"quadrant_invasion_gatekeeper"</em></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is a subject/vassal</li>
+      <li><strong>Not:</strong> Country type is <strong>Ufp Member World</strong></li>
+      <li><strong>The overlord:</strong><ul>
+        <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Remember this as target <em>"bajor_cardassian_owned"</em></li>
+      <li>Set country flag <em>"gatekeeper_bajor_cardassian_owned"</em></li>
+      <li>Set country flag <em>"quadrant_invasion_gatekeeper"</em></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Remember this as target <em>"bajor_cardassian_owned"</em></li>
+      <li>Set country flag <em>"gatekeeper_bajor_cardassian_owned"</em></li>
+      <li>Set country flag <em>"quadrant_invasion_gatekeeper"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Approach [bajor_independant.GetName].</li>
+<li>Approach [bajor_overlord_owned.GetName].</li>
+<li>Approach the Federation.</li>
+<li>Approach the Federation.</li>
+<li>Prepare the assault.</li>
+<li>Approach the Federation.</li>
+</ol>
+
+<h2>Option 1 of 6: Approach [bajor_independant.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_story.301.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"gatekeeper_bajor_independant"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"gatekeeper_bajor_independant"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">STH_dominion_story.302</a> after 2 days</li>
+  <li>Set country flag <em>"cardassian_dom_enemy"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">Apocalypse Rising</a> (<code>STH_dominion_story.302</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cardassian_dom_enemy</code></p>
+
+<h2>Option 2 of 6: Approach [bajor_overlord_owned.GetName].</h2>
+
+<p>Button text key: <code>STH_dominion_story.301.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"gatekeeper_bajor_overlord_owned"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"gatekeeper_bajor_overlord_owned"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">STH_dominion_story.302</a> after 2 days</li>
+  <li>Set country flag <em>"cardassian_dom_enemy"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">Apocalypse Rising</a> (<code>STH_dominion_story.302</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cardassian_dom_enemy</code></p>
+
+<h2>Option 3 of 6: Approach the Federation.</h2>
+
+<p>Button text key: <code>STH_dominion_story.301.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"gatekeeper_bajor_ufp"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">STH_dominion_story.302</a> after 2 days</li>
+  <li>Set country flag <em>"cardassian_dom_enemy"</em></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1000</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">Apocalypse Rising</a> (<code>STH_dominion_story.302</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cardassian_dom_enemy</code></p>
+
+<h2>Option 4 of 6: Approach the Federation.</h2>
+
+<p>Button text key: <code>STH_dominion_story.301.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"dominion_war_situation_target"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"dominion_war_situation_target"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">STH_dominion_story.302</a> after 2 days</li>
+  <li>Set country flag <em>"cardassian_dom_enemy"</em></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 9000</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">Apocalypse Rising</a> (<code>STH_dominion_story.302</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cardassian_dom_enemy</code></p>
+
+<h2>Option 5 of 6: Prepare the assault.</h2>
+
+<p>Button text key: <code>STH_dominion_story.301.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"gatekeeper_bajor_cardassian_owned"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">STH_dominion_story.302</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">Apocalypse Rising</a> (<code>STH_dominion_story.302</code>)</li>
+</ul>
+
+<h2>Option 6 of 6: Approach the Federation.</h2>
+
+<p>Button text key: <code>STH_dominion_story.301.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"gatekeeper_bajor_cardassian_owned"</em> is set</li>
+  <li>Country flag <em>"gatekeeper_bajor_ufp"</em> is set</li>
+  <li>Country flag <em>"gatekeeper_bajor_independant"</em> is set</li>
+  <li>Country flag <em>"gatekeeper_bajor_overlord_owned"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">STH_dominion_story.302</a> after 2 days</li>
+  <li>Set country flag <em>"cardassian_dom_enemy"</em></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 9000</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">Apocalypse Rising</a> (<code>STH_dominion_story.302</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cardassian_dom_enemy</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.300.html"><code>STH_dominion_story.300</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">Apocalypse Rising</a> (<code>STH_dominion_story.302</code>) - from option 1, option 2, option 3, option 4, option 5, option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 12.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.html"><code>STH_dominion_story.323</code></a></li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.html">Passage through the wormhole granted</a> (<code>STH_dominion_story.305</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.html">Apocalypse Rising</a> (<code>STH_dominion_story.302</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.301.html">Apocalypse Rising</a> (<code>STH_dominion_story.301</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>cardassian_dom_enemy</code>, <code>gatekeeper_bajor_cardassian_owned</code>, <code>gatekeeper_bajor_independant</code>, <code>gatekeeper_bajor_overlord_owned</code>, <code>gatekeeper_bajor_ufp</code>, <code>quadrant_invasion_gatekeeper</code>, <code>quadrant_invasion_invader</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Disavowed Operative Returned - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/espionage.1021.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Disavowed Operative Returned</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>espionage.1021</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/espionage.html">Events &gt; espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1021">https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1021</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>espionage</code> (faction: generic, category: misc, 33 events)</li>
+<li><strong>Title:</strong> Disavowed Operative Returned (text key <code>espionage.1021.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_espionage_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our once-disavowed operative has made it back to [root.GetAdj] space. This [disavowed_agent_country.GetAdj] individual - who identified [disavowed_operative.GetHimselfHerself] as [disavowed_operative.GetName] - appears nervous and relieved, but has cleared all security verification. The debriefing has been described as arduous, but the information has proven to be useful - we have now gained access to a valuable Asset.</p>
+
+<p>With the matter now resolved, [disavowed_operative.GetName]'s shaky disavowal will be renewed. Having confirmed that [disavowed_operative.GetHeShe] [disavowed_operative.GetIsAre] no longer missing in action, our current operatives can ensure that this time, the disavowal will stick.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "disavowed agent country" exists</li>
+<li>Event chain <em>"operative_resurfaces_chain"</em> is active</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: General</li>
+  <li>Species: Event Target:Disavowed Agent Country.Species</li>
+  <li>Name:</li>
+  <li>+2 Skill</li>
+  <li><strong>Effect:</strong><ul>
+    <li>+68 Set Age</li>
+    <li>Remember this as target <em>"disavowed_operative"</em></li>
+    <li>Exile leader as: disavowed_operative</li></ul></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>2:</strong><ul>
+    <li>Set country flag <em>"disavowed_agent_attache"</em></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li>Set country flag <em>"disavowed_agent_economist"</em></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><strong>Target "disavowed agent country":</strong><ul>
+        <li>Is a Megacorp</li></ul></li></ul></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li>Set country flag <em>"disavowed_agent_officer"</em></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><strong>Target "disavowed agent country":</strong><ul>
+        <li>Is Militarist</li></ul></li></ul></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li>Set country flag <em>"disavowed_agent_scientist"</em></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><strong>Target "disavowed agent country":</strong><ul>
+        <li>Is Materialist</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Good.</li>
+</ol>
+
+<h2>Option 1 of 1: Good.</h2>
+
+<p>Button text key: <code>GOOD</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Depending on:</strong><ul>
+  <li>Trigger: Has Country Flag</li>
+  <li><strong>Disavowed Agent Attache:</strong><ul>
+    <li><strong>Pick a random spy network:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "disavowed agent country"</li></ul></li></ul></li>
+      <li><strong>Create espionage asset:</strong><ul>
+        <li>Type: Attache</li></ul></li></ul></li></ul></li>
+  <li><strong>Disavowed Agent Economist:</strong><ul>
+    <li><strong>Pick a random spy network:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "disavowed agent country"</li></ul></li></ul></li>
+      <li><strong>Create espionage asset:</strong><ul>
+        <li>Type: Economist</li></ul></li></ul></li></ul></li>
+  <li><strong>Disavowed Agent Officer:</strong><ul>
+    <li><strong>Pick a random spy network:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "disavowed agent country"</li></ul></li></ul></li>
+      <li><strong>Create espionage asset:</strong><ul>
+        <li>Type: Junior Officer</li></ul></li></ul></li></ul></li>
+  <li><strong>Disavowed Agent Scientist:</strong><ul>
+    <li><strong>Pick a random spy network:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "disavowed agent country"</li></ul></li></ul></li>
+      <li><strong>Create espionage asset:</strong><ul>
+        <li>Type: Scientist</li></ul></li></ul></li></ul></li></ul></li>
+<li>End event chain: <em>"operative_resurfaces_chain"</em></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1020.html"><code>espionage.1020</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>); this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/espionage.2.html"><code>espionage.2</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/espionage.1000.html"><code>espionage.1000</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/espionage.1001.html">An Operative Resurfaces</a> (<code>espionage.1001</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/espionage.1020.html"><code>espionage.1020</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/espionage.1021.html">Disavowed Operative Returned</a> (<code>espionage.1021</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>disavowed_agent_attache</code>, <code>disavowed_agent_economist</code>, <code>disavowed_agent_officer</code>, <code>disavowed_agent_scientist</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

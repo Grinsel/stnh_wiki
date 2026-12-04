@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>An Iconian Site! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.21.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>An Iconian Site!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_iconian_crisis.21</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-iconian-crisis.html">Events &gt; sth_iconian_crisis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&amp;selectedEvent=sth_iconian_crisis.21">https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&amp;selectedEvent=sth_iconian_crisis.21</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_iconian_crisis</code> (faction: generic, category: crisis, 34 events)</li>
+<li><strong>Title:</strong> An Iconian Site! (text key <code>sth_iconian_crisis.21.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_iconiaPlanet</code> (<a href="https://www.stnewhorizons.org/pictures/iconiaPlanet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_iconian_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The site appears to date back well over 200,000 years ago, which would make this a potential Iconian Empire outpost, a truly incredible find! The crew from [This.GetName] will make this site safe for further expeditions to be sent and continue the work done here on [From.Planet.GetName].</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Site Progress Locked: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Begin work.</li>
+</ol>
+
+<h2>Option 1 of 1: Begin work.</h2>
+
+<p>Button text key: <code>sth_iconian_crisis.19.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+100 Add Experience</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Small Artifact Reward: <strong>yes</strong></li>
+  <li>Medium Scaling Unity Reward: <strong>yes</strong></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Global flag <em>"iconian_investigation_01"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set global flag <em>"iconian_investigation_01"</em></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Set country flag <em>"iconian_investigation_01"</em></li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>10:</strong><ul>
+        <li>Set global flag <em>"iconian_investigation_next_stage"</em></li></ul></li>
+      <li><strong>90:</strong></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>Not:</strong> Global flag <em>"iconian_investigation_02"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set global flag <em>"iconian_investigation_02"</em></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Set country flag <em>"iconian_investigation_02"</em></li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>30:</strong><ul>
+        <li>Set global flag <em>"iconian_investigation_next_stage"</em></li></ul></li>
+      <li><strong>70:</strong></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>Not:</strong> Global flag <em>"iconian_investigation_03"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set global flag <em>"iconian_investigation_03"</em></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Set country flag <em>"iconian_investigation_03"</em></li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>50:</strong><ul>
+        <li>Set global flag <em>"iconian_investigation_next_stage"</em></li></ul></li>
+      <li><strong>50:</strong></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>Not:</strong> Global flag <em>"iconian_investigation_04"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set global flag <em>"iconian_investigation_04"</em></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Set country flag <em>"iconian_investigation_04"</em></li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>80:</strong><ul>
+        <li>Set global flag <em>"iconian_investigation_next_stage"</em></li></ul></li>
+      <li><strong>20:</strong></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>Not:</strong> Global flag <em>"iconian_investigation_05"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set global flag <em>"iconian_investigation_05"</em></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Set country flag <em>"iconian_investigation_05"</em></li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>90:</strong><ul>
+        <li>Set global flag <em>"iconian_investigation_next_stage"</em></li></ul></li>
+      <li><strong>10:</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Global flag <em>"iconian_investigation_next_stage"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set global flag <em>"iconian_investigation_05"</em></li>
+    <li><strong>The owner:</strong><ul>
+      <li>Set country flag <em>"iconian_investigation_05"</em></li></ul></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"iconian_crisis_starting_country"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.30.html">sth_iconian_crisis.30</a> after 10 days (random delay up to 5 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.30.html"><code>sth_iconian_crisis.30</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>iconian_investigation_01</code>, <code>iconian_investigation_02</code>, <code>iconian_investigation_03</code>, <code>iconian_investigation_04</code>, <code>iconian_investigation_05</code>, <code>iconian_investigation_next_stage</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set Site Progress Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.30.html"><code>sth_iconian_crisis.30</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.14.html">Iconian Gateway</a> (<code>sth_iconian_crisis.14</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.14.html">Iconian Gateway</a> (<code>sth_iconian_crisis.14</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.30.html"><code>sth_iconian_crisis.30</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.32.html">Concerning Activity at Iconian Sites</a> (<code>sth_iconian_crisis.32</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.18.html">Signal vanishes without a trace</a> (<code>sth_iconian_crisis.18</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.21.html">An Iconian Site!</a> (<code>sth_iconian_crisis.21</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.26.html">Iconian Gateway</a> (<code>sth_iconian_crisis.26</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.27.html"><code>sth_iconian_crisis.27</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>iconian_investigation_01</code>, <code>iconian_investigation_02</code>, <code>iconian_investigation_03</code>, <code>iconian_investigation_04</code>, <code>iconian_investigation_05</code>, <code>iconian_investigation_next_stage</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

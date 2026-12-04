@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Suspect Plot Uncovered - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/espionage.1082.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Suspect Plot Uncovered</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>espionage.1082</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/espionage.html">Events &gt; espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1082">https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1082</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>espionage</code> (faction: generic, category: misc, 33 events)</li>
+<li><strong>Title:</strong> Suspect Plot Uncovered (text key <code>espionage.1082.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_decryption</code> (<a href="https://www.stnewhorizons.org/pictures/decryption.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_espionage_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Our operatives in the [insidious_plot_spynetwork.GetName] have uncovered suspect evidence that the [insidious_plot_country.GetName] mean to deceive us in the near future.</p>
+
+<p>We have no exact details of the apparent scheme yet, but it looks to involve manipulating our existing relationships - undermining agreements of trust and our very way of life. Spymaster [insidious_plot_spymaster.GetName] advises caution, however, as the ease by which we came across this information is fairly suspect.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"insidious_plot_samecountry"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Our operatives in the [insidious_plot_spynetwork.GetName] have uncovered suspect evidence that they mean to launch a deceptive counter-operation against us in the near future.</p>
+
+<p>We have no exact details of the apparent scheme yet, but it looks to involve manipulating our existing relationships - undermining agreements of trust and our very way of life. Spymaster [insidious_plot_spymaster.GetName] advises caution, however, as the ease by which we came across this information is fairly suspect.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"insidious_plot_samecountry"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "insidious plot country" exists</li>
+<li>Target "insidious plot spynetwork" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random spy network:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as The root scope</li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as Target "insidious plot spynetwork"</li></ul></li></ul></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Remember this as target <em>"insidious_plot_spymaster"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>This potential outrage cannot be tolerated.</li>
+<li>This is likely a ploy. Ignore it.</li>
+</ol>
+
+<h2>Option 1 of 2: This potential outrage cannot be tolerated.</h2>
+
+<p>Button text key: <code>espionage.1082.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Federation: <strong>yes</strong></li>
+  <li><strong>Target "insidious plot country":</strong><ul>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li><strong>The federation:</strong><ul>
+      <li>Is the same as The root scope -&gt; The federation</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The federation:</strong><ul>
+    <li>-15 Add Cohesion</li></ul></li></ul></li>
+<li><strong>The root scope:</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_smear_campaign_deceived"</em> towards Target "insidious plot country"</li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Unity</li>
+    <li><code>value = 6</code></li>
+    <li><code>min = 100</code></li>
+    <li><code>max = 500</code></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "insidious plot country":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1085.html">espionage.1085</a> after 1 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li>Has Ai Personality: Honorbound Warriors OR Has Ai Personality: Xenophobic Isolationists OR Has Ai Personality: Evangelising Zealots OR Has Ai Personality: Slaving Despots</li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has Ai Personality: Fanatic Befrienders OR Has Ai Personality: Spiritual Seekers OR Has Ai Personality: Hive Mind OR Has Ai Personality: Peaceful Traders</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1085.html">Implicated in a Plot</a> (<code>espionage.1085</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: This is likely a ploy. Ignore it.</h2>
+
+<p>Button text key: <code>espionage.1082.b</code></p>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Remove country flag <em>"insidious_plot_samecountry"</em></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1080.html"><code>espionage.1080</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1085.html">Implicated in a Plot</a> (<code>espionage.1085</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/espionage.1080.html"><code>espionage.1080</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1082.html">Suspect Plot Uncovered</a> (<code>espionage.1082</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Rifts are open - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.72.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Rifts are open</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.72</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.72">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.72</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> The Rifts are open (text key <code>STH_undine_story.72.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineThreat</code> (<a href="https://www.stnewhorizons.org/pictures/undineThreat.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The have been opened, deploy our forces and begin the invasion of these aliens realms. Our first target should be to deploy our infestation virus into the system and convert it into a Fluidic zone and allow us to create a beachhead into their territory.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"undine_vanguard"</em> is set</li>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Apply modifier <strong>"Undine War Preparations"</strong></li>
+<li>Add Seen Bypass Type: Fluidic Rift</li>
+<li>Set country flag <em>"rift_event_spawn"</em> (10 days)</li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"rift_system_1"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"rift_system_1"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"delta_target_1"</em> is set</li></ul></li>
+  <li>Add Seen Bypass Type: Fluidic Rift</li>
+  <li>Remember this as target <em>"delta_target_1"</em></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "delta target 1"</li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is not the homeworld</li></ul></li></ul></li>
+    <li>Set star flag <em>"delta_target_1_system"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"undine_invasion_war_gamma"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"gamma_target_1"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"gamma_target_1"</em></li>
+    <li>Add Seen Bypass Type: Fluidic Rift</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"gamma_target_2"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"gamma_target_2"</em></li>
+    <li>Add Seen Bypass Type: Fluidic Rift</li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "gamma target 1"</li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is not the capital</li></ul></li></ul></li>
+    <li>Remember this as target <em>"gamma_target_system_1"</em></li>
+    <li>Set star flag <em>"gamma_target_system_1"</em></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "gamma target 2"</li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is not the capital</li></ul></li></ul></li>
+    <li>Remember this as target <em>"gamma_target_system_2"</em></li>
+    <li>Set star flag <em>"gamma_target_system_2"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"undine_invasion_war_delta"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"delta_target_1"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"delta_target_2"</em></li>
+    <li>Add Seen Bypass Type: Fluidic Rift</li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "delta target 2"</li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is not the capital</li></ul></li></ul></li>
+    <li>Remember this as target <em>"delta_target_system_1"</em></li>
+    <li>Set star flag <em>"delta_target_system_1_system"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"undine_invasion_war_alphabeta"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"alpha_beta_target_1"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"alpha_beta_target_1"</em></li>
+    <li>Add Seen Bypass Type: Fluidic Rift</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"alpha_beta_target_2"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"alpha_beta_target_2"</em></li>
+    <li>Add Seen Bypass Type: Fluidic Rift</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"alpha_beta_target_3"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"alpha_beta_target_3"</em></li>
+    <li>Add Seen Bypass Type: Fluidic Rift</li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "alpha beta target 1"</li>
+      <li>Is Capital System: <strong>no</strong></li></ul></li>
+    <li>Remember this as target <em>"alphabeta_target_system_1"</em></li>
+    <li>Set star flag <em>"alphabeta_target_system_1_system"</em></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "alpha beta target 2"</li>
+      <li>Is Capital System: <strong>no</strong></li></ul></li>
+    <li>Remember this as target <em>"alphabeta_target_system_2"</em></li>
+    <li>Set star flag <em>"alphabeta_target_system_2_system"</em></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "alpha beta target 3"</li>
+      <li>Is Capital System: <strong>no</strong></li></ul></li>
+    <li>Remember this as target <em>"alphabeta_target_system_3"</em></li>
+    <li>Set star flag <em>"alphabeta_target_system_3_system"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"undine_invasion_war_all"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"alpha_beta_target_3"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"alpha_beta_target_3"</em></li>
+    <li>Add Seen Bypass Type: Fluidic Rift</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"gamma_target_1"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"gamma_target_1"</em></li>
+    <li>Add Seen Bypass Type: Fluidic Rift</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"delta_target_1"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"delta_target_1"</em></li>
+    <li>Add Seen Bypass Type: Fluidic Rift</li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"alpha_beta_target_1"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"alpha_beta_target_1"</em></li>
+    <li>Add Seen Bypass Type: Fluidic Rift</li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "alpha beta target 3"</li>
+      <li>Is Capital System: <strong>no</strong></li></ul></li>
+    <li>Remember this as target <em>"alphabeta_target_system_3"</em></li>
+    <li>Set star flag <em>"alphabeta_target_system_3_system"</em></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "alpha beta target 1"</li>
+      <li>Is Capital System: <strong>no</strong></li></ul></li>
+    <li>Remember this as target <em>"alphabeta_target_system_1"</em></li>
+    <li>Set star flag <em>"alphabeta_target_system_1_system"</em></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "delta target 1"</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Is not the capital</li>
+          <li>Is not the homeworld</li></ul></li></ul></li></ul></li>
+    <li>Remember this as target <em>"delta_target_system_1"</em></li>
+    <li>Set star flag <em>"delta_target_system_1_system"</em></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is owned by Target "gamma target 1"</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>Any System Planet:</strong><ul>
+          <li>Is not the capital</li>
+          <li>Has Carrier Flag: Founders Planet</li>
+          <li>Is not the homeworld</li></ul></li></ul></li></ul></li>
+    <li>Remember this as target <em>"gamma_target_system_1"</em></li>
+    <li>Set star flag <em>"gamma_target_system_1_system"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Rfits Opened.</li>
+<li>Rfits Opened.</li>
+<li>Rfits Opened.</li>
+<li>Rfits Opened.</li>
+</ol>
+
+<h2>Option 1 of 4: Rfits Opened.</h2>
+
+<p>Button text key: <code>STH_undine_story.72.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"undine_invasion_war_alphabeta"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Establish Communications: Event Target:BorgCollective</li>
+<li>Establish Communications: Event Target:Alpha Beta Target 1</li>
+<li>Establish Communications: Event Target:Alpha Beta Target 2</li>
+<li>Establish Communications: Event Target:Alpha Beta Target 3</li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"rift_system_1"</em> is set</li></ul></li>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Fluidic Gateway</li>
+    <li>Type: Fluidic Rift Gateway</li>
+    <li>Random Pos: <strong>yes</strong></li>
+    <li>+360 Orbit Angle</li>
+    <li><strong>Init Effect:</strong><ul>
+      <li>Set Megastructure Flag: Fluidic Rift</li>
+      <li><em>@root = true</em></li>
+      <li>Set Megastructure Flag: Rift Event Spawn</li>
+      <li>Remember this as target <em>"fluidic_rift_undine_home_1"</em></li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.73.html">STH_undine_story.73</a> after 4 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.73.html">System Captured</a> (<code>STH_undine_story.73</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fluidic_rift</code>, <code>rift_event_spawn</code></p>
+
+<h2>Option 2 of 4: Rfits Opened.</h2>
+
+<p>Button text key: <code>STH_undine_story.72.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"undine_invasion_war_delta"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Establish Communications: Event Target:BorgCollective</li>
+<li>Establish Communications: Event Target:Delta Target 1</li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"rift_system_1"</em> is set</li></ul></li>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Fluidic Gateway</li>
+    <li>Type: Fluidic Rift Gateway</li>
+    <li>Random Pos: <strong>yes</strong></li>
+    <li>+360 Orbit Angle</li>
+    <li><strong>Init Effect:</strong><ul>
+      <li>Set Megastructure Flag: Fluidic Rift</li>
+      <li><em>@root = true</em></li>
+      <li>Set Megastructure Flag: Rift Event Spawn</li>
+      <li>Remember this as target <em>"fluidic_rift_undine_home_1"</em></li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.74.html">STH_undine_story.74</a> after 4 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.74.html">System Captured</a> (<code>STH_undine_story.74</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fluidic_rift</code>, <code>rift_event_spawn</code></p>
+
+<h2>Option 3 of 4: Rfits Opened.</h2>
+
+<p>Button text key: <code>STH_undine_story.72.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"undine_invasion_war_gamma"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Establish Communications: Event Target:BorgCollective</li>
+<li>Establish Communications: Event Target:Gamma Target 1</li>
+<li>Establish Communications: Event Target:Gamma Target 2</li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"rift_system_1"</em> is set</li></ul></li>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Fluidic Gateway</li>
+    <li>Type: Fluidic Rift Gateway</li>
+    <li>Random Pos: <strong>yes</strong></li>
+    <li>+360 Orbit Angle</li>
+    <li><strong>Init Effect:</strong><ul>
+      <li>Set Megastructure Flag: Fluidic Rift</li>
+      <li><em>@root = true</em></li>
+      <li>Set Megastructure Flag: Rift Event Spawn</li>
+      <li>Remember this as target <em>"fluidic_rift_undine_home_1"</em></li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.75.html">STH_undine_story.75</a> after 4 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.75.html">System Captured</a> (<code>STH_undine_story.75</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fluidic_rift</code>, <code>rift_event_spawn</code></p>
+
+<h2>Option 4 of 4: Rfits Opened.</h2>
+
+<p>Button text key: <code>STH_undine_story.72.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"undine_invasion_war_all"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Establish Communications: Event Target:BorgCollective</li>
+<li>Establish Communications: Event Target:Gamma Target 1</li>
+<li>Establish Communications: Event Target:Delta Target 1</li>
+<li>Establish Communications: Event Target:Alpha Beta Target 1</li>
+<li>Establish Communications: Event Target:Alpha Beta Target 3</li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"rift_system_1"</em> is set</li></ul></li>
+  <li><strong>Spawn Megastructure:</strong><ul>
+    <li>Name: Fluidic Gateway</li>
+    <li>Type: Fluidic Rift Gateway</li>
+    <li>Random Pos: <strong>yes</strong></li>
+    <li>+360 Orbit Angle</li>
+    <li><strong>Init Effect:</strong><ul>
+      <li>Set Megastructure Flag: Fluidic Rift</li>
+      <li><em>@root = true</em></li>
+      <li>Set Megastructure Flag: Rift Event Spawn</li>
+      <li>Remember this as target <em>"fluidic_rift_undine_home_1"</em></li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.76.html">STH_undine_story.76</a> after 4 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.76.html">System Captured</a> (<code>STH_undine_story.76</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fluidic_rift</code>, <code>rift_event_spawn</code></p>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.73.html">System Captured</a> (<code>STH_undine_story.73</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.74.html">System Captured</a> (<code>STH_undine_story.74</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.75.html">System Captured</a> (<code>STH_undine_story.75</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.76.html">System Captured</a> (<code>STH_undine_story.76</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.72.html">The Rifts are open</a> (<code>STH_undine_story.72</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.72.html">The Rifts are open</a> (<code>STH_undine_story.72</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.73.html">System Captured</a> (<code>STH_undine_story.73</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.74.html">System Captured</a> (<code>STH_undine_story.74</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.75.html">System Captured</a> (<code>STH_undine_story.75</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.76.html">System Captured</a> (<code>STH_undine_story.76</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>alphabeta_target_system_1_system</code>, <code>alphabeta_target_system_2_system</code>, <code>alphabeta_target_system_3_system</code>, <code>delta_target_1_system</code>, <code>delta_target_system_1_system</code>, <code>fluidic_rift</code>, <code>gamma_target_system_1</code>, <code>gamma_target_system_1_system</code>, <code>gamma_target_system_2</code>, <code>rift_event_spawn</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Space Age - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl.1100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Space Age</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl.1100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl.html">Events &gt; preftl</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.1100">https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.1100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl</code> (faction: generic, category: misc, 111 events)</li>
+<li><strong>Title:</strong> The Space Age (text key <code>preftl.1100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_space_station</code> (<a href="https://www.stnewhorizons.org/pictures/space_station.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_situation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The alien civilization on [From.Capital.GetName] has finished construction of its first interplanetary vessel in orbit of their homeworld. For better or worse, these aliens are now ready to join the galactic community and must be counted among the galaxy's current spacefaring races.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The source -&gt; The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"fircon_1495_fired"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Establish Communications No Message: From</li>
+<li><strong>Establish Contact:</strong><ul>
+  <li>Who: From</li>
+  <li>Location: FROM.Capital Scope.Solar System</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>It was only a matter of time.</li>
+</ol>
+
+<h2>Option 1 of 1: It was only a matter of time.</h2>
+
+<p>Button text key: <code>preftl.1100.a</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>FROM:</strong><ul>
+    <li><strong>The capital planet:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li>Has Observation Outpost: <strong>yes</strong></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Observation Outpost:</strong><ul>
+          <li>Dismantle: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl.180.html">preftl.180</a> after 1 days</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl.1099.html"><code>preftl.1099</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl.180.html">[From.GetName]</a> (<code>preftl.180</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 30 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/preftl.0.html"><code>preftl.0</code></a>; this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/preftl.0.html"><code>preftl.0</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl.1099.html"><code>preftl.1099</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/preftl.1100.html">The Space Age</a> (<code>preftl.1100</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

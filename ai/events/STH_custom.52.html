@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_custom.52 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_custom.52.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_custom.52</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_custom.52</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-custom.html">Events &gt; STH_custom</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_custom&amp;selectedEvent=STH_custom.52">https://www.stnewhorizons.org/events.html?namespace=STH_custom&amp;selectedEvent=STH_custom.52</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_custom</code> (faction: generic, category: misc, 3 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_custom_onaction_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a normal country</li>
+<li><strong>Any one of:</strong><ul>
+  <li>Last Increased Tech: Warp-Age Weaponry Design Breakthrough</li>
+  <li>Last Increased Tech: Antiproton Weaponry Breakthrough</li>
+  <li>Last Increased Tech: Advanced Plasma Explosive Weaponry</li>
+  <li>Last Increased Tech: Phase Interlocker Customisation</li>
+  <li>Last Increased Tech: Modular Cybernetic Limbs</li>
+  <li>Last Increased Tech: Shielded Thoracic Assembly</li>
+  <li>Last Increased Tech: Light Cruiser Advanced Prototype</li>
+  <li>Last Increased Tech: Long-Range Explorer Advanced Prototype</li>
+  <li>Last Increased Tech: Multi-Mission Cruiser Advanced Prototype</li>
+  <li>Last Increased Tech: Ares Project</li>
+  <li>Last Increased Tech: Advanced Cruiser Prototype</li>
+  <li>Last Increased Tech: Advanced Exploration Cruiser Prototype</li>
+  <li>Last Increased Tech: Advanced Heavy Escort Prototype</li>
+  <li>Last Increased Tech: Holodeck</li>
+  <li>Last Increased Tech: Advanced Interceptor Prototype</li>
+  <li>Last Increased Tech: Advanced Warbird Prototype</li>
+  <li>Last Increased Tech: Advanced Starbird Prototype</li>
+  <li>Last Increased Tech: The D'Deridex Project</li>
+  <li>Last Increased Tech: The D5 Project</li>
+  <li>Last Increased Tech: Advanced Raider Prototype</li>
+  <li>Last Increased Tech: Advanced Battlecruiser Prototype</li>
+  <li>Last Increased Tech: Advanced Warship Prototype</li>
+  <li>Last Increased Tech: Advanced Photon Warhead Technology</li>
+  <li>Last Increased Tech: Quantum Torpedo</li>
+  <li>Last Increased Tech: Advanced Polaron Warhead Technology</li>
+  <li>Last Increased Tech: Polaron Weaponry Breakthrough</li>
+  <li>Last Increased Tech: Tetryonic Weaponry Breakthrough</li>
+  <li>Last Increased Tech: Phaser Weaponry Breakthrough</li>
+  <li>Last Increased Tech: Disruptor Weaponry Breakthrough</li>
+  <li>Last Increased Tech: Plasma Weaponry Breakthrough</li>
+  <li>Last Increased Tech: Warp-Age Weapon Miniaturisation</li>
+  <li>Last Increased Tech: Warp-Age Weapon Research and Design</li>
+  <li>Last Increased Tech: Starship Class Specialisation Program</li>
+  <li>Last Increased Tech: Next-Level Cruiser Prototype</li>
+  <li>Last Increased Tech: Next-Level Battlecruiser Prototype</li>
+  <li>Last Increased Tech: Next-Level Battleship Prototype</li>
+  <li>Last Increased Tech: Next-Level Heavy Raider Prototype</li>
+  <li>Last Increased Tech: Warp Engine Technology Breakthrough</li>
+  <li>Last Increased Tech: Shield Technology Breakthrough</li>
+  <li>Last Increased Tech: Breakthrough in Advanced Materials</li>
+  <li>Last Increased Tech: Breakthrough in Propulsion Design</li>
+  <li>Last Increased Tech: Transorbital Fighter Craft</li>
+  <li>Last Increased Tech: Miniaturised Warp Core</li>
+  <li>Last Increased Tech: Deep-Space Ready Fighter Craft</li>
+  <li>Last Increased Tech: Dedicated Fighter Wing</li>
+  <li>Last Increased Tech: Advanced Warhead Technologies</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"sth_custom_three_month_tech_check_done"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remove country flag <em>"sth_custom_three_month_tech_check_done"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_custom.51.html">STH_custom.51</a></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_tech_increased</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_custom.51.html"><code>STH_custom.51</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_custom.50.html"><code>STH_custom.50</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_custom.50.html"><code>STH_custom.50</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_custom.51.html"><code>STH_custom.51</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_custom.52.html"><code>STH_custom.52</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

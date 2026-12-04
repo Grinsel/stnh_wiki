@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Mycelial Network - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.804.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Mycelial Network</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.804</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.804">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.804</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> The Mycelial Network (text key <code>STH_federation_story.804.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:spore_drive_ship_tardigrade</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ussGlenn</code> (<a href="https://www.stnewhorizons.org/pictures/ussGlenn.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>After hours searching the [From.Fleet.GetName], the away team have identified the source of the catastrophe. Logs show that the [From.Fleet.GetName] hit a Hawking radiation firewall when exiting the mycelial plane, causing the drive to spin out and cause extreme helical torsion.</p>
+
+<p>It should be possible to account for similar situations in future on the [spore_drive_ship_no_tardigrade.GetName] with alterations to the ship's sensor suite.</p>
+
+<p>More interesting however, is the discovery onboard the [From.Fleet.GetName] of an alien creature similar in appearance to a giant tardigrade. The creature survived the incident, and appears to be an integral component in the ship's Spore Drive assembly, providing navigational data when hooked up to a custom build apparatus.</p>
+
+<p>Why this creature was not reported to Starfleet is unknown, however it has since been relocated to the [spore_drive_ship_no_tardigrade.GetName] to provide a similar function.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "spore drive ship no tardigrade" exists</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>After hours searching the [From.Fleet.GetName], the away team have identified the source of the catastrophe. Logs show that the [From.Fleet.GetName] hit a Hawking radiation firewall when exiting the mycelial plane, causing the drive to spin out and cause extreme helical torsion.</p>
+
+<p>It should be possible to account for similar situations in future on the mothballed USS Crossfield with alterations to the ship's sensor suite, though the vessel would require extensive repairs to be operational.</p>
+
+<p>More interesting however, is the discovery onboard the [From.Fleet.GetName] of an alien creature similar in appearance to a giant tardigrade. The creature survived the incident, and appears to be an integral component in the ship's Spore Drive assembly, providing navigational data when hooked up to a custom build apparatus.</p>
+
+<p>Why this creature was not reported to Starfleet is unknown, however it can be relocated to the USS Crossfield to provide a similar function.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Target "spore drive ship no tardigrade" exists</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Utilise the tardigrade aboard the [spore_drive_ship_no_tardigrade.GetName].</li>
+<li>Refit the USS Crossfield.</li>
+<li>Abandon the project.</li>
+</ol>
+
+<h2>Option 1 of 3: Utilise the tardigrade aboard the [spore_drive_ship_no_tardigrade.GetName].</h2>
+
+<p>Button text key: <code>STH_federation_story.804.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Target "spore drive ship no tardigrade" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "spore drive ship no tardigrade" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Small Scaling Research Reward:</strong><ul>
+  <li>Research Type: Engineering Research</li></ul></li>
+<li><strong>Small Scaling Research Reward:</strong><ul>
+  <li>Research Type: Society Research</li></ul></li>
+<li><strong>Small Scaling Research Reward:</strong><ul>
+  <li>Research Type: Physics Research</li></ul></li>
+<li><strong>Target "spore drive ship tardigrade":</strong><ul>
+  <li>Destroy Ship: This</li></ul></li>
+<li><strong>Target "spore drive ship no tardigrade":</strong><ul>
+  <li>Apply modifier <strong>"Spore Drive Navigator"</strong> for -1 days</li>
+  <li>Set ship flag <em>"sh_spore_drive_navigator_tested"</em></li>
+  <li>Remove ship flag <em>"spore_drive_ship_no_tardigrade"</em></li></ul></li>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship flag <em>"spore_drive_ship_no_tardigrade"</em> is set</li></ul></li>
+  <li>Remove ship flag <em>"spore_drive_ship_no_tardigrade"</em></li>
+  <li>Set ship flag <em>"spore_drive_ship_no_tardigrade"</em></li>
+  <li>Set ship flag <em>"hero_ship"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>hero_ship</code>, <code>sh_spore_drive_navigator_tested</code>, <code>spore_drive_ship_no_tardigrade</code></p>
+
+<h2>Option 2 of 3: Refit the USS Crossfield.</h2>
+
+<p>Button text key: <code>STH_federation_story.804.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "spore drive ship no tardigrade" exists</li>
+<li>Has Minerals: Amount: at least 500</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "spore drive ship no tardigrade" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Fixed Minerals Cost: <strong>yes</strong></li>
+<li><strong>Small Scaling Research Reward:</strong><ul>
+  <li>Research Type: Engineering Research</li></ul></li>
+<li><strong>Small Scaling Research Reward:</strong><ul>
+  <li>Research Type: Society Research</li></ul></li>
+<li><strong>Small Scaling Research Reward:</strong><ul>
+  <li>Research Type: Physics Research</li></ul></li>
+<li><strong>Target "spore drive ship tardigrade":</strong><ul>
+  <li>Destroy Ship: This</li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: NAME Crossfield</li>
+  <li><strong>Settings:</strong><ul>
+    <li>Can Change Composition: <strong>no</strong></li>
+    <li>Can Change Leader: <strong>yes</strong></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: ROOT</li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name: NAME Crossfield</li>
+      <li>Design: Crossfield</li>
+      <li>Graphical Culture: In Federation</li>
+      <li>Prefix: <strong>no</strong></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set ship flag <em>"USS_crossfield"</em></li>
+        <li>Set ship flag <em>"sh_spore_drive_navigator_tested"</em></li>
+        <li>Apply modifier <strong>"Hero Vessel"</strong> for -1 days</li>
+        <li>Set Ship Registry: <strong>no</strong></li>
+        <li>Apply modifier <strong>"Spore Drive Navigator"</strong> for -1 days</li></ul></li></ul></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> root.capital_scope</li>
+      <li>+5 Distance</li>
+      <li>+0 Angle</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sh_spore_drive_navigator_tested</code>, <code>USS_crossfield</code></p>
+
+<h2>Option 3 of 3: Abandon the project.</h2>
+
+<p>Button text key: <code>STH_federation_story.804.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "spore drive ship no tardigrade" exists</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Target "spore drive ship no tardigrade" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Fixed Minerals Cost: <strong>yes</strong></li>
+<li><strong>Small Scaling Research Reward:</strong><ul>
+  <li>Research Type: Engineering Research</li></ul></li>
+<li><strong>Small Scaling Research Reward:</strong><ul>
+  <li>Research Type: Society Research</li></ul></li>
+<li><strong>Small Scaling Research Reward:</strong><ul>
+  <li>Research Type: Physics Research</li></ul></li>
+<li><strong>Target "spore drive ship tardigrade":</strong><ul>
+  <li>Destroy Ship: This</li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Clear Global Event Target: Spore Drive Ship No Tardigrade</li>
+<li>Clear Global Event Target: Spore Drive Ship Tardigrade</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_control.1.html">STH_control.1</a> after 400 days (random delay up to 60 days)</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.803.html">The Mycelial Network</a> (<code>STH_federation_story.803</code>) - via option 1 "Send the away team."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_control.1.html">Breakthrough in AI Tech</a> (<code>STH_control.1</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 9 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_control.0.html"><code>STH_control.0</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_control.0.html"><code>STH_control.0</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_control.1.html">Breakthrough in AI Tech</a> (<code>STH_control.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_control.2.html"><code>STH_control.2</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_control.20.html">Control Program</a> (<code>STH_control.20</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_control.5.html"><code>STH_control.5</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_control.6.html">Trouble at Research Base</a> (<code>STH_control.6</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.804.html">The Mycelial Network</a> (<code>STH_federation_story.804</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.805.html">The Mycelial Network</a> (<code>STH_federation_story.805</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.803.html">The Mycelial Network</a> (<code>STH_federation_story.803</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>hero_ship</code>, <code>sh_spore_drive_navigator_tested</code>, <code>spore_drive_ship_no_tardigrade</code>, <code>USS_crossfield</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

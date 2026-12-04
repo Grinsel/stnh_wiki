@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>V'Ger departs the Sol System - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3013.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>V'Ger departs the Sol System</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.3013</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.3013">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.3013</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> V'Ger departs the Sol System (text key <code>STH_federation_story.3013.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_vgerprobe6</code> (<a href="https://www.stnewhorizons.org/pictures/vger_probe5.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Apparently satisfied with the words from its visitors, the V'Ger probe promptly beamed the crew back to their ship and turns intent on departing the system in search of more knowledge.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "vger probe fleet":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3014.html">STH_federation_story.3014</a> after 7 days</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Earth is safe.</li>
+</ol>
+
+<h2>Option 1 of 1: Earth is safe.</h2>
+
+<p>Button text key: <code>STH_federation_story.3013.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"vger_probe_crisis_resolved_peacefully"</em></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"vger_scientist"</em> is set</li></ul></li>
+  <li>+100 Add Experience</li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"vger_leader"</em> is set</li></ul></li>
+  <li>+500 Add Experience</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>vger_probe_crisis_resolved_peacefully</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3011.html">The avatar of V'Ger</a> (<code>STH_federation_story.3011</code>) - via option 4 "Attempt to convince V'Ger that the quest for knowledge is never complete."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3014.html"><code>STH_federation_story.3014</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 33 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.html"><code>STH_federation_story.2000</code></a>; this event is at depth 9.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.html"><code>STH_federation_story.2000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3000.html"><code>STH_federation_story.3000</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3001.html">Mysterious Vessel Detected</a> (<code>STH_federation_story.3001</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3003.html"><code>STH_federation_story.3003</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3005.html"><code>STH_federation_story.3005</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3007.html">We have rendezvoused with V'Ger</a> (<code>STH_federation_story.3007</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3008.html">Docked with V'Ger</a> (<code>STH_federation_story.3008</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3010.html">Into the belly of the beast</a> (<code>STH_federation_story.3010</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3011.html">The avatar of V'Ger</a> (<code>STH_federation_story.3011</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3013.html">V'Ger departs the Sol System</a> (<code>STH_federation_story.3013</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>vger_probe_crisis_resolved_peacefully</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Abduction Successful - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/observation.1002.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Abduction Successful</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>observation.1002</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/observation.html">Events &gt; observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.1002">https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.1002</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>observation</code> (faction: generic, category: misc, 105 events)</li>
+<li><strong>Title:</strong> Abduction Successful (text key <code>observation.1002.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:pre_ftl_country</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_society_research</code> (<a href="https://www.stnewhorizons.org/pictures/society_research.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>observation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our agents have successfully abducted the [owner.GetPreFTLLower] scientist from [pre_ftl_country.GetName]! One of our ground shuttles intercepted [abducted_scientist.GetHisHer] motorcar as [abducted_scientist.GetHeShe] was returning home from work late at night, and disabled it with an EMP blast.</p>
+
+<p>The scientist was temporarily paralyzed and brought into the shuttle, while the memories of [abducted_scientist.GetHisHer] bodyguard detail were wiped. We are confident in our ability to "convince" the good scientist to work for us.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>FROMFROMFROM:</strong><ul>
+  <li>Remove Situation Flag: Has Ongoing Observation Event Chain</li>
+  <li><strong>The owner:</strong><ul>
+    <li>Remember this as target <em>"pre_ftl_country"</em></li>
+    <li><strong>The capital planet:</strong><ul>
+      <li>Remember this as target <em>"pre_ftl_planet"</em></li></ul></li>
+    <li><strong>The capital planet -&gt; Observation Outpost:</strong><ul>
+      <li>Set Event Locked: <strong>no</strong></li></ul></li></ul></li></ul></li>
+<li><code>event_target:abducted_scientist = true</code></li>
+<li><em>@event_target = true</em></li>
+<li><strong>Pre Ftl Country:</strong><ul>
+  <li>Remember this as target <em>"abducted_scientist"</em></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Remember this as target <em>"observation_post_owner"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<p><strong>Tooltip:</strong> <em>Gain a Level 6 [pre_ftl_country.GetSpeciesName] Scientist with the Spark of Genius trait.</em> (key <code>observation.1002.tt</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Clone a leader:</strong><ul>
+    <li><strong>Target:</strong> event_target:abducted_scientist</li>
+    <li>Class: Scientist</li></ul></li>
+  <li><strong>Observation Breach Effect:</strong><ul>
+    <li>RESOLUTION: Non-Interference Act</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Clear Global Event Target: Abducted Scientist</li>
+  <li><em>@event_target = true</em></li>
+  <li><code>pre_ftl_country = true</code></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

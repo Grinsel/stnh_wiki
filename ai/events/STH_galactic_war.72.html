@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Covert team fails in its mission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.72.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Covert team fails in its mission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_war.72</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.html">Events &gt; STH_galactic_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.72">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&amp;selectedEvent=STH_galactic_war.72</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_war</code> (faction: generic, category: war, 103 events)</li>
+<li><strong>Title:</strong> Covert team fails in its mission (text key <code>STH_galactic_war.72.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingonLeadership3</code> (<a href="https://www.stnewhorizons.org/pictures/klingonLeadership3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>News back from Q'onoS is not good, our teams attempted to infiltrate the Order of the Bat'leth ceremony within the halls of the Klingon high chambers however they were caught and arrested by a team of security agents from the Klingon Defence Force led by [klingon_cardassian_leader_01.GetName].</p>
+
+<p>After several hours negotiations our team have been returned to us alive, but our credibility has been severely damaged.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Global flag <em>"galactic_war_YES"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"klingon_cardassian_failed_expose"</em></li>
+<li>Set country flag <em>"event_target:klingon_cardassian_failed_expose"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.73.html">STH_galactic_war.73</a> after 1 days</li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"klingon_cardassian_leader_01"</em> is set</li></ul></li>
+    <li><strong>The species:</strong><ul>
+      <li>Remember this as target <em>"replacedSpecies"</em></li></ul></li>
+    <li>Change Species: Event Target:FounderSpecies</li>
+    <li>Change Leader Portrait: Event Target:ReplacedSpecies</li>
+    <li>Set leader flag <em>"changeling_infiltrator_for:@Root"</em></li>
+    <li>Set leader flag <em>"changeling_infiltrator"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "klingon cardassian failed expose"</li>
+  <li><strong>Add Trust:</strong><ul>
+    <li><code>amount = -50</code></li>
+    <li>Who: Event Target:Klingon Cardassian Failed Expose</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.65.html">Concerning news from Q'onoS</a> (<code>STH_galactic_war.65</code>) - via option 2 "Approve the mission."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.73.html">Undercover team captured</a> (<code>STH_galactic_war.73</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 23.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.html"><code>STH_dominion_story.323</code></a></li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.html">Passage through the wormhole granted</a> (<code>STH_dominion_story.305</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.html">A Time to Stand</a> (<code>STH_dominion_story.306</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.html">Tal Shiar Report</a> (<code>STH_dominion_story.230</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.244.html">Jem'Hadar Ambushed Defeated</a> (<code>STH_dominion_story.244</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.224.html">Contact from the Cardassian Union</a> (<code>STH_dominion_story.224</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.225.html">Contact from The Dominion</a> (<code>STH_dominion_story.225</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.502.html">[Root.Capital.GetName] Will Rise Again</a> (<code>STH_cardassian_story.502</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.501.html">[From.GetName] Interests</a> (<code>STH_cardassian_story.501</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.500.html">[Root.Capital.GetName] Will Rise Again</a> (<code>STH_cardassian_story.500</code>)</li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/STH_cardassian_story.0.html"><code>STH_cardassian_story.0</code></a></li>
+<li>depth 20: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.67.html">Changeling uncovered in our ranks!</a> (<code>STH_galactic_war.67</code>)</li>
+<li>depth 21: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.66.html">Changeling Presence Revealed</a> (<code>STH_galactic_war.66</code>)</li>
+<li>depth 22: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.65.html">Concerning news from Q'onoS</a> (<code>STH_galactic_war.65</code>)</li>
+<li>depth 23: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.72.html">Covert team fails in its mission</a> (<code>STH_galactic_war.72</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>changeling_infiltrator</code>, <code>changeling_infiltrator_for:@Root</code>, <code>event_target:klingon_cardassian_failed_expose</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

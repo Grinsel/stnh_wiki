@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Message from the Klingons - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.325.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Message from the Klingons</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.325</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.325">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.325</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> Message from the Klingons (text key <code>STH_dominion_story.325.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings [Root.GetName] allies, great songs will be sung of the upcoming battles that we shall face as friends and the halls of Sto-vo-kor will be ready to celebrate the honoured dead.</p>
+
+<p>The changelings will wish they never set foot in the Alpha Quadrant!</p>
+
+<p>To War, for today is a good day to die.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+  <li>Remember this globally as target <em>"planet_bajor"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader flag <em>"martokLeader"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Legendary Leader</li>
+      <li>Species: Event Target:KlingonSpecies</li>
+      <li>Name: Martok</li>
+      <li>Gender: Male</li>
+      <li>+37 Set Age</li>
+      <li>+4 Skill</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Fleet Logistician</li>
+        <li>Trait: Security Chief</li>
+        <li>Trait: House of Martok</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Recruitable: <strong>yes</strong></li>
+        <li>Set leader flag <em>"martokLeader"</em></li>
+        <li>Kdf Hero Recruit Message: <strong>yes</strong></li>
+        <li>Change Leader Portrait: CharMartok</li>
+        <li>Set leader flag <em>"leader_klingon_house_martok"</em></li>
+        <li>Set leader flag <em>"leader_klingon_house_selected"</em></li>
+        <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+        <li><strong>Change Leader Birthday:</strong><ul>
+          <li>BIRTHDAY: 2297</li></ul></li></ul></li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li>Remember this as target <em>"martok_leader"</em></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader flag <em>"gowronLeader"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Legendary Leader</li>
+      <li>Species: Event Target:KlingonSpecies</li>
+      <li>Name: Gowron</li>
+      <li>Gender: Male</li>
+      <li>+35 Set Age</li>
+      <li>+4 Skill</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Glory Seeker</li>
+        <li>Trait: House of Gowron</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Recruitable: <strong>yes</strong></li>
+        <li>Set leader flag <em>"gowronLeader"</em></li>
+        <li>Kdf Hero Recruit Message: <strong>yes</strong></li>
+        <li>Set leader flag <em>"leader_klingon_house_gowron"</em></li>
+        <li>Set leader flag <em>"leader_klingon_house_selected"</em></li>
+        <li>Change Leader Portrait: CharGowron</li>
+        <li>Set leader flag <em>"stnh_hero_leader"</em></li>
+        <li><strong>Change Leader Birthday:</strong><ul>
+          <li>BIRTHDAY: 2300</li></ul></li></ul></li></ul></li>
+    <li><strong>The newly created leader:</strong><ul>
+      <li>Remember this as target <em>"gowronLeader"</em></li></ul></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+    <li><strong>Weights:</strong><ul>
+      <li><code>base = 1</code></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 10</code></li>
+        <li>Has Total Skill: more than 4</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 4</code></li>
+        <li>Has Total Skill: more than 3</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 20</code></li>
+        <li>Is Hero: <strong>yes</strong></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 100</code></li>
+        <li>Leader flag <em>"martokLeader"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 100</code></li>
+        <li>Leader flag <em>"gowronLeader"</em> is set</li></ul></li></ul></li>
+    <li>Remember this as target <em>"selected_leader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Red Alert.</li>
+</ol>
+
+<h2>Option 1 of 1: Red Alert.</h2>
+
+<p>Button text key: <code>STH_dominion_story.325.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply opinion modifier <em>"opinion_aided_us_in_battle"</em> towards Target "klingon empire"</li>
+<li><strong>Target "klingon empire":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_aided_us_in_battle"</em> towards Target "united federation of planets"</li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Orbital Cannon</strong></li>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Great House Starbase</strong></li></ul></li></ul></li>
+    <li>Assign leader: Target "martok leader"</li>
+    <li>Set Location: Event Target:Planet Bajor</li>
+    <li>Set fleet flag <em>"klingons_to_bajor"</em></li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Orbital Cannon</strong></li>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Great House Starbase</strong></li></ul></li></ul></li>
+    <li>Set Location: Event Target:Planet Bajor</li>
+    <li>Set fleet flag <em>"klingons_to_bajor"</em></li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Orbital Cannon</strong></li>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Great House Starbase</strong></li></ul></li></ul></li>
+    <li>Set Location: Event Target:Planet Bajor</li>
+    <li>Set fleet flag <em>"klingons_to_bajor"</em></li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Orbital Cannon</strong></li>
+        <li>Ship size is <strong>Deep Space Station</strong></li>
+        <li>Ship size is <strong>Great House Starbase</strong></li></ul></li></ul></li>
+    <li>Set Location: Event Target:Planet Bajor</li>
+    <li>Set fleet flag <em>"klingons_to_bajor"</em></li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Fleet flag <em>"klingons_to_bajor"</em> is set</li>
+      <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>60:</strong></li>
+      <li><strong>40:</strong><ul>
+        <li><strong>Auto Move To Planet:</strong><ul>
+          <li><strong>Target:</strong> event_target:planet_bajor</li>
+          <li>Clear Auto Move On Arrival: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"the_dominion"</em> is set</li></ul></li>
+    <li><strong>For every owned fleet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Fleet flag <em>"dominion_invasion_fleet"</em> is set</li></ul></li>
+      <li>Set Home Base: Event Target:Dominion War Home Base</li>
+      <li><strong>Auto Move To Planet:</strong><ul>
+        <li><strong>Target:</strong> event_target:planet_bajor</li>
+        <li>Clear Auto Move On Arrival: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingons_to_bajor</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.309.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.309</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 12.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.12.html">The Tomed Incident</a> (<code>STH_tomed.12</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_utility_events.100.html"><code>STH_utility_events.100</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.html"><code>STH_dominion_story.323</code></a></li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.308</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.309.html">A Sacrifice of Angels</a> (<code>STH_dominion_story.309</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.325.html">Message from the Klingons</a> (<code>STH_dominion_story.325</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>gowronLeader</code>, <code>klingons_to_bajor</code>, <code>leader_klingon_house_gowron</code>, <code>leader_klingon_house_martok</code>, <code>leader_klingon_house_selected</code>, <code>martokLeader</code>, <code>stnh_hero_leader</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Diplomatic Incident - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1113.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Diplomatic Incident</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_flavour.1113</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.html">Events &gt; STH_dominion_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.1113">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&amp;selectedEvent=STH_dominion_flavour.1113</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_flavour</code> (faction: dominion, category: misc, 120 events)</li>
+<li><strong>Title:</strong> Diplomatic Incident (text key <code>STH_dominion_flavour.1113.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_buildingDestroyed</code> (<a href="https://www.stnewhorizons.org/pictures/buildingDestroyed.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[recent_country_dom_envoy_event.GetRulerTitle] [recent_country_dom_envoy_event.GetRulerName] we have alarming news, one of our most trusted diplomatic envoys has apparently gone rogue and detonated a bomb on the planet [dom_envoy_target_country.capital_scope.GetName]. It is unclear what [changling_envoy.GetName] was doing within [dom_envoy_target_country.GetName] territory but preliminary investigations show that they were using our diplomatic credentials and claiming to represent our interests.</p>
+
+<p>It is unclear just how much damage was caused by the explosion and [changling_envoy.GetName] has not been seen since, so we can only presume they were killed in the explosion. This could serious harm our relationship with [dom_envoy_target_country.GetName].</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"dom_envoy_target_country"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"dom_envoy_target_country"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"recent_country_dom_envoy_event"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"recent_country_dom_envoy_event"</em></li>
+  <li><strong>Pick a random envoy:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"changling_envoy"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"changling_envoy"</em></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>We should apologise immediately.</li>
+<li>We deny any involvement.</li>
+<li>Open an investigation now.</li>
+</ol>
+
+<h2>Option 1 of 3: We should apologise immediately.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.1113.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"dom_envoy_target_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1114.html">STH_dominion_flavour.1114</a></li>
+  <li>Set country flag <em>"STH_dominion_flavour.1113_apologise"</em> (5 days)</li>
+  <li>Apply opinion modifier <em>"opinion_concerned"</em> towards Target "recent country dom envoy event"</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1114.html">Diplomatic Incident</a> (<code>STH_dominion_flavour.1114</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_dominion_flavour.1113_apologise</code></p>
+
+<h2>Option 2 of 3: We deny any involvement.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.1113.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"dom_envoy_target_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1114.html">STH_dominion_flavour.1114</a></li>
+  <li>Set country flag <em>"STH_dominion_flavour.1113_deny"</em> (5 days)</li>
+  <li>Apply opinion modifier <em>"opinion_outraged"</em> towards Target "recent country dom envoy event"</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1114.html">Diplomatic Incident</a> (<code>STH_dominion_flavour.1114</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_dominion_flavour.1113_deny</code></p>
+
+<h2>Option 3 of 3: Open an investigation now.</h2>
+
+<p>Button text key: <code>STH_dominion_flavour.1113.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Influence: Amount: at least 300</li>
+  <li><strong>Any one of:</strong><ul>
+    <li>Has policy: <em>"counter_espionage_1"</em></li>
+    <li>Has policy: <em>"counter_espionage_2"</em></li>
+    <li>Has policy: <em>"counter_espionage_3"</em></li>
+    <li>Has policy: <em>"tal_shiar_espionage_1"</em></li>
+    <li>Has policy: <em>"tal_shiar_espionage_2"</em></li>
+    <li>Has policy: <em>"tal_shiar_espionage_3"</em></li>
+    <li>Has policy: <em>"obsidian_espionage_1"</em></li>
+    <li>Has policy: <em>"obsidian_espionage_2"</em></li>
+    <li>Has policy: <em>"obsidian_espionage_3"</em></li>
+    <li>Has policy: <em>"ufp_espionage_1"</em></li>
+    <li>Has policy: <em>"ufp_espionage_2"</em></li>
+    <li>Has policy: <em>"fed_section_31_policy"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Influence Cost: <strong>yes</strong></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"dom_envoy_target_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1114.html">STH_dominion_flavour.1114</a></li>
+  <li>Set country flag <em>"STH_dominion_flavour.1113_investigate"</em> (5 days)</li>
+  <li>Apply opinion modifier <em>"assassination_forgiven"</em> towards Target "recent country dom envoy event"</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Counter Espionage 1: <strong>yes</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong></li>
+    <li><strong>30:</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Counter Espionage 2: <strong>yes</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong></li>
+    <li><strong>50:</strong></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has Counter Espionage 3: <strong>yes</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>30:</strong></li>
+    <li><strong>70:</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1114.html">Diplomatic Incident</a> (<code>STH_dominion_flavour.1114</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_dominion_flavour.1113_investigate</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1112.html"><code>STH_dominion_flavour.1112</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1114.html">Diplomatic Incident</a> (<code>STH_dominion_flavour.1114</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 14.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.550.html"><code>STH_onaction.550</code></a></li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.html">The Great Link</a> (<code>STH_dominion_flavour.1001</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1111.html">Replace an Envoy</a> (<code>STH_dominion_flavour.1111</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1112.html"><code>STH_dominion_flavour.1112</code></a></li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1113.html">Diplomatic Incident</a> (<code>STH_dominion_flavour.1113</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>STH_dominion_flavour.1113_apologise</code>, <code>STH_dominion_flavour.1113_deny</code>, <code>STH_dominion_flavour.1113_investigate</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

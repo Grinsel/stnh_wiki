@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Insulting [envoy_source.GetAdj] Envoy - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/envoy_events.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Insulting [envoy_source.GetAdj] Envoy</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>envoy_events.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/envoy-events.html">Events &gt; envoy_events</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.1">https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>envoy_events</code> (faction: generic, category: misc, 21 events)</li>
+<li><strong>Title:</strong> Insulting [envoy_source.GetAdj] Envoy (text key <code>envoy_events.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_assembly_fight</code> (<a href="https://www.stnewhorizons.org/pictures/assembly_fight.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>envoy_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>It appears that a mischievous third party was able to hack into the translation software of the [envoy_source.GetAdj] envoy to [Root.Capital.GetName], [event_envoy.GetName], so that instead of uttering magnanimous platitudes, [event_envoy.GetSheHe] began spewing vicious insults that left none unscathed. The malfunction in [event_envoy.GetHerHis] equipment was duly uncovered, but not before [Root.GetRulerTitle] [Root.GetRulerName] was declared to be a "vile [ruler_species.GetNameInsult]" - a grave insult which surely calls for a response.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country type is <strong>Fail text</strong></li>
+<li>Is not an Assimilator</li>
+<li>Is Infester: <strong>no</strong></li>
+<li><strong>For any relation where:</strong><ul>
+  <li>Is Improving Relations With: Root</li>
+  <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+  <li><strong>Not:</strong> Is the same species as The root scope</li>
+  <li><strong>Not:</strong> Is the same species as The root scope -&gt; Ruler</li>
+  <li><strong>For any envoy where:</strong><ul>
+    <li><strong>Has Envoy Task:</strong><ul>
+      <li>Task: Improve Relations</li>
+      <li><strong>Target:</strong> root</li></ul></li>
+    <li><strong>Not:</strong> Is the same species as The root scope</li>
+    <li><strong>Not:</strong> Is the same species as The root scope -&gt; Ruler</li></ul></li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"recent_envoy_event"</em> (5400 days)</li>
+<li><strong>Random Relation:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Improving Relations With: Root</li>
+    <li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+    <li><strong>Not:</strong> Is the same species as The root scope</li>
+    <li><strong>Not:</strong> Is the same species as The root scope -&gt; Ruler</li>
+    <li><strong>For any envoy where:</strong><ul>
+      <li><strong>Has Envoy Task:</strong><ul>
+        <li>Task: Improve Relations</li>
+        <li><strong>Target:</strong> root</li></ul></li>
+      <li><strong>Not:</strong> Is the same species as The root scope</li>
+      <li><strong>Not:</strong> Is the same species as The root scope -&gt; Ruler</li></ul></li></ul></li>
+  <li>Set country flag <em>"recent_envoy_event"</em> (5400 days)</li>
+  <li>Remember this as target <em>"envoy_source"</em></li>
+  <li><strong>Pick a random envoy:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Has Envoy Task:</strong><ul>
+        <li>Task: Improve Relations</li>
+        <li><strong>Target:</strong> root</li></ul></li>
+      <li><strong>Not:</strong> Is the same species as The root scope</li>
+      <li><strong>Not:</strong> Is the same species as The root scope -&gt; Ruler</li></ul></li>
+    <li>Remember this as target <em>"event_envoy"</em></li></ul></li></ul></li>
+<li><strong>Ruler -&gt; The species:</strong><ul>
+  <li>Remember this as target <em>"ruler_species"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>How rude.</li>
+<li>Well, that was funny!</li>
+</ol>
+
+<h2>Option 1 of 2: How rude.</h2>
+
+<p>Button text key: <code>envoy_events.1.A</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Small Fixed Influence Reward: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"envoy_insult_taken"</em></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>Less likely (x0.25)</strong> if<ul>
+  <li>Has Defensive Pact: Event Target:Envoy Source OR Is In Federation With: Event Target:Envoy Source</li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li><strong>Opinion Level:</strong><ul>
+    <li>Who: Event Target:Envoy Source</li>
+    <li>Level: at least good</li></ul></li></ul></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>Opinion Level:</strong><ul>
+    <li>Who: Event Target:Envoy Source</li>
+    <li>Level: at most poor</li></ul></li></ul></li>
+<li><strong>More likely (x2)</strong> if Is Rival: Event Target:Envoy Source</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>envoy_insult_taken</code></p>
+
+<h2>Option 2 of 2: Well, that was funny!</h2>
+
+<p>Button text key: <code>envoy_events.1.B</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply modifier <strong>"Xeno Comedy"</strong> for 3600 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"envoy_insult_laughed_at"</em></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>envoy_insult_laughed_at</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "envoy source":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/envoy_events.2.html">envoy_events.2</a></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.2.html">Translation Software Malfunction</a> (<code>envoy_events.2</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.1.html">Insulting [envoy_source.GetAdj] Envoy</a> (<code>envoy_events.1</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.1.html">Insulting [envoy_source.GetAdj] Envoy</a> (<code>envoy_events.1</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.2.html">Translation Software Malfunction</a> (<code>envoy_events.2</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>envoy_insult_laughed_at</code>, <code>envoy_insult_taken</code>, <code>recent_envoy_event</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

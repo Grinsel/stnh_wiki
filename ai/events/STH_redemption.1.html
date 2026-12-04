@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_redemption.1 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_redemption.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_redemption.1</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_redemption.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-redemption.html">Events &gt; STH_redemption</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.1">https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_redemption</code> (faction: klingon, category: misc, 74 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Source file:</strong> <code>STH_redemption_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Are Story Events Allowed: <strong>yes</strong></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Years passed: at least 60</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: at least 213</li></ul></li></ul></li>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+<li>Is independent</li>
+<li><strong>For any country where:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li>
+  <li><strong>Opinion Level:</strong><ul>
+    <li>Who: Event Target:United Federation Of Planets</li>
+    <li>Level: at least neutral</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"redemption_event_started"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any subject where:</strong><ul>
+        <li>Is House Duras: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Great House Duras Effect: <strong>yes</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any subject where:</strong><ul>
+        <li>Is House Mogh: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Great House Mogh Effect: <strong>yes</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any subject where:</strong><ul>
+        <li>Is House Gowron: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Great House Gowron Effect: <strong>yes</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader flag <em>"gowronLeader"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Official</li>
+      <li>Species: Event Target:KlingonSpecies</li>
+      <li>Name: Gowron</li>
+      <li>Gender: Male</li>
+      <li>+30 Set Age</li>
+      <li>+3 Skill</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Glory Seeker</li>
+        <li>Trait: House of Gowron</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Recruitable: <strong>yes</strong></li>
+        <li>Set leader flag <em>"gowronLeader"</em></li>
+        <li>Kdf Hero Recruit Message: <strong>yes</strong></li>
+        <li>Set leader flag <em>"leader_klingon_house_gowron"</em></li>
+        <li>Set leader flag <em>"leader_klingon_house_selected"</em></li>
+        <li>Remember this globally as target <em>"gowronLeader"</em></li>
+        <li>Change Leader Portrait: CharGowron</li>
+        <li><strong>Change Leader Birthday:</strong><ul>
+          <li>BIRTHDAY: 2300</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"romulan_star_empire"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.2.html">STH_redemption.2</a> after 60 days (random delay up to 20 days)</li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.2.html">Message from the Tal Shiar</a> (<code>STH_redemption.2</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.1.html"><code>STH_redemption.1</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>gowronLeader</code>, <code>leader_klingon_house_gowron</code>, <code>leader_klingon_house_selected</code>, <code>redemption_event_started</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

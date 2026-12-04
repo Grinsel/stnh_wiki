@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Starfleet Security Report - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Starfleet Security Report</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tomed.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tomed.html">Events &gt; STH_tomed</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tomed&amp;selectedEvent=STH_tomed.3">https://www.stnewhorizons.org/events.html?namespace=STH_tomed&amp;selectedEvent=STH_tomed.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tomed</code> (faction: romulan, category: misc, 45 events)</li>
+<li><strong>Title:</strong> Starfleet Security Report (text key <code>STH_tomed.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>romulan_room</code> (<a href="https://www.stnewhorizons.org/pictures/romulan_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tomed_incident_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Sir! [tomed_federation_leader.GetName] reporting! Our sensors trained on the Romulan border have detected a massive build-up of the Romulan Navy, a clear demonstration of their military might, and a provocation against us.</p>
+
+<p>In addition we have had multiple reports of Imperial Warbirds crossing the border and making incursions into our territory around [tomed_incident_planet2.GetName] which houses a number of vital research projects.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Is at war with Target "romulan star empire"</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 50</code></li>
+      <li>Is Military Leader: <strong>yes</strong></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 100</code></li>
+      <li>Is Security Leader: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Set leader flag <em>"tomed_federation_leader"</em></li>
+  <li>Remember this globally as target <em>"tomed_federation_leader"</em></li></ul></li>
+<li><strong>Random System Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>Any Neighbor System:</strong><ul>
+        <li>Is owned by Target "romulan star empire"</li></ul></li>
+      <li><strong>Any System Planet Colony:</strong><ul>
+        <li>Planet flag <em>"planet_tomed"</em> is set</li></ul></li>
+      <li><strong>Any Neighbor System:</strong><ul>
+        <li>Is owned by Target "tng nz country"</li></ul></li>
+      <li>Star flag <em>"berengaria_system"</em> is set</li></ul></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 100</code></li>
+      <li>Star flag <em>"tomed_system"</em> is set</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10000</code></li>
+      <li><strong>Any Neighbor System:</strong><ul>
+        <li>Is owned by Target "romulan star empire"</li></ul></li></ul></li></ul></li>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Weights:</strong><ul>
+      <li><code>base = 1</code></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 1000000</code></li>
+        <li>Planet flag <em>"planet_tomed"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 100000</code></li>
+        <li>Is a colony</li></ul></li></ul></li>
+    <li>Set planet flag <em>"tomed_incident_planet2"</em></li>
+    <li>Remember this as target <em>"tomed_incident_planet2"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Provide our own demonstration of power.</li>
+<li>Back down from confrontation.</li>
+<li>Speed up our cloaking tech research.</li>
+<li>Provide our own demonstration of power.</li>
+</ol>
+
+<h2>Option 1 of 4: Provide our own demonstration of power.</h2>
+
+<p>Button text key: <code>STH_tomed.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"federation_tomed_incident_provoke"</em></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Reinforce the Romulan Border</li>
+  <li>Location: Event Target:Tomed Incident Planet2</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Reinforce the Romulan Border</li>
+  <li>Location: Event Target:Tomed Incident Planet2</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federation_tomed_incident_provoke</code></p>
+
+<h2>Option 2 of 4: Back down from confrontation.</h2>
+
+<p>Button text key: <code>STH_tomed.3.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"federation_tomed_incident_no"</em></li>
+<li><strong>Add Trust:</strong><ul>
+  <li><code>amount = 35</code></li>
+  <li>Who: Event Target:Romulan Star Empire</li></ul></li>
+<li><strong>Target "romulan star empire":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_trust"</em> towards Target "united federation of planets"</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.4.html">STH_tomed.4</a> after 3 days (random delay up to 1 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.4.html">Federation Backs Down</a> (<code>STH_tomed.4</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federation_tomed_incident_no</code></p>
+
+<h2>Option 3 of 4: Speed up our cloaking tech research.</h2>
+
+<p>Button text key: <code>STH_tomed.3.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"federation_tomed_incident_cloaking"</em></li>
+<li><strong>Target "romulan star empire":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.5.html">STH_tomed.5</a> after 3 days (random delay up to 1 days)</li>
+  <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "united federation of planets"</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.5.html">Federation Backs Down</a> (<code>STH_tomed.5</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federation_tomed_incident_cloaking</code></p>
+
+<h2>Option 4 of 4: Provide our own demonstration of power.</h2>
+
+<p>Button text key: <code>STH_tomed.3.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Fleet Idle: <strong>yes</strong></li>
+    <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li>The leader exists</li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 100</code></li>
+      <li>The leader exists</li>
+      <li><strong>The leader:</strong><ul>
+        <li>Leader flag <em>"tomed_federation_leader"</em> is set</li></ul></li></ul></li></ul></li>
+  <li>Set Location: Event Target:Tomed Incident Planet2</li></ul></li>
+<li>Set country flag <em>"federation_tomed_incident_provoke"</em></li>
+<li><strong>Target "romulan star empire":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">STH_tomed.11</a> after 15 days (random delay up to 7 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>federation_tomed_incident_provoke</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>) - via option 4 "Demonstrate the Power of Romulus."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.4.html">Federation Backs Down</a> (<code>STH_tomed.4</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.5.html">Federation Backs Down</a> (<code>STH_tomed.5</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>federation_tomed_incident_cloaking</code>, <code>federation_tomed_incident_no</code>, <code>federation_tomed_incident_provoke</code>, <code>tomed_federation_leader</code>, <code>tomed_incident_planet2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Cryopod Warrior - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4159.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Cryopod Warrior</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4159</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4159">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4159</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Cryopod Warrior (text key <code>anomaly.4157.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>event_target:HomePlanet</code></li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>"So that's why... I feared that I would wake up to these news. To be honest I feared I would never wake at all. What does your kind want of me?"</p>
+
+<h2>Options (10)</h2>
+
+<ol>
+<li>Tell us about yourself.</li>
+<li>Why were you preserved?</li>
+<li>To be frozen in war you must be of high value?</li>
+<li>Were you preserved for a divine mission?</li>
+<li>Tell us about your people.</li>
+<li>Will you join us?</li>
+<li>Will you join us?</li>
+<li>Will you join us?</li>
+<li>Leave. Your fate is your own.</li>
+<li>You are of no use to us. Leave!</li>
+</ol>
+
+<h2>Option 1 of 10: Tell us about yourself.</h2>
+
+<p>Button text key: <code>anomaly.4158.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> "I am Majula, the one bearing the title of "The Bearer." I was a general, advisor to the Queen of the East, and her loyal friend."</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 10: Why were you preserved?</h2>
+
+<p>Button text key: <code>anomaly.4158.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Spiritualist</strong> ethic</li>
+  <li>Has <strong>Spiritualist</strong> ethic</li>
+  <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+  <li>Has <strong>Militarist</strong> ethic</li>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has <strong>Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> "I bore the title of "The Bearer." I was responsible of representing our people, would we end up walking the path of extinction. My knowledge of war was only outranked by my knowledge of our people."</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 10: To be frozen in war you must be of high value?</h2>
+
+<p>Button text key: <code>anomaly.4158.militant.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Militarist</strong> ethic OR Has <strong>Militarist</strong> ethic</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Spiritualist</strong> ethic</li>
+  <li>Has <strong>Spiritualist</strong> ethic</li>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has <strong>Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> "I bore the title of "The Bearer." I was responsible of representing our people, would we end up walking the path of extinction. My knowledge of war was only outranked by my knowledge of our people."</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 4 of 10: Were you preserved for a divine mission?</h2>
+
+<p>Button text key: <code>anomaly.4158.spiritual.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Spiritualist</strong> ethic OR Has <strong>Spiritualist</strong> ethic</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+  <li>Has <strong>Militarist</strong> ethic</li>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has <strong>Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> "I bore the title of "The Bearer." I was responsible of representing our people, would we end up walking the path of extinction. My knowledge of war was only outranked by my knowledge of our people."</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 5 of 10: Tell us about your people.</h2>
+
+<p>Button text key: <code>anomaly.4158.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has <strong>Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> "A troubled kind. Our history is... was filled with stories of our inability to steer clear from the road to destruction. The group was unable to live up to the potential of the individual. We had many wise speakers, but few who chose to listen."</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 6 of 10: Will you join us?</h2>
+
+<p>Button text key: <code>anomaly.4158.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Spiritualist</strong> ethic</li>
+  <li>Has <strong>Spiritualist</strong> ethic</li>
+  <li>Has <strong>Pacifist</strong> ethic</li>
+  <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+  <li>Has <strong>Fanatic Materialist</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.4161.html">anomaly.4161</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4161.html">Cryopod Warrior</a> (<code>anomaly.4161</code>)</li>
+</ul>
+
+<h2>Option 7 of 10: Will you join us?</h2>
+
+<p>Button text key: <code>anomaly.4158.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Country flag <em>"suspected_angels"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"suspected_assholes"</em> is set</li></ul></li>
+<li>Has <strong>Fanatic Spiritualist</strong> ethic OR Has <strong>Spiritualist</strong> ethic OR Has <strong>Pacifist</strong> ethic</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+  <li>Has <strong>Fanatic Materialist</strong> ethic</li>
+  <li>Has <strong>Fanatic Pacifist</strong> ethic</li>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has <strong>Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.4160.html">anomaly.4160</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4160.html">Cryopod Warrior</a> (<code>anomaly.4160</code>)</li>
+</ul>
+
+<h2>Option 8 of 10: Will you join us?</h2>
+
+<p>Button text key: <code>anomaly.4158.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Country flag <em>"suspected_assholes"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"suspected_angels"</em> is set</li></ul></li>
+<li>Has <strong>Fanatic Militarist</strong> ethic OR Has <strong>Fanatic Materialist</strong> ethic</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Spiritualist</strong> ethic</li>
+  <li>Has <strong>Spiritualist</strong> ethic</li>
+  <li>Has <strong>Fanatic Pacifist</strong> ethic</li>
+  <li>Has <strong>Pacifist</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.4162.html">anomaly.4162</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4162.html">Cryopod Warrior</a> (<code>anomaly.4162</code>)</li>
+</ul>
+
+<h2>Option 9 of 10: Leave. Your fate is your own.</h2>
+
+<p>Button text key: <code>anomaly.4158.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has <strong>Fanatic Xenophobe</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.4163.html">anomaly.4163</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4163.html">Cryopod Warrior</a> (<code>anomaly.4163</code>)</li>
+</ul>
+
+<h2>Option 10 of 10: You are of no use to us. Leave!</h2>
+
+<p>Button text key: <code>anomaly.4158.xenophobe.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.4163.html">anomaly.4163</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4163.html">Cryopod Warrior</a> (<code>anomaly.4163</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4157.html">Cryopod Warrior</a> (<code>anomaly.4157</code>) - via option 3 "We salvaged what we could of your ruined homeworld."</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4160.html">Cryopod Warrior</a> (<code>anomaly.4160</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4161.html">Cryopod Warrior</a> (<code>anomaly.4161</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4162.html">Cryopod Warrior</a> (<code>anomaly.4162</code>) - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4163.html">Cryopod Warrior</a> (<code>anomaly.4163</code>) - from option 9, option 10</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 79 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4157.html">Cryopod Warrior</a> (<code>anomaly.4157</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4159.html">Cryopod Warrior</a> (<code>anomaly.4159</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

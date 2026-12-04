@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Artisan - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/jobs/artisan.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Artisan</h1>
+
+<ul>
+<li><strong>Type:</strong> Job</li>
+<li><strong>ID:</strong> <code>artisan</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/jobs/groups/specialist.html">Jobs &gt; specialist</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=artisan">https://www.stnewhorizons.org/economy.html?tab=jobs&amp;select=artisan</a></li>
+</ul>
+
+<h2>Info</h2>
+
+<ul>
+<li><strong>Category:</strong> <code>specialist</code></li>
+<li><strong>Capped by Modifier:</strong> No</li>
+<li><strong>Icon:</strong> <code>job_artisan</code></li>
+<li><strong>File:</strong> <code>STH_specialist_jobs.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Artisans are skilled workers, capable of producing high-quality goods.</p>
+
+<h2>Resources</h2>
+
+<p>What this job produces and consumes:</p>
+
+<ul>
+<li>Category: Artisan Jobs</li>
+<li><strong>Upkeep:</strong><ul>
+  <li><strong>Trigger:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li>Job Is Rigellian: <strong>no</strong></li>
+      <li>Job Is Romulan: <strong>no</strong></li>
+      <li>Job Is Gorn: <strong>no</strong></li>
+      <li>Job Is Saurian: <strong>no</strong></li>
+      <li>Job Is Klingon: <strong>no</strong></li>
+      <li>Job Is Dominion: <strong>no</strong></li>
+      <li>Job Is North Star: <strong>no</strong></li></ul></li></ul></li>
+  <li>+1.5 Minerals</li></ul></li>
+<li><strong>Produces:</strong><ul>
+  <li>+7 Supplies</li></ul></li>
+</ul>
+
+<h2>Resource links</h2>
+
+<p>How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):</p>
+
+<ul>
+<li><strong>Produces:</strong> <a href="https://www.stnewhorizons.org/ai/resources/consumer_goods.html">Supplies</a> (<code>consumer_goods</code>) +7</li>
+<li><strong>Upkeep:</strong> <a href="https://www.stnewhorizons.org/ai/resources/minerals.html">Minerals</a> (<code>minerals</code>) -1.5</li>
+</ul>
+
+<h2>Modifiers</h2>
+
+<ul>
+<li><strong>Triggered Planet Modifier:</strong><ul>
+  <li><strong>Potential:</strong><ul>
+    <li>The owner exists</li>
+    <li><strong>The owner:</strong><ul>
+      <li>Country flag <em>"sth_job_bonus_holographic_2"</em> is set</li></ul></li></ul></li>
+  <li><strong>Modifier:</strong><ul>
+    <li>+10% Consumer Goods from Jobs</li></ul></li></ul></li>
+</ul>
+
+<h2>Possible (pre-triggers)</h2>
+
+<p>Basic conditions a pop must meet to take this job (<code>possible_pre_triggers</code>):</p>
+
+<ul>
+<li>Has an owner</li>
+<li>Is not being purged</li>
+<li>Is not being assimilated</li>
+<li>Is sapient</li>
+</ul>
+
+<h2>Weight</h2>
+
+<p>How strongly pops are drawn to this job (<code>weight</code>):</p>
+
+<ul>
+<li>Base priority: 10</li>
+<li>Mult: Value:Job Weights Modifier</li>
+<li><code>JOB = true</code></li>
+<li><code>artisan = true</code></li>
+<li><code>RESOURCE = true</code></li>
+<li><code>consumer_goods = true</code></li>
+<li><strong>More likely (x2)</strong> if Is enslaved AND Can Take Servant Job:</li>
+<li><strong>More likely (x1.2)</strong> if<ul>
+  <li>The planet exists</li>
+  <li><strong>The planet:</strong><ul>
+    <li>Has Available Jobs: Artisan</li></ul></li>
+  <li>The owner exists</li>
+  <li><strong>The owner:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li><strong>Has Monthly Income:</strong><ul>
+      <li>Resource: Supplies</li>
+      <li>Value: fewer than 5</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Provided by (21)</h2>
+
+<p>Buildings, districts and deposits whose modifiers add this job (<code>job_artisan_add</code>):</p>
+
+<h3>Buildings (20)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_1.html">Supply Acquisition Site I</a> (<code>building_acquisition_plant_1</code>): +50 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_2.html">Supply Acquisition Site II</a> (<code>building_acquisition_plant_2</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_3.html">Supply Acquisition Site III</a> (<code>building_acquisition_plant_3</code>): +150 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_4.html">Supply Acquisition Site IV</a> (<code>building_acquisition_plant_4</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_affluence_center.html">Affluence Center</a> (<code>building_affluence_center</code>): +500 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_factory_1.html">Civilian Industrial Centre</a> (<code>building_factory_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_factory_2.html">Civilian Fabricator Complex</a> (<code>building_factory_2</code>): +200 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_factory_3.html">Civilian-Grade Nano-Chambers Replicator</a> (<code>building_factory_3</code>): +300 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_factory_4.html">Main Civilian-Grade Replicator</a> (<code>building_factory_4</code>): +400 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_1.html">Distillery I</a> (<code>building_factory_distillery_1</code>): +100 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_2.html">Distillery II</a> (<code>building_factory_distillery_2</code>): +200 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_3.html">Distillery III</a> (<code>building_factory_distillery_3</code>): +300 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_4.html">Distillery IV</a> (<code>building_factory_distillery_4</code>): +400 (triggered planet modifier, only while its condition is met)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_north_saloon.html">Saloon</a> (<code>building_north_saloon</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_3.html">Rura Penthe Penal Complex</a> (<code>building_penal_capital_rure_3</code>): +300 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_4.html">Rura Penthe Penal Citadel</a> (<code>building_penal_capital_rure_4</code>): +800 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_1.html">Cloning Facility</a> (<code>building_spawning_pool_1</code>): +100 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_2.html">Cloning Complex</a> (<code>building_spawning_pool_2</code>): +150 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_3.html">Automated Cloning Centre</a> (<code>building_spawning_pool_3</code>): +200 (planet modifier)</li>
+<li><a href="https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_4.html">Fully Automated Cloning Facility</a> (<code>building_spawning_pool_4</code>): +250 (planet modifier)</li>
+</ul>
+
+<h3>Deposits (1)</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/deposits/d_helix_industry.html">Industrial Wing</a> (<code>d_helix_industry</code>): +100 (planet modifier)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/jobs/index.html">Jobs index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

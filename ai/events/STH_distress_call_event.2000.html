@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Distress Call - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Distress Call</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_distress_call_event.2000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.html">Events &gt; STH_distress_call_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&amp;selectedEvent=STH_distress_call_event.2000">https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&amp;selectedEvent=STH_distress_call_event.2000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_distress_call_event</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Distress Call (text key <code>STH_distress_call_event.2000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanScoutShip</code> (<a href="https://www.stnewhorizons.org/pictures/romulanScoutShip.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_distress_call_event.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Arriving at [From.GetName], the source of the distress call appears to be the aperture of a small wormhole.</p>
+
+<p>Attempts by the [Root.GetFleetName] to make contact with the originating vessel are hampered by extreme verteron interference. Worse, the wormhole itself is under half a metre in diameter, preventing even a shuttle from traversing it to its indeterminable exit point.</p>
+
+<p>Wormhole experts aboard the [Root.GetFleetName] believe a polarised verteron beam might be configurable in such a way as to allow the wormhole to be stabilized enough to initiate communications, but cannot guarantee that the technique will be perfected before the wormhole dissipates.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"distressLocation"</em></li></ul></li>
+<li><strong>Create Ambient Object:</strong><ul>
+  <li>Type: Micro Wormhole</li>
+  <li>Location: Event Target:DistressLocation</li></ul></li>
+<li><strong>Last Created Ambient Object:</strong><ul>
+  <li>Set Ambient Object Flag: EyeOfTheNeedleWormhole</li>
+  <li>Remember this globally as target <em>"eyeOfTheNeedleWormhole"</em></li></ul></li>
+<li>Set global flag <em>"eyeOfTheNeedleAnomaly"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Study the wormhole.</li>
+</ol>
+
+<h2>Option 1 of 1: Study the wormhole.</h2>
+
+<p>Button text key: <code>STH_distress_call_event.2000.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Enable special project:</strong><ul>
+    <li>Name: Eye of the Needle</li>
+    <li>Owner: This</li>
+    <li>Location: Event Target:EyeOfTheNeedleWormhole</li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>eyeOfTheNeedleAnomaly</code>, <code>eyeOfTheNeedleWormhole</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

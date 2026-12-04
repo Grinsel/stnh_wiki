@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Thriving Union - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl.2136.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Thriving Union</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl.2136</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl.html">Events &gt; preftl</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.2136">https://www.stnewhorizons.org/events.html?namespace=preftl&amp;selectedEvent=preftl.2136</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl</code> (faction: generic, category: misc, 111 events)</li>
+<li><strong>Title:</strong> Thriving Union (text key <code>preftl.2136.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>target</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_animal_wildlife</code> (<a href="https://www.stnewhorizons.org/pictures/animal_wildlife.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_situation_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The growth of the nodal consciousness on [Target.GetName] has stabilized. It is clear now that the Singularity will not be achieved on this world.</p>
+
+<p>However, rapid technological change has elevated [Target.GetName] to full FTL status. Government agents wasted no time in seizing the system and dismantling our Observation Post.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target -&gt; The owner:</strong><ul>
+  <li>Has Pre Ftl Age: Early Space Age</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The growth of the nodal consciousness on [Target.GetName] has stabilized, and advances in technology and social life have slowed from their formerly breakneck pace.</p>
+
+<p>It is clear now that the Singularity will not be achieved on this world - instead, a fully interconnected society has developed, and one that enjoys widespread health and other material benefits.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target -&gt; The owner:</strong><ul>
+  <li><strong>Not:</strong> Has Pre Ftl Age: Early Space Age</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has Situation Flag: Thriving Union</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set Situation Flag: Thriving Union</li>
+<li><strong>Target -&gt; The owner:</strong><ul>
+  <li>Remember this as target <em>"thriving_preftls"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Target -&gt; The owner:</strong><ul>
+    <li><strong>Not:</strong> Has Pre Ftl Age: Early Space Age</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target -&gt; The owner:</strong><ul>
+    <li><strong>Random Situation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Situation Type: Technological Progression</li></ul></li>
+      <li>+2000 Add Situation Progress</li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Target -&gt; The owner:</strong><ul>
+    <li><strong>The root scope -&gt; Target -&gt; The owner:</strong><ul>
+      <li>Stnh Achieve Ftl Effect: <strong>yes</strong></li></ul></li>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li>starbase exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Starbase:</strong><ul>
+          <li>Transfer ownership to: Target "thriving preftls"</li>
+          <li><strong>If the following is true:</strong><ul>
+            <li>Has Starbase Size: Outpost</li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li>Set starbase size: <strong>Starbase (Level I)</strong></li>
+            <li><strong>Set starbase module:</strong><ul>
+              <li>+1 Slot</li>
+              <li>Module: Shipyard</li></ul></li>
+            <li><strong>Set starbase module:</strong><ul>
+              <li>+2 Slot</li>
+              <li>Module: Shipyard</li></ul></li></ul></li>
+          <li><strong>Otherwise, if:</strong><ul>
+            <li><strong>Not:</strong> Has Starbase Module: Shipyard</li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li><strong>Set starbase module:</strong><ul>
+              <li>+1 Slot</li>
+              <li>Module: Shipyard</li></ul></li>
+            <li><strong>Set starbase module:</strong><ul>
+              <li>+2 Slot</li>
+              <li>Module: Shipyard</li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>Otherwise:</strong><ul>
+        <li><strong>Create Starbase:</strong><ul>
+          <li>Size: Starbase (Level I)</li>
+          <li>Module: Shipyard</li>
+          <li>Module: Shipyard</li>
+          <li>Owner: Event Target:Thriving Preftls</li></ul></li></ul></li>
+      <li><strong>Every Fleet In System:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>The owner:</strong><ul>
+            <li><strong>Not:</strong> Is the same as Target "thriving preftls"</li></ul></li>
+          <li>Is Mobile: <strong>yes</strong></li></ul></li>
+        <li>Set Mia: Mia Return Home</li></ul></li>
+      <li><strong>Add Claims:</strong><ul>
+        <li>Who: Root.Owner</li>
+        <li>+1 Num Of Claims</li>
+        <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Target -&gt; Observation Outpost:</strong><ul>
+  <li>Dismantle: <strong>yes</strong></li></ul></li>
+<li><strong>Target:</strong><ul>
+  <li>Remove modifier <strong>"Exponential Growth"</strong></li>
+  <li>Remove modifier <strong>"Exponential Growth"</strong></li>
+  <li>Remove modifier <strong>"Austerity Plan"</strong></li>
+  <li>Remove modifier <strong>"Research Boom"</strong></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Random Situation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Situation Type: Technological Progression</li></ul></li>
+      <li>+2000 Add Situation Progress</li></ul></li></ul></li>
+  <li><strong>Observation Outpost:</strong><ul>
+    <li>Set Event Locked: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"engineering_insights"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Fascinating.</li>
+</ol>
+
+<h2>Option 1 of 1: Fascinating.</h2>
+
+<p>This button text is used if:</p>
+
+<ul>
+<li><strong>Target -&gt; The owner:</strong><ul>
+  <li>Is a primitive civilization</li></ul></li>
+</ul>
+
+<p>Button text: Fascinating. (key <code>FASCINATING</code>)</p>
+
+<p><strong>Tooltip:</strong> <em>The civilization on [Target.GetName] has advanced to a new level of technological and social progress.</em> (key <code>thriving_union_tt</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Add Observation Insight Effect:</strong><ul>
+    <li>+1 VALUE</li>
+    <li>OUTPOST: Root.Target.Observation Outpost</li></ul></li>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Engineering Research</li>
+    <li><code>value = 18</code></li>
+    <li><code>min = 350</code></li>
+    <li><code>max = 100000</code></li></ul></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Destroy Situation: This</li>
+<li><strong>The owner:</strong><ul>
+  <li>Remove country flag <em>"had_observation_situation"</em></li>
+  <li>Set country flag <em>"had_observation_situation"</em> (7200 days)</li></ul></li>
+<li><strong>Target:</strong><ul>
+  <li>Remove planet flag <em>"has_on_going_observation_situation"</em></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>engineering_insights</code>, <code>had_observation_situation</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

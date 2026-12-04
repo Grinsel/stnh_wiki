@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[mercenary_enclave_country.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/enclave.225.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[mercenary_enclave_country.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>enclave.225</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/enclave.html">Events &gt; enclave</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.225">https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.225</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>enclave</code> (faction: generic, category: misc, 68 events)</li>
+<li><strong>Title:</strong> [mercenary_enclave_country.GetName] (text key <code>enclave.205.name</code>)</li>
+<li><strong>Triggered only:</strong> No (can fire on its own when its trigger conditions are met)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:mercenary_enclave_system</code></li>
+<li><strong>Based on event:</strong> <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>) (inherits its definition)</li>
+<li><strong>Picture:</strong> <code>mercenary_enclave_room</code> (<a href="https://www.stnewhorizons.org/pictures/mercenary_enclave_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>overlord_enclaves_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Thank you for your business. We are proud to work with you to make the galaxy a safer place.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li><strong>The species:</strong><ul>
+    <li>Remember this as target <em>"mercenary_enclave_species"</em></li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship size is <strong>Mercenary Starbase</strong></li></ul></li>
+    <li><strong>The star system:</strong><ul>
+      <li>Remember this as target <em>"mercenary_enclave_system"</em></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>space_owner exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Space Owner:</strong><ul>
+          <li>Remember this as target <em>"mercenary_patron"</em></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li>Run In Ai Mode: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (10)</h2>
+
+<ol>
+<li>We wish to rent a fleet.</li>
+<li>We wish to manage our rented fleet.</li>
+<li>We are interested in setting up Mercenary Garrisons.</li>
+<li>We are looking for tactical insight into formidable foes.</li>
+<li>We wish to hire ground troops.</li>
+<li>What logistical solutions can you offer?</li>
+<li>As your Patron, we want to review our options.</li>
+<li>Goodbye.</li>
+<li>So be it.</li>
+<li>...</li>
+</ol>
+
+<h2>Option 1 of 10: We wish to rent a fleet.</h2>
+
+<p>Button text key: <code>enclave.205.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned fleet where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Is Leased: <strong>yes</strong></li>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as Target "mercenary enclave country"</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li><strong>For any owned fleet where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>Any Controlled Ship:</strong><ul>
+        <li>Is Damaged: <strong>yes</strong></li></ul></li></ul></li>
+    <li>Fleet power: at least 500</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Hostile: Event Target:Mercenary Enclave Country</li>
+  <li>Is homicidal</li></ul></li>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"fleet_commandeered"</em> is set</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned fleet where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong></li>
+      <li>Is Leased: <strong>yes</strong></li>
+      <li><strong>The controller:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Ai Trade Facility:</strong><ul>
+  <li><em>Take control of the mercenary fleet of this enclave for 10 years.</em></li>
+  <li>Offer Hire Mercenary Fleet: <strong>yes</strong></li>
+  <li>Offer Prolong Fleet Contract: <strong>yes</strong></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.210.html">enclave.210</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.210.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.210</code>)</li>
+</ul>
+
+<h2>Option 2 of 10: We wish to manage our rented fleet.</h2>
+
+<p>Button text key: <code>enclave.205.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Cancel or prolong your mercenary fleet contract.</em> (key <code>mercenary_tt_managefleet</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Hostile: Event Target:Mercenary Enclave Country</li>
+  <li>Is homicidal</li></ul></li>
+<li><strong>Any Controlled Fleet:</strong><ul>
+  <li>Ship class is <strong>Military Ship</strong></li>
+  <li>Is Leased: <strong>yes</strong></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Is the same as Target "mercenary enclave country"</li></ul></li>
+  <li><strong>The controller:</strong><ul>
+    <li>Is the same as The root scope</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.215.html">enclave.215</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.215.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.215</code>)</li>
+</ul>
+
+<h2>Option 3 of 10: We are interested in setting up Mercenary Garrisons.</h2>
+
+<p>Button text key: <code>enclave.205.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>Purchase a high upkeep starbase building.</em> (key <code>mercenary_tt_garrison</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li><strong>Trust:</strong><ul>
+    <li>Who: Root</li>
+    <li>Value: at least 40</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Hostile: Event Target:Mercenary Enclave Country</li>
+  <li>Is homicidal</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"mercenary_enclave_bought_mercenary_garrison"</em> is set</li>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li><strong>Trust:</strong><ul>
+    <li>Who: Root</li>
+    <li>Value: at least 30</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.220.html">enclave.220</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.220.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.220</code>)</li>
+</ul>
+
+<h2>Option 4 of 10: We are looking for tactical insight into formidable foes.</h2>
+
+<p>Button text key: <code>enclave.205.e</code></p>
+
+<p><strong>Tooltip:</strong> <em>Get information about the current Crisis and how to fight it.</em> (key <code>mercenary_tt_tactical</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Hostile: Event Target:Mercenary Enclave Country</li>
+  <li>Is homicidal</li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country type is <strong>Awakened Marauders</strong></li>
+    <li>Has communications with The root scope</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country type is <strong>Gray</strong> OR Country type is <strong>Gray Goo</strong></li>
+    <li>Has communications with The root scope</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country type is <strong>Swarm</strong></li>
+    <li>Has communications with The root scope</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country type is <strong>Extradimensional</strong></li>
+    <li>Has communications with The root scope</li></ul></li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country type is <strong>Ai Empire</strong></li>
+    <li>Has communications with The root scope</li></ul></li></ul></li>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li><strong>Trust:</strong><ul>
+    <li>Who: Root</li>
+    <li>Value: at least 50</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.240.html">enclave.240</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.240.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.240</code>)</li>
+</ul>
+
+<h2>Option 5 of 10: We wish to hire ground troops.</h2>
+
+<p>Button text key: <code>enclave.205.f</code></p>
+
+<p><strong>Tooltip:</strong> <em>Hire armies for ground invasions.</em> (key <code>mercenary_tt_hirearmies</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li><strong>Trust:</strong><ul>
+    <li>Who: Root</li>
+    <li>Value: at least 20</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Hostile: Event Target:Mercenary Enclave Country</li>
+  <li>Is homicidal</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.270.html">enclave.270</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.270.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.270</code>)</li>
+</ul>
+
+<h2>Option 6 of 10: What logistical solutions can you offer?</h2>
+
+<p>Button text key: <code>enclave.205.g</code></p>
+
+<p><strong>Tooltip:</strong> <em>Let the mercenaries assist with your supply lines and increase your Naval Capacity.</em> (key <code>mercenary_tt_logistic</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has active modifier <strong>Logistic Support Solutions</strong></li>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li><strong>Trust:</strong><ul>
+    <li>Who: Root</li>
+    <li>Value: at least 30</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Hostile: Event Target:Mercenary Enclave Country</li>
+  <li>Is homicidal</li></ul></li>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li><strong>Trust:</strong><ul>
+    <li>Who: Root</li>
+    <li>Value: at least 20</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.2030.html">enclave.2030</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.2030.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.2030</code>)</li>
+</ul>
+
+<h2>Option 7 of 10: As your Patron, we want to review our options.</h2>
+
+<p>Button text key: <code>enclave.205.h</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Patron of an enclave can help them develop or requisition a fleet that is already hired.</em> (key <code>mercenary_tt_patron</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Hostile: Event Target:Mercenary Enclave Country</li>
+  <li>Is homicidal</li></ul></li>
+<li>Target "mercenary patron" exists</li>
+<li><strong>Target "mercenary patron":</strong><ul>
+  <li>Is the same empire as The root scope</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.280.html">enclave.280</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.280.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.280</code>)</li>
+</ul>
+
+<h2>Option 8 of 10: Goodbye.</h2>
+
+<p>Button text key: <code>GOODBYE</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Hostile: Event Target:Mercenary Enclave Country</li>
+  <li>Is homicidal</li></ul></li>
+</ul>
+
+<h2>Option 9 of 10: So be it.</h2>
+
+<p>Button text key: <code>enclave.205.i</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 2500</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Hostile: Event Target:Mercenary Enclave Country</li>
+<li><strong>Not:</strong> Is homicidal</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Massive Fixed Energy Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li><strong>Set Faction Hostility:</strong><ul>
+      <li><strong>Target:</strong> root</li>
+      <li>Set Neutral: <strong>yes</strong></li></ul></li>
+    <li><strong>Every Controlled Fleet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is In Combat: <strong>yes</strong></li>
+        <li><strong>The star system:</strong><ul>
+          <li>Is the same as Target "mercenary enclave system"</li></ul></li></ul></li>
+      <li>Clear Fleet Actions: This</li>
+      <li><strong>Queue Actions:</strong><ul>
+        <li><strong>Repeat:</strong><ul>
+          <li>+1 Max Iterations</li>
+          <li><strong>Find Closest Planet:</strong><ul>
+            <li><strong>Found Planet:</strong><ul>
+              <li>Orbit Planet: This</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Every Controlled Fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is In Combat: <strong>yes</strong></li>
+      <li><strong>The star system:</strong><ul>
+        <li>Is the same as Target "mercenary enclave system"</li></ul></li></ul></li>
+    <li>Clear Fleet Actions: This</li>
+    <li><strong>Queue Actions:</strong><ul>
+      <li><strong>Repeat:</strong><ul>
+        <li>+1 Max Iterations</li>
+        <li><strong>Find Closest Planet:</strong><ul>
+          <li><strong>Found Planet:</strong><ul>
+            <li>Orbit Planet: This</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 10 of 10: ...</h2>
+
+<p>Button text key: <code>DOTDOTDOT</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Hostile: Event Target:Mercenary Enclave Country OR Is homicidal</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"mercenary_enclave_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.220.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.220</code>) - via option 1 "It's a deal!"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.235.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.235</code>) - via option 1 "It's a deal!", option 2 "It's a deal!", option 3 "It's a deal!", option 4 "It's a deal!", option 5 "It's a deal!"</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.2040.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.2040</code>) - via option 1 "It's a deal!"</li>
+</ul>
+
+<h2>Triggers (7)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.210.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.210</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.215.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.215</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.220.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.220</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.240.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.240</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.270.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.270</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.280.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.280</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.2030.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.2030</code>) - from option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 36 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_start.14.html"><code>sth_start.14</code></a>; this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_start.14.html"><code>sth_start.14</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.2.html">Mercenary Enclave Foundation</a> (<code>enclave.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/enclave.21.html"><code>enclave.21</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/enclave.2030.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.2030</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/enclave.225.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.225</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

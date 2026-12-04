@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Chancellor is Dead... - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_redemption.45.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Chancellor is Dead...</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_redemption.45</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-redemption.html">Events &gt; STH_redemption</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.45">https://www.stnewhorizons.org/events.html?namespace=STH_redemption&amp;selectedEvent=STH_redemption.45</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_redemption</code> (faction: klingon, category: misc, 74 events)</li>
+<li><strong>Title:</strong> The Chancellor is Dead... (text key <code>STH_redemption.45.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingonLeadership1</code> (<a href="https://www.stnewhorizons.org/pictures/klingonLeadership1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_redemption_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Word has reached the Federation Council from the Klingon Empire, Chancellor K'mpec has passed on to Sto-Vo-Kor. We have passed on our condolences and will mourn the passing of a leader who held he peace treaty in high regard, as we move on to more uncertain times.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Our warriors cry out to let the dead know a new warrior travels the barge to the Great Halls of Sto-Vo-Kor. [Root.GetRulerName] As one regime ends and new one begins.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"romulan_star_empire"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.46.html">STH_redemption.46</a> after 3 days</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_ruling_house"</em> is set</li></ul></li>
+  <li>Remove country flag <em>"klingon_ruling_house"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>...Long Live the Chancellor.</li>
+</ol>
+
+<h2>Option 1 of 1: ...Long Live the Chancellor.</h2>
+
+<p>Button text key: <code>STH_redemption.45.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li>Leader flag <em>"kmpecLeader"</em> is set</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader flag <em>"kmpecLeader"</em> is set</li></ul></li>
+      <li><strong>Kill leader:</strong><ul>
+        <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"redemption_event_gowron"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>For every owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader flag <em>"sth_klingon_ho_duras"</em> is set</li></ul></li>
+      <li>Transfer ownership to: Target "klingon house duras"</li></ul></li>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader flag <em>"gowronLeader"</em> is set</li></ul></li>
+      <li>Remember this as target <em>"gowronLeader"</em></li>
+      <li><strong>Target "klingon empire":</strong><ul>
+        <li>Assign leader: The previous scope</li></ul></li></ul></li>
+    <li><strong>Random Subject:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is House Gowron: <strong>yes</strong></li></ul></li>
+      <li>Set country flag <em>"klingon_ruling_house"</em></li>
+      <li><strong>Set Subject Of:</strong><ul>
+        <li>Who: Event Target:Klingon Empire</li>
+        <li>Preset: Great House</li></ul></li></ul></li>
+    <li><strong>Random Subject:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is House Duras: <strong>yes</strong></li></ul></li>
+      <li>Remember this as target <em>"house_duras_redempion"</em></li>
+      <li><strong>Pick a random owned leader:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Leader flag <em>"durasLeader"</em> is set</li></ul></li>
+        <li>Remember this as target <em>"durasLeader"</em></li>
+        <li><strong>Target "house duras redempion":</strong><ul>
+          <li>Assign leader: The previous scope</li></ul></li></ul></li>
+      <li>Apply opinion modifier <em>"opinion_ruled_by_a_rival"</em> towards Target "klingon empire"</li>
+      <li>Apply opinion modifier <em>"opinion_ruled_by_a_rival"</em> towards Target "klingon house gowron"</li>
+      <li><strong>Set Subject Of:</strong><ul>
+        <li>Who: Event Target:Klingon Empire</li>
+        <li>Preset: Great House Disloyal</li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"redemption_event_duras"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>For every owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader flag <em>"sth_klingon_ho_gowron"</em> is set</li></ul></li>
+      <li>Transfer ownership to: Target "klingon house gowron"</li></ul></li>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader flag <em>"durasLeader"</em> is set</li></ul></li>
+      <li>Remember this as target <em>"durasLeader"</em></li>
+      <li><strong>Target "klingon empire":</strong><ul>
+        <li>Assign leader: The previous scope</li></ul></li></ul></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is House Duras: <strong>yes</strong></li></ul></li>
+      <li>Set country flag <em>"klingon_ruling_house"</em></li>
+      <li><strong>Set Subject Of:</strong><ul>
+        <li>Who: Event Target:Klingon Empire</li>
+        <li>Preset: Great House</li></ul></li></ul></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is House Gowron: <strong>yes</strong></li></ul></li>
+      <li>Remember this as target <em>"house_gowron_redempion"</em></li>
+      <li><strong>Pick a random owned leader:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Leader flag <em>"gowronLeader"</em> is set</li></ul></li>
+        <li>Remember this as target <em>"gowronLeader"</em></li>
+        <li><strong>Target "house gowron redempion":</strong><ul>
+          <li>Assign leader: The previous scope</li></ul></li></ul></li>
+      <li>Apply opinion modifier <em>"opinion_ruled_by_a_rival"</em> towards Target "klingon empire"</li>
+      <li>Apply opinion modifier <em>"opinion_ruled_by_a_rival"</em> towards Target "klingon house duras"</li>
+      <li><strong>Set Subject Of:</strong><ul>
+        <li>Who: Event Target:Klingon Empire</li>
+        <li>Preset: Great House Disloyal</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader flag <em>"kmpecLeader"</em> is set</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Pick a random owned leader:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Leader flag <em>"kmpecLeader"</em> is set</li></ul></li>
+        <li><strong>Kill leader:</strong><ul>
+          <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"redemption_event_gowron"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>For every owned leader:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Leader flag <em>"sth_klingon_ho_duras"</em> is set</li></ul></li>
+        <li>Transfer ownership to: Target "klingon house duras"</li></ul></li>
+      <li><strong>Pick a random owned leader:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Leader flag <em>"gowronLeader"</em> is set</li></ul></li>
+        <li>Remember this as target <em>"gowronLeader"</em></li>
+        <li><strong>Target "klingon empire":</strong><ul>
+          <li>Assign leader: The previous scope</li></ul></li></ul></li>
+      <li>Assign leader: Target "gowronLeader"</li>
+      <li><strong>Pick a random country:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is House Gowron: <strong>yes</strong></li></ul></li>
+        <li>Set country flag <em>"klingon_ruling_house"</em></li>
+        <li><strong>Set Subject Of:</strong><ul>
+          <li>Who: Event Target:Klingon Empire</li>
+          <li>Preset: Great House</li></ul></li></ul></li>
+      <li><strong>Pick a random country:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is House Duras: <strong>yes</strong></li></ul></li>
+        <li>Remember this as target <em>"house_duras_redempion"</em></li>
+        <li><strong>Pick a random owned leader:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Leader flag <em>"durasLeader"</em> is set</li></ul></li>
+          <li>Remember this as target <em>"durasLeader"</em></li>
+          <li><strong>Target "house duras redempion":</strong><ul>
+            <li>Assign leader: The previous scope</li></ul></li></ul></li>
+        <li>Apply opinion modifier <em>"opinion_ruled_by_a_rival"</em> towards Target "klingon empire"</li>
+        <li>Apply opinion modifier <em>"opinion_ruled_by_a_rival"</em> towards Target "klingon house gowron"</li>
+        <li><strong>Set Subject Of:</strong><ul>
+          <li>Who: Event Target:Klingon Empire</li>
+          <li>Preset: Great House Disloyal</li></ul></li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"redemption_event_duras"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>For every owned leader:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Leader flag <em>"sth_klingon_ho_gowron"</em> is set</li></ul></li>
+        <li>Transfer ownership to: Target "klingon house gowron"</li></ul></li>
+      <li><strong>Pick a random owned leader:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Leader flag <em>"durasLeader"</em> is set</li></ul></li>
+        <li>Remember this as target <em>"durasLeader"</em></li>
+        <li><strong>Target "klingon empire":</strong><ul>
+          <li>Assign leader: The previous scope</li></ul></li></ul></li>
+      <li>Assign leader: Target "durasLeader"</li>
+      <li><strong>Pick a random country:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is House Duras: <strong>yes</strong></li></ul></li>
+        <li>Set country flag <em>"klingon_ruling_house"</em></li>
+        <li><strong>Set Subject Of:</strong><ul>
+          <li>Who: Event Target:Klingon Empire</li>
+          <li>Preset: Great House</li></ul></li></ul></li>
+      <li><strong>Pick a random country:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is House Gowron: <strong>yes</strong></li></ul></li>
+        <li>Remember this as target <em>"house_gowron_redempion"</em></li>
+        <li><strong>Pick a random owned leader:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Leader flag <em>"gowronLeader"</em> is set</li></ul></li>
+          <li>Remember this as target <em>"gowronLeader"</em></li>
+          <li><strong>Target "house gowron redempion":</strong><ul>
+            <li>Assign leader: The previous scope</li></ul></li></ul></li>
+        <li>Apply opinion modifier <em>"opinion_ruled_by_a_rival"</em> towards Target "klingon empire"</li>
+        <li>Apply opinion modifier <em>"opinion_ruled_by_a_rival"</em> towards Target "klingon house duras"</li>
+        <li><strong>Set Subject Of:</strong><ul>
+          <li>Who: Event Target:Klingon Empire</li>
+          <li>Preset: Great House Disloyal</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li>Set Klingon Ruling House: <strong>yes</strong></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>klingon_ruling_house</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_redemption.46.html">Klingon Chancellor Dies</a> (<code>STH_redemption.46</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.45.html">The Chancellor is Dead...</a> (<code>STH_redemption.45</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.45.html">The Chancellor is Dead...</a> (<code>STH_redemption.45</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_redemption.46.html">Klingon Chancellor Dies</a> (<code>STH_redemption.46</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>klingon_ruling_house</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

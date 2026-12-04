@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Harvest the Planet - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_sona_story.17.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Harvest the Planet</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_sona_story.17</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-sona-story.html">Events &gt; STH_sona_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&amp;selectedEvent=STH_sona_story.17">https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&amp;selectedEvent=STH_sona_story.17</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_sona_story</code> (faction: generic, category: story, 26 events)</li>
+<li><strong>Title:</strong> Harvest the Planet (text key <code>STH_sona_story.17.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_bakucollector</code> (<a href="https://www.stnewhorizons.org/pictures/bakucollector.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_sona_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our agents on Ba'ku have stopped reporting in, but we have managed to intercept a message from one of our 'allies' scientists.</p>
+
+<p>It appears they have been taken hostage by someone who has suddenly grown a conscience. A fleet is inbound to deal with the situation, but it is clear that this operation has just become more complicated, we should prepare a fleet to backup our team within the Briar Patch.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Destroy that wretched world.</li>
+</ol>
+
+<h2>Option 1 of 1: Destroy that wretched world.</h2>
+
+<p>Button text key: <code>STH_sona_story.17.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"baku_planet_country"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.18.html">STH_sona_story.18</a></li></ul></li>
+<li><strong>Create Ambient Object:</strong><ul>
+  <li>Type: Son'a Metaphasic Radiation</li>
+  <li>Location: Event Target:Baku Planet</li>
+  <li><strong>Entity Offset:</strong><ul>
+    <li><code>min = 10</code></li>
+    <li><code>max = 20</code></li></ul></li>
+  <li><strong>Entity Offset Height:</strong><ul>
+    <li><code>min = -9</code></li>
+    <li><code>max = -11</code></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Baku Homeworld</li></ul></li>
+  <li><strong>Every Owned Pop Group:</strong><ul>
+    <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+  <li>Change Pc: Broken Planet</li></ul></li>
+<li><strong>Every Owned Pop Group:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li><strong>Modify Species:</strong><ul>
+    <li>Species: Event Target:SonaSpecies</li>
+    <li>Base: Event Target:SonaSpecies</li>
+    <li>Gain trait: <strong>Metaphasic Radiation Treatment</strong></li>
+    <li>Change Scoped Species: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Give Technology:</strong><ul>
+  <li>Tech: Advance Son'a Ship construction</li>
+  <li>Message: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.18.html">Metaphasic Collection Begins</a> (<code>STH_sona_story.18</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.16.html">TIme to get rid of the Baku</a> (<code>STH_sona_story.16</code>) - via option 1 "Relocate to our capital.", option 2 "Relocate to [bakuPlanet2.GetName].", option 3 "Relocate to [bakuPlanet3.GetName].", option 4 "Relocate to [bakuPlanet4.GetName]."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.18.html">Metaphasic Collection Begins</a> (<code>STH_sona_story.18</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 19 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.1.html"><code>STH_sona_story.1</code></a>; this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.1.html"><code>STH_sona_story.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.2.html">Fountain of Youth</a> (<code>STH_sona_story.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.3.html">Joint Venture within the Briar Patch</a> (<code>STH_sona_story.3</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.4.html">The Ba'ku mission has been approved</a> (<code>STH_sona_story.4</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.19.html"><code>STH_sona_story.19</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.16.html">TIme to get rid of the Baku</a> (<code>STH_sona_story.16</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_sona_story.17.html">Harvest the Planet</a> (<code>STH_sona_story.17</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

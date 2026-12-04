@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Borg Collective - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_qpedia.100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Borg Collective</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_qpedia.100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-qpedia.html">Events &gt; STH_qpedia</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_qpedia&amp;selectedEvent=STH_qpedia.100">https://www.stnewhorizons.org/events.html?namespace=STH_qpedia&amp;selectedEvent=STH_qpedia.100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_qpedia</code> (faction: q, category: misc, 15 events)</li>
+<li><strong>Title:</strong> The Borg Collective (text key <code>STH_qpedia.100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>q_room</code> (<a href="https://www.stnewhorizons.org/pictures/q_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_q_guide.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Perfection. So close yet still so very very far for you. Take it from someone who knows. Now with what knowledge would you wish to improve yourself today?</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li>Set country flag <em>"q_start_dummy"</em></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Q</li>
+    <li>Gender: Male</li>
+    <li>+55 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Intellectual</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Leader Portrait: CharQ</li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"the_q"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Borg Assimilation.</li>
+<li>Borg Assimilation Defense.</li>
+<li>Borg Adaption.</li>
+<li>Colony Harvest.</li>
+<li>Transwarp conduit and Transwarp Aperture Hub.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 6: Borg Assimilation.</h2>
+
+<p>Button text key: <code>STH_qpedia.100.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Borg can declare their intent to assimilate their neighbours, victory forces the loser to submit to the Borg, who will eventually assimilate their culture and make them adapt to service the Collective. The AI Borg will operate a sleep cycle and will often ignore empires that are less technologically advance than themselves.</li>
+</ul>
+
+<h2>Option 2 of 6: Borg Assimilation Defense.</h2>
+
+<p>Button text key: <code>STH_qpedia.100.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Any neighbour of the Borg or allied empire who neighbours the Borg may declare a defensive war on the Collective. Also you can declare war on the Borg if they have used their colony scoop against you... those devious cyborgs.</li>
+</ul>
+
+<h2>Option 3 of 6: Borg Adaption.</h2>
+
+<p>Button text key: <code>STH_qpedia.100.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Borg fleets in battle will slowly adapt to the weapons they face reducing the damage enemy weapons inflict upon them until finally when fully adapted taking no damage from them at all. When Borg fleets are not in battle this adaptation level drops slowly. The enemies of the Borg can use special anti-Borg edicts such as Anti-Borg Frequency Remodulators or Anti-Borg Tactical Innovations to either slow down this adaption or reduce the time Borg stay adapted against their weapons. On the other hand the Borg also have a tradition tree called Adaptability that gives them bonuses to various aspects of adaptation.</li>
+</ul>
+
+<h2>Option 4 of 6: Colony Harvest.</h2>
+
+<p>Button text key: <code>STH_qpedia.100.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> To unlock the Colony harvest espionage operation you need to first adopt the Harvesting tradition tree which then makes it possible to harvest colonies from 1 pop to 15 pops. And once you have done the Hyper-Compression Patter buffers tradition the limit rises to colonies from 1 to 30 pops. However you cannot harvest anyone's homeworld or Undine colonies. Also no war or truce is allowed with the target empire when trying to harvest.</li>
+</ul>
+
+<h2>Option 5 of 6: Transwarp conduit and Transwarp Aperture Hub.</h2>
+
+<p>Button text key: <code>STH_qpedia.100.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Transwarp conduits allow ships to move between two built conduit entries (Transwarp conduit megastructures) at a very rapid rate. Initially these conduits are only available for Borg fleets to enter, but fighting against the Borg may yield the technology for other empires to also take advantage of them. The Transwarp Aparture Hub functions like regular Stellaris Quantum Catapult megastructure moving your fleet close to the set destination within the catapults range. To use the Aparture you need to have a fleet in the same system as it and then choose the Catapult-fleet option from the fleet UI.</li>
+</ul>
+
+<h2>Option 6 of 6: Back.</h2>
+
+<p>Button text key: <code>STH_qpedia.1.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.1.html">STH_qpedia.1</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.1.html">The Q Continuum</a> (<code>STH_qpedia.1</code>)</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"q_start_dummy"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"the_q"</em> is set</li></ul></li>
+    <li><strong>Kill leader:</strong><ul>
+      <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+  <li>Remove country flag <em>"q_start_dummy"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.1.html">The Q Continuum</a> (<code>STH_qpedia.1</code>) - via option 6 "The Borg Collective."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.1.html">The Q Continuum</a> (<code>STH_qpedia.1</code>) - from option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.1.html">The Q Continuum</a> (<code>STH_qpedia.1</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.100.html">The Borg Collective</a> (<code>STH_qpedia.100</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fixPortrait</code>, <code>q_start_dummy</code>, <code>the_q</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

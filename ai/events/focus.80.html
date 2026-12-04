@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>focus.80 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/focus.80.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>focus.80</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>focus.80</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/focus.html">Events &gt; focus</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=focus&amp;selectedEvent=focus.80">https://www.stnewhorizons.org/events.html?namespace=focus&amp;selectedEvent=focus.80</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>focus</code> (faction: generic, category: misc, 45 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>focus_events_1.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country type is <strong>Fail text</strong></li>
+<li><strong>Not:</strong> Country flag <em>"research_income_1000"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Clear Variable: Focus Physics Research</li>
+<li>Clear Variable: Focus Society Research</li>
+<li>Clear Variable: Focus Engineering Research</li>
+<li><strong>Export Resource Income To Variable:</strong><ul>
+  <li>Resource: Physics Research</li>
+  <li>Variable: Focus Physics Research</li></ul></li>
+<li><strong>Export Resource Income To Variable:</strong><ul>
+  <li>Resource: Society Research</li>
+  <li>Variable: Focus Society Research</li></ul></li>
+<li><strong>Export Resource Income To Variable:</strong><ul>
+  <li>Resource: Engineering Research</li>
+  <li>Variable: Focus Engineering Research</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Check Variable Arithmetic:</strong><ul>
+    <li>Which: Focus Physics Research</li>
+    <li>Add: Focus Society Research</li>
+    <li>Add: Focus Engineering Research</li>
+    <li>Value: at least 1000</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"research_income_1000"</em></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>research_income_1000</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

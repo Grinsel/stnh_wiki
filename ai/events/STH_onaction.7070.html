@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_onaction.7070 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_onaction.7070.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_onaction.7070</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_onaction.7070</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-onaction.html">Events &gt; STH_onaction</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_onaction&amp;selectedEvent=STH_onaction.7070">https://www.stnewhorizons.org/events.html?namespace=STH_onaction&amp;selectedEvent=STH_onaction.7070</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_onaction</code> (faction: generic, category: misc, 65 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_onaction_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+<li>Is a normal country</li>
+<li>Country Uses Food: <strong>yes</strong></li>
+<li><strong>Not:</strong> Country flag <em>"sth_ai_food_recovery_cooldown"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>Has Monthly Income:</strong><ul>
+    <li>Resource: Food</li>
+    <li>Value: fewer than 0</li></ul></li>
+  <li><strong>Resource Stockpile Compare:</strong><ul>
+    <li>Resource: Food</li>
+    <li>Value: fewer than 4000</li></ul></li></ul></li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li>Is a colony</li>
+  <li><strong>Any one of:</strong><ul>
+    <li>Has district <strong>Agricultural District</strong></li>
+    <li>Has district <strong>Hydroponics District</strong></li>
+    <li>Has district <strong>Hunting Ground</strong></li>
+    <li>Has district <strong>Chromodynamic Core Production District</strong></li>
+    <li>Has district <strong>Bio Cultivation Zone</strong></li>
+    <li><strong>All of:</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li>Free District Slots: at least 1</li>
+        <li>Planet Size: fewer than 25</li></ul></li>
+      <li><strong>Any one of:</strong><ul>
+        <li>Is M Class: AND Has Standard Farm District:</li>
+        <li><strong>All of:</strong><ul>
+          <li>Is M Class: <strong>no</strong></li>
+          <li><strong>Any one of:</strong><ul>
+            <li>Is Artificial Planet: <strong>yes</strong></li>
+            <li>Has Standard Farm District: <strong>yes</strong></li>
+            <li><strong>The planet:</strong><ul>
+              <li>Has Carrier Flag: Ar558</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Has Monthly Income:</strong><ul>
+      <li>Resource: Food</li>
+      <li>Value: fewer than 0</li></ul></li>
+    <li><strong>Resource Stockpile Compare:</strong><ul>
+      <li>Resource: Food</li>
+      <li>Value: fewer than 1000</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"sth_ai_food_recovery_cooldown"</em> (30 days)</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Set country flag <em>"sth_ai_food_recovery_cooldown"</em> (90 days)</li></ul></li>
+<li><em>Log: "STH_onaction.7070 - AI food recovery pass"</em></li>
+<li><strong>For every owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is a colony</li>
+    <li>Has district <strong>Agricultural District</strong> OR Has district <strong>Hydroponics District</strong> OR Has district <strong>Hunting Ground</strong> OR Has district <strong>Chromodynamic Core Production District</strong> OR Has district <strong>Bio Cultivation Zone</strong></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has district <strong>Agricultural District</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Add Zone:</strong><ul>
+      <li>District: Agricultural District</li>
+      <li>Zone: Agricultural Focus</li>
+      <li>+0 Zone Slot</li>
+      <li>Replace: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has district <strong>Hydroponics District</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Add Zone:</strong><ul>
+      <li>District: Hydroponics District</li>
+      <li>Zone: Agricultural Focus</li>
+      <li>+0 Zone Slot</li>
+      <li>Replace: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has district <strong>Hunting Ground</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Add Zone:</strong><ul>
+      <li>District: Hunting Ground</li>
+      <li>Zone: Agricultural Focus</li>
+      <li>+0 Zone Slot</li>
+      <li>Replace: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has district <strong>Chromodynamic Core Production District</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Add Zone:</strong><ul>
+      <li>District: Chromodynamic Core Production District</li>
+      <li>Zone: Agricultural Focus</li>
+      <li>+0 Zone Slot</li>
+      <li>Replace: <strong>yes</strong></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has district <strong>Bio Cultivation Zone</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Add Zone:</strong><ul>
+      <li>District: Bio Cultivation Zone</li>
+      <li>Zone: Agricultural Focus</li>
+      <li>+0 Zone Slot</li>
+      <li>Replace: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Has Monthly Income:</strong><ul>
+      <li>Resource: Food</li>
+      <li>Value: fewer than 0</li></ul></li>
+    <li><strong>Resource Stockpile Compare:</strong><ul>
+      <li>Resource: Food</li>
+      <li>Value: fewer than 1500</li></ul></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any owned planet where:</strong><ul>
+        <li>Is a colony</li>
+        <li>Has district <strong>Agricultural District</strong> OR Has district <strong>Hydroponics District</strong> OR Has district <strong>Hunting Ground</strong> OR Has district <strong>Chromodynamic Core Production District</strong> OR Has district <strong>Bio Cultivation Zone</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Sth Ai Food Recovery Targeted</li></ul></li></ul></li>
+      <li><strong>Any one of:</strong><ul>
+        <li>Is M Class: AND Has Standard Farm District:</li>
+        <li><strong>All of:</strong><ul>
+          <li>Is M Class: <strong>no</strong></li>
+          <li><strong>Any one of:</strong><ul>
+            <li>Is Artificial Planet: <strong>yes</strong></li>
+            <li>Has Standard Farm District: <strong>yes</strong></li>
+            <li><strong>The planet:</strong><ul>
+              <li>Has Carrier Flag: Ar558</li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>Any one of:</strong><ul>
+        <li>Free District Slots: at least 1</li>
+        <li>Planet Size: fewer than 25</li></ul></li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set planet flag <em>"sth_ai_food_recovery_targeted"</em> (14 days)</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is M Class: <strong>yes</strong></li>
+      <li>Has Standard Farm District: <strong>yes</strong></li>
+      <li><strong>The owner:</strong><ul>
+        <li>Uses Farmer Hunter: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Add District And Planet Size If Needed Effect:</strong><ul>
+        <li>District: Hunting Ground</li></ul></li>
+      <li><strong>Add Zone:</strong><ul>
+        <li>District: Hunting Ground</li>
+        <li>Zone: Agricultural Focus</li>
+        <li>+0 Zone Slot</li>
+        <li>Replace: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li>Is M Class: <strong>yes</strong></li>
+      <li>Has Standard Farm District: <strong>yes</strong></li>
+      <li><strong>The owner:</strong><ul>
+        <li>Is not a Machine Empire</li>
+        <li>Is Assimilator Tech: <strong>no</strong></li>
+        <li>Is Undine Empire: <strong>no</strong></li>
+        <li>Uses Farmer Hunter: <strong>no</strong></li></ul></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Has active modifier <strong>Forge</strong></li>
+        <li>Has active modifier <strong>Commercial World</strong></li>
+        <li>Has active modifier <strong>Fortress World</strong></li>
+        <li>Planet class is <strong>The Great Link</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Add District And Planet Size If Needed Effect:</strong><ul>
+        <li>District: Agricultural District</li></ul></li>
+      <li><strong>Add Zone:</strong><ul>
+        <li>District: Agricultural District</li>
+        <li>Zone: Agricultural Focus</li>
+        <li>+0 Zone Slot</li>
+        <li>Replace: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li>Is M Class: <strong>no</strong></li>
+      <li><strong>The owner:</strong><ul>
+        <li>Uses Hydroponics Farm District: <strong>yes</strong></li></ul></li>
+      <li><strong>Any one of:</strong><ul>
+        <li>Is Artificial Planet: <strong>yes</strong></li>
+        <li>Has Standard Farm District: <strong>yes</strong></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Ar558</li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Add District And Planet Size If Needed Effect:</strong><ul>
+        <li>District: Hydroponics District</li></ul></li>
+      <li><strong>Add Zone:</strong><ul>
+        <li>District: Hydroponics District</li>
+        <li>Zone: Agricultural Focus</li>
+        <li>+0 Zone Slot</li>
+        <li>Replace: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Sth Ai Food Recovery Targeted</li></ul></li></ul></li>
+      <li><strong>Any one of:</strong><ul>
+        <li>Is M Class: AND Has Standard Farm District:</li>
+        <li><strong>All of:</strong><ul>
+          <li>Is M Class: <strong>no</strong></li>
+          <li><strong>Any one of:</strong><ul>
+            <li>Is Artificial Planet: <strong>yes</strong></li>
+            <li>Has Standard Farm District: <strong>yes</strong></li>
+            <li><strong>The planet:</strong><ul>
+              <li>Has Carrier Flag: Ar558</li></ul></li></ul></li></ul></li></ul></li>
+      <li><strong>Any one of:</strong><ul>
+        <li>Free District Slots: at least 1</li>
+        <li>Planet Size: fewer than 25</li></ul></li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set planet flag <em>"sth_ai_food_recovery_targeted"</em> (14 days)</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is M Class: <strong>yes</strong></li>
+      <li>Has Standard Farm District: <strong>yes</strong></li>
+      <li><strong>The owner:</strong><ul>
+        <li>Uses Farmer Hunter: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Add District And Planet Size If Needed Effect:</strong><ul>
+        <li>District: Hunting Ground</li></ul></li>
+      <li><strong>Add Zone:</strong><ul>
+        <li>District: Hunting Ground</li>
+        <li>Zone: Agricultural Focus</li>
+        <li>+0 Zone Slot</li>
+        <li>Replace: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li>Is M Class: <strong>yes</strong></li>
+      <li>Has Standard Farm District: <strong>yes</strong></li>
+      <li><strong>The owner:</strong><ul>
+        <li>Is not a Machine Empire</li>
+        <li>Is Assimilator Tech: <strong>no</strong></li>
+        <li>Is Undine Empire: <strong>no</strong></li>
+        <li>Uses Farmer Hunter: <strong>no</strong></li></ul></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Has active modifier <strong>Forge</strong></li>
+        <li>Has active modifier <strong>Commercial World</strong></li>
+        <li>Has active modifier <strong>Fortress World</strong></li>
+        <li>Planet class is <strong>The Great Link</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Add District And Planet Size If Needed Effect:</strong><ul>
+        <li>District: Agricultural District</li></ul></li>
+      <li><strong>Add Zone:</strong><ul>
+        <li>District: Agricultural District</li>
+        <li>Zone: Agricultural Focus</li>
+        <li>+0 Zone Slot</li>
+        <li>Replace: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li>Is M Class: <strong>no</strong></li>
+      <li><strong>The owner:</strong><ul>
+        <li>Uses Hydroponics Farm District: <strong>yes</strong></li></ul></li>
+      <li><strong>Any one of:</strong><ul>
+        <li>Is Artificial Planet: <strong>yes</strong></li>
+        <li>Has Standard Farm District: <strong>yes</strong></li>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Ar558</li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Add District And Planet Size If Needed Effect:</strong><ul>
+        <li>District: Hydroponics District</li></ul></li>
+      <li><strong>Add Zone:</strong><ul>
+        <li>District: Hydroponics District</li>
+        <li>Zone: Agricultural Focus</li>
+        <li>+0 Zone Slot</li>
+        <li>Replace: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_ai_food_recovery_cooldown</code>, <code>sth_ai_food_recovery_targeted</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

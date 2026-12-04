@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Allegations of Espionage - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/espionage.1072.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Allegations of Espionage</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>espionage.1072</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/espionage.html">Events &gt; espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1072">https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1072</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>espionage</code> (faction: generic, category: misc, 33 events)</li>
+<li><strong>Title:</strong> Allegations of Espionage (text key <code>espionage.1072.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_diplomacy_bad</code> (<a href="https://www.stnewhorizons.org/pictures/diplomacy_bad.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_espionage_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [from.GetName] accuses us of hostile espionage. Their claims - that we sent operatives to conduct abhorrent acts of aggression against them - are built upon shaky and misattributed evidence.</p>
+
+<p>Whatever the credibility or reasoning behind this allegation, it has resulted in a diplomatic sanction from the [from.GetName]. We are not likely to see any direct consequences from this, but it's unlikely this smear will go unnoticed by any of their other allies, or even our own.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Unfortunate.</li>
+</ol>
+
+<h2>Option 1 of 1: Unfortunate.</h2>
+
+<p>Button text: Unfortunate. (key <code>UNFORTUNATE</code>)</p>
+
+<p>This button text is used if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Unfriendly: <strong>yes</strong></li>
+  <li>Is Xenophobe</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li><strong>The federation:</strong><ul>
+      <li>Is the same as The root scope -&gt; The federation</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Tooltip info:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li>Apply opinion modifier <em>"opinion_smear_campaign_espionage"</em> towards The root scope</li>
+      <li><strong>The federation:</strong><ul>
+        <li>-20 Add Cohesion</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Tooltip info:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li>Apply opinion modifier <em>"opinion_smear_campaign_espionage"</em> towards The root scope</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>) - via option 2 "The galaxy shall hear of this!", option 5 "Somebody must be held accountable."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3010.html">Smear Campaign Detected</a> (<code>operation.3010</code>) - via option 1 "Play along. We'll keep this deception to ourselves."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/espionage.1070.html">Hostile Infiltration Detected</a> (<code>espionage.1070</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1072.html">Allegations of Espionage</a> (<code>espionage.1072</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

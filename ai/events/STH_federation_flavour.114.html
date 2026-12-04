@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Trill Symbiosis Commission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.114.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Trill Symbiosis Commission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_flavour.114</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.html">Events &gt; STH_federation_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.114">https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.114</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_flavour</code> (faction: federation, category: misc, 80 events)</li>
+<li><strong>Title:</strong> Trill Symbiosis Commission (text key <code>STH_federation_flavour.114.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>federation_council_room</code></li>
+<li><strong>Source file:</strong> <code>STH_federation_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings [Root.GetRulerName], I am representing the Trill Symbiosis Commission, for a long time we Trill have kept the nature of our symbiotic nature existence, but with our joining the Federation, we feel the need to declare the secrets of the Trill.</p>
+
+<p>We require your support to ensure the continued existence of our way of life and our very nature.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>From:</strong><ul>
+  <li>Country flag <em>"trill_republic"</em> is set</li></ul></li>
+<li><strong>FromFrom:</strong><ul>
+  <li>Situation Progress: more than 100</li>
+  <li><strong>Not:</strong> Has Situation Flag: Federation Integration Trill</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>From:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Stnh Commander: OR Leader Class: Scientist</li></ul></li>
+    <li>Remember this as target <em>"accessionStateLeader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Support the Commission.</li>
+<li>Reject the Commission.</li>
+</ol>
+
+<h2>Option 1 of 2: Support the Commission.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.114.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Unity: Amount: at least 25</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>FromFrom:</strong><ul>
+  <li>Set Situation Flag: Federation Integration Trill</li></ul></li>
+<li>Set country flag <em>"trill_symbiosis_commission_allowed"</em></li>
+<li>Tiny Fixed Unity Cost: <strong>yes</strong></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>trill_symbiosis_commission_allowed</code></p>
+
+<h2>Option 2 of 2: Reject the Commission.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.114.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Unity Reward: <strong>yes</strong></li>
+<li><strong>FromFrom:</strong><ul>
+  <li>-900 Add Situation Progress</li>
+  <li>Set Situation Flag: Federation Integration Trill</li></ul></li>
+<li>Set country flag <em>"trill_symbiosis_commission_banned"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>trill_symbiosis_commission_banned</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>trill_symbiosis_commission_allowed</code>, <code>trill_symbiosis_commission_banned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

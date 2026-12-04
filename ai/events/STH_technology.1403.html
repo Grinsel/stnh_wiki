@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Starbird Prototype - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_technology.1403.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Starbird Prototype</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_technology.1403</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-technology.html">Events &gt; STH_technology</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.1403">https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.1403</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_technology</code> (faction: generic, category: misc, 97 events)</li>
+<li><strong>Title:</strong> Starbird Prototype (text key <code>STH_technology.1403.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>generic_science_room</code> (<a href="https://www.stnewhorizons.org/pictures/generic_science_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_technology_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Jolan Tru [Root.GetRulerTitle] [Root.GetRulerName]. It is I, Science Head [scientist.GetName], reporting on schedule. The design division would like to inform you that the designs for the new prototype have been completed and offer much more than we initially anticipated. The design has numerous advantages we can pursue to ensure our vessels are far superior than our foes. Which avenue do you wish us to develop further?</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Save Engineering Scientist: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Can you provide more information?</li>
+<li>Streamline Production</li>
+<li>Reduce Material Cost</li>
+<li>Reinforced Hull</li>
+<li>Ask again in six months.</li>
+</ol>
+
+<h2>Option 1 of 5: Can you provide more information?</h2>
+
+<p>Button text key: <code>STH_technology.1000.q</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Certainly, [Root.GetRulerTitle]. As you know, following the research and development of our prototype, we have found numerous improvements that could be taken to improve the design of all Starbird archetype ships. Streamline Production: The design of all archetype ships will be streamlined, resulting in an improved build speed at our shipyards. (+50% Faster Build Speed) Reduced Material: Superfluous compartments and systems can be removed, resulting in a lower material cost to build all archetype ships. (-10% Alloys Build Cost) Reinforced Hull: Initial testing shows some weak areas of the hull of all archetype ships that can be reinforced in order to boost overall structural integrity. (+725 Hull)</li>
+</ul>
+
+<h2>Option 2 of 5: Streamline Production</h2>
+
+<p>Button text key: <code>STH_technology.1100.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Starbird Prototype</li>
+    <li>Message: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h2>Option 3 of 5: Reduce Material Cost</h2>
+
+<p>Button text key: <code>STH_technology.1100.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Starbird Prototype</li>
+    <li>Message: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h2>Option 4 of 5: Reinforced Hull</h2>
+
+<p>Button text key: <code>STH_technology.1100.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Starbird Prototype</li>
+    <li>Message: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h2>Option 5 of 5: Ask again in six months.</h2>
+
+<p>Button text key: <code>STH_remind_6_months</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1403.html">STH_technology.1403</a> after 180 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1403.html">Starbird Prototype</a> (<code>STH_technology.1403</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.4.html"><code>STH_technology.4</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1403.html">Starbird Prototype</a> (<code>STH_technology.1403</code>) - via option 5 "Ask again in six months."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1403.html">Starbird Prototype</a> (<code>STH_technology.1403</code>) - from option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.4.html"><code>STH_technology.4</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.4.html"><code>STH_technology.4</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1401.html">Interceptor Prototype</a> (<code>STH_technology.1401</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1402.html">Warbird Prototype</a> (<code>STH_technology.1402</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1403.html">Starbird Prototype</a> (<code>STH_technology.1403</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

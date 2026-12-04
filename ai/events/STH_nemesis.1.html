@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Reman Discontent - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_nemesis.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Reman Discontent</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_nemesis.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.html">Events &gt; STH_nemesis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&amp;selectedEvent=STH_nemesis.1">https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&amp;selectedEvent=STH_nemesis.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_nemesis</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Reman Discontent (text key <code>STH_nemesis.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_reman1</code> (<a href="https://www.stnewhorizons.org/pictures/reman1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_nemesis_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle], after years of sulking in their dark pits on that pitiful rock of a planet Remus, we have been approached by a group of Remans represented by an individual who only refers to himself as the 'Viceroy'. They are requesting equal rights within the [Root.GetName] and the same status as the ordinary Romulan citizen. Granting them these rights would appease the Reman population, but would cause uproar across the Romulan Empire and massive discontent within our Romulan population, who would never approve of being considered equal to these Reman veruul!</p>
+
+<p>Our military leaders have also reminded us that this would also hit our Dilithium production and rid us of valuable foot soldiers.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Are Story Events Allowed: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"reman_uprising_free"</em> is set</li>
+  <li>Country flag <em>"reman_uprising_rejected"</em> is set</li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: at least 80</li>
+    <li>Years passed: fewer than 99</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Years passed: at least 15</li></ul></li></ul></li>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li><strong>The planet:</strong><ul>
+    <li>Has Carrier Flag: Planet Remus</li></ul></li></ul></li>
+<li><strong>Any Owned Pop Group:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li>
+  <li><strong>Has Citizenship Type:</strong><ul>
+    <li>Type: Slaves</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"reman_uprising_1"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Denied! Return them to the dark!</li>
+<li>Grant them their freedom.</li>
+</ol>
+
+<h2>Option 1 of 2: Denied! Return them to the dark!</h2>
+
+<p>Button text key: <code>STH_nemesis.1.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Plus Fixed Dilithium Reward: <strong>yes</strong></li>
+<li>Set country flag <em>"reman_uprising_rejected"</em> (10 years)</li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Dilithium</li>
+  <li><code>value = 0.01</code></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Remus</li></ul></li></ul></li>
+  <li>Apply modifier <strong>"Reman discontent"</strong> for 3600 days</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has communications with The root scope</li>
+      <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.2.html">STH_nemesis.2</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 50</code></li>
+<li><strong>More likely (x1000)</strong> if Canon Mode Activated:</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.2.html">Reman equal status rejected</a> (<code>STH_nemesis.2</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>reman_uprising_rejected</code></p>
+
+<h2>Option 2 of 2: Grant them their freedom.</h2>
+
+<p>Button text key: <code>STH_nemesis.1.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"reman_uprising_free"</em></li>
+<li>Large Fixed Dilithium Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li><strong>Set Citizenship Type:</strong><ul>
+      <li>Type: Residence</li>
+      <li>Cooldown: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Dilithium</li>
+  <li><code>value = -0.05</code></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Remus</li></ul></li></ul></li>
+  <li>Apply modifier <strong>"Reman Freedom"</strong> for 3600 days</li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Romulus</li></ul></li></ul></li>
+  <li>Apply modifier <strong>"Romulan anger at Reman freedom"</strong> for 3600 days</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.4.html">STH_nemesis.4</a> after 360 days (random delay up to 60 days)</li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has communications with The root scope</li>
+      <li><strong>Not:</strong> Is the same as The root scope</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.3.html">STH_nemesis.3</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>Blocked</strong> if Canon Mode Activated:</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.3.html">Reman equal status granted</a> (<code>STH_nemesis.3</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.4.html">Reman population attacked</a> (<code>STH_nemesis.4</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>reman_uprising_free</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.2.html">Reman equal status rejected</a> (<code>STH_nemesis.2</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.3.html">Reman equal status granted</a> (<code>STH_nemesis.3</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.4.html">Reman population attacked</a> (<code>STH_nemesis.4</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 7.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.20.html">The Reman Question</a> (<code>STH_nemesis.20</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.30.html">The Reman Problem</a> (<code>STH_nemesis.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.3.html">Reman equal status granted</a> (<code>STH_nemesis.3</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.1.html">Reman Discontent</a> (<code>STH_nemesis.1</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>reman_uprising_1</code>, <code>reman_uprising_free</code>, <code>reman_uprising_rejected</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

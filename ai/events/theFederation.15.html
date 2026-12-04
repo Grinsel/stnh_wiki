@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>New leaders to join the Federation - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/theFederation.15.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>New leaders to join the Federation</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>theFederation.15</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/thefederation.html">Events &gt; theFederation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.15">https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.15</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>theFederation</code> (faction: federation, category: misc, 119 events)</li>
+<li><strong>Title:</strong> New leaders to join the Federation (text key <code>theFederation.15.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_FederationLeaders</code> (<a href="https://www.stnewhorizons.org/pictures/FederationLeaders.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Following the signing of the Federation Charter, a number of influential leaders from each of the founding worlds have stepped forward to join the fledgling United Federation of Planets services and its new deep space exploratory and defense service, Starfleet. From this point forward the Federation members will pool their resources and the best and brightest from each world will be encouraged to serve the Federation and Starfleet Command.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The capital planet:</strong><ul>
+  <li>Remember this as target <em>"ufp_location"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Is United Earth Ufp: <strong>yes</strong></li>
+    <li>Is AI-controlled</li>
+    <li>Country type is <strong>Ufp Member World</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"ue_ufp"</em></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:DenobulanSpecies</li>
+    <li>Name: Phlox</li>
+    <li>Gender: Male</li>
+    <li>+45 Set Age</li>
+    <li>+3 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li>Background Ethic: Xenophile</li>
+    <li>Custom Catch Phrase: If you're going to try to embrace new worlds, you must try to embrace new ideas.</li>
+    <li>Custom Description: Phlox was born sometime in the late 21st century on Denobula, in the Denobula Triaxa system becoming a physician circa 2115.</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Medical Consultant</li>
+      <li>Trait: Intellectual</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"phlox"</em></li>
+      <li>Change Background Job: Medical Intern</li>
+      <li>Change Leader Portrait: CharPhlox</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader flag <em>"jonathanArcher"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Scientist</li>
+      <li>Species: Event Target:HumanSpecies</li>
+      <li>Name: Jonathan Archer</li>
+      <li>Gender: Male</li>
+      <li>+45 Set Age</li>
+      <li>+3 Skill</li>
+      <li>Randomize Traits: <strong>no</strong></li>
+      <li>Background Ethic: Xenophile</li>
+      <li>Custom Catch Phrase: We're going to stumble, make mistakes... I'm sure more than a few before we find our footing. But we're going to learn from those mistakes. That's what being Human is all about.</li>
+      <li>Custom Description: Son of renowned warp engineer Henry Archer, he took his father's engine and humanity's dreams further than anyone believed possible. Considered by many to be the greatest explorer of the 22nd century.</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Roamer</li>
+        <li>Trait: Scout</li>
+        <li>Trait: Prized Beagle</li>
+        <li>Trait: Elite Admiral</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Recruitable: <strong>yes</strong></li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Set leader flag <em>"jonathanArcher"</em></li>
+        <li>Set leader flag <em>"sthero"</em></li>
+        <li>Set leader flag <em>"leader_boost"</em></li>
+        <li>Change Leader Portrait: Jon Archer</li>
+        <li>Hero Recruit Message: <strong>yes</strong></li>
+        <li>Change Background Job: Test Pilot</li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Official</li>
+      <li>Species: Event Target:HumanSpecies</li>
+      <li>Name: Nathan Samuels</li>
+      <li>Gender: Male</li>
+      <li>+45 Set Age</li>
+      <li>+2 Skill</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Frontier Spirit</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Recruitable: <strong>yes</strong></li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Set leader flag <em>"leader_boost"</em></li>
+        <li>Set leader flag <em>"nathanSamuels"</em></li>
+        <li>Hero Recruit Message: <strong>yes</strong></li>
+        <li>Change Background Job: Government Employee</li>
+        <li>Change Leader Portrait: Leader Male 01</li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is player-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Spawn Legend Intrepid: <strong>yes</strong></li>
+    <li><strong>Pick a random owned fleet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Ship flag <em>"nx_01"</em> is set</li></ul></li></ul></li>
+      <li>Transfer control to: The root scope</li>
+      <li>Transfer ownership to: The root scope</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Is a Vulcan story empire</li>
+    <li>Is AI-controlled</li>
+    <li>Country type is <strong>Ufp Member World</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:VulcanSpecies</li>
+    <li>Name: Soval</li>
+    <li>Gender: Male</li>
+    <li>+169 Set Age</li>
+    <li>+3 Skill</li>
+    <li>Custom Description: Soval was the Vulcan ambassador to Earth from the 2120s to the 2150s before becoming a key member of the fledgling United Federation of Planets.</li>
+    <li>Background Ethic: Pacifist</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Diplomat</li>
+      <li>Trait: Intellectual</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"soval"</em></li>
+      <li>Change Leader Portrait: CharSoval</li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Senior Ambassador</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader flag <em>"tpol"</em> is set</li></ul></li>
+      <li><strong>Any Pool Leader:</strong><ul>
+        <li>Leader flag <em>"tpol"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Scientist</li>
+      <li>Species: Event Target:VulcanSpecies</li>
+      <li>Name: T'Pol</li>
+      <li>Gender: Female</li>
+      <li>+40 Set Age</li>
+      <li>+2 Skill</li>
+      <li>Custom Catch Phrase: My experience with Humans is limited, but I've come to learn that they are quite resourceful.</li>
+      <li>Custom Description: Born 2088 on Vulcan, T'Pol became the first non-human officer to serve in United Earth's Starfleet, her brilliant scientific mind aiding the crew of the NX-01 on many occassions.</li>
+      <li>Background Ethic: Pacifist</li>
+      <li>Randomize Traits: <strong>no</strong></li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Legendary Admiral</li>
+        <li>Trait: Meticulous</li>
+        <li>Trait: Intellectual</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Recruitable: <strong>yes</strong></li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Change Leader Portrait: T'Pol (Mirror)</li>
+        <li>Set leader flag <em>"sthero1"</em></li>
+        <li>Set leader flag <em>"tpol"</em></li>
+        <li>Hero Recruit Message: <strong>yes</strong></li>
+        <li>Change Background Job: Chief Science Officer</li>
+        <li><strong>Change Leader Birthday:</strong><ul>
+          <li>BIRTHDAY: 2088</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader flag <em>"phlox"</em> is set</li></ul></li>
+      <li><strong>Any Pool Leader:</strong><ul>
+        <li>Leader flag <em>"phlox"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Scientist</li>
+      <li>Species: Event Target:DenobulanSpecies</li>
+      <li>Name: Phlox</li>
+      <li>Gender: Male</li>
+      <li>+45 Set Age</li>
+      <li>+3 Skill</li>
+      <li>Randomize Traits: <strong>no</strong></li>
+      <li>Background Ethic: Xenophile</li>
+      <li>Custom Catch Phrase: If you're going to try to embrace new worlds, you must try to embrace new ideas.</li>
+      <li>Custom Description: Phlox was born sometime in the late 21st century on Denobula, in the Denobula Triaxa system becoming a physician circa 2115.</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Medical Consultant</li>
+        <li>Trait: Intellectual</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Recruitable: <strong>yes</strong></li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Set leader flag <em>"phlox"</em></li>
+        <li>Change Background Job: Medical Intern</li>
+        <li>Change Leader Portrait: CharPhlox</li></ul></li></ul></li></ul></li>
+  <li>Spawn Hero Ship ENT VUL UFP: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"andorian_empire"</em> is set</li>
+    <li>Is AI-controlled</li>
+    <li>Country type is <strong>Ufp Member World</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader flag <em>"thylekShran"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Commander</li>
+      <li>Species: Event Target:AndorianSpecies</li>
+      <li>Name: Thy'Lek Shran</li>
+      <li>Gender: Male</li>
+      <li>+47 Set Age</li>
+      <li>+3 Skill</li>
+      <li>Randomize Traits: <strong>no</strong></li>
+      <li>Background Ethic: Militarist</li>
+      <li>Custom Catch Phrase: And tell Archer, we're not even anymore. He owes me!</li>
+      <li>Custom Description: Thy'lek Shran was an Andorian commander in the Imperial Guard in the 2150s. Despite a rocky start with humanity, he became one of its greatest supporters and allies.</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Aggressive</li>
+        <li>Trait: Unyielding</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Recruitable: <strong>yes</strong></li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Set leader flag <em>"thylekShran"</em></li>
+        <li>Hero Recruit Message: <strong>yes</strong></li>
+        <li>Change Leader Portrait: CharShran</li>
+        <li>Change Background Job: Commanding Officer</li></ul></li></ul></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:AenarSpecies</li>
+    <li>Name: Jhamel</li>
+    <li>Gender: Female</li>
+    <li>+30 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Careful</li>
+      <li>Trait: Expertise: Psionics</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"jhamel"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: None</li></ul></li></ul></li>
+  <li>Spawn Hero Ship ENT ADR UFP: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"tellarian_technocracy"</em> is set</li>
+    <li>Is AI-controlled</li>
+    <li>Country type is <strong>Ufp Member World</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader flag <em>"tellargral"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Official</li>
+      <li>Species: Event Target:TellariteSpecies</li>
+      <li>Name: Gora Bim Gral</li>
+      <li>Gender: Male</li>
+      <li>+59 Set Age</li>
+      <li>+3 Skill</li>
+      <li>Randomize Traits: <strong>no</strong></li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Wall Builder</li>
+        <li>Trait: Retired Fleet Officer</li>
+        <li>Trait: Diplomat</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Recruitable: <strong>yes</strong></li>
+        <li>Set leader flag <em>"tellargral"</em></li>
+        <li>Hero Recruit Message: <strong>yes</strong></li>
+        <li>Change Leader Portrait: CharGral</li>
+        <li>Change Background Job: Senior Ambassador</li></ul></li></ul></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li>Species: Event Target:TellariteSpecies</li>
+    <li>Name: Skalaar</li>
+    <li>Gender: Male</li>
+    <li>+40 Set Age</li>
+    <li>+2 Skill</li>
+    <li>Randomize Traits: <strong>no</strong></li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Engineer</li>
+      <li>Trait: Expertise: Computing</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Recruitable: <strong>yes</strong></li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"tellarskalaar"</em></li>
+      <li>Hero Recruit Message: <strong>yes</strong></li>
+      <li>Change Background Job: Engineer Officer</li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li><strong>For any owned leader where:</strong><ul>
+        <li>Leader flag <em>"phlox"</em> is set</li></ul></li>
+      <li><strong>Any Pool Leader:</strong><ul>
+        <li>Leader flag <em>"phlox"</em> is set</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Scientist</li>
+      <li>Species: Event Target:DenobulanSpecies</li>
+      <li>Name: Phlox</li>
+      <li>Gender: Male</li>
+      <li>+45 Set Age</li>
+      <li>+3 Skill</li>
+      <li>Randomize Traits: <strong>no</strong></li>
+      <li>Background Ethic: Xenophile</li>
+      <li>Custom Catch Phrase: If you're going to try to embrace new worlds, you must try to embrace new ideas.</li>
+      <li>Custom Description: Phlox was born sometime in the late 21st century on Denobula, in the Denobula Triaxa system becoming a physician circa 2115.</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Medical Consultant</li>
+        <li>Trait: Intellectual</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Recruitable: <strong>yes</strong></li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Set leader flag <em>"phlox"</em></li>
+        <li>Change Background Job: Medical Intern</li>
+        <li>Change Leader Portrait: CharPhlox</li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is player-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Spawn Legend Pralim UFP: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Welcome to the Federation's service.</li>
+</ol>
+
+<h2>Option 1 of 1: Welcome to the Federation's service.</h2>
+
+<p>Button text key: <code>theFederation.15.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 100</code></li>
+        <li>Global flag <em>"galactic_war_YES"</em> is set</li></ul></li>
+      <li><strong>Pick a random country:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Country flag <em>"romulan_star_empire"</em> is set</li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war_story.30.html">STH_war_story.30</a> after 180 days (random delay up to 30 days)</li></ul></li>
+      <li>Set global flag <em>"earth_romulan_war_pending"</em></li></ul></li>
+    <li><strong>50:</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.30.html">Threats to the Raptors Rule</a> (<code>STH_war_story.30</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>earth_romulan_war_pending</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/theFederation.16.html">Starfleet Command</a> (<code>theFederation.16</code>) - via option 1 "Understood."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war_story.30.html">Threats to the Raptors Rule</a> (<code>STH_war_story.30</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 20.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.11.html">An invitation to join the peace summit at Babel One</a> (<code>STH_babel.11</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.30.html"><code>STH_babel.30</code></a></li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.31.html"><code>STH_babel.31</code></a></li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.32.html"><code>STH_babel.32</code></a></li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_babel.13.html">The Coalition of Planets Formed</a> (<code>STH_babel.13</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1.html">The United Federation of Planets</a> (<code>theFederation.1</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1004.html"><code>theFederation.1004</code></a></li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/theFederation.10.html">The United Federation of Planets</a> (<code>theFederation.10</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/theFederation.14.html"><code>theFederation.14</code></a></li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/theFederation.16.html">Starfleet Command</a> (<code>theFederation.16</code>)</li>
+<li>depth 20: <a href="https://www.stnewhorizons.org/ai/events/theFederation.15.html">New leaders to join the Federation</a> (<code>theFederation.15</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>earth_romulan_war_pending</code>, <code>fixPortrait</code>, <code>jhamel</code>, <code>jonathanArcher</code>, <code>leader_boost</code>, <code>nathanSamuels</code>, <code>phlox</code>, <code>soval</code>, <code>sthero</code>, <code>sthero1</code>, <code>tellargral</code>, <code>tellarskalaar</code>, <code>thylekShran</code>, <code>tpol</code>, <code>ue_ufp</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

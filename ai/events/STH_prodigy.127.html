@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Prodigy - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Prodigy</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_prodigy.127</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.html">Events &gt; STH_prodigy</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.127">https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.127</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_prodigy</code> (faction: generic, category: story, 89 events)</li>
+<li><strong>Title:</strong> Prodigy (text key <code>STH_prodigy.127.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_prodigy_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings all, I am [tempLeader] and I wanted to thank you for your efforts in resolving the Protostar crisis and time to reward these young leaders with a pace amongst our ranks.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 10000</code></li>
+      <li>Leader flag <em>"kathrynJaneway"</em> is set</li></ul></li></ul></li>
+  <li>Remember this as target <em>"tempLeader"</em></li></ul></li>
+<li><strong>Create a new species:</strong><ul>
+  <li>Class: Humanoid</li>
+  <li>Name: Mellanoid Slime Worm</li>
+  <li>Portrait:</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Extremely Adaptive</li>
+    <li>Trait: Very Strong</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Remember this globally as target <em>"mellanoidSpecies"</em></li></ul></li></ul></li>
+<li><strong>Random Galaxy Species:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li>Remember this as target <em>"vau_nakatSpecies"</em></li></ul></li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>Recruit Dal.</li>
+<li>Recruit Gwyndala.</li>
+<li>Recruit Rok-Tahk.</li>
+<li>Recruit Jankom Pog.</li>
+<li>Recruit Zero.</li>
+<li>Recruit Murf.</li>
+<li>Continue</li>
+</ol>
+
+<h2>Option 1 of 7: Recruit Dal.</h2>
+
+<p>Button text key: <code>STH_prodigy.127.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"prodigy_dal_recruited"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"prodigy_dal_recruited"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">STH_prodigy.127</a></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: Dal R'El</li>
+  <li>Gender: Male</li>
+  <li>+17 Set Age</li>
+  <li>+1 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Custom Description: Dal was created as a Human Augment hybrid by the protégés of geneticist Dr. Arik Soong through artificial hybrid speciation and served as the defacto leader of the Protostar crew.</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Wizkid</li>
+    <li>Trait: Squadron Leader</li>
+    <li>Trait: Genetically Augmented</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"dalrel"</em></li>
+    <li>Change Leader Portrait: CharDal 2</li>
+    <li>Set leader flag <em>"fixPortrait"</em></li>
+    <li>Change Background Job: Starfleet Recruit</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">Prodigy</a> (<code>STH_prodigy.127</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dalrel</code>, <code>fixPortrait</code>, <code>prodigy_dal_recruited</code></p>
+
+<h2>Option 2 of 7: Recruit Gwyndala.</h2>
+
+<p>Button text key: <code>STH_prodigy.127.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"prodigy_gwyndala_recruited"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"prodigy_gwyndala_recruited"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">STH_prodigy.127</a></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:Vau NakatSpecies</li>
+  <li>Name: Gwyndala</li>
+  <li>Gender: Female</li>
+  <li>+17 Set Age</li>
+  <li>+1 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Background Planet: Event Target:Planet Solum</li>
+  <li>Custom Description: Gwyndala, more commonly called Gwyn, later christened the Unifier was the artificially created daughter of the Diviner, who turned her back on the Order to align with the crew of the Protostar.</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Logician</li>
+    <li>Trait: Resilient</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"gwyndala"</em></li>
+    <li>Change Background Job: Starfleet Recruit</li>
+    <li>Change Leader Portrait: CharGwyndala</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">Prodigy</a> (<code>STH_prodigy.127</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>gwyndala</code>, <code>prodigy_gwyndala_recruited</code></p>
+
+<h2>Option 3 of 7: Recruit Rok-Tahk.</h2>
+
+<p>Button text key: <code>STH_prodigy.127.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"prodigy_rok_tok_recruited"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"prodigy_rok_tok_recruited"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">STH_prodigy.127</a></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Scientist</li>
+  <li>Species: Event Target:BrikarianSpecies</li>
+  <li>Name: Rok-Tahk</li>
+  <li>Gender: Female</li>
+  <li>+8 Set Age</li>
+  <li>+1 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Background Planet: Event Target:Planet Brikar</li>
+  <li>Custom Description: More than just the Monster that many thought she was, Rok has a brilliant scientific mind and a fiercely loyal friend and member of the Protostar's crew.</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Expertise: Biology</li>
+    <li>Trait: Expertise: New Worlds</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"roktahk"</em></li>
+    <li>Change Leader Portrait: CharRokTok 2</li>
+    <li>Set leader flag <em>"fixPortrait"</em></li>
+    <li>Change Background Job: Starfleet Recruit</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">Prodigy</a> (<code>STH_prodigy.127</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fixPortrait</code>, <code>prodigy_rok_tok_recruited</code>, <code>roktahk</code></p>
+
+<h2>Option 4 of 7: Recruit Jankom Pog.</h2>
+
+<p>Button text key: <code>STH_prodigy.127.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"prodigy_jankom_recruited"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"prodigy_jankom_recruited"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">STH_prodigy.127</a></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Scientist</li>
+  <li>Species: Event Target:TellariteSpecies</li>
+  <li>Name: Jankom Pog</li>
+  <li>Gender: Male</li>
+  <li>+16 Set Age</li>
+  <li>+1 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Background Planet: Event Target:TellarPlanet</li>
+  <li>Custom Description: Born on Tellar Prime before the Federation was formed and part of a sleeper ship destined for the Delta Quadrant, Jankom's sacrifice set him on a course with the crew of the Protostar.</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Engineer</li>
+    <li>Trait: Aggressive</li>
+    <li>Trait: Cybernetically Enhanced</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"jankompog"</em></li>
+    <li>Change Background Job: Starfleet Recruit</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">Prodigy</a> (<code>STH_prodigy.127</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>jankompog</code>, <code>prodigy_jankom_recruited</code></p>
+
+<h2>Option 5 of 7: Recruit Zero.</h2>
+
+<p>Button text key: <code>STH_prodigy.127.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"prodigy_zero_recruited"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"prodigy_zero_recruited"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">STH_prodigy.127</a></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Scientist</li>
+  <li>Species: Event Target:MedusanSpecies</li>
+  <li>Name: Zero</li>
+  <li>+70 Set Age</li>
+  <li>+1 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Background Planet: Event Target:PlanetVisalayan</li>
+  <li>Custom Description: Zero was a Medusan who lived during the late 24th century after being captured by Kazon Raiders they escaped with the help of the Protostar's crew.</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Expertise: Computing</li>
+    <li>Trait: Doctor</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"zero"</em></li>
+    <li>Change Leader Portrait: CharZero</li>
+    <li>Change Background Job: Starfleet Recruit</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">Prodigy</a> (<code>STH_prodigy.127</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>prodigy_zero_recruited</code>, <code>zero</code></p>
+
+<h2>Option 6 of 7: Recruit Murf.</h2>
+
+<p>Button text key: <code>STH_prodigy.127.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"prodigy_murf_recruited"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"prodigy_murf_recruited"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">STH_prodigy.127</a></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:MellanoidSpecies</li>
+  <li>Name: Murf</li>
+  <li>Gender: Male</li>
+  <li>+5 Set Age</li>
+  <li>+1 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Custom Description: Murf was a Mellanoid slime worm who joined the crew of the Protostar and quickly became a vital tactical officer and beloved member of the crew.</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Security Officer</li>
+    <li>Trait: Army Logistician</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"murf"</em></li>
+    <li>Change Leader Portrait: CharMurf</li>
+    <li>Change Background Job: Starfleet Recruit</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">Prodigy</a> (<code>STH_prodigy.127</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>murf</code>, <code>prodigy_murf_recruited</code></p>
+
+<h2>Option 7 of 7: Continue</h2>
+
+<p>Button text key: <code>CONTINUE</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.120.html"><code>STH_prodigy.120</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">Prodigy</a> (<code>STH_prodigy.127</code>) - via option 1 "Recruit Dal.", option 2 "Recruit Gwyndala.", option 3 "Recruit Rok-Tahk.", option 4 "Recruit Jankom Pog.", option 5 "Recruit Zero.", option 6 "Recruit Murf."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">Prodigy</a> (<code>STH_prodigy.127</code>) - from option 1, option 2, option 3, option 4, option 5, option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 58 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/action.1.html">First Contact</a> (<code>action.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.123.html">Harsh Words from Solum</a> (<code>STH_prodigy.123</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.120.html"><code>STH_prodigy.120</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_prodigy.127.html">Prodigy</a> (<code>STH_prodigy.127</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>dalrel</code>, <code>fixPortrait</code>, <code>gwyndala</code>, <code>jankompog</code>, <code>murf</code>, <code>prodigy_dal_recruited</code>, <code>prodigy_gwyndala_recruited</code>, <code>prodigy_jankom_recruited</code>, <code>prodigy_murf_recruited</code>, <code>prodigy_rok_tok_recruited</code>, <code>prodigy_zero_recruited</code>, <code>roktahk</code>, <code>zero</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

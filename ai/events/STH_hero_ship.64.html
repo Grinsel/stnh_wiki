@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>USS Enterprise Refit - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.64.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>USS Enterprise Refit</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_ship.64</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship.html">Events &gt; STH_hero_ship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&amp;selectedEvent=STH_hero_ship.64">https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&amp;selectedEvent=STH_hero_ship.64</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_ship</code> (faction: generic, category: misc, 25 events)</li>
+<li><strong>Title:</strong> USS Enterprise Refit (text key <code>STH_hero_ship.64.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starfleetTMPEra</code> (<a href="https://www.stnewhorizons.org/pictures/starfleetTMPEra.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_ship_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As one of the first of the Constitution-class starships to undergo a major refit program the Enterprise's refit took many months of hard work and essentially a new vessel was built onto the bones of the old, replacing virtually every major system. These refits allowed USS Enterprise and her sister ships to continued to serve a prominent prominent role at the front line of Starfleet.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"united_earth"</em> is set OR Country flag <em>"united_federation_of_planets"</em> is set OR Country flag <em>"terra_prime"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>End event chain: <em>"tos_refit_event_chain"</em></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"tmp_in_progess"</em> is set</li></ul></li>
+  <li>Set Event Locked: <strong>no</strong></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>The leader exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The leader:</strong><ul>
+      <li>Remember this as target <em>"enterpriseLeader"</em></li>
+      <li>Unassign leader</li></ul></li></ul></li>
+  <li>Delete Fleet: This</li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li><strong>Settings:</strong><ul>
+    <li>Spawn Debris: <strong>no</strong></li>
+    <li>Is Boss: <strong>no</strong></li></ul></li>
+  <li>Name: USS Enterprise</li>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: The root scope -&gt; The owner</li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name: Enterprise NCC-1701</li>
+      <li>Design: Constitution-Class Refit</li>
+      <li>Graphical Culture: In Federation</li></ul></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> root.capital_scope</li>
+      <li>+100 Distance</li>
+      <li>+100 Angle</li></ul></li></ul></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Assign leader: Target "enterpriseLeader"</li></ul></li>
+<li><strong>The newly created ship:</strong><ul>
+  <li>Set ship flag <em>"hero_ship_enterprise"</em></li>
+  <li>Set ship flag <em>"legend_ship"</em></li>
+  <li>Apply modifier <strong>"TMP"</strong></li>
+  <li>Apply modifier <strong>"Enterprise"</strong></li>
+  <li>Remember this as target <em>"tmp_enterprise"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.63.html">USS Enterprise Refit</a> (<code>STH_hero_ship.63</code>) - via option 1 "Proceed with the upgrade."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.62.html"><code>STH_hero_ship.62</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.62.html"><code>STH_hero_ship.62</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.63.html">USS Enterprise Refit</a> (<code>STH_hero_ship.63</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.67.html">USS Enterprise Refit</a> (<code>STH_hero_ship.67</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.64.html">USS Enterprise Refit</a> (<code>STH_hero_ship.64</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>tos_refit_event_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_starfleetTMPEra</code></li>
+<li><strong>Source file:</strong> <code>STH_hero_ship_event_chains.txt</code></li>
+<li><strong>Other events referring to it (3):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.61.html">USS Enterprise Refit</a> (<code>STH_hero_ship.61</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.62.html"><code>STH_hero_ship.62</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_hero_ship.67.html">USS Enterprise Refit</a> (<code>STH_hero_ship.67</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>hero_ship_enterprise</code>, <code>legend_ship</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

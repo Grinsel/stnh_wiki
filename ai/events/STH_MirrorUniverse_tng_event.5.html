@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Admiral Pike! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.5.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Admiral Pike!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_tng_event.5</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-tng-event.html">Events &gt; STH_MirrorUniverse_tng_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&amp;selectedEvent=STH_MirrorUniverse_tng_event.5">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&amp;selectedEvent=STH_MirrorUniverse_tng_event.5</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_tng_event</code> (faction: mirror, category: misc, 44 events)</li>
+<li><strong>Title:</strong> Admiral Pike! (text key <code>STH_MirrorUniverse_tng_event.5.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>terran_room</code> (<a href="https://www.stnewhorizons.org/pictures/terran_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_tng_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>So you thought me dead did Sulu? I am afraid you are not so lucky and I am not so easy to kill, but fear not my Emperor, as I am not hear to claim my rightful revenge on those who tried to have me killed, I am here to help you rebuild our Empire and to help us retake our rightful place at the top of the food chain.</p>
+
+<p>Long live the Empire!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the capital world</li></ul></li>
+  <li>Remember this as target <em>"capital_location"</em></li></ul></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: Christopher Pike</li>
+  <li>Gender: Male</li>
+  <li>+72 Set Age</li>
+  <li>+5 Skill</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Ruthless</li>
+    <li>Trait: Legendary Admiral</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>no</strong></li>
+    <li>Set leader flag <em>"christopherPike"</em></li>
+    <li>Set leader flag <em>"assassination_priority"</em></li>
+    <li>Set leader flag <em>"sthero"</em></li>
+    <li>Change Leader Portrait: Pike (Old)</li>
+    <li>Remember this as target <em>"christopherPike"</em></li>
+    <li>Set leader flag <em>"terran_hero_of_old"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Welcome Back.</li>
+<li>You're time here is done.</li>
+</ol>
+
+<h2>Option 1 of 2: Welcome Back.</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_tng_event.3.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: Christopher Pike</li>
+  <li>Gender: Male</li>
+  <li>+72 Set Age</li>
+  <li>+5 Skill</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Ruthless</li>
+    <li>Trait: Legendary Admiral</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"christopherPike"</em></li>
+    <li>Set leader flag <em>"assassination_priority"</em></li>
+    <li>Set leader flag <em>"sthero"</em></li>
+    <li>Set leader flag <em>"terran_hero_of_old"</em></li>
+    <li>Change Leader Portrait: Pike (Old)</li>
+    <li>Remember this as target <em>"christopherPike"</em></li></ul></li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: ISS Enterprise NCC-1701</li>
+  <li><strong>Settings:</strong><ul>
+    <li>Can Change Composition: <strong>yes</strong></li>
+    <li>Can Change Leader: <strong>yes</strong></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: ROOT</li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name: ISS Enterprise NCC-1701</li>
+      <li>Random Existing Design: Heavy Cruiser IV</li>
+      <li>Graphical Culture: Terran</li>
+      <li>Prefix: <strong>no</strong></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Set ship flag <em>"ISS_enterprise"</em></li>
+        <li>Set ship flag <em>"legend_ship"</em></li>
+        <li>Set ship flag <em>"legend_enterprise"</em></li>
+        <li>Set ship flag <em>"preset_reg"</em></li>
+        <li>Set ship flag <em>"terran_hero_ship"</em></li>
+        <li>Apply modifier <strong>"Hero Vessel"</strong> for -1 days</li>
+        <li>Apply modifier <strong>"Dedicated Named Vessel"</strong> for -1 days</li>
+        <li>Apply modifier <strong>"Enterprise-C"</strong> for -1 days</li>
+        <li>Set Ship Registry: <strong>no</strong></li></ul></li></ul></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:capital_location</li>
+      <li>+5 Distance</li>
+      <li>+0 Angle</li></ul></li>
+    <li>Assign leader: Target "christopherPike"</li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.7.html">STH_MirrorUniverse_tng_event.7</a> after 10 days (random delay up to 5 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.7.html">Lost Relic of the Empire</a> (<code>STH_MirrorUniverse_tng_event.7</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>assassination_priority</code>, <code>christopherPike</code>, <code>ISS_enterprise</code>, <code>legend_enterprise</code>, <code>legend_ship</code>, <code>preset_reg</code>, <code>sthero</code>, <code>terran_hero_of_old</code>, <code>terran_hero_ship</code></p>
+
+<h2>Option 2 of 2: You're time here is done.</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_tng_event.3.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set Empire Name: Terran Rebublic</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.2.html"><code>STH_MirrorUniverse_tng_event.2</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.7.html">Lost Relic of the Empire</a> (<code>STH_MirrorUniverse_tng_event.7</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng_mu.11.html"><code>STH_tng_mu.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.1.html">Mysterious Contact</a> (<code>STH_MirrorUniverse_tng_event.1</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.2.html"><code>STH_MirrorUniverse_tng_event.2</code></a></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.5.html">Admiral Pike!</a> (<code>STH_MirrorUniverse_tng_event.5</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>assassination_priority</code>, <code>christopherPike</code>, <code>ISS_enterprise</code>, <code>legend_enterprise</code>, <code>legend_ship</code>, <code>preset_reg</code>, <code>sthero</code>, <code>terran_hero_of_old</code>, <code>terran_hero_ship</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

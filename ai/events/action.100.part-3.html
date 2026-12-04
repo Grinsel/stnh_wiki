@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>First Contact (part 3 of 3) - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/action.100.part-3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>First Contact (part 3 of 3)</h1>
+
+<p>Continuation of <a href="https://www.stnewhorizons.org/ai/events/action.100.html">First Contact</a>. Parts: <a href="https://www.stnewhorizons.org/ai/events/action.100.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/action.100.part-2.html">2</a> | <a href="https://www.stnewhorizons.org/ai/events/action.100.part-3.html">3</a></p>
+
+<h2>Option 3 of 3: Keep out of our way or we will make you!</h2>
+
+<p>Button text: Keep out of our way or we will make you! (key <code>action.1.ae</code>)</p>
+
+<p>This button text is used if:</p>
+
+<ul>
+<li>Is Xenophobe OR Is Militarist</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Pacifist</strong> ethic</li>
+  <li>Has valid civic: <strong>Inward Perfection</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Option Icon Hostile</li>
+  <li>We shall prepare for hostilities with the [contact_empire.GetName].</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Not:</strong> Country type is <strong>Fail text</strong></li>
+    <li><strong>Target "contact empire":</strong><ul>
+      <li><strong>Not:</strong> Country type is <strong>Fail text</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>The [contact_empire.GetName] care little for our diplomatic maneuvering.</em></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><em>We shall prepare for hostilities with the [contact_empire.GetName], giving us +33% Spy Network growth on them.</em></li>
+  <li><strong>Target "contact empire":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_hostile_first_comms_greeting"</em> towards The root scope</li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Pick a random spy network:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as Target "contact empire"</li></ul></li></ul></li>
+      <li>Apply modifier <strong>"Preparations for Hostile Action"</strong> for 15 years</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x100)</strong> if Is homicidal</li>
+<li><strong>More likely (x2)</strong> if Is Militarist</li>
+<li><strong>Less likely (x0.5)</strong> if Is Pacifist</li>
+<li><strong>More likely (x2)</strong> if First Contact Custom Greeting:</li>
+<li><strong>Less likely (x0.1)</strong> if Is In Federation With: Event Target:Contact Empire</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/action.13.html">Communications Established</a> (<code>action.13</code>) - via option 1 "Interesting.", option 2 "Worrying.", option 3 "Not them again..."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4016.html">[DefiledCountry.GetName]</a> (<code>anomaly.4016</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 58 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/action.1.html">First Contact</a> (<code>action.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4016.html">[DefiledCountry.GetName]</a> (<code>anomaly.4016</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/action.100.html">First Contact</a> (<code>action.100</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/action.100.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/action.100.part-2.html">2</a> | <a href="https://www.stnewhorizons.org/ai/events/action.100.part-3.html">3</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

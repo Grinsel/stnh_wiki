@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_andromeda.1281 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1281.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_andromeda.1281</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_andromeda.1281</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.html">Events &gt; STH_andromeda</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.1281">https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.1281</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_andromeda</code> (faction: generic, category: misc, 56 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_andromedan_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Global flag <em>"andromeda_invasion_started"</em> is set</li>
+<li><strong>FROMFROM:</strong><ul>
+  <li>Ship size is <strong>Invader Starbase</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "anchor destroyed event STH_andromeda.1281 triggered"</em></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Count Controlled Ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship size is <strong>Invader Starbase</strong></li></ul></li>
+    <li>Count: fewer than 1</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country type is <strong>Portal Holder</strong></li></ul></li>
+    <li><strong>Random Controlled Ship:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Ship flag <em>"unbidden_portal"</em> is set</li></ul></li>
+      <li><strong>The fleet:</strong><ul>
+        <li>Transfer ownership to: The root scope</li></ul></li>
+      <li><strong>The fleet:</strong><ul>
+        <li>Set Event Locked: <strong>no</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country type is <strong>Extradimensional</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Event chain <em>"andromeda_invasion_chain"</em> is active</li></ul></li>
+    <li><strong>Add Event Chain Counter:</strong><ul>
+      <li>Event Chain: Andromeda Invasion Chain</li>
+      <li>Counter: Dimensional Anchors Active</li>
+      <li><code>amount = -1</code></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country type is <strong>Extradimensional 2</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Event chain <em>"andromeda_invasion_chain_2"</em> is active</li></ul></li>
+    <li><strong>Add Event Chain Counter:</strong><ul>
+      <li>Event Chain: Andromeda Invasion Chain 2</li>
+      <li>Counter: Dimensional Anchors Active</li>
+      <li><code>amount = -1</code></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country type is <strong>Extradimensional 3</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Event chain <em>"andromeda_invasion_chain_3"</em> is active</li></ul></li>
+    <li><strong>Add Event Chain Counter:</strong><ul>
+      <li>Event Chain: Andromeda Invasion Chain 3</li>
+      <li>Counter: Dimensional Anchors Active</li>
+      <li><code>amount = -1</code></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_ship_destroyed_victim</code></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>andromeda_invasion_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>dimensional_anchors_1</code> (goal ), <code>andromeda_kills_us_1</code> (goal ), <code>andromeda_kills_others_1</code> (goal ), <code>andromeda_victims_1</code> (goal ), <code>andromeda_planets_1</code> (goal )</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_andromeda</code></li>
+<li><strong>Source file:</strong> <code>STH_generic_event_chains.txt</code></li>
+<li><strong>Other events referring to it (7):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1007.html">Andromedan Invasion</a> (<code>STH_andromeda.1007</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1009.html">Andromedan Invasion</a> (<code>STH_andromeda.1009</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1271.html">Andromeda Invasion Defeated</a> (<code>STH_andromeda.1271</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1280.html"><code>STH_andromeda.1280</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1282.html"><code>STH_andromeda.1282</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1283.html"><code>STH_andromeda.1283</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1321.html"><code>STH_andromeda.1321</code></a></li>
+</ul>
+
+<h3><code>andromeda_invasion_chain_2</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>dimensional_anchors_2</code> (goal ), <code>andromeda_kills_us_2</code> (goal ), <code>andromeda_kills_others_2</code> (goal ), <code>andromeda_victims_2</code> (goal ), <code>andromeda_planets_2</code> (goal )</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_andromeda</code></li>
+<li><strong>Source file:</strong> <code>STH_generic_event_chains.txt</code></li>
+<li><strong>Other events referring to it (6):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1110.html">A second portal</a> (<code>STH_andromeda.1110</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1271.html">Andromeda Invasion Defeated</a> (<code>STH_andromeda.1271</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1280.html"><code>STH_andromeda.1280</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1282.html"><code>STH_andromeda.1282</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1283.html"><code>STH_andromeda.1283</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1321.html"><code>STH_andromeda.1321</code></a></li>
+</ul>
+
+<h3><code>andromeda_invasion_chain_3</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>dimensional_anchors_3</code> (goal ), <code>andromeda_kills_us_3</code> (goal ), <code>andromeda_kills_others_3</code> (goal ), <code>andromeda_victims_3</code> (goal ), <code>andromeda_planets_3</code> (goal )</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_andromeda</code></li>
+<li><strong>Source file:</strong> <code>STH_generic_event_chains.txt</code></li>
+<li><strong>Other events referring to it (6):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1210.html">Third Portal</a> (<code>STH_andromeda.1210</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1271.html">Andromeda Invasion Defeated</a> (<code>STH_andromeda.1271</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1280.html"><code>STH_andromeda.1280</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1282.html"><code>STH_andromeda.1282</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1283.html"><code>STH_andromeda.1283</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.1321.html"><code>STH_andromeda.1321</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

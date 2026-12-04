@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_undine_story.1 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_undine_story.1</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.1">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"undine_vanguard"</em> is set</li>
+<li>Is player-controlled</li>
+<li>Are Story Events Allowed: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"undine_human_start"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"undine_vanguard"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2.html">STH_undine_story.2</a> after 600 days (random delay up to 100 days)</li>
+  <li>Set country flag <em>"undine_story_start"</em></li>
+  <li><em>Log: "STH_undine_story.2 - start queued"</em></li>
+  <li><strong>Every Owned Ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Bio-Battleship</strong></li>
+        <li>Ship size is <strong>Bio-Scout</strong></li>
+        <li>Ship size is <strong>Bio-Frigate</strong></li>
+        <li>Ship size is <strong>Bio-Cruiser</strong></li>
+        <li>Ship size is <strong>Bio-Destroyer</strong></li>
+        <li>Ship size is <strong>Bio-Ship</strong></li>
+        <li>Ship size is <strong>Bio-Raider</strong></li>
+        <li>Ship class is <strong>Starbase</strong></li>
+        <li>Ship class is <strong>Science Ship</strong></li>
+        <li>Ship class is <strong>Construction Ship</strong></li></ul></li></ul></li>
+    <li>Delete Ship: THIS</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"andine_illuminatus"</em> is set</li></ul></li>
+  <li><strong>Every Owned Ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Ship size is <strong>Bio-Battleship</strong></li>
+        <li>Ship size is <strong>Bio-Scout</strong></li>
+        <li>Ship size is <strong>Bio-Frigate</strong></li>
+        <li>Ship size is <strong>Bio-Cruiser</strong></li>
+        <li>Ship size is <strong>Bio-Destroyer</strong></li>
+        <li>Ship size is <strong>Bio-Ship</strong></li>
+        <li>Ship size is <strong>Bio-Raider</strong></li></ul></li></ul></li>
+    <li>Delete Ship: THIS</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_game_start_country</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2.html">Parasitic Lifeforms detected</a> (<code>STH_undine_story.2</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.1.html"><code>STH_undine_story.1</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.1.html"><code>STH_undine_story.1</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2.html">Parasitic Lifeforms detected</a> (<code>STH_undine_story.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.4.html">Lifeforms eradicated</a> (<code>STH_undine_story.4</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.10.html">New bio-sculpting method found</a> (<code>STH_undine_story.10</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3.html"><code>STH_undine_story.3</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3000.html"><code>STH_undine_story.3000</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>undine_human_start</code>, <code>undine_story_start</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

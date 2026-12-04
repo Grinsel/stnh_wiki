@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Borg Reclamation Project - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.53.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Borg Reclamation Project</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.53</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.53">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.53</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> The Borg Reclamation Project (text key <code>STH_admonition.53.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgArtifact</code> (<a href="https://www.stnewhorizons.org/pictures/borgArtifact.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We now control The Borg Artifact. This megastructure contains all the risks of having a Borg ship parked on the doorstep, but presents a unique chance to study the Collective and syphon off the research stored within the vessels many data stores and within the minds of the hibernating drones. A vast cross species project called the Borg Reclamation Project has been set up to oversee this operation, but as long as the ship remains in Romulan hands, the Star Empire will always have the edge.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"romulan_terix"</em> is set</li></ul></li>
+  <li>Set global flag <em>"borg_artifact_built"</em></li>
+  <li><strong>Every Ship In System:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship flag <em>"romulan_borg_artifact_ship"</em> is set</li></ul></li>
+    <li>Destroy Ship: THIS</li></ul></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"romulan_star_empire"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.101.html">STH_agency.101</a> after 20 days (random delay up to 5 days)</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>As it should be.</li>
+</ol>
+
+<h2>Option 1 of 1: As it should be.</h2>
+
+<p>Button text key: <code>STH_admonition.53.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"romulan_terix"</em> is set</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: The Artifact</li>
+    <li>Location: Event Target:Romulan Borg Artifact Debris Field</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li>Remember this globally as target <em>"the_borg_artifact_2"</em></li>
+    <li>Set Ambient Object Flag: The Borg Artifact 2</li></ul></li>
+  <li><strong>Every Ambient Object:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Ambient Object Flag: Romulan Borg Artifact Debris Field</li></ul></li>
+    <li>Destroy Ambient Object: THIS</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:romulan_borg_artifact_debris_field</li>
+      <li>+17 Distance</li>
+      <li>+0 Angle</li></ul></li>
+    <li>Set Ambient Object Flag: Romulan Borg Artifact Debris Field Master</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:romulan_borg_artifact_debris_field</li>
+      <li>+17 Distance</li>
+      <li>+10 Angle</li></ul></li>
+    <li>Set Ambient Object Flag: Borg Debris</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:romulan_borg_artifact_debris_field</li>
+      <li>+17 Distance</li>
+      <li>+50 Angle</li></ul></li>
+    <li>Set Ambient Object Flag: Romulan Borg Artifact Debris Field Master</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:romulan_borg_artifact_debris_field</li>
+      <li>+17 Distance</li>
+      <li>+150 Angle</li></ul></li>
+    <li>Set Ambient Object Flag: Borg Debris</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:romulan_borg_artifact_debris_field</li>
+      <li>+17 Distance</li>
+      <li>+100 Angle</li></ul></li>
+    <li>Set Ambient Object Flag: Borg Debris</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:romulan_borg_artifact_debris_field</li>
+      <li>+17 Distance</li>
+      <li>+170 Angle</li></ul></li>
+    <li>Set Ambient Object Flag: Borg Debris</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:romulan_borg_artifact_debris_field</li>
+      <li>+17 Distance</li>
+      <li>+210 Angle</li></ul></li>
+    <li>Set Ambient Object Flag: Borg Debris</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:romulan_borg_artifact_debris_field</li>
+      <li>+17 Distance</li>
+      <li>+90 Angle</li></ul></li>
+    <li>Set Ambient Object Flag: Borg Debris</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:romulan_borg_artifact_debris_field</li>
+      <li>+17 Distance</li>
+      <li>+270 Angle</li></ul></li>
+    <li>Set Ambient Object Flag: Borg Debris</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:romulan_borg_artifact_debris_field</li>
+      <li>+17 Distance</li>
+      <li>+290 Angle</li></ul></li>
+    <li>Set Ambient Object Flag: Borg Debris</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:romulan_borg_artifact_debris_field</li>
+      <li>+17 Distance</li>
+      <li>+300 Angle</li></ul></li>
+    <li>Set Ambient Object Flag: Borg Debris</li></ul></li>
+  <li><strong>Create Ambient Object:</strong><ul>
+    <li>Type: Sth Generic Debris</li></ul></li>
+  <li><strong>Last Created Ambient Object:</strong><ul>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:romulan_borg_artifact_debris_field</li>
+      <li>+17 Distance</li>
+      <li>+180 Angle</li></ul></li>
+    <li>Set Ambient Object Flag: Borg Debris</li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.101.html">STH_agency.101</a> after 10 days (random delay up to 5 days)</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has communications with Target "romulan star empire"</li>
+      <li><strong>Not:</strong> Is the same as Target "romulan star empire"</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.54.html">STH_admonition.54</a></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.54.html">Borg Cube claimed by Romulus</a> (<code>STH_admonition.54</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.101.html">The Borg Reclamation Project</a> (<code>STH_agency.101</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>borg_debris</code>, <code>romulan_borg_artifact_debris_field_master</code>, <code>the_borg_artifact_2</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.52.html">We now control the Borg Artifact</a> (<code>STH_admonition.52</code>) - via option 1 "The Artifact is ours."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.54.html">Borg Cube claimed by Romulus</a> (<code>STH_admonition.54</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.101.html">The Borg Reclamation Project</a> (<code>STH_agency.101</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.50.html">Borg Cube detected in the Terix System</a> (<code>STH_admonition.50</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.50.html">Borg Cube detected in the Terix System</a> (<code>STH_admonition.50</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.51.html">Borg Cube found heavily damaged</a> (<code>STH_admonition.51</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.52.html">We now control the Borg Artifact</a> (<code>STH_admonition.52</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.53.html">The Borg Reclamation Project</a> (<code>STH_admonition.53</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>borg_artifact_built</code>, <code>borg_debris</code>, <code>romulan_borg_artifact_debris_field_master</code>, <code>the_borg_artifact_2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

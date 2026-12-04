@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>theFederation.1503 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/theFederation.1503.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>theFederation.1503</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>theFederation.1503</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/thefederation.html">Events &gt; theFederation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.1503">https://www.stnewhorizons.org/events.html?namespace=theFederation&amp;selectedEvent=theFederation.1503</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>theFederation</code> (faction: federation, category: misc, 119 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_federation_mechanics.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>For any owned fleet where:</strong><ul>
+  <li>Ship size is <strong>Federation Member World Shipyard</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Every Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Ufp Member World</strong></li>
+    <li>The capital planet exists</li></ul></li>
+  <li>Remember this as target <em>"current_member_world"</em></li>
+  <li><strong>The capital planet:</strong><ul>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>Every Fleet In System:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Ship size is <strong>Federation Member World Shipyard</strong></li>
+          <li><strong>The owner:</strong><ul>
+            <li>Is the same as The root scope</li></ul></li></ul></li>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>Target "current member world":</strong><ul>
+            <li><strong>For any owned fleet where:</strong><ul>
+              <li>Fleet flag <em>"ufp_member_world_shipyard"</em> is set</li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Delete Fleet: This</li></ul></li>
+        <li><strong>Otherwise:</strong><ul>
+          <li>Transfer ownership to: Target "current member world"</li>
+          <li>Set fleet flag <em>"ufp_member_world_shipyard"</em></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_monthly_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ufp_member_world_shipyard</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

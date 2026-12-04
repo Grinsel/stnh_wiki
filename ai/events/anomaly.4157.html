@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Cryopod Warrior - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4157.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Cryopod Warrior</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4157</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4157">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4157</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Cryopod Warrior (text key <code>anomaly.4157.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The container found on [WarriorHomePlanet.GetName] turned out to be a cryogenic device! The preserved alien within has awoken. She speaks using telepathic concepts:</p>
+
+<p>"Why have you brought me back, captor? Is the war of my people over?"</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/story.5.html">story.5</a> after 30 days</li>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"HomePlanet"</em></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Remember this as target <em>"HomeCountry"</em></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Cryo Pod Planet</li></ul></li>
+  <li>Remember this as target <em>"WarriorHomePlanet"</em></li></ul></li>
+<li><strong>Create a new species:</strong><ul>
+  <li>Name:</li>
+  <li>Class: Humanoid</li>
+  <li>Portrait:</li>
+  <li>Traits:</li>
+  <li>Homeworld: Event Target:WarriorHomePlanet</li></ul></li>
+<li><strong>Last Created Species:</strong><ul>
+  <li>Remember this as target <em>"AlienWarriorSpecies"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>You are on [HomePlanet.GetName]. You are safe here.</li>
+<li>Your home planet was ruined by the war, only you remain.</li>
+<li>We salvaged what we could of your ruined homeworld.</li>
+</ol>
+
+<h2>Option 1 of 3: You are on [HomePlanet.GetName]. You are safe here.</h2>
+
+<p>Button text key: <code>anomaly.4157.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophile</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Spiritualist</strong> ethic OR Has <strong>Fanatic Pacifist</strong> ethic OR Has <strong>Pacifist</strong> ethic</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Materialist</strong> ethic</li>
+  <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+  <li>Has <strong>Militarist</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.4158.html">anomaly.4158</a></li>
+  <li>Set country flag <em>"suspected_angels"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4158.html">Cryopod Warrior</a> (<code>anomaly.4158</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>suspected_angels</code></p>
+
+<h2>Option 2 of 3: Your home planet was ruined by the war, only you remain.</h2>
+
+<p>Button text key: <code>anomaly.4157.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.4158.html">anomaly.4158</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4158.html">Cryopod Warrior</a> (<code>anomaly.4158</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: We salvaged what we could of your ruined homeworld.</h2>
+
+<p>Button text key: <code>anomaly.4157.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has <strong>Xenophobe</strong> ethic</li>
+  <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+  <li>Has <strong>Militarist</strong> ethic</li>
+  <li>Has <strong>Fanatic Egalitarian</strong> ethic</li>
+  <li>Has <strong>Fanatic Materialist</strong> ethic</li></ul></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Spiritualist</strong> ethic</li>
+  <li>Has <strong>Fanatic Pacifist</strong> ethic</li>
+  <li>Has <strong>Pacifist</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.4159.html">anomaly.4159</a></li>
+  <li>Set country flag <em>"suspected_assholes"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4159.html">Cryopod Warrior</a> (<code>anomaly.4159</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>suspected_assholes</code></p>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4158.html">Cryopod Warrior</a> (<code>anomaly.4158</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4159.html">Cryopod Warrior</a> (<code>anomaly.4159</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 79 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.html">Lost in Space</a> (<code>STH_minor_anomaly.500</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.5.html">Contact Report: Remnants</a> (<code>story.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4157.html">Cryopod Warrior</a> (<code>anomaly.4157</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>suspected_angels</code>, <code>suspected_assholes</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

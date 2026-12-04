@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Lost City of B'hala - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.201.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Lost City of B'hala</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_bajoran_flavour.201</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-flavour.html">Events &gt; STH_bajoran_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_flavour&amp;selectedEvent=STH_bajoran_flavour.201">https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_flavour&amp;selectedEvent=STH_bajoran_flavour.201</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_bajoran_flavour</code> (faction: bajoran, category: misc, 7 events)</li>
+<li><strong>Title:</strong> Lost City of B'hala (text key <code>STH_bajoran_flavour.201.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_vedekAssembly</code> (<a href="https://www.stnewhorizons.org/pictures/vedekAssembly.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>With the unearthing of B'hala complete, Ranjen [bhala_discoverer.GetName] has again been contacted by the Prophets. Warning [bhala_discoverer.GetHerHim] that the [Root.GetName]'s engagement with the galactic community would place [From.GetName] at risk, Ranjen [bhala_discoverer.GetName] described swarms of locusts from the stars descending down to consume [From.GetName].</p>
+
+<p>The government is split over how to react to the revelation. While [bhala_discoverer.GetName] visions proved true in locating B'hala, not everyone is prepared to abandon the [Root.GetName]'s interstellar agreements and withdraw into isolation.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>If it is the will of the Prophets.</li>
+<li>[From.GetName] will honour its commitments to our allies.</li>
+</ol>
+
+<h2>Option 1 of 2: If it is the will of the Prophets.</h2>
+
+<p>Button text key: <code>STH_bajoran_flavour.201.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Activate Saved Leader:</strong><ul>
+  <li>Key: Bhala Discoverer</li>
+  <li><strong>Effect:</strong><ul>
+    <li>+50 Set Age</li>
+    <li>Remember this globally as target <em>"bhala_discoverer"</em></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Every Relation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Normal Events: <strong>yes</strong></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.202.html">STH_bajoran_flavour.202</a> after 3 days</li></ul></li></ul></li>
+<li><strong>Leave Alliance:</strong><ul>
+  <li>Override Requirements: <strong>yes</strong></li>
+  <li>Apply Opinion Penalty: <strong>no</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.202.html">[From.GetName] Isolation</a> (<code>STH_bajoran_flavour.202</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: [From.GetName] will honour its commitments to our allies.</h2>
+
+<p>Button text key: <code>STH_bajoran_flavour.201.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply modifier <strong>"Ignored Prophecy"</strong> for 720 days</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove Saved Leader: Bhala Discoverer</li></ul></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.202.html">[From.GetName] Isolation</a> (<code>STH_bajoran_flavour.202</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.201.html">Lost City of B'hala</a> (<code>STH_bajoran_flavour.201</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.201.html">Lost City of B'hala</a> (<code>STH_bajoran_flavour.201</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.202.html">[From.GetName] Isolation</a> (<code>STH_bajoran_flavour.202</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

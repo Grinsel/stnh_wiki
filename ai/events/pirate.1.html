@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Birth of Space Piracy - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/pirate.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Birth of Space Piracy</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>pirate.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/pirate.html">Events &gt; pirate</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=pirate&amp;selectedEvent=pirate.1">https://www.stnewhorizons.org/events.html?namespace=pirate&amp;selectedEvent=pirate.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>pirate</code> (faction: generic, category: misc, 27 events)</li>
+<li><strong>Title:</strong> The Birth of Space Piracy (text key <code>pirate.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:pirate_system</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_pirate_armada</code> (<a href="https://www.stnewhorizons.org/pictures/pirate_armada.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>pirate_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has origin <strong>Storm Chasers</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Space pirates! Even the thought is a thrill, and a group calling themselves [pirate_band.GetName] have turned their sights on us. While we can respect their choice of lifestyle, the effect it's having on our trade networks is less ideal.</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Has Spiritualist Government: <strong>yes</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>A large group of faithless criminals from [Root.Capital.GetName] have illegally converted a number of civilian starships into weapons of war. Operating on the fringes of our space, these heretics have started calling themselves the '[pirate_band.GetName]' and are responsible for several attacks against civilian shipping lanes. Their profane activities must not be allowed to continue!</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Has Militarist Government: OR Has Government: Bandit Commune</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Naval Intelligence has reported several attacks on civilian shipping in our space within the last several months. The perpetrators appear to be deserters and other renegade elements from [Root.Capital.GetName]. These criminals have put together a makeshift space fleet out of heavily modified civilian hulls, and they now call themselves the '[pirate_band.GetName]'. Although crude, their vessels are a clear threat that cannot be ignored.</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Has Materialist Government: <strong>yes</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Certain irrational and criminal elements of our society have left [Root.Capital.GetName] to seek an outlaw's life in the far reaches of space. In a display of surprising ingenuity, these brigands have heavily modified and weaponized a large number of civilian starships. Our civilian shipping lanes are now being raided by this improvised starfleet, which identifies itself only as the '[pirate_band.GetName]'. A prompt response is needed.</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Has Pacifist Government: <strong>yes</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Alarming reports are coming in from the frontiers of our space. Since we developed space travel, violent fringe groups on [Root.Capital.GetName] have departed our homeworld in increasing numbers, spurning the peaceful ways of our society. These misguided individuals call themselves the '[pirate_band.GetName]' and have converted several civilian vessels into warships. They now prey on civilian shipping as pirates, and their wanton attacks have led to many deaths. Drastic measures may be needed to protect our people.</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Has Government: Despotic Empire</li>
+    <li>Has Government: Feudal Empire</li>
+    <li>Has Government: Constitutional Dictatorship</li>
+    <li>Has Government: Enlightened Monarchy</li>
+    <li>Has Government: Elective Monarchy</li>
+    <li>Has Government: Bandit Kingdom</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Rebels and dissidents fleeing from [Root.Capital.GetName] have founded an outlaw space fleet at the fringes of our space by modifying several civilian vessels into warships. Calling themselves the '[pirate_band.GetName]', these terrorists are spreading chaos and fear along our civilian shipping lanes. Their lives have been rendered forfeit by the enormity of their crimes. Order must be restored, at any cost.</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Has Government: Megacorporation OR Has Government: Plutocratic Oligarchy</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Parasitic elements always flock to new markets, seeking to cut into profits at the expense of those doing honest business - space has proven no different. Several underground criminal organizations on [Root.Capital.GetName] have expanded their operations into space by converting a small fleet of civilian freighters into warships. The outlaws call themselves the '[pirate_band.GetName]' and their ships have started menacing the civilian shipping lanes. We should act quickly before the situation gets out of hand.</li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Has Government: Representative Democracy OR Has Government: Communal Parity</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>As civilian travel in space becomes more common place, several powerful criminal organizations on [Root.Capital.GetName] have sensed an opportunity to expand their operations. They have converted a number of civilian freighters into improvised warships, with which they raid civilian shipping lanes for booty. We know they call themselves the '[pirate_band.GetName]' and that they operate from some kind of hidden space facility. Every effort must be made to bring these criminals to justice.</li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>A large group of faithless criminals from [Root.Capital.GetName] have illegally converted a number of civilian starships into weapons of war. Operating on the fringes of our space, these heretics have started calling themselves the '[pirate_band.GetName]' and are responsible for several attacks against civilian shipping lanes. Their profane activities must not be allowed to continue!</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has origin <strong>Treasure Hunters</strong></li>
+  <li>Country flag <em>"met_captain_hoo"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>It is likely that the Black Needle has inspired this illicit activity, and may even be supporting these opportunistic privateers.</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a normal country</li>
+<li>Years passed: more than 10</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"birth_of_piracy"</em> is set</li>
+  <li>Has <strong>Gestalt Consciousness</strong> ethic</li></ul></li>
+<li>The capital planet exists</li>
+<li><strong>For any system within borders where:</strong><ul>
+  <li><strong>Any System Planet:</strong><ul>
+    <li><strong>Planet Resource Compare:</strong><ul>
+      <li>Resource: Trade</li>
+      <li>Value: more than 1000</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"pirates_spawned"</em> (3600 days)</li>
+<li>Set country flag <em>"birth_of_piracy"</em></li>
+<li>Set country flag <em>"pirate_encountered"</em></li>
+<li><strong>The capital planet:</strong><ul>
+  <li>Remember this as target <em>"capital"</em></li>
+  <li><strong>The star system:</strong><ul>
+    <li>Remember this as target <em>"capital_system"</em></li></ul></li></ul></li>
+<li>Remember this as target <em>"pirate_target"</em></li>
+<li><strong>Owner Species:</strong><ul>
+  <li>Remember this as target <em>"owner_species"</em></li></ul></li>
+<li><strong>Random System Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is On Border: <strong>yes</strong></li></ul></li>
+  <li><strong>Random Neighbor System:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has no owner</li></ul></li>
+    <li>Remember this as target <em>"pirate_system"</em></li>
+    <li>Create Normal Pirate Country: <strong>yes</strong></li>
+    <li>Create Pirate Fleet: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (11)</h2>
+
+<ol>
+<li>The faithful shall prevail.</li>
+<li>Alert all commands. Deploy the fleet.</li>
+<li>These non-conformists will be dealt with.</li>
+<li>We should be better than this.</li>
+<li>Pirates. We don't need that scum.</li>
+<li>The trade must flow.</li>
+<li>They will be found.</li>
+<li>They must be brought back into the fold.</li>
+<li>Damned pirates...</li>
+<li>Most unfortunate.</li>
+<li>Scurvy dogs!</li>
+</ol>
+
+<h2>Option 1 of 11: The faithful shall prevail.</h2>
+
+<p>Button text key: <code>pirate.2.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Spiritualist Government: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has origin <strong>Storm Chasers</strong></li>
+  <li>Has origin <strong>Treasure Hunters</strong> AND Has valid civic: <strong>Letters of Marque</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 11: Alert all commands. Deploy the fleet.</h2>
+
+<p>Button text key: <code>pirate.2.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Militarist Government: OR Has Government: Bandit Commune OR Has Government: Successor Khanate OR Has Government: Horde Successor State</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has origin <strong>Storm Chasers</strong></li>
+  <li>Has origin <strong>Treasure Hunters</strong> AND Has valid civic: <strong>Letters of Marque</strong></li></ul></li>
+</ul>
+
+<h2>Option 3 of 11: These non-conformists will be dealt with.</h2>
+
+<p>Button text key: <code>pirate.2.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Materialist Government: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has origin <strong>Storm Chasers</strong></li>
+  <li>Has origin <strong>Treasure Hunters</strong> AND Has valid civic: <strong>Letters of Marque</strong></li></ul></li>
+</ul>
+
+<h2>Option 4 of 11: We should be better than this.</h2>
+
+<p>Button text key: <code>pirate.2.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Pacifist Government: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has origin <strong>Storm Chasers</strong></li>
+  <li>Has origin <strong>Treasure Hunters</strong> AND Has valid civic: <strong>Letters of Marque</strong></li></ul></li>
+</ul>
+
+<h2>Option 5 of 11: Pirates. We don't need that scum.</h2>
+
+<p>Button text key: <code>pirate.2.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Has Government: Despotic Empire</li>
+  <li>Has Government: Feudal Empire</li>
+  <li>Has Government: Constitutional Dictatorship</li>
+  <li>Has Government: Enlightened Monarchy</li>
+  <li>Has Government: Elective Monarchy</li>
+  <li>Has Government: Bandit Kingdom</li>
+  <li>Has Purifier Government: <strong>yes</strong></li></ul></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has origin <strong>Storm Chasers</strong></li>
+  <li>Has origin <strong>Treasure Hunters</strong> AND Has valid civic: <strong>Letters of Marque</strong></li></ul></li>
+</ul>
+
+<h2>Option 6 of 11: The trade must flow.</h2>
+
+<p>Button text key: <code>pirate.2.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Government: Megacorporation OR Has Government: Plutocratic Oligarchy OR Has Government: Trade League OR Has Government: Worker Cooperative</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has origin <strong>Storm Chasers</strong></li>
+  <li>Has origin <strong>Treasure Hunters</strong> AND Has valid civic: <strong>Letters of Marque</strong></li></ul></li>
+</ul>
+
+<h2>Option 7 of 11: They will be found.</h2>
+
+<p>Button text key: <code>pirate.2.g</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Government: Representative Democracy OR Has Government: Communal Parity</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has origin <strong>Storm Chasers</strong></li>
+  <li>Has origin <strong>Treasure Hunters</strong> AND Has valid civic: <strong>Letters of Marque</strong></li></ul></li>
+</ul>
+
+<h2>Option 8 of 11: They must be brought back into the fold.</h2>
+
+<p>Button text key: <code>pirate.2.h</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Government: Criminal Syndicate OR Has Government: Pirate Haven OR Has Government: Subversive Cult</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has origin <strong>Storm Chasers</strong></li>
+  <li>Has origin <strong>Treasure Hunters</strong> AND Has valid civic: <strong>Letters of Marque</strong></li></ul></li>
+</ul>
+
+<h2>Option 9 of 11: Damned pirates...</h2>
+
+<p>Button text key: <code>pirate.2.i</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has Spiritualist Government: <strong>yes</strong></li>
+  <li>Has Militarist Government: <strong>yes</strong></li>
+  <li>Has Government: Bandit Commune</li>
+  <li>Has Materialist Government: <strong>yes</strong></li>
+  <li>Has Pacifist Government: <strong>yes</strong></li>
+  <li>Has Government: Despotic Empire</li>
+  <li>Has Government: Feudal Empire</li>
+  <li>Has Government: Constitutional Dictatorship</li>
+  <li>Has Government: Enlightened Monarchy</li>
+  <li>Has Government: Elective Monarchy</li>
+  <li>Has Government: Bandit Kingdom</li>
+  <li>Has Purifier Government: <strong>yes</strong></li>
+  <li>Has Government: Megacorporation</li>
+  <li>Has Government: Worker Cooperative</li>
+  <li>Has Government: Plutocratic Oligarchy</li>
+  <li>Has Government: Trade League</li>
+  <li>Has Government: Representative Democracy</li>
+  <li>Has Government: Communal Parity</li>
+  <li>Has Government: Criminal Syndicate</li>
+  <li>Has Government: Pirate Haven</li>
+  <li>Has Government: Subversive Cult</li>
+  <li>Has Government: Successor Khanate</li>
+  <li>Has Government: Horde Successor State</li>
+  <li>Has origin <strong>Storm Chasers</strong></li>
+  <li>Has origin <strong>Treasure Hunters</strong> AND Has valid civic: <strong>Letters of Marque</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Log Error: [Root.GetGovernmentName] Is Missing An Option In Pirate.1, Using Fallback Option Instead</li>
+</ul>
+
+<h2>Option 10 of 11: Most unfortunate.</h2>
+
+<p>Button text key: <code>pirate.2.j.storm</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has origin <strong>Storm Chasers</strong></li>
+</ul>
+
+<h2>Option 11 of 11: Scurvy dogs!</h2>
+
+<p>Button text key: <code>pirate.2.k</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Hidden Trigger:</strong><ul>
+  <li>Has origin <strong>Treasure Hunters</strong></li></ul></li>
+<li>Has valid civic: <strong>Letters of Marque</strong></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_five_year_pulse_country</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/pirate.5.html">Space Pirates</a> (<code>pirate.5</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/pirate.5.html">Space Pirates</a> (<code>pirate.5</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/pirate.5.html">Space Pirates</a> (<code>pirate.5</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/pirate.1.html">The Birth of Space Piracy</a> (<code>pirate.1</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/pirate.6.html">Rogue Units</a> (<code>pirate.6</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/pirate.7.html">The Birth of Space Piracy</a> (<code>pirate.7</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/pirate.8.html">Rogue Jem'Hadar</a> (<code>pirate.8</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>birth_of_piracy</code>, <code>pirate_encountered</code>, <code>pirates_spawned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

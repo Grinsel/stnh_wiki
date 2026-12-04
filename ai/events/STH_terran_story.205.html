@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Transmission from experiment site - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_terran_story.205.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Transmission from experiment site</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_terran_story.205</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.html">Events &gt; STH_terran_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.205">https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&amp;selectedEvent=STH_terran_story.205</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_terran_story</code> (faction: mirror, category: story, 29 events)</li>
+<li><strong>Title:</strong> Incoming Transmission from experiment site (text key <code>STH_terran_story.205.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>terran_room</code> (<a href="https://www.stnewhorizons.org/pictures/terran_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_terran_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings, I am not sure how my vessel and I arrived in this strange universe, but as you can see my ship, the USS Vengeance is far superior to anything you have in your possession. You will also find that I am a superior mind, a superior human, there is but one sensible choice, surrender to me.... surrender to Khannnnn....</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Create a new species:</strong><ul>
+  <li>Name: Human</li>
+  <li>Class: TREKHEROES</li>
+  <li>Portrait: Khan Noonien Singh</li>
+  <li>Traits:</li></ul></li>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Last Created Species</li>
+  <li>Name: Khan Noonien Singh</li>
+  <li>+2 Skill</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Army Veteran</li>
+    <li>Trait: Retired Fleet Officer</li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Set Gender: Male</li>
+  <li>Set leader flag <em>"khan_noonien_singh"</em></li>
+  <li>Remember this globally as target <em>"khan_noonien_singh"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>What do you want?</li>
+<li>War it is!</li>
+<li>We surrender, the Terran Empire is yours.</li>
+</ol>
+
+<h2>Option 1 of 3: What do you want?</h2>
+
+<p>Button text key: <code>STH_terran_story.205.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> My goal is simple, I am the best humanity has to offer and I am superior in every way. What I want is simple, I want to lead you into a bright new future.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 3: War it is!</h2>
+
+<p>Button text key: <code>STH_terran_story.205.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> So be it.</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.206.html">STH_terran_story.206</a> after 1 days (random delay up to 3 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.206.html">Terran Empire under attack!</a> (<code>STH_terran_story.206</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: We surrender, the Terran Empire is yours.</h2>
+
+<p>Button text key: <code>STH_terran_story.205.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.210.html">STH_terran_story.210</a> after 1 days (random delay up to 3 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.210.html">Khan Noonien Singh Takes over the Empire</a> (<code>STH_terran_story.210</code>)</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"khan_noonien_singh"</em> is set</li></ul></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.202.html">Major scientific breakthrough</a> (<code>STH_terran_story.202</code>) - via option 1 "Keep up the experiment."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.203.html">Disappointing results</a> (<code>STH_terran_story.203</code>) - via option 1 "What a waste of time."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.206.html">Terran Empire under attack!</a> (<code>STH_terran_story.206</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.210.html">Khan Noonien Singh Takes over the Empire</a> (<code>STH_terran_story.210</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.202.html">Major scientific breakthrough</a> (<code>STH_terran_story.202</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.202.html">Major scientific breakthrough</a> (<code>STH_terran_story.202</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.205.html">Incoming Transmission from experiment site</a> (<code>STH_terran_story.205</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.207.html">Experiment Complete</a> (<code>STH_terran_story.207</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.206.html">Terran Empire under attack!</a> (<code>STH_terran_story.206</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.210.html">Khan Noonien Singh Takes over the Empire</a> (<code>STH_terran_story.210</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_terran_story.203.html">Disappointing results</a> (<code>STH_terran_story.203</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>khan_noonien_singh</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

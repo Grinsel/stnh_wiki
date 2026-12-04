@@ -1,0 +1,934 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Empires of the Delta Quadrant - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_setup.8.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Empires of the Delta Quadrant</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_setup.8</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-setup.html">Events &gt; sth_setup</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_setup&amp;selectedEvent=sth_setup.8">https://www.stnewhorizons.org/events.html?namespace=sth_setup&amp;selectedEvent=sth_setup.8</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_setup</code> (faction: generic, category: misc, 7 events)</li>
+<li><strong>Title:</strong> Empires of the Delta Quadrant (text key <code>sth_setup.8.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>q_room</code> (<a href="https://www.stnewhorizons.org/pictures/q_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_start_setup.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Please select which empires from the Delta Quadrant that you would like to manually add to the playthrough. Remember that the Major powers are automatically included in each map.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li>Set country flag <em>"q_start_dummy"</em></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Q</li>
+    <li>Gender: Male</li>
+    <li>+55 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Leader Portrait: CharQ</li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"the_q"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (21)</h2>
+
+<ol>
+<li>Return to previous screen.</li>
+<li>Banea.</li>
+<li>B'omar Sovereignty.</li>
+<li>Brunali.</li>
+<li>Cravic and Pralor.</li>
+<li>Devore Imperium.</li>
+<li>El-Aurians.</li>
+<li>Haakonians and Talaxians.</li>
+<li>Hazari.</li>
+<li>Kazon and Trabe.</li>
+<li>Kobali.</li>
+<li>Kraylor.</li>
+<li>Nygeans</li>
+<li>Lyridians.</li>
+<li>Malon.</li>
+<li>Moneans.</li>
+<li>Norcadian.</li>
+<li>Turei.</li>
+<li>Vidiian Sodality.</li>
+<li>Zahl.</li>
+<li>Vau N'Akat.</li>
+</ol>
+
+<h2>Option 1 of 21: Return to previous screen.</h2>
+
+<p>Button text key: <code>sth_setup.1.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_setup.5.html">sth_setup.5</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.5.html">Manually add Majors</a> (<code>sth_setup.5</code>)</li>
+</ul>
+
+<h2>Option 2 of 21: Banea.</h2>
+
+<p>Button text key: <code>sth_setup.8.ban</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Banea are a feathered humanoid species native to Banea seen in Voyager.</em> (key <code>sth_setup.8.ban.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"united_congress_of_banea_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Banea</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Banea are a feathered humanoid species native to Banea seen in Voyager.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create United Congress Of Banea: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"united_congress_of_banea_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_major_manually</code>, <code>united_congress_of_banea_started</code></p>
+
+<h2>Option 3 of 21: B'omar Sovereignty.</h2>
+
+<p>Button text key: <code>sth_setup.8.bom</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"bomar_sovereignty_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Bomar</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> A difficult species to get along with forcing Voyager to agree to strict rules to cross their space.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Bomar Sovereignty: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"bomar_sovereignty_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>bomar_sovereignty_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 4 of 21: Brunali.</h2>
+
+<p>Button text key: <code>sth_setup.8.bru</code></p>
+
+<p><strong>Tooltip:</strong> <em>The species in which Icheb belonged, before they cast him to the Borg.</em> (key <code>sth_setup.8.bru.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"brunali_empire_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Brunal</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The species in which Icheb belonged, before they cast him to the Borg.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Brunali Empire: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"brunali_empire_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>brunali_empire_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 5 of 21: Cravic and Pralor.</h2>
+
+<p>Button text key: <code>sth_setup.8.cp</code></p>
+
+<p><strong>Tooltip:</strong> <em>Waring machine races from Voyager, who destroyed their creators and continuned their war.</em> (key <code>sth_setup.8.cp.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"cravic_pralor_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Cravica</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Waring machine races from Voyager, who destroyed their creators and continuned their war.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Cravic Imperative: <strong>yes</strong></li>
+  <li>Create Pralor Auxiliary: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"cravic_pralor_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>cravic_pralor_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 6 of 21: Devore Imperium.</h2>
+
+<p>Button text key: <code>sth_setup.8.dev</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Devore Imperium is the authoritarian government of the Devore in the Delta Quadrant. As of 2376, they controlled eleven star systems across three sectors. (VOY: 'Dragon's Teeth')</em> (key <code>sth_setup.8.dev.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"devorian_solidarity_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Devore</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Devore Imperium is the authoritarian government of the Devore in the Delta Quadrant. As of 2376, they controlled eleven star systems across three sectors. (VOY: 'Dragon's Teeth')</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Devorian Solidarity: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"devorian_solidarity_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>devorian_solidarity_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 7 of 21: El-Aurians.</h2>
+
+<p>Button text key: <code>sth_setup.8.el</code></p>
+
+<p><strong>Tooltip:</strong> <em>Made famous by Guinan, little is known about their society pre-Borg. Their future is undecided in STNH.</em> (key <code>sth_setup.8.el.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"elaurian_auditorium_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Elauria</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Made famous by Guinan, little is known about their society pre-Borg. Their future is undecided in STNH.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Elaurian Auditorium: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"elaurian_auditorium_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>elaurian_auditorium_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 8 of 21: Haakonians and Talaxians.</h2>
+
+<p>Button text key: <code>sth_setup.8.hat</code></p>
+
+<p><strong>Tooltip:</strong> <em>Locked in a brutal war and occupation that is hidden by the charismatic outward appearance of the Talaxians.</em> (key <code>sth_setup.8.hat.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"haakonian_talaxians_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Haakon</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Locked in a brutal war and occupation that is hidden by the charismatic outward appearance of the Talaxians.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Haakonian Order: <strong>yes</strong></li>
+  <li>Create Talaxian Empire: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"haakonian_talaxians_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>haakonian_talaxians_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 9 of 21: Hazari.</h2>
+
+<p>Button text key: <code>sth_setup.8.haz</code></p>
+
+<p><strong>Tooltip:</strong> <em>Reptillian species known for their mercenary behaviour.</em> (key <code>sth_setup.8.haz.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"hazari_tuatara_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Hazar</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Reptillian species known for their mercenary behaviour.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Hazari Tuatara: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"hazari_tuatara_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>hazari_tuatara_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 10 of 21: Kazon and Trabe.</h2>
+
+<p>Button text key: <code>sth_setup.8.kt</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Kazon were first seen in the 1st episode of Voyager and their history with the Trabe was expanded on in season 2.</em> (key <code>sth_setup.8.kt.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"jazon_trabe_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Kazon</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Kazon were first seen in the 1st episode of Voyager and their history with the Trabe was expanded on in season 2.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Kazon Sects: <strong>yes</strong></li>
+  <li>Create Trabe Alliance: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"jazon_trabe_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>jazon_trabe_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 11 of 21: Kobali.</h2>
+
+<p>Button text key: <code>sth_setup.8.kob</code></p>
+
+<p><strong>Tooltip:</strong> <em>A unique species that added to their population by reanimating the deceased corpses of other species, altering their DNA to transform them into fellow Kobali.</em> (key <code>sth_setup.8.kob.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"kobali_republic_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Kobali</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> A unique species that added to their population by reanimating the deceased corpses of other species, altering their DNA to transform them into fellow Kobali.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Kobali Republic: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"kobali_republic_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kobali_republic_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 12 of 21: Kraylor.</h2>
+
+<p>Button text key: <code>sth_setup.8.kra</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Kraylor are a humanoid species indigenous to the Delta Quadrant. One distinguishing characteristic is their gill-like structures that extends from the bottom of their ears down the ridge of their jaws.</em> (key <code>sth_setup.8.kra.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"kraylor_republic_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Kraylora</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Kraylor are a humanoid species indigenous to the Delta Quadrant. One distinguishing characteristic is their gill-like structures that extends from the bottom of their ears down the ridge of their jaws.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Kraylor Republic: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"kraylor_republic_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>kraylor_republic_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 13 of 21: Nygeans</h2>
+
+<p>Button text key: <code>sth_setup.8.nyg</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Nygeans are a humanoid Delta Quadrant species from Nygea, known for their harsh legal code, prison transport networks, and firm control over the sector around Benkar.</em> (key <code>sth_setup.8.nyg.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"nygean_sector_authority_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Nygea</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Nygeans are a humanoid Delta Quadrant species from Nygea, known for their harsh legal code, prison transport networks, and firm control over the sector around Benkar.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Nygean Sector Authority: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"nygean_sector_authority_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>nygean_sector_authority_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 14 of 21: Lyridians.</h2>
+
+<p>Button text key: <code>sth_setup.8.ly</code></p>
+
+<p><strong>Tooltip:</strong> <em>Very little is known about the Lyridians, in this mod we have combined the species with Jaylah's from Star Trek Beyond.</em> (key <code>sth_setup.8.ly.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"lyridian_diaspora_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Lyridia</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Very little is known about the Lyridians, in this mod we have combined the species with Jaylah's from Star Trek Beyond.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Lyridian Diaspora: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"lyridian_diaspora_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>lyridian_diaspora_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 15 of 21: Malon.</h2>
+
+<p>Button text key: <code>sth_setup.8.ma</code></p>
+
+<p><strong>Tooltip:</strong> <em>Very literal garbage people, prepared to dump their waste on others to keep their society clean.</em> (key <code>sth_setup.8.ma.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"malon_sanctity_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Malon Prime</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Very literal garbage people, prepared to dump their waste on others to keep their society clean.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Malon Sanctity: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"malon_sanctity_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>malon_sanctity_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 16 of 21: Moneans.</h2>
+
+<p>Button text key: <code>sth_setup.8.mo</code></p>
+
+<p><strong>Tooltip:</strong> <em>Aquatic species living within the oceans of an artificially created water world.</em> (key <code>sth_setup.8.mo.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Aquatics: <strong>yes</strong></li>
+<li><strong>Not:</strong> Global flag <em>"monean_maritime_sovereignty_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Monea</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Aquatic species living within the oceans of an artificially created water world.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Monean Maritime Sovereignty: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"monean_maritime_sovereignty_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>monean_maritime_sovereignty_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 17 of 21: Norcadian.</h2>
+
+<p>Button text key: <code>sth_setup.8.nor</code></p>
+
+<p><strong>Tooltip:</strong> <em>The Norcadians invented the popular, much watched, and violent martial arts sport of tsunkatse.</em> (key <code>sth_setup.8.nor.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"norcadian_harmony_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Norcadia Prime</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Norcadians invented the popular, much watched, and violent martial arts sport of tsunkatse.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Norcadian Harmony: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"norcadian_harmony_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>norcadian_harmony_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 18 of 21: Turei.</h2>
+
+<p>Button text key: <code>sth_setup.8.tur</code></p>
+
+<p><strong>Tooltip:</strong> <em>They are the keepers of the underspace corridors that traversed the Delta Quadrant. This underspace was once the property of the Vaadwaur.</em> (key <code>sth_setup.8.tur.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"turei_commonwealth_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Turei</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> They are the keepers of the underspace corridors that traversed the Delta Quadrant. This underspace was once the property of the Vaadwaur.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Turei Commonwealth: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"turei_commonwealth_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_major_manually</code>, <code>turei_commonwealth_started</code></p>
+
+<h2>Option 19 of 21: Vidiian Sodality.</h2>
+
+<p>Button text key: <code>sth_setup.8.vid</code></p>
+
+<p><strong>Tooltip:</strong> <em>For two millennia, the entire race suffered from a disease called the Phage that ate skin and internal organs, and damaged their DNA.</em> (key <code>sth_setup.8.vid.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"vidiian_sodality_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Vidiia</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> For two millennia, the entire race suffered from a disease called the Phage that ate skin and internal organs, and damaged their DNA.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Vidiian Sodality: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"vidiian_sodality_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_major_manually</code>, <code>vidiian_sodality_started</code></p>
+
+<h2>Option 20 of 21: Zahl.</h2>
+
+<p>Button text key: <code>sth_setup.8.za</code></p>
+
+<p><strong>Tooltip:</strong> <em>Appeared at the start of the Voyager 2 parter 'The Year of Hell'.</em> (key <code>sth_setup.8.za.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"zahl_technocracy_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Norcadia Prime</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Appeared at the start of the Voyager 2 parter 'The Year of Hell'.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Zahl Technocracy: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"zahl_technocracy_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_major_manually</code>, <code>zahl_technocracy_started</code></p>
+
+<h2>Option 21 of 21: Vau N'Akat.</h2>
+
+<p>Button text key: <code>sth_setup.8.vau</code></p>
+
+<p><strong>Tooltip:</strong> <em>Seen in Star Trek Prodigy, we'll be expanding this species as more is revealed.</em> (key <code>sth_setup.8.vau.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"vau_nakat_order_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Solum</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Seen in Star Trek Prodigy, we'll be expanding this species as more is revealed.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Vau Nakat Order: <strong>yes</strong></li>
+  <li>Create Diviner Mercenary Enclave Country: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"vau_nakat_order_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_major_manually</code>, <code>vau_nakat_order_started</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"q_start_dummy"</em> is set</li></ul></li>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader flag <em>"the_q"</em> is set</li></ul></li>
+      <li><strong>Kill leader:</strong><ul>
+        <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+    <li>Remove country flag <em>"q_start_dummy"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.5.html">Manually add Majors</a> (<code>sth_setup.5</code>) - via option 4 "Add Delta Empires."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.5.html">Manually add Majors</a> (<code>sth_setup.5</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_setup.5.html">Manually add Majors</a> (<code>sth_setup.5</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/sth_setup.8.html">Empires of the Delta Quadrant</a> (<code>sth_setup.8</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>bomar_sovereignty_started</code>, <code>brunali_empire_started</code>, <code>cravic_pralor_started</code>, <code>devorian_solidarity_started</code>, <code>elaurian_auditorium_started</code>, <code>fixPortrait</code>, <code>haakonian_talaxians_started</code>, <code>hazari_tuatara_started</code>, <code>jazon_trabe_started</code>, <code>kobali_republic_started</code>, <code>kraylor_republic_started</code>, <code>lyridian_diaspora_started</code>, <code>malon_sanctity_started</code>, <code>monean_maritime_sovereignty_started</code>, <code>norcadian_harmony_started</code>, <code>nygean_sector_authority_started</code>, <code>q_start_dummy</code>, <code>set_any_major_manually</code>, <code>the_q</code>, <code>turei_commonwealth_started</code>, <code>united_congress_of_banea_started</code>, <code>vau_nakat_order_started</code>, <code>vidiian_sodality_started</code>, <code>zahl_technocracy_started</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

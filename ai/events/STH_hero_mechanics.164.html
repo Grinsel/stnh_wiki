@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Report from Starfleet - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.164.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Report from Starfleet</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mechanics.164</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.html">Events &gt; STH_hero_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.164">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.164</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mechanics</code> (faction: generic, category: misc, 60 events)</li>
+<li><strong>Title:</strong> Report from Starfleet (text key <code>STH_hero_mechanics.164.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationFlag</code> (<a href="https://www.stnewhorizons.org/pictures/federationFlag.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Starfleet has returned from their investigations with a prisoner in tow and ready to hand over to us! It appears the humans have apprehended a pitiful Bajoran terrorist with dreams of harming their former masters, whilst it seems a bit suspicious that this rag-tag group could have caused the amount of damage sustained in the attack a full set of questions by the Obsidian Order should reveal more and flush out the remains of his group and any resources they might have.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Bajoran Rebels Target</li></ul></li>
+  <li>Remember this as target <em>"bajoran_rebels_target"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>A most pleasing outcome.</li>
+</ol>
+
+<h2>Option 1 of 1: A most pleasing outcome.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.164.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Influence +100, Unity +200, Energy Credits +2000, Minerals +500, Alloys +4000</li>
+<li>Gain 25 intel on Target "united federation of planets"</li>
+<li><strong>Target "united federation of planets":</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.165.html">STH_hero_mechanics.165</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.165.html">Response from Cardassia</a> (<code>STH_hero_mechanics.165</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.160.html">Meeting with Orta</a> (<code>STH_hero_mechanics.160</code>) - via option 1 "Turn Orta over to the Cardassians."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.165.html">Response from Cardassia</a> (<code>STH_hero_mechanics.165</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.157.html">Contact made with Bajorans</a> (<code>STH_hero_mechanics.157</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.157.html">Contact made with Bajorans</a> (<code>STH_hero_mechanics.157</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.158.html">Dead End...</a> (<code>STH_hero_mechanics.158</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.160.html">Meeting with Orta</a> (<code>STH_hero_mechanics.160</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.161.html">Message from Starfleet</a> (<code>STH_hero_mechanics.161</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.164.html">Report from Starfleet</a> (<code>STH_hero_mechanics.164</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.162.html">Response from Cardassia</a> (<code>STH_hero_mechanics.162</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.165.html">Response from Cardassia</a> (<code>STH_hero_mechanics.165</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.163.html">The Future of Ensign Ro</a> (<code>STH_hero_mechanics.163</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Crystal Ball - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/story.220.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Crystal Ball</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>story.220</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/story.html">Events &gt; story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.220">https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.220</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>story</code> (faction: generic, category: story, 28 events)</li>
+<li><strong>Title:</strong> Crystal Ball (text key <code>story.220.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_fleet_evil</code> (<a href="https://www.stnewhorizons.org/pictures/fleet_evil.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>We see significant crystalline presence in the [From.GetName] system. Evidently some kind of den - or at least a hub of crystalline activity, such as it is - [From.GetName] is home to a crystal construct unlike any previously encountered.</p>
+
+<p>This construct exhibits several properties associated with the crystalline entities, but greatly exaggerated.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has <strong>Gestalt Consciousness</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The [Root.GetName] reports a significant crystalline presence in the [From.GetName] system. There is little to indicate whether this is an ancestral home of the creatures, but never before have this many crystalline entities been observed in one system at once.</p>
+
+<p>Initial readings point to the unusual crystal construct in the system being of some interest, should we be able to... disassemble it.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has active modifier <strong>Crystal Hunter</strong></li>
+  <li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Star flag <em>"crystal_home_system"</em> is set</li>
+  <li><strong>For any ship in system where:</strong><ul>
+    <li>Ship size is <strong>Crystal Nidus</strong></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Country type is <strong>Fail text</strong></li>
+  <li>Country flag <em>"crystal_hostile_approach"</em> is set OR Country flag <em>"crystal_nonhostile_approach"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"found_crystal_construct"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"found_crystal_construct"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>OK</li>
+<li>Battlestations!</li>
+</ol>
+
+<h2>Option 1 of 2: OK</h2>
+
+<p>Button text key: <code>OK</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has active modifier <strong>Crystal Hunter</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Battlestations!</h2>
+
+<p>Button text key: <code>BATTLESTATIONS</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has active modifier <strong>Crystal Hunter</strong></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>found_crystal_construct</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Dahj Asha Recruited - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.6.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Dahj Asha Recruited</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.6</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.6">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.6</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> Dahj Asha Recruited (text key <code>STH_synthetics.6.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_sirenaCrew</code> (<a href="https://www.stnewhorizons.org/pictures/sirenaCrew.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>With [romulan_nova_rescue_leader.GetName] at the Starport this left Dahj vulnerable to attack and the forces that wanted her dead attempted to do so. However the young woman was able to react with lightning reflexes and skill that was beyond humanly possible and dispatched the attackers following a lengthy chase. Dahj was also able to obtain the location of [admonition_scientist_exile_2.GetName].</p>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Travelling together for safety proved to be a wise move, once the location of [admonition_scientist_exile_2.GetName] was obtained from the archives, the attackers struck and launched an ambush against the Captain and their young companion. However strength in number prevailed and the pair were able to escape together and head to the starport.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"la_sirena_crew_ashaDahj_alive"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Welcome to the team Doctor Asha.</li>
+</ol>
+
+<h2>Option 1 of 1: Welcome to the team Doctor Asha.</h2>
+
+<p>Button text key: <code>STH_synthetics.6.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Reward: <strong>yes</strong></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.8.html">STH_synthetics.8</a> after 2 days</li>
+<li>Set variable <em>"la_sirena_crew"</em> = 1</li>
+<li><strong>Add Event Chain Counter:</strong><ul>
+  <li>Event Chain: Picard 1 Chain</li>
+  <li>Counter: Crew Recruited</li>
+  <li><code>amount = 1</code></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.8.html">The La Sirena</a> (<code>STH_synthetics.8</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.5.html">Remembrance</a> (<code>STH_synthetics.5</code>) - via option 1 "Travel to the National Archives.", option 2 "Travel to the Starport."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.8.html">The La Sirena</a> (<code>STH_synthetics.8</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.5.html">Remembrance</a> (<code>STH_synthetics.5</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.5.html">Remembrance</a> (<code>STH_synthetics.5</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.6.html">Dahj Asha Recruited</a> (<code>STH_synthetics.6</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.7.html">Dahj Asha Dies!</a> (<code>STH_synthetics.7</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.8.html">The La Sirena</a> (<code>STH_synthetics.8</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.9.html"><code>STH_synthetics.9</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.10.html">Stardust City Rag</a> (<code>STH_synthetics.10</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.11.html">Stardust City Rag</a> (<code>STH_synthetics.11</code>)</li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>picard_1_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>crew_recruited</code> (goal 5)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_LaSirena</code></li>
+<li><strong>Source file:</strong> <code>STH_picard_1_event_chains.txt</code></li>
+<li><strong>Other events referring to it (8):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.3.html">A mysterious contact</a> (<code>STH_synthetics.3</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.20.html">[admonition_scientist_exile_2.GetName] recruited</a> (<code>STH_synthetics.20</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.25.html">La Sirena victorious</a> (<code>STH_synthetics.25</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.32.html">Soji Asha Recruited</a> (<code>STH_synthetics.32</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.35.html">Broken Pieces</a> (<code>STH_synthetics.35</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.41.html">Zhat Vash: Day of Annihilation</a> (<code>STH_synthetics.41</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.56.html">Day of Annihilation</a> (<code>STH_synthetics.56</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.103.html">The End is the Beginning</a> (<code>STH_synthetics.103</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>la_sirena_crew_ashaDahj_alive</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Broken Pieces - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.34.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Broken Pieces</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.34</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.34">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.34</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> Broken Pieces (text key <code>STH_synthetics.34.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_coppeliusPlanet</code> (<a href="https://www.stnewhorizons.org/pictures/coppeliusPlanet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The planet was orbited by two red moons, a small dense class M world hidden from the galaxy until now. While Soji Asha was undergoing a ritual called the Zhal Makh, she had a vision that helped locate the world and the Androids that make Coppelius their home. The crew of La Sirena race towards the planet in an attempt to prevent the Zhat Vash from committing genocide.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"coppelius_spawned"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Stay on course.</li>
+</ol>
+
+<h2>Option 1 of 1: Stay on course.</h2>
+
+<p>Button text key: <code>STH_synthetics.34.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Galaxy Size: Lore Milky Way Galaxy Approx 3K+ Lore Star Systems 95+ Empires Star Charts Lore-Rich Static Galaxy The New Horizons Star Charts Map: The entire 4 Quadrants as shown in the official ST Star Charts inside one epic map. OR Galaxy Size: TNG Lore Milky Way Galaxy Approx 3K+ Lore Star Systems 95+ Empires TNG Scenario Star Charts Lore-Rich Static Galaxy Play in the Galaxy from the 23rd Century The New Horizons Lore Star Charts Map: The entire 4 Quadrants as shown in the official ST Star Charts inside one epic map. Dev Note: If you want to play as the Federation, please pick the United Federation of planets (2300) from the empire selection list and not United Earth.</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Star flag <em>"android_homeworld"</em> is set</li></ul></li>
+    <li>Remove star flag <em>"sealed_system"</em></li>
+    <li>Remove star flag <em>"event_sealed"</em></li>
+    <li>Remove modifier <strong>"Sealed System"</strong></li></ul></li>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Planet Coppelius</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>For any country where:</strong><ul>
+          <li>Country flag <em>"coppelius_council"</em> is set</li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Create a new species:</strong><ul>
+        <li>Name: Organic Androids</li>
+        <li>Class: Android</li>
+        <li>Portrait: Organic Android</li>
+        <li>Homeworld: THIS</li>
+        <li>Namelist: Organic Android</li>
+        <li><strong>Traits:</strong><ul>
+          <li>Trait: Android</li>
+          <li>Trait: Custom-Made</li>
+          <li>Trait: Biosynthetic</li>
+          <li>Ideal Planet Class: Class M-H (Torrid)</li></ul></li>
+        <li><strong>Effect:</strong><ul>
+          <li>Set species flag <em>"organic_android_species"</em></li>
+          <li>Set species flag <em>"cybernetic_species"</em></li>
+          <li>Set species flag <em>"organic_species"</em></li></ul></li></ul></li>
+      <li><strong>Last Created Species:</strong><ul>
+        <li>Remember this globally as target <em>"organic_android"</em></li></ul></li>
+      <li><strong>Create a new country:</strong><ul>
+        <li>Name: Coppelius Council</li>
+        <li>Type: Primitive</li>
+        <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+        <li>Origin: Habitual Origins</li>
+        <li>Authority: Democratic</li>
+        <li>Name List: Organic Android</li>
+        <li><strong>Ethos:</strong><ul>
+          <li>Ethic: Xenophile</li>
+          <li>Ethic: Pacifist</li></ul></li>
+        <li><strong>Civics:</strong><ul>
+          <li>Civic: Free Haven</li>
+          <li>Civic: Idealistic Foundation</li></ul></li>
+        <li>Species: Event Target:Organic Android</li>
+        <li><strong>Flag:</strong><ul>
+          <li><strong>Icon:</strong><ul>
+            <li>Category: Trek</li>
+            <li>File: Hebitian.Dds</li></ul></li>
+          <li><strong>Background:</strong><ul>
+            <li>Category: Backgrounds</li>
+            <li>File: 00 Solid.Dds</li></ul></li>
+          <li><strong>Colors:</strong><ul>
+            <li>customcolor1912</li>
+            <li>customcolor1912</li>
+            <li>null</li>
+            <li>null</li></ul></li></ul></li>
+        <li><strong>Effect:</strong><ul>
+          <li>Set Graphical Culture: Generic 01</li>
+          <li>Set country flag <em>"coppelius_council"</em></li>
+          <li>Set country flag <em>"sth_event_country"</em></li>
+          <li>Set country flag <em>"warpcapable_age"</em></li>
+          <li>Set country flag <em>"alpha_beta_empire"</em></li>
+          <li>Set Pre Ftl Age: Warp-capable Age</li>
+          <li>Remember this globally as target <em>"coppelius_council"</em></li></ul></li></ul></li>
+      <li>Transfer ownership to: Target "coppelius council"</li></ul></li>
+    <li>Set Capital: <strong>yes</strong></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"coppelius_council"</em> is set</li></ul></li>
+      <li>Remember this globally as target <em>"coppelius_council"</em></li>
+      <li><strong>Owner Species:</strong><ul>
+        <li>Set Species Homeworld: Prevprev</li></ul></li></ul></li>
+    <li>Transfer ownership to: Target "coppelius council"</li>
+    <li><strong>Generate Starting Pops:</strong><ul>
+      <li>+300 Pops Species 1</li>
+      <li>Pops Ethic 1: Egalitarian</li></ul></li>
+    <li>Build: <strong>Regional Capitals</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li>
+    <li>Add district: <strong>Agricultural District</strong></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>The capital planet:</strong><ul>
+    <li><strong>Spawn System:</strong><ul>
+      <li>Min Distance: at least 40</li>
+      <li>Max Distance: at most 80</li>
+      <li>Initializer: Coppelius</li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.35.html">STH_synthetics.35</a> after 2 days</li>
+<li><strong>Every Playable Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has communications with Target "synthetic revolution country"</li>
+    <li><strong>Not:</strong> Is the same as Target "synthetic revolution country"</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.100.html">STH_synthetics.100</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.35.html">Broken Pieces</a> (<code>STH_synthetics.35</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.100.html">Planet of Androids found on Coppelius</a> (<code>STH_synthetics.100</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>alpha_beta_empire</code>, <code>coppelius_council</code>, <code>cybernetic_species</code>, <code>organic_android_species</code>, <code>organic_species</code>, <code>sth_event_country</code>, <code>warpcapable_age</code></p>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.3.html">A mysterious contact</a> (<code>STH_synthetics.3</code>) - via option 4 "Hang on, we will find you."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.32.html">Soji Asha Recruited</a> (<code>STH_synthetics.32</code>) - via option 1 "Open the conduit."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.33.html">Soji Asha dies</a> (<code>STH_synthetics.33</code>) - via option 1 "Open the conduit."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.35.html">Broken Pieces</a> (<code>STH_synthetics.35</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.100.html">Planet of Androids found on Coppelius</a> (<code>STH_synthetics.100</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>); this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.136.html">Romulan star goes Supernova</a> (<code>STH_admonition.136</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.122.html">Romulan Sun Supernova</a> (<code>STH_admonition.122</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.124</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.125.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.125</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.126.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.126</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.1.html"><code>STH_synthetics.1</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.3.html">A mysterious contact</a> (<code>STH_synthetics.3</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.34.html">Broken Pieces</a> (<code>STH_synthetics.34</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>alpha_beta_empire</code>, <code>coppelius_council</code>, <code>coppelius_spawned</code>, <code>cybernetic_species</code>, <code>organic_android_species</code>, <code>organic_species</code>, <code>sth_event_country</code>, <code>warpcapable_age</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

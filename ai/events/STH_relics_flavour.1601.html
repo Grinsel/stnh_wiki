@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Tox Uthat - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1601.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Tox Uthat</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relics_flavour.1601</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.html">Events &gt; STH_relics_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&amp;selectedEvent=STH_relics_flavour.1601">https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&amp;selectedEvent=STH_relics_flavour.1601</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relics_flavour</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Tox Uthat (text key <code>STH_relics_flavour.1601.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_tox_uthat</code> (<a href="https://www.stnewhorizons.org/pictures/tox_uthat.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_relics_flavour.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Aliens portraying themselves to be a team of archaeologists say they have uncovered a mysterious artifact of unrivaled power from the future.</p>
+
+<p>Called the 'Tox Uthat', they have quantum dated it to some point centuries from now, and they believe it is a quantum phase inhibitor that can cause all fusion within a star to cease, effectively ending that star's life.</p>
+
+<p>They are offering it for sale for a substantial sum.</p>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Seize it in the name of the Nagus!</li>
+<li>Pay their price.</li>
+<li>Attempt to seize these swindlers - and their goods!</li>
+<li>We are not interested in this artifact.</li>
+</ol>
+
+<h2>Option 1 of 4: Seize it in the name of the Nagus!</h2>
+
+<p>Button text key: <code>STH_relics_flavour.1601.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"ferengi_alliance"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Add Relic: Tox Uthat</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1603.html">STH_relics_flavour.1603</a> after 1800 days (random delay up to 1800 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1603.html">Tox Uthat</a> (<code>STH_relics_flavour.1603</code>)</li>
+</ul>
+
+<h2>Option 2 of 4: Pay their price.</h2>
+
+<p>Button text key: <code>STH_relics_flavour.1601.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Latinum</li>
+  <li>Value: more than 249</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum -250</li>
+<li>Add Relic: Tox Uthat</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1603.html">STH_relics_flavour.1603</a> after 1800 days (random delay up to 1800 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1603.html">Tox Uthat</a> (<code>STH_relics_flavour.1603</code>)</li>
+</ul>
+
+<h2>Option 3 of 4: Attempt to seize these swindlers - and their goods!</h2>
+
+<p>Button text key: <code>STH_relics_flavour.1601.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Militarist</strong> ethic OR Has <strong>Militarist</strong> ethic OR Has <strong>Authoritarian</strong> ethic OR Has <strong>Fanatic Authoritarian</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>2:</strong><ul>
+      <li>Add Relic: Tox Uthat</li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1603.html">STH_relics_flavour.1603</a> after 1800 days (random delay up to 1800 days)</li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1602.html">STH_relics_flavour.1602</a></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1602.html">Tox Uthat</a> (<code>STH_relics_flavour.1602</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1603.html">Tox Uthat</a> (<code>STH_relics_flavour.1603</code>)</li>
+</ul>
+
+<h2>Option 4 of 4: We are not interested in this artifact.</h2>
+
+<p>Button text key: <code>STH_relics_flavour.1601.d</code></p>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1602.html">Tox Uthat</a> (<code>STH_relics_flavour.1602</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1603.html">Tox Uthat</a> (<code>STH_relics_flavour.1603</code>) - from option 1, option 2, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1601.html">Tox Uthat</a> (<code>STH_relics_flavour.1601</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1601.html">Tox Uthat</a> (<code>STH_relics_flavour.1601</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1602.html">Tox Uthat</a> (<code>STH_relics_flavour.1602</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1603.html">Tox Uthat</a> (<code>STH_relics_flavour.1603</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1604.html">Tox Uthat</a> (<code>STH_relics_flavour.1604</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1605.html">Tox Uthat</a> (<code>STH_relics_flavour.1605</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1607.html">Tox Uthat</a> (<code>STH_relics_flavour.1607</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

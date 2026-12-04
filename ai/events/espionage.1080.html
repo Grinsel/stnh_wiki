@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>espionage.1080 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/espionage.1080.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>espionage.1080</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>espionage.1080</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/espionage.html">Events &gt; espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1080">https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1080</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>espionage</code> (faction: generic, category: misc, 33 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>nemesis_espionage_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Active Spynetwork: <strong>yes</strong></li>
+<li><strong>Not all of these:</strong><ul>
+  <li>End Game Years Passed: more than 0</li>
+  <li><strong>Not:</strong> Target "insidious plot country" exists</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "insidious plot country" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Any Spynetwork:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li>
+      <li>Is Spynetwork Level: more than 0</li>
+      <li><strong>Target:</strong><ul>
+        <li>Country type is <strong>Fail text</strong></li>
+        <li><strong>Not:</strong> Is the same as Target "insidious plot country"</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Pick a random spy network:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li>
+        <li>Is Spynetwork Level: more than 0</li>
+        <li><strong>Target:</strong><ul>
+          <li>Country type is <strong>Fail text</strong></li>
+          <li><strong>Not:</strong> Is the same as Target "insidious plot country"</li></ul></li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Remember this as target <em>"insidious_plot_spynetwork"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Set country flag <em>"insidious_plot_samecountry"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Any Spynetwork:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li>
+      <li>Is Spynetwork Level: fewer than 20</li>
+      <li>Is Spynetwork Level: more than 0</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Pick a random spy network:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li>
+        <li>Is Spynetwork Level: fewer than 20</li>
+        <li>Is Spynetwork Level: more than 0</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Remember this as target <em>"insidious_plot_spynetwork"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Pick a random spy network:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li>
+        <li>Is Spynetwork Level: more than 0</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Remember this as target <em>"insidious_plot_spynetwork"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Target "insidious plot spynetwork":</strong><ul>
+      <li>Has Federation: <strong>yes</strong></li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>The root scope:</strong><ul>
+          <li>Has Federation: <strong>yes</strong></li>
+          <li><strong>The federation:</strong><ul>
+            <li>Is the same as Target "insidious plot spynetwork.federation"</li></ul></li></ul></li></ul></li>
+      <li><strong>The federation:</strong><ul>
+        <li><strong>For any member where:</strong><ul>
+          <li><strong>Not:</strong> Is the same as Two scopes back</li>
+          <li>Has communications with The root scope</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Target "insidious plot spynetwork":</strong><ul>
+      <li><strong>The federation:</strong><ul>
+        <li><strong>Random Member:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Has communications with The root scope</li>
+            <li><strong>Not:</strong> Is the same as Two scopes back</li></ul></li>
+          <li>Remember this as target <em>"insidious_plot_country"</em></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>For any playable country where:</strong><ul>
+      <li><strong>Not:</strong> Is the same as The root scope</li>
+      <li>Has communications with The root scope</li>
+      <li>Is Friendly To: Event Target:Insidious Plot Spynetwork OR Is Protective To: Event Target:Insidious Plot Spynetwork</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Random Playable Country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>Not:</strong> Is the same as The root scope</li>
+        <li>Has communications with The root scope</li>
+        <li>Is Friendly To: Event Target:Insidious Plot Spynetwork OR Is Protective To: Event Target:Insidious Plot Spynetwork</li></ul></li>
+      <li>Remember this as target <em>"insidious_plot_country"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>For any playable country where:</strong><ul>
+      <li>Country flag <em>"espionage_operation_targeted_by"</em> is set</li>
+      <li><em>@root = true</em></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Random Playable Country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"espionage_operation_targeted_by"</em> is set</li>
+        <li><em>@root = true</em></li></ul></li>
+      <li>Remember this as target <em>"insidious_plot_country"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Random Playable Country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has communications with The root scope</li></ul></li>
+      <li>Remember this as target <em>"insidious_plot_country"</em></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Target "insidious plot country":</strong><ul>
+      <li>Is the same as Target "insidious plot spynetwork"</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"insidious_plot_samecountry"</em></li></ul></li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>9:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1.2</code></li>
+      <li>Country flag <em>"espionage_operation_targeted_by"</em> is set</li>
+      <li><em>@event_target = true</em></li>
+      <li><code>insidious_plot_country = true</code></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1081.html">espionage.1081</a></li></ul></li>
+  <li><strong>1:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 9</code></li>
+      <li><strong>The root scope:</strong><ul>
+        <li><strong>Relative Encryption Decryption:</strong><ul>
+          <li><strong>Target:</strong> event_target:insidious_plot_spynetwork</li>
+          <li>Value: more than 1.3</li></ul></li></ul></li>
+      <li><strong>The root scope:</strong><ul>
+        <li><strong>Relative Encryption Decryption:</strong><ul>
+          <li><strong>Target:</strong> event_target:insidious_plot_spynetwork</li>
+          <li>Value: fewer than 1.5</li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 18</code></li>
+      <li><strong>The root scope:</strong><ul>
+        <li><strong>Relative Encryption Decryption:</strong><ul>
+          <li><strong>Target:</strong> event_target:insidious_plot_spynetwork</li>
+          <li>Value: at least 1.5</li></ul></li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 0</code></li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>The root scope:</strong><ul>
+          <li><strong>Any Spynetwork:</strong><ul>
+            <li><strong>Target:</strong><ul>
+              <li>Is the same as Target "insidious plot spynetwork"</li></ul></li>
+            <li>Is Spynetwork Level: more than 0</li>
+            <li>The leader exists</li></ul></li></ul></li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1082.html">espionage.1082</a></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>) - via option 1 "Excellent."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5045.html">Operative Defects</a> (<code>operation.5045</code>) - via option 1 "So be it.", option 2 "Get your house in order, [from.spynetwork.leader.GetName]!"</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1081.html">Insidious Plot Uncovered</a> (<code>espionage.1081</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1082.html">Suspect Plot Uncovered</a> (<code>espionage.1082</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 20 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>); this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.3005.html">[fromfrom.GetAdj] Smear Campaign</a> (<code>operation.3005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/espionage.1080.html"><code>espionage.1080</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>insidious_plot_samecountry</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

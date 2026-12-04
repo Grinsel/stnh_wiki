@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_bajoran_flavour.350 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.350.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_bajoran_flavour.350</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_bajoran_flavour.350</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-flavour.html">Events &gt; STH_bajoran_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_flavour&amp;selectedEvent=STH_bajoran_flavour.350">https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_flavour&amp;selectedEvent=STH_bajoran_flavour.350</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_bajoran_flavour</code> (faction: bajoran, category: misc, 7 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_bajoran_flavour_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Years passed: more than 1</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"event_spawned"</em> is set</li>
+  <li>Country flag <em>"sth_event_country"</em> is set</li></ul></li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li><strong>The planet:</strong><ul>
+    <li>Has Carrier Flag: Planet Bajor</li></ul></li>
+  <li>Is the capital world</li></ul></li>
+<li><strong>Owner Main Species:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><em>Log: "Updated Bajoran Country updated"</em></li>
+<li>Rename to <strong>"Bajoran Provisional Government"</strong></li>
+<li>Set Country Type: Fail text</li>
+<li>Force Add Civic: Words of the Prophets</li>
+<li>Force Add Civic: D'jarra Caste System</li>
+<li><strong>Change government:</strong><ul>
+  <li>Authority: Oligarchic</li>
+  <li><strong>Civics:</strong><ul>
+    <li>Civic: Words of the Prophets</li>
+    <li>Civic: D'jarra Caste System</li></ul></li></ul></li>
+<li><strong>Change Country Flag:</strong><ul>
+  <li><strong>Icon:</strong><ul>
+    <li>Category: Trek</li>
+    <li>File: Bajor.Dds</li></ul></li>
+  <li><strong>Background:</strong><ul>
+    <li>Category: Backgrounds</li>
+    <li>File: Circle.Dds</li></ul></li>
+  <li><strong>Colors:</strong><ul>
+    <li>customcolor1454</li>
+    <li>customcolor1806</li>
+    <li>null</li>
+    <li>null</li></ul></li></ul></li>
+<li>Country Add Ethic: Xenophile</li>
+<li>Country Add Ethic: Fanatic Spiritualist</li>
+<li>Set Graphical Culture: Bajoran 01</li>
+<li>Set country flag <em>"bajoran_republic"</em></li>
+<li>Set country flag <em>"custom_start_screen"</em></li>
+<li>Set country flag <em>"generic_ent"</em></li>
+<li>Set country flag <em>"alpha_beta_empire"</em></li>
+<li>Set country flag <em>"rebel_spawned"</em></li>
+<li>Set country flag <em>"sth_medium_galaxy"</em></li>
+<li>Set country flag <em>"botf_minor"</em></li>
+<li>Remember this globally as target <em>"bajoran_republic"</em></li>
+<li>Remove modifier <strong>"Bajoran Resistance Cells"</strong></li>
+<li>Remove modifier <strong>"Heavily Armed Bajoran Resistance Cells"</strong></li>
+<li>Remove modifier <strong>"Occupation"</strong></li>
+<li>Apply modifier <strong>"Liberation Fever"</strong> for 1000 days</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_country_created</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>alpha_beta_empire</code>, <code>bajoran_republic</code>, <code>botf_minor</code>, <code>custom_start_screen</code>, <code>generic_ent</code>, <code>rebel_spawned</code>, <code>sth_medium_galaxy</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>V'Ger and [vger_scientist.GetName] vanish! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3017.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>V'Ger and [vger_scientist.GetName] vanish!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.3017</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.3017">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.3017</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> V'Ger and [vger_scientist.GetName] vanish! (text key <code>STH_federation_story.3017.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_vgerprobe7</code> (<a href="https://www.stnewhorizons.org/pictures/vger_probe6.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The chamber is filled with a flash of blinding white light and the crew finds themselves back on the bridge of their starship, but without [vger_scientist.GetName]. It appears that true to its word V'Ger and [vger_scientist.GetName] have become one and departed together having completed its mission.</p>
+
+<p>As a parting gift it appears a vast quantity of data has been transferred into our data stores at Jupiter Station.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"vger_probe_country"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Fleet flag <em>"vger_probe_fleet"</em> is set</li></ul></li>
+    <li>Destroy Fleet: This</li></ul></li>
+  <li>Destroy country: yes</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>We must defend Earth.</li>
+</ol>
+
+<h2>Option 1 of 1: We must defend Earth.</h2>
+
+<p>Button text key: <code>STH_federation_story.3016.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"vger_probe_crisis_resolved_peacefully"</em></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"vger_scientist"</em> is set</li></ul></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"vger_leader"</em> is set</li></ul></li>
+  <li>+350 Add Experience</li></ul></li>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>10:</strong><ul>
+    <li><strong>Medium Scaling Research Reward:</strong><ul>
+      <li>Research Type: Engineering Research</li></ul></li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>Medium Scaling Research Reward:</strong><ul>
+      <li>Research Type: Physics Research</li></ul></li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>Medium Scaling Research Reward:</strong><ul>
+      <li>Research Type: Society Research</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>vger_probe_crisis_resolved_peacefully</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3011.html">The avatar of V'Ger</a> (<code>STH_federation_story.3011</code>) - via option 5 "[vger_scientist.GetName] offers to merge with V'Ger to complete it's mission."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 33 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.html"><code>STH_federation_story.2000</code></a>; this event is at depth 9.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.html"><code>STH_federation_story.2000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3000.html"><code>STH_federation_story.3000</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3001.html">Mysterious Vessel Detected</a> (<code>STH_federation_story.3001</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3003.html"><code>STH_federation_story.3003</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3005.html"><code>STH_federation_story.3005</code></a></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3007.html">We have rendezvoused with V'Ger</a> (<code>STH_federation_story.3007</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3008.html">Docked with V'Ger</a> (<code>STH_federation_story.3008</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3010.html">Into the belly of the beast</a> (<code>STH_federation_story.3010</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3011.html">The avatar of V'Ger</a> (<code>STH_federation_story.3011</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.3017.html">V'Ger and [vger_scientist.GetName] vanish!</a> (<code>STH_federation_story.3017</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>vger_probe_crisis_resolved_peacefully</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

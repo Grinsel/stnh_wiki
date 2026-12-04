@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Operation Concluded - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.260.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Operation Concluded</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.260</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.260">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.260</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> Operation Concluded (text key <code>STH_borg_story.260.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgExplosion2</code> (<a href="https://www.stnewhorizons.org/pictures/borg_explosion2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Alert: Target is interfacing with regeneration alcove [This.alcoveNumber]. Interlink controls overridden. [This.GetName] navigation subcommand accessed. Setting new coordinates. Error. Course intersects Class 5 hazard. Guidance system not responding. [This.GetName] destruction imminent.</p>
+
+<p>Priority update: Data received from analysis nodes on [This.Owner.Capital.GetName]. Partial assimilation of target technological distinctiveness achieved prior to [This.GetName] destruction. New tactical system templates distributed to key nodes.</p>
+
+<p>Cubes will now beam down Terror Drone armies when deploying Heavy Tactical Drone armies during orbital bombardment.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Generate Stored Random Number: <strong>yes</strong></li>
+  <li>Set variable <em>"alcoveNumber"</em> = root.owner.stored_random_number</li>
+  <li><strong>Modulo Variable:</strong><ul>
+    <li>Which: AlcoveNumber</li>
+    <li><code>value = 1000</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Return to primary operations.</li>
+</ol>
+
+<h2>Option 1 of 1: Return to primary operations.</h2>
+
+<p>Button text key: <code>BORG_UNDERSTOOD</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"assimilated_future_drone_tech"</em></li></ul></li>
+<li><strong>The fleet:</strong><ul>
+  <li>Set Event Locked: <strong>no</strong></li></ul></li>
+<li>Destroy Ship: This</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>assimilated_future_drone_tech</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.258.html">Target Boarded Our Vessel</a> (<code>STH_borg_story.258</code>) - via option 1 "Inform target: \"You will be assimilated. Resistance is futile.\""</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.259.html">Advanced Drone Attacking</a> (<code>STH_borg_story.259</code>) - via option 1 "Transport additional drones to target location. Subdue target.", option 2 "Triaxilate internal forcefields. Contain target.", option 3 "Isolate target cortical interlink frequency. Override behavior.", option 4 "Increase tetryon particle density. Overload target shield capacity.", option 5 "Shift operational focus to new parameter: Terminate target."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.255.html">Vessel Intercepted</a> (<code>STH_borg_story.255</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.255.html">Vessel Intercepted</a> (<code>STH_borg_story.255</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.256.html">Vessel Resisting</a> (<code>STH_borg_story.256</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.257.html">Operation Failed</a> (<code>STH_borg_story.257</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.258.html">Target Boarded Our Vessel</a> (<code>STH_borg_story.258</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.259.html">Advanced Drone Attacking</a> (<code>STH_borg_story.259</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.260.html">Operation Concluded</a> (<code>STH_borg_story.260</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>assimilated_future_drone_tech</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

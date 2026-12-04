@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[pre_ftl_planet.GetName]: Failed Strike - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/observation.1107.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[pre_ftl_planet.GetName]: Failed Strike</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>observation.1107</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/observation.html">Events &gt; observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.1107">https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.1107</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>observation</code> (faction: generic, category: misc, 105 events)</li>
+<li><strong>Title:</strong> [pre_ftl_planet.GetName]: Failed Strike (text key <code>observation.1107.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:pre_ftl_planet</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_ground_combat</code> (<a href="https://www.stnewhorizons.org/pictures/ground_combat.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>observation_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our mission to destroy the main base of the [pre_ftl_country.Owner.GetSpeciesName] supranational task force failed miserably! Several of the shuttles carrying our strike team were brought down by hidden anti-aircraft emplacements before they even made it to the base. The remaining operatives met with unexpectedly stiff resistance when they eventually reached the base entrance.</p>
+
+<p>In light of approaching [pre_ftl_country.Owner.GetSpeciesName] reinforcements, the strike team commander finally gave the order to retreat. Unfortunately, as our exfiltration shuttles were blasting their way into orbit, a massive formation of atmospheric fighters intercepted them. Losses were heavy.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>FROMFROM:</strong><ul>
+  <li>Remember this as target <em>"pre_ftl_planet"</em></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Remember this as target <em>"pre_ftl_country"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>This is a disaster!</li>
+</ol>
+
+<h2>Option 1 of 1: This is a disaster!</h2>
+
+<p>Button text key: <code>observation.1107.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "pre ftl country":</strong><ul>
+  <li>+10 Add Awareness</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "pre ftl country":</strong><ul>
+    <li><strong>Random Situation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Situation Type: Technological Progression</li></ul></li>
+      <li>Remove Situation Flag: Has Ongoing Observation Event Chain</li></ul></li>
+    <li><strong>The capital planet -&gt; Observation Outpost:</strong><ul>
+      <li>Set Event Locked: <strong>no</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

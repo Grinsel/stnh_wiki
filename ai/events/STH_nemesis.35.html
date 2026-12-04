@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Urgent Message from Romulus - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_nemesis.35.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Urgent Message from Romulus</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_nemesis.35</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.html">Events &gt; STH_nemesis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&amp;selectedEvent=STH_nemesis.35">https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&amp;selectedEvent=STH_nemesis.35</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_nemesis</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Urgent Message from Romulus (text key <code>STH_nemesis.35.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_nemesis_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have been approached by our contacts within the Romulan Star Empire. It appears there has been a Coup d'état within the Star Empire beginning with the elimination of the previous Praetor and most of former senate. The new government appears to be closely linked to the Reman's, an elusive caste within the Romulan empire. The spokesperson for the new regime, a high ranking Senator named Tal'Aura has specifically requested we send a delegation to meet with the new leadership, a Romulan named Shinzon, and he has asked that we send [nemesis_leader.GetName] in exchange the Romulans promise a lucrative future.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Planet Romulus</li></ul></li>
+  <li>Remember this as target <em>"romulus_destination"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"jeanlucPicard"</em> is set</li>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"nemesis_picard"</em></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Leader flag <em>"jeanlucPicard"</em> is set</li>
+      <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+    <li>Set leader flag <em>"nemesis_leader"</em></li>
+    <li>Remember this globally as target <em>"nemesis_leader"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Is Hero: <strong>yes</strong></li>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Hero: <strong>yes</strong></li>
+      <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+    <li>Set leader flag <em>"nemesis_leader"</em></li>
+    <li>Remember this globally as target <em>"nemesis_leader"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Has Total Skill: more than 4</li>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Total Skill: more than 4</li>
+      <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+    <li>Set leader flag <em>"nemesis_leader"</em></li>
+    <li>Remember this globally as target <em>"nemesis_leader"</em></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Is Stnh Commander: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Stnh Commander: <strong>yes</strong></li></ul></li>
+    <li>Set leader flag <em>"nemesis_leader"</em></li>
+    <li>Remember this globally as target <em>"nemesis_leader"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>What happened on Romulus?</li>
+<li>What do we know about the new regime?</li>
+<li>What have they asked?</li>
+<li>Agree to the mission.</li>
+<li>Reject the mission.</li>
+</ol>
+
+<h2>Option 1 of 5: What happened on Romulus?</h2>
+
+<p>Button text key: <code>STH_nemesis.35.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> As so often occurs within the halls of the senate a major change of leadership has occurred and it appears this one wants to open discussions with us.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 5: What do we know about the new regime?</h2>
+
+<p>Button text key: <code>STH_nemesis.35.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We know very little about the new leaders of the empire. It seems their new leader is a former war hero named Shinzon and is backed by a small section of the military and the Reman warrior caste.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 5: What have they asked?</h2>
+
+<p>Button text key: <code>STH_nemesis.35.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Tal'Aura has specifically requested the mission be lead by [nemesis_leader.GetName], we are not sure why.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 4 of 5: Agree to the mission.</h2>
+
+<p>Button text key: <code>STH_nemesis.35.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You get all the good missions [nemesis_leader.GetName].</li>
+<li>Medium Fixed Unity Reward: <strong>yes</strong></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"romulan_star_empire"</em> is set</li></ul></li>
+  <li>End Rivalry: Event Target:Sth Nemesis Target Country</li>
+  <li>Apply opinion modifier <em>"opinion_trust"</em> towards Target "sth nemesis target country"</li>
+  <li><strong>Set Closed Borders:</strong><ul>
+    <li>Who: Event Target:Sth Nemesis Target Country</li>
+    <li>Status: <strong>no</strong></li>
+    <li>+900 Forced</li></ul></li></ul></li>
+<li><strong>Begin event chain:</strong><ul>
+  <li>Event Chain: Sth Nemesis Chain</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Diplomatic Mission to Romulus</li>
+  <li>Location: Event Target:Romulus Destination</li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"nemesis_leader"</em> is set</li></ul></li>
+  <li>Gain trait: <strong>Leading a diplomatic mission</strong></li>
+  <li><strong>The fleet:</strong><ul>
+    <li>Remember this globally as target <em>"nemesis_fleet"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 5: Reject the mission.</h2>
+
+<p>Button text key: <code>STH_nemesis.35.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We shall notify Tal'Aura.</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.100.html">STH_nemesis.100</a> after 4 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.100.html">Reman's battle for indepance</a> (<code>STH_nemesis.100</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.34.html"><code>STH_nemesis.34</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.100.html">Reman's battle for indepance</a> (<code>STH_nemesis.100</code>) - from option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 8.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.20.html">The Reman Question</a> (<code>STH_nemesis.20</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.21.html">Time to end the Reman threat</a> (<code>STH_nemesis.21</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.22.html"><code>STH_nemesis.22</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.100.html">Reman's battle for indepance</a> (<code>STH_nemesis.100</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.35.html">Urgent Message from Romulus</a> (<code>STH_nemesis.35</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>sth_nemesis_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCapital</code></li>
+<li><strong>Source file:</strong> <code>STH_romulan_event_chains.txt</code></li>
+<li><strong>Other events referring to it (4):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.46.html">Reman Scimitar Victorious</a> (<code>STH_nemesis.46</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.50.html">Shinzon defeated</a> (<code>STH_nemesis.50</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.52.html">Incoming hail from Remus</a> (<code>STH_nemesis.52</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_nemesis.56.html">[nemesis_leader.GetName] killed in action</a> (<code>STH_nemesis.56</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>nemesis_leader</code>, <code>nemesis_picard</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

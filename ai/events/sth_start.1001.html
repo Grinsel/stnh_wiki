@@ -1,0 +1,1383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Q Continuum - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Q Continuum</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_start.1001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-start.html">Events &gt; sth_start</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.1001">https://www.stnewhorizons.org/events.html?namespace=sth_start&amp;selectedEvent=sth_start.1001</a></li>
+</ul>
+
+<p>This entry is split into 2 parts. Parts: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.part-2.html">2</a></p>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_start</code> (faction: generic, category: misc, 67 events)</li>
+<li><strong>Title:</strong> The Q Continuum (text key <code>sth_start.1001.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>q_room</code> (<a href="https://www.stnewhorizons.org/pictures/q_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_start.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Ah greeting mon capitaine! Yes it's your benevolent supreme STNH overlord Q here, I see you are gearing up for another game of ST: New Horizons, before you do we must set up your galaxy with a click of my finger.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li>Set country flag <em>"q_start_dummy"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Has Tng Era Mirror Scenario: <strong>no</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Official</li>
+      <li>Species: Event Target:HumanSpecies</li>
+      <li>Name: Q</li>
+      <li>Gender: Male</li>
+      <li>+55 Set Age</li>
+      <li>+1 Skill</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Change Leader Portrait: CharQTNG</li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Tng Era Mirror Scenario: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Official</li>
+      <li>Species: Event Target:HumanSpecies</li>
+      <li>Name: Q</li>
+      <li>Gender: Male</li>
+      <li>+55 Set Age</li>
+      <li>+1 Skill</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Change Leader Portrait: CharQMUTNG</li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><strong>Create a new leader:</strong><ul>
+      <li>Class: Official</li>
+      <li>Species: Event Target:HumanSpecies</li>
+      <li>Name: Q</li>
+      <li>Gender: Male</li>
+      <li>+55 Set Age</li>
+      <li>+1 Skill</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Change Leader Portrait: CharQ</li>
+        <li>Set leader flag <em>"fixPortrait"</em></li>
+        <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"the_q"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (38)</h2>
+
+<ol>
+<li>Start Game.</li>
+<li>Hybrid Voth Start.</li>
+<li>Challenge Mode - OFF.</li>
+<li>Challenge Mode - ON.</li>
+<li>Tech Slow down Mode - OFF.</li>
+<li>Tech Slow down Mode - ON.</li>
+<li>STNH No Crisis Mode - OFF.</li>
+<li>STNH No Crisis Mode - ON.</li>
+<li>Sandbox Mode - OFF.</li>
+<li>Sandbox Mode - ON.</li>
+<li>Canon Wars Mode - OFF.</li>
+<li>Canon Wars Mode - ON.</li>
+<li>Canon Mode - OFF.</li>
+<li>Canon Mode - ON.</li>
+<li>Quadrant Contact Isolation - OFF.</li>
+<li>Quadrant Contact Isolation - ON.</li>
+<li>Increased Minor to Major Promotions - ON.</li>
+<li>Increased Minor to Major Promotions OFF.</li>
+<li>AI UFP Formation Mode - OFF.</li>
+<li>AI UFP Formation Mode - ON.</li>
+<li>Realistic Map Expansion (beta) - OFF.</li>
+<li>Realistic Map Expansion (beta) - ON.</li>
+<li>Vanilla Survey Speed - OFF.</li>
+<li>Vanilla Survey Speed - ON.</li>
+<li>More Wars Mode - ON.</li>
+<li>More Wars Mode - OFF.</li>
+<li>Borg Sleep Cycle Mode - ON.</li>
+<li>Borg Sleep Cycle Mode - OFF.</li>
+<li>Storms Mode - ON.</li>
+<li>Storms Mode - OFF.</li>
+<li>Manage STNH Ethics and Pop Factions.</li>
+<li>Naval Cap Penalty - ON.</li>
+<li>Naval Cap Penalty - OFF.</li>
+<li>Access the knowledge of the Q.</li>
+<li>Remove the Borg.</li>
+<li>Classic Birth of the Federation expansion - OFF</li>
+<li>Classic Birth of the Federation expansion - ON</li>
+<li>Unlock Pre-TNG Techs.</li>
+</ol>
+
+<h2>Option 1 of 38: Start Game.</h2>
+
+<p>Button text key: <code>sth_start.1001.e</code></p>
+
+<p><strong>Tooltip:</strong> <em>Begin the game with the current set up, any options not selected will automatically be switched off.</em> (key <code>sth_start.1001.e.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.8.html">STH_quadrant_isolation.8</a></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.1.html">STH_quadrant_isolation.1</a> after 3 days</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.114.html">sth_start.114</a> after 200 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.1.html"><code>STH_quadrant_isolation.1</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.8.html"><code>STH_quadrant_isolation.8</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.114.html"><code>sth_start.114</code></a></li>
+</ul>
+
+<h2>Option 2 of 38: Hybrid Voth Start.</h2>
+
+<p>Button text key: <code>sth_start.1001.voth_hybrid</code></p>
+
+<p><strong>Tooltip:</strong> <em>Convert the AI Voth homeworld start into a powerful hybrid Great Journey empire.Their City Ship will embark into a civilian Arkship, Nomads systems will be enabled, and the rest of the Voth infrastructure will remain in place.</em> (key <code>sth_start.1001.voth_hybrid.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Nomads Dlc: <strong>yes</strong></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"voth_theocracy"</em> is set</li>
+    <li><strong>Not:</strong> Has origin <strong>The Great Journey</strong></li></ul></li>
+  <li><strong>Any Galaxy Planet:</strong><ul>
+    <li>Planet flag <em>"voth_city_ship"</em> is set OR Has Carrier Flag: Voth City Ship</li>
+    <li><strong>Not:</strong> The owner exists</li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"sth_voth_hybrid_conversion_done"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.19.html">sth_voth_great_journey.19</a></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.19.html"><code>sth_voth_great_journey.19</code></a></li>
+</ul>
+
+<h2>Option 3 of 38: Challenge Mode - OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Challenge Mode. Available for players playing Grand Admiral artificially gives a boost to major empires to give the toughest STNH experience.</em> (key <code>sth_start.1001.a.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Is Difficulty: at least 5</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Global flag <em>"sth_pulse.2_OFF"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Set country flag <em>"start_challenge_mode"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.100.html">sth_start.100</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.100.html">An Extra Challenge</a> (<code>sth_start.100</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>start_challenge_mode</code></p>
+
+<h2>Option 4 of 38: Challenge Mode - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.h</code></p>
+
+<p><strong>Tooltip:</strong> <em>Challenge Mode. Available for players playing Grand Admiral artificially gives a boost to major empires to give the toughest STNH experience.</em> (key <code>sth_start.1001.a.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Is Difficulty: at least 5</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Global flag <em>"sth_pulse.2_ON"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Set country flag <em>"start_challenge_mode"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.100.html">sth_start.100</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.100.html">An Extra Challenge</a> (<code>sth_start.100</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>start_challenge_mode</code></p>
+
+<h2>Option 5 of 38: Tech Slow down Mode - OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Apply a scaling modifier to each empire slowing down technology progression.</em> (key <code>sth_start.1001.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Global flag <em>"sth_tech_slowdown_off"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Set country flag <em>"start_tech_slowdown"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.110.html">sth_start.110</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.110.html">The Great Technology Race (beta)</a> (<code>sth_start.110</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>start_tech_slowdown</code></p>
+
+<h2>Option 6 of 38: Tech Slow down Mode - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.i</code></p>
+
+<p><strong>Tooltip:</strong> <em>Apply a scaling modifier to each empire slowing down technology progression.</em> (key <code>sth_start.1001.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Global flag <em>"sth_tech_slowdown_on"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Set country flag <em>"start_tech_slowdown"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.110.html">sth_start.110</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.110.html">The Great Technology Race (beta)</a> (<code>sth_start.110</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>start_tech_slowdown</code></p>
+
+<h2>Option 7 of 38: STNH No Crisis Mode - OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.crisis2</code></p>
+
+<p><strong>Tooltip:</strong> <em>All STNH Crises will have the normal random chance of spawning. Including - The Dominion War, Iconian War, Andromedan Invasion, Borg Crisis &amp; Romulan Supernova.</em> (key <code>sth_start.1001.crisis1.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"stnh_no_crisis_mode"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Set global flag <em>"stnh_no_crisis_mode"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>stnh_no_crisis_mode</code></p>
+
+<h2>Option 8 of 38: STNH No Crisis Mode - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.crisis1</code></p>
+
+<p><strong>Tooltip:</strong> <em>All STNH crises have been disabled and will not spawn. Including - The Dominion War, Iconian War, Andromedan Invasion, Borg Crisis &amp; Romulan Supernova.</em> (key <code>sth_start.1001.crisis2.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Global flag <em>"stnh_no_crisis_mode"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Remove global flag <em>"stnh_no_crisis_mode"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h2>Option 9 of 38: Sandbox Mode - OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.sb2</code></p>
+
+<p><strong>Tooltip:</strong> <em>Enabling Sandbox Mode will prevent the vast majority of story-based events from firing, this includes Crisis events. Species Mechanics and crucial events such as UFP formation will still occur with the same chance as normal.</em> (key <code>sth_start.1001.sb1.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"stnh_no_events_mode"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Set global flag <em>"stnh_no_events_mode"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>stnh_no_events_mode</code></p>
+
+<h2>Option 10 of 38: Sandbox Mode - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.sb1</code></p>
+
+<p><strong>Tooltip:</strong> <em>Disabling Sandbox Mode will allow all story events to fire as normal. Events are still subject to the usual RNG odds.</em> (key <code>sth_start.1001.sb2.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Global flag <em>"stnh_no_events_mode"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Remove global flag <em>"stnh_no_events_mode"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h2>Option 11 of 38: Canon Wars Mode - OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>If you would like to experience a number of wars from the series, this is the mode for you.</em> (key <code>sth_start.1001.c.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Sth Random Maps: <strong>no</strong></li>
+<li>Global flag <em>"galactic_war_NO"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Set country flag <em>"start_canon_wars"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.2.html">STH_galactic_war.2</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.2.html">Galactic Wars</a> (<code>STH_galactic_war.2</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>start_canon_wars</code></p>
+
+<h2>Option 12 of 38: Canon Wars Mode - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.j</code></p>
+
+<p><strong>Tooltip:</strong> <em>If you would like to experience a number of wars from the series, this is the mode for you.</em> (key <code>sth_start.1001.c.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Sth Random Maps: <strong>no</strong></li>
+<li>Global flag <em>"galactic_war_YES"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Set country flag <em>"start_canon_wars"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.2.html">STH_galactic_war.2</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_war.2.html">Galactic Wars</a> (<code>STH_galactic_war.2</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>start_canon_wars</code></p>
+
+<h2>Option 13 of 38: Canon Mode - OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.can2</code></p>
+
+<p><strong>Tooltip:</strong> <em>Sets a modifier than heavily influences the AI to pick the canon decision if presented with the option. Note that scenarios still occur depending on the game state. Dev Note: This is WIP. Decisions will be added over time.</em> (key <code>sth_start.1001.can.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Sth Random Maps: <strong>no</strong></li>
+<li><strong>Not:</strong> Global flag <em>"STH_canon_mode_on"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Set global flag <em>"STH_canon_mode_on"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"united_earth"</em> is set</li>
+      <li><strong>Not:</strong> Country flag <em>"babel_conference_occurred"</em> is set</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is AI-controlled</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_babel.11.html">STH_babel.11</a> after 5400 days</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is player-controlled</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_babel.1.html">STH_babel.1</a> after 5400 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_babel.1.html"><code>STH_babel.1</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_babel.11.html">An invitation to join the peace summit at Babel One</a> (<code>STH_babel.11</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>STH_canon_mode_on</code></p>
+
+<h2>Option 14 of 38: Canon Mode - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.can1</code></p>
+
+<p><strong>Tooltip:</strong> <em>Sets a modifier than heavily influences the AI to pick the canon decision if presented with the option. Note that scenarios still occur depending on the game state. Dev Note: This is WIP. Decisions will be added over time.</em> (key <code>sth_start.1001.can.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Sth Random Maps: <strong>no</strong></li>
+<li>Global flag <em>"STH_canon_mode_on"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Remove global flag <em>"STH_canon_mode_on"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h2>Option 15 of 38: Quadrant Contact Isolation - OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.quadrant_isolation2</code></p>
+
+<p><strong>Tooltip:</strong> <em>Removes starting communications between Alpha/Beta Quadrant empires and the Gamma and Delta Quadrants. Gamma Quadrant communications return when the Bajoran Wormhole is discovered, or in 2350 at the latest. Delta Quadrant communications return in 2340.</em> (key <code>sth_start.1001.quadrant_isolation.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Sth Random Maps: <strong>no</strong></li>
+<li><strong>Not:</strong> Global flag <em>"sth_quadrant_contact_isolation_mode"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Set global flag <em>"sth_quadrant_contact_isolation_mode"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_quadrant_contact_isolation_mode</code></p>
+
+<h2>Option 16 of 38: Quadrant Contact Isolation - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.quadrant_isolation1</code></p>
+
+<p><strong>Tooltip:</strong> <em>Removes starting communications between Alpha/Beta Quadrant empires and the Gamma and Delta Quadrants. Gamma Quadrant communications return when the Bajoran Wormhole is discovered, or in 2350 at the latest. Delta Quadrant communications return in 2340.</em> (key <code>sth_start.1001.quadrant_isolation.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Sth Random Maps: <strong>no</strong></li>
+<li>Global flag <em>"sth_quadrant_contact_isolation_mode"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Remove global flag <em>"sth_quadrant_contact_isolation_mode"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h2>Option 17 of 38: Increased Minor to Major Promotions - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.k</code></p>
+
+<p><strong>Tooltip:</strong> <em>An event will run every 5 years once you are 60 years into the game, which may randomly promote a minor empire to a major empire.</em> (key <code>sth_start.1001.k.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Global flag <em>"sth_full_experience"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Remove global flag <em>"sth_full_experience"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h2>Option 18 of 38: Increased Minor to Major Promotions OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.l</code></p>
+
+<p><strong>Tooltip:</strong> <em>Minor Empires will only experience a very small chance of being promoted to a major or medium empire, as it has always been.</em> (key <code>sth_start.1001.l.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"sth_full_experience"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Set global flag <em>"sth_full_experience"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_full_experience</code></p>
+
+<h2>Option 19 of 38: AI UFP Formation Mode - OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.d</code></p>
+
+<p><strong>Tooltip:</strong> <em>This mode is available if the AI is playing any of the Federation Founders, which will help ensure the UFP is formed in your playthrough.</em> (key <code>sth_start.1001.d.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Sth Random Maps: <strong>no</strong></li>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Sth Ufp Valid Maps: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has Ai Personality: Federation Founders</li>
+  <li>Country flag <em>"united_earth"</em> is set</li>
+  <li>Country flag <em>"vulcan_high_command"</em> is set</li>
+  <li>Country flag <em>"tellarian_technocracy"</em> is set</li>
+  <li>Country flag <em>"andorian_empire"</em> is set</li>
+  <li>Country flag <em>"confederacy_of_earth"</em> is set</li>
+  <li>Country flag <em>"terran_empire"</em> is set</li>
+  <li>Country flag <em>"start_ufp"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Set country flag <em>"start_ufp"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.102.html">sth_start.102</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.102.html">The United Federation of Planets</a> (<code>sth_start.102</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>start_ufp</code></p>
+
+<h2>Option 20 of 38: AI UFP Formation Mode - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.m</code></p>
+
+<p><strong>Tooltip:</strong> <em>This mode is available if the AI is playing any of the Federation Founders, which will help ensure the UFP is formed in your playthrough.</em> (key <code>sth_start.1001.d.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Country flag <em>"start_ufp"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Sth Ufp Valid Maps: <strong>yes</strong></li>
+<li>Country flag <em>"start_ufp"</em> is set</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has Ai Personality: Federation Founders</li>
+  <li>Country flag <em>"united_earth"</em> is set</li>
+  <li>Country flag <em>"vulcan_high_command"</em> is set</li>
+  <li>Country flag <em>"tellarian_technocracy"</em> is set</li>
+  <li>Country flag <em>"andorian_empire"</em> is set</li>
+  <li>Country flag <em>"confederacy_of_earth"</em> is set</li>
+  <li>Country flag <em>"terran_empire"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Set country flag <em>"start_ufp"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.102.html">sth_start.102</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.102.html">The United Federation of Planets</a> (<code>sth_start.102</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>start_ufp</code></p>
+
+<h2>Option 21 of 38: Realistic Map Expansion (beta) - OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.survey2</code></p>
+
+<p><strong>Tooltip:</strong> <em>Slowdown expansion of the galaxy by significantly increasing survey time. Dev Note: This mode is still under beta testing, so play with caution.</em> (key <code>sth_start.1001.survey1.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li><strong>Not:</strong> Global flag <em>"sth_survey_slowdown_on"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Set global flag <em>"sth_survey_slowdown_on"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is player-controlled OR Is Expansion Level 1: OR Is Sth Fallen Empire:</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Apply modifier <strong>"Realistic Expansion"</strong> for -1 days</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Not:</strong> Has active modifier <strong>Realistic Expansion</strong></li>
+      <li>Is AI-controlled</li>
+      <li>Is Expansion Level 1: <strong>yes</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Apply modifier <strong>"Realistic Expansion"</strong> for -1 days</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is AI-controlled</li>
+      <li>Is Expansion Level 2: <strong>yes</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Apply modifier <strong>"Realistic Expansion I"</strong> for -1 days</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is AI-controlled</li>
+      <li>Is Expansion Level 3: <strong>yes</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Apply modifier <strong>"Realistic Expansion II"</strong> for -1 days</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is AI-controlled</li>
+      <li>Is Expansion Level 4: <strong>yes</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Apply modifier <strong>"Realistic Expansion III"</strong> for -1 days</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is AI-controlled</li>
+      <li>Is Expansion Level 5: <strong>yes</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Apply modifier <strong>"Realistic Expansion IV"</strong> for -1 days</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Is AI-controlled</li>
+      <li>Is Expansion Level 1: <strong>no</strong></li>
+      <li>Is Expansion Level 2: <strong>no</strong></li>
+      <li>Is Expansion Level 3: <strong>no</strong></li>
+      <li>Is Expansion Level 4: <strong>no</strong></li>
+      <li>Is Sth Fallen Empire: <strong>no</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Apply modifier <strong>"Realistic Expansion III"</strong> for -1 days</li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_survey_slowdown_on</code></p>
+
+<h2>Option 22 of 38: Realistic Map Expansion (beta) - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.survey1</code></p>
+
+<p><strong>Tooltip:</strong> <em>Return survey speed to normal.</em> (key <code>sth_start.1001.survey2.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Global flag <em>"sth_survey_slowdown_on"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Remove global flag <em>"sth_survey_slowdown_on"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has active modifier <strong>Realistic Expansion</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Remove modifier <strong>"Realistic Expansion"</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has active modifier <strong>Realistic Expansion I</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Remove modifier <strong>"Realistic Expansion I"</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has active modifier <strong>Realistic Expansion II</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Remove modifier <strong>"Realistic Expansion II"</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has active modifier <strong>Realistic Expansion III</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Remove modifier <strong>"Realistic Expansion III"</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has active modifier <strong>Realistic Expansion IV</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Remove modifier <strong>"Realistic Expansion IV"</strong></li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h2>Option 23 of 38: Vanilla Survey Speed - OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.nsurvey2</code></p>
+
+<p><strong>Tooltip:</strong> <em>Return survey speeds to Vanilla levels.</em> (key <code>sth_start.1001.nsurvey1.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li><strong>Not:</strong> Global flag <em>"sth_normal_survey_slowdown_on"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Set global flag <em>"sth_normal_survey_slowdown_on"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li>Apply modifier <strong>"Realistic Expansion Random Maps"</strong> for -1 days</li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_normal_survey_slowdown_on</code></p>
+
+<h2>Option 24 of 38: Vanilla Survey Speed - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.nsurvey1</code></p>
+
+<p><strong>Tooltip:</strong> <em>Return survey speed to normal.</em> (key <code>sth_start.1001.nsurvey2.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li>Global flag <em>"sth_normal_survey_slowdown_on"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Remove global flag <em>"sth_normal_survey_slowdown_on"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has active modifier <strong>Realistic Expansion Random Maps</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Remove modifier <strong>"Realistic Expansion Random Maps"</strong></li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h2>Option 25 of 38: More Wars Mode - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.war1</code></p>
+
+<p><strong>Tooltip:</strong> <em>This mode creates more war scenarios resulting in countries that dislike you being more inclined to declare war on you, even if you think your fleet power makes you safe.</em> (key <code>sth_start.1001.war1.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Global flag <em>"sth_more_wars_mode"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Remove global flag <em>"sth_more_wars_mode"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h2>Option 26 of 38: More Wars Mode - OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.war2</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"sth_more_wars_mode"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Set global flag <em>"sth_more_wars_mode"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_more_wars_mode</code></p>
+
+<h2>Option 27 of 38: Borg Sleep Cycle Mode - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.borg1</code></p>
+
+<p><strong>Tooltip:</strong> <em>This mode activates a feature that puts the Borg into a sleep cycle for a decreasing amount of years (length decreases as each era passes) this sleep cycle prevents the Borg from declaring war whilst they are in it.</em> (key <code>sth_start.1001.borg1.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Global flag <em>"sth_borg_cooldown_on"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Remove global flag <em>"sth_borg_cooldown_on"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h2>Option 28 of 38: Borg Sleep Cycle Mode - OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.borg2</code></p>
+
+<p><strong>Tooltip:</strong> <em>This mode activates a feature that puts the Borg into a sleep cycle for a decreasing amount of years (length decreases as each era passes) this sleep cycle prevents the Borg from declaring war whilst they are in it.</em> (key <code>sth_start.1001.borg2.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"sth_borg_cooldown_on"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Set global flag <em>"sth_borg_cooldown_on"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_borg_cooldown_on</code></p>
+
+<h2>Option 29 of 38: Storms Mode - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.storm1</code></p>
+
+<p><strong>Tooltip:</strong> <em>Storms will spawn if you have the Cosmic Storms DLC, but be aware they do carry a small performance decrease.</em> (key <code>sth_start.1001.storm1.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Cosmic Storms Dlc: <strong>yes</strong></li>
+<li>Global flag <em>"stnh_cosmic_storms_on"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Remove global flag <em>"stnh_cosmic_storms_on"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h2>Option 30 of 38: Storms Mode - OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.storm2</code></p>
+
+<p><strong>Tooltip:</strong> <em>Prevents storms from triggering regardless of whether you have them active.</em> (key <code>sth_start.1001.storm2.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has Cosmic Storms Dlc: <strong>yes</strong></li>
+<li><strong>Not:</strong> Global flag <em>"stnh_cosmic_storms_on"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Set global flag <em>"stnh_cosmic_storms_on"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "global event country":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/cstorms.905.html">cstorms.905</a> after 3600 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/cstorms.905.html"><code>cstorms.905</code></a></li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>stnh_cosmic_storms_on</code></p>
+
+<h2>Option 31 of 38: Manage STNH Ethics and Pop Factions.</h2>
+
+<p>Button text key: <code>sth_start.1001.ethics</code></p>
+
+<p><strong>Tooltip:</strong> <em>Our testing has shown pop ethics and pop factions cause additional load on the mod; they can be managed here via this menu.</em> (key <code>sth_start.1001.ethics.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Remove global flag <em>"stnh_cosmic_storms_on"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1200.html">sth_start.1200</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1200.html">Pop Ethics &amp; Faction Options</a> (<code>sth_start.1200</code>)</li>
+</ul>
+
+<h2>Option 32 of 38: Naval Cap Penalty - ON.</h2>
+
+<p>Button text key: <code>sth_start.1001.naval1</code></p>
+
+<p><strong>Tooltip:</strong> <em>Adds an additional harsh penalty to ship upkeep if the country goes over the Navy Cap.</em> (key <code>sth_start.1001.navalpen.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Global flag <em>"sth_naval_cap_penalty_on"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Remove global flag <em>"sth_naval_cap_penalty_on"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h2>Option 33 of 38: Naval Cap Penalty - OFF.</h2>
+
+<p>Button text key: <code>sth_start.1001.naval2</code></p>
+
+<p><strong>Tooltip:</strong> <em>Adds an additional harsh penalty to ship upkeep if the country goes over the Navy Cap.</em> (key <code>sth_start.1001.navalpen.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"sth_naval_cap_penalty_on"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Set global flag <em>"sth_naval_cap_penalty_on"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">sth_start.1001</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_naval_cap_penalty_on</code></p>
+
+<h2>Option 34 of 38: Access the knowledge of the Q.</h2>
+
+<p>Button text key: <code>sth_start.1001.qpedia</code></p>
+
+<p><strong>Tooltip:</strong> <em>Access the mod Q-tips and specifically created guide articles to help you navigate the STNH experience. Dev Note: These guides are a continued WIP, for more information join us in our Discord server or check our FAQs. Are we missing something, feel free to have a go at writing it and send it to us.</em> (key <code>sth_start.1001.qpedia.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Years passed: more than 1</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.1.html">STH_qpedia.1</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_qpedia.1.html">The Q Continuum</a> (<code>STH_qpedia.1</code>)</li>
+</ul>
+
+<h2>Option 35 of 38: Remove the Borg.</h2>
+
+<p>Button text key: <code>sth_start.1001.borg</code></p>
+
+<p><strong>Tooltip:</strong> <em>Warning. This is a one time option that will remove the Borg and all Borg events from the game, it can only be picked on game start and is irreversible.</em> (key <code>sth_start.1001.borg.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is AI-controlled</li>
+  <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Apparently, Resistance is Futile, or perhaps too hard.... ah well Snap.</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+  <li>Destroy country: yes</li></ul></li>
+</ul>
+
+<h2>Option 36 of 38: Classic Birth of the Federation expansion - OFF</h2>
+
+<p>Button text key: <code>sth_start.1001.birthexpansion1</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Sth Botf Map: <strong>yes</strong></li>
+<li><strong>Not:</strong> Global flag <em>"sth_birth_of_the_federation_classical_expansion_on"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_start.1300.html">sth_start.1300</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_start.1300.html">The classic Birth of the Federation country expansion</a> (<code>sth_start.1300</code>)</li>
+</ul>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.part-2.html">2</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

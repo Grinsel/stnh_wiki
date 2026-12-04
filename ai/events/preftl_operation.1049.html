@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[from.target.GetName]: A Setback - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl_operation.1049.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[from.target.GetName]: A Setback</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl_operation.1049</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl-operation.html">Events &gt; preftl_operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl_operation&amp;selectedEvent=preftl_operation.1049">https://www.stnewhorizons.org/events.html?namespace=preftl_operation&amp;selectedEvent=preftl_operation.1049</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl_operation</code> (faction: generic, category: misc, 25 events)</li>
+<li><strong>Title:</strong> [from.target.GetName]: A Setback (text key <code>preftl_operation.1049.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_communication_event</code> (<a href="https://www.stnewhorizons.org/pictures/communication_event.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_operations_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have partially succeeded in enlightening the residents of [from.target.capital_scope.GetName]. Despite some setbacks, we have nevertheless encouraged some basic technological progress and are confident that [from.target.GetSpeciesAdj] society will eventually flourish. However, their civilization may not reach the stars quite as quickly or as smoothly as we had initially hoped.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li>Remember this as target <em>"pre_ftl_country"</em></li>
+  <li>Set variable <em>"TechProgressPercentage"</em> = 5</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>OK</li>
+</ol>
+
+<h2>Option 1 of 1: OK</h2>
+
+<p>Button text key: <code>OK</code></p>
+
+<p><strong>Tooltip:</strong> <em>[pre_ftl_country.GetName]: +[pre_ftl_country.TechProgressPercentage]% Technological Progression.</em> (key <code>tech_progress_gain_tt</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source -&gt; Target:</strong><ul>
+    <li><strong>Random Situation:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Situation Type: Technological Progression</li></ul></li>
+      <li>Add Situation Progress: Value:Pre Ftl Gain Tech Progress</li>
+      <li><code>BONUS = true</code></li>
+      <li><code>-96 = true</code></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Spynetwork:</strong><ul>
+    <li><strong>Add Spy Network Level On Success Effect:</strong><ul>
+      <li>-10 VALUE</li></ul></li></ul></li>
+  <li>Destroy Espionage Operation: This</li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>operation_plant_advanced_knowledge_result</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

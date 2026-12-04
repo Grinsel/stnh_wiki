@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>uplift.6000.name.1 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/uplift.6000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>uplift.6000.name.1</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>uplift.6000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/uplift.html">Events &gt; uplift</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=uplift&amp;selectedEvent=uplift.6000">https://www.stnewhorizons.org/events.html?namespace=uplift&amp;selectedEvent=uplift.6000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>uplift</code> (faction: generic, category: misc, 2 events)</li>
+<li><strong>Title:</strong> uplift.6000.name.1 (as shown in the wiki's event list; text key <code>uplift.6000.name.1</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_animal_wildlife</code> (<a href="https://www.stnewhorizons.org/pictures/animal_wildlife.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>uplifting_events.txt</code></li>
+</ul>
+
+<h2>Description (13 variants)</h2>
+
+<p>The event text has 13 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 13</h2>
+
+<p>Text key <code>uplift.6000.continental.desc</code> (this key has no text in the game's localisation files).</p>
+
+<h2>Description variant 2 of 13</h2>
+
+<p>According to the [Root.GetName], one [presapient_species.GetSpeciesClass] species native to [From.GetName] has not only achieved a tentative mastery of the planet's vast oceans, but also the small plots of land that dot its surface.</p>
+
+<p>[Owner.GetScientistCapital] [Root.GetLeaderName] proposes that we should monitor their development closely, and possibly help them along the path to full sapience.</p>
+
+<h2>Description variant 3 of 13</h2>
+
+<p>Text key <code>uplift.6000.tropical.desc</code> (this key has no text in the game's localisation files).</p>
+
+<h2>Description variant 4 of 13</h2>
+
+<p>Text key <code>uplift.6000.arid.desc</code> (this key has no text in the game's localisation files).</p>
+
+<h2>Description variant 5 of 13</h2>
+
+<p>Text key <code>uplift.6000.desert.desc</code> (this key has no text in the game's localisation files).</p>
+
+<h2>Description variant 6 of 13</h2>
+
+<p>Text key <code>uplift.6000.savannah.desc</code> (this key has no text in the game's localisation files).</p>
+
+<h2>Description variant 7 of 13</h2>
+
+<p>Text key <code>uplift.6000.tundra.desc</code> (this key has no text in the game's localisation files).</p>
+
+<h2>Description variant 8 of 13</h2>
+
+<p>Text key <code>uplift.6000.arctic.desc</code> (this key has no text in the game's localisation files).</p>
+
+<h2>Description variant 9 of 13</h2>
+
+<p>Text key <code>uplift.6000.alpine.desc</code> (this key has no text in the game's localisation files).</p>
+
+<h2>Description variant 10 of 13</h2>
+
+<p>Text key <code>uplift.6000.nuked.desc</code> (this key has no text in the game's localisation files).</p>
+
+<h2>Description variant 11 of 13</h2>
+
+<p>Text key <code>uplift.6000.gaia.desc</code> (this key has no text in the game's localisation files).</p>
+
+<h2>Description variant 12 of 13</h2>
+
+<p>Text key <code>uplift.6000.relic.desc</code> (this key has no text in the game's localisation files).</p>
+
+<h2>Description variant 13 of 13</h2>
+
+<p>Text key <code>uplift.6000.fallback.desc</code> (this key has no text in the game's localisation files).</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Has no owner</li>
+  <li><strong>Any Owned Pop Group:</strong><ul>
+    <li>Is not sapient</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"upl_ongoing_generic"</em></li>
+  <li>Set country flag <em>"found_presapients"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/story.4.html">story.4</a> after 30 days</li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Set Carrier Flag: Upl Ongoing Planet</li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not sapient</li></ul></li>
+    <li><strong>The species:</strong><ul>
+      <li>Remember this as target <em>"presapient_species"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Yes, we have that knowledge.</li>
+<li>Something to keep in mind for the future.</li>
+</ol>
+
+<h2>Option 1 of 2: Yes, we have that knowledge.</h2>
+
+<p>Button text key: <code>uplift.6000.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has researched <strong>Uplift</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Something to keep in mind for the future.</h2>
+
+<p>Button text key: <code>uplift.6000.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Has researched <strong>Uplift</strong></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_survey_planet</code></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/story.4.html">Contact Report: Pre-Sapient Beings</a> (<code>story.4</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 10 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4045.html">Echoes from the Deep</a> (<code>anomaly.4045</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4045.html">Echoes from the Deep</a> (<code>anomaly.4045</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4046.html">Echoes from the Deep</a> (<code>anomaly.4046</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4049.html">Echoes from the Deep</a> (<code>anomaly.4049</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4051.html">Echoes from the Deep</a> (<code>anomaly.4051</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4052.html">Echoes from the Deep</a> (<code>anomaly.4052</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4047.html">Echoes from the Deep</a> (<code>anomaly.4047</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4048.html">Echoes from the Deep</a> (<code>anomaly.4048</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/story.4.html">Contact Report: Pre-Sapient Beings</a> (<code>story.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4050.html">Echoes from the Deep</a> (<code>anomaly.4050</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/uplift.6000.html">uplift.6000.name.1</a> (<code>uplift.6000</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>found_presapients</code>, <code>upl_ongoing_generic</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

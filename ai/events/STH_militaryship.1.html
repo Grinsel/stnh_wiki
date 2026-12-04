@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Crime at an all time high - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_militaryship.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Crime at an all time high</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_militaryship.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.html">Events &gt; STH_militaryship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.1">https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_militaryship</code> (faction: generic, category: misc, 92 events)</li>
+<li><strong>Title:</strong> Crime at an all time high (text key <code>STH_militaryship.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_earthEmbassyBomb2</code> (<a href="https://www.stnewhorizons.org/pictures/earthEmbassyBomb2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_military_ship_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerName], the recent crime wave on planet [selected_crime_planet.GetName] has gotten out of hand and the law abiding people on the planet demand action to help reduce crime on the planet. Our advisers have suggested two options, we can task the captain and crew of one of our finest ships to intervene. Alternatively the army has offered to to get involved as a matter of pride, they are willing to help fund the mission, but sending in troops could alienate the population.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Controlled Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Not:</strong> Has Carrier Flag: Criminal Underworld Ship Sent</li>
+    <li>Is Controlled By: Root.Owner</li>
+    <li>Has Orbital Bombardment: <strong>no</strong></li>
+    <li>Crime: more than 50</li>
+    <li>Has active modifier <strong>Criminal Underworld</strong></li>
+    <li>Is not occupied</li></ul></li>
+  <li>Remember this as target <em>"selected_crime_planet"</em></li>
+  <li>Set Carrier Flag: Selected Crime Planet</li></ul></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Send our Flagship.</li>
+<li>Send a Ship.</li>
+<li>Send in the army.</li>
+<li>They will get no aid...</li>
+<li>A waste of resources.</li>
+</ol>
+
+<h2>Option 1 of 5: Send our Flagship.</h2>
+
+<p>Button text key: <code>STH_militaryship.1.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>For any owned fleet where:</strong><ul>
+    <li>Fleet flag <em>"flag_ship"</em> is set</li></ul></li>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"sthero"</em> is set OR Is Heroic Leader:</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Controlled Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Selected Crime Planet</li></ul></li>
+  <li>Set Carrier Flag: Criminal Underworld Ship Sent</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Flagship tackling crime</li>
+  <li>Location: Event Target:Selected Crime Planet</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Flagship tackling crime</li>
+  <li>Location: Event Target:Selected Crime Planet</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Flagship tackling crime</li>
+  <li>Location: Event Target:Selected Crime Planet</li></ul></li>
+</ul>
+
+<h2>Option 2 of 5: Send a Ship.</h2>
+
+<p>Button text key: <code>STH_militaryship.1.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Controlled Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Selected Crime Planet</li></ul></li>
+  <li>Set Carrier Flag: Criminal Underworld Ship Sent</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Ship tackling crime</li>
+  <li>Location: Event Target:Selected Crime Planet</li></ul></li>
+</ul>
+
+<h2>Option 3 of 5: Send in the army.</h2>
+
+<p>Button text key: <code>STH_militaryship.1.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Medium Plus Fixed Energy Reward: <strong>yes</strong></li></ul></li>
+<li><strong>Random Controlled Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Selected Crime Planet</li></ul></li>
+  <li>Set Carrier Flag: Criminal Underworld Ship Sent</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Military Policing</li>
+  <li>Location: Event Target:Selected Crime Planet</li></ul></li>
+</ul>
+
+<h2>Option 4 of 5: They will get no aid...</h2>
+
+<p>Button text key: <code>STH_militaryship.20.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Genocidal</strong> ethic OR Has <strong>Authoritarian</strong> ethic OR Has <strong>Xenophobe</strong> ethic OR Has <strong>Militarist</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity +100, Influence +50</li>
+</ul>
+
+<h2>Option 5 of 5: A waste of resources.</h2>
+
+<p>Button text key: <code>STH_militaryship.20.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Materialist</strong> ethic OR Has <strong>Fanatic Egalitarian</strong> ethic</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Latinum Reward: <strong>yes</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

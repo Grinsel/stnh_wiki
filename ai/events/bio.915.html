@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Smuggled Out - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/bio.915.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Smuggled Out</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>bio.915</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/bio.html">Events &gt; bio</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=bio&amp;selectedEvent=bio.915">https://www.stnewhorizons.org/events.html?namespace=bio&amp;selectedEvent=bio.915</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>bio</code> (faction: generic, category: misc, 5 events)</li>
+<li><strong>Title:</strong> Smuggled Out (text key <code>bio.915.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from.target.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_salute</code> (<a href="https://www.stnewhorizons.org/pictures/salute.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>biogenesis_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>We successfully shipped out many of our targets, but the operation did not go without hitches and many ships filled with promising individuals were left behind.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Set variable <em>"smuggle_pops_amount"</em> = [object Object]</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>check_variable = {
+    which = smuggle_pops_amount
+    value &lt;= 4
+}</code></pre>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>We successfully shipped out many of our targets, but the operation did not go without hitches and many ships filled with promising individuals were left behind.</p>
+
+<p>Such vast movements of population haven't gone unnoticed.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Set variable <em>"smuggle_pops_amount"</em> = [object Object]</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>For any owned planet where:</strong><ul>
+    <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>check_variable = {
+    which = smuggle_pops_amount
+    value &gt; 4
+}</code></pre>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>We have successfully extracted many of our targets, they are already being sent off to the Lathe. But the operation did not go without hitches and many ships filled with promising individuals were left behind.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Set variable <em>"smuggle_pops_amount"</em> = [object Object]</li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>check_variable = {
+    which = smuggle_pops_amount
+    value &lt;= 4
+}</code></pre>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>We have successfully extracted many of our targets, they are already being sent off to the Lathe. But the operation did not go without hitches and many ships filled with promising individuals were left behind.</p>
+
+<p>Such vast movements of population haven't gone unnoticed.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Set variable <em>"smuggle_pops_amount"</em> = [object Object]</li>
+<li><strong>For any owned planet where:</strong><ul>
+  <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>check_variable = {
+    which = smuggle_pops_amount
+    value &gt; 4
+}</code></pre>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Set Variable To Random Value:</strong><ul>
+  <li>Which: Smuggle Pops Amount</li>
+  <li><code>min = 1</code></li>
+  <li><code>max = 2</code></li></ul></li>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Empire Size: at least 100</li>
+    <li>Empire Size: at most 499</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Set variable <em>"smuggle_pops_amount"</em> = 1</li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Empire Size: at least 500</li>
+    <li>Empire Size: at most 999</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Set variable <em>"smuggle_pops_amount"</em> = 2</li></ul></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li>Empire Size: at least 1000</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Set variable <em>"smuggle_pops_amount"</em> = 3</li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has valid civic: <strong>Bodysnatcher</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set variable <em>"smuggle_pops_amount"</em> = 2</li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>We have done what we can.</li>
+<li>Focus on freeing other [Root.GetSpeciesNamePlural].</li>
+<li>We must get more out!</li>
+<li>Leave no [GetSpeciesName] behind.</li>
+</ol>
+
+<h2>Option 1 of 4: We have done what we can.</h2>
+
+<p>Button text key: <code>bio.915.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Exfiltrate unattended Pops to appropriate worlds.</em> (key <code>bio.915.tt</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Repeat while:</strong><ul>
+    <li>Count: Smuggle Pops Amount</li>
+    <li><strong>The source -&gt; Target:</strong><ul>
+      <li><strong>Random Owned Pop Group:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Can Be Smuggled: <strong>yes</strong></li></ul></li>
+        <li><strong>Weights:</strong><ul>
+          <li><code>base = 5</code></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is enslaved</li>
+            <li><code>factor = 5</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Happiness: at most 0.3</li>
+            <li><code>factor = 5</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is Unemployed: <strong>yes</strong></li>
+            <li><code>factor = 2</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is being purged</li>
+            <li><code>factor = 100</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is Elite Category: <strong>yes</strong></li>
+            <li><code>factor = 0.1</code></li></ul></li></ul></li>
+        <li><strong>The root scope:</strong><ul>
+          <li><strong>Pick a random owned planet:</strong><ul>
+            <li><strong>Weights:</strong><ul>
+              <li><code>base = 1</code></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 5</code></li>
+                <li><strong>Habitability:</strong><ul>
+                  <li>Who: Prevprev</li>
+                  <li>Value: more than 0.8</li></ul></li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 3</code></li>
+                <li><strong>Habitability:</strong><ul>
+                  <li>Who: Prevprev</li>
+                  <li>Value: more than 0.5</li></ul></li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 5</code></li>
+                <li>Free housing: at least 10000</li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>factor = 0.1</code></li>
+                <li><strong>Habitability:</strong><ul>
+                  <li>Who: Prevprev</li>
+                  <li>Value: fewer than 0.3</li></ul></li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>factor = 0.1</code></li>
+                <li>Free housing: fewer than 1000</li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 1000</code></li>
+                <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li></ul></li>
+            <li>Remember this as target <em>"target_planet"</em></li></ul></li></ul></li>
+        <li><strong>Resettle Pop Group:</strong><ul>
+          <li>$CURRENT$: This</li>
+          <li>planet: Event Target:Target Planet</li>
+          <li>+100 Amount</li></ul></li>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>The species:</strong><ul>
+            <li>Is the same species as The root scope</li></ul></li>
+          <li>Is enslaved OR Is being purged</li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Set country flag <em>"smugglers_of_hope_achievement"</em></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>smugglers_of_hope_achievement</code></p>
+
+<h2>Option 2 of 4: Focus on freeing other [Root.GetSpeciesNamePlural].</h2>
+
+<p>Button text key: <code>bio.915.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Exfiltrate unattended Pops to appropriate worlds.</em> (key <code>bio.915.tt</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li><strong>Count Owned Pop Amount:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the same species as The root scope</li></ul></li>
+    <li>Count: more than 100</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Repeat while:</strong><ul>
+    <li>Count: Smuggle Pops Amount</li>
+    <li><strong>The source -&gt; Target:</strong><ul>
+      <li><strong>Random Owned Pop Group:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is the same species as The root scope</li>
+          <li>Can Be Smuggled: <strong>yes</strong></li></ul></li>
+        <li><strong>Weights:</strong><ul>
+          <li><code>base = 5</code></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is enslaved</li>
+            <li><code>factor = 5</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Happiness: at most 0.3</li>
+            <li><code>factor = 5</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is Unemployed: <strong>yes</strong></li>
+            <li><code>factor = 2</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is being purged</li>
+            <li><code>factor = 100</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is the same species as The root scope -&gt; The species</li>
+            <li><code>factor = 1000</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is Elite Category: <strong>yes</strong></li>
+            <li><code>factor = 0.1</code></li></ul></li></ul></li>
+        <li><strong>The root scope:</strong><ul>
+          <li><strong>Pick a random owned planet:</strong><ul>
+            <li><strong>Weights:</strong><ul>
+              <li><code>base = 1</code></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 5</code></li>
+                <li><strong>Habitability:</strong><ul>
+                  <li>Who: Prevprev</li>
+                  <li>Value: more than 0.8</li></ul></li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 3</code></li>
+                <li><strong>Habitability:</strong><ul>
+                  <li>Who: Prevprev</li>
+                  <li>Value: more than 0.5</li></ul></li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 5</code></li>
+                <li>Free housing: at least 10000</li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>factor = 0.1</code></li>
+                <li><strong>Habitability:</strong><ul>
+                  <li>Who: Prevprev</li>
+                  <li>Value: fewer than 0.3</li></ul></li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>factor = 0.1</code></li>
+                <li>Free housing: fewer than 1000</li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 1000</code></li>
+                <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li></ul></li>
+            <li>Remember this as target <em>"target_planet"</em></li></ul></li></ul></li>
+        <li><strong>Resettle Pop Group:</strong><ul>
+          <li>$CURRENT$: This</li>
+          <li>planet: Event Target:Target Planet</li>
+          <li>+100 Amount</li></ul></li>
+        <li><strong>If the following is true:</strong><ul>
+          <li>Is enslaved OR Is being purged</li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Set country flag <em>"smugglers_of_hope_achievement"</em></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>smugglers_of_hope_achievement</code></p>
+
+<h2>Option 3 of 4: We must get more out!</h2>
+
+<p>Button text key: <code>bio.915.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>Exfiltrate unattended Pops to appropriate worlds. If the [From.Target.GetName] weren't aware of us before, they certainly are now.</em> (key <code>bio.915.asset.tt</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Has Espionage Asset Government: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Multiply Variable:</strong><ul>
+    <li>Which: Smuggle Pops Amount</li>
+    <li><code>value = 2</code></li></ul></li>
+  <li><strong>Repeat while:</strong><ul>
+    <li>Count: Smuggle Pops Amount</li>
+    <li><strong>The source -&gt; Target:</strong><ul>
+      <li><strong>Random Owned Pop Group:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Can Be Smuggled: <strong>yes</strong></li></ul></li>
+        <li><strong>Weights:</strong><ul>
+          <li><code>base = 5</code></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is enslaved</li>
+            <li><code>factor = 5</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Happiness: at most 0.3</li>
+            <li><code>factor = 5</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is Unemployed: <strong>yes</strong></li>
+            <li><code>factor = 2</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is being purged</li>
+            <li><code>factor = 100</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is Elite Category: <strong>yes</strong></li>
+            <li><code>factor = 0.1</code></li></ul></li></ul></li>
+        <li><strong>The root scope:</strong><ul>
+          <li><strong>Pick a random owned planet:</strong><ul>
+            <li><strong>Weights:</strong><ul>
+              <li><code>base = 1</code></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 5</code></li>
+                <li><strong>Habitability:</strong><ul>
+                  <li>Who: Prevprev</li>
+                  <li>Value: more than 0.8</li></ul></li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 3</code></li>
+                <li><strong>Habitability:</strong><ul>
+                  <li>Who: Prevprev</li>
+                  <li>Value: more than 0.5</li></ul></li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 5</code></li>
+                <li>Free housing: at least 10000</li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>factor = 0.1</code></li>
+                <li><strong>Habitability:</strong><ul>
+                  <li>Who: Prevprev</li>
+                  <li>Value: fewer than 0.3</li></ul></li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>factor = 0.1</code></li>
+                <li>Free housing: fewer than 1000</li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 1000</code></li>
+                <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li></ul></li>
+            <li>Remember this as target <em>"target_planet"</em></li></ul></li></ul></li>
+        <li><strong>Resettle Pop Group:</strong><ul>
+          <li>$CURRENT$: This</li>
+          <li>planet: Event Target:Target Planet</li>
+          <li>+100 Amount</li></ul></li>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>The species:</strong><ul>
+            <li>Is the same species as The root scope</li></ul></li>
+          <li>Is enslaved OR Is being purged</li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Set country flag <em>"smugglers_of_hope_achievement"</em></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Destroy Espionage Asset Government: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>smugglers_of_hope_achievement</code></p>
+
+<h2>Option 4 of 4: Leave no [GetSpeciesName] behind.</h2>
+
+<p>Button text key: <code>bio.915.d</code></p>
+
+<p><strong>Tooltip:</strong> <em>Exfiltrate unattended Pops to appropriate worlds. If the [From.Target.GetName] weren't aware of us before, they certainly are now.</em> (key <code>bio.915.asset.tt</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source -&gt; Target:</strong><ul>
+  <li><strong>Count Owned Pop Amount:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the same species as The root scope</li></ul></li>
+    <li>Count: more than 100</li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Has Espionage Asset Government: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Espionage Asset Icon</li>
+  <li>The Asset we have assigned to this Operation enables us to take this course of action.</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Multiply Variable:</strong><ul>
+    <li>Which: Smuggle Pops Amount</li>
+    <li><code>value = 2</code></li></ul></li>
+  <li><strong>Repeat while:</strong><ul>
+    <li>Count: Smuggle Pops Amount</li>
+    <li><strong>The source -&gt; Target:</strong><ul>
+      <li><strong>Random Owned Pop Group:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Can Be Smuggled: <strong>yes</strong></li>
+          <li>Is the same species as The root scope</li></ul></li>
+        <li><strong>Weights:</strong><ul>
+          <li><code>base = 5</code></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is enslaved</li>
+            <li><code>factor = 5</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Happiness: at most 0.3</li>
+            <li><code>factor = 5</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is Unemployed: <strong>yes</strong></li>
+            <li><code>factor = 2</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is being purged</li>
+            <li><code>factor = 100</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is the same species as The root scope -&gt; The species</li>
+            <li><code>factor = 1000</code></li></ul></li>
+          <li><strong>Modifier:</strong><ul>
+            <li>Is Elite Category: <strong>yes</strong></li>
+            <li><code>factor = 0.1</code></li></ul></li></ul></li>
+        <li><strong>The root scope:</strong><ul>
+          <li><strong>Pick a random owned planet:</strong><ul>
+            <li><strong>Weights:</strong><ul>
+              <li><code>base = 1</code></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 5</code></li>
+                <li><strong>Habitability:</strong><ul>
+                  <li>Who: Prevprev</li>
+                  <li>Value: more than 0.8</li></ul></li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 3</code></li>
+                <li><strong>Habitability:</strong><ul>
+                  <li>Who: Prevprev</li>
+                  <li>Value: more than 0.5</li></ul></li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 5</code></li>
+                <li>Free housing: at least 10000</li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>factor = 0.1</code></li>
+                <li><strong>Habitability:</strong><ul>
+                  <li>Who: Prevprev</li>
+                  <li>Value: fewer than 0.3</li></ul></li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>factor = 0.1</code></li>
+                <li>Free housing: fewer than 1000</li></ul></li>
+              <li><strong>Modifier:</strong><ul>
+                <li><code>add = 1000</code></li>
+                <li>Planet class is <strong>Class M-O (Temperate)</strong></li></ul></li></ul></li>
+            <li>Remember this as target <em>"target_planet"</em></li></ul></li></ul></li>
+        <li><strong>Resettle Pop Group:</strong><ul>
+          <li>$CURRENT$: This</li>
+          <li>planet: Event Target:Target Planet</li>
+          <li>+100 Amount</li></ul></li>
+        <li><strong>If the following is true:</strong><ul>
+          <li>Is enslaved OR Is being purged</li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>The root scope:</strong><ul>
+            <li>Set country flag <em>"smugglers_of_hope_achievement"</em></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Destroy Espionage Asset Government: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>smugglers_of_hope_achievement</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Not:</strong> Country flag <em>"operation_complete_smuggle_pops_prepare_invasion"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Set variable <em>"tinker_tailor_soldier_blorg_achievement_count"</em> = 1</li>
+      <li>Set country flag <em>"operation_complete_smuggle_pops_prepare_invasion"</em></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Set variable <em>"smuggle_pops_amount"</em> = [object Object]</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The source -&gt; Target:</strong><ul>
+      <li><strong>Create Message:</strong><ul>
+        <li>Type: MESSAGE POPS SMUGGLED</li>
+        <li>Localization: The duplicitous $COUNTRY|Y$ have infiltrated our borders and abducted our people!</li>
+        <li><code>days = 30</code></li>
+        <li><strong>Target:</strong> root.capital_scope</li>
+        <li><strong>Variable:</strong><ul>
+          <li>Type: Name</li>
+          <li>Localization: COUNTRY</li>
+          <li>Scope: Root</li></ul></li></ul></li>
+      <li>Apply opinion modifier <em>"opinion_smuggled_pops"</em> towards The root scope</li></ul></li></ul></li></ul></li>
+<li><strong>The source -&gt; Spynetwork:</strong><ul>
+  <li><strong>Add Spy Network Level On Success Effect:</strong><ul>
+    <li>-50 VALUE</li></ul></li></ul></li>
+<li>Destroy Espionage Operation: From</li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>hidden_effect = {
+    owner = {
+        if = {
+            limit = {
+                NOT = {
+                    has_country_flag = operation_complete_smuggle_pops_prepare_invasion
+                }
+            }
+            change_variable = {
+                which = tinker_tailor_soldier_blorg_achievement_count
+                value = 1
+            }
+            set_country_flag = operation_complete_smuggle_pops_prepare_invasion
+        }
+    }
+    if = {
+        limit = {
+            check_variable = {
+                which = smuggle_pops_amount
+                value &gt; 4
+            }
+        }
+        from.target = {
+            create_message = {
+                type = MESSAGE_POPS_SMUGGLED
+                localization = MESSAGE_POPS_SMUGGLED_DESC
+                days = 30
+                target = root.capital_scope
+                variable = {
+                    type = name
+                    localization = COUNTRY
+                    scope = root
+                }
+            }
+            add_opinion_modifier = {
+                who = root
+                modifier = opinion_smuggled_pops
+            }
+        }
+    }
+}</code></pre>
+
+<h2>Flags set by this event</h2>
+
+<p><code>operation_complete_smuggle_pops_prepare_invasion</code>, <code>smugglers_of_hope_achievement</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

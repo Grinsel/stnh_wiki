@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Hostiles in [privateer_system.GetName]! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/operation.6206.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Hostiles in [privateer_system.GetName]!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>operation.6206</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/operation.html">Events &gt; operation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.6206">https://www.stnewhorizons.org/events.html?namespace=operation&amp;selectedEvent=operation.6206</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>operation</code> (faction: generic, category: misc, 43 events)</li>
+<li><strong>Title:</strong> Hostiles in [privateer_system.GetName]! (text key <code>operation.6206.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:privateer_system</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_pirates_attacking_cargo</code> (<a href="https://www.stnewhorizons.org/pictures/pirates_attacking_cargo.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_operations_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>A group of heavily armed privateers has established a presence in the [privateer_system.GetName] system! Little more than pirates, these lowlifes have immediately begun targeting our shipping passing through the system. Intelligence strongly suspects that they were supplied with ships and weapons by an outside power.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is not a Hive Mind</li>
+<li>Is not a Machine Empire</li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>A small group of malfunctioning units have separated themselves from the main intelligence of the [Root.GetName], and sought refuge in the [privateer_system.GetName] system inside our space. These units have become irredeemably corrupted, and they now use crude spacecraft supplied to them by a foreign power to raid everything in the system for spare parts and resources.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a Machine Empire</li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>A rare genetic mutation present in a small number of [target.GetIndividualNamePlural] has allowed them to partly sever their connection to the [target.GetGestaltEntityName] without being rendered comatose. As these rogue [target.GetIndividualNamePlural] would perish if they ventured too far from the [target.GetGestaltEntityName]'s influence, they have established themselves in the [privateer_system.GetName] system within our borders. The weapons and ships they are using must have been supplied by a foreign power!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a Hive Mind</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Who is responsible for this?</li>
+</ol>
+
+<h2>Option 1 of 1: Who is responsible for this?</h2>
+
+<p>Button text key: <code>operation.6206.a</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.6204.html"><code>operation.6204</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/operation.6204.html"><code>operation.6204</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/operation.6204.html"><code>operation.6204</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.6205.html">Privateers Active</a> (<code>operation.6205</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/operation.6206.html">Hostiles in [privateer_system.GetName]!</a> (<code>operation.6206</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_components.2001 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_components.2001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_components.2001</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_components.2001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-components.html">Events &gt; STH_components</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.2001">https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.2001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_components</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_component_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"ship_boarding_mechanic_disabled"</em> is set</li>
+<li><strong>The source:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>Not:</strong> Fleet flag <em>"boarding_underway"</em> is set</li>
+    <li>The source exists</li>
+    <li><strong>The source:</strong><ul>
+      <li><strong>Not:</strong> Fleet flag <em>"boarding_underway"</em> is set</li></ul></li></ul></li></ul></li>
+<li>Uses Boarding Mechanic: <strong>yes</strong></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>For any owned ship where:</strong><ul>
+      <li>Has Boarding Component:</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"combat_owner"</em></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Remember this as target <em>"invading_fleet"</em></li>
+    <li><strong>Pick a random owned ship:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Has Boarding Component: <strong>yes</strong></li></ul></li>
+      <li>Remember this as target <em>"invading_ship"</em></li></ul></li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li>Remember this as target <em>"boarded_fleet"</em></li>
+      <li><strong>Pick a random owned ship:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+        <li>Remember this as target <em>"boarded_ship"</em></li>
+        <li><strong>Set Timed Ship Flag:</strong><ul>
+          <li>Flag: Boarding Started</li>
+          <li><code>days = 1</code></li></ul></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2002.html">STH_components.2002</a> (random delay up to 10 days)</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li><strong>The source:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Ship flag <em>"boarding_started"</em> is set</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2003.html">STH_components.2003</a> after 5 days (random delay up to 10 days)</li>
+  <li><strong>The source:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li><strong>Set Timed Fleet Flag:</strong><ul>
+        <li>Flag: Boarding Underway</li>
+        <li><code>days = 20</code></li></ul></li>
+      <li><strong>The source:</strong><ul>
+        <li><strong>Set Timed Fleet Flag:</strong><ul>
+          <li>Flag: Boarding Underway</li>
+          <li><code>days = 20</code></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2000.html"><code>STH_components.2000</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2002.html"><code>STH_components.2002</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2003.html">Ship Boarding in Process</a> (<code>STH_components.2003</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2000.html"><code>STH_components.2000</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2000.html"><code>STH_components.2000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2001.html"><code>STH_components.2001</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>boarding_started</code>, <code>boarding_underway</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

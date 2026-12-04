@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A Surprise Catch - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A Surprise Catch</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>espionage.1040</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/espionage.html">Events &gt; espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1040">https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1040</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>espionage</code> (faction: generic, category: misc, 33 events)</li>
+<li><strong>Title:</strong> A Surprise Catch (text key <code>espionage.1040.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanCommittee</code> (<a href="https://www.stnewhorizons.org/pictures/romulanCommittee.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_espionage_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Our Spymaster watching over the [luckycatch_country.GetName] reports the surprise, successful acquisition of a new Asset - a sympathetic contact who will be of service to our operations as and when we need them.</p>
+
+<p>All efforts have been taken to ensure that this new contact is genuine. Protocols have been established which seek to minimize the risk of potential double agents, for example.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"espionage_caught_spies"</em> is set</li>
+  <li>Country flag <em>"espionage_caught_saboteurs"</em> is set</li></ul></li>
+<li><strong>Target "luckycatch country":</strong><ul>
+  <li>Is not a Gestalt Consciousness</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Amongst our many clandestine tasks in the [luckycatch_country.GetName] is the low-key scouting of potential Assets: any tool we can use to further our efforts amongst the gestalt entity. Our Spymaster reports having just made one such lucky catch.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"espionage_caught_spies"</em> is set</li>
+  <li>Country flag <em>"espionage_caught_saboteurs"</em> is set</li></ul></li>
+<li><strong>Target "luckycatch country":</strong><ul>
+  <li>Is a Gestalt Consciousness</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>We have have trapped a group of [luckycatch_country.GetAdj] spies. It seems they were engaged in an operation against us, the details of which are unknown to us yet.</p>
+
+<p>Through our interrogations, however, we have gathered some small amount of Intel on the [luckycatch_country.GetName]. Our Spymaster now also has access to a local Asset with which we can press this advantage.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"espionage_caught_spies"</em> is set</li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Our Spymaster in the [luckycatch_country.GetName] reports that we have successfully captured a band of saboteurs. Though we were unable to prevent their recent act of aggression against us, our interrogations of the hostile operatives has proven lucrative.</p>
+
+<p>The intelligence we've gathered will not serve us for long, but capturing these saboteurs has granted us an advantage in our own operations against the [luckycatch_country.GetName]. Through them, we have secured an Asset to aid us when required.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"espionage_caught_saboteurs"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Requires Nemesis DLC</li>
+<li>Has Active Spynetwork: <strong>yes</strong></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"espionage_caught_spies"</em> is set</li>
+      <li>Country flag <em>"espionage_caught_saboteurs"</em> is set</li></ul></li>
+    <li><strong>Any Spynetwork:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li>
+      <li>Is Spynetwork Level: more than 0</li>
+      <li><strong>Target:</strong><ul>
+        <li>Country type is <strong>Fail text</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Country flag <em>"espionage_caught_spies"</em> is set OR Country flag <em>"espionage_caught_saboteurs"</em> is set</li>
+    <li>The source exists</li>
+    <li><strong>Any Spynetwork:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li>
+      <li>Is Spynetwork Level: more than 0</li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The source</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"recently_received_espionage_asset"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"espionage_caught_spies"</em> is set OR Country flag <em>"espionage_caught_saboteurs"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Remember this as target <em>"luckycatch_country"</em></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Pick a random spy network:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li>
+      <li>Is Spynetwork Level: more than 0</li>
+      <li><strong>Target:</strong><ul>
+        <li>Country type is <strong>Fail text</strong></li></ul></li></ul></li>
+    <li><strong>Target:</strong><ul>
+      <li>Remember this as target <em>"luckycatch_country"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Excellent.</li>
+<li>Good.</li>
+</ol>
+
+<h2>Option 1 of 2: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<p><strong>Tooltip:</strong> <em>We have acquired a new Asset for our Spy Network in the [luckycatch_country.GetName].</em> (key <code>espionage.1040.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The root scope:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"espionage_caught_spies"</em> is set</li>
+    <li>Country flag <em>"espionage_caught_saboteurs"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random spy network:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as Target "luckycatch country"</li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Has authority type <strong>Hive Mind</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Espionage Create Asset Hive: <strong>yes</strong></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Has authority type <strong>Machine Intelligence</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Espionage Create Asset Machine: <strong>yes</strong></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li>Espionage Create Asset Regular: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Good.</h2>
+
+<p>Button text key: <code>GOOD</code></p>
+
+<p><strong>Tooltip:</strong> <em>We have acquired a new Asset for our Spy Network in the [luckycatch_country.GetName].</em> (key <code>espionage.1040.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The root scope:</strong><ul>
+  <li>Country flag <em>"espionage_caught_spies"</em> is set OR Country flag <em>"espionage_caught_saboteurs"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain 10 intel on Target "luckycatch country"</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random spy network:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as Target "luckycatch country"</li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Has authority type <strong>Hive Mind</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Espionage Create Asset Hive: <strong>yes</strong></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Has authority type <strong>Machine Intelligence</strong></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Espionage Create Asset Machine: <strong>yes</strong></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li>Espionage Create Asset Regular: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Remove country flag <em>"espionage_caught_spies"</em></li>
+<li>Remove country flag <em>"espionage_caught_saboteurs"</em></li>
+<li>Set country flag <em>"recently_received_espionage_asset"</em> (250 days)</li>
+</ul>
+
+<h2>Triggered By (7)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.2.html"><code>espionage.2</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5000.html">Contact Lost</a> (<code>operation.5000</code>) - via option 1 "Find our operatives."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/operation.5016.html">Multi-Phasic Force Fields</a> (<code>operation.5016</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.2016.html">Anti-Cloak Equipment Sabotaged at [target.GetName]</a> (<code>STH_operation.2016</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.2575.html">[target_country.GetAdj] Operations Disrupted</a> (<code>STH_operation.2575</code>) - via option 2 "Keep at it."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.3024.html">Branch Office Removed!</a> (<code>STH_operation.3024</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recently_received_espionage_asset</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Spiralling Deficits - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/deficit.125.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Spiralling Deficits</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>deficit.125</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/deficit.html">Events &gt; deficit</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=deficit&amp;selectedEvent=deficit.125">https://www.stnewhorizons.org/events.html?namespace=deficit&amp;selectedEvent=deficit.125</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>deficit</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> Spiralling Deficits (text key <code>deficit.125.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_deficit</code> (<a href="https://www.stnewhorizons.org/pictures/bankruptcy.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>situation_deficit_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Our empire's mineral shortages have become increasingly severe in recent months. [Owner.GetFinancialAdvisorAgencyCap] has progressed from concerned to irate at the current forecasts, which suggest that we will soon run out of resources to pay off our debts. They predict that drastic cutbacks will be necessary in a matter of months unless significant action is taken.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is not a Gestalt Consciousness</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Our empire's mineral shortages have become increasingly severe in recent months. Our resource allocation drones are stretched to the limit, and are unable to guarantee against a breakdown of our logistics systems. They forecast that drastic cutbacks will be necessary in a matter of months unless significant action is taken.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Gestalt Consciousness</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Ordered Pop Faction:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Owner Ethic Pop Faction: <strong>yes</strong></li>
+      <li><strong>Not:</strong> Has active modifier <strong>Loan Taken</strong></li></ul></li>
+    <li>Order By: Trigger:Pop Amount</li>
+    <li>+0 Position</li>
+    <li>Remember this as target <em>"ruler_pop_faction"</em></li></ul></li>
+  <li><strong>Ordered Owned Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not the capital</li></ul></li>
+    <li>Order By: Trigger:Pop Amount</li>
+    <li>+0 Position</li>
+    <li>Remember this as target <em>"looted_planet"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Target "looted planet" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The capital planet:</strong><ul>
+      <li>Remember this as target <em>"looted_planet"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>We can borrow from our supporters.</li>
+<li>Reallocate resources from [looted_planet.GetName].</li>
+<li>Everything is going according to plan.</li>
+</ol>
+
+<h2>Option 1 of 3: We can borrow from our supporters.</h2>
+
+<p>Button text key: <code>deficit.100.A</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "ruler pop faction" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Tiny Fixed Minerals Reward: <strong>yes</strong></li>
+  <li><strong>Target "ruler pop faction":</strong><ul>
+    <li>Apply modifier <strong>"Loan Taken"</strong> for 10 years</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Reallocate resources from [looted_planet.GetName].</h2>
+
+<p>Button text key: <code>deficit.100.B</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Small Fixed Minerals Reward: <strong>yes</strong></li>
+  <li><strong>Target "looted planet":</strong><ul>
+    <li>+50 Add Planet Devastation</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Everything is going according to plan.</h2>
+
+<p>Button text key: <code>deficit.100.C</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

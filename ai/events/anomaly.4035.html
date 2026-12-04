@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fire of the Furnace - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.4035.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fire of the Furnace</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.4035</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4035">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.4035</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Fire of the Furnace (text key <code>anomaly.4035.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_star_yellow</code> (<a href="https://www.stnewhorizons.org/pictures/star_yellow.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_5.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Text key <code>anomaly.4035.desc</code> (this key has no text in the game's localisation files).</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>This could prove fruitful.</li>
+<li>We don't have time for this.</li>
+</ol>
+
+<h2>Option 1 of 2: This could prove fruitful.</h2>
+
+<p>Button text key: <code>anomaly.4035.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Begin event chain:</strong><ul>
+    <li>Event Chain: Star Power Chain</li>
+    <li><strong>Target:</strong> root</li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The star system:</strong><ul>
+    <li>Set star flag <em>"current_system"</em></li>
+    <li><strong>Random System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Star: <strong>yes</strong></li></ul></li>
+      <li>Remember this as target <em>"anomaly_star"</em></li></ul></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Distance:</strong><ul>
+        <li>Source: Event Target:Anomaly Star</li>
+        <li>Use Bypasses: <strong>no</strong></li>
+        <li>+3 Min Jumps</li>
+        <li>+8 Max Jumps</li></ul></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Star flag <em>"current_system"</em> is set</li>
+        <li>Star flag <em>"hostile_system"</em> is set</li></ul></li>
+      <li>Is Pirate System: <strong>no</strong></li>
+      <li>Has no owner</li></ul></li>
+    <li>Remember this as target <em>"some_system_1"</em></li>
+    <li>Set star flag <em>"some_system_1"</em></li></ul></li>
+  <li><strong>Pick a random system:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Distance:</strong><ul>
+        <li>Source: Event Target:Anomaly Star</li>
+        <li>Use Bypasses: <strong>no</strong></li>
+        <li>+2 Min Jumps</li>
+        <li>+7 Max Jumps</li></ul></li>
+      <li><strong>None of these:</strong><ul>
+        <li>Star flag <em>"current_system"</em> is set</li>
+        <li>Star flag <em>"hostile_system"</em> is set</li>
+        <li>Star flag <em>"some_system_1"</em> is set</li></ul></li>
+      <li>Is Pirate System: <strong>no</strong></li>
+      <li>Has no owner</li></ul></li>
+    <li>Remember this as target <em>"some_system_2"</em></li>
+    <li>Set star flag <em>"some_system_2"</em></li></ul></li>
+  <li><strong>Create a point of interest:</strong><ul>
+    <li>Id: Anomaly.4035.Poi.1</li>
+    <li>Name: First Potential Star</li>
+    <li>Desc: One of the systems that could potentially hold the odd radiation star.</li>
+    <li>Event Chain: Star Power Chain</li>
+    <li>Location: Event Target:Some System 1</li></ul></li>
+  <li><strong>Create a point of interest:</strong><ul>
+    <li>Id: Anomaly.4035.Poi.2</li>
+    <li>Name: Second Potential Star</li>
+    <li>Desc: One of the systems that could potentially hold the odd radiation star.</li>
+    <li>Event Chain: Star Power Chain</li>
+    <li>Location: Event Target:Some System 2</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li>Remove star flag <em>"current_system"</em></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>current_system</code>, <code>some_system_1</code>, <code>some_system_2</code></p>
+
+<h2>Option 2 of 2: We don't have time for this.</h2>
+
+<p>Button text key: <code>NOTIME</code></p>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>star_power_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>systems_visited_poi</code> (goal 2)</li>
+<li><strong>Picture:</strong> <code>GFX_evt_star_yellow</code></li>
+<li><strong>Source file:</strong> <code>00_event_chains_3.txt</code></li>
+<li><strong>Other events referring to it (2):</strong> <a href="https://www.stnewhorizons.org/ai/events/anomaly.4036.html"><code>anomaly.4036</code></a>, <a href="https://www.stnewhorizons.org/ai/events/anomaly.4038.html">Fire of the Furnace</a> (<code>anomaly.4038</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>current_system</code>, <code>some_system_1</code>, <code>some_system_2</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

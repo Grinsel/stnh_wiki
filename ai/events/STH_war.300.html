@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_war.300 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_war.300.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_war.300</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_war.300</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-war.html">Events &gt; STH_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_war&amp;selectedEvent=STH_war.300">https://www.stnewhorizons.org/events.html?namespace=STH_war&amp;selectedEvent=STH_war.300</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_war</code> (faction: generic, category: war, 79 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_war_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Is Difficulty: at least 5</li>
+  <li>Global flag <em>"sth_more_wars_mode"</em> is set</li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>no</strong></li>
+    <li>Years passed: at least 80</li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Is Tng Era: <strong>yes</strong></li>
+    <li>Years passed: at least 25</li></ul></li></ul></li>
+<li>Is player-controlled</li>
+<li>Is at peace</li>
+<li>Is Multiplayer: <strong>no</strong></li>
+<li><strong>Not:</strong> Country flag <em>"sth_more_war_cooldown"</em> is set</li>
+<li><strong>For any country where:</strong><ul>
+  <li>Is at peace</li>
+  <li>Is independent</li>
+  <li>Used Naval Capacity Percent: more than 0.9</li>
+  <li><strong>Opinion Level:</strong><ul>
+    <li>Who: Root</li>
+    <li>Level: at most poor</li></ul></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Has Casus Belli:</strong><ul>
+      <li><strong>Target:</strong> root</li>
+      <li>Type: Cb Claim</li></ul></li>
+    <li><strong>Has Casus Belli:</strong><ul>
+      <li><strong>Target:</strong> root</li>
+      <li>Type: Cb Ideology</li></ul></li>
+    <li><strong>Has Casus Belli:</strong><ul>
+      <li><strong>Target:</strong> root</li>
+      <li>Type: Cb Subjugation</li></ul></li>
+    <li><strong>Has Casus Belli:</strong><ul>
+      <li><strong>Target:</strong> root</li>
+      <li>Type: Cb Despoliation</li></ul></li>
+    <li><strong>Has Casus Belli:</strong><ul>
+      <li><strong>Target:</strong> root</li>
+      <li>Type: Cb Trade Embargo</li></ul></li>
+    <li><strong>Has Casus Belli:</strong><ul>
+      <li><strong>Target:</strong> root</li>
+      <li>Type: Cb Demilitarisation</li></ul></li>
+    <li><strong>Has Casus Belli:</strong><ul>
+      <li><strong>Target:</strong> root</li>
+      <li>Type: Cb Borg Assimilation</li></ul></li>
+    <li><strong>Has Casus Belli:</strong><ul>
+      <li><strong>Target:</strong> root</li>
+      <li>Type: Cb Pirate Raid</li></ul></li></ul></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"sth_more_war_cooldown"</em> is set</li>
+    <li>Has Truce: Root</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"war_target_root"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li>
+    <li>Is at peace</li>
+    <li>Is independent</li>
+    <li>Is not primitive</li>
+    <li><strong>None of these:</strong><ul>
+      <li>Country flag <em>"sth_more_war_cooldown"</em> is set</li>
+      <li>Country flag <em>"sth_minor_country"</em> is set</li>
+      <li>Has Truce: Event Target:War Target Root</li>
+      <li>Global flag <em>"sth_more_war_cooldown_global"</em> is set</li></ul></li>
+    <li>Sth Dominion Arc Owner War Allowed: <strong>yes</strong></li>
+    <li><strong>Opinion Level:</strong><ul>
+      <li>Who: Event Target:War Target Root</li>
+      <li>Level: at most poor</li></ul></li>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>Has Casus Belli:</strong><ul>
+        <li><strong>Target:</strong> event_target:war_target_root</li>
+        <li>Type: Cb Claim</li></ul></li>
+      <li><strong>Has Casus Belli:</strong><ul>
+        <li><strong>Target:</strong> event_target:war_target_root</li>
+        <li>Type: Cb Ideology</li></ul></li>
+      <li><strong>Has Casus Belli:</strong><ul>
+        <li><strong>Target:</strong> event_target:war_target_root</li>
+        <li>Type: Cb Subjugation</li></ul></li>
+      <li><strong>Has Casus Belli:</strong><ul>
+        <li><strong>Target:</strong> event_target:war_target_root</li>
+        <li>Type: Cb Despoliation</li></ul></li>
+      <li><strong>Has Casus Belli:</strong><ul>
+        <li><strong>Target:</strong> event_target:war_target_root</li>
+        <li>Type: Cb Trade Embargo</li></ul></li>
+      <li><strong>Has Casus Belli:</strong><ul>
+        <li><strong>Target:</strong> event_target:war_target_root</li>
+        <li>Type: Cb Demilitarisation</li></ul></li>
+      <li><strong>Has Casus Belli:</strong><ul>
+        <li><strong>Target:</strong> event_target:war_target_root</li>
+        <li>Type: Cb Borg Assimilation</li></ul></li>
+      <li><strong>Has Casus Belli:</strong><ul>
+        <li><strong>Target:</strong> event_target:war_target_root</li>
+        <li>Type: Cb Pirate Raid</li></ul></li></ul></li></ul></li>
+  <li><em>Log: "More Wars:[THIS.GetName]"</em></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>None of these:</strong><ul>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Claim</li></ul></li>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Ideology</li></ul></li>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Subjugation</li></ul></li>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Despoliation</li></ul></li>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Trade Embargo</li></ul></li>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Demilitarisation</li></ul></li>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Borg Assimilation</li></ul></li>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Pirate Raid</li></ul></li></ul></li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 30</code></li>
+        <li>Relative power: [{"who":"event_target:war_target_root"},{"category":"fleet"},{"value":{"&gt;=":"inferior"}}]</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 35</code></li>
+        <li>Is Minor Country: <strong>yes</strong></li></ul></li>
+      <li><em>Log: "More Wars:[THIS.GetName] - NONE"</em></li></ul></li>
+    <li><strong>40:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 5</code></li>
+        <li>Global flag <em>"sth_pulse.2_ON"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 20</code></li>
+        <li>Relative power: [{"who":"event_target:war_target_root"},{"category":"fleet"},{"value":{"&gt;=":"equivalent"}}]</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li>Relative power: [{"who":"event_target:war_target_root"},{"category":"fleet"},{"value":"overwhelming"}]</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li>Country flag <em>"significant_power"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 10</code></li>
+        <li>Country flag <em>"major_faction"</em> is set</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>add = 15</code></li>
+        <li>Is Rival: Event Target:War Target Root</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li><strong>None of these:</strong><ul>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Claim</li></ul></li>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Ideology</li></ul></li>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Subjugation</li></ul></li>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Despoliation</li></ul></li>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Trade Embargo</li></ul></li>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Demilitarisation</li></ul></li>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Borg Assimilation</li></ul></li>
+          <li><strong>Has Casus Belli:</strong><ul>
+            <li><strong>Target:</strong> event_target:war_target_root</li>
+            <li>Type: Cb Pirate Raid</li></ul></li></ul></li></ul></li>
+      <li>Set country flag <em>"sth_more_war_cooldown"</em> (15 years)</li>
+      <li><em>Log: "More Wars - CLAIM:[THIS.GetName]"</em></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>Has Casus Belli:</strong><ul>
+          <li><strong>Target:</strong> event_target:war_target_root</li>
+          <li>Type: Cb Despoliation</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><em>Log: "More Wars - DESP:[THIS.GetName]"</em></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.304.html">STH_war.304</a> after 90 days (random delay up to 20 days)</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li><strong>Has Casus Belli:</strong><ul>
+          <li><strong>Target:</strong> event_target:war_target_root</li>
+          <li>Type: Cb Trade Embargo</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><em>Log: "More Wars - TRADE:[THIS.GetName]"</em></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.305.html">STH_war.305</a> after 90 days (random delay up to 20 days)</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li><strong>Has Casus Belli:</strong><ul>
+          <li><strong>Target:</strong> event_target:war_target_root</li>
+          <li>Type: Cb Demilitarisation</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><em>Log: "More Wars - DEMIL:[THIS.GetName]"</em></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.306.html">STH_war.306</a> after 90 days (random delay up to 20 days)</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li><strong>Has Casus Belli:</strong><ul>
+          <li><strong>Target:</strong> event_target:war_target_root</li>
+          <li>Type: Cb Pirate Raid</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><em>Log: "More Wars - Pirate:[THIS.GetName]"</em></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.308.html">STH_war.308</a> after 90 days (random delay up to 20 days)</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li><strong>Has Casus Belli:</strong><ul>
+          <li><strong>Target:</strong> event_target:war_target_root</li>
+          <li>Type: Cb Claim</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.301.html">STH_war.301</a> after 90 days (random delay up to 20 days)</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li><strong>Has Casus Belli:</strong><ul>
+          <li><strong>Target:</strong> event_target:war_target_root</li>
+          <li>Type: Cb Subjugation</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><em>Log: "More Wars - SUBJ:[THIS.GetName]"</em></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.302.html">STH_war.302</a> after 90 days (random delay up to 20 days)</li></ul></li>
+      <li><strong>Otherwise, if:</strong><ul>
+        <li><strong>Has Casus Belli:</strong><ul>
+          <li><strong>Target:</strong> event_target:war_target_root</li>
+          <li>Type: Cb Ideology</li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><em>Log: "More Wars - IDEO:[THIS.GetName]"</em></li>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.303.html">STH_war.303</a> after 90 days (random delay up to 20 days)</li></ul></li></ul></li></ul></li></ul></li>
+<li>Set global flag <em>"sth_more_war_cooldown_global"</em> (1 days)</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_five_year_pulse_country</code></li>
+<li><code>on_five_year_random_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (7)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.301.html"><code>STH_war.301</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.302.html"><code>STH_war.302</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.303.html"><code>STH_war.303</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.304.html"><code>STH_war.304</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.305.html"><code>STH_war.305</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.306.html"><code>STH_war.306</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.308.html"><code>STH_war.308</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_war.300.html"><code>STH_war.300</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_war.300.html"><code>STH_war.300</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war.301.html"><code>STH_war.301</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war.302.html"><code>STH_war.302</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war.303.html"><code>STH_war.303</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war.304.html"><code>STH_war.304</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war.305.html"><code>STH_war.305</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war.306.html"><code>STH_war.306</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war.308.html"><code>STH_war.308</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_more_war_cooldown</code>, <code>sth_more_war_cooldown_global</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

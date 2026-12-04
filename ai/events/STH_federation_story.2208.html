@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Unknown Probe - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2208.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Unknown Probe</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.2208</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.2208">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.2208</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Unknown Probe (text key <code>STH_federation_story.2208.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_whaleprobe1</code> (<a href="https://www.stnewhorizons.org/pictures/whaleProbe1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>The vessel first encountered in the [whaleProbeSpawnSystem.GetName] system has now entered the Sol System. As hails are transmitted, the probe appears to spring to life. A signal is returned from the vessel of immense power. Initially the system's computers are unable to translate the transmission, until a team of biologists based in the Caribbean on Earth are able to identify the composition of the message as bearing a striking similarity to the sound patterns used by a number of now extinct species of Earth whales.</p>
+
+<p>The strength of the signal registers almost off the scale, with Starfleet Tactical alarmed by the potential capabilities of the probe should it prove hostile.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"whale_probe_communicated"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>The vessel first encountered in the [whaleProbeSpawnSystem.GetName] system has now entered the Sol System. Signs of its previous hostility are absent, though it has now set a course for Earth.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"whale_probe_communicated"</em> is set</li>
+<li><strong>Target "whale probe country":</strong><ul>
+  <li>Is Hostile: Root</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>The vessel first encountered in the [whaleProbeSpawnSystem.GetName] system has now entered the Sol System. It still does not respond intelligibly to hails, and it appears to have set a direct course for Earth.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"whale_probe_communicated"</em> is set</li>
+<li><strong>Target "whale probe country":</strong><ul>
+  <li><strong>Not:</strong> Is Hostile: Root</li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Attempt to hail the vessel again.</li>
+<li>Keep hailing frequencies open.</li>
+<li>Red alert, weapons online!</li>
+</ol>
+
+<h2>Option 1 of 3: Attempt to hail the vessel again.</h2>
+
+<p>Button text key: <code>STH_federation_story.2208.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"whale_probe_communicated"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "whale probe country":</strong><ul>
+    <li><strong>Set Faction Hostility:</strong><ul>
+      <li>Become hostile towards no</li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2206.html">STH_federation_story.2206</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2206.html">Unknown Probe</a> (<code>STH_federation_story.2206</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Keep hailing frequencies open.</h2>
+
+<p>Button text key: <code>STH_federation_story.2208.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"whale_probe_communicated"</em> is set</li>
+<li><strong>Target "whale probe country":</strong><ul>
+  <li><strong>Not:</strong> Is Hostile: Root</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "whale probe country":</strong><ul>
+    <li><strong>Set Faction Hostility:</strong><ul>
+      <li>Become hostile towards no</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Red alert, weapons online!</h2>
+
+<p>Button text key: <code>STH_federation_story.2208.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "whale probe country":</strong><ul>
+    <li><strong>Set Faction Hostility:</strong><ul>
+      <li>Become hostile towards yes</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2207.html"><code>STH_federation_story.2207</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2206.html">Unknown Probe</a> (<code>STH_federation_story.2206</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 33 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.html"><code>STH_federation_story.2000</code></a>; this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.html"><code>STH_federation_story.2000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2001.html"><code>STH_federation_story.2001</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2200.html">Unknown Probe</a> (<code>STH_federation_story.2200</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2204.html">Unknown Probe</a> (<code>STH_federation_story.2204</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2205.html">Unknown Probe</a> (<code>STH_federation_story.2205</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2206.html">Unknown Probe</a> (<code>STH_federation_story.2206</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.2208.html">Unknown Probe</a> (<code>STH_federation_story.2208</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

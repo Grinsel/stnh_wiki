@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Open Hailing Frequences - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.21.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Open Hailing Frequences</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_mechanics.21</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.html">Events &gt; STH_hero_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.21">https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&amp;selectedEvent=STH_hero_mechanics.21</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_mechanics</code> (faction: generic, category: misc, 60 events)</li>
+<li><strong>Title:</strong> Open Hailing Frequences (text key <code>STH_hero_mechanics.21.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_enterprise_snw</code> (<a href="https://www.stnewhorizons.org/pictures/enterprise_snw.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Cadet Uhura was regarded as a bit of a communications prodigy at the academy securing a prestigious position within the fleet. Her recent performances whilst on expedition have earned her the right to be promoted.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Tng Era Scenario: <strong>no</strong></li>
+<li>Years passed: more than 109</li>
+<li>Years passed: fewer than 140</li>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"nyotauhura"</em> is set</li></ul></li></ul></li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Leader flag <em>"christopherPike"</em> is set</li>
+    <li>Leader flag <em>"jamesKirk"</em> is set</li>
+    <li>Leader flag <em>"hemmer"</em> is set</li>
+    <li>Leader flag <em>"spock"</em> is set</li>
+    <li>Leader flag <em>"laanNoonien"</em> is set</li>
+    <li>Leader flag <em>"nurseChapel"</em> is set</li>
+    <li>Leader flag <em>"una_chin_riley"</em> is set</li></ul></li>
+  <li>Has Total Skill: at least 1</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Promote Uhura.</li>
+<li>Remain where she is.</li>
+</ol>
+
+<h2>Option 1 of 2: Promote Uhura.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.21.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Scientist</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: Nyota Uhura</li>
+  <li>Gender: Female</li>
+  <li>+22 Set Age</li>
+  <li>+2 Skill</li>
+  <li>Custom Description: Uhura had a distinguished career as a communications officer aboard the USS Enterprise and USS Enterprise-A and was later given command of the USS Leondegrance until her retirement.</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Background Planet: Event Target:EarthPlanet</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Communications Specialist</li>
+    <li>Trait: Meticulous</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"nyotauhura"</em></li>
+    <li>Hero Recruit Message: <strong>yes</strong></li>
+    <li>Change Leader Portrait: CharUhura 1</li>
+    <li>Change Background Job: Communications Officer</li>
+    <li><strong>Change Leader Birthday:</strong><ul>
+      <li>BIRTHDAY: 2237</li></ul></li></ul></li></ul></li>
+<li>Set country flag <em>"nyotauhura_spawned"</em></li>
+<li><em>Log: "Uhura Spawned"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>nyotauhura</code>, <code>nyotauhura_spawned</code></p>
+
+<h2>Option 2 of 2: Remain where she is.</h2>
+
+<p>Button text key: <code>STH_hero_mechanics.21.b</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.html"><code>STH_expedition_4.425</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 25 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.html"><code>STH_expedition_4.425</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.html"><code>STH_expedition_4.425</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.21.html">Open Hailing Frequences</a> (<code>STH_hero_mechanics.21</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>nyotauhura</code>, <code>nyotauhura_spawned</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

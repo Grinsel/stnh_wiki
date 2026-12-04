@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Greetings Kelpien Tribes - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.32.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Greetings Kelpien Tribes</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_kelpien_flavour.32</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-kelpien-flavour.html">Events &gt; STH_kelpien_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_kelpien_flavour&amp;selectedEvent=STH_kelpien_flavour.32">https://www.stnewhorizons.org/events.html?namespace=STH_kelpien_flavour&amp;selectedEvent=STH_kelpien_flavour.32</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_kelpien_flavour</code> (faction: generic, category: misc, 35 events)</li>
+<li><strong>Title:</strong> Greetings Kelpien Tribes (text key <code>STH_kelpien_flavour.32.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_burning_settlement</code> (<a href="https://www.stnewhorizons.org/pictures/burning_settlement.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_kelpien_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The Kelpien Tribes have responded to our messages, it looks like after a defining battle with the Ba'ul they have come out as winners. The council of Elders which appear to be governing the planet until a full government can be formed do not seem to be responding to our messages and it's clear that our choices during the revolution have not gone unnoticed by the authorities on the planet. It appears that all Ba'ul presence on the planet is now gone leaving the future of Kaminar in the hands of the Kelpiens.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Kaminar Kelpien Planet</li></ul></li>
+  <li>Remember this as target <em>"kaminarKelpienPlanet"</em></li>
+  <li>Demolish: <strong>Primitive Dwellings</strong></li>
+  <li>Demolish: <strong>Regional Capitals</strong></li>
+  <li>Demolish: <strong>Primitive Farms</strong></li>
+  <li>Demolish: <strong>Primitive Power Plant</strong></li>
+  <li>Remove planet flag <em>"kaminar_civil_war_ongoing"</em></li>
+  <li><strong>Every Galaxy Species:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Silicoid</strong></li></ul></li>
+    <li>Kill All Pop: <strong>yes</strong></li></ul></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Kelpien Duchies</li>
+  <li>Type: Fail text</li>
+  <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+  <li><strong>Civics:</strong><ul>
+    <li>Civic: Bulwark of the Herd</li>
+    <li>Civic: Agrarian Idyll</li></ul></li>
+  <li>Origin: Galactic Explorers</li>
+  <li>Authority: Democratic</li>
+  <li>Name List: Kelpien</li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Fanatic Pacifist</li>
+    <li>Ethic: Egalitarian</li></ul></li>
+  <li>Species: Event Target:KelpianSpecies</li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Kelpian.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: 00 Solid.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>customcolor1972</li>
+      <li>customcolor1972</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li>Ship Prefix: K D</li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set Graphical Culture: Generic 01</li>
+    <li>Establish Communications No Message: Root.Owner</li>
+    <li>Set country flag <em>"kelpian_duchies"</em></li>
+    <li>Remember this globally as target <em>"kelpian_duchies"</em></li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Set country flag <em>"sth_medium_country"</em></li>
+  <li><strong>The species:</strong><ul>
+    <li>Remember this globally as target <em>"kelpienSpecies"</em></li></ul></li></ul></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Kaminar Kelpien Planet</li></ul></li>
+  <li>Transfer ownership to: Target "kelpian duchies"</li>
+  <li>Set Capital: <strong>yes</strong></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:KelpianSpecies</li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:KelpianSpecies</li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:KelpianSpecies</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "kelpian duchies"</li></ul></li></ul></li>
+    <li><strong>Every System Planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>The owner exists</li>
+        <li><strong>The owner:</strong><ul>
+          <li>Is the same as The root scope</li></ul></li></ul></li>
+      <li>Transfer ownership to: Target "kelpian duchies"</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>We must watch the Kelpien Tribes.</li>
+</ol>
+
+<h2>Option 1 of 1: We must watch the Kelpien Tribes.</h2>
+
+<p>Button text key: <code>STH_kelpien_flavour.32.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"kelpian_duchies"</em> is set</li></ul></li>
+  <li><strong>Every Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Species class is <strong>Humanoid</strong></li></ul></li>
+    <li><strong>Modify Species:</strong><ul>
+      <li>Species: Event Target:KelpianSpecies</li>
+      <li>Base: Event Target:KelpianSpecies</li>
+      <li>Lose trait: <strong>Pre-Vahar'ai Kelpien</strong></li>
+      <li>Lose trait: <strong>Cowards</strong></li>
+      <li>Gain trait: <strong>Post-Vahar'ai Kelpien</strong></li>
+      <li>Change Scoped Species: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Target "kelpian duchies":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_insult"</em> towards FROM</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.23.html"><code>STH_kelpien_flavour.23</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 22.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.102.html">Federation Council Session</a> (<code>STH_federation_council.102</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/theFederation.1201.html">Manage Member World</a> (<code>theFederation.1201</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.50.html">The Barzan Wormhole</a> (<code>STH_warpcapable.50</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_warpcapable.5.html">Warp-Capable Species Contact</a> (<code>STH_warpcapable.5</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.2.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.2</code>)</li>
+<li>depth 14: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.3.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.3</code>)</li>
+<li>depth 15: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.4.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.4</code>)</li>
+<li>depth 16: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.5.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.5</code>)</li>
+<li>depth 17: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.50.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.50</code>)</li>
+<li>depth 18: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.15.html">The Vahar'ai</a> (<code>STH_kelpien_flavour.15</code>)</li>
+<li>depth 19: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.100.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.100</code>)</li>
+<li>depth 20: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.20.html">The Sound of Thunder</a> (<code>STH_kelpien_flavour.20</code>)</li>
+<li>depth 21: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.23.html"><code>STH_kelpien_flavour.23</code></a></li>
+<li>depth 22: <a href="https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.32.html">Greetings Kelpien Tribes</a> (<code>STH_kelpien_flavour.32</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>kelpian_duchies</code>, <code>sth_medium_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

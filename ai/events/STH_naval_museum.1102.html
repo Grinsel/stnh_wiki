@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>wo' noH 'angweD - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>wo' noH 'angweD</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_naval_museum.1102</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.html">Events &gt; STH_naval_museum</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&amp;selectedEvent=STH_naval_museum.1102">https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&amp;selectedEvent=STH_naval_museum.1102</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_naval_museum</code> (faction: generic, category: misc, 115 events)</li>
+<li><strong>Title:</strong> wo' noH 'angweD (text key <code>STH_naval_museum.1102.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>klingon_museum_room</code> (<a href="https://www.stnewhorizons.org/pictures/klingon_museum_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_naval_museum_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>...</p>
+
+<p>Slots: [root.GetMuseumNumber]/[root.GetMuseumMax]</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"naval_museum_diplomacy_engaged"</em></li>
+<li><strong>FROM:</strong><ul>
+  <li>Remember this as target <em>"naval_museum_country"</em></li>
+  <li><strong>The leader:</strong><ul>
+    <li>Remember this as target <em>"naval_museum_administrator"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (12)</h2>
+
+<ol>
+<li>Recommission Somraw-Class.</li>
+<li>Retire Somraw-Class.</li>
+<li>Recommission D5-Type.</li>
+<li>Retire D5-Type.</li>
+<li>Recommission Jev-Class.</li>
+<li>Retire Jev-Class.</li>
+<li>Recommission Hegh-Class.</li>
+<li>Retire Hegh-Class.</li>
+<li>Recommission Me'had'raw-Class.</li>
+<li>Retire Me'had'raw-Class.</li>
+<li>Back.</li>
+<li>Goodbye.</li>
+</ol>
+
+<h2>Option 1 of 12: Recommission Somraw-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1102.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Success Text: Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_kdf_raptor_somraw"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Klingon Warriors Lore Tellers</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Klingon Warriors Lore Tellers</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_somraw_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    success_text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_kdf_raptor_somraw
+    OR = {
+        AND = {
+            has_technology = tech_klingon_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_klingon_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_somraw_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Raptor Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_kdf_raptor_somraw"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_kdf_raptor_somraw"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">STH_naval_museum.1102</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>)</li>
+</ul>
+
+<h2>Option 2 of 12: Retire Somraw-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1102.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Success Text: Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_kdf_raptor_somraw"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Raptor Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_kdf_raptor_somraw"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_kdf_raptor_somraw"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">STH_naval_museum.1102</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_kdf_raptor_somraw</code></p>
+
+<h2>Option 3 of 12: Recommission D5-Type.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1102.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Success Text: Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_kdf_raptor_d5"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Klingon Warriors Lore Tellers</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Klingon Warriors Lore Tellers</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_d5_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    success_text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_kdf_raptor_d5
+    OR = {
+        AND = {
+            has_technology = tech_klingon_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_klingon_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_d5_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>The D5 Project</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_kdf_raptor_d5"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_kdf_raptor_d5"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">STH_naval_museum.1102</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>)</li>
+</ul>
+
+<h2>Option 4 of 12: Retire D5-Type.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1102.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Success Text: Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_kdf_raptor_d5"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>The D5 Project</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_kdf_raptor_d5"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_kdf_raptor_d5"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">STH_naval_museum.1102</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_kdf_raptor_d5</code></p>
+
+<h2>Option 5 of 12: Recommission Jev-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1102.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Success Text: Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_kdf_raptor_jev"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Klingon Warriors Lore Tellers</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Klingon Warriors Lore Tellers</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_jev_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    success_text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_kdf_raptor_jev
+    OR = {
+        AND = {
+            has_technology = tech_klingon_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_klingon_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_jev_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Battlecruiser Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_kdf_raptor_jev"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_kdf_raptor_jev"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">STH_naval_museum.1102</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>)</li>
+</ul>
+
+<h2>Option 6 of 12: Retire Jev-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1102.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Success Text: Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_kdf_raptor_jev"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Battlecruiser Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_kdf_raptor_jev"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_kdf_raptor_jev"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">STH_naval_museum.1102</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_kdf_raptor_jev</code></p>
+
+<h2>Option 7 of 12: Recommission Hegh-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1102.g</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Success Text: Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_kdf_raptor_hegh"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Klingon Warriors Lore Tellers</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Klingon Warriors Lore Tellers</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_hegh_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    success_text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_kdf_raptor_hegh
+    OR = {
+        AND = {
+            has_technology = tech_klingon_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_klingon_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_hegh_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Warship Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_kdf_raptor_hegh"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_kdf_raptor_hegh"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">STH_naval_museum.1102</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>)</li>
+</ul>
+
+<h2>Option 8 of 12: Retire Hegh-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1102.h</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Success Text: Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_kdf_raptor_hegh"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Warship Blueprints</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_kdf_raptor_hegh"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_kdf_raptor_hegh"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">STH_naval_museum.1102</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_kdf_raptor_hegh</code></p>
+
+<h2>Option 9 of 12: Recommission Me'had'raw-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1102.i</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Success Text: Recommissioning this ship will consume one slot of the Recommissioned Ship Class Roster.Country flag <em>"drydock_kdf_raptor_mehadraw"</em> is set</li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Has researched <strong>Klingon Warriors Lore Tellers</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li><strong>Not:</strong> Has researched <strong>Klingon Warriors Lore Tellers</strong></li>
+    <li><strong>None of the following:</strong><ul>
+      <li>Set variable <em>"recomissioned_ships"</em> = [object Object]</li></ul></li></ul></li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"5"</em> is set</li>
+  <li><code>y_mehadraw_museum_cooldown = true</code></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip = {
+    success_text = STH_naval_museum.x.tooltip
+    fail_text = STH_naval_museum.x.failtooltip
+    has_country_flag = drydock_kdf_raptor_mehadraw
+    OR = {
+        AND = {
+            has_technology = tech_klingon_society
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 8
+                }
+            }
+        }
+        AND = {
+            NOT = {
+                has_technology = tech_klingon_society
+            }
+            NOT = {
+                check_variable = {
+                    which = recomissioned_ships
+                    value &gt; 4
+                }
+            }
+        }
+    }
+    NOT = {
+        has_country_flag = 5
+        y_mehadraw_museum_cooldown = true
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Ultimate Raptor Design</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_kdf_raptor_mehadraw"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"drydock_kdf_raptor_mehadraw"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = 1</li>
+  <li>Set country flag <em>"5"</em> (1800 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">STH_naval_museum.1102</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>)</li>
+</ul>
+
+<h2>Option 10 of 12: Retire Me'had'raw-Class.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1102.j</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Success Text: Retiring this ship will free up one slot of the Recommissioned Ship Class Roster.<strong>Not:</strong> Country flag <em>"drydock_kdf_raptor_mehadraw"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has researched <strong>Ultimate Raptor Design</strong></li>
+<li><strong>Not:</strong> Country flag <em>"temp_drydock_kdf_raptor_mehadraw"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"drydock_kdf_raptor_mehadraw"</em></li>
+  <li>Set variable <em>"recomissioned_ships"</em> = -1</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">STH_naval_museum.1102</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>drydock_kdf_raptor_mehadraw</code></p>
+
+<h2>Option 11 of 12: Back.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1102.y</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.html">STH_naval_museum.1100</a></li>
+  <li>Remove country flag <em>"naval_museum_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1100</code>)</li>
+</ul>
+
+<h2>Option 12 of 12: Goodbye.</h2>
+
+<p>Button text key: <code>STH_naval_museum.1102.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"naval_museum_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1100</code>) - via option 3 "Show Raptors."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>) - via option 1 "Recommission Somraw-Class.", option 2 "Retire Somraw-Class.", option 3 "Recommission D5-Type.", option 4 "Retire D5-Type.", option 5 "Recommission Jev-Class.", option 6 "Retire Jev-Class.", option 7 "Recommission Hegh-Class.", option 8 "Retire Hegh-Class.", option 9 "Recommission Me'had'raw-Class.", option 10 "Retire Me'had'raw-Class."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1100</code>) - from option 11</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9, option 10</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1100</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.html">wo' noH 'angweD</a> (<code>STH_naval_museum.1102</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>drydock_kdf_raptor_d5</code>, <code>drydock_kdf_raptor_hegh</code>, <code>drydock_kdf_raptor_jev</code>, <code>drydock_kdf_raptor_mehadraw</code>, <code>drydock_kdf_raptor_somraw</code>, <code>naval_museum_diplomacy_engaged</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

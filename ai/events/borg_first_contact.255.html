@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Borg Threat - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/borg_first_contact.255.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Borg Threat</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>borg_first_contact.255</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/borg-first-contact.html">Events &gt; borg_first_contact</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=borg_first_contact&amp;selectedEvent=borg_first_contact.255">https://www.stnewhorizons.org/events.html?namespace=borg_first_contact&amp;selectedEvent=borg_first_contact.255</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>borg_first_contact</code> (faction: borg, category: misc, 1 events)</li>
+<li><strong>Title:</strong> The Borg Threat (text key <code>borg_first_contact.255.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgBattle3</code> (<a href="https://www.stnewhorizons.org/pictures/borgBattle3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_first_contact_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Our explorers knew first contact to be a dangerous affair, but none could have predicted just how true this would be. In a violent assault, the [From.Owner.GetName] seized our vessel, landing a boarding party before emergency FTL could be engaged. Despite our crew's valiant efforts, the attackers - cybernetic aliens that moved with frightening coordination - were able to overwhelm our defenses.</p>
+
+<p>Our visual feeds from within the ship have now cut off, but not before showing us the aliens surgically altering all the hostages they had taken, converting them into mindless, cybernetic drones themselves. We must assume that hostilities are inevitable when faced with a civilization that would act in such a manner.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Does not have a drone authority</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>The part of us that considers threat assessments was sure from the start that encountering alien civilizations would be risky. This has proven correct with the case of one of our exploratory vessels, which was assaulted and boarded by the [From.Owner.GetName] before emergency FTL could be engaged.</p>
+
+<p>Our assailants - a group of cybernetic aliens that moved with such coordination as to suggest a unified intelligence much like our own - managed to capture many of our menial drones and hijack their neural networks, transferring control to the aliens' own hive mind. This, together with their capture of our ship and all the technologies deployed there, has caused us to significantly increase our evaluation of the danger posed by them.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has a drone authority</li>
+  <li>Is not a Machine Empire</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>It was clear to our processors from the beginning that encountering alien civilizations would be risky. Our predictions have returned true in the case of one of our exploratory vessels, which was assaulted and boarded by the [From.Owner.GetName] before emergency FTL could be engaged.</p>
+
+<p>Our assailants - a group of cybernetic organics that moved with coordination that suggested a unified intelligence much like our own - managed to capture many of our drones and reconfigure both their hardware and software to turn them against us. This, along with their capture of our ship and all the technologies deployed there, has caused us to significantly increase our assessment of the danger posed by these aliens.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Machine Empire</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Become hostile towards The source -&gt; The owner</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>How barbaric.</li>
+</ol>
+
+<h2>Option 1 of 1: How barbaric.</h2>
+
+<p>Button text: How barbaric. (key <code>borg_first_contact.255.A</code>)</p>
+
+<p>This button text is used if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is not homicidal</li>
+  <li>Is not Militarist</li>
+  <li>Is not Spiritualist</li>
+  <li>Is not Xenophobe</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The source:</strong><ul>
+    <li>First contact flag <em>"fleets_sent_mia"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>Our other fleets in what appears to be their territory have sought safety by engaging emergency FTL.</em></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

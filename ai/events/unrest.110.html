@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Unrest: Keeping the Peace - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/unrest.110.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Unrest: Keeping the Peace</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>unrest.110</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/unrest.html">Events &gt; unrest</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=unrest&amp;selectedEvent=unrest.110">https://www.stnewhorizons.org/events.html?namespace=unrest&amp;selectedEvent=unrest.110</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>unrest</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> Unrest: Keeping the Peace (text key <code>unrest.110.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>root.target</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_announcement</code> (<a href="https://www.stnewhorizons.org/pictures/announcement.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>unrest_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Reports from [Root.Target.GetName] suggested that there was an imminent risk that violent rioting would break out. However, thanks to the quick and decisive action of [Root.Owner.GetAdj] forces, in partnership with loyalist civilians, this threat has been quelled.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has Situation Flag: Random Event Happened</li>
+  <li>Has Situation Flag: Slave Revolt</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li></ul></li>
+<li><strong>Target:</strong><ul>
+  <li>The controller exists</li>
+  <li><strong>The controller:</strong><ul>
+    <li>Is the same as The root scope -&gt; The owner</li></ul></li>
+  <li>Planet Stability: fewer than 25</li>
+  <li>Planet Stability: at least 10</li>
+  <li><strong>Not:</strong> Has Carrier Flag: Recent Unrest Event</li>
+  <li>Has Orbital Bombardment: <strong>no</strong></li>
+  <li>No ground combat</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set Situation Flag: Random Event Happened</li>
+<li><strong>Target:</strong><ul>
+  <li>Apply modifier <strong>"Valiant Citizens"</strong> for 3600 days</li>
+  <li>Set planet flag <em>"recent_unrest_event"</em> (360 days)</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Good.</li>
+</ol>
+
+<h2>Option 1 of 1: Good.</h2>
+
+<p>Button text key: <code>GOOD</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_unrest_event</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

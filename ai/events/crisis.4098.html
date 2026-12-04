@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>crisis.4098 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/crisis.4098.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>crisis.4098</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>crisis.4098</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/crisis.html">Events &gt; crisis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=crisis&amp;selectedEvent=crisis.4098">https://www.stnewhorizons.org/events.html?namespace=crisis&amp;selectedEvent=crisis.4098</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>crisis</code> (faction: generic, category: crisis, 23 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>nemesis_crisis_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><em>Never</em></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remove country flag <em>"declared_crisis"</em></li>
+<li>Remember this as target <em>"former_crisis"</em></li>
+<li><strong>Random War:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Using War Goal:</strong><ul>
+      <li>Type: Wg Declared Crisis</li>
+      <li>Owner: Event Target:Former Crisis</li></ul></li></ul></li>
+  <li><strong>Every War Participant:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Is the same as Target "former crisis"</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/crisis.4110.html">crisis.4110</a></li></ul></li>
+  <li><strong>Every War Participant:</strong><ul>
+    <li><strong>The previous scope:</strong><ul>
+      <li>Remove War Participant: Prev</li></ul></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/crisis.4111.html">crisis.4111</a></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/crisis.4110.html">Crisis Repealed</a> (<code>crisis.4110</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/crisis.4111.html">Crisis Repealed</a> (<code>crisis.4111</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/crisis.4098.html"><code>crisis.4098</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/crisis.4098.html"><code>crisis.4098</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/crisis.4110.html">Crisis Repealed</a> (<code>crisis.4110</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/crisis.4111.html">Crisis Repealed</a> (<code>crisis.4111</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

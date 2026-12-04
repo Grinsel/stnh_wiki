@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Young Capellan Hero - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.35.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Young Capellan Hero</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_leader.35</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader.html">Events &gt; STH_hero_leader</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader&amp;selectedEvent=STH_hero_leader.35">https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader&amp;selectedEvent=STH_hero_leader.35</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_leader</code> (faction: generic, category: misc, 42 events)</li>
+<li><strong>Title:</strong> Young Capellan Hero (text key <code>STH_hero_leader.35.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationCouncil</code> (<a href="https://www.stnewhorizons.org/pictures/federationCouncil.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_leader_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have been approached by a young warrior from the planet Capella, a number of years ago during an expedition to the planet one of our leaders saved the young man's life. He wishes to apply for Starfleet Academy and serve the country which saved his life all those years ago.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"united_federation_of_planets"</em> is set</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Grant him permission.</li>
+<li>We do not need any more leaders.</li>
+</ol>
+
+<h2>Option 1 of 2: Grant him permission.</h2>
+
+<p>Button text key: <code>STH_hero_leader.35.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.36.html">STH_hero_leader.36</a> after 2000 days (random delay up to 400 days)</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.36.html">Capellan graduates with honours</a> (<code>STH_hero_leader.36</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: We do not need any more leaders.</h2>
+
+<p>Button text key: <code>STH_hero_leader.35.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits +200, Trained Officers +1</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.6.html">Saved the Child</a> (<code>STH_fridayschild.6</code>) - via option 1 "Take the Topaline."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.36.html">Capellan graduates with honours</a> (<code>STH_hero_leader.36</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 11 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.1.html"><code>STH_fridayschild.1</code></a>; this event is at depth 5.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.1.html"><code>STH_fridayschild.1</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.2.html">Friday's Child</a> (<code>STH_fridayschild.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.10.html">Friday's Child Secured the Topaline</a> (<code>STH_fridayschild.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.3.html">Friday's Child</a> (<code>STH_fridayschild.3</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.4.html">Friday's Child The Coup</a> (<code>STH_fridayschild.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.9.html">Friday's Child Lost the Topaline</a> (<code>STH_fridayschild.9</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.5.html"><code>STH_fridayschild.5</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.6.html">Saved the Child</a> (<code>STH_fridayschild.6</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_fridayschild.7.html">Failed to save the Child</a> (<code>STH_fridayschild.7</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.35.html">Young Capellan Hero</a> (<code>STH_hero_leader.35</code>) &lt;- <strong>this event</strong></li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_leader.36.html">Capellan graduates with honours</a> (<code>STH_hero_leader.36</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

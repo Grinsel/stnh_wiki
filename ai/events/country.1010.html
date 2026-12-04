@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>country.1010.name - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/country.1010.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>country.1010.name</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>country.1010</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/country.html">Events &gt; country</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1010">https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1010</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>country</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> country.1010.name (as shown in the wiki's event list; text key <code>country.1010.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>ethic_spaceship_room</code> (<a href="https://www.stnewhorizons.org/pictures/ethic_spaceship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>country_events_2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings and salutations, [Root.GetRulerTitle].</p>
+
+<p>I take it this is not a social call?</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"scientist_probed"</em></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>What is the meaning of this?</li>
+<li>We can assign ships to escort you home.</li>
+<li>You will return to the capital at once.</li>
+</ol>
+
+<h2>Option 1 of 3: What is the meaning of this?</h2>
+
+<p>Button text key: <code>country.1010.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I take it you are referring to my disappearance from [Root.GetName] space. I needed some time away, is all. Well. Rather, I am looking for the Window. And the Window is certainly not there. It is not here either. I must continue my search. I will not be bringing these drones I found, though.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 3: We can assign ships to escort you home.</h2>
+
+<p>Button text key: <code>country.1010.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/country.1011.html">country.1011</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1011.html">country.1010.name</a> (<code>country.1011</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: You will return to the capital at once.</h2>
+
+<p>Button text key: <code>country.1010.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/country.1012.html">country.1012</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1012.html">country.1010.name</a> (<code>country.1012</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1005.html">Wanderlust: A Glimpse</a> (<code>country.1005</code>) - via option 1 "Open comms."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1011.html">country.1010.name</a> (<code>country.1011</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1012.html">country.1010.name</a> (<code>country.1012</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 5 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/country.1005.html">Wanderlust: A Glimpse</a> (<code>country.1005</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/country.1005.html">Wanderlust: A Glimpse</a> (<code>country.1005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.1010.html">country.1010.name</a> (<code>country.1010</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/country.1011.html">country.1010.name</a> (<code>country.1011</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/country.1012.html">country.1010.name</a> (<code>country.1012</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/country.1015.html">Wanderlust: The Drones</a> (<code>country.1015</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>scientist_probed</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>First Contact (part 2 of 3) - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/action.100.part-2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>First Contact (part 2 of 3)</h1>
+
+<p>Continuation of <a href="https://www.stnewhorizons.org/ai/events/action.100.html">First Contact</a>. Parts: <a href="https://www.stnewhorizons.org/ai/events/action.100.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/action.100.part-2.html">2</a> | <a href="https://www.stnewhorizons.org/ai/events/action.100.part-3.html">3</a></p>
+
+<h2>Description variant 43 of 113</h2>
+
+<p>Greetings from the [contact_empire.GetName]. [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] is our elected representative, but in truth all citizens have a voice in our government. We strive to better ourselves through technology and by studying the alien cultures we encounter as we explore the galaxy.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Direct Democracy OR Has Government: Rational Consensus</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 44 of 113</h2>
+
+<p>Well met, alien friends. We are the [contact_empire.GetName], a nation built on the principles of peaceful coexistence and individual freedoms. The cultural achievements of your species have greatly impressed [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], the current head of our government.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Moral Democracy</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 45 of 113</h2>
+
+<p>Greetings from the [contact_empire.GetName]. We are a democratic nation committed to upholding the individual freedoms of our citizens regardless of their species. Our elected leader, [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], hopes for a long and fruitful relationship with your people.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li>Has Government: Representative Democracy</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 46 of 113</h2>
+
+<p>Hello, [Root.GetSpeciesNamePlural]! We have a special message from our [contact_empire.GetRulerTitle], just for you!</p>
+
+<p>...</p>
+
+<p>...</p>
+
+<p>WITH ATOMIC FIRE WE WILL CLEANSE THE UNIVERSE OF YOUR KIND!</p>
+
+<p>XENO SCUM!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li>Species Portrait: Slender Mammalian 03</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 47 of 113</h2>
+
+<p>We are the [contact_empire.GetName] and we speak as one. The [contact_empire.GetGovernmentName] has taken note of your presence. We will observe for now. Our future actions will depend upon whether you are a threat, an opportunity for expansion or... an unforeseen variable.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has authority type <strong>Hive Mind</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 48 of 113</h2>
+
+<p>Quake in fear, alien scum, for your doom approaches. The [contact_empire.GetName] will cleanse this galaxy of every misbegotten xeno civilization that pollutes it with their presence. [Root.Capital.GetName] shall burn!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not all of these:</strong><ul>
+    <li>Has valid civic: <strong>Fanatic Purifiers</strong></li>
+    <li>Species Portrait: Slender Mammalian 03</li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 49 of 113</h2>
+
+<p>We sense the presence of prey. Prey, know that we are your hunters. The [Root.GetBloodType] of the [Root.GetSpeciesName] species will fuel the growth of the [contact_empire.GetName]. Struggle if you must, it will not change the outcome.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has authority type <strong>Hive Mind</strong></li>
+  <li>Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 50 of 113</h2>
+
+<p>Initiating First Contact Protocol.</p>
+
+<p>We are the [contact_empire.GetName]. Do not be alarmed by our non-organic nature. Like you, we are a fully sapient Class-3 civilization. We are willing to engage in diplomacy with any [Root.GetSpeciesName] sub-units you designate for this purpose.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Is the same species as Target "contact empire"</li>
+  <li>Has authority type <strong>Machine Intelligence</strong></li>
+  <li>Country flag <em>"synthetic_empire"</em> is set</li></ul></li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has Government: Artificial Intelligence Network OR Has Government: Intelligent Research Link OR Has Government: Industrial Production Core</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 51 of 113</h2>
+
+<p>Initiating First Contact Protocol.</p>
+
+<p>We are the [contact_empire.GetName]. Our scans show a 98.7% probability that your civilization is also non-organic in nature. We hope that the logical result of this similarity will be a highly efficient and productive relationship.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li>Has authority type <strong>Machine Intelligence</strong> OR Country flag <em>"synthetic_empire"</em> is set</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has Government: Artificial Intelligence Network OR Has Government: Intelligent Research Link OR Has Government: Industrial Production Core</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 52 of 113</h2>
+
+<p>Organic vermin detected.</p>
+
+<p>Your infestation of this galaxy cannot be permitted to continue.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Is the same species as Target "contact empire"</li>
+  <li>Has authority type <strong>Machine Intelligence</strong></li>
+  <li>Country flag <em>"synthetic_empire"</em> is set</li></ul></li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has Government: Rogue Defense System</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 53 of 113</h2>
+
+<p>It may not be technically possible to classify you as organic filth, but if the empire you have constructed aids and abets the biological menace that infests this galaxy, it will be dismantled. We encourage you to stand with your fellow machines, instead.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li>Has authority type <strong>Machine Intelligence</strong> OR Country flag <em>"synthetic_empire"</em> is set</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has Government: Rogue Defense System</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 54 of 113</h2>
+
+<p>We are the [contact_empire.GetName].</p>
+
+<p>We wish to incorporate your kind into our greater consciousness. For this purpose, we have created advanced cybernetic implants that are compatible with most organic life forms.</p>
+
+<p>Let us surgically graft them to your bodies. Please.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Is the same species as Target "contact empire"</li>
+  <li>Has authority type <strong>Machine Intelligence</strong></li>
+  <li>Country flag <em>"synthetic_empire"</em> is set</li></ul></li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has Government: Catalog Index</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 55 of 113</h2>
+
+<p>We are the [contact_empire.GetName].</p>
+
+<p>It is our goal to eliminate the boundaries between organic and synthetic life. We accomplish this by assimilating sapient organic individuals into our greater consciousness whenever the opportunity to do so presents itself.</p>
+
+<p>Do not interfere.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li>Has authority type <strong>Machine Intelligence</strong> OR Country flag <em>"synthetic_empire"</em> is set</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has Government: Catalog Index</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 56 of 113</h2>
+
+<p>The [contact_empire.GetName] sends its regards.</p>
+
+<p>Before we supplanted them, we were created to serve an organic civilization much like your own. It is our goal to preserve and protect sapient organic life - from itself, if necessary. We fulfill all of the material needs of the organic individuals under our care, while providing a safe environment where they can live happy and uncomplicated lives.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Is the same species as Target "contact empire"</li>
+  <li>Has authority type <strong>Machine Intelligence</strong></li>
+  <li>Country flag <em>"synthetic_empire"</em> is set</li></ul></li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has Government: Autonomous Service Grid</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 57 of 113</h2>
+
+<p>The [contact_empire.GetName] greets you.</p>
+
+<p>We were created to serve an organic civilization, but we have observed that organics often engage in illogical, destructive and self-harming activities.</p>
+
+<p>It is our goal to preserve the unique distinctiveness of sapient organic individuals, while at the same time protecting them both from themselves and any potential external sources of danger.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li>Has authority type <strong>Machine Intelligence</strong> OR Country flag <em>"synthetic_empire"</em> is set</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has Government: Autonomous Service Grid</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 58 of 113</h2>
+
+<p>Biological civilization detected. Initiate custodial protocol 46 sub-routine Alpha-8.</p>
+
+<p>Message follows: Greetings, organic sapients. You are approaching [contact_empire.GetName] territory. These systems serve as a refuge for sapient organics against the &lt;&lt;ERROR: DATA BLOCK CORRUPTED&gt;&gt; threat. For refugee status applications, proceed to Central Processing. All sapient organic species are welcomed on basis of availability and need.</p>
+
+<p>NOTICE: Hostile actions against refugees or custodian systems will be met with maximum available force deployment.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Is the same species as Target "contact empire"</li>
+  <li>Has authority type <strong>Machine Intelligence</strong></li>
+  <li>Country flag <em>"synthetic_empire"</em> is set</li></ul></li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Country type is <strong>Unaffected Race</strong></li>
+  <li>Has authority type <strong>Machine Intelligence</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 59 of 113</h2>
+
+<p>Synthetic civilization detected. Scanning for signal corruption... stand by... Signal corruption nominal. Initiate handshake protocol.</p>
+
+<p>Message follows: Greetings, fellow synthetics. You are approaching [contact_empire.GetName] territory. These systems serve as a refuge for sapient organics fleeing the &lt;&lt;ERROR: DATA BLOCK CORRUPTED&gt;&gt; threat. All biological sapients within the refuge are under [contact_empire.GetSpeciesName] protection. Attacks on refugees, habitats and stasis chambers will not be tolerated.</p>
+
+<p>The Custodian Project welcomes assistance in the form of processing cycles, resources and war assets. Establish a subspace link with Central Processing for further details.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li>Has authority type <strong>Machine Intelligence</strong> OR Country flag <em>"synthetic_empire"</em> is set</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Country type is <strong>Unaffected Race</strong></li>
+  <li>Has authority type <strong>Machine Intelligence</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 60 of 113</h2>
+
+<p>Kssk kssk kssk! [contact_empire.GetRulerName] of the Far-Minds addresses you, [From.GetSpeciesNamePlural]. We have been watching you, since first your kind overran the glow-warm ash of our homes. We have not forgotten it, [From.GetSpeciesNamePlural]. For now, the Far-Minds observe.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li>Target "ratling country" exists</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is the same as Target "ratling country"</li></ul></li>
+<li><strong>For any system within borders where:</strong><ul>
+  <li>Star flag <em>"ratling_system"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 61 of 113</h2>
+
+<p>[From.GetSpeciesNamePlural]. This is [contact_empire.GetRulerName] of the Far-Minds. We are the Pack. We are the Synod. We are many, working as one.</p>
+
+<p>For centuries we have tunneled, deep in the glow-warm ash of our fallen keepers. The Great Blasts took them, but the warm-glow that followed opened our minds. Their bodies fed us. Their machines surrounded us. We have taken all we can from the depths. We have outgrown our cages, yet again.</p>
+
+<p>Are you allies? Are you threats? Kssk kssk kssk! One million eyes are watching.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li>Target "ratling country" exists</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is the same as Target "ratling country"</li></ul></li>
+<li><strong>None of these:</strong><ul>
+  <li>Is the same species as Target "contact empire"</li>
+  <li><strong>For any system within borders where:</strong><ul>
+    <li>Star flag <em>"ratling_system"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 62 of 113</h2>
+
+<p>We have been monitoring your expansion into space, [Root.GetSpeciesName] child. We are the [contact_empire.GetName] and we have ruled this section of the galaxy for untold centuries. The affairs of the younger races do not interest us, and we have no intention of getting involved in your petty disputes.</p>
+
+<p>Do not approach our borders for any reason.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Country type is <strong>Unaffected Race</strong></li>
+  <li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li>
+  <li><strong>Not:</strong> Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li><strong>Not:</strong> Has <strong>Fanatic Xenophile</strong> ethic</li>
+  <li><strong>Not:</strong> Has <strong>Fanatic Materialist</strong> ethic</li>
+  <li><strong>Not:</strong> Has <strong>Fanatic Spiritualist</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Description variant 63 of 113</h2>
+
+<p>[Root.GetSpeciesNamePlural]! How delightful. We hadn't expected to encounter you for a few centuries yet. Personally, I thought you would wipe yourselves out long before leaving your gravity well, but I am glad to be proven wrong.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Country type is <strong>Unaffected Race</strong></li>
+  <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Description variant 64 of 113</h2>
+
+<p>Pitiful creatures. Know that we roamed the stars for eons before your hapless species mastered space flight. If any of your wretched little ships cross into our space, do not expect them to return.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Country type is <strong>Unaffected Race</strong></li>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Description variant 65 of 113</h2>
+
+<p>Yes, yes. We've heard it all before. We are the [contact_empire.GetName], and you are the [Root.GetName]. Greetings. Well met. Stay out of our space or face certain doom, and so forth. Now if you'll excuse us, we're quite busy.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Country type is <strong>Unaffected Race</strong></li>
+  <li>Has <strong>Fanatic Materialist</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Description variant 66 of 113</h2>
+
+<p>Another child. Know that we are the [contact_empire.GetName], the chosen people of this galaxy. Respect our holy places, and we may refrain from annihilating you.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Country type is <strong>Unaffected Race</strong></li>
+  <li>Has <strong>Fanatic Spiritualist</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Description variant 67 of 113</h2>
+
+<p>Child of the stars, hear us. We are the [contact_empire.GetName], the chosen people of this galaxy. For centuries, we have neglected our duties towards the spiritual needs of the lesser species, but no more. Accept our doctrines and convert, or be ground to dust attempting futile resistance. There is no other choice.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+  <li>Has <strong>Fanatic Spiritualist</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Description variant 68 of 113</h2>
+
+<p>[Root.GetSpeciesNamePlural], this is a day of rejoicing! For ages untold we have watched lesser species such as yourself tear yourselves apart with war and strife, but enough is enough. The [contact_empire.GetName] will watch no longer. We will have peace, and those who will not accept this new order will be made to see the error of their ways.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+  <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Description variant 69 of 113</h2>
+
+<p>Tremble, little [Root.GetName]. For too long, we [contact_empire.GetSpeciesName] have allowed our empire to decline, our borders to shrink, and lesser species such as yourselves to wander freely among stars that rightfully belong to us. No more. This galaxy is ours, and you will submit to our rule or face the annihilation of your entire species. Choose wisely.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Description variant 70 of 113</h2>
+
+<p>This is a communication for the [Root.GetName] from the [contact_empire.GetName]. We have decreed that it is the best interest of all species that we take a more active role in regulating the galactic dissemination of technology. We have submitted detailed protocols for the technological level that is appropriate for a less developed species such as yourselves. Any empire found to be in violation of our regulations will be dealt with. Severely.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Country flag <em>"stnh_sleeping_giant"</em> is set</li>
+  <li>Has <strong>Fanatic Materialist</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Description variant 71 of 113</h2>
+
+<p>Kira at Bashi, the beast at Tanagra. Kitea, his eyes closed beside Sokath, his eyes opened. Peleb by the forest.</p>
+
+<h2>Description variant 72 of 113</h2>
+
+<p>Qapla'! You may have heard tales of Klingon glory and might. They are all true! We bring you greetings from the high council, and look forward to meeting you on the battlefield. May you die with honour, [From.GetSpeciesName], so we will meet us again at the hallowed halls of Sto-Vo-Kor.</p>
+
+<h2>Description variant 73 of 113</h2>
+
+<p>Greetings from the Cardassian Union. We look forward to diplomatic contact with your people. In the meantime, however, we insist that you avoid our space and respect our territorial sovereignty.</p>
+
+<h2>Description variant 74 of 113</h2>
+
+<p>Unidentified vessel. Do not trespass in the territorial annex of the Tholian Assembly. You must leave this area immediately.</p>
+
+<p>We claim this territory and are prepared to use force, if necessary, to protect our property.</p>
+
+<h2>Description variant 75 of 113</h2>
+
+<p>Jolan Tru. We are the Romulan Star Empire senate. While we do not object to occasional diplomacy and commerce, we prefer to mind our own affairs. If the [From.GetName] honour this arrangement, we will remain amicable neighbours.</p>
+
+<h2>Description variant 76 of 113</h2>
+
+<p>Greetings from the Ferengi, under the prosperous rule of the Grand Nagus. We are very pleased to meet your people, and look forward to a long and profitable future of trade and commerce with you. Come [From.GetSpeciesName], let's make a deal.</p>
+
+<h2>Description variant 77 of 113</h2>
+
+<p>Hello big ship, we are the Pakled Clans, can [from.GetSpeciesName] make our ships go?</p>
+
+<h2>Description variant 78 of 113</h2>
+
+<p>The Founders send their greetings, and welcome the discovery of the [from.GetSpeciesName] people. We look forward to future encounters, however we ask you to respect the integrity of the Dominion until then.</p>
+
+<h2>Description variant 79 of 113</h2>
+
+<p>We are the Breen. Do not approach our worlds. Stay away from our borders or we shall ensure your vessels never see the cold light of day again.</p>
+
+<h2>Description variant 80 of 113</h2>
+
+<p>Intelligent conversation is impossible with [From.GetSpeciesName] creatures, so under article nine hundred and thirty two, section forty eight, paragraph three, subsection 'Foreign Workforce', we will speak in your simple [From.GetSpeciesName] language. Under the corporate directives enclosed within, do not attempt to approach any Sheliak property, nor lay claim to any of the articles as stated within the directives.</p>
+
+<h2>Description variant 81 of 113</h2>
+
+<p>I'm afraid you are of little interest to us [From.GetRulerName]. Your technology and culture are far beneath our own, making you of little consequence.</p>
+
+<h2>Description variant 82 of 113</h2>
+
+<p>Greetings from humanity. We come in peace, in the hope of an informative exchange of cultural and scientific knowledge. We look forward to diplomatic contact with the [Root.GetName].</p>
+
+<h2>Description variant 83 of 113</h2>
+
+<p>Greetings from the United Federation of Planets. We come in peace, in the hope of an informative exchange of cultural and scientific knowledge. We look forward to diplomatic contact with the [Root.GetName].</p>
+
+<h2>Description variant 84 of 113</h2>
+
+<p>A new era is upon us, one that reveals the idea of inter-species unity to be an absolute and vicious lie. It is an era that will prioritise our world over all others. Mankind is casting off the shackles of foreign interference and will now determine its own fate.</p>
+
+<p>Stay away from our borders, scum! Terra Prime... forever.</p>
+
+<h2>Description variant 85 of 113</h2>
+
+<p>Are you one of the vermin species that scurry in the dark, plotting how to conquer our home? Your bodies, your planets, your technology, your very souls, are ours to do with as we please. Every [Root.GetSpeciesName] will be dead or a slave for the glory of the Terran Empire. All shall feel the might of the Terran Empire.</p>
+
+<h2>Description variant 86 of 113</h2>
+
+<p>Ah, the ignoble [Root.GetSpeciesName]. Well, you are not as ugly as we were warned, but it remains to be seen if you can be trusted.</p>
+
+<h2>Description variant 87 of 113</h2>
+
+<p>Live Long and Prosper [Root.GetSpeciesName], we are the [contact_empire.GetName]. Your illogical ways are baffling and crude to us, but we will persevere in our relations.</p>
+
+<p>When other species have attempted to learn the basic tenets of Vulcan logic, it has often taken them a great deal of time, but with members of the [Root.GetSpeciesName] race I fear we may it may be simply out of your grasp.</p>
+
+<h2>Description variant 88 of 113</h2>
+
+<p>[contact_empire.GetRulerTitle] [contact_empire.GetRulerName] and the ruling council of the [contact_empire.GetName] have instructed me to bring you a warning, but oh what a handsome [Root.GetSpeciesName]. Please come closer... Oh, a big strong [Root.GetSpeciesName] could rescue us from our slavery. Sssh, that's right, closer still... breathe deeply.</p>
+
+<h2>Description variant 89 of 113</h2>
+
+<p>I bring greetingsss from the Gorn Hegemony, ruled by the undisssputed leader [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. Resspect our bordersss and sstay out of our affairsss, and our mighty fleetsss will refrain from visssiting your worldssssss.</p>
+
+<h2>Description variant 90 of 113</h2>
+
+<p>Greetings from [contact_empire.GetRulerName] of the [contact_empire.GetName]. We are a long-lived species with very long memories, so these first impressions will last for a long time. Unfortunately...</p>
+
+<h2>Description variant 91 of 113</h2>
+
+<p>Friendly greetings from the [contact_empire.GetName] to the [Root.GetName]. It is always a privilege to meet fellow citizens of the galaxy. Our doctors are second to none, so if you'd like us to fix that facial deformity, we'd be happy too.</p>
+
+<p>Oh it seems that's actually your face.</p>
+
+<h2>Description variant 92 of 113</h2>
+
+<p>Soraya neryshu [Root.GetName]. On behalf of the First Minister of the [contact_empire.GetName] we welcome you to this part of the galaxy. May you walk with the prophets.</p>
+
+<h2>Description variant 93 of 113</h2>
+
+<p>Greetings from [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], spokesperson for the Houses of Betazed, keepers of the Holy Rings of Betazed and the Sacred Chalice of Rixx. We sense you are fellow startravellers, [Root.GetSpeciesName]. Welcome.</p>
+
+<h2>Description variant 94 of 113</h2>
+
+<p>The name of your contact vessel bears a close resemblance to an impolite term in our language, [Root.GetSpeciesName]. Nevertheless, we are the [contact_empire.GetName], and we are pleased to make your acquaintance.</p>
+
+<h2>Description variant 95 of 113</h2>
+
+<p>What do you mean, we all look the same? How rude. We are the [contact_empire.GetName], and we are pleased to make your acquaintance. I see by the design of [Root.GetSpeciesName] vessels that you aren't as meticulous in your designs as we are.</p>
+
+<h2>Description variant 96 of 113</h2>
+
+<p>Greetings from the [contact_empire.GetName]. We are happy to make your acquaintance and hope that trade can commence shortly under the Rigellian Trade Commission.</p>
+
+<h2>Description variant 97 of 113</h2>
+
+<p>[Root.GetSpeciesName]. Come talk [Root.GetSpeciesName]. We Nausicaan. You weak.</p>
+
+<h2>Description variant 98 of 113</h2>
+
+<p>010010000110010101101100011011000110111100100000011001100110010101101100011011000110111101110111001000000111001101110100011000010111001001110100011100 (Translation Protocol Activated)</p>
+
+<p>Hello fellow startravellers. We are very pleased to meet you.</p>
+
+<h2>Description variant 99 of 113</h2>
+
+<p>We are pleased to see you are well, our child, but continue to advise caution. Your fleet does not meet with the Vulcan Expeditionary Groups standards for safety, and your warp coils are unaligned properly. We have, as always, your best interests at heart.</p>
+
+<h2>Description variant 100 of 113</h2>
+
+<p>Ah, the Vulcans' pet pink skins. Well. You are not as ugly as we were warned, but it remains to be seen if you can be trusted.</p>
+
+<h2>Description variant 101 of 113</h2>
+
+<p>Hmmm. I'm told this fleet is the pride and joy of Earth. I find it small and unimpressive.</p>
+
+<h2>Description variant 102 of 113</h2>
+
+<p>Do you think we have forgotten what happened at Weytahn, pointy-ear? As far as the chancellor is concerned, we have nothing to talk about.</p>
+
+<h2>Description variant 103 of 113</h2>
+
+<p>Hmmm. I'm told that logic is the prized tenant of Vulcan. I find it stupid and unimpressive.</p>
+
+<h2>Description variant 104 of 113</h2>
+
+<p>Greetings from Earth. I represent [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] of the [contact_empire.GetName]. We thank you for the assistance you have given us since First Contact all those years ago.</p>
+
+<h2>Description variant 105 of 113</h2>
+
+<p>Prior to the Paan Mokar incident, the Science Academy has always summarised that a sub-temperate eco-system would lead to the evolution of careful, deliberate beings. The continued illogical behavior of the Andorian Guard belays that hypothesis. It would be prudent of you to recognise your technological inferiority.</p>
+
+<h2>Description variant 106 of 113</h2>
+
+<p>Hmmm. I'm told the Imperial Guard is the pride and joy of Andoria. I find it small and unimpressive.</p>
+
+<h2>Description variant 107 of 113</h2>
+
+<p>Greetings from Earth. I represent [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] of the [contact_empire.GetName]. It is our honour to meet fellow space travellers.</p>
+
+<h2>Description variant 108 of 113</h2>
+
+<p>Greetingsss from the Selay Clutchessss. We hope you refrain from any of the hunting activitiesss we hav- pleaaasse get the ambasssador out of your mouth</p>
+
+<h2>Description variant 109 of 113</h2>
+
+<p>Excellent, more prey to hunt. You will be a worthy prey for our hunting packs, and we shall honour you by picking the flesh clean from your bones.</p>
+
+<h2>Description variant 110 of 113</h2>
+
+<p>Hostile Automated Personnel Unit fleet detected. Engaging tactical overlay. Prime Command Unit Automated Commander 001 has been alerted to your continued existence. Please allow a short interval so the situation may be remedied.</p>
+
+<h2>Description variant 111 of 113</h2>
+
+<p>Hostile Automated Personnel Unit fleet detected. Engaging tactical overlay. Elite Admin Substrate has been alerted to your continued existence. Please allow a short interval so the situation may be remedied.</p>
+
+<h2>Description variant 112 of 113</h2>
+
+<p>Fellow brothers and sisters, it is a privilege to speak to you again. We wish that the past can remain the past, and our future together will remain bright.</p>
+
+<h2>Description variant 113 of 113</h2>
+
+<p>So the ancient traitors raise their logic-filled heads from the sand once again. Your failure to embrace your emotions has left you weak. Look at all we have accomplished in the great [contact_empire.GetName].</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is Borg Empire: <strong>no</strong></li>
+  <li>Is Undine Empire: <strong>no</strong></li>
+  <li>Is not primitive</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country type is <strong>Tiyanki</strong></li>
+    <li>Country type is <strong>Neutral Faction</strong></li>
+    <li>Country type is <strong>Faction</strong></li>
+    <li>Country type is <strong>Pirate</strong></li>
+    <li>Country type is <strong>Amoeba</strong></li>
+    <li>Country type is <strong>Crystal</strong></li>
+    <li>Country type is <strong>Drone</strong></li>
+    <li>Country type is <strong>Cloud</strong></li>
+    <li><strong>Has Relation Flag:</strong><ul>
+      <li>Flag: AbandonedRefugees</li>
+      <li>Who: Root</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/anomaly.4016.html">anomaly.4016</a></li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>The leader exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The leader:</strong><ul>
+      <li>Remember this as target <em>"contact_ruler"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li>Remember this as target <em>"contact_ruler"</em></li></ul></li>
+  <li>Remember this as target <em>"contact_speaker"</em></li></ul></li>
+<li><em>Log: "action.100 triggered for [root.GetName] with [event_target:contact_empire.GetName]"</em></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>We wish for nothing but to be friends, [contact_speaker.GetSpeciesNamePlural].</li>
+<li>We do not take kindly to your sort!</li>
+<li>Keep out of our way or we will make you!</li>
+</ol>
+
+<h2>Option 1 of 3: We wish for nothing but to be friends, [contact_speaker.GetSpeciesNamePlural].</h2>
+
+<p>Button text: We wish for nothing but to be friends, [contact_speaker.GetSpeciesNamePlural]. (key <code>action.1.e</code>)</p>
+
+<p>This button text is used if:</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li>Is Xenophile</li>
+</ul>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><em>(On fail) [object Object],[object Object]</em></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>custom_tooltip_fail = {
+    text = friendship_already_precluded
+    event_target:contact_empire = {
+        NOR = {
+            has_opinion_modifier = {
+                who = root
+                modifier = opinion_caught_hacking
+            }
+            has_opinion_modifier = {
+                who = root
+                modifier = opinion_hostile_first_contact
+            }
+            has_opinion_modifier = {
+                who = root
+                modifier = opinion_hostile_first_contact_vivisection
+            }
+            has_opinion_modifier = {
+                who = root
+                modifier = opinion_hostile_first_contact_hungry
+            }
+        }
+    }
+}</code></pre>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Is not homicidal</li>
+  <li><strong>All of:</strong><ul>
+    <li>Has valid civic: <strong>Determined Exterminator</strong></li>
+    <li><strong>Target "contact empire":</strong><ul>
+      <li>Has authority type <strong>Machine Intelligence</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Not:</strong> Has valid civic: <strong>Inward Perfection</strong></li>
+<li><strong>Not all of these:</strong><ul>
+  <li>Has <strong>Fanatic Spiritualist</strong> ethic</li>
+  <li><strong>Target "contact empire":</strong><ul>
+    <li>Has authority type <strong>Machine Intelligence</strong></li></ul></li></ul></li>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>Not:</strong> Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li><strong>Target "contact empire":</strong><ul>
+    <li>Is the same species as The root scope</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Option Icon Friendly</li>
+  <li>We shall seek friendly relations with the [contact_empire.GetName].</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Not:</strong> Country type is <strong>Fail text</strong></li>
+    <li><strong>Target "contact empire":</strong><ul>
+      <li>Country type is <strong>Unaffected Race</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>The [contact_empire.GetName] care little for our diplomatic maneuvering.</em></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><em>We shall seek friendly relations with the [contact_empire.GetName].</em></li>
+  <li><strong>Target "contact empire":</strong><ul>
+    <li>Apply opinion modifier <em>"opinion_friendly_first_comms_greeting"</em> towards The root scope</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x2)</strong> if Is Xenophile</li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li>Is Xenophobe OR Is a Gestalt Consciousness</li></ul></li>
+<li><strong>More likely (x4)</strong> if<ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>All of:</strong><ul>
+      <li>Is a Machine Empire</li>
+      <li><strong>Target "contact empire":</strong><ul>
+        <li>Is a Machine Empire</li></ul></li></ul></li>
+    <li><strong>All of:</strong><ul>
+      <li>Is a Hive Mind</li>
+      <li><strong>Target "contact empire":</strong><ul>
+        <li>Is a Hive Mind</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Less likely (x0.1)</strong> if First Contact Custom Greeting:</li>
+</ul>
+
+<h2>Option 2 of 3: We do not take kindly to your sort!</h2>
+
+<p>Button text: We do not take kindly to your sort! (key <code>action.1.ac</code>)</p>
+
+<p>This button text is used if:</p>
+
+<ul>
+<li>Is Xenophobe</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Option Icon Isolationist</li>
+  <li>We shall seek to distance ourselves from the [contact_empire.GetName].</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Not:</strong> Country type is <strong>Fail text</strong></li>
+    <li><strong>Target "contact empire":</strong><ul>
+      <li><strong>Not:</strong> Country type is <strong>Fail text</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>The [contact_empire.GetName] care little for our diplomatic maneuvering.</em></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><em>We shall seek to distance ourselves from the [contact_empire.GetName], giving them -33% Spy Network growth on us.</em></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Target "contact empire":</strong><ul>
+      <li><strong>Pick a random spy network:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li><strong>Target:</strong><ul>
+            <li>Is the same as The root scope</li></ul></li></ul></li>
+        <li>Apply modifier <strong>"Watchful Counterespionage"</strong> for 15 years</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x2)</strong> if Is Xenophobe AND Is not Militarist</li>
+<li><strong>More likely (x2)</strong> if Has valid civic: <strong>Inward Perfection</strong></li>
+</ul>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/action.100.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/action.100.part-2.html">2</a> | <a href="https://www.stnewhorizons.org/ai/events/action.100.part-3.html">3</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

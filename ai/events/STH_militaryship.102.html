@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Diplomat Escort - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_militaryship.102.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Diplomat Escort</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_militaryship.102</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.html">Events &gt; STH_militaryship</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.102">https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&amp;selectedEvent=STH_militaryship.102</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_militaryship</code> (faction: generic, category: misc, 92 events)</li>
+<li><strong>Title:</strong> Diplomat Escort (text key <code>STH_militaryship.102.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_military_ship_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Initial talks with [militarymission_escort_country1.GetName] have not gone well, [militarymission_escort_country1.GetRulerName] was not satisfied that our diplomatic team could successfully protect the interests of the their people or provide satisfactory protection for their envoys. They will not be enlisting our help as mediators and escorts and in further bad news this incident has harmed relations between us and our hosts.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"militarymissionLeader1"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Terrible news.</li>
+<li>Ask [militarymissionLeader1.GetName] to salvage something.</li>
+</ol>
+
+<h2>Option 1 of 2: Terrible news.</h2>
+
+<p>Button text key: <code>STH_militaryship.102.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Red Option</li>
+<li><strong>The leader:</strong><ul>
+  <li>+50 Add Experience</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"militarymission_escort_country1"</em> is set</li></ul></li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.103.html">STH_militaryship.103</a></li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_concerned"</em> towards The root scope -&gt; The owner</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.103.html">Diplomat Escort - Failure</a> (<code>STH_militaryship.103</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Ask [militarymissionLeader1.GetName] to salvage something.</h2>
+
+<p>Button text key: <code>STH_militaryship.102.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>The leader:</strong><ul>
+    <li>Is Hero: <strong>yes</strong></li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li><strong>Has Country Resource:</strong><ul>
+      <li>Type: Energy Credits</li>
+      <li>Amount: more than 74</li></ul></li>
+    <li><strong>Has Country Resource:</strong><ul>
+      <li>Type: Influence</li>
+      <li>Amount: more than 14</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Blue Option</li>
+<li><strong>The leader:</strong><ul>
+  <li>+100 Add Experience</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Energy Credits -75, Influence -15</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"militarymission_escort_country1"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.104.html">STH_militaryship.104</a></li></ul></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.105.html">STH_militaryship.105</a> after 2 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.104.html">Diplomat Escort - Failure</a> (<code>STH_militaryship.104</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.105.html"><code>STH_militaryship.105</code></a></li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.103.html">Diplomat Escort - Failure</a> (<code>STH_militaryship.103</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.104.html">Diplomat Escort - Failure</a> (<code>STH_militaryship.104</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.105.html"><code>STH_militaryship.105</code></a> - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 14 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.102.html">Diplomat Escort</a> (<code>STH_militaryship.102</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.102.html">Diplomat Escort</a> (<code>STH_militaryship.102</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.103.html">Diplomat Escort - Failure</a> (<code>STH_militaryship.103</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.104.html">Diplomat Escort - Failure</a> (<code>STH_militaryship.104</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.105.html"><code>STH_militaryship.105</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.106.html">Diplomat Escort - Success</a> (<code>STH_militaryship.106</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.107.html">Diplomat Escort</a> (<code>STH_militaryship.107</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.110.html">Diplomat Escort - Disaster</a> (<code>STH_militaryship.110</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.108.html">Diplomat Escort</a> (<code>STH_militaryship.108</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.109.html">Diplomat Escort</a> (<code>STH_militaryship.109</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.250.html">Diplomatic Convoy under siege</a> (<code>STH_militaryship.250</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.111.html">Diplomat Escort - Disaster</a> (<code>STH_militaryship.111</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.114.html">Diplomat Escort - Success</a> (<code>STH_militaryship.114</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.112.html">Diplomat Escort - Rejected</a> (<code>STH_militaryship.112</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_militaryship.113.html"><code>STH_militaryship.113</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

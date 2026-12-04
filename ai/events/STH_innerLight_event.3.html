@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Inner Light - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Inner Light</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_innerLight_event.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-innerlight-event.html">Events &gt; STH_innerLight_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_innerLight_event&amp;selectedEvent=STH_innerLight_event.3">https://www.stnewhorizons.org/events.html?namespace=STH_innerLight_event&amp;selectedEvent=STH_innerLight_event.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_innerLight_event</code> (faction: generic, category: anomaly, 17 events)</li>
+<li><strong>Title:</strong> Inner Light (text key <code>STH_innerLight_event.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>Root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_innerLight1</code> (<a href="https://www.stnewhorizons.org/pictures/alienProbe.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_innerLight.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [Root.GetFleetName] locks weapons on the probe as the Executive Officer mulls the risk to the [Root.Owner.GetCaptainTitle] of destroying the probe against disabling it.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set ship flag <em>"innerLightFiredProbe"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Full power to weapons.</li>
+<li>Fire to disable.</li>
+</ol>
+
+<h2>Option 1 of 2: Full power to weapons.</h2>
+
+<p>Button text key: <code>STH_innerLight_event.3.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.21.html">STH_innerLight_event.21</a> after 3 days</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.22.html">STH_innerLight_event.22</a> after 3 days</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.23.html">STH_innerLight_event.23</a> after 3 days</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.24.html">STH_innerLight_event.24</a> after 3 days</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.25.html">STH_innerLight_event.25</a> after 3 days</li></ul></li>
+    <li><strong>40:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.26.html">STH_innerLight_event.26</a> after 3 days</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.27.html">STH_innerLight_event.27</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.21.html">Inner Light</a> (<code>STH_innerLight_event.21</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.22.html">Inner Light</a> (<code>STH_innerLight_event.22</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.23.html">Inner Light</a> (<code>STH_innerLight_event.23</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.24.html">Inner Light</a> (<code>STH_innerLight_event.24</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.25.html">Inner Light</a> (<code>STH_innerLight_event.25</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.26.html">Inner Light</a> (<code>STH_innerLight_event.26</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.27.html">Inner Light</a> (<code>STH_innerLight_event.27</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: Fire to disable.</h2>
+
+<p>Button text key: <code>STH_innerLight_event.3.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.21.html">STH_innerLight_event.21</a> after 3 days</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.22.html">STH_innerLight_event.22</a> after 3 days</li></ul></li>
+    <li><strong>40:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.23.html">STH_innerLight_event.23</a> after 3 days</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.24.html">STH_innerLight_event.24</a> after 3 days</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.25.html">STH_innerLight_event.25</a> after 3 days</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.26.html">STH_innerLight_event.26</a> after 3 days</li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.27.html">STH_innerLight_event.27</a> after 3 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.21.html">Inner Light</a> (<code>STH_innerLight_event.21</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.22.html">Inner Light</a> (<code>STH_innerLight_event.22</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.23.html">Inner Light</a> (<code>STH_innerLight_event.23</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.24.html">Inner Light</a> (<code>STH_innerLight_event.24</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.25.html">Inner Light</a> (<code>STH_innerLight_event.25</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.26.html">Inner Light</a> (<code>STH_innerLight_event.26</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.27.html">Inner Light</a> (<code>STH_innerLight_event.27</code>)</li>
+</ul>
+
+<h2>Triggered By (4)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.1.html">Inner Light</a> (<code>STH_innerLight_event.1</code>) - via option 2 "Fire [Root.Owner.GetMainEnergyWeapon]s."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.4.html">Inner Light</a> (<code>STH_innerLight_event.4</code>) - via option 3 "Fire [Root.Owner.GetMainEnergyWeapon]s."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.5.html">Inner Light</a> (<code>STH_innerLight_event.5</code>) - via option 2 "Fire [Root.Owner.GetMainEnergyWeapon]s."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.7.html">Inner Light</a> (<code>STH_innerLight_event.7</code>) - via option 2 "Fire [Root.Owner.GetMainEnergyWeapon]s."</li>
+</ul>
+
+<h2>Triggers (7)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.21.html">Inner Light</a> (<code>STH_innerLight_event.21</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.22.html">Inner Light</a> (<code>STH_innerLight_event.22</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.23.html">Inner Light</a> (<code>STH_innerLight_event.23</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.24.html">Inner Light</a> (<code>STH_innerLight_event.24</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.25.html">Inner Light</a> (<code>STH_innerLight_event.25</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.26.html">Inner Light</a> (<code>STH_innerLight_event.26</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.27.html">Inner Light</a> (<code>STH_innerLight_event.27</code>) - from option 1, option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 16 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.1.html">Inner Light</a> (<code>STH_innerLight_event.1</code>); this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.1.html">Inner Light</a> (<code>STH_innerLight_event.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_innerLight_event.3.html">Inner Light</a> (<code>STH_innerLight_event.3</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>innerLightFiredProbe</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

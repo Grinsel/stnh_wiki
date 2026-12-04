@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Transfer Starbase - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.146.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Transfer Starbase</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_flavour.146</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.html">Events &gt; STH_federation_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.146">https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.146</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_flavour</code> (faction: federation, category: misc, 80 events)</li>
+<li><strong>Title:</strong> Transfer Starbase (text key <code>theFederation.1210.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>federation_council_room</code></li>
+<li><strong>Source file:</strong> <code>STH_federation_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Transferring our primary Starbase to the control of [Root.GetName] is a major step, we place the ability to defend [selected_member_world.capital_scope.GetName] into the direct responsibility of Starfleet, this is a huge risk for us, but we trust Starfleet, please ensure the safety of our citizens. We would also require compensation in order to build a new Shipyard to ensure that we can continue to construct ships.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"situation_federation_membership_starbase_agree_temp"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"selected_member_world"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Transfer Starbase to Starfleet.</li>
+</ol>
+
+<h2>Option 1 of 1: Transfer Starbase to Starfleet.</h2>
+
+<p>Button text key: <code>theFederation.1210.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We are grateful for this boost to our technology, the Federation is truly a generous state.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "selected member world":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = -15</code></li></ul></li>
+    <li>Set country flag <em>"ufp_starfleet_run_starbase"</em></li>
+    <li><strong>Target "selected member world.capital scope":</strong><ul>
+      <li><strong>The star system:</strong><ul>
+        <li><strong>Every Fleet In System:</strong><ul>
+          <li><strong>Where:</strong><ul>
+            <li>Ship size is <strong>Federation Member World Shipyard</strong></li>
+            <li><strong>The owner:</strong><ul>
+              <li>Is the same as The root scope</li></ul></li></ul></li>
+          <li><strong>If the following is true:</strong><ul>
+            <li><strong>Target "selected member world":</strong><ul>
+              <li><strong>For any owned fleet where:</strong><ul>
+                <li>Fleet flag <em>"ufp_member_world_shipyard"</em> is set</li></ul></li></ul></li></ul></li>
+          <li><strong>Then do:</strong><ul>
+            <li>Delete Fleet: This</li></ul></li>
+          <li><strong>Otherwise:</strong><ul>
+            <li>Transfer ownership to: Target "selected member world"</li>
+            <li>Set fleet flag <em>"ufp_member_world_shipyard"</em></li></ul></li></ul></li>
+        <li><strong>Starbase:</strong><ul>
+          <li>Transfer ownership to: Target "united federation of planets"</li></ul></li>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>Target "selected member world":</strong><ul>
+              <li><strong>For any owned fleet where:</strong><ul>
+                <li>Fleet flag <em>"ufp_member_world_shipyard"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li><strong>Create a new fleet:</strong><ul>
+            <li>Name: Federation Member World Shipyard</li>
+            <li><strong>Settings:</strong><ul>
+              <li>Spawn Debris: <strong>no</strong></li>
+              <li>Uses Naval Capacity: <strong>no</strong></li>
+              <li>Can Change Composition: <strong>no</strong></li>
+              <li>Can Change Leader: <strong>no</strong></li></ul></li>
+            <li><strong>Effect:</strong><ul>
+              <li>Transfer ownership to: Target "selected member world"</li>
+              <li><strong>Create Ship Design:</strong><ul>
+                <li>Design: Shipyard</li></ul></li>
+              <li><strong>Create a new ship:</strong><ul>
+                <li>Name: Federation Member World Shipyard</li>
+                <li>Design: Shipyard</li>
+                <li>Prefix: <strong>no</strong></li></ul></li>
+              <li><strong>Set Location:</strong><ul>
+                <li><strong>Target:</strong> event_target:selected_member_world.capital_scope</li>
+                <li>+10 Distance</li></ul></li>
+              <li>Set fleet flag <em>"ufp_member_world_shipyard"</em></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ufp_member_world_shipyard</code>, <code>ufp_starfleet_run_starbase</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ufp_member_world_shipyard</code>, <code>ufp_starfleet_run_starbase</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

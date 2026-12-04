@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Klingon House Politics - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3025.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Klingon House Politics</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_klingon_houses.3025</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.html">Events &gt; STH_klingon_houses</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.3025">https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&amp;selectedEvent=STH_klingon_houses.3025</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_klingon_houses</code> (faction: klingon, category: misc, 88 events)</li>
+<li><strong>Title:</strong> Klingon House Politics (text key <code>STH_klingon_houses.3025.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>kc_alliance_ship_room</code> (<a href="https://www.stnewhorizons.org/pictures/kc_alliance_ship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_klingon_houses.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>For too long [great_house_defender.GetName] have held on to planet [accuser_target_planet.GetName] a world that should be ours by rights. They have squandered the opportunity they have been given and wasted the potential of the world for the Empire.</p>
+
+<p>You must act now and transfer governorship of this world over to our House.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"klingon_empire"</em> is set</li>
+<li><strong>For any subject where:</strong><ul>
+  <li>Is Great House Country: <strong>yes</strong></li>
+  <li>Owned planets: at least 1</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "klingon empire.capital scope":</strong><ul>
+  <li>Remember this as target <em>"klingon_home"</em></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Owned planets: at least 1</li></ul></li>
+  <li>Remember this as target <em>"great_house_defender"</em></li>
+  <li>Set country flag <em>"great_house_defender"</em> (5 days)</li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is a colony</li></ul></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Set planet flag <em>"accuser_target_planet"</em> (10 days)</li></ul></li>
+    <li>Remember this as target <em>"accuser_target_planet"</em></li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+    <li>Remember this as target <em>"offering_fleet"</em></li></ul></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 5</code></li>
+      <li><strong>Opinion Level:</strong><ul>
+        <li>Who: Event Target:Great House Defender</li>
+        <li>Level: at most neutral</li></ul></li></ul></li></ul></li>
+  <li>Remember this as target <em>"great_house_accuser"</em></li>
+  <li>Set country flag <em>"great_house_accuser"</em> (5 days)</li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>You are correct and shall rule this planet.</li>
+<li>We refuse your request.</li>
+<li>Perhaps they should give you something else.</li>
+</ol>
+
+<h2>Option 1 of 3: You are correct and shall rule this planet.</h2>
+
+<p>Button text key: <code>STH_klingon_houses.3025.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"great_house_flavour_cooldown"</em> (900 days)</li>
+<li><strong>Response text:</strong> We will not let you down my Lord.</li>
+<li><em>Log: "[event_target:accuser_target_planet.GetName] transfered to [event_target:great_house_accuser.GetName]"</em></li>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Accuser Target Planet</li></ul></li>
+  <li>Transfer ownership to: Target "great house accuser"</li>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Every Fleet In System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is owned by Target "great house defender"</li>
+        <li>Ship size is <strong>Great House Starbase</strong></li></ul></li>
+      <li>Delete Fleet: This</li></ul></li></ul></li></ul></li>
+<li><strong>Target "great house accuser":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_house_granted_stewardship"</em> towards Target "klingon empire"</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li>
+  <li><strong>Random Agreement:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as Target "klingon empire"</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as Target "great house accuser"</li></ul></li></ul></li>
+    <li>+80 Add Loyalty</li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Is Boss: <strong>no</strong></li></ul></li>
+    <li><strong>Name:</strong><ul>
+      <li>Key: $1$ Shipyard</li>
+      <li>Variable String: \[Great House Accuser.GetName]</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "great house accuser"</li>
+      <li>Set fleet flag <em>"great_house_shipyard"</em></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Shipyard</li>
+        <li>Random Existing Design: Great House Starbase</li>
+        <li>Graphical Culture: Klingon</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:accuser_target_planet</li>
+        <li>+200 Distance</li>
+        <li>Angle:</li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html">STH_klingon_mechanics_new.400</a> after 2 days</li></ul></li>
+<li><strong>Target "great house defender":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_house_promotion_bad"</em> towards Target "klingon empire"</li>
+  <li>Apply opinion modifier <em>"opinion_stole_a_world_from_us"</em> towards Target "great house accuser"</li>
+  <li><strong>Every Relation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Has Relation Flag:</strong><ul>
+        <li>Who: Event Target:Great House Defender</li>
+        <li>Flag: HouseAlliance</li></ul></li></ul></li>
+    <li>Apply opinion modifier <em>"opinion_house_small_ally_insult"</em> towards Target "great house accuser"</li></ul></li>
+  <li><strong>Random Agreement:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as Target "klingon empire"</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as Target "great house accuser"</li></ul></li></ul></li>
+    <li>-80 Add Loyalty</li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Is Boss: <strong>no</strong></li></ul></li>
+    <li><strong>Name:</strong><ul>
+      <li>Key: $1$ Shipyard</li>
+      <li>Variable String: \[Great House Defender.GetName]</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "great house defender"</li>
+      <li>Set fleet flag <em>"great_house_shipyard"</em></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Shipyard</li>
+        <li>Random Existing Design: Great House Starbase</li>
+        <li>Graphical Culture: Klingon</li>
+        <li>Prefix: <strong>no</strong></li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:klingon_home</li>
+        <li>+80 Distance</li>
+        <li>Angle:</li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html">STH_klingon_mechanics_new.400</a> after 2 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"klingon_ruling_house"</em> is set</li>
+    <li>Country flag <em>"great_house_defender"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_flavour_cooldown</code>, <code>great_house_shipyard</code></p>
+
+<h2>Option 2 of 3: We refuse your request.</h2>
+
+<p>Button text key: <code>STH_klingon_houses.3025.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> You may well regret this decision... my lord.</li>
+<li>Set country flag <em>"great_house_flavour_cooldown"</em> (900 days)</li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Country flag <em>"great_house_defender"</em> is set</li></ul></li>
+  <li>Gain Unity -50, Alloys -70</li>
+  <li>Apply opinion modifier <em>"opinion_house_sided_against_us"</em> towards Target "great house accuser"</li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Country flag <em>"great_house_defender"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_house_granted_stewardship"</em> towards Target "klingon empire"</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Remove Opinion Modifier:</strong><ul>
+      <li>Who: Event Target:Klingon Empire</li>
+      <li>Modifier: No Stewardship Options</li></ul></li></ul></li>
+  <li><strong>Random Agreement:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as Target "klingon empire"</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li></ul></li>
+    <li>+60 Add Loyalty</li></ul></li></ul></li>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Great House Country: <strong>yes</strong></li>
+    <li>Country flag <em>"great_house_accuser"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_removed_land"</em> towards Target "klingon empire"</li>
+  <li>Apply opinion modifier <em>"opinion_house_own_a_world_we_want"</em> towards Target "great house defender"</li>
+  <li><strong>Random Agreement:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as Target "klingon empire"</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li></ul></li>
+    <li>-60 Add Loyalty</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_flavour_cooldown</code></p>
+
+<h2>Option 3 of 3: Perhaps they should give you something else.</h2>
+
+<p>Button text key: <code>STH_klingon_houses.3025.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "offering fleet" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"great_house_flavour_cooldown"</em> (900 days)</li>
+<li>Large Fixed Influence Reward: <strong>yes</strong></li>
+<li><strong>Target "offering fleet":</strong><ul>
+  <li>Transfer ownership to: Target "great house accuser"</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>great_house_flavour_cooldown</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"klingon_empire"</em> is set</li></ul></li>
+  <li>Check Empire Planet Numbers: <strong>yes</strong></li>
+  <li><strong>Every Subject:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Great House Country: <strong>yes</strong></li></ul></li>
+    <li>Check House Planet Numbers: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3000.html"><code>STH_klingon_houses.3000</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 46 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.html">High Stewardship within the Empire</a> (<code>STH_klingon_houses.300</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.html"><code>STH_klingon_mechanics_new.400</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3025.html">Klingon House Politics</a> (<code>STH_klingon_houses.3025</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>accuser_target_planet</code>, <code>great_house_accuser</code>, <code>great_house_defender</code>, <code>great_house_flavour_cooldown</code>, <code>great_house_shipyard</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

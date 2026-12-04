@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>32nd Century Starfleet Outpost - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_agency.201.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>32nd Century Starfleet Outpost</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_agency.201</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-agency.html">Events &gt; STH_agency</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_agency&amp;selectedEvent=STH_agency.201">https://www.stnewhorizons.org/events.html?namespace=STH_agency&amp;selectedEvent=STH_agency.201</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_agency</code> (faction: generic, category: misc, 41 events)</li>
+<li><strong>Title:</strong> 32nd Century Starfleet Outpost (text key <code>STH_agency.201.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>futuresf_room</code></li>
+<li><strong>Source file:</strong> <code>STH_agency_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>Greetings [Root.GetLeaderTitle] [Root.GetLeaderName], we are currently recharging the time crystals after bringing the last fleet through to this century, as soon as it is ready we will attempt to bring reinforcements.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"32"</em> is set</li>
+<li><code>_united_federation_of_planets_engaged = true</code></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"32"</em> is set</li>
+  <li><code>_united_federation_of_planets_engaged = true</code></li></ul></li>
+<li>Greetings [Root.GetLeaderTitle] [Root.GetLeaderName], and welcome to a small piece of the 32nd Century. I have loyal officers willing to make the journey back in time to assist us, just give me the word and I will bring them to aid us.</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"32"</em></li>
+<li><code>_united_federation_of_planets_engaged = true</code></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the capital world</li></ul></li>
+  <li>Remember this globally as target <em>"future_capital_fleed_spawn"</em></li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"32"</em> is set</li>
+    <li><code>_united_federation_of_planets = true</code></li></ul></li>
+  <li><strong>Copy Techs From:</strong><ul>
+    <li><strong>Target:</strong> event_target:first_federation</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (8)</h2>
+
+<ol>
+<li>What does this facility do?</li>
+<li>Hero fleets?</li>
+<li>Recruit a small fleet.</li>
+<li>Recruit a medium fleet.</li>
+<li>Recruit a large fleet.</li>
+<li>Recruit 32nd Century Heroes.</li>
+<li>Transfer Fleets.</li>
+<li>Back</li>
+</ol>
+
+<h2>Option 1 of 8: What does this facility do?</h2>
+
+<p>Button text key: <code>STH_agency.201.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Using time crystals we can bring fleets of modified ships from the 32nd Century to aid us against the Invaders.</li>
+<li>Custom Gui: Enclave Curator Option</li>
+</ul>
+
+<h2>Option 2 of 8: Hero fleets?</h2>
+
+<p>Button text key: <code>STH_agency.201.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> I have a number of Admirals who are most loyal to me and prepared to scarfice their lives and careers to help us.</li>
+<li>Custom Gui: Enclave Curator Option</li>
+</ul>
+
+<h2>Option 3 of 8: Recruit a small fleet.</h2>
+
+<p>Button text key: <code>STH_agency.201.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Hidden Trigger:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"32"</em> is set</li>
+    <li><code>C_starfleet_cooldown = true</code></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li>Gain Unity +10, Time Crystal +1, Energy Credits +500</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"32"</em> (180 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.202.html">STH_agency.202</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.202.html">Fleet from the Future</a> (<code>STH_agency.202</code>)</li>
+</ul>
+
+<h2>Option 4 of 8: Recruit a medium fleet.</h2>
+
+<p>Button text key: <code>STH_agency.201.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Hidden Trigger:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"32"</em> is set</li>
+    <li><code>C_starfleet_cooldown = true</code></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li>Gain Unity +15, Time Crystal +1, Energy Credits +750</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"32"</em> (250 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.203.html">STH_agency.203</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.203.html">Fleet from the Future</a> (<code>STH_agency.203</code>)</li>
+</ul>
+
+<h2>Option 5 of 8: Recruit a large fleet.</h2>
+
+<p>Button text key: <code>STH_agency.201.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Hidden Trigger:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"32"</em> is set</li>
+    <li><code>C_starfleet_cooldown = true</code></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li>Gain Unity +20, Time Crystal +1, Energy Credits +1000</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"32"</em> (360 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.204.html">STH_agency.204</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.204.html">Fleet from the Future</a> (<code>STH_agency.204</code>)</li>
+</ul>
+
+<h2>Option 6 of 8: Recruit 32nd Century Heroes.</h2>
+
+<p>Button text key: <code>STH_agency.201.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.205.html">STH_agency.205</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.205.html">Heroes from the Future</a> (<code>STH_agency.205</code>)</li>
+</ul>
+
+<h2>Option 7 of 8: Transfer Fleets.</h2>
+
+<p>Button text key: <code>STH_agency.201.g</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Hidden Trigger:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"32"</em> is set</li>
+    <li><code>_starfleet_fleet_cooldown = true</code></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: Enclave Curator Option</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.220.html">STH_agency.220</a> after 1 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.220.html">Transfer Fleet Command</a> (<code>STH_agency.220</code>)</li>
+</ul>
+
+<h2>Option 8 of 8: Back</h2>
+
+<p>Button text key: <code>BACK</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Remove country flag <em>"naval_science_diplomacy_engaged"</em></li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"32"</em></li>
+  <li><code>_united_federation_of_planets_engaged = true</code></li></ul></li>
+</ul>
+
+<h2>Triggered By (4)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.200.html"><code>STH_agency.200</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.205.html">Heroes from the Future</a> (<code>STH_agency.205</code>) - via option 8 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.220.html">Transfer Fleet Command</a> (<code>STH_agency.220</code>) - via option 5 "Back."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>) - via option 16 "32nd Century Starfleet."</li>
+</ul>
+
+<h2>Triggers (5)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.202.html">Fleet from the Future</a> (<code>STH_agency.202</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.203.html">Fleet from the Future</a> (<code>STH_agency.203</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.204.html">Fleet from the Future</a> (<code>STH_agency.204</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.205.html">Heroes from the Future</a> (<code>STH_agency.205</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.220.html">Transfer Fleet Command</a> (<code>STH_agency.220</code>) - from option 7</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 9.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.201.html">32nd Century Starfleet Outpost</a> (<code>STH_agency.201</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

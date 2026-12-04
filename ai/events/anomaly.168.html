@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Old Gods: Revelation - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.168.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Old Gods: Revelation</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.168</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.168">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.168</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Old Gods: Revelation (text key <code>anomaly.168.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_metropolis</code> (<a href="https://www.stnewhorizons.org/pictures/metropolis.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_3.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The complete doctrine of the gods - for that is how we believe the recovered texts should be regarded - is as revelatory to us as it is devastating to the fantasies upon which our ancient religions were founded.</p>
+
+<p>When placed within a [Root.GetSpeciesAdj]-centered context, these texts make it clear that we were meant for greatness, guided by the strong hand of a religious leader. We are destined for godhood, but our past is littered with unfulfilled prophecies and sin born of ignorance. Redemption is ephemeral.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"completed_old_gods"</em></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Suppress the findings.</li>
+<li>We can monetize this.</li>
+<li>But what can we learn from this?</li>
+<li>We walk in the footsteps of the Divine!</li>
+</ol>
+
+<h2>Option 1 of 4: Suppress the findings.</h2>
+
+<p>Button text key: <code>anomaly.168.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Knowledge is power. Secret knowledge is secret power.</em> (key <code>anomaly.168.a.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>End event chain: <em>"old_gods_chain"</em></li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Influence</li>
+  <li><code>value = 12</code></li>
+  <li><code>min = 80</code></li>
+  <li><code>max = 175</code></li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: We can monetize this.</h2>
+
+<p>Button text key: <code>anomaly.168.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li><code>value = 18</code></li>
+  <li><code>min = 250</code></li>
+  <li><code>max = 5000</code></li></ul></li>
+<li>End event chain: <em>"old_gods_chain"</em></li>
+</ul>
+
+<h2>Option 3 of 4: But what can we learn from this?</h2>
+
+<p>Button text key: <code>anomaly.168.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Society Research</li>
+  <li><code>value = 24</code></li>
+  <li><code>min = 500</code></li>
+  <li><code>max = 1000000</code></li></ul></li>
+<li>End event chain: <em>"old_gods_chain"</em></li>
+</ul>
+
+<h2>Option 4 of 4: We walk in the footsteps of the Divine!</h2>
+
+<p>Button text key: <code>anomaly.168.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Has <strong>Fanatic Spiritualist</strong> ethic</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Unity</li>
+    <li><code>value = 18</code></li>
+    <li><code>min = 250</code></li>
+    <li><code>max = 1500</code></li></ul></li>
+  <li>Shift Ethic: Spiritualist</li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li><strong>Repeat while:</strong><ul>
+      <li><code>count = 3</code></li>
+      <li><strong>Weighted Random Owned Pop Group:</strong><ul>
+        <li><strong>Where:</strong><ul>
+          <li>Is the same species as The owner -&gt; The species</li>
+          <li>Has Any Ethic: <strong>yes</strong></li>
+          <li><strong>Not:</strong> Has <strong>Spiritualist</strong> ethic</li></ul></li>
+        <li><strong>Pop Group Transfer Ethic:</strong><ul>
+          <li>$CURRENT$: This</li>
+          <li>ETHOS: Spiritualist</li>
+          <li>+100 Amount</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Unity</li>
+    <li><code>value = 24</code></li>
+    <li><code>min = 350</code></li>
+    <li><code>max = 2000</code></li></ul></li></ul></li>
+<li>End event chain: <em>"old_gods_chain"</em></li>
+</ul>
+
+<h2>Triggered By (3)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.165.html">Old Gods: Shrine to the Benefactress</a> (<code>anomaly.165</code>) - via option 1 "Fascinating."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.166.html">Old Gods: Shrine to the Undaunted</a> (<code>anomaly.166</code>) - via option 1 "Fascinating."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.167.html">Old Gods: Shrine to the Percipient</a> (<code>anomaly.167</code>) - via option 1 "Fascinating."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/anomaly.165.html">Old Gods: Shrine to the Benefactress</a> (<code>anomaly.165</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/anomaly.165.html">Old Gods: Shrine to the Benefactress</a> (<code>anomaly.165</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.168.html">Old Gods: Revelation</a> (<code>anomaly.168</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.166.html">Old Gods: Shrine to the Undaunted</a> (<code>anomaly.166</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.167.html">Old Gods: Shrine to the Percipient</a> (<code>anomaly.167</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>completed_old_gods</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

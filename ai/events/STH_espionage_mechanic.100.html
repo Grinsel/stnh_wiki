@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Undine Infiltration - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Undine Infiltration</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_espionage_mechanic.100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.html">Events &gt; STH_espionage_mechanic</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&amp;selectedEvent=STH_espionage_mechanic.100">https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&amp;selectedEvent=STH_espionage_mechanic.100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_espionage_mechanic</code> (faction: generic, category: misc, 61 events)</li>
+<li><strong>Title:</strong> Undine Infiltration (text key <code>STH_espionage_mechanic.100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineThreat</code> (<a href="https://www.stnewhorizons.org/pictures/undineThreat.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_espionage_mechanic.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our specially bread infiltration warriors, often referred to as the Caretakers, have trained for many years to alter their biology to take on the appearance of another species. These agents can then infiltrate and sow disruption. New operations can be setup via the Espionage Screen. From here we can manage our warriors in the field.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Undine Empire: <strong>yes</strong></li>
+<li><strong>Not:</strong> Has policy: <em>"twoyearly_OFF"</em></li>
+<li>Known empires: more than 2</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"recent_espionage_mechanic"</em> (600 days)</li>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"countryRuler"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Send a leader to become an asset.</li>
+<li>Recall an Infiltrator from action.</li>
+<li>End committee session.</li>
+</ol>
+
+<h2>Option 1 of 3: Send a leader to become an asset.</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.100.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Stnh Commander: OR Leader Class: Scientist</li></ul></li>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>Pick a random spy network:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as The root scope</li></ul></li></ul></li>
+  <li><strong>Create espionage asset:</strong><ul>
+    <li>Type: Undine Infiltrator</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Recall an Infiltrator from action.</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.100.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"undine_infiltrator_for:@Root"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>For any owned leader where:</strong><ul>
+    <li>Leader flag <em>"undine_infiltrator_for:@Root"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.html">STH_espionage_mechanic.150</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.150</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: End committee session.</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.2.f</code></p>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_five_year_pulse_country</code></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.150</code>) - via option 6 "Back."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.150</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.100</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.100</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.html">Undine Infiltration</a> (<code>STH_espionage_mechanic.150</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.html">Infiltrator Missing in Action</a> (<code>STH_espionage_mechanic.151</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.html">Infiltrator Recovered</a> (<code>STH_espionage_mechanic.152</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_espionage_mechanic</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

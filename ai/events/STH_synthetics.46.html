@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fenris Rangers to the rescue - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.46.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fenris Rangers to the rescue</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.46</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.46">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.46</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> Fenris Rangers to the rescue (text key <code>STH_synthetics.46.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_freecloudBattle</code> (<a href="https://www.stnewhorizons.org/pictures/freecloudBattle.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Sir! We are picking up new contacts entering the system! The Fenris Rangers have arrived to offer support and help defend the Coppelius Council, lead by [synthetics_fenris_exile.GetName].</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"synthetic_revolution_country"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"fenris_leader_seven"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Seven Of Nine</li>
+    <li>Gender: Female</li>
+    <li>+35 Set Age</li>
+    <li>+3 Skill</li>
+    <li>Custom Description: As a young girl Annika Hanson was captured and assimilated by the Borg, following her liberation she has become a strong-willed and brilliant individual.</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Ex-Borg</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set leader flag <em>"sevenofnine"</em></li>
+      <li>Change Leader Portrait: CharSevenofNine 03</li>
+      <li>Change Background Job: Ex Borg</li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"synthetics_fenris_exile"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"fenris_leader_hugh"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Hugh</li>
+    <li>Gender: Male</li>
+    <li>+40 Set Age</li>
+    <li>+3 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Ex-Borg</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set leader flag <em>"hughBorg"</em></li>
+      <li>Change Leader Portrait: HughBorg</li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"synthetics_fenris_exile"</em></li></ul></li></ul></li>
+<li>Spawn Hero Ship Fenris Ranger: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"freecloudBattle_fenris"</em></li>
+  <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+<li>Spawn Hero Ship Fenris Ranger: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"freecloudBattle_fenris"</em></li>
+  <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+<li>Spawn Hero Ship Fenris Ranger: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"freecloudBattle_fenris"</em></li>
+  <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+<li>Spawn Hero Ship Fenris Ranger: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"freecloudBattle_fenris"</em></li>
+  <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+<li>Spawn Hero Ship Fenris Ranger: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"freecloudBattle_fenris"</em></li>
+  <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+<li>Spawn Hero Ship Fenris Ranger: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"freecloudBattle_fenris"</em></li>
+  <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+<li>Spawn Hero Ship Fenris Ranger: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"freecloudBattle_fenris"</em></li>
+  <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+<li>Spawn Hero Ship Fenris Ranger: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"freecloudBattle_fenris"</em></li>
+  <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+<li>Spawn Hero Ship Fenris Ranger: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"freecloudBattle_fenris"</em></li>
+  <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+<li>Spawn Hero Ship Fenris Ranger: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"freecloudBattle_fenris"</em></li>
+  <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+<li>Spawn Hero Ship Fenris Ranger: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"freecloudBattle_fenris"</em></li>
+  <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+<li>Spawn Hero Ship Fenris Ranger: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"freecloudBattle_fenris"</em></li>
+  <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+<li>Spawn Hero Ship Fenris Ranger: <strong>yes</strong></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Assign leader: Target "synthetics fenris exile"</li>
+  <li>Set fleet flag <em>"freecloudBattle_fenris"</em></li>
+  <li>Set Location: Event Target:Coppelius Planet</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>STH_synthetics.46.a</code></p>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.39.html">Et in Arcadia Ego</a> (<code>STH_synthetics.39</code>) - via option 5 "We will not turn away from you.", option 6 "Once the Zhat Vash are handled, we will return to address those threats."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.40.html">Et in Arcadia Ego</a> (<code>STH_synthetics.40</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>); this event is at depth 13.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.136.html">Romulan star goes Supernova</a> (<code>STH_admonition.136</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.122.html">Romulan Sun Supernova</a> (<code>STH_admonition.122</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.124</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.125.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.125</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.126.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.126</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.1.html"><code>STH_synthetics.1</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.3.html">A mysterious contact</a> (<code>STH_synthetics.3</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.34.html">Broken Pieces</a> (<code>STH_synthetics.34</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.35.html">Broken Pieces</a> (<code>STH_synthetics.35</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.36.html">Broken Pieces</a> (<code>STH_synthetics.36</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.37.html">Et in Arcadia Ego</a> (<code>STH_synthetics.37</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.40.html">Et in Arcadia Ego</a> (<code>STH_synthetics.40</code>)</li>
+<li>depth 13: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.46.html">Fenris Rangers to the rescue</a> (<code>STH_synthetics.46</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>freecloudBattle_fenris</code>, <code>hughBorg</code>, <code>sevenofnine</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

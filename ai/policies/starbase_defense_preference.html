@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Starbase Defense Preference - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/starbase_defense_preference.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Starbase Defense Preference</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>starbase_defense_preference</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=starbase_defense_preference">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=starbase_defense_preference</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 3</li>
+<li><strong>File:</strong> <code>06_policies_fleets_and_starbases.txt</code></li>
+<li><strong>Name key:</strong> <code>policy_starbase_defense_preference</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Direct station designs toward a preferred defense category. Changing policies in this category will force an update of all auto-designed ships and starbases.</p>
+
+<p>(Text from localisation key <code>policy_starbase_defense_preference_desc</code>; the interactive page looks up <code>starbase_defense_preference_desc</code> and shows no description for this entry.)</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li>Country type is <strong>Fail text</strong></li>
+<li>Is player-controlled</li>
+<li>Is Nomadic: <strong>no</strong></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: Shield Priority</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>starbase_shields_preference</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Automated station designs will prioritize shield generators. Note: Stations in systems with Shield Nullification will avoid equipping shields.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Shield Priority</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x10)</strong> if Country flag <em>"preferred_starbase_defense_shields"</em> is set</li>
+</ul>
+
+<h3>Option 2: Balanced Defenses</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>starbase_balanced_defenses</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Automated station designs will keep an even mix of shields and armor. Note: Stations in systems with Shield Nullification will avoid equipping shields.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Balanced Defenses</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+</ul>
+
+<h3>Option 3: Armor Priority</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>starbase_armor_preference</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Automated station designs will prioritize armor plating.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Armor Priority</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x10)</strong> if Country flag <em>"preferred_starbase_defense_armor"</em> is set</li>
+</ul>
+
+<h2>Set flags</h2>
+
+<ul>
+<li>preferred_starbase_defense_armor</li>
+<li>preferred_starbase_defense_shields</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

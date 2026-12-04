@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>It's a trap! - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.4.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>It's a trap!</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gomtuu.4</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.html">Events &gt; STH_gomtuu</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&amp;selectedEvent=STH_gomtuu.4">https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&amp;selectedEvent=STH_gomtuu.4</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gomtuu</code> (faction: generic, category: misc, 34 events)</li>
+<li><strong>Title:</strong> It's a trap! (text key <code>STH_gomtuu.4.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_space_debris</code> (<a href="https://www.stnewhorizons.org/pictures/space_debris.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_gomtuu_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As we start our investigations, it is clear that a trap has been set and we have fallen into it. As predicted we are not the only ships tracking the Tin Man.</p>
+
+<p>Pirates are on a direct course with our fleet and appear intent on a fight. If we are to track down this mysterious entity, we will need to defeat these pirates first.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"sth_gomtuu_ambush"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li>
+  <li><strong>Owner Species:</strong><ul>
+    <li>Remember this as target <em>"nausicaanGomtuuPirates"</em></li></ul></li></ul></li>
+<li><strong>Create a new species:</strong><ul>
+  <li>Name: NAME Pirates</li>
+  <li>Class: Humanoid</li>
+  <li>Portrait:</li>
+  <li>Traits:</li>
+  <li>Namelist: PRT1</li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: NAME Pirates</li>
+  <li>Type: Pirate</li>
+  <li>Species: Event Target:NausicaanGomtuuPirates</li>
+  <li>Name List: MAM2</li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: 00 Solid.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>black</li>
+      <li>black</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Set country flag <em>"sth_event_country"</em></li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Remember this globally as target <em>"Gomtuu_nau_pirates"</em></li></ul></li>
+<li><strong>Target "Gomtuu nau pirates":</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:NausicaanGomtuuPirates</li>
+    <li>Name:</li>
+    <li>+2 Skill</li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Remember this globally as target <em>"gomtuu_pirate_leader"</em></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Establish Communications No Message: Root.Owner</li>
+  <li>Remember this globally as target <em>"gomtuuPirates"</em></li>
+  <li>Set country flag <em>"gomtuu_pirate_country"</em></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>yes</strong></li>
+      <li>Is Boss: <strong>yes</strong></li></ul></li>
+    <li>Name: NAME Pirates</li>
+    <li><strong>Effect:</strong><ul>
+      <li>+100 Set Aggro Range</li>
+      <li>Set Fleet Stance: Passive</li>
+      <li>Set Aggro Range Measure From: Self</li>
+      <li>Assign leader: Target "gomtuu pirate leader"</li>
+      <li>Transfer ownership to: PREV</li>
+      <li>Set fleet flag <em>"gomtuu_pirate_attack_fleet"</em></li>
+      <li>Remember this as target <em>"gomtuu_pirate_attack_fleet"</em></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: NAME Reaver</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: NAME Reaver</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: NAME Reaver</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: NAME Reaver</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: NAME Reaver</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:sth_gomtuuDerelictLocation</li>
+        <li>+10 Distance</li>
+        <li>+1 Angle</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Set Relation Flag:</strong><ul>
+  <li>Who: Root</li>
+  <li>Flag: Gomtuu Pirate Enemy</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Red Alert.</li>
+</ol>
+
+<h2>Option 1 of 1: Red Alert.</h2>
+
+<p>Button text key: <code>STH_gomtuu.4.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Gain Minerals +200, Alloys +200</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.5.html">STH_gomtuu.5</a> after 60 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.5.html">A Vital Clue Found</a> (<code>STH_gomtuu.5</code>)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.5.html">A Vital Clue Found</a> (<code>STH_gomtuu.5</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.4.html">It's a trap!</a> (<code>STH_gomtuu.4</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.4.html">It's a trap!</a> (<code>STH_gomtuu.4</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gomtuu.5.html">A Vital Clue Found</a> (<code>STH_gomtuu.5</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>gomtuu_pirate_attack_fleet</code>, <code>gomtuu_pirate_country</code>, <code>sth_event_country</code>, <code>sth_gomtuu_ambush</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Invasion Imminent - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.117.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Invasion Imminent</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.117</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.117">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.117</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> Invasion Imminent (text key <code>STH_borg_story.117.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgTMPEra</code> (<a href="https://www.stnewhorizons.org/pictures/borgTMPEra.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Cube 100359 reports that it has completed its analysis of [borg_target_invasion.owner_species.GetName] defenses and has engaged invasion protocols. It is now proceeding on a direct course towards [borg_planet_target.GetName] and will breach the planet's innermost defense perimeter at [borg_target_invasion_destination.solar_system.GetName] in 25 to 75 solar cycles.</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Our deep space sensor array has picked up an inbound subspace signal that could only belong to large vessel traveling at transwarp speed. There is only one species who could generate such a mode of transport... the Borg.</p>
+
+<p>Our scientists predict that a single Assimilation Cube is on a direct course for [borg_planet_target.GetName], and should reach our last defense perimeter very soon. We should recall all available ships to our capital and prepare to repel the attack.</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Our deep space sensor array has picked up a subspace signal inside [borg_target_invasion.GetName] space that could only belong to large vessel traveling at transwarp speed. There is only one species who could generate such a mode of transport... the Borg.</p>
+
+<p>Our scientists predict that a single Assimilation Cube is on a direct course for the [borg_target_invasion.GetName] Capital, [borg_planet_target.GetName]. It will likely breach their defensive line very shortly.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.53.html">STH_borg_story.53</a> after 25 days (random delay up to 50 days)</li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Resistance is futile.</li>
+<li>The line must be drawn here.</li>
+<li>Unfortunate.</li>
+</ol>
+
+<h2>Option 1 of 3: Resistance is futile.</h2>
+
+<p>Button text key: <code>STH_borg_story.117.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"the_borg_collective"</em> is set</li>
+</ul>
+
+<h2>Option 2 of 3: The line must be drawn here.</h2>
+
+<p>Button text key: <code>STH_borg_story.117.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is the same as Target "borg target invasion"</li>
+</ul>
+
+<h2>Option 3 of 3: Unfortunate.</h2>
+
+<p>Button text key: <code>STH_borg_story.117.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Neighbor Of: Event Target:Borg Target Invasion</li>
+<li><strong>Not:</strong> Country flag <em>"the_borg_collective"</em> is set</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.56.html">Assimilation Cube Ready</a> (<code>STH_borg_story.56</code>) - via option 1 "Return to primary operations."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.121.html">Cube Confrontation</a> (<code>STH_borg_story.121</code>) - via option 1 "What could they want with our people?"</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.53.html">[borg_target_invasion.GetName] Defense Perimeter Breached</a> (<code>STH_borg_story.53</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 24 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1022.html"><code>STH_borg.1022</code></a>; this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1022.html"><code>STH_borg.1022</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1023.html"><code>STH_borg.1023</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.50.html">Assimilation Target Identified</a> (<code>STH_borg_story.50</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.51.html"><code>STH_borg_story.51</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.52.html">Construct Assimilation Cube</a> (<code>STH_borg_story.52</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.56.html">Assimilation Cube Ready</a> (<code>STH_borg_story.56</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.117.html">Invasion Imminent</a> (<code>STH_borg_story.117</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

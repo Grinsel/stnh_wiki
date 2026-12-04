@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Defector wishes to talk to us - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_war.46.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Defector wishes to talk to us</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_war.46</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-war.html">Events &gt; STH_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_war&amp;selectedEvent=STH_war.46">https://www.stnewhorizons.org/events.html?namespace=STH_war&amp;selectedEvent=STH_war.46</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_war</code> (faction: generic, category: war, 79 events)</li>
+<li><strong>Title:</strong> Defector wishes to talk to us (text key <code>STH_war.46.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>medical_room</code> (<a href="https://www.stnewhorizons.org/pictures/medical_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings [Root.GetRulerTitle] [Root.GetRulerName], I humbly thank you for the rescue and extracting me. This war has gone on for too long and innocent lives are being put at risk, my work is being used to prolong the war effort and I cannot see my life's work used in this manner. Thank you for the assist.</p>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Why have you chosen now to defect?</li>
+<li>How can you help us?</li>
+<li>Please join our science team.</li>
+<li>The intel you provide will aid us.</li>
+</ol>
+
+<h2>Option 1 of 4: Why have you chosen now to defect?</h2>
+
+<p>Button text key: <code>STH_war.46.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I can no longer stand by and allow my research be used by my former government, it was designed to help people, but in the hands of the military it will only prolong the war.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 4: How can you help us?</h2>
+
+<p>Button text key: <code>STH_war.46.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Despite my defection I am a loyal to my people, and will not see them hurt. I can provide intel and research or I will join your science roster, However I will not take up arms against my own people.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 4: Please join our science team.</h2>
+
+<p>Button text key: <code>STH_war.46.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"sth_war_defector_join"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.48.html">STH_war.48</a> after 3 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.48.html">Defector operation successfully completed</a> (<code>STH_war.48</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_war_defector_join</code></p>
+
+<h2>Option 4 of 4: The intel you provide will aid us.</h2>
+
+<p>Button text key: <code>STH_war.46.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"sth_war_defector_intel"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.49.html">STH_war.49</a> after 3 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.49.html">Defector operation successfully completed</a> (<code>STH_war.49</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_war_defector_intel</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.44.html">Defector successfully retrieved</a> (<code>STH_war.44</code>) - via option 1 "Let's speak with him."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.48.html">Defector operation successfully completed</a> (<code>STH_war.48</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.49.html">Defector operation successfully completed</a> (<code>STH_war.49</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 11 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_war.44.html">Defector successfully retrieved</a> (<code>STH_war.44</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_war.44.html">Defector successfully retrieved</a> (<code>STH_war.44</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war.46.html">Defector wishes to talk to us</a> (<code>STH_war.46</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_war.48.html">Defector operation successfully completed</a> (<code>STH_war.48</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_war.49.html">Defector operation successfully completed</a> (<code>STH_war.49</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_war.54.html">Mission Complete</a> (<code>STH_war.54</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_war.47.html">Defector wishes to talk to us</a> (<code>STH_war.47</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_war.45.html">Defector successfully retrieved</a> (<code>STH_war.45</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_war.50.html">We have been betrayed!</a> (<code>STH_war.50</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_war.51.html">The ship has been sabotaged</a> (<code>STH_war.51</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_war.52.html">We have been betrayed!</a> (<code>STH_war.52</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_war.53.html">We have been betrayed!</a> (<code>STH_war.53</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_war_defector_intel</code>, <code>sth_war_defector_join</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

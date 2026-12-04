@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Great Pyramid - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1155.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Great Pyramid</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl_espionage.1155</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl-espionage.html">Events &gt; preftl_espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&amp;selectedEvent=preftl_espionage.1155">https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&amp;selectedEvent=preftl_espionage.1155</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl_espionage</code> (faction: generic, category: misc, 21 events)</li>
+<li><strong>Title:</strong> The Great Pyramid (text key <code>observation.3135.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:great_pyramid_planet</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_enlightenment_failure</code> (<a href="https://www.stnewhorizons.org/pictures/enlightenment_failure.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_espionage_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Depending on:</strong><ul>
+  <li>Trigger: Has Country Flag</li>
+  <li><strong>Great Pyramid Covert:</strong><ul>
+    <li>An anonymous report has emerged which casts a sorry light on our covert infiltration of [great_pyramid_planet.GetName]. Rather than conducting themselves discreetly, some of the science team has instead embarked upon a flagrant and disruptive personal project.</li></ul></li>
+  <li><strong>Great Pyramid Aggressive:</strong><ul>
+    <li>The science team poised in orbit of [great_pyramid_planet.GetName] had not reported any major findings lately... That is, until a clearly intoxicated observer sent a priority update to headquarters. According to this report: some time ago, a team descended to the [great_pyramid_planet.GetPlanetHabitat]'s surface intent on convincing the locals to worship their project lead as a kind of deity. Not only did they succeed, but the locals have since constructed a holy monument in dedication to this scientist. This vast, pyramidal structure now proudly attracts devoted pilgrims with splendid offerings from far and wide.</li></ul></li>
+  <li><strong>Great Pyramid Enlighten:</strong><ul>
+    <li>An anonymous whistle-blower is concerned about our influence on [great_pyramid_planet.GetName]. It seems the team tasked with enlightening the inhabitants of this [great_pyramid_planet.GetPlanetHabitat] has taken it upon themselves to 'toy with the locals'. According to this report: some time ago, a team descended to the [great_pyramid_planet.GetPlanetHabitat]'s surface intent on convincing the locals to worship their project lead as a kind of deity. Not only did they succeed, but the locals have since constructed a holy monument in dedication to this scientist. This vast, pyramidal structure now proudly attracts devoted pilgrims with splendid offerings from far and wide.</li></ul></li>
+  <li><strong>Great Pyramid Passive:</strong><ul>
+    <li>The science team observing [great_pyramid_planet.GetName] had not reported anything substantial in a while... That is, until a young scientist stationed on the orbital facility filed a formal allegation of gross misconduct. According to this report: some time ago, a team descended to the [great_pyramid_planet.GetPlanetHabitat]'s surface intent on convincing the locals to worship their project lead as a kind of deity. Not only did they succeed, but the locals have since constructed a holy monument in dedication to this scientist. This vast, pyramidal structure now proudly attracts devoted pilgrims with splendid offerings from far and wide.</li></ul></li>
+  <li><strong>Fail text:</strong><ul>
+    <li>The science team observing [great_pyramid_planet.GetName] had not reported anything substantial in a while... That is, until a young scientist stationed on the orbital facility filed a formal allegation of gross misconduct. According to this report: some time ago, a team descended to the [great_pyramid_planet.GetPlanetHabitat]'s surface intent on convincing the locals to worship their project lead as a kind of deity. Not only did they succeed, but the locals have since constructed a holy monument in dedication to this scientist. This vast, pyramidal structure now proudly attracts devoted pilgrims with splendid offerings from far and wide.</li></ul></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "great pyramid spynetwork" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has policy: <em>"interference_subtle"</em> OR Has policy: <em>"interference_active"</em></li>
+  <li><strong>Target "great pyramid spynetwork":</strong><ul>
+    <li>Is Running Espionage Operation: <strong>yes</strong></li>
+    <li><strong>Any Espionage Operation:</strong><ul>
+      <li>Has Espionage Type: Infiltrate Government OR Has Espionage Type: Indoctrinate Society</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"great_pyramid_covert"</em></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Has policy: <em>"interference_subtle"</em> OR Has policy: <em>"interference_active"</em></li>
+  <li><strong>Target "great pyramid spynetwork":</strong><ul>
+    <li>Is Running Espionage Operation: <strong>yes</strong></li>
+    <li><strong>Any Espionage Operation:</strong><ul>
+      <li>Has Espionage Type: Plant Advanced Knowledge</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"great_pyramid_enlighten"</em></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Has policy: <em>"interference_aggressive"</em></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"great_pyramid_aggressive"</em></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Set country flag <em>"great_pyramid_passive"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>That's certainly one way to make history!</li>
+<li>Erase all our traces and keep working.</li>
+<li>Let us hope they forget all about it?</li>
+</ol>
+
+<h2>Option 1 of 3: That's certainly one way to make history!</h2>
+
+<p>Button text key: <code>observation.3135.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>The civilization on [great_pyramid_planet.GetName] is pushed into the next age.</em> (key <code>observation.3135.b.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li><strong>Target "great pyramid country":</strong><ul>
+          <li>Is Materialist</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.html">preftl_espionage.1160</a> after 60 days</li></ul></li>
+    <li><strong>50:</strong></li></ul></li>
+  <li><strong>Target "great pyramid country":</strong><ul>
+    <li>Advance Pre Ftl Tech: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.html">The Great Pyramid</a> (<code>preftl_espionage.1160</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Erase all our traces and keep working.</h2>
+
+<p>Button text key: <code>observation.3135.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has policy: <em>"first_contact_attack_allowed"</em> OR Is not Pacifist</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "great pyramid spynetwork":</strong><ul>
+  <li>-5 Add Spy Network Level</li></ul></li>
+<li><strong>Target "great pyramid planet":</strong><ul>
+  <li>Demolish: <strong>Great Pyramid</strong></li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Let us hope they forget all about it?</h2>
+
+<p>Button text key: <code>observation.3135.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>Not:</strong> Has policy: <em>"first_contact_attack_allowed"</em></li>
+  <li>Is Pacifist</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.5</code></li>
+        <li><strong>Target "great pyramid country":</strong><ul>
+          <li>Is Materialist</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.html">preftl_espionage.1160</a> after 90 days</li></ul></li>
+    <li><strong>40:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li><strong>Target "great pyramid country":</strong><ul>
+          <li>Is Materialist</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1165.html">preftl_espionage.1165</a> after 90 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.html">The Great Pyramid</a> (<code>preftl_espionage.1160</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1165.html">The Great Pyramid</a> (<code>preftl_espionage.1165</code>)</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Remove country flag <em>"great_pyramid_covert"</em></li>
+<li>Remove country flag <em>"great_pyramid_aggressive"</em></li>
+<li>Remove country flag <em>"great_pyramid_enlighten"</em></li>
+<li>Remove country flag <em>"great_pyramid_passive"</em></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1150.html"><code>preftl_espionage.1150</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.html">The Great Pyramid</a> (<code>preftl_espionage.1160</code>) - from option 1, option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1165.html">The Great Pyramid</a> (<code>preftl_espionage.1165</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1150.html"><code>preftl_espionage.1150</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1150.html"><code>preftl_espionage.1150</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1155.html">The Great Pyramid</a> (<code>preftl_espionage.1155</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.html">The Great Pyramid</a> (<code>preftl_espionage.1160</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1165.html">The Great Pyramid</a> (<code>preftl_espionage.1165</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>great_pyramid_aggressive</code>, <code>great_pyramid_covert</code>, <code>great_pyramid_enlighten</code>, <code>great_pyramid_passive</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Shattered Mirror - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.39.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Shattered Mirror</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_tng_event.39</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-tng-event.html">Events &gt; STH_MirrorUniverse_tng_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&amp;selectedEvent=STH_MirrorUniverse_tng_event.39">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&amp;selectedEvent=STH_MirrorUniverse_tng_event.39</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_tng_event</code> (faction: mirror, category: misc, 44 events)</li>
+<li><strong>Title:</strong> Shattered Mirror (text key <code>STH_MirrorUniverse_tng_event.39.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_defiantAttack</code> (<a href="https://www.stnewhorizons.org/pictures/defiantAttack.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_tng_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>As [terran_crossover_incursion_leader.GetName] approaches the facility, a sprawling orbital complex over the planet Mars. The prime Universe contact provides several security codes that bypass the station security leading us through to a terminal overlooking a drydock.</p>
+
+<p>In that drydock hangs a small, but powerful looking ship, the file we download is stamped with a logo, with the phrase 'Assimilate this' branded across it.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"terran_crossover_defiant"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>As [terran_crossover_incursion_leader.GetName] approaches the facility, a sprawling orbital complex over the planet Mars. The prime Universe contact provides several security codes that bypass the station security leading us through to a terminal overlooking a drydock.</p>
+
+<p>The ship inside appears to be a slick black stealth vessel, bristling with weapons, a perfect addition to our fleet.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"terran_crossover_deimos"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>As [terran_crossover_incursion_leader.GetName] approaches the facility, a sprawling orbital complex in a system named Antares. The prime Universe contact provides several security codes that bypass the station security leading us through to a terminal for downloading the schematics.</p>
+
+<p>The document contains the build instructions for a new class of ship and several mentions of the integration of the 'Rutherford' code.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"terran_crossover_texas"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Is Star: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Remember this globally as target <em>"terran_crossover_location"</em></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set Carrier Flag: Terran Crossover Location</li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Obtain the schematics.</li>
+</ol>
+
+<h2>Option 1 of 1: Obtain the schematics.</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_tng_event.39.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>50:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.40.html">STH_MirrorUniverse_tng_event.40</a> after 1 days</li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.41.html">STH_MirrorUniverse_tng_event.41</a> after 1 days</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.42.html">STH_MirrorUniverse_tng_event.42</a> after 1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.40.html">Shattered Mirror</a> (<code>STH_MirrorUniverse_tng_event.40</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.41.html">Ships follow us through the portal</a> (<code>STH_MirrorUniverse_tng_event.41</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.42.html">Ambush</a> (<code>STH_MirrorUniverse_tng_event.42</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.html"><code>STH_MirrorUniverse_tng_event.36</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.40.html">Shattered Mirror</a> (<code>STH_MirrorUniverse_tng_event.40</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.41.html">Ships follow us through the portal</a> (<code>STH_MirrorUniverse_tng_event.41</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.42.html">Ambush</a> (<code>STH_MirrorUniverse_tng_event.42</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.html"><code>STH_MirrorUniverse_tng_event.36</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.html"><code>STH_MirrorUniverse_tng_event.36</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.39.html">Shattered Mirror</a> (<code>STH_MirrorUniverse_tng_event.39</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

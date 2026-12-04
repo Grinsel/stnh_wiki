@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ferengi Pirates Sighted near Borg Cube - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.60.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ferengi Pirates Sighted near Borg Cube</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.60</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.60">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.60</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Ferengi Pirates Sighted near Borg Cube (text key <code>STH_admonition.60.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ferengi_ship</code> (<a href="https://www.stnewhorizons.org/pictures/ferengi_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our sensors in the Terix System have detected a fleet of Ferengi pirates on their way to the Borg wreckage, it appears they are commanded by known scoundrel DaiMon Nunk and have the audacity to claim salvage rights! Destroy them and show them the error of attempting to steal from us.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"romulan_star_empire"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"romulan_borg_artifact_claimed"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"romulan_borg_artifact_ferengi"</em></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Planet Terix</li></ul></li></ul></li>
+  <li>Remember this as target <em>"planet_terix"</em></li></ul></li>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: Nunk'S Ferengi Marauders</li>
+  <li>Type: Pirate</li>
+  <li>Species: Event Target:FergeniSpecies</li>
+  <li>Name List: Ferengi</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Ferengi.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: 00 Solid.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>yellow</li>
+      <li>green</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Establish Communications No Message: Root.Owner</li>
+  <li>Remember this globally as target <em>"nunks_marauders_country"</em></li>
+  <li>Set country flag <em>"nunks_marauders_country"</em></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Settings:</strong><ul>
+      <li>Spawn Debris: <strong>no</strong></li>
+      <li>Is Boss: <strong>yes</strong></li></ul></li>
+    <li>Name: DaiMon Nunk'S Marauders</li>
+    <li><strong>Effect:</strong><ul>
+      <li>+0 Set Aggro Range</li>
+      <li>Set Fleet Stance: Aggressive</li>
+      <li>Set Aggro Range Measure From: Self</li>
+      <li>Transfer ownership to: PREV</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: Tullux</li>
+        <li>Design: Galor-Class Special Mission</li>
+        <li>Graphical Culture: Ferengi 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Skorr Command Ship</li>
+        <li>Graphical Culture: Ferengi 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Skorr Command Ship</li>
+        <li>Graphical Culture: Ferengi 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Skorr Command Ship</li>
+        <li>Graphical Culture: Ferengi 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Ferengi Privateer Corvette</li>
+        <li>Graphical Culture: Ferengi 01</li></ul></li>
+      <li><strong>Set Location:</strong><ul>
+        <li><strong>Target:</strong> event_target:planet_terix</li>
+        <li>+200 Distance</li>
+        <li>+100 Angle</li></ul></li>
+      <li><strong>Queue Actions:</strong><ul>
+        <li>Move To: Event Target:Planet Terix</li></ul></li></ul></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:FerengiSpecies</li>
+    <li>Name: Nunk</li>
+    <li>Skill:</li></ul></li></ul></li>
+<li><strong>The newly created leader:</strong><ul>
+  <li>Remember this as target <em>"nunk_leader"</em></li></ul></li>
+<li><strong>The newly created fleet:</strong><ul>
+  <li>Set fleet flag <em>"nunks_pirate_fleet"</em></li>
+  <li>Remember this as target <em>"nunks_pirate_fleet"</em></li>
+  <li>Assign leader: Target "nunk leader"</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.61.html">STH_admonition.61</a> after 1 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.61.html">Incoming Message</a> (<code>STH_admonition.61</code>)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.61.html">Incoming Message</a> (<code>STH_admonition.61</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.60.html">Ferengi Pirates Sighted near Borg Cube</a> (<code>STH_admonition.60</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.60.html">Ferengi Pirates Sighted near Borg Cube</a> (<code>STH_admonition.60</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.61.html">Incoming Message</a> (<code>STH_admonition.61</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>nunks_marauders_country</code>, <code>nunks_pirate_fleet</code>, <code>romulan_borg_artifact_ferengi</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

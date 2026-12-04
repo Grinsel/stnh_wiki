@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming hail from Starfleet - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming hail from Starfleet</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_andromeda.9</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.html">Events &gt; STH_andromeda</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.9">https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&amp;selectedEvent=STH_andromeda.9</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_andromeda</code> (faction: generic, category: misc, 56 events)</li>
+<li><strong>Title:</strong> Incoming hail from Starfleet (text key <code>STH_andromeda.9.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>federation_council_room</code></li>
+<li><strong>Source file:</strong> <code>STH_andromedan_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings [Root.GetRulerTitle] [Root.GetRulerName], you must forgive this intrusion, my crew and I risk much by breaching the Temporal accords to speak with you today but the situation is grave. My name is Fleet Admiral Charles Vance and I am an officer in Starfleet, but not the Starfleet you know, we are from the 32nd Century.</p>
+
+<p>The enemy you face has been provided with technology from my future and the ability to cross to our galaxy from the Andromeda Galaxy in a bid to launch a preemptive strike against the races of the Milky Way. Their attacks against us in our own time failed and now they hope to destroy all life here to ensure they succeed. We must be allowed to help you, we can bring forth reinforcements to help ensure our future is not lost.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Create a new country:</strong><ul>
+  <li>Name: 32nd Century Federation</li>
+  <li>Ship Prefix: USS</li>
+  <li>Type: Future Agency</li>
+  <li>Auto Delete: <strong>no</strong></li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name List: Future</li>
+  <li>Authority: Democratic</li>
+  <li><strong>Flag:</strong><ul>
+    <li><strong>Icon:</strong><ul>
+      <li>Category: Trek</li>
+      <li>File: Federation5.Dds</li></ul></li>
+    <li><strong>Background:</strong><ul>
+      <li>Category: Backgrounds</li>
+      <li>File: 00 Solid.Dds</li></ul></li>
+    <li><strong>Colors:</strong><ul>
+      <li>blue</li>
+      <li>purple</li>
+      <li>null</li>
+      <li>null</li></ul></li></ul></li>
+  <li><strong>Ethos:</strong><ul>
+    <li>Ethic: Pacifist</li>
+    <li>Ethic: Xenophile</li></ul></li>
+  <li><strong>Civics:</strong><ul>
+    <li>Civic: Drive for Self Improvement</li>
+    <li>Civic: Spirit of Exploration</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Establish Communications: Root</li>
+    <li>Set country flag <em>"32"</em></li>
+    <li><code>_united_federation_of_planets = true</code></li>
+    <li>Remember this globally as target <em>"32"</em></li>
+    <li><code>_united_federation_of_planets = true</code></li>
+    <li><strong>Set Faction Hostility:</strong><ul>
+      <li>Become hostile towards no</li></ul></li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Random Ruler</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Charles Vance</li>
+    <li>+5 Skill</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: 32nd Century Officer</li>
+      <li>Trait: Fleet Admiral</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set leader flag <em>"32"</em></li>
+      <li><code>_starfleet_admiral = true</code></li>
+      <li>Set leader flag <em>"charles_vance"</em></li>
+      <li>Remember this globally as target <em>"32"</em></li>
+      <li><code>_starfleet_admiral = true</code></li></ul></li></ul></li>
+  <li>Assign leader: Target "32 starfleet admiral"</li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>But what about the timeline?</li>
+<li>What can you tell us of these attackers?</li>
+<li>Your help is most welcome.</li>
+<li>There must be no further impacts to the timeline.</li>
+</ol>
+
+<h2>Option 1 of 4: But what about the timeline?</h2>
+
+<p>Button text key: <code>STH_andromeda.8.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> The timeline has already been impacted by this invasion, and whilst we will help you we cannot provide you with any details of the future and nor will we provide you with any 32nd Century technology. Our ships will be retrofitted and whilst still powerful by your standards will not risk contamination and disrupting the time stream any further.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 4: What can you tell us of these attackers?</h2>
+
+<p>Button text key: <code>STH_andromeda.8.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> They are an advanced race from the Andromeda Galaxy, gifted the ability to travel to ours by their counterparts from the future. They seek only to wipe out all life so that they can invade and settle our worlds.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 4: Your help is most welcome.</h2>
+
+<p>Button text key: <code>STH_andromeda.8.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"32"</em></li>
+<li><code>_starfleet_agreement = true</code></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: 32nd Century Starfleet Reinforcements</li>
+  <li><strong>Settings:</strong><ul>
+    <li>Spawn Debris: <strong>no</strong></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: Target "andromeda crisis country"</li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Patrol Frigate</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Destroyer</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Cruiser</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Interdictor</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Interdictor</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Interdictor</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Interdictor</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Interdictor</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Assault Vessel</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Assault Vessel</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Assault Vessel</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Assault Vessel</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Assault Vessel</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Assault Vessel</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Random Existing Design: Flagship</li>
+      <li>Graphical Culture: Federation 32</li></ul></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> root.capital_scope</li>
+      <li>+500 Distance</li></ul></li>
+    <li>Remember this as target <em>"32"</em></li>
+    <li><code>_starfleet_2 = true</code></li>
+    <li>Set fleet flag <em>"32"</em></li>
+    <li><code>_starfleet_2 = true</code></li></ul></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.10.html">STH_andromeda.10</a> after 2 days</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.11.html">STH_andromeda.11</a> after 60 days (random delay up to 20 days)</li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9999.html">STH_andromeda.9999</a></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.10.html">Future Starfleet base set up</a> (<code>STH_andromeda.10</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.11.html">The Invasion Begins</a> (<code>STH_andromeda.11</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9999.html"><code>STH_andromeda.9999</code></a></li>
+</ul>
+
+<h2>Option 4 of 4: There must be no further impacts to the timeline.</h2>
+
+<p>Button text key: <code>STH_andromeda.8.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"32"</em></li>
+<li><code>_starfleet_agreement_reject = true</code></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.11.html">STH_andromeda.11</a> after 60 days (random delay up to 20 days)</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.11.html">The Invasion Begins</a> (<code>STH_andromeda.11</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.4.html">[andromeda_pre_planet_2.GetName] destroyed by attackers</a> (<code>STH_andromeda.4</code>) - via option 1 "Devastating loss."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.7.html">Invaders Ship Destroyed</a> (<code>STH_andromeda.7</code>) - via option 2 "Time for answers."</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.10.html">Future Starfleet base set up</a> (<code>STH_andromeda.10</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.11.html">The Invasion Begins</a> (<code>STH_andromeda.11</code>) - from option 3, option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9999.html"><code>STH_andromeda.9999</code></a> - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.2.html">Attackers Flee</a> (<code>STH_andromeda.2</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.2.html">Attackers Flee</a> (<code>STH_andromeda.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.4.html">[andromeda_pre_planet_2.GetName] destroyed by attackers</a> (<code>STH_andromeda.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_andromeda.9.html">Incoming hail from Starfleet</a> (<code>STH_andromeda.9</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>charles_vance</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

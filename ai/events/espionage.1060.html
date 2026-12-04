@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Stray Communiqué - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/espionage.1060.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Stray Communiqué</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>espionage.1060</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/espionage.html">Events &gt; espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1060">https://www.stnewhorizons.org/events.html?namespace=espionage&amp;selectedEvent=espionage.1060</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>espionage</code> (faction: generic, category: misc, 33 events)</li>
+<li><strong>Title:</strong> Stray Communiqué (text key <code>espionage.1060.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_intelligence_report</code> (<a href="https://www.stnewhorizons.org/pictures/intelligence_report.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>nemesis_espionage_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>One of our Politicians on [capital_scope.GetName] has carelessly misplaced a bundle of sensitive materials, including an encryption key whose very existence outside of government facilities is a gross breach of protocol.</p>
+
+<p>Our domestic authorities are scrambling to switch security platforms, as it's quite possible these materials may have fallen into hostile [root.species.GetHandNamePlural].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Has authority type <strong>Corporate</strong></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>One of our [root.GetCorpRulerJobPlural] on [capital_scope.GetName] has carelessly misplaced a bundle of sensitive materials, including an encryption key whose mere existence outside of strictly-defined zones is a gross breach of protocol.</p>
+
+<p>Our security teams are scrambling to switch operating procedures, as it's quite possible these materials may have fallen into the [root.species.GetHandNamePlural] of our competitors.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has authority type <strong>Corporate</strong></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a regular empire</li>
+<li><strong>Not:</strong> Country flag <em>"recently_dropped_finderskeepers"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any playable country where:</strong><ul>
+    <li>Has communications with The root scope</li>
+    <li>Has Spynetwork: <strong>yes</strong></li>
+    <li><strong>Any Spynetwork:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The root scope</li>
+        <li><strong>Relative Encryption Decryption:</strong><ul>
+          <li><strong>Target:</strong> prev.owner</li>
+          <li>Value: fewer than 0.7</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Playable Country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has communications with The root scope</li>
+      <li><strong>Not:</strong> Is the same as The root scope</li>
+      <li>Has Spynetwork: <strong>yes</strong></li>
+      <li><strong>Any Spynetwork:</strong><ul>
+        <li><strong>Target:</strong><ul>
+          <li>Is the same as The root scope</li>
+          <li><strong>Relative Encryption Decryption:</strong><ul>
+            <li><strong>Target:</strong> prev.owner</li>
+            <li>Value: fewer than 0.7</li></ul></li></ul></li></ul></li></ul></li>
+    <li>Remember this as target <em>"finderskeepers_country"</em></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/espionage.1050.html">espionage.1050</a></li></ul></li></ul></li>
+<li>Set country flag <em>"recently_dropped_finderskeepers"</em> (7920 days)</li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Oops...</li>
+<li>Fire this incompetent, at once!</li>
+<li>Fire this incompetent, at once!</li>
+</ol>
+
+<h2>Option 1 of 3: Oops...</h2>
+
+<p>This button text is used if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Authoritarian</li>
+  <li>Is Militarist</li>
+  <li>Is a Megacorp</li></ul></li>
+</ul>
+
+<p>Button text: Oops... (key <code>OOPS</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The root scope:</strong><ul>
+  <li>Apply modifier <strong>"Lost Encryption Key"</strong> for 360 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h2>Option 2 of 3: Fire this incompetent, at once!</h2>
+
+<p>Button text key: <code>espionage.1060.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>A Politician on our capital is fired and demoted.</em> (key <code>espionage.1060.a.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: more than 250</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is not a Megacorp</li>
+<li><strong>The capital planet:</strong><ul>
+  <li><strong>Any Owned Pop Group:</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -250</li>
+<li><strong>The capital planet:</strong></li>
+<li><strong>The root scope:</strong><ul>
+  <li>Apply modifier <strong>"Lost Encryption Key"</strong> for 160 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li>Is Authoritarian OR Is Militarist</li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Fire this incompetent, at once!</h2>
+
+<p>Button text key: <code>espionage.1060.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>A [root.GetCorpRulerJobIcon] on our capital is fired and demoted.</em> (key <code>espionage.1060.b.tooltip</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: more than 250</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li><strong>All of:</strong><ul>
+    <li>Is a Megacorp</li>
+    <li>Is Worker Coop Empire: <strong>no</strong></li>
+    <li><strong>The capital planet:</strong><ul>
+      <li><strong>Any Owned Pop Group:</strong></li></ul></li></ul></li>
+  <li><strong>All of:</strong><ul>
+    <li>Is Worker Coop Empire: <strong>yes</strong></li>
+    <li><strong>The capital planet:</strong><ul>
+      <li><strong>Any Owned Pop Group:</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -250</li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Worker Coop Empire: <strong>yes</strong></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>The capital planet:</strong></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>The capital planet:</strong></li></ul></li>
+<li><strong>The root scope:</strong><ul>
+  <li>Apply modifier <strong>"Lost Encryption Key"</strong> for 160 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 5</code></li>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li>Is Authoritarian OR Is Militarist</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.2.html"><code>espionage.2</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/espionage.1050.html">Finders Keepers</a> (<code>espionage.1050</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2005.html">[root.GetSabotagedStarbaseTitle]</a> (<code>STH_operation.2005</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.2010.html">[root.GetSabotagedStarbaseTitle] in the [sabotaged_starbase_system.GetName] System!</a> (<code>STH_operation.2010</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/espionage.1040.html">A Surprise Catch</a> (<code>espionage.1040</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/espionage.2.html"><code>espionage.2</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/espionage.1060.html">Stray Communiqué</a> (<code>espionage.1060</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recently_dropped_finderskeepers</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

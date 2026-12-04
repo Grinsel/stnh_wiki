@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>No Mercy - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.81.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>No Mercy</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_event.81</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.html">Events &gt; STH_MirrorUniverse_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.81">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.81</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_event</code> (faction: mirror, category: misc, 98 events)</li>
+<li><strong>Title:</strong> No Mercy (text key <code>STH_MirrorUniverse_event.81.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_empire_fleet</code> (<a href="https://www.stnewhorizons.org/pictures/empire_fleet.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Captain [Root.GetLeaderName] ordered that the [Root.GetName] open fire on [terran_mirrorMirror_colony_planet.GetName]. It did not take long for the dilithium deposits to ignite and cause a chain reaction, resulting in the irradiation of the planet and the annihilation of the population that lived there.</p>
+
+<p>With the dilithium destroyed and the people there wiped out, it will send a powerful message to others who try to defy the [Root.Owner.GetName]...</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: Terran MirrorMirror Colony Planet</li></ul></li>
+  <li><strong>Target "terran mirrorMirror colony country":</strong><ul>
+    <li><strong>Every Owned Pop Group:</strong><ul>
+      <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li>
+  <li>Remember this as target <em>"nuked_planet"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Long live the [Root.Owner.GetName]!</li>
+</ol>
+
+<h2>Option 1 of 1: Long live the [Root.Owner.GetName]!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.81.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>End event chain: <em>"terran_mirrorMirror_chain"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Remove country flag <em>"mirrorMirror_event_prebegun"</em></li>
+    <li>Remove country flag <em>"mirrorMirror_event_begun"</em></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Country flag <em>"mirrorMirror_event_influenced"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Remove country flag <em>"mirrorMirror_event_influenced"</em></li></ul></li>
+    <li>Set country flag <em>"mirrorMirror_event_finished"</em></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Not:</strong> Country flag <em>"mirrorMirror_event_loyal"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Set country flag <em>"mirrorMirror_event_loyal"</em></li></ul></li>
+    <li><strong>Pick a random owned planet:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>The planet:</strong><ul>
+          <li>Has Carrier Flag: Terran MirrorMirror Colony Planet</li></ul></li></ul></li>
+      <li><strong>The planet:</strong><ul>
+        <li><strong>Carrier Event:</strong><ul>
+          <li>Id: STH MirrorUniverse Event.100</li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>mirrorMirror_event_finished</code>, <code>mirrorMirror_event_loyal</code></p>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>terran_mirrorMirror_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_empire_fleet</code></li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_event_chains.txt</code></li>
+<li><strong>Other events referring to it (2):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.67.html">Aggressive Negotiations</a> (<code>STH_MirrorUniverse_event.67</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.82.html">Enslaved Diplomacy</a> (<code>STH_MirrorUniverse_event.82</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>mirrorMirror_event_finished</code>, <code>mirrorMirror_event_loyal</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

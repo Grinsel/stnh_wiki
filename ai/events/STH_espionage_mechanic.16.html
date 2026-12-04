@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Public Infrastructure Targeted - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.16.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Public Infrastructure Targeted</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_espionage_mechanic.16</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.html">Events &gt; STH_espionage_mechanic</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&amp;selectedEvent=STH_espionage_mechanic.16">https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&amp;selectedEvent=STH_espionage_mechanic.16</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_espionage_mechanic</code> (faction: generic, category: misc, 61 events)</li>
+<li><strong>Title:</strong> Public Infrastructure Targeted (text key <code>STH_espionage_mechanic.16.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_buildingDestroyed</code> (<a href="https://www.stnewhorizons.org/pictures/buildingDestroyed.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_espionage_mechanic.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Key planetary infrastructure on [destroyed_random_building_planet.GetName] has been sabotaged, rendering the location in ruins.</p>
+
+<p>Initial investigations point the blame at criminal elements in the region attempting to steal high value components from their target and accidentally triggering a catastrophic feedback loop in power systems.</p>
+
+<p>Suggestions of foreign involvement by fringe elements of [Root.GetRulerTitle] [Root.GetRulerName]'s administration are dismissed without evidence.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "destroyed random building planet" exists</li>
+<li>Country flag <em>"espionageDetected"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Our facility in orbit of [destroyed_random_station_planet.GetName] has been sabotaged, completely destroying the station.</p>
+
+<p>Initial investigations point the blame at criminal elements in the system attempting to steal high value cargo from their target and accidentally triggering a catastrophic feedback loop in power systems.</p>
+
+<p>Suggestions of foreign involvement by fringe elements of [Root.GetRulerTitle] [Root.GetRulerName]'s administration are dismissed without evidence.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "destroyed random station planet" exists</li>
+<li>Country flag <em>"espionageDetected"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Key planetary infrastructure on [destroyed_random_building_planet.GetName] has been sabotaged, rendering the location in ruins.</p>
+
+<p>Initial investigations point the blame at criminal elements in the region attempting to steal high value components from their target and accidentally triggering a catastrophic feedback loop in power systems.</p>
+
+<p>Suggestions of foreign involvement by fringe elements of [Root.GetRulerTitle] [Root.GetRulerName]'s administration are dismissed without evidence.</p>
+
+<p>Unlocked: Counter-Espionage Policy.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "destroyed random building planet" exists</li>
+<li><strong>Not:</strong> Country flag <em>"espionageDetected"</em> is set</li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Our facility in orbit of [destroyed_random_station_planet.GetName] has been sabotaged, completely destroying the station.</p>
+
+<p>Initial investigations point the blame at criminal elements in the system attempting to steal high value cargo from their target and accidentally triggering a catastrophic feedback loop in power systems.</p>
+
+<p>Suggestions of foreign involvement by fringe elements of [Root.GetRulerTitle] [Root.GetRulerName]'s administration are dismissed without evidence.</p>
+
+<p>Unlocked: Counter-Espionage Policy.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "destroyed random station planet" exists</li>
+<li><strong>Not:</strong> Country flag <em>"espionageDetected"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Sabotage Random Building: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Unfortunate.</li>
+</ol>
+
+<h2>Option 1 of 1: Unfortunate.</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.16.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "destroyed random building planet" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.17.html">STH_espionage_mechanic.17</a></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "destroyed random station planet" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The source:</strong><ul>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.17.html">STH_espionage_mechanic.17</a></li></ul></li></ul></li>
+  <li>Sth Register Espionage Detection: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.17.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.17</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.6</code>) - via option 1 "Low-intensity operations.", option 2 "Medium-intensity operations.", option 3 "High-intensity operations."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_operation.1803.html">Operations Surveillance Report</a> (<code>STH_operation.1803</code>) - via option 1 "Low-intensity operations.", option 2 "Medium-intensity operations.", option 3 "High-intensity operations."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.17.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.17</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 41 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1902.html">Intelligence Oversight Committee</a> (<code>STH_operation.1902</code>); this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1902.html">Intelligence Oversight Committee</a> (<code>STH_operation.1902</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.10.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.9</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.2</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.5.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.5</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.6</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.16.html">Public Infrastructure Targeted</a> (<code>STH_espionage_mechanic.16</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

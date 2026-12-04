@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[salvager_enclave_country.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/enclave.315.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[salvager_enclave_country.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>enclave.315</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/enclave.html">Events &gt; enclave</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.315">https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.315</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>enclave</code> (faction: generic, category: misc, 68 events)</li>
+<li><strong>Title:</strong> [salvager_enclave_country.GetName] (text key <code>enclave.305.name</code>)</li>
+<li><strong>Triggered only:</strong> No (can fire on its own when its trigger conditions are met)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:salvager_enclave_system</code></li>
+<li><strong>Based on event:</strong> <a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>) (inherits its definition)</li>
+<li><strong>Picture:</strong> <code>salvagers_room</code> (<a href="https://www.stnewhorizons.org/pictures/salvagers_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>overlord_enclaves_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Thank you! Your reclaimed materials will be with you shortly.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "salvager enclave country" exists</li>
+</ul>
+
+<h2>Options (7)</h2>
+
+<ol>
+<li>We'd like to scrap a fleet.</li>
+<li>What reclaimed vessels do you have?</li>
+<li>Tell us about Salvage Works buildings.</li>
+<li>We'd like you to salvage some debris.</li>
+<li>Can you help us with engineering research?</li>
+<li>Goodbye.</li>
+<li>...</li>
+</ol>
+
+<h2>Option 1 of 7: We'd like to scrap a fleet.</h2>
+
+<p>Button text key: <code>enclave.305.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Task the Salvagers with converting a fleet of our choosing back into Alloys.</em> (key <code>salvager_tt_scrapfleet</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"salvager_enclave_recently_scrapped"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Hostile: Event Target:Salvager Enclave Country</li>
+  <li>Is homicidal</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.310.html">enclave.310</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.310.html">[salvager_enclave_country.GetName]</a> (<code>enclave.310</code>)</li>
+</ul>
+
+<h2>Option 2 of 7: What reclaimed vessels do you have?</h2>
+
+<p>Button text key: <code>enclave.305.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Purchase ships based on designs used by other empires.</em> (key <code>salvager_tt_reclaimedvessel</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>We have met other empires with salvageable ship designs.</li>
+<li><strong>Count Playable Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Is the same as The root scope</li>
+      <li>Has ascension perk <strong>Mk. 25 Warp Sensor</strong></li></ul></li></ul></li>
+  <li>Count: more than 1</li></ul></li>
+<li><strong>Not:</strong> Country flag <em>"salvager_enclave_recently_reclaimed_all"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Hostile: Event Target:Salvager Enclave Country</li>
+  <li>Is homicidal</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">enclave.320</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">[salvager_enclave_country.GetName]</a> (<code>enclave.320</code>)</li>
+</ul>
+
+<h2>Option 3 of 7: Tell us about Salvage Works buildings.</h2>
+
+<p>Button text key: <code>enclave.305.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>Purchase a unique Starbase Building.</em> (key <code>salvager_tt_salvageworks</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Hostile: Event Target:Salvager Enclave Country</li>
+  <li>Is homicidal</li>
+  <li>Country flag <em>"salvager_enclave_bought_salvage_works"</em> is set</li></ul></li>
+<li><strong>Target "salvager enclave country":</strong><ul>
+  <li><strong>Trust:</strong><ul>
+    <li>Who: Root</li>
+    <li>Value: at least 30</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.330.html">enclave.330</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.330.html">[salvager_enclave_country.GetName]</a> (<code>enclave.330</code>)</li>
+</ul>
+
+<h2>Option 4 of 7: We'd like you to salvage some debris.</h2>
+
+<p>Button text key: <code>enclave.305.e</code></p>
+
+<p><strong>Tooltip:</strong> <em>Task the Salvagers with investigating Debris for us. We will receive Research and Alloys.</em> (key <code>salvager_tt_commissionsalvage</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Hostile: Event Target:Salvager Enclave Country</li>
+  <li>Is homicidal</li></ul></li>
+<li><strong>Target "salvager enclave country":</strong><ul>
+  <li><strong>Trust:</strong><ul>
+    <li>Who: Root</li>
+    <li>Value: at least 10</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.340.html">enclave.340</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.340.html">[salvager_enclave_country.GetName]</a> (<code>enclave.340</code>)</li>
+</ul>
+
+<h2>Option 5 of 7: Can you help us with engineering research?</h2>
+
+<p>Button text key: <code>enclave.305.f</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Has active modifier <strong>Salvager Insight</strong></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Hostile: Event Target:Salvager Enclave Country</li>
+  <li>Is homicidal</li></ul></li>
+<li><strong>Target "salvager enclave country":</strong><ul>
+  <li><strong>Trust:</strong><ul>
+    <li>Who: Root</li>
+    <li>Value: at least 10</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.345.html">enclave.345</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.345.html">[salvager_enclave_country.GetName]</a> (<code>enclave.345</code>)</li>
+</ul>
+
+<h2>Option 6 of 7: Goodbye.</h2>
+
+<p>Button text key: <code>GOODBYE</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Hostile: Event Target:Salvager Enclave Country</li>
+  <li>Is homicidal</li></ul></li>
+</ul>
+
+<h2>Option 7 of 7: ...</h2>
+
+<p>Button text key: <code>DOTDOTDOT</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Hostile: Event Target:Salvager Enclave Country OR Is homicidal</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Set country flag <em>"salvager_enclave_diplomacy_engaged"</em></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.310.html">[salvager_enclave_country.GetName]</a> (<code>enclave.310</code>) - via option 2 "Scrap the [scrappable_fleet_1.GetName].", option 3 "Scrap the [scrappable_fleet_2.GetName].", option 4 "Scrap the [scrappable_fleet_3.GetName].", option 5 "Scrap the [scrappable_fleet_4.GetName]."</li>
+</ul>
+
+<h2>Triggers (5)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.310.html">[salvager_enclave_country.GetName]</a> (<code>enclave.310</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.320.html">[salvager_enclave_country.GetName]</a> (<code>enclave.320</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.330.html">[salvager_enclave_country.GetName]</a> (<code>enclave.330</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.340.html">[salvager_enclave_country.GetName]</a> (<code>enclave.340</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.345.html">[salvager_enclave_country.GetName]</a> (<code>enclave.345</code>) - from option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 18 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/enclave.300.html"><code>enclave.300</code></a>; this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/enclave.300.html"><code>enclave.300</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.305.html">[salvager_enclave_country.GetName]</a> (<code>enclave.305</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/enclave.310.html">[salvager_enclave_country.GetName]</a> (<code>enclave.310</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/enclave.315.html">[salvager_enclave_country.GetName]</a> (<code>enclave.315</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

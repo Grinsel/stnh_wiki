@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Mass Extinction - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/country.1100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Mass Extinction</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>country.1100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/country.html">Events &gt; country</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1100">https://www.stnewhorizons.org/events.html?namespace=country&amp;selectedEvent=country.1100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>country</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> Mass Extinction (text key <code>country.1100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_galactic_senate</code> (<a href="https://www.stnewhorizons.org/pictures/galactic_senate.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>country_events_2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our first steps into the void beyond [Root.Capital.GetName] were driven not just by curiosity or conquest but by necessity.</p>
+
+<p>The biosphere of [Root.Capital.GetName] has rapidly changed, with scientists warning of a potential mass extinction event, a cyclical purging of life inherent to planetary existence in the cosmos.</p>
+
+<p>A research plan has been developed to study planets rendered uninhabitable by major astronomical incidents. By reconstructing these events, we hope to avoid a similar fate for [Root.Capital.GetName] and the [Root.GetSpeciesName] race.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Gestalt Consciousness</strong> ethic</li>
+  <li>Has valid civic: <strong>Life-Seeded</strong></li>
+  <li>Country flag <em>"starting_event"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"starting_event"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>For a [Root.GetSpeciesAdj] future.</li>
+</ol>
+
+<h2>Option 1 of 1: For a [Root.GetSpeciesAdj] future.</h2>
+
+<p>Button text key: <code>country.1100.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Begin event chain:</strong><ul>
+  <li>Event Chain: Mass Extinction Chain</li>
+  <li><strong>Target:</strong> root</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/country.1101.html">country.1101</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1101.html"><code>country.1101</code></a></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.902.html"><code>country.902</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/country.1101.html"><code>country.1101</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/country.900.html"><code>country.900</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/country.900.html"><code>country.900</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.901.html"><code>country.901</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/country.902.html"><code>country.902</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/country.1000.html">Wanderlust</a> (<code>country.1000</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/country.1100.html">Mass Extinction</a> (<code>country.1100</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/country.1001.html">Wanderlust: With Purpose</a> (<code>country.1001</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/country.1101.html"><code>country.1101</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>starting_event</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

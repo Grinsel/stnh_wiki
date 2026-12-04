@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[fromfrom.GetName] Assimilated - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_components.2021.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[fromfrom.GetName] Assimilated</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_components.2021</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-components.html">Events &gt; STH_components</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.2021">https://www.stnewhorizons.org/events.html?namespace=STH_components&amp;selectedEvent=STH_components.2021</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_components</code> (faction: generic, category: misc, 49 events)</li>
+<li><strong>Title:</strong> [fromfrom.GetName] Assimilated (text key <code>STH_components.2021.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_leader_recruitment_bg_borg</code> (<a href="https://www.stnewhorizons.org/pictures/leader_recruitment_bg_borg.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_component_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our [fromfrom.GetClass] [fromfrom.GetName] has been captured and assimilated by [from.GetName] during the battle in [fromfromfrom.GetName]. We have a limited chance to attempt a rescue, but should we fail we could lose more to the Borg.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Gain trait: <strong>Partially Assimilated</strong></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Attempt to rescue [fromfrom.GetName].</li>
+<li>Accept [fromfrom.GetName]'s fate.</li>
+</ol>
+
+<h2>Option 1 of 2: Attempt to rescue [fromfrom.GetName].</h2>
+
+<p>Button text key: <code>STH_components.2021.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Attempt to rescue the leader from the Borg, as long as you de-assimilation tech and policies.</em> (key <code>STH_components.2021.a.tt</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has researched <strong>Drone Reprogramming Regime</strong></li>
+<li>Country flag <em>"de_assimilation_policy_enabled"</em> is set</li>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 100</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tag: Hire Leader</li>
+<li>Small Fixed Energy Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li><strong>The source:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2022.html">STH_components.2022</a> after 2 days</li></ul></li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 4</code></li>
+        <li><strong>The source's source:</strong><ul>
+          <li>Is Hero: OR Is Named Leader:</li></ul></li></ul></li>
+      <li><strong>Clone a leader:</strong><ul>
+        <li><strong>Target:</strong> fromfrom</li>
+        <li>Skip Background Generation: <strong>yes</strong></li>
+        <li><strong>Effect:</strong><ul>
+          <li><strong>Set Timed Leader Flag:</strong><ul>
+            <li>Flag: Borg Freed Leader</li>
+            <li><code>days = 3</code></li></ul></li></ul></li></ul></li>
+      <li><strong>The source's source:</strong><ul>
+        <li><strong>Kill leader:</strong><ul>
+          <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2023.html">STH_components.2023</a> after 1 days</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2022.html">[fromfrom.GetName] Assimilated</a> (<code>STH_components.2022</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2023.html">Attempt Failed</a> (<code>STH_components.2023</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>borg_freed_leader</code></p>
+
+<h2>Option 2 of 2: Accept [fromfrom.GetName]'s fate.</h2>
+
+<p>Button text key: <code>STH_components.2021.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tag: Dismiss Leader</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The source:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_components.2022.html">STH_components.2022</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2022.html">[fromfrom.GetName] Assimilated</a> (<code>STH_components.2022</code>)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2022.html">[fromfrom.GetName] Assimilated</a> (<code>STH_components.2022</code>) - from option 1, option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_components.2023.html">Attempt Failed</a> (<code>STH_components.2023</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2021.html">[fromfrom.GetName] Assimilated</a> (<code>STH_components.2021</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2021.html">[fromfrom.GetName] Assimilated</a> (<code>STH_components.2021</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2022.html">[fromfrom.GetName] Assimilated</a> (<code>STH_components.2022</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_components.2023.html">Attempt Failed</a> (<code>STH_components.2023</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>borg_freed_leader</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

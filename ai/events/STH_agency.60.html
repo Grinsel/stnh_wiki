@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Interspecies Medical Exchange - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_agency.60.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Interspecies Medical Exchange</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_agency.60</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-agency.html">Events &gt; STH_agency</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_agency&amp;selectedEvent=STH_agency.60">https://www.stnewhorizons.org/events.html?namespace=STH_agency&amp;selectedEvent=STH_agency.60</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_agency</code> (faction: generic, category: misc, 41 events)</li>
+<li><strong>Title:</strong> Interspecies Medical Exchange (text key <code>STH_agency.60.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>medical_room</code> (<a href="https://www.stnewhorizons.org/pictures/medical_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_agency_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>There are a number of doctors currently available for secondment at the I.M.E., Doctors [hireLeader1.GetName] and [hireLeader2.GetName] for instance. Would you like to request either for a transfer?</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "hireLeader1" exists</li>
+<li>Target "hireLeader2" exists</li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>The good Doctor [hireLeader1.GetName] is currently available for secondment here at the I.M.E. Would you like to request [hireLeader1.GetHerHis] transfer?</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Target "hireLeader1" exists</li>
+<li><strong>Not:</strong> Target "hireLeader2" exists</li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Unfortunately we currently have no personnel available for transfer.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Target "hireLeader1" exists</li>
+  <li>Target "hireLeader2" exists</li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "interspecies medical exchange" exists</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"talkingToIME"</em></li>
+<li><strong>Target "interspecies medical exchange":</strong><ul>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Medical Leader: <strong>yes</strong></li>
+      <li><strong>Not:</strong> Leader flag <em>"IME_Loaned_From:@Root"</em> is set</li></ul></li>
+    <li>Remember this as target <em>"hireLeader1"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "hireLeader1" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is Medical Leader: <strong>yes</strong></li>
+        <li><strong>Not:</strong> Leader flag <em>"IME_Loaned_From:@Root"</em> is set</li>
+        <li><strong>None of these:</strong><ul>
+          <li>Is the same as Target "hireLeader1"</li></ul></li></ul></li>
+      <li>Remember this as target <em>"hireLeader2"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Transfer Doctor [hireLeader1.GetName].</li>
+<li>Transfer Doctor [hireLeader2.GetName].</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 3: Transfer Doctor [hireLeader1.GetName].</h2>
+
+<p>Button text key: <code>STH_agency.60.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Doctor [hireLeader1.GetName] is seconded to the [Root.GetName].</em> (key <code>STH_agency.60.a.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hireLeader1" exists</li>
+<li>Has Influence: Amount: at least 100</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I shall inform Doctor [hireLeader1.GetName] immediately.</li>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Clone a leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li><strong>Target:</strong> event_target:hireLeader1</li>
+    <li><strong>Effect:</strong><ul>
+      <li><strong>Target "hireLeader1":</strong><ul>
+        <li><strong>Kill leader:</strong><ul>
+          <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+<li><strong>More likely (x10)</strong> if Target "hireLeader1" exists</li>
+</ul>
+
+<h2>Option 2 of 3: Transfer Doctor [hireLeader2.GetName].</h2>
+
+<p>Button text key: <code>STH_agency.60.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>Doctor [hireLeader2.GetName] is seconded to the [Root.GetName].</em> (key <code>STH_agency.60.b.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "hireLeader2" exists</li>
+<li>Has Influence: Amount: at least 100</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I shall inform Doctor [hireLeader2.GetName] immediately.</li>
+<li>Medium Fixed Influence Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Clone a leader:</strong><ul>
+    <li>Class: Scientist</li>
+    <li><strong>Target:</strong> event_target:hireLeader2</li>
+    <li><strong>Effect:</strong><ul>
+      <li><strong>Target "hireLeader2":</strong><ul>
+        <li><strong>Kill leader:</strong><ul>
+          <li>Show Notification: <strong>no</strong></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h2>Option 3 of 3: Back.</h2>
+
+<p>Button text key: <code>STH_agency.60.z</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Remove country flag <em>"talkingToIME"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_agency.50.html">STH_agency.50</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.50.html">Interspecies Medical Exchange</a> (<code>STH_agency.50</code>)</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li>Remove country flag <em>"talkingToIME"</em></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.50.html">Interspecies Medical Exchange</a> (<code>STH_agency.50</code>) - via option 4 "Request an I.M.E. doctor."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_agency.50.html">Interspecies Medical Exchange</a> (<code>STH_agency.50</code>) - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.50.html">Interspecies Medical Exchange</a> (<code>STH_agency.50</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_agency.60.html">Interspecies Medical Exchange</a> (<code>STH_agency.60</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>talkingToIME</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

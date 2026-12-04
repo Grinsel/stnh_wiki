@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Operatives Rescued on [pre_ftl_planet.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/observation.202.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Operatives Rescued on [pre_ftl_planet.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>observation.202</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/observation.html">Events &gt; observation</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.202">https://www.stnewhorizons.org/events.html?namespace=observation&amp;selectedEvent=observation.202</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>observation</code> (faction: generic, category: misc, 105 events)</li>
+<li><strong>Title:</strong> Operatives Rescued on [pre_ftl_planet.GetName] (text key <code>observation.202.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROMFROM</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_landing_ship</code> (<a href="https://www.stnewhorizons.org/pictures/landing_ship.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>observation_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Operatives from the [Root.GetName] managed to evacuate several survivors from the crashed shuttle on [pre_ftl_planet.GetName]. The remaining debris was destroyed in a controlled explosion, leaving nothing but a small crater for the [GetPreFTLLowerPlural] to find.</p>
+
+<p>The nation state where the incident occurred will no doubt blame its neighbors for this border violation, but hopefully the disruption to their natural development will prove minimal.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a regular empire</li></ul></li>
+<li><strong>Target "pre ftl country":</strong><ul>
+  <li>Is Regular Pre Ftl: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Operatives from the [Root.GetName] managed to evacuate several survivors from the crashed shuttle on [pre_ftl_planet.GetName]. The remaining debris was destroyed in a controlled explosion, leaving nothing but a small crater for the [GetPreFTLLowerPlural] to find.</p>
+
+<p>The collective consciousness where this incident occurred will no doubt blame its neighbors for the border violation, but hopefully the disruption to their natural development will prove minimal.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a regular empire</li></ul></li>
+<li><strong>Target "pre ftl country":</strong><ul>
+  <li>Is Hive Mind Pre Ftl: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Operatives from the [Root.GetName] managed to evacuate several autonomous units from the crashed shuttle on [pre_ftl_planet.GetName]. The remaining debris was destroyed in a controlled explosion, leaving nothing but a small crater for the [GetPreFTLLowerPlural] to find.</p>
+
+<p>The nation state where the incident occurred will no doubt blame its neighbors for this border violation, but hopefully the disruption to their natural development will prove minimal.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is not a regular empire</li></ul></li>
+<li><strong>Target "pre ftl country":</strong><ul>
+  <li>Is Regular Pre Ftl: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Operatives from the [Root.GetName] managed to evacuate several autonomous units from the crashed shuttle on [pre_ftl_planet.GetName]. The remaining debris was destroyed in a controlled explosion, leaving nothing but a small crater for the [GetPreFTLLowerPlural] to find.</p>
+
+<p>The collective consciousness where this incident occurred will no doubt blame its neighbors for the border violation, but hopefully the disruption to their natural development will prove minimal.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is not a regular empire</li></ul></li>
+<li><strong>Target "pre ftl country":</strong><ul>
+  <li>Is Hive Mind Pre Ftl: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "pre ftl country":</strong><ul>
+  <li>Set country flag <em>"new_stone_age"</em> (360 days)</li>
+  <li><strong>Random Situation:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Situation Type: Technological Progression</li></ul></li>
+    <li>Remove Situation Flag: Has Ongoing Observation Event Chain</li></ul></li></ul></li>
+<li><strong>Target "pre ftl planet.observation outpost":</strong><ul>
+  <li>Set Event Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Excellent.</li>
+</ol>
+
+<h2>Option 1 of 1: Excellent.</h2>
+
+<p>Button text key: <code>EXCELLENT</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Gain monthly resources (scaled):</strong><ul>
+    <li>Resource: Society Research</li>
+    <li><code>value = 18</code></li>
+    <li><code>min = 350</code></li>
+    <li><code>max = 100000</code></li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>new_stone_age</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

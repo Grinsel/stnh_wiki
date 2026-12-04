@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Transmission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/envoy_events.8.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Transmission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>envoy_events.8</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/envoy-events.html">Events &gt; envoy_events</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.8">https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.8</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>envoy_events</code> (faction: generic, category: misc, 21 events)</li>
+<li><strong>Title:</strong> Incoming Transmission (text key <code>TRANSMISSION</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>envoy_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Esteemed [Root.GetSpeciesNamePlural]! It has come to our attention that a [From.GetAdj] criminal has taken refuge in your nation. The miscreant, our former envoy [event_envoy.GetName], broke all bonds of loyalty - along with the most fundamental laws of our nation - to elope with a [other_species_nation.GetAdj].</p>
+
+<p>We would kindly ask that the criminal be returned to us, so that [event_envoy.GetSheHe] can face trial for [event_envoy.GetHerHis] crimes.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>The source exists</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Of course.</li>
+<li>No way! [event_envoy.GetSheHeCap] [event_envoy.GetIsAre] under our protection.</li>
+</ol>
+
+<h2>Option 1 of 2: Of course.</h2>
+
+<p>Button text key: <code>envoy_events.8.A</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_extradited_envoy"</em> towards The root scope</li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/envoy_events.9.html">envoy_events.9</a></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>Less likely (x0.33)</strong> if<ul>
+  <li><strong>Opinion Level:</strong><ul>
+    <li>Who: From</li>
+    <li>Level: at most poor</li></ul></li></ul></li>
+<li><strong>Less likely (x0.33)</strong> if<ul>
+  <li><strong>Opinion Level:</strong><ul>
+    <li>Who: From</li>
+    <li>Level: at most terrible</li></ul></li></ul></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>Opinion Level:</strong><ul>
+    <li>Who: From</li>
+    <li>Level: at least good</li></ul></li></ul></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>Opinion Level:</strong><ul>
+    <li>Who: From</li>
+    <li>Level: at least excellent</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.9.html">The [From.GetAdj] Response</a> (<code>envoy_events.9</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: No way! [event_envoy.GetSheHeCap] [event_envoy.GetIsAre] under our protection.</h2>
+
+<p>Button text key: <code>envoy_events.8.B</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_refused_extradited_envoy"</em> towards The root scope</li>
+  <li><em><strong>Behind the scenes:</strong></em><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/envoy_events.10.html">envoy_events.10</a></li></ul></li></ul></li>
+<li>Gain 20 intel on The source</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.10.html">The [From.GetAdj] Response</a> (<code>envoy_events.10</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.7.html">Star-Crossed Lovers</a> (<code>envoy_events.7</code>) - via option 2 "Approach them and appeal to reason."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.9.html">The [From.GetAdj] Response</a> (<code>envoy_events.9</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/envoy_events.10.html">The [From.GetAdj] Response</a> (<code>envoy_events.10</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.7.html">Star-Crossed Lovers</a> (<code>envoy_events.7</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.7.html">Star-Crossed Lovers</a> (<code>envoy_events.7</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.8.html">Incoming Transmission</a> (<code>envoy_events.8</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.10.html">The [From.GetAdj] Response</a> (<code>envoy_events.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.9.html">The [From.GetAdj] Response</a> (<code>envoy_events.9</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.11.html">[From.GetAdj] Special Ops Mission</a> (<code>envoy_events.11</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.13.html">[From.GetAdj] Special Ops Mission Thwarted</a> (<code>envoy_events.13</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.12.html">Special Ops Mission Successful</a> (<code>envoy_events.12</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/envoy_events.14.html">Special Ops Mission Unsuccessful</a> (<code>envoy_events.14</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Strange Readings - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Strange Readings</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.1">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Strange Readings (text key <code>STH_galactic_features.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:doomsdayMachinePlanet</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_doomsday_1</code> (<a href="https://www.stnewhorizons.org/pictures/doomsday1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Sensors have detected a vessel of unknown configuration entering orbit around the planet [doomsdayMachinePlanet.GetName], in the [doomsdayMachineSystem.GetName] system.</p>
+
+<p>[Root.GetName] strategists are urging the dispatch of a starship to investigate.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Are Story Events Allowed: <strong>yes</strong></li>
+<li><strong>Not:</strong> Global flag <em>"doomsday_machine"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"the_borg_collective"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"undine_vanguard"</em> is set</li>
+<li>Is player-controlled</li>
+<li>Is Tng Era: <strong>no</strong></li>
+<li>Original Series Era: OR Wrath Of Khan Era:</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set global flag <em>"doomsday_machine"</em></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is the capital world</li></ul></li></ul></li>
+    <li><strong>Any System Planet:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>The owner exists</li>
+        <li>Planet class is <strong>Class D (Asteroid)</strong></li>
+        <li>Planet class is <strong>Broken Planet</strong></li>
+        <li>Is Star: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>Distance:</strong><ul>
+      <li>Source: Root.Capital Scope.Solar System</li>
+      <li>Min Distance: at least 25</li>
+      <li>Max Distance: at most 75</li></ul></li></ul></li>
+  <li>Remember this globally as target <em>"doomsdayMachineSystem"</em></li>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>The owner exists</li>
+        <li>Planet class is <strong>Class D (Asteroid)</strong></li>
+        <li>Planet class is <strong>Broken Planet</strong></li>
+        <li>Is Star: <strong>yes</strong></li></ul></li></ul></li>
+    <li>Remember this globally as target <em>"doomsdayMachinePlanet"</em></li>
+    <li>Create Doomsday Country: <strong>yes</strong></li>
+    <li><strong>Target "doomsday country":</strong><ul>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Settings:</strong><ul>
+          <li>Spawn Debris: <strong>no</strong></li>
+          <li>Is Boss: <strong>yes</strong></li></ul></li>
+        <li>Name: Alien Vessel</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: Target "doomsday country"</li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Design: Doomsday Machine</li></ul></li>
+          <li>Set Location: Event Target:DoomsdayMachinePlanet</li>
+          <li>Set Fleet Stance: Aggressive</li>
+          <li>Set Aggro Range Measure From: Self</li>
+          <li>+400 Set Aggro Range</li></ul></li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3.html">STH_galactic_features.3</a> after 5 days</li></ul></li></ul></li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>For any owned planet where:</strong><ul>
+      <li><strong>Distance:</strong><ul>
+        <li>Source: Event Target:DoomsdayMachinePlanet</li>
+        <li>Max Distance: at most 100</li></ul></li></ul></li>
+    <li><strong>Not:</strong> Is the same as Root</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.2.html">STH_galactic_features.2</a></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>STH_galactic_features.1.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_five_year_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.2.html">Strange Readings</a> (<code>STH_galactic_features.2</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3.html"><code>STH_galactic_features.3</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.1.html">Strange Readings</a> (<code>STH_galactic_features.1</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.1.html">Strange Readings</a> (<code>STH_galactic_features.1</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.2.html">Strange Readings</a> (<code>STH_galactic_features.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.3.html"><code>STH_galactic_features.3</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.4.html">Planet Eater</a> (<code>STH_galactic_features.4</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.5.html">Planet Eater</a> (<code>STH_galactic_features.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.6.html">Planet Eater</a> (<code>STH_galactic_features.6</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.30.html"><code>STH_galactic_features.30</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>doomsday_machine</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

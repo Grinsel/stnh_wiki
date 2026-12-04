@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Resettlement - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/resettlement.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Resettlement</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>resettlement</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=resettlement">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=resettlement</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 2</li>
+<li><strong>File:</strong> <code>00_policies.txt</code></li>
+<li><strong>Name key:</strong> <code>policy_resettlement</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>This policy controls whether or not we are allowed to forcibly relocate Pops between planets.</p>
+
+<p>(Text from localisation key <code>policy_resettlement_desc</code>; the interactive page looks up <code>resettlement_desc</code> and shows no description for this entry.)</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li><strong>Not:</strong> Has <strong>Gestalt Consciousness</strong> ethic</li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: Prohibited</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>resettlement_not_allowed</code></li>
+<li><strong>Policy flags:</strong> <code>resettlement_not_allowed</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Free pops cannot be forcibly resettled between planets.</p>
+
+<p>No modifiers listed.</p>
+
+<h3>Option 2: Allowed</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>resettlement_allowed</code></li>
+<li><strong>Policy flags:</strong> <code>resettlement_allowed</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Pops can be forcibly resettled between planets.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Allowed</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has <strong>Egalitarian</strong> ethic OR Has <strong>Fanatic Egalitarian</strong> ethic</li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

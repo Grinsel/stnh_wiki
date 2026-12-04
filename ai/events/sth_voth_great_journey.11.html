@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_voth_great_journey.11 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.11.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_voth_great_journey.11</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_voth_great_journey.11</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-voth-great-journey.html">Events &gt; sth_voth_great_journey</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_voth_great_journey&amp;selectedEvent=sth_voth_great_journey.11">https://www.stnewhorizons.org/events.html?namespace=sth_voth_great_journey&amp;selectedEvent=sth_voth_great_journey.11</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_voth_great_journey</code> (faction: generic, category: misc, 13 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_voth_nomad_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has origin <strong>The Great Journey</strong></li>
+<li>Is Nomadic: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>The capital planet exists</li>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Is a colony</li></ul></li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned ship where:</strong><ul>
+      <li>Is Arkship Ship: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>Log: "VOTH DEBUG: about to create Voth Arkship"</em></li>
+  <li><em>Log: "VOTH DEBUG: synchronizing Voth start techs before arkship design refresh"</em></li>
+  <li>Add Appropriate Start Techs: <strong>yes</strong></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Warp Travel</li>
+    <li>Message: <strong>no</strong></li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Civilian Arkships</li>
+    <li>Message: <strong>no</strong></li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Scientific Arkships</li>
+    <li>Message: <strong>no</strong></li></ul></li>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Waystations</li>
+    <li>Message: <strong>no</strong></li></ul></li>
+  <li>Ensure Voth Great Journey Arkship Tech Access Effect: <strong>yes</strong></li>
+  <li>Refresh Auto Generated Ship Designs: <strong>yes</strong></li>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Remember this as target <em>"sth_voth_gj_embark_colony"</em></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Remember this as target <em>"sth_voth_gj_embark_planet"</em></li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The previous scope</li>
+      <li>Set Location: Event Target:Sth Voth Gj Embark Planet</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Create Colony: <strong>no</strong></li>
+        <li>Name: City Ship</li>
+        <li>Random Existing Design: Civilian Arkship I</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Remember this as target <em>"embarking_arkship"</em></li>
+          <li>Home Arkship Initial Setup: <strong>yes</strong></li>
+          <li>Set Graphical Culture: Voth 01</li></ul></li></ul></li>
+      <li>Rename to <strong>"City Ship"</strong></li>
+      <li>Set fleet flag <em>"voth_city_ship_fleet"</em></li></ul></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Target "embarking arkship" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Target "embarking arkship":</strong><ul>
+      <li>Set Graphical Culture: Voth 01</li>
+      <li>Rename to <strong>"City Ship"</strong></li>
+      <li><strong>The fleet:</strong><ul>
+        <li>Rename to <strong>"City Ship"</strong></li>
+        <li>Set fleet flag <em>"voth_city_ship_fleet"</em></li></ul></li></ul></li>
+    <li><strong>Embark Planet Effect:</strong><ul>
+      <li>EMBARKING PLANET: Event Target:Sth Voth Gj Embark Colony</li>
+      <li>NEW ARKSHIP: Event Target:Embarking Arkship</li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has Existing Ship Design: Logistic Ship</li>
+      <li><strong>None of the following:</strong><ul>
+        <li><strong>For any owned ship where:</strong><ul>
+          <li>Ship size is <strong>Logistic Ship</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><em>Log: "VOTH DEBUG: about to create Voth logistic ship"</em></li>
+      <li><strong>Create a new fleet:</strong><ul>
+        <li><strong>Effect:</strong><ul>
+          <li>Transfer ownership to: The previous scope</li>
+          <li><strong>Create a new ship:</strong><ul>
+            <li>Name:</li>
+            <li>Random Existing Design: Logistic Ship</li>
+            <li>Graphical Culture: Voth 01</li></ul></li>
+          <li>Set Fleet Stance: Evasive</li>
+          <li><strong>Set Location:</strong><ul>
+            <li><strong>Target:</strong> event_target:sth_voth_gj_embark_planet</li>
+            <li>+10 Distance</li>
+            <li>+200 Angle</li></ul></li></ul></li></ul></li>
+      <li><em>Log: "VOTH DEBUG: finished Voth logistic ship creation block"</em></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li><em>Log: "VOTH DEBUG: nomads_constructor design missing or already present"</em></li></ul></li></ul></li>
+  <li><strong>Otherwise:</strong><ul>
+    <li><em>Log: "VOTH DEBUG: Voth Arkship creation did not produce embarking_arkship"</em></li></ul></li>
+  <li><em>Log: "VOTH DEBUG: finished Voth Arkship creation block"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>The capital planet exists</li>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Planet class is <strong>Arkship</strong></li>
+    <li>Is a colony</li>
+    <li><strong>Any Owned Pop Group:</strong><ul>
+      <li>Pop Group Size: more than 0</li></ul></li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Is Arkship Ship: <strong>yes</strong></li></ul></li>
+  <li><strong>Any Owned Colony:</strong><ul>
+    <li><strong>Not:</strong> Planet class is <strong>Arkship</strong></li>
+    <li><strong>The planet:</strong><ul>
+      <li>Has Carrier Flag: Voth Great Journey Start Anchor</li></ul></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>Log: "VOTH DEBUG: removing temporary Voth start anchor"</em></li>
+  <li><strong>Every Owned Colony:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Planet class is <strong>Arkship</strong></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Has Carrier Flag: Voth Great Journey Start Anchor</li></ul></li></ul></li>
+    <li>Remove planet: yes</li></ul></li></ul></li>
+<li>Ensure Voth Nomad Species Rights: <strong>yes</strong></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.12.html">sth_voth_great_journey.12</a> after 3 days</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.13.html">sth_voth_great_journey.13</a> after 90 days</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.20.html"><code>sth_voth_great_journey.20</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.12.html"><code>sth_voth_great_journey.12</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.13.html"><code>sth_voth_great_journey.13</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 12.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.528.html">USS Titan NCC-1777 Commissioned</a> (<code>STH_shipyards.528</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.30.html">Available Starship designs</a> (<code>STH_shipyards.30</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.29.html">Available Starship designs</a> (<code>STH_shipyards.29</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_shipyards.10.html">Advanced Starship Design Bureau</a> (<code>STH_shipyards.10</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_policy.999.html">Advance Diplomacy Menu</a> (<code>STH_policy.999</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1001.html">The Q Continuum</a> (<code>sth_start.1001</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.19.html"><code>sth_voth_great_journey.19</code></a></li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.12.html"><code>sth_voth_great_journey.12</code></a></li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.11.html"><code>sth_voth_great_journey.11</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>voth_city_ship_fleet</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

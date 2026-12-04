@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Never-Ending Sacrifice - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Never-Ending Sacrifice</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_cardassian_flavour.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-cardassian-flavour.html">Events &gt; STH_cardassian_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_flavour&amp;selectedEvent=STH_cardassian_flavour.1">https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_flavour&amp;selectedEvent=STH_cardassian_flavour.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_cardassian_flavour</code> (faction: cardassian, category: misc, 22 events)</li>
+<li><strong>Title:</strong> The Never-Ending Sacrifice (text key <code>STH_cardassian_flavour.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_cardassiaPrime</code> (<a href="https://www.stnewhorizons.org/pictures/cardassiaPrime.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_cardassian_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>And so Maric found himself again before the thieves, their cart filled with the many things they had stolen from the village store. He knew he could turn back, that he could return home to the loving arms of Mela and the children, and who would think less of him?</p>
+
+<p>But he would think less.</p>
+
+<p>The villainous pair had robbed the state itself. Cardassia itself. And that could not be left unpunished, even if it might cost him his life in doing so...</p>
+
+<p>Ulan Corac has published his novel The Never-Ending Sacrifice to universal praise on Cardassia. A defining example of the repetitive epic genre, the chronicle of seven generations of the Ularc family has inspired readers across all Cardassian space and reaffirmed their commitment to family and state.</p>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName] has already proposed the work be required reading in all schools.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Years passed: more than 25</li>
+<li>Country flag <em>"cardassian_union"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"theNeverEndingSacrifice"</em></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Inspiring!</li>
+</ol>
+
+<h2>Option 1 of 1: Inspiring!</h2>
+
+<p>Button text key: <code>STH_cardassian_flavour.1.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Influence Reward: <strong>yes</strong></li>
+<li><strong>Gain monthly resources (scaled):</strong><ul>
+  <li>Resource: Society Research</li>
+  <li><code>value = 24</code></li>
+  <li><code>min = 500</code></li>
+  <li><code>max = 1000000</code></li></ul></li>
+<li>Apply modifier <strong>"The Never Ending Sacrifice"</strong> for 3600 days</li>
+<li>Add Relic: The Never Ending Sacrifice</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>theNeverEndingSacrifice</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

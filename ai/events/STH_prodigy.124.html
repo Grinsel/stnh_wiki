@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>War with the Vau N'Akat - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_prodigy.124.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>War with the Vau N'Akat</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_prodigy.124</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.html">Events &gt; STH_prodigy</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.124">https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&amp;selectedEvent=STH_prodigy.124</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_prodigy</code> (faction: generic, category: story, 89 events)</li>
+<li><strong>Title:</strong> War with the Vau N'Akat (text key <code>STH_prodigy.124.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_prodigy_wormhole</code> (<a href="https://www.stnewhorizons.org/pictures/prodigy_wormhole.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_prodigy_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As feared following the attack by the Diviner, the Vau N'Akat are declaring war on us for a perceived attack that they believe we would have committed in the future.</p>
+
+<p>The tunnel that was opened by the Protostar has been stabilised and now offers a route between our worlds and a way fot them to attack us.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"vau_nakat_homeworld"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"solum_system"</em></li></ul></li>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is not the capital</li>
+    <li>Is a colony</li></ul></li>
+  <li><strong>The star system:</strong><ul>
+    <li>Remember this as target <em>"prodigy_system"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>sth_understood</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Global flag <em>"wormhole_to_solum"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set global flag <em>"wormhole_to_solum"</em></li>
+  <li>Add Seen Bypass Type: Wormhole</li>
+  <li><strong>Target "prodigy system":</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has Natural Wormhole: <strong>no</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Spawn Natural Wormhole:</strong><ul>
+        <li>Bypass Type: Wormhole</li>
+        <li>Random Pos: <strong>no</strong></li>
+        <li>+100 Orbit Angle</li>
+        <li>-150 Orbit Distance</li></ul></li></ul></li></ul></li>
+  <li><strong>Target "solum system":</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has Natural Wormhole: <strong>no</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Spawn Natural Wormhole:</strong><ul>
+        <li>Bypass Type: Wormhole</li>
+        <li>Random Pos: <strong>no</strong></li>
+        <li>+360 Orbit Angle</li>
+        <li>+20 Orbit Distance</li></ul></li>
+      <li>Link Wormholes: Event Target:Prodigy System</li></ul></li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"vau_nakat_order"</em> is set</li></ul></li>
+    <li><strong>Declare War:</strong><ul>
+      <li><strong>Target:</strong> event_target:prodigy_target_country</li>
+      <li>Attacker War Goal: Wg Fe Cleanse Border Worlds</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>wormhole_to_solum</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>wormhole_to_solum</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

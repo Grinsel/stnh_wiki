@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Empires of the Gamma Quadrant - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_setup.7.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Empires of the Gamma Quadrant</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_setup.7</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-setup.html">Events &gt; sth_setup</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_setup&amp;selectedEvent=sth_setup.7">https://www.stnewhorizons.org/events.html?namespace=sth_setup&amp;selectedEvent=sth_setup.7</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_setup</code> (faction: generic, category: misc, 7 events)</li>
+<li><strong>Title:</strong> Empires of the Gamma Quadrant (text key <code>sth_setup.7.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>q_room</code> (<a href="https://www.stnewhorizons.org/pictures/q_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_start_setup.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Please select which empires from the Gamma Quadrant that you would like to manually add to the playthrough. Remember that the Major powers are automatically included in each map.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li>Set country flag <em>"q_start_dummy"</em></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Official</li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li>Name: Q</li>
+    <li>Gender: Male</li>
+    <li>+55 Set Age</li>
+    <li>+1 Skill</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Change Leader Portrait: CharQ</li>
+      <li>Set leader flag <em>"fixPortrait"</em></li>
+      <li>Set leader flag <em>"the_q"</em></li></ul></li></ul></li>
+  <li><strong>The newly created leader:</strong><ul>
+    <li>Remember this as target <em>"the_q"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (11)</h2>
+
+<ol>
+<li>Return to previous screen.</li>
+<li>Argrathian Commonwealth.</li>
+<li>Dosi.</li>
+<li>Karemma.</li>
+<li>Nyberrite Alliance.</li>
+<li>Oschean and Tosk.</li>
+<li>Paradan Commonwealth.</li>
+<li>Rakhari.</li>
+<li>T'Rogoran and Skrreeans.</li>
+<li>Wadi.</li>
+<li>Yaderans.</li>
+</ol>
+
+<h2>Option 1 of 11: Return to previous screen.</h2>
+
+<p>Button text key: <code>sth_setup.1.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Custom Gui: STH Green Option</li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_setup.5.html">sth_setup.5</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.5.html">Manually add Majors</a> (<code>sth_setup.5</code>)</li>
+</ul>
+
+<h2>Option 2 of 11: Argrathian Commonwealth.</h2>
+
+<p>Button text key: <code>sth_setup.7.arg</code></p>
+
+<p><strong>Tooltip:</strong> <em>Appeared in DS9 episode 'Hard Time' and inflicted another punish O'Brien episode!</em> (key <code>sth_setup.7.arg.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"argrathian_commonwealth_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Argratha</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Appeared in DS9 episode 'Hard Time' and inflicted another punish O'Brien episode!</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Argrathian Commonwealth: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"argrathian_commonwealth_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>argrathian_commonwealth_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 3 of 11: Dosi.</h2>
+
+<p>Button text key: <code>sth_setup.7.dos</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"dosi_confederacy_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Dosa</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> The Dosi are a humanoid civilisation native to a world in the Gamma Quadrant. The Dosi place great importance on business and are extremely aggressive negotiators.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Dosi Confederacy: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"dosi_confederacy_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>dosi_confederacy_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 4 of 11: Karemma.</h2>
+
+<p>Button text key: <code>sth_setup.7.kar</code></p>
+
+<p><strong>Tooltip:</strong> <em>Appearing as one of the friendlier members of the Dominion and then again in Lower Decks.</em> (key <code>sth_setup.7.kar.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"karemman_foundation_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Karemma</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Appearing as one of the friendlier members of the Dominion and then again in Lower Decks.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Karemman Foundation: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"karemman_foundation_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>karemman_foundation_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 5 of 11: Nyberrite Alliance.</h2>
+
+<p>Button text key: <code>sth_setup.7.nyb</code></p>
+
+<p><strong>Tooltip:</strong> <em>Not much is known about the Nyberrite Alliance, except a brief mention in the fantastic episode of DS9 'The Way of the Warrior'.</em> (key <code>sth_setup.7.nyb.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"nyberrite_alliance_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Nyberon</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Not much is known about the Nyberrite Alliance, except a brief mention in the fantastic episode of DS9 'The Way of the Warrior'.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Nyberrite Alliance: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"nyberrite_alliance_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>nyberrite_alliance_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 6 of 11: Oschean and Tosk.</h2>
+
+<p>Button text key: <code>sth_setup.7.os</code></p>
+
+<p><strong>Tooltip:</strong> <em>One of the 1st species from the Gamma Quadrant seen in the 6th episode of DS9 'Captive Pursuit'.</em> (key <code>sth_setup.7.os.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"oschean_hunters_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Makor</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> One of the 1st species from the Gamma Quadrant seen in the 6th episode of DS9 'Captive Pursuit'.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Oschean Hunters: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"oschean_hunters_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>oschean_hunters_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 7 of 11: Paradan Commonwealth.</h2>
+
+<p>Button text key: <code>sth_setup.7.pa</code></p>
+
+<p><strong>Tooltip:</strong> <em>Debuted in an DS9 episode called 'Whispers' and then appeared as background species throughout the rest of the series.</em> (key <code>sth_setup.7.pa.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"paradan_commonwealth_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Parada Iv</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Debuted in an DS9 episode called 'Whispers' and then appeared as background species throughout the rest of the series.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Paradan Commonwealth: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"paradan_commonwealth_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>paradan_commonwealth_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 8 of 11: Rakhari.</h2>
+
+<p>Button text key: <code>sth_setup.7.rak</code></p>
+
+<p><strong>Tooltip:</strong> <em>Not much is known about the Rakhari except they believe the Changelings are a myth... so not the brightest.</em> (key <code>sth_setup.7.rak.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"rakharian_free_states_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Rakhar</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Not much is known about the Rakhari except they believe the Changelings are a myth... so not the brightest.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Rakharian Free States: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"rakharian_free_states_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>rakharian_free_states_started</code>, <code>set_any_major_manually</code></p>
+
+<h2>Option 9 of 11: T'Rogoran and Skrreeans.</h2>
+
+<p>Button text key: <code>sth_setup.7.tro</code></p>
+
+<p><strong>Tooltip:</strong> <em>During the 16th century, the T'Rogoran conquered a race of farmers known as the Skrreeans.</em> (key <code>sth_setup.7.tro.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"trogoran_empire_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Trogoron Prime</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> During the 16th century, the T'Rogoran conquered a race of farmers known as the Skrreeans.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Trogoran Empire: <strong>yes</strong></li>
+  <li>Create Skrreean Republic: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"trogoran_empire_started"</em></li>
+<li>Set global flag <em>"skrreean_republic_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_major_manually</code>, <code>skrreean_republic_started</code>, <code>trogoran_empire_started</code></p>
+
+<h2>Option 10 of 11: Wadi.</h2>
+
+<p>Button text key: <code>sth_setup.7.wad</code></p>
+
+<p><strong>Tooltip:</strong> <em>Allamaraine, count to four, Allamaraine, then three more... We'll say no more!</em> (key <code>sth_setup.7.wad.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"wadi_emirates_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Tomerela</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Allamaraine, count to four, Allamaraine, then three more... We'll say no more!</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Wadi Emirates: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"wadi_emirates_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_major_manually</code>, <code>wadi_emirates_started</code></p>
+
+<h2>Option 11 of 11: Yaderans.</h2>
+
+<p>Button text key: <code>sth_setup.7.yad</code></p>
+
+<p><strong>Tooltip:</strong> <em>Another victim of the Dominion from the Gamma Quadrant, seen in DS9 'Shadowplay'.</em> (key <code>sth_setup.7.yad.response</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Not:</strong> Global flag <em>"yaderan_republic_started"</em> is set</li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>Any Galaxy Planet:</strong><ul>
+  <li>Has Carrier Flag: Planet Yadera</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Another victim of the Dominion from the Gamma Quadrant, seen in DS9 'Shadowplay'.</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Create Yaderan Republic: <strong>yes</strong></li></ul></li>
+<li>Set global flag <em>"yaderan_republic_started"</em></li>
+<li>Set global flag <em>"set_any_major_manually"</em></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>set_any_major_manually</code>, <code>yaderan_republic_started</code></p>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"q_start_dummy"</em> is set</li></ul></li>
+    <li><strong>Pick a random owned leader:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Leader flag <em>"the_q"</em> is set</li></ul></li>
+      <li><strong>Kill leader:</strong><ul>
+        <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+    <li>Remove country flag <em>"q_start_dummy"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.5.html">Manually add Majors</a> (<code>sth_setup.5</code>) - via option 3 "Add Gamma Empires."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_setup.5.html">Manually add Majors</a> (<code>sth_setup.5</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_setup.5.html">Manually add Majors</a> (<code>sth_setup.5</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/sth_setup.7.html">Empires of the Gamma Quadrant</a> (<code>sth_setup.7</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>argrathian_commonwealth_started</code>, <code>dosi_confederacy_started</code>, <code>fixPortrait</code>, <code>karemman_foundation_started</code>, <code>nyberrite_alliance_started</code>, <code>oschean_hunters_started</code>, <code>paradan_commonwealth_started</code>, <code>q_start_dummy</code>, <code>rakharian_free_states_started</code>, <code>set_any_major_manually</code>, <code>skrreean_republic_started</code>, <code>the_q</code>, <code>trogoran_empire_started</code>, <code>wadi_emirates_started</code>, <code>yaderan_republic_started</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

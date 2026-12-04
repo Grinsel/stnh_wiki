@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Freedom for the Tosk - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gamma.235.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Freedom for the Tosk</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gamma.235</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gamma.html">Events &gt; STH_gamma</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.235">https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.235</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gamma</code> (faction: generic, category: misc, 73 events)</li>
+<li><strong>Title:</strong> Freedom for the Tosk (text key <code>STH_gamma.235.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_spaceBattle3</code> (<a href="https://www.stnewhorizons.org/pictures/spaceBattle3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_gamma_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Once clear of danger the Tosk representative Eav'oq approaches [gamma_ship_name.GetName] formally asking for asylum for his people within the borders of [Root.GetName]. Once a suitable planet has been found the small community of Tosk will relocate and look to become productive members of [Root.GetName] society.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"gamma_missions_recalled"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"gamma_ship_name"</em></li>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"gamma_leader_name"</em></li></ul></li>
+<li><strong>The fleet:</strong><ul>
+  <li>Remember this as target <em>"gamma_fleet_name"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Target "toskSpecies" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Create a new species:</strong><ul>
+    <li>Name: Tosk</li>
+    <li>Class: Humanoid</li>
+    <li>Portrait: Tosk</li>
+    <li>Namelist: MAM2</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Serviles</li>
+      <li>Trait: Strong</li>
+      <li>Ideal Planet Class: Class M-H (Torrid)</li></ul></li></ul></li>
+  <li><strong>Last Created Species:</strong><ul>
+    <li>Remember this globally as target <em>"toskSpecies"</em></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Free housing: more than 0</li>
+      <li><strong>Habitability:</strong><ul>
+        <li>Who: Event Target:ToskSpecies</li>
+        <li>Value: more than 0.3</li></ul></li>
+      <li>Is not the capital</li></ul></li>
+    <li>Remember this as target <em>"settlePlanet_tosk"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Allow them to settle on our capital.</li>
+<li>Allow them to settle on [settlePlanet_tosk.GetName].</li>
+<li>They are not welcome within our borders.</li>
+</ol>
+
+<h2>Option 1 of 3: Allow them to settle on our capital.</h2>
+
+<p>Button text key: <code>STH_gamma.235.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+50 Add Experience</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>The capital planet:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Free housing: more than 0</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Create Pop Group:</strong><ul>
+        <li>Species: Event Target:ToskSpecies</li></ul></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li><strong>Random Owned Pop Group:</strong><ul>
+        <li>Kill Single Pop: <strong>yes</strong></li></ul></li>
+      <li><strong>Create Pop Group:</strong><ul>
+        <li>Species: Event Target:ToskSpecies</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_1"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 2: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_2"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 3: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_3"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">STH_gamma.400</a> after 360 days (random delay up to 30 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Allow them to settle on [settlePlanet_tosk.GetName].</h2>
+
+<p>Button text key: <code>STH_gamma.235.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "settlePlanet tosk" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+50 Add Experience</li></ul></li>
+<li><strong>Target "settlePlanet tosk":</strong><ul>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:ToskSpecies</li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_1"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 2: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_2"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 3: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: They are not welcome within our borders.</h2>
+
+<p>Button text key: <code>STH_gamma.235.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+50 Add Experience</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_1"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 2: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_2"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 3: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_3"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">STH_gamma.400</a> after 360 days (random delay up to 30 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.233.html">Ship defence complete</a> (<code>STH_gamma.233</code>) - via option 1 "Well done."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>) - from option 1, option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 66 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.102.html"><code>STH_gamma.102</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.110.html">Gamma Quadrant... Intresting Planet on sensors</a> (<code>STH_gamma.110</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.235.html">Freedom for the Tosk</a> (<code>STH_gamma.235</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

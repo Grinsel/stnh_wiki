@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>War Posture Policy - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/war_posture_policy.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>War Posture Policy</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>war_posture_policy</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=war_posture_policy">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=war_posture_policy</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 4</li>
+<li><strong>File:</strong> <code>STH_policies.txt</code></li>
+<li><strong>Name key:</strong> <code>policy_war_posture_policy</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>This Policy defines our empires stance during war time.</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li>The owner exists</li>
+<li><strong>The owner:</strong><ul>
+  <li>Is a normal country</li>
+  <li>Is not an Assimilator</li>
+  <li>Is Undine Empire: <strong>no</strong></li></ul></li>
+</ul>
+
+<h2>Allow</h2>
+
+<p>Conditions to change this policy (allow; not shown on the interactive page):</p>
+
+<ul>
+<li><em>Always</em></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: No Stance</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>policy_war_posture_normal</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>No stance is taking during war.</p>
+
+<p>No modifiers listed.</p>
+
+<h4>Potential of No Stance</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li><em>Always</em></li>
+</ul>
+
+<h4>AI weight of No Stance</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 10</li>
+</ul>
+
+<h3>Option 2: Emergency War time Powers</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>policy_war_posture_emergency_powers</code></li>
+<li><strong>Policy flags:</strong> <code>war_posture_policy_emergency_powers</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Grant Emergency Powers to the governing body to handle the war time situation.</p>
+
+<h4>Modifiers of Emergency War time Powers</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+5 Stability</li>
+  <li>-10 Crime</li>
+  <li>+90% War Exhaustion</li>
+  <li>-5% Unity Production</li></ul></li>
+</ul>
+
+<h4>Potential of Emergency War time Powers</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is at war</li></ul></li>
+</ul>
+
+<h4>AI weight of Emergency War time Powers</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 5</li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has <strong>Authoritarian</strong> ethic</li></ul></li></ul></li>
+<li><strong>Less likely (x0.5)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has <strong>Egalitarian</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<h3>Option 3: Full Mobilisation</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>policy_war_posture_total_mobilisation</code></li>
+<li><strong>Policy flags:</strong> <code>war_posture_policy_total_mobilisation</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>Full mobilisation of our war time efforts.</p>
+
+<h4>Modifiers of Full Mobilisation</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+10% Shipclass Military Build Speed</li>
+  <li>-5% Shipyard Build Cost</li>
+  <li>+5% Planet Districts Consumer Goods Upkeep</li></ul></li>
+</ul>
+
+<h4>Potential of Full Mobilisation</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is at war</li></ul></li>
+</ul>
+
+<h4>AI weight of Full Mobilisation</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 4</li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has <strong>Militarist</strong> ethic OR Has <strong>Fanatic Militarist</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<h3>Option 4: Seek Peace</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>policy_war_posture_seek_peace</code></li>
+<li><strong>Policy flags:</strong> <code>war_posture_policy_seek_peace</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>We will aim to seak a peaceful resolution.</p>
+
+<h4>Modifiers of Seek Peace</h4>
+
+<p>Effects while this option is active:</p>
+
+<ul>
+<li><strong>Modifier:</strong><ul>
+  <li>+90% War Exhaustion</li>
+  <li>-5% Unity Production</li>
+  <li>-5% Influence Production</li></ul></li>
+</ul>
+
+<h4>Potential of Seek Peace</h4>
+
+<p>Conditions for this option to be available (potential; not shown on the interactive page):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is at war</li></ul></li>
+</ul>
+
+<h4>AI weight of Seek Peace</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li>Base priority: 1</li>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Has <strong>Pacifist</strong> ethic OR Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Abandoned colony - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.1000.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Abandoned colony</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_theAndroid_event.1000</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-theandroid-event.html">Events &gt; STH_theAndroid_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_theAndroid_event&amp;selectedEvent=STH_theAndroid_event.1000">https://www.stnewhorizons.org/events.html?namespace=STH_theAndroid_event&amp;selectedEvent=STH_theAndroid_event.1000</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_theAndroid_event</code> (faction: generic, category: anomaly, 11 events)</li>
+<li><strong>Title:</strong> Abandoned colony (text key <code>STH_theAndroid_event.1000.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_theAndroid2</code> (<a href="https://www.stnewhorizons.org/pictures/theAndroid2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_theAndroid.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>It appears that [From.GetName] at one point hosted a Human population before being eradicated. Time has worn the buildings, but one structure appears fully preserved.</p>
+
+<p>On investigation the away team is surprised to discover a Humanoid machine - an android - partially disassembled on a raised table within the structure.</p>
+
+<p>Scans reveal however that the machine is unrecoverable, having suffered significant damage over the years.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>It appears that [From.GetName] at one point hosted a Human population before being eradicated. Time has worn the buildings, but one structure appears fully preserved.</p>
+
+<p>On investigation the away team is surprised to discover a Humanoid machine - an android - partially disassembled on a raised table within the structure.</p>
+
+<p>Scans reveal however that the machine is unrecoverable, having suffered significant damage over the years.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li>
+  <li>Has communications with The root scope -&gt; The owner</li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>It appears that [From.GetName] at one point hosted a population of unknown aliens before being eradicated. Time has worn the buildings, but one structure appears fully preserved.</p>
+
+<p>On investigation the away team is surprised to discover a bipedal machine - an android - partially disassembled on a raised table within the structure.</p>
+
+<p>Scans reveal however that the machine is unrecoverable, having suffered significant damage over the years.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li>
+    <li>Has communications with The root scope -&gt; The owner</li></ul></li>
+  <li><strong>The owner:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Create a new species:</strong><ul>
+    <li>Name: Android</li>
+    <li>Class: Android</li>
+    <li>Portrait: Data 01</li>
+    <li><strong>Traits:</strong><ul>
+      <li>Trait: Android</li>
+      <li>Trait: Custom-Made</li></ul></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set species flag <em>"cybernetic_species"</em></li>
+      <li>Set species flag <em>"android_species"</em></li></ul></li></ul></li>
+  <li><strong>Last Created Species:</strong><ul>
+    <li>Remember this as target <em>"androidSpecies"</em></li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Scientist</li>
+        <li>Species: Event Target:AndroidSpecies</li>
+        <li>Name: Data</li>
+        <li>+1 Skill</li>
+        <li>+1 Set Age</li>
+        <li><strong>Traits:</strong><ul>
+          <li>Trait: Spark of Genius</li>
+          <li>Trait: Observant</li></ul></li></ul></li>
+      <li><strong>The newly created leader:</strong><ul>
+        <li>Set Gender: Male</li>
+        <li>Set leader flag <em>"androidData"</em></li>
+        <li>Remember this as target <em>"androidLeader"</em></li>
+        <li>Exile leader as: androidLeader</li></ul></li>
+      <li>Set global flag <em>"data_disassembled"</em></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Official</li>
+        <li>Species: Event Target:AndroidSpecies</li>
+        <li>Name: Lore</li>
+        <li>+1 Skill</li>
+        <li>+1 Set Age</li>
+        <li><strong>Traits:</strong><ul>
+          <li>Trait: Spark of Genius</li>
+          <li>Trait: Fortifier</li></ul></li></ul></li>
+      <li><strong>The newly created leader:</strong><ul>
+        <li>Set Gender: Male</li>
+        <li>Set leader flag <em>"androidLore"</em></li>
+        <li>Remember this as target <em>"androidLeader"</em></li>
+        <li>Exile leader as: androidLeader</li></ul></li>
+      <li>Set global flag <em>"lore_disassembled"</em></li></ul></li>
+    <li><strong>10:</strong><ul>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: General</li>
+        <li>Species: Event Target:AndroidSpecies</li>
+        <li>Name: B4</li>
+        <li>+1 Skill</li>
+        <li>+1 Set Age</li>
+        <li><strong>Traits:</strong><ul>
+          <li>Trait: Arrested Development</li>
+          <li>Trait: Defender</li></ul></li></ul></li>
+      <li><strong>The newly created leader:</strong><ul>
+        <li>Set Gender: Male</li>
+        <li>Set leader flag <em>"androidB4"</em></li>
+        <li>Remember this as target <em>"androidLeader"</em></li>
+        <li>Exile leader as: androidLeader</li></ul></li>
+      <li>Set global flag <em>"b4_disassembled"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Unfortunate.</li>
+</ol>
+
+<h2>Option 1 of 1: Unfortunate.</h2>
+
+<p>Button text key: <code>STH_theAndroid_event.1000.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Very Small Scaling Research Reward:</strong><ul>
+    <li>Research Type: Engineering Research</li></ul></li>
+  <li><strong>Very Small Scaling Research Reward:</strong><ul>
+    <li>Research Type: Physics Research</li></ul></li>
+  <li><strong>Very Small Scaling Research Reward:</strong><ul>
+    <li>Research Type: Society Research</li></ul></li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>android_species</code>, <code>androidB4</code>, <code>androidData</code>, <code>androidLore</code>, <code>b4_disassembled</code>, <code>cybernetic_species</code>, <code>data_disassembled</code>, <code>lore_disassembled</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

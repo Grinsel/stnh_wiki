@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Starbase Control - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_flavour.145.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Starbase Control</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_flavour.145</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.html">Events &gt; STH_federation_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.145">https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&amp;selectedEvent=STH_federation_flavour.145</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_flavour</code> (faction: federation, category: misc, 80 events)</li>
+<li><strong>Title:</strong> Starbase Control (text key <code>STH_federation_flavour.145.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>federation_council_room</code></li>
+<li><strong>Source file:</strong> <code>STH_federation_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>As part of the transfer of fleet control to Starfleet, our Starbase will be transitioned to Starfleet control, except the Starbase belonging to our Capital. If we wish to control all Starbases it can be agreed here.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>From:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"situation_federation_membership_starbase"</em> is set</li></ul></li>
+<li><strong>FromFrom:</strong><ul>
+  <li>Has Ufp Membership Situation Stage 3: <strong>yes</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has Situation Flag: Situation Federation Membership Event Cooldown</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>FromFrom:</strong><ul>
+  <li><strong>Set Timed Situation Flag:</strong><ul>
+    <li>Flag: Situation Federation Membership Event Cooldown</li>
+    <li><code>days = 90</code></li></ul></li></ul></li>
+<li><strong>From:</strong><ul>
+  <li>Set country flag <em>"situation_federation_membership_starbase"</em></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader Class: Official</li></ul></li>
+  <li>Remember this as target <em>"accessionStateLeader"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Take Control of all Starbases.</li>
+<li>Leave Capital Starbase.</li>
+</ol>
+
+<h2>Option 1 of 2: Take Control of all Starbases.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.145.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Has Country Resource:</strong><ul>
+  <li>Type: Unity</li>
+  <li>Amount: more than 250</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Unity -250</li>
+<li><strong>From:</strong><ul>
+  <li>Set country flag <em>"situation_federation_membership_starbase_agree"</em></li></ul></li>
+<li><strong>FromFrom:</strong><ul>
+  <li>Set Situation Locked: <strong>no</strong></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>situation_federation_membership_starbase_agree</code></p>
+
+<h2>Option 2 of 2: Leave Capital Starbase.</h2>
+
+<p>Button text key: <code>STH_federation_flavour.145.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>FromFrom:</strong><ul>
+  <li>+50 Add Situation Progress</li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>situation_federation_membership_starbase</code>, <code>situation_federation_membership_starbase_agree</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

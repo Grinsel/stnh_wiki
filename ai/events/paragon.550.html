@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Death of a Great Leader - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/paragon.550.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Death of a Great Leader</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>paragon.550</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/paragon.html">Events &gt; paragon</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=paragon&amp;selectedEvent=paragon.550">https://www.stnewhorizons.org/events.html?namespace=paragon&amp;selectedEvent=paragon.550</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>paragon</code> (faction: generic, category: misc, 26 events)</li>
+<li><strong>Title:</strong> Death of a Great Leader (text key <code>paragon.550.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_leader_funeral</code> (<a href="https://www.stnewhorizons.org/pictures/leader_funeral.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>paragon_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our great [From.GetTitle] [From.GetName] has passed away at the age of [From.GetAge] while in service to our empire. The people clamor for a memorial service to honor this leader's contribution to the [Root.GetName]. A grand event will give everyone closure, and bolster our ideals.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Set leader flag <em>"funeral_option_private"</em></li>
+  <li>Set variable <em>"num_funeral_options_added"</em> = 1</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Leader flag <em>"was_ruler_before_death"</em> is set</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set leader flag <em>"funeral_option_public"</em></li>
+    <li>Set variable <em>"num_funeral_options_added"</em> = 1</li></ul></li>
+  <li><strong>Repeat while:</strong><ul>
+    <li><code>count = 3</code></li>
+    <li><strong>Where:</strong><ul>
+      <li>Set variable <em>"num_funeral_options_added"</em> = [object Object]</li></ul></li>
+    <li>Set variable <em>"num_funeral_options_added"</em> = 1</li>
+    <li><strong>Randomly choose one of:</strong><ul>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Leader flag <em>"funeral_option_public"</em> is set</li></ul></li>
+        <li>Set leader flag <em>"funeral_option_public"</em></li></ul></li>
+      <li><strong>30:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Leader flag <em>"funeral_option_negative_traits"</em> is set</li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>Num Leader Traits:</strong><ul>
+            <li>Value: fewer than 3</li>
+            <li>Negative: <strong>yes</strong></li>
+            <li>Count Tiers: <strong>yes</strong></li></ul></li></ul></li>
+        <li>Set leader flag <em>"funeral_option_negative_traits"</em></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Leader flag <em>"funeral_option_materialist"</em> is set</li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>None of these:</strong><ul>
+            <li>Has <strong>Materialist</strong> ethic</li>
+            <li><strong>The root scope:</strong><ul>
+              <li>Is Materialist</li></ul></li></ul></li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>The species:</strong><ul>
+            <li>Species class is <strong>Mechanical</strong> OR Species class is <strong>Machine</strong></li></ul></li></ul></li>
+        <li>Set leader flag <em>"funeral_option_materialist"</em></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Leader flag <em>"funeral_option_spiritualist"</em> is set</li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>None of these:</strong><ul>
+            <li>Has <strong>Spiritualist</strong> ethic</li>
+            <li><strong>The root scope:</strong><ul>
+              <li>Is Spiritualist</li></ul></li></ul></li></ul></li>
+        <li>Set leader flag <em>"funeral_option_spiritualist"</em></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Leader flag <em>"funeral_option_militarist"</em> is set</li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>None of these:</strong><ul>
+            <li>Has <strong>Militarist</strong> ethic</li>
+            <li><strong>The root scope:</strong><ul>
+              <li>Is Militarist</li></ul></li></ul></li></ul></li>
+        <li>Set leader flag <em>"funeral_option_militarist"</em></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Leader flag <em>"funeral_option_pacifist"</em> is set</li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>None of these:</strong><ul>
+            <li>Has <strong>Pacifist</strong> ethic</li>
+            <li><strong>The root scope:</strong><ul>
+              <li>Is Pacifist</li></ul></li></ul></li></ul></li>
+        <li>Set leader flag <em>"funeral_option_pacifist"</em></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Leader flag <em>"funeral_option_xenophobe"</em> is set</li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>None of these:</strong><ul>
+            <li>Has <strong>Xenophobe</strong> ethic</li>
+            <li><strong>The root scope:</strong><ul>
+              <li>Is Xenophobe</li></ul></li></ul></li></ul></li>
+        <li>Set leader flag <em>"funeral_option_xenophobe"</em></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Leader flag <em>"funeral_option_xenophile"</em> is set</li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>None of these:</strong><ul>
+            <li>Has <strong>Xenophile</strong> ethic</li>
+            <li><strong>The root scope:</strong><ul>
+              <li>Is Xenophile</li></ul></li></ul></li></ul></li>
+        <li>Set leader flag <em>"funeral_option_xenophile"</em></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Leader flag <em>"funeral_option_authoritarian"</em> is set</li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>None of these:</strong><ul>
+            <li>Has <strong>Authoritarian</strong> ethic</li>
+            <li><strong>The root scope:</strong><ul>
+              <li>Is Authoritarian</li></ul></li></ul></li></ul></li>
+        <li>Set leader flag <em>"funeral_option_authoritarian"</em></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Leader flag <em>"funeral_option_egalitarian"</em> is set</li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>None of these:</strong><ul>
+            <li>Has <strong>Egalitarian</strong> ethic</li>
+            <li><strong>The root scope:</strong><ul>
+              <li>Is Egalitarian</li></ul></li></ul></li></ul></li>
+        <li>Set leader flag <em>"funeral_option_egalitarian"</em></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Leader flag <em>"funeral_option_megacorp"</em> is set</li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>The root scope:</strong><ul>
+            <li>Is not a Megacorp</li></ul></li></ul></li>
+        <li>Set leader flag <em>"funeral_option_megacorp"</em></li></ul></li>
+      <li><strong>10:</strong><ul>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li>Leader flag <em>"funeral_option_plantoid_fungoid"</em> is set</li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>The species:</strong><ul>
+            <li><strong>None of these:</strong><ul>
+              <li>Species class is <strong>PLANT</strong></li>
+              <li>Species class is <strong>FUN</strong></li>
+              <li>Species class is <strong>PRE PLANT</strong></li>
+              <li>Species class is <strong>PRE FUN</strong></li></ul></li></ul></li></ul></li>
+        <li><strong>Modifier:</strong><ul>
+          <li><code>factor = 0</code></li>
+          <li><strong>The root scope:</strong><ul>
+            <li><strong>None of the following:</strong><ul>
+              <li><strong>For any owned planet where:</strong><ul>
+                <li>Is a colony</li></ul></li></ul></li></ul></li></ul></li>
+        <li>Set leader flag <em>"funeral_option_plantoid_fungoid"</em></li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>from = {
+    set_leader_flag = funeral_option_private
+    set_variable = {
+        which = num_funeral_options_added
+        value = 1
+    }
+    if = {
+        limit = {
+            has_leader_flag = was_ruler_before_death
+        }
+        set_leader_flag = funeral_option_public
+        change_variable = {
+            which = num_funeral_options_added
+            value = 1
+        }
+    }
+    while = {
+        count = 3
+        limit = {
+            check_variable = {
+                which = num_funeral_options_added
+                value &lt; 3
+            }
+        }
+        change_variable = {
+            which = num_funeral_options_added
+            value = 1
+        }
+        random_list = {
+            10 = {
+                modifier = {
+                    factor = 0
+                    has_leader_flag = funeral_option_public
+                }
+                set_leader_flag = funeral_option_public
+            }
+            30 = {
+                modifier = {
+                    factor = 0
+                    has_leader_flag = funeral_option_negative_traits
+                }
+                modifier = {
+                    factor = 0
+                    num_leader_traits = {
+                        value &lt; 3
+                        negative = yes
+                        count_tiers = yes
+                    }
+                }
+                set_leader_flag = funeral_option_negative_traits
+            }
+            10 = {
+                modifier = {
+                    factor = 0
+                    has_leader_flag = funeral_option_materialist
+                }
+                modifier = {
+                    factor = 0
+                    NOR = {
+                        has_ethic = ethic_materialist
+                        root = {
+                            is_materialist = yes
+                        }
+                    }
+                }
+                modifier = {
+                    factor = 0
+                    species = {
+                        OR = {
+                            is_species_class = ROBOT
+                            is_species_class = MACHINE
+                        }
+                    }
+                }
+                set_leader_flag = funeral_option_materialist
+            }
+            10 = {
+                modifier = {
+                    factor = 0
+                    has_leader_flag = funeral_option_spiritualist
+                }
+                modifier = {
+                    factor = 0
+                    NOR = {
+                        has_ethic = ethic_spiritualist
+                        root = {
+                            is_spiritualist = yes
+                        }
+                    }
+                }
+                set_leader_flag = funeral_option_spiritualist
+            }
+            10 = {
+                modifier = {
+                    factor = 0
+                    has_leader_flag = funeral_option_militarist
+                }
+                modifier = {
+                    factor = 0
+                    NOR = {
+                        has_ethic = ethic_militarist
+                        root = {
+                            is_militarist = yes
+                        }
+                    }
+                }
+                set_leader_flag = funeral_option_militarist
+            }
+            10 = {
+                modifier = {
+                    factor = 0
+                    has_leader_flag = funeral_option_pacifist
+                }
+                modifier = {
+                    factor = 0
+                    NOR = {
+                        has_ethic = ethic_pacifist
+                        root = {
+                            is_pacifist = yes
+                        }
+                    }
+                }
+                set_leader_flag = funeral_option_pacifist
+            }
+            10 = {
+                modifier = {
+                    factor = 0
+                    has_leader_flag = funeral_option_xenophobe
+                }
+                modifier = {
+                    factor = 0
+                    NOR = {
+                        has_ethic = ethic_xenophobe
+                        root = {
+                            is_xenophobe = yes
+                        }
+                    }
+                }
+                set_leader_flag = funeral_option_xenophobe
+            }
+            10 = {
+                modifier = {
+                    factor = 0
+                    has_leader_flag = funeral_option_xenophile
+                }
+                modifier = {
+                    factor = 0
+                    NOR = {
+                        has_ethic = ethic_xenophile
+                        root = {
+                            is_xenophile = yes
+                        }
+                    }
+                }
+                set_leader_flag = funeral_option_xenophile
+            }
+            10 = {
+                modifier = {
+                    factor = 0
+                    has_leader_flag = funeral_option_authoritarian
+                }
+                modifier = {
+                    factor = 0
+                    NOR = {
+                        has_ethic = ethic_authoritarian
+                        root = {
+                            is_authoritarian = yes
+                        }
+                    }
+                }
+                set_leader_flag = funeral_option_authoritarian
+            }
+            10 = {
+                modifier = {
+                    factor = 0
+                    has_leader_flag = funeral_option_egalitarian
+                }
+                modifier = {
+                    factor = 0
+                    NOR = {
+                        has_ethic = ethic_egalitarian
+                        root = {
+                            is_egalitarian = yes
+                        }
+                    }
+                }
+                set_leader_flag = funeral_option_egalitarian
+            }
+            10 = {
+                modifier = {
+                    factor = 0
+                    has_leader_flag = funeral_option_megacorp
+                }
+                modifier = {
+                    factor = 0
+                    root = {
+                        is_megacorp = no
+                    }
+                }
+                set_leader_flag = funeral_option_megacorp
+            }
+            10 = {
+                modifier = {
+                    factor = 0
+                    has_leader_flag = funeral_option_plantoid_fungoid
+                }
+                modifier = {
+                    factor = 0
+                    species = {
+                        NOR = {
+                            is_species_class = PLANT
+                            is_species_class = FUN
+                            is_species_class = PRE_PLANT
+                            is_species_class = PRE_FUN
+                        }
+                    }
+                }
+                modifier = {
+                    factor = 0
+                    root = {
+                        NOT = {
+                            any_owned_planet = {
+                                is_colony = yes
+                            }
+                        }
+                    }
+                }
+                set_leader_flag = funeral_option_plantoid_fungoid
+            }
+        }
+    }
+}</code></pre>
+
+<h2>Options (13)</h2>
+
+<ol>
+<li>A private procession will suffice.</li>
+<li>Let the masses mourn.</li>
+<li>[From.GetHeSheCap] did nothing to deserve such honors.</li>
+<li>Donate the body to science.</li>
+<li>Chant for [From.GetHisHer] soul.</li>
+<li>Plan a grand parade. Now.</li>
+<li>Set up a foundation in [From.GetHisHer] name.</li>
+<li>Keep it traditional.</li>
+<li>Launch the deceased into space.</li>
+<li>Erect an appropriate memorial.</li>
+<li>A small commemoration will suffice.</li>
+<li>Name a landmark in [From.GetHisHer] honor.</li>
+<li>[From.GetHisHerCap] story does not have to end here...</li>
+</ol>
+
+<h2>Option 1 of 13: A private procession will suffice.</h2>
+
+<p>Button text key: <code>paragon.550.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Leader flag <em>"funeral_option_private"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.552.html">paragon.552</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.552.html">A Private Funeral</a> (<code>paragon.552</code>)</li>
+</ul>
+
+<h2>Option 2 of 13: Let the masses mourn.</h2>
+
+<p>Button text key: <code>paragon.550.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Leader flag <em>"funeral_option_public"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Inline Script:</strong><ul>
+  <li>Script: Events/Resource Cost With Allow</li>
+  <li>$RESOURCE$ $VALUE|0$: Energy Credits</li>
+  <li>Amount: Value:Funeral Cost High</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.551.html">paragon.551</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.551.html">A Public Funeral</a> (<code>paragon.551</code>)</li>
+</ul>
+
+<h2>Option 3 of 13: [From.GetHeSheCap] did nothing to deserve such honors.</h2>
+
+<p>Button text key: <code>paragon.550.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Leader flag <em>"funeral_option_negative_traits"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.553.html">paragon.553</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.553.html">An Awaited Death</a> (<code>paragon.553</code>)</li>
+</ul>
+
+<h2>Option 4 of 13: Donate the body to science.</h2>
+
+<p>Button text key: <code>paragon.550.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Leader flag <em>"funeral_option_materialist"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Ethics Materialist</li>
+  <li>Materialist</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.554.html">paragon.554</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.554.html">From Matter to Matter</a> (<code>paragon.554</code>)</li>
+</ul>
+
+<h2>Option 5 of 13: Chant for [From.GetHisHer] soul.</h2>
+
+<p>Button text key: <code>paragon.550.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Leader flag <em>"funeral_option_spiritualist"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Ethics Spiritualist</li>
+  <li>Spiritualist</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.555.html">paragon.555</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.555.html">A Somber Departure</a> (<code>paragon.555</code>)</li>
+</ul>
+
+<h2>Option 6 of 13: Plan a grand parade. Now.</h2>
+
+<p>Button text key: <code>paragon.550.f</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Leader flag <em>"funeral_option_militarist"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Ethics Militarist</li>
+  <li>Militarist</li></ul></li>
+<li><strong>Inline Script:</strong><ul>
+  <li>Script: Events</li>
+  <li><code>resource_cost_with_allow = true</code></li>
+  <li>$RESOURCE$ $VALUE|0$: Energy Credits</li>
+  <li>Amount: Value:Funeral Cost Medium</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.556.html">paragon.556</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.556.html">A Distinguished Farewell</a> (<code>paragon.556</code>)</li>
+</ul>
+
+<h2>Option 7 of 13: Set up a foundation in [From.GetHisHer] name.</h2>
+
+<p>Button text key: <code>paragon.550.g</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Leader flag <em>"funeral_option_pacifist"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Ethics Pacifist</li>
+  <li>Pacifist</li></ul></li>
+<li><strong>Inline Script:</strong><ul>
+  <li>Script: Events</li>
+  <li><code>resource_cost_with_allow = true</code></li>
+  <li>$RESOURCE$ $VALUE|0$: Energy Credits</li>
+  <li>Amount: Value:Funeral Cost Medium</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.557.html">paragon.557</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.557.html">Foundation</a> (<code>paragon.557</code>)</li>
+</ul>
+
+<h2>Option 8 of 13: Keep it traditional.</h2>
+
+<p>Button text key: <code>paragon.550.h</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Leader flag <em>"funeral_option_xenophobe"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Ethics Xenophobe</li>
+  <li>Xenophobe</li></ul></li>
+<li><strong>Inline Script:</strong><ul>
+  <li>Script: Events</li>
+  <li><code>resource_cost_with_allow = true</code></li>
+  <li>$RESOURCE$ $VALUE|0$: Energy Credits</li>
+  <li>Amount: Value:Funeral Cost Low</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.558.html">paragon.558</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.558.html">A Traditional Funeral</a> (<code>paragon.558</code>)</li>
+</ul>
+
+<h2>Option 9 of 13: Launch the deceased into space.</h2>
+
+<p>Button text key: <code>paragon.550.i</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Leader flag <em>"funeral_option_xenophile"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Ethics Xenophile</li>
+  <li>Xenophile</li></ul></li>
+<li><strong>Inline Script:</strong><ul>
+  <li>Script: Events</li>
+  <li><code>resource_cost_with_allow = true</code></li>
+  <li>$RESOURCE$ $VALUE|0$: Energy Credits</li>
+  <li>Amount: Value:Funeral Cost Low</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.559.html">paragon.559</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.559.html">Silent Voyage</a> (<code>paragon.559</code>)</li>
+</ul>
+
+<h2>Option 10 of 13: Erect an appropriate memorial.</h2>
+
+<p>Button text key: <code>paragon.550.j</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Leader flag <em>"funeral_option_authoritarian"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Ethics Authoritarian</li>
+  <li>Authoritarian</li></ul></li>
+<li><strong>Inline Script:</strong><ul>
+  <li>Script: Events</li>
+  <li><code>resource_cost_with_allow = true</code></li>
+  <li>$RESOURCE$ $VALUE|0$: Energy Credits</li>
+  <li>Amount: Value:Funeral Cost Medium</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.560.html">paragon.560</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.560.html">A Towering Figure</a> (<code>paragon.560</code>)</li>
+</ul>
+
+<h2>Option 11 of 13: A small commemoration will suffice.</h2>
+
+<p>Button text key: <code>paragon.550.k</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Leader flag <em>"funeral_option_egalitarian"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Icon:</strong><ul>
+  <li>Icon: GFX Ethics Egalitarian</li>
+  <li>Egalitarian</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.561.html">paragon.561</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.561.html">Name on the Wall</a> (<code>paragon.561</code>)</li>
+</ul>
+
+<h2>Option 12 of 13: Name a landmark in [From.GetHisHer] honor.</h2>
+
+<p>Button text key: <code>paragon.550.l</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has authority type <strong>Corporate</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Inline Script:</strong><ul>
+  <li>Script: Events</li>
+  <li><code>resource_cost_with_allow = true</code></li>
+  <li>$RESOURCE$ $VALUE|0$: Energy Credits</li>
+  <li>Amount: Value:Funeral Cost Medium</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.562.html">paragon.562</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.562.html">Landmark</a> (<code>paragon.562</code>)</li>
+</ul>
+
+<h2>Option 13 of 13: [From.GetHisHerCap] story does not have to end here...</h2>
+
+<p>Button text key: <code>paragon.550.m</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Leader flag <em>"funeral_option_plantoid_fungoid"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/paragon.563.html">paragon.563</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.563.html">New Life</a> (<code>paragon.563</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.549.html"><code>paragon.549</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (13)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.551.html">A Public Funeral</a> (<code>paragon.551</code>) - from option 2</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.552.html">A Private Funeral</a> (<code>paragon.552</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.553.html">An Awaited Death</a> (<code>paragon.553</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.554.html">From Matter to Matter</a> (<code>paragon.554</code>) - from option 4</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.555.html">A Somber Departure</a> (<code>paragon.555</code>) - from option 5</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.556.html">A Distinguished Farewell</a> (<code>paragon.556</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.557.html">Foundation</a> (<code>paragon.557</code>) - from option 7</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.558.html">A Traditional Funeral</a> (<code>paragon.558</code>) - from option 8</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.559.html">Silent Voyage</a> (<code>paragon.559</code>) - from option 9</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.560.html">A Towering Figure</a> (<code>paragon.560</code>) - from option 10</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.561.html">Name on the Wall</a> (<code>paragon.561</code>) - from option 11</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.562.html">Landmark</a> (<code>paragon.562</code>) - from option 12</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/paragon.563.html">New Life</a> (<code>paragon.563</code>) - from option 13</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 17 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/paragon.549.html"><code>paragon.549</code></a>; this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/paragon.549.html"><code>paragon.549</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/paragon.550.html">Death of a Great Leader</a> (<code>paragon.550</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>funeral_option_authoritarian</code>, <code>funeral_option_egalitarian</code>, <code>funeral_option_materialist</code>, <code>funeral_option_megacorp</code>, <code>funeral_option_militarist</code>, <code>funeral_option_negative_traits</code>, <code>funeral_option_pacifist</code>, <code>funeral_option_plantoid_fungoid</code>, <code>funeral_option_private</code>, <code>funeral_option_public</code>, <code>funeral_option_spiritualist</code>, <code>funeral_option_xenophile</code>, <code>funeral_option_xenophobe</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

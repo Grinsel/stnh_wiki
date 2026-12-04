@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Starship Design Breakthrough - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_technology.1020.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Starship Design Breakthrough</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_technology.1020</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-technology.html">Events &gt; STH_technology</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.1020">https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.1020</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_technology</code> (faction: generic, category: misc, 97 events)</li>
+<li><strong>Title:</strong> Starship Design Breakthrough (text key <code>STH_technology.1020.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>generic_science_room</code> (<a href="https://www.stnewhorizons.org/pictures/generic_science_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_technology_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName], my name is [scientist.GetName] and I've been leading a team researching advanced starship designs. I'm pleased to announce that we've made a substantial breakthrough, offering us a number of potential applications to pursue.</p>
+
+<p>Please let us know which of the following avenues you wish us to develop.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Save Engineering Scientist: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>Can you provide more information?</li>
+<li>Advanced Tactical Variants</li>
+<li>Advanced Engineering Variants</li>
+<li>Advanced Support Variants</li>
+<li>Ask again in six months.</li>
+</ol>
+
+<h2>Option 1 of 5: Can you provide more information?</h2>
+
+<p>Button text key: <code>STH_technology.1000.q</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em>Dialog only - no gameplay effects</em></li>
+<li><strong>Response text:</strong> Certainly, [Root.GetRulerTitle]. As you know, following a breakthrough in starship construction techniques, we must decide between three design philosophies. Tactical Variants: These ships are outfitted with additional tactical slots to best outperform our enemies in offensive abilities. Engineering Variants: Additional engineering stations and modules on our ships allow us to outfit our ships with extra armor and hull plating as well as shield generators, thus improving our chances of survival in a fight. Support Variants: Ships of this specialisation are designed with scientific countermeasures and evasion in mind.</li>
+</ul>
+
+<h2>Option 2 of 5: Advanced Tactical Variants</h2>
+
+<p>Button text key: <code>STH_technology.1020.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Tactical Starship Construction Program</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h2>Option 3 of 5: Advanced Engineering Variants</h2>
+
+<p>Button text key: <code>STH_technology.1020.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Engineering Starship Construction Program</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h2>Option 4 of 5: Advanced Support Variants</h2>
+
+<p>Button text key: <code>STH_technology.1020.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Give Technology:</strong><ul>
+    <li>Tech: Support Starship Construction Program</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+<li><strong>More likely (x100)</strong> if Uses Cloaks:</li>
+</ul>
+
+<h2>Option 5 of 5: Ask again in six months.</h2>
+
+<p>Button text key: <code>STH_remind_6_months</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1020.html">STH_technology.1020</a> after 180 days</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1020.html">Starship Design Breakthrough</a> (<code>STH_technology.1020</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.7.html"><code>STH_technology.7</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1020.html">Starship Design Breakthrough</a> (<code>STH_technology.1020</code>) - via option 5 "Ask again in six months."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1020.html">Starship Design Breakthrough</a> (<code>STH_technology.1020</code>) - from option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.7.html"><code>STH_technology.7</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.7.html"><code>STH_technology.7</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1020.html">Starship Design Breakthrough</a> (<code>STH_technology.1020</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1101.html">Cruiser Prototype</a> (<code>STH_technology.1101</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1102.html">Battlecruiser Prototype</a> (<code>STH_technology.1102</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1103.html">Battleship Prototype</a> (<code>STH_technology.1103</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1104.html">Heavy Raider Prototype</a> (<code>STH_technology.1104</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

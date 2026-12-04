@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Contact Report: Simple Forms of Life - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/story.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Contact Report: Simple Forms of Life</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>story.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/story.html">Events &gt; story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.1">https://www.stnewhorizons.org/events.html?namespace=story&amp;selectedEvent=story.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>story</code> (faction: generic, category: story, 28 events)</li>
+<li><strong>Title:</strong> Contact Report: Simple Forms of Life (text key <code>story.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_news_room</code> (<a href="https://www.stnewhorizons.org/pictures/news_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>No text of its own (the text is chosen inside the condition below).</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Depending on:</strong><ul>
+  <li>Trigger: Has Ethic</li>
+  <li><strong>Fanatic Spiritualist:</strong><ul>
+    <li>The [Root.GetName] is abuzz with news of the alien organisms discovered some time ago. [Root.GetSpeciesAdj] theologians have been partaking in arcane rites since this first sign that divine providence extends outside of [Root.Capital.GetName], attempting to find new answers.</li></ul></li>
+  <li><strong>Fanatic Xenophobe:</strong><ul>
+    <li>The [Root.GetName] is abuzz with news of the alien organisms discovered some time ago. While far from intelligent, there is life out there. An inescapable reality, and a deeply unsettling prospect.</li></ul></li>
+  <li><strong>Fanatic Xenophile:</strong><ul>
+    <li>The [Root.GetName] is abuzz with news of the alien organisms discovered some time ago. These little evolutionary marvels kindle in the [Root.GetSpeciesAdj] people a renewed hope of first contact with intelligent beings.</li></ul></li>
+  <li><strong>Spiritualist:</strong><ul>
+    <li>The [Root.GetName] is abuzz with news of the alien organisms discovered some time ago. [Root.GetSpeciesAdj] theologians have been partaking in arcane rites since this first sign that divine providence extends outside of [Root.Capital.GetName], attempting to find new answers.</li></ul></li>
+  <li><strong>Xenophobe:</strong><ul>
+    <li>The [Root.GetName] is abuzz with news of the alien organisms discovered some time ago. While far from intelligent, there is life out there. An inescapable reality, and a deeply unsettling prospect.</li></ul></li>
+  <li><strong>Xenophile:</strong><ul>
+    <li>The [Root.GetName] is abuzz with news of the alien organisms discovered some time ago. These little evolutionary marvels kindle in the [Root.GetSpeciesAdj] people a renewed hope of first contact with intelligent beings.</li></ul></li>
+  <li><strong>Gestalt Consciousness:</strong><ul>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Has civic <strong>Determined Exterminator</strong></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Alien microbes of an organic nature have been detected. Models for the probability of organic alien sapients have been adjusted accordingly. If they exist, they will be found. They will be exterminated.</li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li>We have confirmed the existence of lower forms of organic life outside of [Root.Capital.GetName]'s biosphere.</li></ul></li></ul></li>
+  <li><strong>Fail text:</strong><ul>
+    <li>The [Root.GetName] is abuzz with news of the alien organisms discovered some time ago. While far from intelligent, there is life out there.</li></ul></li></ul></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Normal Events: <strong>yes</strong></li>
+<li>Is a normal country</li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"Story1"</em> is set</li>
+  <li>Country flag <em>"Story2"</em> is set</li>
+  <li>Country flag <em>"Story3"</em> is set</li>
+  <li>Country flag <em>"Story4"</em> is set</li>
+  <li>Country flag <em>"Story5"</em> is set</li>
+  <li>Country flag <em>"Story6"</em> is set</li>
+  <li>Country flag <em>"Story7"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"first_alien_life"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"first_alien_life"</em></li></ul></li>
+<li>Set country flag <em>"StoryFirst"</em></li>
+<li>Set country flag <em>"Story1"</em></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Intriguing.</li>
+<li>Disconcerting.</li>
+</ol>
+
+<h2>Option 1 of 2: Intriguing.</h2>
+
+<p>Button text key: <code>INTRIGUING</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has <strong>Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Disconcerting.</h2>
+
+<p>Button text key: <code>DISCONCERTING</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophobe</strong> ethic</li>
+</ul>
+
+<h2>Triggered By (6)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.90.html">Grasping Vines</a> (<code>anomaly.90</code>) - via option 1 "A triffidian menace."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.105.html">Old-Timey Tunes</a> (<code>anomaly.105</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.180.html">Nimkip</a> (<code>anomaly.180</code>) - via option 1 "Delightful."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.2510.html">Ocean Beneath the Ice</a> (<code>anomaly.2510</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4005.html">Fragments of Life</a> (<code>anomaly.4005</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.4075.html">Strength from Small Places</a> (<code>anomaly.4075</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 9 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/anomaly.2510.html">Ocean Beneath the Ice</a> (<code>anomaly.2510</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/anomaly.2510.html">Ocean Beneath the Ice</a> (<code>anomaly.2510</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.1.html">Contact Report: Simple Forms of Life</a> (<code>story.1</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.105.html">Old-Timey Tunes</a> (<code>anomaly.105</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.180.html">Nimkip</a> (<code>anomaly.180</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4005.html">Fragments of Life</a> (<code>anomaly.4005</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4075.html">Strength from Small Places</a> (<code>anomaly.4075</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/anomaly.90.html">Grasping Vines</a> (<code>anomaly.90</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4076.html">Strength from Small Places</a> (<code>anomaly.4076</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/anomaly.4077.html">Strength from Small Places</a> (<code>anomaly.4077</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>first_alien_life</code>, <code>Story1</code>, <code>StoryFirst</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

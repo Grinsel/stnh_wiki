@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Deep Space Station Construction - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/megastructures/deep_space_station_build_stage_1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Deep Space Station Construction</h1>
+
+<ul>
+<li><strong>Type:</strong> Megastructure</li>
+<li><strong>ID:</strong> <code>deep_space_station_build_stage_1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures &gt; STNH megastructures</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=deep_space_station_build_stage_1">https://www.stnewhorizons.org/economy.html?tab=megastructures&amp;select=deep_space_station_build_stage_1</a></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Lay the foundations for a new deep space station to defend our borders.</p>
+
+<h2>Stats</h2>
+
+<ul>
+<li><strong>Origin:</strong> STNH (shown on the wiki page by default)</li>
+<li><strong>Build Time:</strong> 850 days</li>
+<li><strong>Entity:</strong> <code>fed_ent_naval_museum_entity</code></li>
+<li><strong>Construction entity:</strong> <code>fed_ent_naval_museum_entity</code></li>
+<li><strong>Upgrade From:</strong> none in the data</li>
+<li><strong>Portrait:</strong> <code>GFX_megastructure_construction_background</code></li>
+<li><strong>File:</strong> <code>STH_deep_space_stations.txt</code></li>
+</ul>
+
+<h2>Prerequisites</h2>
+
+<p>No technology prerequisites in the data.</p>
+
+<h2>Resources (cost, upkeep, production)</h2>
+
+<ul>
+<li>Category: Megastructures</li>
+<li><strong>Cost:</strong><ul>
+  <li>+75 Duranium Plates</li>
+  <li>+7500 Alloys</li>
+  <li>+300 Trained Officers</li>
+  <li>+5 Tallonian Crystal</li>
+  <li>+150 Kemocite</li>
+  <li>+175 Unity</li></ul></li>
+</ul>
+
+<h2>Potential (when it appears as an option)</h2>
+
+<ul>
+<li>Is Major Country: <strong>yes</strong></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"undine_vanguard"</em> is set</li>
+  <li>Is Borg Empire: <strong>yes</strong></li>
+  <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+<li>Has researched <strong>Large Scale Space Manufacturing</strong></li>
+<li><strong>Not all of these:</strong><ul>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"deep_space_1"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"deep_space_2"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"deep_space_3"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"deep_space_4"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"deep_space_5"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"deep_space_6"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"deep_space_7"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"deep_space_8"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"deep_space_09"</em> is set</li></ul></li>
+  <li><strong>For any owned ship where:</strong><ul>
+    <li>Ship flag <em>"deep_space_10"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Possible (conditions to build)</h2>
+
+<ul>
+<li>starbase exists</li>
+<li>Is Inside Border: From</li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"deep_space_station_cooldown"</em> is set</li></ul></li>
+</ul>
+
+<h2>On Build Complete (what happens when finished)</h2>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Remember this as target <em>"deep_space_station_owner"</em></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is AI-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"deep_space_station_cooldown"</em> (35 years)</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Is player-controlled</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Set country flag <em>"deep_space_station_cooldown"</em> (10 years)</li></ul></li></ul></li>
+<li><strong>The source's source -&gt; The planet:</strong><ul>
+  <li>Remember this as target <em>"deep_space_station_location"</em></li>
+  <li>Apply modifier <strong>"Has Megastructure"</strong> for -1 days</li></ul></li>
+<li><strong>Create a new fleet:</strong><ul>
+  <li>Name: Deep Space Station</li>
+  <li><strong>Settings:</strong><ul>
+    <li>Spawn Debris: <strong>no</strong></li>
+    <li>Uses Naval Capacity: <strong>yes</strong></li>
+    <li>Can Change Composition: <strong>no</strong></li>
+    <li>Can Upgrade: <strong>no</strong></li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Transfer ownership to: Target "deep space station owner"</li>
+    <li><strong>Create a new ship:</strong><ul>
+      <li>Name:</li>
+      <li>Design: Deep Space Station</li>
+      <li>Graphical Culture: Event Target:Deep Space Station Owner</li>
+      <li><strong>Effect:</strong><ul>
+        <li><strong>If the following is true:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>For any owned ship where:</strong><ul>
+                <li>Ship flag <em>"deep_space_1"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Set ship flag <em>"deep_space_1"</em></li>
+          <li>Rename to <strong>"Deep Space 1"</strong></li>
+          <li><strong>The fleet:</strong><ul>
+            <li>Set fleet flag <em>"deep_space_1"</em></li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>For any owned ship where:</strong><ul>
+                <li>Ship flag <em>"deep_space_2"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Set ship flag <em>"deep_space_2"</em></li>
+          <li>Rename to <strong>"Deep Space 2"</strong></li>
+          <li><strong>The fleet:</strong><ul>
+            <li>Set fleet flag <em>"deep_space_2"</em></li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>For any owned ship where:</strong><ul>
+                <li>Ship flag <em>"deep_space_3"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Set ship flag <em>"deep_space_3"</em></li>
+          <li>Rename to <strong>"Deep Space 3"</strong></li>
+          <li><strong>The fleet:</strong><ul>
+            <li>Set fleet flag <em>"deep_space_3"</em></li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>For any owned ship where:</strong><ul>
+                <li>Ship flag <em>"deep_space_4"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Set ship flag <em>"deep_space_4"</em></li>
+          <li>Rename to <strong>"Deep Space 4"</strong></li>
+          <li><strong>The fleet:</strong><ul>
+            <li>Set fleet flag <em>"deep_space_4"</em></li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>For any owned ship where:</strong><ul>
+                <li>Ship flag <em>"deep_space_5"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Set ship flag <em>"deep_space_5"</em></li>
+          <li>Rename to <strong>"Deep Space 5"</strong></li>
+          <li><strong>The fleet:</strong><ul>
+            <li>Set fleet flag <em>"deep_space_5"</em></li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>For any owned ship where:</strong><ul>
+                <li>Ship flag <em>"deep_space_6"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Set ship flag <em>"deep_space_6"</em></li>
+          <li>Rename to <strong>"Deep Space 6"</strong></li>
+          <li><strong>The fleet:</strong><ul>
+            <li>Set fleet flag <em>"deep_space_6"</em></li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>For any owned ship where:</strong><ul>
+                <li>Ship flag <em>"deep_space_7"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Set ship flag <em>"deep_space_7"</em></li>
+          <li>Rename to <strong>"Deep Space 8"</strong></li>
+          <li><strong>The fleet:</strong><ul>
+            <li>Set fleet flag <em>"deep_space_7"</em></li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>For any owned ship where:</strong><ul>
+                <li>Ship flag <em>"deep_space_8"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Set ship flag <em>"deep_space_8"</em></li>
+          <li>Rename to <strong>"Deep Space 8"</strong></li>
+          <li><strong>The fleet:</strong><ul>
+            <li>Set fleet flag <em>"deep_space_8"</em></li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>For any owned ship where:</strong><ul>
+                <li>Ship flag <em>"deep_space_09"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Set ship flag <em>"deep_space_09"</em></li>
+          <li>Rename to <strong>"Deep Space 11"</strong></li>
+          <li><strong>The fleet:</strong><ul>
+            <li>Set fleet flag <em>"deep_space_09"</em></li></ul></li></ul></li>
+        <li><strong>Otherwise, if:</strong><ul>
+          <li><strong>None of the following:</strong><ul>
+            <li><strong>The owner:</strong><ul>
+              <li><strong>For any owned ship where:</strong><ul>
+                <li>Ship flag <em>"deep_space_10"</em> is set</li></ul></li></ul></li></ul></li></ul></li>
+        <li><strong>Then do:</strong><ul>
+          <li>Set ship flag <em>"deep_space_10"</em></li>
+          <li>Rename to <strong>"Deep Space 10"</strong></li>
+          <li><strong>The fleet:</strong><ul>
+            <li>Set fleet flag <em>"deep_space_10"</em></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Set Location:</strong><ul>
+      <li><strong>Target:</strong> event_target:deep_space_station_location</li>
+      <li>+10 Distance</li></ul></li>
+    <li>Set fleet flag <em>"deep_space_station_fleet"</em></li></ul></li></ul></li>
+<li>Remove Megastructure: Fromfrom</li>
+</ul>
+
+<h2>Flags set</h2>
+
+<p>Flags that this megastructure's scripts set (useful to find events that check them):</p>
+
+<ul>
+<li><code>deep_space_09</code></li>
+<li><code>deep_space_1</code></li>
+<li><code>deep_space_10</code></li>
+<li><code>deep_space_2</code></li>
+<li><code>deep_space_3</code></li>
+<li><code>deep_space_4</code></li>
+<li><code>deep_space_5</code></li>
+<li><code>deep_space_6</code></li>
+<li><code>deep_space_7</code></li>
+<li><code>deep_space_8</code></li>
+<li><code>deep_space_station_cooldown</code></li>
+<li><code>deep_space_station_fleet</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/megastructures/index.html">Megastructures index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

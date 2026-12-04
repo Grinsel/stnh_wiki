@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The colAndor Scrolls - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The colAndor Scrolls</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tellarite_story.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tellarite-story.html">Events &gt; STH_tellarite_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&amp;selectedEvent=STH_tellarite_story.1">https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&amp;selectedEvent=STH_tellarite_story.1</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tellarite_story</code> (faction: generic, category: story, 26 events)</li>
+<li><strong>Title:</strong> The colAndor Scrolls (text key <code>STH_tellarite_story.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_federationTellar</code> (<a href="https://www.stnewhorizons.org/pictures/federationTellar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tellarite_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Public pressure has been rising across the [Root.GetName] to recover the colAndor Scrolls from the [tellariteCountry.GetName].</p>
+
+<p>Presented to the [tellariteCountry.GetSpeciesName] [tellariteCountry.GetRulerTitle] shortly after first contact, the [tellariteCountry.GetSpeciesName] government have since claimed the temporary nature of the arrangement was never agreed.</p>
+
+<p>The scrolls have enormous cultural value as the earliest known documentation of modern [From.GetSpeciesName] political theory. Their presence on [tellariteCountry.Capital.GetName] is proving intolerable to many.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"andorian_empire"</em> is set</li>
+<li><strong>Not:</strong> Country flag <em>"colAndorScrollsConcern"</em> is set</li>
+<li>Years passed: more than 2</li>
+<li><strong>For any relation where:</strong><ul>
+  <li>Country flag <em>"colAndorScrollsStolen"</em> is set</li>
+  <li>Country flag <em>"tellarian_technocracy"</em> is set</li></ul></li>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li><strong>For any subject where:</strong><ul>
+      <li>Country flag <em>"andorian_empire"</em> is set</li></ul></li>
+    <li><strong>For any subject where:</strong><ul>
+      <li>Country flag <em>"tellarian_technocracy"</em> is set</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"colAndorScrollsConcern"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"colAndorScrollsStolen"</em> is set</li>
+    <li>Country flag <em>"tellarian_technocracy"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"tellariteCountry"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Press the issue.</li>
+<li>The past is the past.</li>
+</ol>
+
+<h2>Option 1 of 2: Press the issue.</h2>
+
+<p>Button text key: <code>STH_tellarite_story.1.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "tellariteCountry":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.2.html">STH_tellarite_story.2</a> after 7 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 10</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.2.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.2</code>)</li>
+</ul>
+
+<h2>Option 2 of 2: The past is the past.</h2>
+
+<p>Button text key: <code>STH_tellarite_story.1.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "tellariteCountry":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.3.html">STH_tellarite_story.3</a> after 7 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.3.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.3</code>)</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_bi_yearly_pulse_country</code></li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.2.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.2</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.3.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.3</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 22 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.1.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.1</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.1.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.1</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.2.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.3.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.3</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.25.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.25</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.26.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.26</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.27.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.27</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.28.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.28</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.30.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.30</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.4.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.4</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.10.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.10</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.11.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.11</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.15.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.15</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.12.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.12</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.13.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.13</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.5.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.5</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.16.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.16</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.17.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.17</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.19.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.19</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.23.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.23</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.7.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.7</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.14.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.14</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tellarite_story.6.html">The colAndor Scrolls</a> (<code>STH_tellarite_story.6</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>colAndorScrollsConcern</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

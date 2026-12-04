@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_technology.2 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_technology.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_technology.2</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_technology.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-technology.html">Events &gt; STH_technology</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.2">https://www.stnewhorizons.org/events.html?namespace=STH_technology&amp;selectedEvent=STH_technology.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_technology</code> (faction: generic, category: misc, 97 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_technology_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Playable Borg Country: <strong>yes</strong></li>
+<li><strong>None of the following:</strong><ul>
+  <li>Country flag <em>"decision_tech_specialization_weapon"</em> is set</li>
+  <li>Country flag <em>"decision_tech_specialization_anti"</em> is set</li>
+  <li>Country flag <em>"decision_tech_specialization_plasma_torp"</em> is set</li>
+  <li>Country flag <em>"decision_tech_phase_interlocker_spec"</em> is set</li>
+  <li>Country flag <em>"decision_tech_society_statecraft_1765"</em> is set</li>
+  <li>Country flag <em>"decision_tech_society_statecraft_989"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Warp-Age Weaponry Design Breakthrough</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_specialization_weapon"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1023.html">STH_technology.1023</a> after 2 days</li>
+  <li>Set country flag <em>"decision_tech_specialization_weapon"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Antiproton Weaponry Breakthrough</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_specialization_anti"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1021.html">STH_technology.1021</a> after 2 days</li>
+  <li>Set country flag <em>"decision_tech_specialization_anti"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Advanced Plasma Explosive Weaponry</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_specialization_plasma_torp"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1022.html">STH_technology.1022</a> after 2 days</li>
+  <li>Set country flag <em>"decision_tech_specialization_plasma_torp"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Phase Interlocker Customisation</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_phase_interlocker_spec"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1022.html">STH_technology.1022</a> after 2 days</li>
+  <li>Set country flag <em>"decision_tech_phase_interlocker_spec"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Tng Era: <strong>no</strong></li>
+  <li>Has researched <strong>Modular Cybernetic Limbs</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_society_statecraft_1765"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.200.html">STH_borg_story.200</a></li>
+  <li>Set country flag <em>"decision_tech_society_statecraft_1765"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is Tng Era: <strong>yes</strong></li>
+  <li>Has researched <strong>Modular Cybernetic Limbs</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_society_statecraft_1765"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.200.html">STH_borg_story.200</a> after 750 days (random delay up to 120 days)</li>
+  <li>Set country flag <em>"decision_tech_society_statecraft_1765"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Has researched <strong>Shielded Thoracic Assembly</strong></li>
+  <li><strong>Not:</strong> Country flag <em>"decision_tech_society_statecraft_989"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.250.html">STH_borg_story.250</a> after 15 days (random delay up to 120 days)</li>
+  <li>Set country flag <em>"decision_tech_society_statecraft_989"</em></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_three_month_tech_check</code></li>
+</ul>
+
+<h2>Triggers (5)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.200.html">Bombardment Protocol Enhancement</a> (<code>STH_borg_story.200</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.250.html">Anomalous Chronometric Signal</a> (<code>STH_borg_story.250</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1021.html">Anti-Proton Technology Breakthrough</a> (<code>STH_technology.1021</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1022.html">Plasma Torpedo Technology Breakthrough</a> (<code>STH_technology.1022</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_technology.1023.html">Weapons Technology Breakthrough</a> (<code>STH_technology.1023</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.2.html"><code>STH_technology.2</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.2.html"><code>STH_technology.2</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.200.html">Bombardment Protocol Enhancement</a> (<code>STH_borg_story.200</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.250.html">Anomalous Chronometric Signal</a> (<code>STH_borg_story.250</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1021.html">Anti-Proton Technology Breakthrough</a> (<code>STH_technology.1021</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1022.html">Plasma Torpedo Technology Breakthrough</a> (<code>STH_technology.1022</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_technology.1023.html">Weapons Technology Breakthrough</a> (<code>STH_technology.1023</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.6.html"><code>STH_borg.6</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>decision_tech_phase_interlocker_spec</code>, <code>decision_tech_society_statecraft_1765</code>, <code>decision_tech_society_statecraft_989</code>, <code>decision_tech_specialization_anti</code>, <code>decision_tech_specialization_plasma_torp</code>, <code>decision_tech_specialization_weapon</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Authorisation Denied - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.24.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Authorisation Denied</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_romulan_flavour.24</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-romulan-flavour.html">Events &gt; STH_romulan_flavour</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&amp;selectedEvent=STH_romulan_flavour.24">https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&amp;selectedEvent=STH_romulan_flavour.24</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_romulan_flavour</code> (faction: romulan, category: misc, 37 events)</li>
+<li><strong>Title:</strong> Authorisation Denied (text key <code>STH_romulan_flavour.24.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>ROOT</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanTNGEra</code> (<a href="https://www.stnewhorizons.org/pictures/romulanTNGEra.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_romulan_flavour_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Captain [Root.GetLeaderName] leans over the container to the retinal scanner and holds steady as a bright red laser scans [officer.GetHerHis] eye. The retinal scanner turns red and a hissing noise is heard. Attempting to jump back, Captain [Root.GetLeaderName] watches as a blue gas puffs directly into [officer.GetHerHis] face, causing [officer.GetHerHim] to fall to the ground, shrieking loudly in pain. Poison courses through [officer.GetHerHis] veins as the world begins to turn red.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"officer"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Not like this...</li>
+</ol>
+
+<h2>Option 1 of 1: Not like this...</h2>
+
+<p>Button text key: <code>STH_romulan_flavour.24.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li><strong>Kill leader:</strong><ul>
+    <li>Show Notification: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Tiny Fixed Unity Cost: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.20.html">An odd report</a> (<code>STH_romulan_flavour.20</code>) - via option 1 "Time to see what's inside."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.25.html"><code>STH_romulan_flavour.25</code></a>; this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.25.html"><code>STH_romulan_flavour.25</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.20.html">An odd report</a> (<code>STH_romulan_flavour.20</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.21.html">Authorisation accepted</a> (<code>STH_romulan_flavour.21</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.22.html">Authorisation Accepted</a> (<code>STH_romulan_flavour.22</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.23.html">Authorisation Denied</a> (<code>STH_romulan_flavour.23</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.24.html">Authorisation Denied</a> (<code>STH_romulan_flavour.24</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

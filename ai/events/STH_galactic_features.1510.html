@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Rubicun Guardian - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_galactic_features.1510.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Rubicun Guardian</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_galactic_features.1510</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.html">Events &gt; STH_galactic_features</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.1510">https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&amp;selectedEvent=STH_galactic_features.1510</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_galactic_features</code> (faction: generic, category: misc, 128 events)</li>
+<li><strong>Title:</strong> Rubicun Guardian (text key <code>STH_galactic_features.1510.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>edo_god_room</code> (<a href="https://www.stnewhorizons.org/pictures/edo_god_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_galactic_features_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>STATE YOUR PURPOSE.</p>
+
+<p>WHY ARE YOU HERE? WHAT DO YOU INTEND TO DO TO MY CHILDREN BELOW? DO NOT INTERFERE WITH THEM.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li><strong>Not:</strong> Is Hostile: Root</li>
+  <li>Country flag <em>"edo_god_country"</em> is set</li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Who are you?</li>
+<li>Your children?</li>
+<li>We intend to claim this system.</li>
+<li>We will not interfere.</li>
+</ol>
+
+<h2>Option 1 of 4: Who are you?</h2>
+
+<p>Button text key: <code>STH_galactic_features.1510.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> WE ARE... YOU WOULD NOT UNDERSTAND. WE ARE BESIDE THIS SPACE, BUT ALSO IN IT. NOW STATE YOUR PURPOSE.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 4: Your children?</h2>
+
+<p>Button text key: <code>STH_galactic_features.1510.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> THEY CALL THEMSELVES EDO, MY CHILDREN BELOW. DO NOT INTERFERE WITH THEM.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 4: We intend to claim this system.</h2>
+
+<p>Button text key: <code>STH_galactic_features.1510.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> YOU WERE WARNED.</li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li><strong>Target:</strong> root</li>
+    <li>Become hostile towards yes</li>
+    <li>Set Neutral: <strong>no</strong></li>
+    <li>Set Friendly: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: We will not interfere.</h2>
+
+<p>Button text key: <code>STH_galactic_features.1510.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> VERY WELL.</li>
+<li><strong>The source:</strong><ul>
+  <li><strong>Set Faction Hostility:</strong><ul>
+    <li><strong>Target:</strong> root</li>
+    <li>Become hostile towards no</li>
+    <li>Set Neutral: <strong>yes</strong></li>
+    <li>Set Friendly: <strong>no</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_custom_diplomacy</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>action.30 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/action.30.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>action.30</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>action.30</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/action.html">Events &gt; action</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.30">https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.30</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>action</code> (faction: generic, category: misc, 78 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>on_action_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country type is <strong>Rebel</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set Country Type: Fail text</li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"slave_rebels"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Playable Country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Reverse Has Relation Flag:</strong><ul>
+        <li>Flag: Rebelling Slaves Former Owner</li>
+        <li>Who: Root</li></ul></li></ul></li>
+    <li>Remember this as target <em>"rsfo"</em></li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Fanatic Materialist</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Target "rsfo":</strong><ul>
+          <li>Has <strong>Fanatic Materialist</strong> ethic</li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Fanatic Spiritualist</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Target "rsfo":</strong><ul>
+          <li>Has <strong>Fanatic Spiritualist</strong> ethic</li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Fanatic Militarist</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Target "rsfo":</strong><ul>
+          <li>Has <strong>Fanatic Militarist</strong> ethic</li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Fanatic Pacifist</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Target "rsfo":</strong><ul>
+          <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Fanatic Xenophile</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Target "rsfo":</strong><ul>
+          <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Fanatic Xenophobe</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Target "rsfo":</strong><ul>
+          <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Fanatic Egalitarian</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Target "rsfo":</strong><ul>
+          <li>Has <strong>Fanatic Egalitarian</strong> ethic</li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Fanatic Authoritarian</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Target "rsfo":</strong><ul>
+          <li>Has <strong>Fanatic Authoritarian</strong> ethic</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Materialist</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Any one of:</strong><ul>
+          <li>Has <strong>Fanatic Materialist</strong> ethic</li>
+          <li>Has <strong>Fanatic Spiritualist</strong> ethic</li>
+          <li><strong>Target "rsfo":</strong><ul>
+            <li>Has <strong>Fanatic Materialist</strong> ethic</li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Spiritualist</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Any one of:</strong><ul>
+          <li>Has <strong>Fanatic Spiritualist</strong> ethic</li>
+          <li>Has <strong>Fanatic Materialist</strong> ethic</li>
+          <li><strong>Target "rsfo":</strong><ul>
+            <li>Has <strong>Fanatic Spiritualist</strong> ethic</li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Militarist</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Any one of:</strong><ul>
+          <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+          <li>Has <strong>Fanatic Pacifist</strong> ethic</li>
+          <li><strong>Target "rsfo":</strong><ul>
+            <li>Has <strong>Fanatic Militarist</strong> ethic</li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Pacifist</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Any one of:</strong><ul>
+          <li>Has <strong>Fanatic Pacifist</strong> ethic</li>
+          <li>Has <strong>Fanatic Militarist</strong> ethic</li>
+          <li><strong>Target "rsfo":</strong><ul>
+            <li>Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Xenophile</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Any one of:</strong><ul>
+          <li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+          <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+          <li><strong>Target "rsfo":</strong><ul>
+            <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Xenophobe</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Any one of:</strong><ul>
+          <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+          <li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+          <li><strong>Target "rsfo":</strong><ul>
+            <li>Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Egalitarian</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Any one of:</strong><ul>
+          <li>Has <strong>Fanatic Egalitarian</strong> ethic</li>
+          <li>Has <strong>Fanatic Authoritarian</strong> ethic</li>
+          <li><strong>Target "rsfo":</strong><ul>
+            <li>Has <strong>Fanatic Egalitarian</strong> ethic</li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>1:</strong><ul>
+      <li>Country Add Ethic: Authoritarian</li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0</code></li>
+        <li><strong>Any one of:</strong><ul>
+          <li>Has <strong>Fanatic Authoritarian</strong> ethic</li>
+          <li>Has <strong>Fanatic Egalitarian</strong> ethic</li>
+          <li><strong>Target "rsfo":</strong><ul>
+            <li>Has <strong>Fanatic Authoritarian</strong> ethic</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Country flag <em>"standard_unrest_rebels"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>70:</strong><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Fanatic Materialist</li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Fanatic Spiritualist</li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Fanatic Militarist</li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Fanatic Pacifist</li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Fanatic Xenophile</li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Fanatic Xenophobe</li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Fanatic Egalitarian</li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Fanatic Authoritarian</li></ul></li></ul></li>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Materialist</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Fanatic Materialist</strong> ethic OR Has <strong>Fanatic Spiritualist</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Spiritualist</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Fanatic Spiritualist</strong> ethic OR Has <strong>Fanatic Materialist</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Militarist</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Fanatic Militarist</strong> ethic OR Has <strong>Fanatic Pacifist</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Pacifist</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Fanatic Pacifist</strong> ethic OR Has <strong>Fanatic Militarist</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Xenophile</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Fanatic Xenophile</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Xenophobe</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Egalitarian</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Fanatic Egalitarian</strong> ethic OR Has <strong>Fanatic Authoritarian</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Authoritarian</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Fanatic Authoritarian</strong> ethic OR Has <strong>Fanatic Egalitarian</strong> ethic</li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>30:</strong><ul>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Materialist</li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Spiritualist</li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Militarist</li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Pacifist</li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Xenophile</li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Xenophobe</li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Egalitarian</li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Authoritarian</li></ul></li></ul></li>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Materialist</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Materialist</strong> ethic OR Has <strong>Spiritualist</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Spiritualist</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Spiritualist</strong> ethic OR Has <strong>Materialist</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Militarist</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Militarist</strong> ethic OR Has <strong>Pacifist</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Pacifist</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Pacifist</strong> ethic OR Has <strong>Militarist</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Xenophile</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Xenophobe</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Xenophobe</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Egalitarian</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Egalitarian</strong> ethic OR Has <strong>Authoritarian</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Authoritarian</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Authoritarian</strong> ethic OR Has <strong>Egalitarian</strong> ethic</li></ul></li></ul></li></ul></li>
+      <li><strong>Randomly choose one of:</strong><ul>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Materialist</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Materialist</strong> ethic OR Has <strong>Spiritualist</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Spiritualist</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Spiritualist</strong> ethic OR Has <strong>Materialist</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Militarist</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Militarist</strong> ethic OR Has <strong>Pacifist</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Pacifist</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Pacifist</strong> ethic OR Has <strong>Militarist</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Xenophile</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Xenophile</strong> ethic OR Has <strong>Xenophobe</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Xenophobe</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Egalitarian</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Egalitarian</strong> ethic OR Has <strong>Authoritarian</strong> ethic</li></ul></li></ul></li>
+        <li><strong>1:</strong><ul>
+          <li>Country Add Ethic: Authoritarian</li>
+          <li><strong>Modifier:</strong><ul>
+            <li><code>factor = 0</code></li>
+            <li>Has <strong>Authoritarian</strong> ethic OR Has <strong>Egalitarian</strong> ethic</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li><strong>The star system:</strong><ul>
+    <li><strong>Every Fleet In System:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Ship class is <strong>Military Station</strong></li></ul></li>
+      <li>Transfer ownership to: The root scope</li></ul></li>
+    <li><strong>Starbase:</strong><ul>
+      <li>Transfer ownership to: The root scope</li></ul></li></ul></li></ul></li>
+<li>Gain Minerals +200, Energy Credits +200, Influence +250</li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_rebels_take_planet</code></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_united_earth_story.1002 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1002.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_united_earth_story.1002</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_united_earth_story.1002</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.html">Events &gt; STH_united_earth_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&amp;selectedEvent=STH_united_earth_story.1002">https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&amp;selectedEvent=STH_united_earth_story.1002</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_united_earth_story</code> (faction: federation, category: story, 97 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Source file:</strong> <code>STH_united_earth_story_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has Carrier Flag: North Star</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Not:</strong> Target "skagaranSpecies" exists</li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>Create a new species:</strong><ul>
+      <li>Name: Skagaran</li>
+      <li>Class: Humanoid</li>
+      <li>Portrait: Skagaran</li>
+      <li>Namelist: Human</li>
+      <li><strong>Traits:</strong><ul>
+        <li>Trait: Survivors</li>
+        <li>Trait: Sedentary</li>
+        <li>Trait: Fragmented Society</li>
+        <li>Ideal Planet Class: Class M-H (Torrid)</li></ul></li>
+      <li><strong>Effect:</strong><ul>
+        <li>Remember this globally as target <em>"skagaranSpecies"</em></li>
+        <li>Set species flag <em>"skagaranSpecies"</em></li></ul></li></ul></li></ul></li>
+  <li>Ensure Human Exist: <strong>yes</strong></li>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: North Star Confederation</li>
+    <li>Type: Primitive</li>
+    <li>Ignore Initial Colony Error: <strong>yes</strong></li>
+    <li><strong>Civics:</strong><ul>
+      <li>Civic: Frontier Spirit</li>
+      <li>Civic: Way of the Gun</li></ul></li>
+    <li>Authority: Oligarchic</li>
+    <li>Auto Delete: <strong>no</strong></li>
+    <li>Name List: Human</li>
+    <li><strong>Ethos:</strong><ul>
+      <li>Ethic: Militarist</li>
+      <li>Ethic: Fanatic Materialist</li></ul></li>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li><strong>Flag:</strong><ul>
+      <li><strong>Icon:</strong><ul>
+        <li>Category: Trek</li>
+        <li>File: North Star.Dds</li></ul></li>
+      <li><strong>Background:</strong><ul>
+        <li>Category: Backgrounds</li>
+        <li>File: 00 Solid.Dds</li></ul></li>
+      <li><strong>Colors:</strong><ul>
+        <li>red</li>
+        <li>red</li>
+        <li>null</li>
+        <li>null</li></ul></li></ul></li>
+    <li>Ship Prefix: NSV</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Graphical Culture: Generic 01</li>
+      <li>Set country flag <em>"north_star_confederation"</em></li>
+      <li>Set country flag <em>"alpha_beta_empire"</em></li>
+      <li>Set country flag <em>"init_spawned"</em></li>
+      <li>Set country flag <em>"no_spawn"</em></li>
+      <li>Set country flag <em>"sth_event_country"</em></li>
+      <li>Remember this globally as target <em>"north_star_confederation"</em></li>
+      <li>Set country flag <em>"sth_event_country"</em></li></ul></li></ul></li>
+  <li>Transfer ownership to: Target "north star confederation"</li>
+  <li>Set Capital: <strong>yes</strong></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:HumanSpecies</li>
+    <li><code>size = 800</code></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Pop Group Flag: Init Spawn</li>
+      <li>Set Pop Group Flag: Cowboy Pop</li></ul></li></ul></li>
+  <li><strong>Create Pop Group:</strong><ul>
+    <li>Species: Event Target:SkagaranSpecies</li>
+    <li><code>size = 300</code></li>
+    <li><strong>Effect:</strong><ul>
+      <li>Set Pop Group Flag: Init Spawn</li></ul></li></ul></li>
+  <li>Build: <strong>Regional Capitals</strong></li>
+  <li>Build: <strong>Saloon</strong></li>
+  <li>Build: <strong>Ranch</strong></li>
+  <li>Build: <strong>Ranch</strong></li>
+  <li>Add deposit: <strong>Open Plains</strong></li>
+  <li>Add deposit: <strong>North Star</strong></li>
+  <li><strong>Target "north star confederation":</strong><ul>
+    <li><strong>The capital planet:</strong><ul>
+      <li>Rename to <strong>"North Star"</strong></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li>Global flag <em>"northStarRaceWar"</em> is set</li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li><strong>Every Owned Pop Group:</strong><ul>
+        <li>Kill Single Pop: <strong>yes</strong></li></ul></li></ul></li>
+    <li><strong>Establish Contact:</strong><ul>
+      <li>Who: Event Target:United Earth</li></ul></li></ul></li></ul></li>
+<li><strong>Target "united earth":</strong><ul>
+  <li>Establish Communications No Message: Event Target:North Star Confederation</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is an Earth story empire</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.88.html">STH_united_earth_story.88</a> after 45 days (random delay up to 5 days)</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is an Earth story empire</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.96.html">STH_united_earth_story.96</a> after 2 days (random delay up to 5 days)</li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1000.html"><code>STH_united_earth_story.1000</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.88.html">The Expanse</a> (<code>STH_united_earth_story.88</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.96.html"><code>STH_united_earth_story.96</code></a> - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1000.html"><code>STH_united_earth_story.1000</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1000.html"><code>STH_united_earth_story.1000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1002.html"><code>STH_united_earth_story.1002</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.88.html">The Expanse</a> (<code>STH_united_earth_story.88</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_united_earth_story.96.html"><code>STH_united_earth_story.96</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>alpha_beta_empire</code>, <code>init_spawned</code>, <code>no_spawn</code>, <code>north_star_confederation</code>, <code>skagaranSpecies</code>, <code>sth_event_country</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

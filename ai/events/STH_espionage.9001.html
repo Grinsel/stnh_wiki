@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Counter-Intelligence Alert - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_espionage.9001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Counter-Intelligence Alert</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_espionage.9001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-espionage.html">Events &gt; STH_espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_espionage&amp;selectedEvent=STH_espionage.9001">https://www.stnewhorizons.org/events.html?namespace=STH_espionage&amp;selectedEvent=STH_espionage.9001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_espionage</code> (faction: generic, category: misc, 10 events)</li>
+<li><strong>Title:</strong> Counter-Intelligence Alert (text key <code>STH_espionage.9001.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_genericEspionage</code> (<a href="https://www.stnewhorizons.org/pictures/genericEspionage.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_espionage.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Counter-intelligence has isolated a live [event_target:sth_detected_spy_country.GetAdj] network operating inside the [Root.GetName]. Its handlers have not yet realised that their channels have been traced. We have a narrow window to make arrests, harden our strategic assets, turn their people, or use the evidence against them.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"sth_counter_intel_response_recent"</em> is set</li>
+<li><strong>For any country where:</strong><ul>
+  <li><strong>Not:</strong> Is the same as The root scope</li>
+  <li><strong>Any Spynetwork:</strong><ul>
+    <li><strong>Target:</strong><ul>
+      <li>Is the same as The root scope</li></ul></li>
+    <li>Is Spynetwork Level: more than 5</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"sth_counter_intel_response_recent"</em> (720 days)</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Not:</strong> Is the same as The root scope</li>
+    <li><strong>Any Spynetwork:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li>
+      <li>Is Spynetwork Level: more than 5</li></ul></li></ul></li>
+  <li>Remember this as target <em>"sth_detected_spy_country"</em></li></ul></li>
+<li><strong>Target "sth detected spy country":</strong><ul>
+  <li><strong>Pick a random spy network:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li>
+      <li>Is Spynetwork Level: more than 5</li></ul></li>
+    <li>Remember this as target <em>"target_spynetwork"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Authorize a security sweep.</li>
+<li>Harden strategic assets.</li>
+<li>Seed controlled counter-signals.</li>
+<li>Trace the handlers.</li>
+<li>Turn an asset.</li>
+<li>Expose their interference.</li>
+</ol>
+
+<h2>Option 1 of 6: Authorize a security sweep.</h2>
+
+<p>Button text key: <code>STH_espionage.9001.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>Disrupts the hostile spy network and purges one exposed asset, if one can be identified.</em> (key <code>STH_espionage.9001.a.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>Target "target spynetwork":</strong><ul>
+      <li><strong>Any one of:</strong><ul>
+        <li>Has Espionage Asset Manipulation: <strong>yes</strong></li>
+        <li>Has Espionage Asset Sabotage: <strong>yes</strong></li>
+        <li>Has Espionage Asset Subterfuge: <strong>yes</strong></li>
+        <li>Has Espionage Asset Diplomacy: <strong>yes</strong></li>
+        <li>Has Espionage Asset Economy: <strong>yes</strong></li>
+        <li>Has Espionage Asset Government: <strong>yes</strong></li>
+        <li>Has Espionage Asset Military: <strong>yes</strong></li>
+        <li>Has Espionage Asset Technology: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Espionage Sabotage Random Asset: <strong>yes</strong></li></ul></li>
+  <li><strong>Target "target spynetwork":</strong><ul>
+    <li>Apply modifier <strong>"Compromised Operative"</strong> for 720 days</li>
+    <li>-20 Add Spy Network Level</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h2>Option 2 of 6: Harden strategic assets.</h2>
+
+<p>Button text key: <code>STH_espionage.9001.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>For 2 years, increases Encryption, hostile operation difficulty, and hostile infiltration costs across our critical military and communications infrastructure at the expense of public confidence.</em> (key <code>STH_espionage.9001.b.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Apply modifier <strong>"Strategic Asset Protection Protocols"</strong> for 720 days</li>
+  <li><strong>Target "target spynetwork":</strong><ul>
+    <li>Apply modifier <strong>"Recent Arrests"</strong> for 720 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h2>Option 3 of 6: Seed controlled counter-signals.</h2>
+
+<p>Button text key: <code>STH_espionage.9001.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>Feeds false intelligence into the hostile network, slowing its growth and increasing its operation difficulty for 2 years.</em> (key <code>STH_espionage.9001.c.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "target spynetwork":</strong><ul>
+    <li>Apply modifier <strong>"Compromised Informant"</strong> for 720 days</li>
+    <li>-10 Add Spy Network Level</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h2>Option 4 of 6: Trace the handlers.</h2>
+
+<p>Button text key: <code>STH_espionage.9001.d</code></p>
+
+<p><strong>Tooltip:</strong> <em>Follows operational traffic back to the [event_target:sth_detected_spy_country.GetName] and grants Military Intel level 3 for 180 days, revealing their fleet deployments. Their network becomes suspicious for 1 year.</em> (key <code>STH_espionage.9001.d.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Gain 10 intel on Target "sth detected spy country"</li>
+  <li><strong>Add Intel Report:</strong><ul>
+    <li>Category: Military</li>
+    <li>+3 Level</li>
+    <li><code>days = 180</code></li>
+    <li>Who: Event Target:Sth Detected Spy Country</li></ul></li>
+  <li><strong>Target "target spynetwork":</strong><ul>
+    <li>Apply modifier <strong>"Security Alert"</strong> for 360 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+</ul>
+
+<h2>Option 5 of 6: Turn an asset.</h2>
+
+<p>Button text key: <code>STH_espionage.9001.e</code></p>
+
+<p><strong>Tooltip:</strong> <em>Requires a reciprocal spy network against the [event_target:sth_detected_spy_country.GetName]. Gains an asset in that network while a double agent slows and compromises their network for 2 years.</em> (key <code>STH_espionage.9001.e.tooltip</code>)</p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Requires Nemesis DLC</li>
+<li><strong>Any Spynetwork:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is the same as The root scope</li></ul></li>
+  <li><strong>Target:</strong><ul>
+    <li>Is the same as Target "sth detected spy country"</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "target spynetwork":</strong><ul>
+    <li>Apply modifier <strong>"Turned Asset"</strong> for 720 days</li>
+    <li>-10 Add Spy Network Level</li></ul></li>
+  <li><strong>Pick a random spy network:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as Target "sth detected spy country"</li></ul></li></ul></li>
+    <li><strong>If the following is true:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Is a Hive Mind</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Espionage Create Asset Hive: <strong>yes</strong></li></ul></li>
+    <li><strong>Otherwise, if:</strong><ul>
+      <li><strong>Target:</strong><ul>
+        <li>Is a Machine Empire</li></ul></li></ul></li>
+    <li><strong>Then do:</strong><ul>
+      <li>Espionage Create Asset Machine: <strong>yes</strong></li></ul></li>
+    <li><strong>Otherwise:</strong><ul>
+      <li>Espionage Create Asset Regular: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h2>Option 6 of 6: Expose their interference.</h2>
+
+<p>Button text key: <code>STH_espionage.9001.f</code></p>
+
+<p><strong>Tooltip:</strong> <em>Publicly reveals the [event_target:sth_detected_spy_country.GetName]'s intrusion. Our relations suffer a major opinion and trust penalty, while empires known to both of us lose opinion of them. A second exposure within 10 years establishes a pattern of interference and deepens those penalties. Shared Federation cohesion is reduced.</em> (key <code>STH_espionage.9001.f.tooltip</code>)</p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Apply opinion modifier <em>"sth_opinion_exposed_interference"</em> towards Target "sth detected spy country"</li>
+  <li><strong>Add Trust:</strong><ul>
+    <li>Who: Event Target:Sth Detected Spy Country</li>
+    <li><code>amount = -50</code></li></ul></li>
+  <li><strong>Target "sth detected spy country":</strong><ul>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = -50</code></li></ul></li></ul></li>
+  <li><strong>For every country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Not:</strong> Is the same as The root scope</li>
+      <li><strong>Not:</strong> Is the same as Target "sth detected spy country"</li>
+      <li>Has communications with The root scope</li>
+      <li>Has communications with Target "sth detected spy country"</li></ul></li>
+    <li>Apply opinion modifier <em>"sth_opinion_public_interference"</em> towards Target "sth detected spy country"</li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Country flag <em>"sth_pattern_of_interference"</em> is set</li>
+    <li><em>@event_target = true</em></li>
+    <li><code>sth_detected_spy_country = true</code></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Apply opinion modifier <em>"sth_opinion_pattern_of_interference"</em> towards Target "sth detected spy country"</li>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Event Target:Sth Detected Spy Country</li>
+      <li><code>amount = -25</code></li></ul></li>
+    <li><strong>Target "sth detected spy country":</strong><ul>
+      <li><strong>Add Trust:</strong><ul>
+        <li>Who: Root</li>
+        <li><code>amount = -25</code></li></ul></li></ul></li>
+    <li><strong>For every country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li><strong>Not:</strong> Is the same as The root scope</li>
+        <li><strong>Not:</strong> Is the same as Target "sth detected spy country"</li>
+        <li>Has communications with The root scope</li>
+        <li>Has communications with Target "sth detected spy country"</li></ul></li>
+      <li>Apply opinion modifier <em>"sth_opinion_public_interference"</em> towards Target "sth detected spy country"</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.9004.html">STH_espionage.9004</a> after 1 days</li></ul></li>
+  <li>Set country flag <em>"sth_pattern_of_interference"</em> (3600 days)</li>
+  <li><strong>If the following is true:</strong><ul>
+    <li>Has Federation: <strong>yes</strong></li>
+    <li><strong>Target "sth detected spy country":</strong><ul>
+      <li>Has Federation: <strong>yes</strong></li>
+      <li><strong>The federation:</strong><ul>
+        <li>Is the same as The root scope -&gt; The federation</li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li><strong>The federation:</strong><ul>
+      <li>-25 Add Cohesion</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.9003.html">STH_espionage.9003</a> after 1 days</li></ul></li>
+  <li><strong>Target "sth detected spy country":</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.9002.html">STH_espionage.9002</a> after 1 days</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage.9002.html">Interference Exposed</a> (<code>STH_espionage.9002</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage.9003.html">Federation Council Hearing</a> (<code>STH_espionage.9003</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage.9004.html">Pattern of Interference</a> (<code>STH_espionage.9004</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_pattern_of_interference</code></p>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage.9002.html">Interference Exposed</a> (<code>STH_espionage.9002</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage.9003.html">Federation Council Hearing</a> (<code>STH_espionage.9003</code>) - from option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage.9004.html">Pattern of Interference</a> (<code>STH_espionage.9004</code>) - from option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.9001.html">Counter-Intelligence Alert</a> (<code>STH_espionage.9001</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.9001.html">Counter-Intelligence Alert</a> (<code>STH_espionage.9001</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.9002.html">Interference Exposed</a> (<code>STH_espionage.9002</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.9003.html">Federation Council Hearing</a> (<code>STH_espionage.9003</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage.9004.html">Pattern of Interference</a> (<code>STH_espionage.9004</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_counter_intel_response_recent</code>, <code>sth_pattern_of_interference</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

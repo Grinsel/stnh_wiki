@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Incoming Transmission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Incoming Transmission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_crisis.101</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-crisis.html">Events &gt; STH_undine_crisis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&amp;selectedEvent=STH_undine_crisis.101">https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&amp;selectedEvent=STH_undine_crisis.101</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_crisis</code> (faction: species_8472, category: crisis, 17 events)</li>
+<li><strong>Title:</strong> Incoming Transmission (text key <code>TRANSMISSION</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>undine_room</code> (<a href="https://www.stnewhorizons.org/pictures/undine_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_crisis.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The weak shall perish!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Sth Undine</strong></li></ul></li>
+  <li>Remember this as target <em>"undine"</em></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_fix.29.html">STH_fix.29</a> after 10 days</li>
+  <li>Add Research Option: Undine Planet Killer</li>
+  <li>Add Research Option: Planet Ravager</li>
+  <li>Apply modifier <strong>"Undine Biological Superiority"</strong> for -1 days</li>
+  <li><strong>Add Casus Belli:</strong><ul>
+    <li>Type: Cb Undine Purge</li>
+    <li>Who: Event Target:BorgCollective</li>
+    <li><code>days = 600</code></li></ul></li></ul></li>
+<li>Remember this as target <em>"undine_target_non_n"</em></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>State your identity.</li>
+<li>Who are you?</li>
+<li>End transmission.</li>
+<li>End transmission.</li>
+</ol>
+
+<h2>Option 1 of 4: State your identity.</h2>
+
+<p>Button text key: <code>STH_undine_crisis.100.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Borg Empire: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We are Undine. You have invaded our realm, damaged our space. You must be purged.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 4: Who are you?</h2>
+
+<p>Button text key: <code>STH_undine_crisis.100.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Borg Empire: <strong>no</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We are Undine, and your realm must be purged.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 4: End transmission.</h2>
+
+<p>Button text key: <code>STH_undine_crisis.100.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Borg Empire: <strong>yes</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>10:</strong></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><strong>For any country where:</strong><ul>
+        <li>Country flag <em>"the_borg_collective"</em> is set</li>
+        <li>Used Naval Capacity Percent: at least 70</li></ul></li></ul></li>
+    <li><strong>Pick a random country:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Country flag <em>"undine_vanguard"</em> is set</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.102.html">STH_undine_crisis.102</a> after 30 days (random delay up to 5 days)</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.102.html"><code>STH_undine_crisis.102</code></a></li>
+</ul>
+
+<h2>Option 4 of 4: End transmission.</h2>
+
+<p>Button text key: <code>STH_undine_crisis.100.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Borg Empire: <strong>no</strong></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"undine_vanguard"</em> is set</li></ul></li>
+  <li>Activate Crisis Progression: Nemesis Path</li>
+  <li>Set Ai Personality: Became The Crisis</li>
+  <li>Set country flag <em>"undine_crisis"</em></li>
+  <li><strong>Add Casus Belli:</strong><ul>
+    <li>Type: Cb Undine Purge</li>
+    <li>Who: THIS</li>
+    <li><code>days = 600</code></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>undine_crisis</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_onaction.11.html">Encounter in [From.From.From.GetName]</a> (<code>STH_onaction.11</code>) - via option 1 "Interesting."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_fix.29.html"><code>STH_fix.29</code></a> - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.102.html"><code>STH_undine_crisis.102</code></a> - from option 3</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 15 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.11.html">Encounter in [From.From.From.GetName]</a> (<code>STH_onaction.11</code>); this event is at depth 1.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_onaction.11.html">Encounter in [From.From.From.GetName]</a> (<code>STH_onaction.11</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.html">Incoming Transmission</a> (<code>STH_undine_crisis.101</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>undine_crisis</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

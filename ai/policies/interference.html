@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Pre-FTL Interference - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/policies/interference.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Pre-FTL Interference</h1>
+
+<ul>
+<li><strong>Type:</strong> Policy</li>
+<li><strong>ID:</strong> <code>interference</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=interference">https://www.stnewhorizons.org/governments.html?tab=policies&amp;select=interference</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Options:</strong> 4</li>
+<li><strong>File:</strong> <code>00_policies.txt</code></li>
+<li><strong>Name key:</strong> <code>policy_interference</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We can set policies regulating our interactions with pre-FTL empires.</p>
+
+<p>(Text from localisation key <code>policy_interference_desc</code>; the interactive page looks up <code>interference_desc</code> and shows no description for this entry.)</p>
+
+<h2>Potential</h2>
+
+<p>Conditions for this policy to exist for an empire (potential):</p>
+
+<ul>
+<li>Is a normal country OR Has Met Primitives: OR Is an Assimilator empire OR Country type is <strong>Ufp Member World</strong></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<p>Exactly one option of a policy is active at a time.</p>
+
+<h3>Option 1: Non-Interference</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>interference_not_allowed</code></li>
+<li><strong>Policy flags:</strong> <code>interference_not_allowed</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>It is not our place to influence the development of another society. Watch, but do not interfere. - Pre-FTL civilizations may only be passively observed - Cannot target Pre-FTL Civilizations with Espionage operations - Cannot reveal our presence to Pre-FTL Civilizations - Cannot invade Pre-FTL Civilizations</p>
+
+<p>No modifiers listed.</p>
+
+<h3>Option 2: Subtle Interference</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>interference_subtle</code></li>
+<li><strong>Policy flags:</strong> <code>interference_subtle</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>We can nudge their development in the right direction, but our touch must remain subtle. - Pre-FTL civilizations may only be passively observed - Can target Pre-FTL Civilizations with certain Espionage operations - Can only reveal our presence to Pre-FTL Civilizations with High Awareness - Cannot invade Pre-FTL Civilizations</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Subtle Interference</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><strong>More likely (x2)</strong> if Has Valid Ai Personality: AND Has Ai Personality Behaviour: Infiltrator</li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has Valid Ai Personality: <strong>yes</strong></li>
+  <li><strong>Not:</strong> Has Ai Personality Behaviour: Infiltrator</li></ul></li>
+</ul>
+
+<h3>Option 3: Active Interference</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>interference_active</code></li>
+<li><strong>Policy flags:</strong> <code>interference_active</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>To unlock the secrets of the universe, any subject of interest must be made freely available for study. - Pre-FTL civilizations may be passively observed or actively studied - Can target Pre-FTL Civilizations with all Espionage operations - Can reveal our presence to Pre-FTL Civilizations - Cannot invade Pre-FTL Civilizations</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Active Interference</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li>Has Valid Ai Personality: <strong>yes</strong></li>
+  <li>Has Ai Personality Behaviour: Infiltrator OR Has Ai Personality Behaviour: Dominator</li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has Valid Ai Personality: <strong>yes</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has Ai Personality Behaviour: Infiltrator</li>
+    <li>Has Ai Personality Behaviour: Dominator</li></ul></li></ul></li>
+</ul>
+
+<h3>Option 4: Aggressive Interference</h3>
+
+<ul>
+<li><strong>Option ID:</strong> <code>interference_aggressive</code></li>
+<li><strong>Policy flags:</strong> <code>interference_aggressive</code></li>
+</ul>
+
+<p>Description (not shown on the interactive page):</p>
+
+<p>The strong hold dominion over the weak. The fate of less developed societies is ours to command. - Pre-FTL civilizations are subject to active study and Aggressive Observation - Can target Pre-FTL Civilizations with certain Espionage operations - Can reveal our presence to Pre-FTL Civilizations - Can invade Pre-FTL Civilizations</p>
+
+<p>No modifiers listed.</p>
+
+<h4>AI weight of Aggressive Interference</h4>
+
+<p>How strongly the AI prefers this option (not shown on the interactive page):</p>
+
+<ul>
+<li><strong>More likely (x3)</strong> if<ul>
+  <li>Has Valid Ai Personality: <strong>yes</strong></li>
+  <li>Has Ai Personality Behaviour: Infiltrator OR Has Ai Personality Behaviour: Dominator</li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has Valid Ai Personality: <strong>yes</strong></li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has Ai Personality Behaviour: Infiltrator</li>
+    <li>Has Ai Personality Behaviour: Dominator</li></ul></li></ul></li>
+<li><strong>Blocked</strong> if<ul>
+  <li>Has <strong>Pacifist</strong> ethic OR Has <strong>Fanatic Pacifist</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+</ul>
+
+<h2>Set flags</h2>
+
+<ul>
+<li>encountered_first_primitive</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/policies/index.html">Policies index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

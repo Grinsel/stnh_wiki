@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Voth Claim Earth - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.421.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Voth Claim Earth</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_voth_distant_origin.421</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.html">Events &gt; sth_voth_distant_origin</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.421">https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&amp;selectedEvent=sth_voth_distant_origin.421</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_voth_distant_origin</code> (faction: generic, category: misc, 41 events)</li>
+<li><strong>Title:</strong> The Voth Claim Earth (text key <code>sth_voth_distant_origin.421.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_voth_origin</code> (<a href="https://www.stnewhorizons.org/pictures/voth_origin.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_voth_distant_origin_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The [From.GetName] have delivered a formal declaration concerning [FromFrom.GetName]. They speak not in the language of immediate war, but of ancestral custodianship and historical right. The message stops short of an ultimatum, yet its meaning is unmistakable: the Voth consider Earth bound to their deepest origin.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>For any owned planet where:</strong><ul>
+  <li>Has Carrier Flag: Sol Earth</li></ul></li>
+<li>The source exists</li>
+<li><strong>Not:</strong> Is the same as The source</li>
+<li><strong>The source:</strong><ul>
+  <li>Is Voth Distant Origin Country: <strong>yes</strong></li>
+  <li>Country flag <em>"sth_voth_path_reclamation"</em> is set</li>
+  <li>Country flag <em>"sth_voth_sent_cradle_custodianship_notice"</em> is set</li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Reject the claim outright.</li>
+<li>Offer a scientific compromise.</li>
+<li>Prepare to defend Earth.</li>
+<li>Appeal to allies.</li>
+</ol>
+
+<h2>Option 1 of 4: Reject the claim outright.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.421.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_voth_cradle_claim_rejected"</em></li>
+<li>Remove modifier <strong>"Earth Defence Preparations"</strong></li>
+<li>Apply modifier <strong>"Earth Defence Preparations"</strong> for 3600 days</li>
+<li>Gain Unity +100</li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"sth_voth_cradle_claim_rejected"</em></li>
+  <li>Set variable <em>"sth_voth_reclamation_pressure"</em> = 2</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_cradle_claim_rejected</code></p>
+
+<h2>Option 2 of 4: Offer a scientific compromise.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.421.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_voth_cradle_compromise_offered"</em></li>
+<li>Gain Unity +75, Influence +50</li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"sth_voth_cradle_compromise_offered"</em></li>
+  <li>Gain Unity +75</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_cradle_compromise_offered</code></p>
+
+<h2>Option 3 of 4: Prepare to defend Earth.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.421.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_voth_earth_defence_preparations"</em></li>
+<li>Remove modifier <strong>"Earth Defence Preparations"</strong></li>
+<li>Apply modifier <strong>"Earth Defence Preparations"</strong> for 3600 days</li>
+<li>Gain Unity +100</li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"sth_voth_earth_defence_detected"</em></li>
+  <li>Set variable <em>"sth_voth_reclamation_pressure"</em> = 1</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_earth_defence_detected</code>, <code>sth_voth_earth_defence_preparations</code></p>
+
+<h2>Option 4 of 4: Appeal to allies.</h2>
+
+<p>Button text key: <code>sth_voth_distant_origin.421.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"sth_voth_earth_appeals_to_allies"</em></li>
+<li>Gain Unity +100, Influence +100</li>
+<li><strong>The source:</strong><ul>
+  <li>Set country flag <em>"sth_voth_earth_appeals_to_allies"</em></li>
+  <li>Set variable <em>"sth_voth_reclamation_pressure"</em> = 1</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_voth_earth_appeals_to_allies</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.420.html">The Claim to the Cradle</a> (<code>sth_voth_distant_origin.420</code>) - via option 1 "Send a formal notice of ancestral custodianship."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.400.html">sth_voth_distant_origin.400.name</a> (<code>sth_voth_distant_origin.400</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.400.html">sth_voth_distant_origin.400.name</a> (<code>sth_voth_distant_origin.400</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.410.html">War Councils of the Ministry</a> (<code>sth_voth_distant_origin.410</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.420.html">The Claim to the Cradle</a> (<code>sth_voth_distant_origin.420</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.421.html">The Voth Claim Earth</a> (<code>sth_voth_distant_origin.421</code>) &lt;- <strong>this event</strong></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.422.html">The Cradle Claim Broadcast</a> (<code>sth_voth_distant_origin.422</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.430.html">The Ultimatum Prepared</a> (<code>sth_voth_distant_origin.430</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.500.html">The Ultimatum to the Cradle</a> (<code>sth_voth_distant_origin.500</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_voth_cradle_claim_rejected</code>, <code>sth_voth_cradle_compromise_offered</code>, <code>sth_voth_earth_appeals_to_allies</code>, <code>sth_voth_earth_defence_detected</code>, <code>sth_voth_earth_defence_preparations</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

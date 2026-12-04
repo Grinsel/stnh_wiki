@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Request for Aid - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_council.301.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Request for Aid</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_council.301</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-council.html">Events &gt; STH_federation_council</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&amp;selectedEvent=STH_federation_council.301">https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&amp;selectedEvent=STH_federation_council.301</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_council</code> (faction: federation, category: misc, 38 events)</li>
+<li><strong>Title:</strong> Request for Aid (text key <code>STH_federation_council.301.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>event_target:subject_in_need.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>federation_council_room</code></li>
+<li><strong>Source file:</strong> <code>STH_federation_council_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Dear [Root.GetName], we come to you in need of aid, we have critical resource shortages and we request your aid to deliver these much-needed supplies to our capital.</p>
+
+<p>We hope you live up to your end of our subject agreement.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Has Special Project: Send Aid Convoy</li>
+  <li>Has Special Project: Send Aid Convoy</li>
+  <li>Has Special Project: Send Aid Convoy</li></ul></li>
+<li><strong>For any subject where:</strong><ul>
+  <li><strong>None of these:</strong><ul>
+    <li>Country type is <strong>Agency</strong></li>
+    <li>Country type is <strong>Science Ship</strong></li>
+    <li>Country type is <strong>Great House</strong></li>
+    <li>Country type is <strong>Shipyard</strong></li></ul></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Resource Income Compare:</strong><ul>
+      <li>Resource: Alloys</li>
+      <li>Value: fewer than 0</li></ul></li>
+    <li><strong>Resource Income Compare:</strong><ul>
+      <li>Resource: Food</li>
+      <li>Value: fewer than 0</li></ul></li>
+    <li><strong>Resource Income Compare:</strong><ul>
+      <li>Resource: Dilithium</li>
+      <li>Value: fewer than 0</li></ul></li>
+    <li><strong>Resource Income Compare:</strong><ul>
+      <li>Resource: Minerals</li>
+      <li>Value: fewer than 0</li></ul></li>
+    <li><strong>Resource Income Compare:</strong><ul>
+      <li>Resource: Energy Credits</li>
+      <li>Value: fewer than 0</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Subject:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>None of these:</strong><ul>
+      <li>Country type is <strong>Agency</strong></li>
+      <li>Country type is <strong>Science Ship</strong></li>
+      <li>Country type is <strong>Great House</strong></li>
+      <li>Country type is <strong>Shipyard</strong></li></ul></li>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>Resource Income Compare:</strong><ul>
+        <li>Resource: Alloys</li>
+        <li>Value: fewer than 0</li></ul></li>
+      <li><strong>Resource Income Compare:</strong><ul>
+        <li>Resource: Food</li>
+        <li>Value: fewer than 0</li></ul></li>
+      <li><strong>Resource Income Compare:</strong><ul>
+        <li>Resource: Dilithium</li>
+        <li>Value: fewer than 0</li></ul></li>
+      <li><strong>Resource Income Compare:</strong><ul>
+        <li>Resource: Minerals</li>
+        <li>Value: fewer than 0</li></ul></li>
+      <li><strong>Resource Income Compare:</strong><ul>
+        <li>Resource: Energy Credits</li>
+        <li>Value: fewer than 0</li></ul></li></ul></li></ul></li>
+  <li>Remember this as target <em>"subject_in_need"</em></li>
+  <li>Set country flag <em>"subject_in_need"</em> (905 days)</li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Provide 10,000 Alloys.</li>
+<li>Provide 10,000 Food Products.</li>
+<li>Provide 5,000 Dilithium Crystals.</li>
+<li>Provide 10,000 Minerals.</li>
+<li>Provide 10,000 Energy.</li>
+<li>Fend for yourselves.</li>
+</ol>
+
+<h2>Option 1 of 6: Provide 10,000 Alloys.</h2>
+
+<p>Button text key: <code>STH_federation_council.301.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"subject_in_need"</em> is set</li>
+  <li><strong>Resource Income Compare:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Value: fewer than 0</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Alloys -10000</li>
+<li><strong>Target "subject in need":</strong><ul>
+  <li>Set country flag <em>"subject_receiving_alloys"</em> (902 days)</li></ul></li>
+<li>Set country flag <em>"overlord_sending_alloys"</em> (902 days)</li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>overlord_sending_alloys</code>, <code>subject_receiving_alloys</code></p>
+
+<h2>Option 2 of 6: Provide 10,000 Food Products.</h2>
+
+<p>Button text key: <code>STH_federation_council.301.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"subject_in_need"</em> is set</li>
+  <li><strong>Resource Income Compare:</strong><ul>
+    <li>Resource: Food</li>
+    <li>Value: fewer than 0</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Food -10000</li>
+<li><strong>Target "subject in need":</strong><ul>
+  <li>Set country flag <em>"subject_receiving_food"</em> (902 days)</li></ul></li>
+<li>Set country flag <em>"overlord_sending_food"</em> (902 days)</li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>overlord_sending_food</code>, <code>subject_receiving_food</code></p>
+
+<h2>Option 3 of 6: Provide 5,000 Dilithium Crystals.</h2>
+
+<p>Button text key: <code>STH_federation_council.301.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"subject_in_need"</em> is set</li>
+  <li><strong>Resource Income Compare:</strong><ul>
+    <li>Resource: Dilithium</li>
+    <li>Value: fewer than 0</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Dilithium -5000</li>
+<li><strong>Target "subject in need":</strong><ul>
+  <li>Set country flag <em>"subject_receiving_dilithium"</em> (902 days)</li></ul></li>
+<li>Set country flag <em>"overlord_sending_dilithium"</em> (902 days)</li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>overlord_sending_dilithium</code>, <code>subject_receiving_dilithium</code></p>
+
+<h2>Option 4 of 6: Provide 10,000 Minerals.</h2>
+
+<p>Button text key: <code>STH_federation_council.301.d</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"subject_in_need"</em> is set</li>
+  <li><strong>Resource Income Compare:</strong><ul>
+    <li>Resource: Minerals</li>
+    <li>Value: fewer than 0</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Minerals -10000</li>
+<li><strong>Target "subject in need":</strong><ul>
+  <li>Set country flag <em>"subject_receiving_minerals"</em> (902 days)</li></ul></li>
+<li>Set country flag <em>"overlord_sending_minerals"</em> (902 days)</li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>overlord_sending_minerals</code>, <code>subject_receiving_minerals</code></p>
+
+<h2>Option 5 of 6: Provide 10,000 Energy.</h2>
+
+<p>Button text key: <code>STH_federation_council.301.e</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any subject where:</strong><ul>
+  <li>Country flag <em>"subject_in_need"</em> is set</li>
+  <li><strong>Resource Income Compare:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Value: fewer than 0</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -25000</li>
+<li><strong>Target "subject in need":</strong><ul>
+  <li>Set country flag <em>"subject_receiving_energy"</em> (902 days)</li></ul></li>
+<li>Set country flag <em>"overlord_sending_energy"</em> (902 days)</li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Send Aid Convoy</li>
+  <li>Location: Event Target:Subject In Need.Capital Scope</li>
+  <li>Owner: Root</li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>overlord_sending_energy</code>, <code>subject_receiving_energy</code></p>
+
+<h2>Option 6 of 6: Fend for yourselves.</h2>
+
+<p>Button text key: <code>STH_federation_council.301.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "subject in need":</strong><ul>
+  <li><strong>Add Trust:</strong><ul>
+    <li>Who: Root</li>
+    <li><code>amount = -50</code></li></ul></li>
+  <li><strong>Random Agreement:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li>
+      <li><strong>Target:</strong><ul>
+        <li>Is the same as Target "subject in need"</li></ul></li></ul></li>
+    <li>-50 Add Loyalty</li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.300.html"><code>STH_federation_council.300</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.300.html"><code>STH_federation_council.300</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.300.html"><code>STH_federation_council.300</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_council.301.html">Request for Aid</a> (<code>STH_federation_council.301</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>overlord_sending_alloys</code>, <code>overlord_sending_dilithium</code>, <code>overlord_sending_energy</code>, <code>overlord_sending_food</code>, <code>overlord_sending_minerals</code>, <code>subject_in_need</code>, <code>subject_receiving_alloys</code>, <code>subject_receiving_dilithium</code>, <code>subject_receiving_energy</code>, <code>subject_receiving_food</code>, <code>subject_receiving_minerals</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

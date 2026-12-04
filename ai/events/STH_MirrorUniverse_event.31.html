@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Alien Victory - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.31.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Alien Victory</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_MirrorUniverse_event.31</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.html">Events &gt; STH_MirrorUniverse_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.31">https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&amp;selectedEvent=STH_MirrorUniverse_event.31</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_MirrorUniverse_event</code> (faction: mirror, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Alien Victory (text key <code>STH_MirrorUniverse_event.31.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_alien_mutiny</code> (<a href="https://www.stnewhorizons.org/pictures/alien_mutiny.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[defiant_leader.GetName] led a team to retake the Defiant by storming the Bridge. But due to the overwhelming numbers, they were ultimately defeated, and [defiant_leader.GetName] was killed in the attempt.</p>
+
+<p>However, the rest of the crew managed to storm Engineering, and, to ensure that the Defiant and its technology never falls into the Rebels hands, rigged the ship to explode.</p>
+
+<p>The [terran_empire.GetName] will have to hope it can defeat the Rebellion without the Defiant now...</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"terran_empire"</em> is set</li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Fight to the death!</li>
+</ol>
+
+<h2>Option 1 of 1: Fight to the death!</h2>
+
+<p>Button text key: <code>STH_MirrorUniverse_event.31.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>End event chain: <em>"capture_defiant_chain"</em></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship flag <em>"USS_Defiant"</em> is set</li></ul></li>
+    <li><strong>The fleet:</strong><ul>
+      <li><strong>The leader:</strong><ul>
+        <li>Lose trait: <strong>Defiant Captain</strong></li></ul></li>
+      <li>Destroy Fleet: This</li></ul></li></ul></li>
+  <li>Remove country flag <em>"drydock_fed_hero_ship_nx"</em></li>
+  <li>Remove country flag <em>"DefiantChainActive"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.30.html">Alien Hijack</a> (<code>STH_MirrorUniverse_event.30</code>) - via option 1 "Storm the Bridge!"</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 19 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.html">The Mirror Darkens</a> (<code>STH_MirrorUniverse_event.51</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.html">The Mirror Darkens</a> (<code>STH_MirrorUniverse_event.51</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.html">Restored Faith</a> (<code>STH_MirrorUniverse_event.17</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.html">Dented Morale</a> (<code>STH_MirrorUniverse_event.18</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.30.html">Alien Hijack</a> (<code>STH_MirrorUniverse_event.30</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.31.html">Alien Victory</a> (<code>STH_MirrorUniverse_event.31</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>capture_defiant_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_defiant_in_base2</code></li>
+<li><strong>Source file:</strong> <code>STH_MirrorUniverse_event_chains.txt</code></li>
+<li><strong>Other events referring to it (17):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.html">Last Hope</a> (<code>STH_MirrorUniverse_event.5</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.7</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.8.html">Failed Capture</a> (<code>STH_MirrorUniverse_event.8</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.12.html">No Deal</a> (<code>STH_MirrorUniverse_event.12</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.13.html">Shattered</a> (<code>STH_MirrorUniverse_event.13</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.15.html">Shattered Hopes</a> (<code>STH_MirrorUniverse_event.15</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.16.html">Shattered Hopes</a> (<code>STH_MirrorUniverse_event.16</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.33.html">Alien Victory</a> (<code>STH_MirrorUniverse_event.33</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.html">New Intelligence</a> (<code>STH_MirrorUniverse_event.35</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.36.html">Upgrade Denied</a> (<code>STH_MirrorUniverse_event.36</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.37.html">Rebel Resolve</a> (<code>STH_MirrorUniverse_event.37</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.40.html">Rebellion Crushed</a> (<code>STH_MirrorUniverse_event.40</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.43.html">Bright Future Ahead</a> (<code>STH_MirrorUniverse_event.43</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.44.html">Upgrade Denied</a> (<code>STH_MirrorUniverse_event.44</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.45.html">Failed Insurrection</a> (<code>STH_MirrorUniverse_event.45</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.46.html">New Leadership</a> (<code>STH_MirrorUniverse_event.46</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.47.html">Failed Future</a> (<code>STH_MirrorUniverse_event.47</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Ferengi Commerce Authority - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.401.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Ferengi Commerce Authority</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_ferengi_mechanics.401</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-mechanics.html">Events &gt; STH_ferengi_mechanics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&amp;selectedEvent=STH_ferengi_mechanics.401">https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&amp;selectedEvent=STH_ferengi_mechanics.401</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_ferengi_mechanics</code> (faction: ferengi, category: misc, 27 events)</li>
+<li><strong>Title:</strong> Ferengi Commerce Authority (text key <code>STH_ferengi_mechanics.401.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_ferengiCommerceAuthority</code> (<a href="https://www.stnewhorizons.org/pictures/ferengiCommerceAuthority.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_ferengi_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A number of groups exist that can perform targeted strikes at our enemy's infrastructure. At a price...</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"ferengiPrivateerTarget"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"ferengiPrivateerTarget"</em></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Ferengi Marauders.</li>
+<li>Nausicaan Raiders.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 3: Ferengi Marauders.</h2>
+
+<p>Button text key: <code>STH_ferengi_mechanics.401.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Energy Credits: Amount: at least 300</li>
+<li>Has Minerals: Amount: at least 300</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -300, Minerals -300</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.410.html">STH_ferengi_mechanics.410</a> after 7 days (random delay up to 2 days)</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+<li>Factor 1 if<ul>
+  <li>Has Energy Credits: Amount: at least 300</li>
+  <li>Has Minerals: Amount: at least 300</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.410.html">Ferengi Commerce Authority</a> (<code>STH_ferengi_mechanics.410</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Nausicaan Raiders.</h2>
+
+<p>Button text key: <code>STH_ferengi_mechanics.401.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Has Energy Credits: Amount: at least 600</li>
+<li>Has Minerals: Amount: at least 300</li>
+<li><strong>For any country where:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li>
+  <li>Has communications with Root</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any country where:</strong><ul>
+  <li>Species class is <strong>Humanoid</strong></li>
+  <li>Has communications with Root</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -600, Minerals -300</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.411.html">STH_ferengi_mechanics.411</a> after 7 days (random delay up to 2 days)</li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 0</code></li>
+<li>Factor 1 if<ul>
+  <li>Has Energy Credits: Amount: at least 600</li>
+  <li>Has Minerals: Amount: at least 300</li>
+  <li><strong>For any country where:</strong><ul>
+    <li>Species class is <strong>Humanoid</strong></li>
+    <li>Has communications with Root</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.411.html">Ferengi Commerce Authority</a> (<code>STH_ferengi_mechanics.411</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: Back.</h2>
+
+<p>Button text key: <code>STH_ferengi_mechanics.401.zz</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.400.html">STH_ferengi_mechanics.400</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.400.html">Ferengi Commerce Authority</a> (<code>STH_ferengi_mechanics.400</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.400.html">Ferengi Commerce Authority</a> (<code>STH_ferengi_mechanics.400</code>) - via option 2 "[ferengiPrivateerTargetCandidate1.GetName]", option 3 "[ferengiPrivateerTargetCandidate2.GetName]", option 4 "[ferengiPrivateerTargetCandidate3.GetName]", option 5 "[ferengiPrivateerTargetCandidate4.GetName]"</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.400.html">Ferengi Commerce Authority</a> (<code>STH_ferengi_mechanics.400</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.410.html">Ferengi Commerce Authority</a> (<code>STH_ferengi_mechanics.410</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.411.html">Ferengi Commerce Authority</a> (<code>STH_ferengi_mechanics.411</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 22 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.300.html">Ferengi Commerce Authority</a> (<code>STH_ferengi_mechanics.300</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.300.html">Ferengi Commerce Authority</a> (<code>STH_ferengi_mechanics.300</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.2.html">Ferengi Commerce Authority</a> (<code>STH_ferengi_mechanics.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.400.html">Ferengi Commerce Authority</a> (<code>STH_ferengi_mechanics.400</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.401.html">Ferengi Commerce Authority</a> (<code>STH_ferengi_mechanics.401</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

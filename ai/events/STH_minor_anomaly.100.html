@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Alien Ruins - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.100.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Alien Ruins</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_minor_anomaly.100</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-minor-anomaly.html">Events &gt; STH_minor_anomaly</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&amp;selectedEvent=STH_minor_anomaly.100">https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&amp;selectedEvent=STH_minor_anomaly.100</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_minor_anomaly</code> (faction: generic, category: anomaly, 43 events)</li>
+<li><strong>Title:</strong> Alien Ruins (text key <code>STH_minor_anomaly.100.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>FROM</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_changelingObelisk</code> (<a href="https://www.stnewhorizons.org/pictures/changelingObelisk.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_minor_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>The crew of the [Root.GetFleetName] are pleasantly surprised to discover what appears to have been an ancient Founder outpost, predating the formation of the Dominion.</p>
+
+<p>Records of this period are limited as a result of early Founder-Solid conflict, but a directive is in place to compel the investigation of any ruins found dating to the period.</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>On surveying the alien ruins on [From.GetName], [Root.Owner.GetCaptainTitle] [Root.GetLeaderName] and [Root.Leader.GetHerHis] away team are able to establish that the structures are at least ten thousand years old.</p>
+
+<p>The survey will take several days to complete, but already the results are fascinating, hinting at a possible connection to Dominion design aesthetic.</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>On surveying the alien ruins on [From.GetName], [Root.Owner.GetCaptainTitle] [Root.GetLeaderName] and [Root.Leader.GetHerHis] away team are able to establish that the structures are at least ten thousand years old.</p>
+
+<p>The survey will take several days to complete, but already the results are fascinating.</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Continue the survey.</li>
+</ol>
+
+<h2>Option 1 of 1: Continue the survey.</h2>
+
+<p>Button text key: <code>STH_minor_anomaly.100.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1.25</code></li>
+      <li><strong>The leader:</strong><ul>
+        <li>+2 Has Total Skill</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1.5</code></li>
+      <li><strong>The leader:</strong><ul>
+        <li>+3 Has Total Skill</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1.75</code></li>
+      <li><strong>The leader:</strong><ul>
+        <li>+4 Has Total Skill</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 2</code></li>
+      <li><strong>The leader:</strong><ul>
+        <li>Has Total Skill: at least 5</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.101.html">STH_minor_anomaly.101</a> after 2 days</li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1.1</code></li>
+      <li><strong>The leader:</strong><ul>
+        <li>+2 Has Total Skill</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1.2</code></li>
+      <li><strong>The leader:</strong><ul>
+        <li>+3 Has Total Skill</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1.3</code></li>
+      <li><strong>The leader:</strong><ul>
+        <li>+4 Has Total Skill</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>factor = 1.4</code></li>
+      <li><strong>The leader:</strong><ul>
+        <li>Has Total Skill: at least 5</li></ul></li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.102.html">STH_minor_anomaly.102</a> after 2 days</li></ul></li>
+  <li><strong>10:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.103.html">STH_minor_anomaly.103</a> after 2 days</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.101.html">Alien Ruins</a> (<code>STH_minor_anomaly.101</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.102.html">Alien Ruins</a> (<code>STH_minor_anomaly.102</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.103.html">Alien Ruins</a> (<code>STH_minor_anomaly.103</code>)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.101.html">Alien Ruins</a> (<code>STH_minor_anomaly.101</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.102.html">Alien Ruins</a> (<code>STH_minor_anomaly.102</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.103.html">Alien Ruins</a> (<code>STH_minor_anomaly.103</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.100.html">Alien Ruins</a> (<code>STH_minor_anomaly.100</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.100.html">Alien Ruins</a> (<code>STH_minor_anomaly.100</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.101.html">Alien Ruins</a> (<code>STH_minor_anomaly.101</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.102.html">Alien Ruins</a> (<code>STH_minor_anomaly.102</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.103.html">Alien Ruins</a> (<code>STH_minor_anomaly.103</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>sth_iconian_crisis.30 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.30.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>sth_iconian_crisis.30</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>sth_iconian_crisis.30</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-iconian-crisis.html">Events &gt; sth_iconian_crisis</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&amp;selectedEvent=sth_iconian_crisis.30">https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&amp;selectedEvent=sth_iconian_crisis.30</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>sth_iconian_crisis</code> (faction: generic, category: crisis, 34 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Source file:</strong> <code>STH_iconian_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Global flag <em>"iconian_investigation_next_stage"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "iconian empire" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><em>Log: "Iconians Exist"</em></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"iconian_crisis_starting_country"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.32.html">sth_iconian_crisis.32</a> after 35 days (random delay up to 3 days)</li></ul></li>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Iconian Gateway Planet</li></ul></li>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>Spawn Megastructure:</strong><ul>
+        <li>Name: Iconian Empire</li>
+        <li>Type: Iconian Orbital Gateway</li>
+        <li>+25 Orbit Distance</li>
+        <li>Owner: Event Target:Iconian Empire</li>
+        <li>Graphical Culture: Iconian 01</li>
+        <li>Random Pos: <strong>yes</strong></li>
+        <li>+360 Orbit Angle</li>
+        <li><strong>Init Effect:</strong><ul>
+          <li>Set Megastructure Flag: Iconian Gateway Mega</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"iconian_empire"</em> is set</li></ul></li>
+    <li>Stnh Make Awakened Giant: <strong>yes</strong></li>
+    <li>Stnh Spawn Iconian Crisis Task Forces: <strong>yes</strong></li>
+    <li><strong>Set Faction Hostility:</strong><ul>
+      <li>Become hostile towards yes</li></ul></li>
+    <li>Add Seen Bypass Type: Iconian Gateway</li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li>Create Iconian Empire: <strong>yes</strong></li>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Carrier Flag: Iconian Gateway Planet</li></ul></li>
+    <li><strong>Carrier Event:</strong><ul>
+      <li>Id: Sth Iconian Crisis.31</li>
+      <li><code>days = 5</code></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (5)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.14.html">Iconian Gateway</a> (<code>sth_iconian_crisis.14</code>) - via option 1 "Investigate this structure."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.18.html">Signal vanishes without a trace</a> (<code>sth_iconian_crisis.18</code>) - via option 1 "Complete the dig."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.21.html">An Iconian Site!</a> (<code>sth_iconian_crisis.21</code>) - via option 1 "Begin work."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.26.html">Iconian Gateway</a> (<code>sth_iconian_crisis.26</code>) - via option 1 "Begin work."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.27.html"><code>sth_iconian_crisis.27</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.32.html">Concerning Activity at Iconian Sites</a> (<code>sth_iconian_crisis.32</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.14.html">Iconian Gateway</a> (<code>sth_iconian_crisis.14</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.14.html">Iconian Gateway</a> (<code>sth_iconian_crisis.14</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.30.html"><code>sth_iconian_crisis.30</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.32.html">Concerning Activity at Iconian Sites</a> (<code>sth_iconian_crisis.32</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.18.html">Signal vanishes without a trace</a> (<code>sth_iconian_crisis.18</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.21.html">An Iconian Site!</a> (<code>sth_iconian_crisis.21</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.26.html">Iconian Gateway</a> (<code>sth_iconian_crisis.26</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.27.html"><code>sth_iconian_crisis.27</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>iconian_gateway_mega</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

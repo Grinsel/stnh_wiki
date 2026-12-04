@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>[mercenary_enclave_country.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/enclave.270.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>[mercenary_enclave_country.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>enclave.270</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/enclave.html">Events &gt; enclave</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.270">https://www.stnewhorizons.org/events.html?namespace=enclave&amp;selectedEvent=enclave.270</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>enclave</code> (faction: generic, category: misc, 68 events)</li>
+<li><strong>Title:</strong> [mercenary_enclave_country.GetName] (text key <code>enclave.205.name</code>)</li>
+<li><strong>Triggered only:</strong> No (can fire on its own when its trigger conditions are met)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>event_target:mercenary_enclave_system</code></li>
+<li><strong>Based on event:</strong> <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>) (inherits its definition)</li>
+<li><strong>Picture:</strong> <code>mercenary_enclave_room</code> (<a href="https://www.stnewhorizons.org/pictures/mercenary_enclave_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>overlord_enclaves_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Looking to pacify a colony or uproot terrorists? Our planetside support services offer companies of trained professionals, ready to work in challenging and high-risk environments to help you bring order to the galaxy.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li><strong>The species:</strong><ul>
+    <li>Remember this as target <em>"mercenary_enclave_species"</em></li></ul></li>
+  <li><strong>Pick a random owned fleet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship size is <strong>Mercenary Starbase</strong></li></ul></li>
+    <li><strong>The star system:</strong><ul>
+      <li>Remember this as target <em>"mercenary_enclave_system"</em></li>
+      <li><strong>If the following is true:</strong><ul>
+        <li>space_owner exists</li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li><strong>Space Owner:</strong><ul>
+          <li>Remember this as target <em>"mercenary_patron"</em></li></ul></li></ul></li></ul></li></ul></li></ul></li>
+<li>Run In Ai Mode: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>A small contingent of mercenaries.</li>
+<li>A small force of elite mechanized mercenaries.</li>
+<li>A sizeable troop of mercenaries.</li>
+<li>A strike group of elite mechanized mercenaries.</li>
+<li>A large platoon of mercenaries.</li>
+<li>We'd like to discuss another matter.</li>
+</ol>
+
+<h2>Option 1 of 6: A small contingent of mercenaries.</h2>
+
+<p>Button text key: <code>enclave.270.a</code></p>
+
+<p><strong>Tooltip:</strong> <em>These mercenaries are hired indefinitely but have a high upkeep. This force includes 5 Mercenary Armies</em> (key <code>small_merc_army_hire</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 600</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li>Country flag <em>"small_merc_army_hired"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Large Fixed Energy Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li>Set country flag <em>"small_merc_army_hired"</em> (360 days)</li>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 5</code></li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The root scope</li>
+      <li><strong>Repeat while:</strong><ul>
+        <li><code>count = 5</code></li>
+        <li><strong>Create Army Transport:</strong><ul>
+          <li>Army Type: Mercenaries</li>
+          <li>Army Name: Military Contractors</li>
+          <li>Species: Event Target:Mercenary Enclave Species</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">enclave.205</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>small_merc_army_hired</code></p>
+
+<h2>Option 2 of 6: A small force of elite mechanized mercenaries.</h2>
+
+<p>Button text key: <code>enclave.270.b</code></p>
+
+<p><strong>Tooltip:</strong> <em>These mercenaries are hired indefinitely but have a high upkeep. This force includes 5 Mechanized Mercenary Armies</em> (key <code>small_mecha_merc_army_hire</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 1200</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li>Country flag <em>"small_mecha_merc_army_hired"</em> is set</li></ul></li></ul></li>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li>Has active modifier <strong>Mercenary Fleet Size Upgrade IV</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Energy Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li>Set country flag <em>"small_mecha_merc_army_hired"</em> (360 days)</li>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 10</code></li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The root scope</li>
+      <li><strong>Repeat while:</strong><ul>
+        <li><code>count = 5</code></li>
+        <li><strong>Create Army Transport:</strong><ul>
+          <li>Army Type: Mobile Energy Artillery</li>
+          <li>Army Name: Mechawarrior Contractors</li>
+          <li>Species: Event Target:Mercenary Enclave Species</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">enclave.205</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>small_mecha_merc_army_hired</code></p>
+
+<h2>Option 3 of 6: A sizeable troop of mercenaries.</h2>
+
+<p>Button text key: <code>enclave.270.c</code></p>
+
+<p><strong>Tooltip:</strong> <em>These mercenaries are hired indefinitely but have a high upkeep. This force includes 10 Mercenary Armies</em> (key <code>medium_merc_army_hire</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 1100</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li>Country flag <em>"medium_merc_army_hired"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Huge Fixed Energy Cost: <strong>yes</strong></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li>Set country flag <em>"medium_merc_army_hired"</em> (540 days)</li>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 10</code></li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The root scope</li>
+      <li><strong>Repeat while:</strong><ul>
+        <li><code>count = 10</code></li>
+        <li><strong>Create Army Transport:</strong><ul>
+          <li>Army Type: Mercenaries</li>
+          <li>Army Name: Military Contractors</li>
+          <li>Species: Event Target:Mercenary Enclave Species</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">enclave.205</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>medium_merc_army_hired</code></p>
+
+<h2>Option 4 of 6: A strike group of elite mechanized mercenaries.</h2>
+
+<p>Button text key: <code>enclave.270.d</code></p>
+
+<p><strong>Tooltip:</strong> <em>These mercenaries are hired indefinitely but have a high upkeep. This force includes 10 Mechanized Mercenary Armies</em> (key <code>medium_mecha_merc_army_hire</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 2300</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li>Country flag <em>"medium_mecha_merc_army_hired"</em> is set</li></ul></li></ul></li>
+<li><strong>Target "mercenary enclave country":</strong><ul>
+  <li>Has active modifier <strong>Mercenary Fleet Size Upgrade IV</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -2300</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li>Set country flag <em>"medium_mecha_merc_army_hired"</em> (720 days)</li>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 15</code></li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The root scope</li>
+      <li><strong>Repeat while:</strong><ul>
+        <li><code>count = 10</code></li>
+        <li><strong>Create Army Transport:</strong><ul>
+          <li>Army Type: Mobile Energy Artillery</li>
+          <li>Army Name: Mechawarrior Contractors</li>
+          <li>Species: Event Target:Mercenary Enclave Species</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">enclave.205</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>medium_mecha_merc_army_hired</code></p>
+
+<h2>Option 5 of 6: A large platoon of mercenaries.</h2>
+
+<p>Button text key: <code>enclave.270.e</code></p>
+
+<p><strong>Tooltip:</strong> <em>These mercenaries are hired indefinitely but have a high upkeep. This force includes 15 Mercenary Armies</em> (key <code>large_merc_army_hire</code>)</p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Resource Stockpile Compare:</strong><ul>
+  <li>Resource: Energy Credits</li>
+  <li>Value: at least 2000</li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li>Country flag <em>"large_merc_army_hired"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -2000</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "mercenary enclave country":</strong><ul>
+    <li>Set country flag <em>"large_merc_army_hired"</em> (1080 days)</li>
+    <li><strong>Add Trust:</strong><ul>
+      <li>Who: Root</li>
+      <li><code>amount = 15</code></li></ul></li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: The root scope</li>
+      <li><strong>Repeat while:</strong><ul>
+        <li><code>count = 15</code></li>
+        <li><strong>Create Army Transport:</strong><ul>
+          <li>Army Type: Mercenaries</li>
+          <li>Army Name: Military Contractors</li>
+          <li>Species: Event Target:Mercenary Enclave Species</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">enclave.205</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>large_merc_army_hired</code></p>
+
+<h2>Option 6 of 6: We'd like to discuss another matter.</h2>
+
+<p>Button text key: <code>enclave.215.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">enclave.205</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>)</li>
+</ul>
+
+<h2>After Effects</h2>
+
+<p>Executed after the player has picked an option (whichever it is):</p>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Set country flag <em>"mercenary_enclave_diplomacy_engaged"</em></li></ul></li>
+</ul>
+
+<h2>Triggered By (8)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>) - via option 5 "We wish to hire ground troops."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.211.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.211</code>) - via option 5 "We wish to hire ground troops."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.225.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.225</code>) - via option 5 "We wish to hire ground troops."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.245.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.245</code>) - via option 5 "We wish to hire ground troops."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.250.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.250</code>) - via option 5 "We wish to hire ground troops."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.255.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.255</code>) - via option 5 "We wish to hire ground troops."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.260.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.260</code>) - via option 5 "We wish to hire ground troops."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.265.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.265</code>) - via option 5 "We wish to hire ground troops."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>) - from option 1, option 2, option 3, option 4, option 5, option 6</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 36 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/sth_start.14.html"><code>sth_start.14</code></a>; this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/sth_start.14.html"><code>sth_start.14</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/enclave.2.html">Mercenary Enclave Foundation</a> (<code>enclave.2</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/enclave.21.html"><code>enclave.21</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/enclave.205.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.205</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/enclave.270.html">[mercenary_enclave_country.GetName]</a> (<code>enclave.270</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>large_merc_army_hired</code>, <code>medium_mecha_merc_army_hired</code>, <code>medium_merc_army_hired</code>, <code>small_mecha_merc_army_hired</code>, <code>small_merc_army_hired</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,12 +1,14 @@
 #!/usr/bin/env node
-// Generates the plain-text (Markdown) mirror of the wiki under <repo>/ai/ for
-// chatbots and AI agents. Same data (assets/*.json) and same humanize logic
-// (js/humanize.js, js/i18n.js) as the interactive pages, plus the root files llms.txt,
-// robots.txt and sitemap.xml (repo root; <out>/_root/ with --out). See update/ai/README.md.
+// Generates the plain-text mirror of the wiki under <repo>/ai/ for chatbots and AI agents:
+// minimal static HTML pages (no JavaScript) with real <a href> links. Pages are built as
+// Markdown (area modules, lib/site.mjs) and converted to HTML when written (lib/mdhtml.mjs,
+// lib/htmlpage.mjs). Same data (assets/*.json) and same humanize logic (js/humanize.js,
+// js/i18n.js) as the interactive pages, plus the root files llms.txt, robots.txt and
+// sitemap.xml (repo root; <out>/_root/ with --out). See update/ai/README.md.
 //
 // Usage: node update/ai/generate_ai_pages.mjs [--areas a,b] [--only a,b] [--out <dir>] [--strict] [--base-url <url>]
 //   --areas   load ONLY these area modules (others count as not implemented / pending)
-//   --only    render only these areas (others stay as they are on disk; ai/index.md is rebuilt)
+//   --only    render only these areas (others stay as they are on disk; ai/index.html is rebuilt)
 //   --out     write to <dir> (absolute or repo-relative) instead of <repo>/ai/
 //   --strict  also fail when search_index has (module, type) pairs without an area module
 //   --base-url  base of every absolute URL (mirror links, wiki links, root files), e.g.
@@ -14,12 +16,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { AI_ROOT, AREAS_DIR, REPO_ROOT, MAX_PAGE_BYTES, DEFAULT_SITE_URL, SITE_URL, setSiteUrl, mirrorUrl, mirrorBase } from './lib/config.mjs';
+import { AI_ROOT, AREAS_DIR, REPO_ROOT, MAX_PAGE_BYTES, DEFAULT_SITE_URL, SITE_URL, PAGE_EXT, setSiteUrl, mirrorUrl, mirrorBase } from './lib/config.mjs';
 import { createRuntime, readRepoJson } from './lib/runtime.mjs';
 import { Registry, buildAreaIndex, makePage, assembleItemPages, siteUrl } from './lib/site.mjs';
 import { itemKey } from './lib/naming.mjs';
-import { checkCompleteness, checkSizes, checkLinks, checkNoHtml, checkTypography } from './lib/checks.mjs';
-import { asciiTypography } from './lib/typography.mjs';
+import { checkCompleteness, checkSizes, checkLinks, checkMarkup, checkTypography } from './lib/checks.mjs';
+import { finalPage } from './lib/htmlpage.mjs';
+import { GENERATOR_META } from './lib/mdhtml.mjs';
 import { rootFilesDir, assertRootFilesWritable, writeRootFiles, ROOT_FILES } from './lib/rootfiles.mjs';
 import { escapeMd, formatInt, code, compareKeys } from './lib/markdown.mjs';
 import * as md from './lib/markdown.mjs';
@@ -105,14 +108,17 @@ function readDataVersion() {
     return { build, timestamp };
 }
 
-const ROOT_TITLE = '# Star Trek: New Horizons Wiki - plain-text mirror for AI assistants';
-// Title of outputs written before the ASCII-only change (04.12.); still recognised by --out.
-const LEGACY_ROOT_TITLE = `# Star Trek: New Horizons Wiki ${String.fromCharCode(0x2014)} plain-text mirror for AI assistants`;
+const ROOT_HEADING = 'Star Trek: New Horizons Wiki - plain-text mirror for AI assistants';
+const ROOT_TITLE = `# ${ROOT_HEADING}`;
+const ROOT_PAGE = `index${PAGE_EXT}`;
+// Root index of outputs written before the HTML change (04.12.: index.md with the Markdown
+// title, before that with an em dash); still recognised by --out, so such a dir may be wiped.
+const LEGACY_ROOT_TITLES = [ROOT_TITLE, `# Star Trek: New Horizons Wiki ${String.fromCharCode(0x2014)} plain-text mirror for AI assistants`];
 
 function rootIndex(modules, itemsByArea, version) {
     const lines = [];
     lines.push(ROOT_TITLE, '');
-    lines.push(`This is a plain-text (Markdown) copy of the ST: New Horizons wiki at [${siteUrl('')}](${siteUrl('')}), the off-game reference for the Stellaris mod *Star Trek: New Horizons*. The interactive wiki builds its pages with JavaScript; this mirror contains the same information (including tooltip and detail-panel data) as static text, generated from the same data files on every update. English only.`, '');
+    lines.push(`This is a plain-text copy of the ST: New Horizons wiki at [${siteUrl('')}](${siteUrl('')}), the off-game reference for the Stellaris mod *Star Trek: New Horizons*. The interactive wiki builds its pages with JavaScript; this mirror contains the same information (including tooltip and detail-panel data) as simple static HTML pages without JavaScript, generated from the same data files on every update. English only.`, '');
     const ver = [];
     if (version.timestamp) ver.push(`data updated ${version.timestamp.slice(0, 10)}`);
     if (version.build) ver.push(`build ${code(version.build)}`);
@@ -120,14 +126,14 @@ function rootIndex(modules, itemsByArea, version) {
     lines.push('## How to navigate', '');
     lines.push('- Pick an area below and open its index page. Large indexes are split into group pages (for example by category); every group page links back up.');
     lines.push('- Every entry (technology, building, event, ...) has its own page with its name, in-game ID, type, all properties, requirements, effects and what it unlocks.');
-    lines.push(`- Every link between mirror pages is a full absolute URL (for example ${mirrorUrl('ships/index.md')}), so each one can be opened exactly as written.`);
-    lines.push(`- Entry pages are named after the in-game ID: ${code(`${mirrorBase()}<area>/<id>.md`)}. Characters other than A-Z, a-z, 0-9, ".", "_" and "-" are replaced by "_"; IDs that would clash get a suffix "~" plus 8 hex characters. If you know an ID you can open the page directly.`);
+    lines.push(`- Every link between mirror pages is a normal link with a full absolute URL (for example [${mirrorUrl(`ships/index${PAGE_EXT}`)}](${mirrorUrl(`ships/index${PAGE_EXT}`)})), so each one can be opened exactly as written.`);
+    lines.push(`- Entry pages are named after the in-game ID: ${code(`${mirrorBase()}<area>/<id>${PAGE_EXT}`)}. Characters other than A-Z, a-z, 0-9, ".", "_" and "-" are replaced by "_"; IDs that would clash get a suffix "~" plus 8 hex characters. If you know an ID you can open the page directly.`);
     lines.push('- Each entry page also links to the interactive wiki page for humans.');
     lines.push('- No page is larger than 50 KB. A very long entry is split into numbered parts that link to each other.', '');
     lines.push('## Areas', '');
     for (const mod of modules) {
         const n = itemsByArea.get(mod.area).length;
-        let l = `- [${escapeMd(mod.title)}](${mirrorUrl(`${mod.area}/index.md`)}) - ${formatInt(n)} entries`;
+        let l = `- [${escapeMd(mod.title)}](${mirrorUrl(`${mod.area}/index${PAGE_EXT}`)}) - ${formatInt(n)} entries`;
         if (mod.description) l += ` - ${escapeMd(mod.description)}`;
         lines.push(l);
     }
@@ -145,7 +151,8 @@ function wipeDir(abs, aiRoot) {
 /**
  * Output directory: <repo>/ai/ by default. A --out dir is only accepted if it is not the
  * repo root (or above it) and is missing, empty, or a previous output of this generator
- * (has index.md starting with ROOT_TITLE) — it gets wiped on a full run.
+ * (index.html with the generator meta tag, or an older index.md starting with a legacy root
+ * title) - it gets wiped on a full run.
  */
 function resolveOutDir(out) {
     if (out === null) return AI_ROOT;
@@ -157,9 +164,10 @@ function resolveOutDir(out) {
     }
     if (fs.existsSync(abs)) {
         const entries = fs.readdirSync(abs);
-        const idx = path.join(abs, 'index.md');
-        const head = fs.existsSync(idx) ? fs.readFileSync(idx, 'utf8') : '';
-        const ours = head.startsWith(ROOT_TITLE) || head.startsWith(LEGACY_ROOT_TITLE);
+        const read = (f) => (fs.existsSync(path.join(abs, f)) ? fs.readFileSync(path.join(abs, f), 'utf8') : '');
+        const html = read(ROOT_PAGE), legacy = read('index.md');
+        const ours = (html.startsWith('<!doctype html>') && html.includes(`<meta name="generator" content="${GENERATOR_META}">`))
+            || LEGACY_ROOT_TITLES.some(t => legacy.startsWith(t));
         if (entries.length && !ours) throw new Error(`--out ${abs}: not empty and not a previous generator output (refusing to wipe)`);
     }
     return abs;
@@ -229,7 +237,7 @@ async function main() {
 
     // 2. Index layout for every area (planned paths for link checks), pages for rendered areas.
     const pages = new Map();
-    const plannedPaths = new Set(['index.md']);
+    const plannedPaths = new Set([ROOT_PAGE]);
     const listedByArea = new Map();
     for (const mod of modules) {
         const { pages: idxPages, listedOn } = buildAreaIndex(mod, itemsByArea.get(mod.area), registry);
@@ -269,11 +277,17 @@ async function main() {
 
     // 4. Root index.
     const version = readDataVersion();
-    pages.set('index.md', { path: 'index.md', content: rootIndex(modules, itemsByArea, version), kind: 'root' });
+    pages.set(ROOT_PAGE, { path: ROOT_PAGE, content: rootIndex(modules, itemsByArea, version), kind: 'root', title: ROOT_HEADING });
 
-    // ASCII typography for every page (generator text, humanize.js text and game text alike):
-    // the last transformation before the checks, so what is checked is what is written.
-    for (const page of pages.values()) page.content = asciiTypography(page.content);
+    // Final form of every page (lib/htmlpage.mjs): ASCII typography over the Markdown
+    // (generator text, humanize.js text and game text alike), then Markdown -> HTML document.
+    // The last transformation before the checks, so what is checked is what is written.
+    for (const page of pages.values()) {
+        page.issues = [];
+        const fin = finalPage(page.path, page.content, { title: page.title, issues: page.issues });
+        page.content = fin.md;
+        page.html = fin.html;
+    }
 
     // Case-insensitive path uniqueness (Windows checkouts, predictable URLs).
     const lower = new Map();
@@ -291,8 +305,8 @@ async function main() {
     printSection(`(b) page size <= ${MAX_PAGE_BYTES} bytes`, sizes);
     const links = checkLinks(pages, plannedPaths);
     printSection(`(c) internal links (${links.info.links} checked)`, links);
-    const html = checkNoHtml(pages);
-    printSection('(d) no raw HTML tags/entities', html);
+    const markup = checkMarkup(pages);
+    printSection('(d) markup: no raw HTML in the Markdown, converter dialect, well-formed HTML', markup);
     const typo = checkTypography(pages);
     printSection('(e) ASCII typography (pages)', typo);
     if (completeness.info.pending.length) {
@@ -309,16 +323,18 @@ async function main() {
     const sorted = [...pages.keys()].sort();
     const dirs = new Set(sorted.map(p => path.posix.dirname(p)));
     for (const d of [...dirs].sort()) fs.mkdirSync(path.join(aiRoot, ...d.split('/')), { recursive: true });
-    for (const p of sorted) fs.writeFileSync(path.join(aiRoot, ...p.split('/')), pages.get(p).content, 'utf8');
+    for (const p of sorted) fs.writeFileSync(path.join(aiRoot, ...p.split('/')), pages.get(p).html, 'utf8');
     const rootInfo = writeRootFiles(rootDir, aiRoot, modules, itemsByArea, version);
     const typoRoot = checkTypography(rootInfo.files);
     printSection('(e) ASCII typography (root files)', typoRoot);
 
-    const failed = [completeness, sizes, links, html, typo, typoRoot].some(r => r.errors.length);
+    const failed = [completeness, sizes, links, markup, typo, typoRoot].some(r => r.errors.length);
     const kinds = { item: 0, index: 0, root: 0 };
     for (const p of pages.values()) kinds[p.kind]++;
     const ms = Number(process.hrtime.bigint() - t0) / 1e6 | 0;
+    const splitItems = areaStats.reduce((a, s) => a + s.split, 0);
     console.log(`wrote ${pages.size} pages (${kinds.item} item, ${kinds.index} index, ${kinds.root} root), ${formatInt(sizes.info.total)} bytes to ${aiRoot === AI_ROOT ? path.relative(REPO_ROOT, AI_ROOT) : aiRoot}/`);
+    console.log(`split entries: ${splitItems} item(s) written as several parts`);
     console.log(`largest page: ${sizes.info.largest.path} (${formatInt(sizes.info.largest.size)} bytes)`);
     console.log(`root files: ${ROOT_FILES.join(', ')} in ${rootDir === REPO_ROOT ? 'the repo root' : rootDir} (sitemap: ${formatInt(rootInfo.urls)} URLs, ${rootInfo.html} HTML pages)`);
     console.log(`${failed ? 'FAILED' : 'OK'} in ${ms} ms`);

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>nhTest.6070 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/nhTest.6070.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>nhTest.6070</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>nhTest.6070</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/nhtest.html">Events &gt; nhTest</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=nhTest&amp;selectedEvent=nhTest.6070">https://www.stnewhorizons.org/events.html?namespace=nhTest&amp;selectedEvent=nhTest.6070</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>nhTest</code> (faction: generic, category: misc, 28 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_test_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Export Resource Income To Variable:</strong><ul>
+    <li>Resource: Energy Credits</li>
+    <li>Variable: Country Energy Income Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_energy_income_var] energy income"</em></li>
+  <li>Clear Variable: Country Energy Income Var</li>
+  <li><strong>Export Resource Income To Variable:</strong><ul>
+    <li>Resource: Minerals</li>
+    <li>Variable: Country Mineral Income Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_mineral_income_var] mineral income"</em></li>
+  <li>Clear Variable: Country Mineral Income Var</li>
+  <li><strong>Export Resource Income To Variable:</strong><ul>
+    <li>Resource: Food</li>
+    <li>Variable: Country Food Income Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_food_income_var] food income"</em></li>
+  <li>Clear Variable: Country Food Income Var</li>
+  <li><strong>Export Resource Income To Variable:</strong><ul>
+    <li>Resource: Alloys</li>
+    <li>Variable: Country Alloy Income Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_alloy_income_var] alloy income"</em></li>
+  <li>Clear Variable: Country Alloy Income Var</li>
+  <li><strong>Export Resource Income To Variable:</strong><ul>
+    <li>Resource: Unity</li>
+    <li>Variable: Country Unity Income Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_unity_income_var] unity income"</em></li>
+  <li>Clear Variable: Country Unity Income Var</li>
+  <li><strong>Export Resource Income To Variable:</strong><ul>
+    <li>Resource: Engineering Research</li>
+    <li>Variable: Country Engineering Research Income Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_engineering_research_income_var] engineering income"</em></li>
+  <li>Clear Variable: Country Engineering Research Income Var</li>
+  <li><strong>Export Resource Income To Variable:</strong><ul>
+    <li>Resource: Physics Research</li>
+    <li>Variable: Country Physics Research Income Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_physics_research_income_var] physics income"</em></li>
+  <li>Clear Variable: Country Physics Research Income Var</li>
+  <li><strong>Export Resource Income To Variable:</strong><ul>
+    <li>Resource: Society Research</li>
+    <li>Variable: Country Society Research Income Var</li></ul></li>
+  <li><em>Log: "[This.GetName] [This.country_society_research_income_var] society income"</em></li>
+  <li>Clear Variable: Country Society Research Income Var</li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/nhTest.6076.html"><code>nhTest.6076</code></a> - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/nhTest.6081.html"><code>nhTest.6081</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6076.html"><code>nhTest.6076</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6076.html"><code>nhTest.6076</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6066.html"><code>nhTest.6066</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6070.html"><code>nhTest.6070</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/nhTest.6081.html"><code>nhTest.6081</code></a></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

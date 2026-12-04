@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Sleepers Awake - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/fallen_empires_awakening.2.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Sleepers Awake</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>fallen_empires_awakening.2</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/fallen-empires-awakening.html">Events &gt; fallen_empires_awakening</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=fallen_empires_awakening&amp;selectedEvent=fallen_empires_awakening.2">https://www.stnewhorizons.org/events.html?namespace=fallen_empires_awakening&amp;selectedEvent=fallen_empires_awakening.2</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>fallen_empires_awakening</code> (faction: generic, category: misc, 6 events)</li>
+<li><strong>Title:</strong> Sleepers Awake (text key <code>fallen_empires_awakening.2.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>from</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_first_federation</code> (<a href="https://www.stnewhorizons.org/pictures/first_federation.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>fallen_empire_awakening_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>It began as a subtle shift in [From.GetAdjective] behavior. Scattered reports of their ships, once rarely seen outside their own space, now being spotted in remote systems all across the galaxy. Highly advanced scouting vessels visiting ancient, ruined worlds, refusing all hails and fleeing when attacked. Their purpose and mission unknown... until now.</p>
+
+<p>We now know that the [From.GetSpeciesName] were preparing, recovering the databanks of survey beacons and automated scouting posts left behind when they retreated to their present borders. Gathering information for their return to the galactic stage.</p>
+
+<p>In [From.GetSpeciesName] space, fleets are gathering, armies are being mustered and ancient factories roar to life. For the first time in an age, the [From.GetName] are looking outwards beyond their borders and towards the galaxy at large.</p>
+
+<p>As their decaying shipyards are repaired and refitted and the dormant systems of Titan foundries come online, the rest of the galaxy is left with only one question - who will this once-sleeping giant target first in their quest to reclaim age-old glory lost?</p>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Giants in the playground...</li>
+</ol>
+
+<h2>Option 1 of 1: Giants in the playground...</h2>
+
+<p>Button text key: <code>fallen_empires_awakening.2.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"fallen_empire_target"</em></li>
+<li><strong>Add Casus Belli:</strong><ul>
+  <li>Type: Cb Fallen Empire</li>
+  <li>Who: From</li>
+  <li><code>days = -1</code></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fallen_empire_target</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/fallen_empires_awakening.1.html"><code>fallen_empires_awakening.1</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 58 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>); this event is at depth 3.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.html">Special Project Completed</a> (<code>STH_minor_anomaly.502</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/action.1.html">First Contact</a> (<code>action.1</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires_awakening.1.html"><code>fallen_empires_awakening.1</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires_awakening.2.html">Sleepers Awake</a> (<code>fallen_empires_awakening.2</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fallen_empire_target</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

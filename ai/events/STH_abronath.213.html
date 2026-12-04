@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Purchase a section of the Abronath - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Purchase a section of the Abronath</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_abronath.213</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-abronath.html">Events &gt; STH_abronath</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_abronath&amp;selectedEvent=STH_abronath.213">https://www.stnewhorizons.org/events.html?namespace=STH_abronath&amp;selectedEvent=STH_abronath.213</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_abronath</code> (faction: generic, category: misc, 31 events)</li>
+<li><strong>Title:</strong> Purchase a section of the Abronath (text key <code>STH_abronath.213.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_abronath_part</code> (<a href="https://www.stnewhorizons.org/pictures/abronath_part.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_abronath_event.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName], we have been approached by agents from [r_abronath_sellor.GetName] who wish to sell us a section of the Abronath for 50 bars of latinum and 5000 energy. The device is rumoured to have the potential to cause a devastating attack so we should choose carefully.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country flag <em>"r_abronath_1_country"</em> is set OR Country flag <em>"r_abronath_2_country"</em> is set OR Country flag <em>"r_abronath_3_country"</em> is set OR Country flag <em>"r_abronath_4_country"</em> is set OR Country flag <em>"r_abronath_5_country"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_sellor"</em> is set</li></ul></li>
+  <li>Remember this as target <em>"r_abronath_sellor"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Purchase the section.</li>
+<li>Decline the offer.</li>
+</ol>
+
+<h2>Option 1 of 2: Purchase the section.</h2>
+
+<p>Button text key: <code>STH_abronath.213.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Has Energy Credits: Amount: more than 5000</li>
+  <li>Has Latinum: Amount: more than 50</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Energy Credits -5000, Latinum -50</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_sellor"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.214.html">STH_abronath.214</a></li></ul></li>
+<li>Set country flag <em>"r_abronath_buy"</em> (10 days)</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x2)</strong> if<ul>
+  <li>Has <strong>Genocidal</strong> ethic OR Has <strong>Militarist</strong> ethic OR Has <strong>Fanatic Militarist</strong> ethic OR Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.214.html">[r_abronath_buy.GetName] agree to purchase section</a> (<code>STH_abronath.214</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>r_abronath_buy</code></p>
+
+<h2>Option 2 of 2: Decline the offer.</h2>
+
+<p>Button text key: <code>STH_abronath.213.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"r_abronath_sellor"</em> is set</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.215.html">STH_abronath.215</a></li></ul></li>
+<li>Set country flag <em>"r_abronath_buy"</em> (10 days)</li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 1</code></li>
+<li><strong>More likely (x5)</strong> if<ul>
+  <li><strong>Any one of:</strong><ul>
+    <li>Has <strong>Pacifist</strong> ethic</li>
+    <li>Has <strong>Fanatic Egalitarian</strong> ethic</li>
+    <li>Has <strong>Egalitarian</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+    <li>Country flag <em>"united_federation_of_planets"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.215.html">[r_abronath_reject.GetName] decline to purchase</a> (<code>STH_abronath.215</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>r_abronath_buy</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.212.html">The Abronath</a> (<code>STH_abronath.212</code>) - via option 1 "Sell Part 1 to [r_abronath_2_country.GetName].", option 2 "Sell Part 1 to [r_abronath_3_country.GetName].", option 3 "Sell Part 2 to [r_abronath_1_country.GetName].", option 4 "Sell Part 2 to [r_abronath_3_country.GetName].", option 5 "Sell Part 3 to [r_abronath_1_country.GetName].", option 6 "Sell Part 3 to [r_abronath_2_country.GetName].", option 7 "Sell Part 1 to [r_abronath_4_country.GetName].", option 8 "Sell Part 1 to [r_abronath_5_country.GetName].", option 9 "Sell Part 2 to [r_abronath_4_country.GetName].", option 10 "Sell Part 2 to [r_abronath_5_country.GetName].", option 11 "Sell Part 3 to [r_abronath_4_country.GetName].", option 12 "Sell Part 3 to [r_abronath_5_country.GetName]."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.214.html">[r_abronath_buy.GetName] agree to purchase section</a> (<code>STH_abronath.214</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_abronath.215.html">[r_abronath_reject.GetName] decline to purchase</a> (<code>STH_abronath.215</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 9 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.211.html">The Abronath</a> (<code>STH_abronath.211</code>); this event is at depth 2.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.211.html">The Abronath</a> (<code>STH_abronath.211</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.212.html">The Abronath</a> (<code>STH_abronath.212</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.216.html">The Abronath</a> (<code>STH_abronath.216</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.213.html">Purchase a section of the Abronath</a> (<code>STH_abronath.213</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.217.html">A bid for a section of Abronath</a> (<code>STH_abronath.217</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.214.html">[r_abronath_buy.GetName] agree to purchase section</a> (<code>STH_abronath.214</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.215.html">[r_abronath_reject.GetName] decline to purchase</a> (<code>STH_abronath.215</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.218.html">Purchase complete</a> (<code>STH_abronath.218</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_abronath.219.html">Offer rejected</a> (<code>STH_abronath.219</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>r_abronath_buy</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

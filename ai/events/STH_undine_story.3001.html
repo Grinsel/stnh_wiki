@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Fluidic Rift Detected - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3001.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Fluidic Rift Detected</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_undine_story.3001</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.html">Events &gt; STH_undine_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.3001">https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&amp;selectedEvent=STH_undine_story.3001</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_undine_story</code> (faction: species_8472, category: story, 66 events)</li>
+<li><strong>Title:</strong> Fluidic Rift Detected (text key <code>STH_undine_story.50.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borgExplosion</code> (<a href="https://www.stnewhorizons.org/pictures/borg_explosion.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_undine_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName], we have detected an unusual ripples in the fluidic currents coming from [fluidic_breach_1.GetName]. Our bio-scientists suspect this could be a breach in the fluidic barrior, but are unclear what could have caused such an occurance. We must investigate immediately.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>End event chain: <em>"master_of_the_fluidic_chain"</em></li>
+<li><strong>Begin event chain:</strong><ul>
+  <li>Event Chain: The Weak Shall Perish Chain</li></ul></li>
+<li><strong>Pick a random system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Not:</strong> Star flag <em>"fluidic_space_home"</em> is set</li>
+    <li>Star flag <em>"fluidic_space"</em> is set</li></ul></li>
+  <li>Remember this globally as target <em>"fluidic_breach_1"</em></li>
+  <li>Set star flag <em>"fluidic_breach_1"</em></li></ul></li>
+<li><strong>Create Ambient Object:</strong><ul>
+  <li>Type: Mysterious wreckage from another space</li>
+  <li>Location: Event Target:Fluidic Breach 1</li></ul></li>
+<li><strong>Last Created Ambient Object:</strong><ul>
+  <li>Remember this globally as target <em>"sth_fluidic_wreckage"</em></li>
+  <li>Set Ambient Object Flag: Fluidic Breach 1</li></ul></li>
+<li><strong>Create Ambient Object:</strong><ul>
+  <li>Type: Sth Generic Debris</li>
+  <li>Location: Event Target:Sth Fluidic Wreckage</li></ul></li>
+<li><strong>Create Ambient Object:</strong><ul>
+  <li>Type: Sth Generic Debris</li>
+  <li>Location: Event Target:Sth Fluidic Wreckage</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Dispatch a bioship.</li>
+</ol>
+
+<h2>Option 1 of 1: Dispatch a bioship.</h2>
+
+<p>Button text key: <code>STH_undine_story.50.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"borg_fluidic_war_started"</em></li>
+<li>Set global flag <em>"the_weak_shall_perish_chain"</em></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate Fluidic Rift</li>
+  <li>Location: Event Target:Sth Fluidic Wreckage</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Pick a random country:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Country flag <em>"the_borg_collective"</em> is set</li></ul></li>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.80.html">STH_undine_story.80</a> after 250 days (random delay up to 30 days)</li></ul></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.80.html"><code>STH_undine_story.80</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>borg_fluidic_war_started</code>, <code>the_weak_shall_perish_chain</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.80.html"><code>STH_undine_story.80</code></a> - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 8 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.999.html">Strange readings detected</a> (<code>STH_undine_story.999</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.999.html">Strange readings detected</a> (<code>STH_undine_story.999</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.50.html">Fluidic Rift Detected</a> (<code>STH_undine_story.50</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.80.html"><code>STH_undine_story.80</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.81.html">New Assimilation Target</a> (<code>STH_undine_story.81</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.82.html">Invasion Fleet Detected</a> (<code>STH_undine_story.82</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.83.html"><code>STH_undine_story.83</code></a></li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3001.html">Fluidic Rift Detected</a> (<code>STH_undine_story.3001</code>) &lt;- <strong>this event</strong></li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.84.html"><code>STH_undine_story.84</code></a></li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>master_of_the_fluidic_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Counters:</strong> <code>mastery_objects_gained</code> (goal 4)</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineThreat</code></li>
+<li><strong>Source file:</strong> <code>STH_undine_event_chains.txt</code></li>
+<li><strong>Other events referring to it (10):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.2.html">Parasitic Lifeforms detected</a> (<code>STH_undine_story.2</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.3.html"><code>STH_undine_story.3</code></a>, <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.4.html">Lifeforms eradicated</a> (<code>STH_undine_story.4</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.24.html">Victory</a> (<code>STH_undine_story.24</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.30.html">No information found</a> (<code>STH_undine_story.30</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.31.html">Under Attack!</a> (<code>STH_undine_story.31</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.33.html">No trace of the Andine found</a> (<code>STH_undine_story.33</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.34.html">Ancient Relic Found</a> (<code>STH_undine_story.34</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.50.html">Fluidic Rift Detected</a> (<code>STH_undine_story.50</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.87.html">Victory</a> (<code>STH_undine_story.87</code>)</li>
+</ul>
+
+<h3><code>the_weak_shall_perish_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_undineThreat</code></li>
+<li><strong>Source file:</strong> <code>STH_undine_event_chains.txt</code></li>
+<li><strong>Other events referring to it (5):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.50.html">Fluidic Rift Detected</a> (<code>STH_undine_story.50</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.73.html">System Captured</a> (<code>STH_undine_story.73</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.74.html">System Captured</a> (<code>STH_undine_story.74</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.75.html">System Captured</a> (<code>STH_undine_story.75</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_undine_story.76.html">System Captured</a> (<code>STH_undine_story.76</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>borg_fluidic_war_started</code>, <code>fluidic_breach_1</code>, <code>the_weak_shall_perish_chain</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>STH_control.152 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_control.152.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>STH_control.152</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_control.152</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-control.html">Events &gt; STH_control</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_control&amp;selectedEvent=STH_control.152">https://www.stnewhorizons.org/events.html?namespace=STH_control&amp;selectedEvent=STH_control.152</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_control</code> (faction: generic, category: misc, 22 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>STH_control_ai_events.txt</code></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Queue Actions:</strong><ul>
+  <li><strong>Find Closest System:</strong><ul>
+    <li><strong>Trigger:</strong><ul>
+      <li>Id: STH Control.152.Trigger.1</li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is the capital world</li></ul></li></ul></li>
+    <li><strong>Found System:</strong><ul>
+      <li>Move To: THIS</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_control.100.html">Reports of attacks</a> (<code>STH_control.100</code>) - via its own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_control.151.html">Report of Rogue AI Fleet</a> (<code>STH_control.151</code>) - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_control.15.html">Investigation Complete</a> (<code>STH_control.15</code>); this event is at depth 3.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_control.15.html">Investigation Complete</a> (<code>STH_control.15</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_control.150.html">AI Breakthrough!</a> (<code>STH_control.150</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_control.51.html">AI Breakthrough!</a> (<code>STH_control.51</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_control.151.html">Report of Rogue AI Fleet</a> (<code>STH_control.151</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_control.100.html">Reports of attacks</a> (<code>STH_control.100</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_control.152.html"><code>STH_control.152</code></a> &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Broken Pieces - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_synthetics.36.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Broken Pieces</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_synthetics.36</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.html">Events &gt; STH_synthetics</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.36">https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&amp;selectedEvent=STH_synthetics.36</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_synthetics</code> (faction: generic, category: misc, 79 events)</li>
+<li><strong>Title:</strong> Broken Pieces (text key <code>STH_synthetics.36.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>generic_science_room</code> (<a href="https://www.stnewhorizons.org/pictures/generic_science_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_synthetic_revolution_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>Hello, my name is Altan Inigo Soong former chief of synthetic research within [romulan_nova_rescue_country.GetName]. I fled here with [admonition_scientist_exile_2.GetName] many years ago to continue developing our Android children. On behalf of all of us on Coppelius we thank you for bringing our daughter's Dahj and Soji back to us. Our scanners detect a large fleet on course to arrive at Coppelius in a few days. The safety of our community is of utmost importance to us.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"both_daughters_of_data"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>Hello, my name is Altan Inigo Soong former chief of synthetic research within [romulan_nova_rescue_country.GetName]. I fled here with [admonition_scientist_exile_2.GetName] many years ago to continue developing our Android children. Our whole colony grieves for the loss of our beloved Dahj and Soji and the anger at losing them will come later, but for now we have more pressing matters, our scanners detect a large fleet on course to arrive at Coppelius in a few days. The safety of our community is of utmost importance to us.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"la_sirena_crew_ashaDahj_dead"</em> is set AND Country flag <em>"la_sirena_crew_ashaSoji_dead"</em> is set</li>
+</ul>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>Hello, my name is Altan Inigo Soong former chief of synthetic research within [romulan_nova_rescue_country.GetName]. I fled here with [admonition_scientist_exile_2.GetName] many years ago to continue developing our Android children. Our whole colony grieves for the loss of our beloved Dahj, but at least you have returned Soji to us. We will seek justice for Dahj, but for now we have more pressing matters, as our scanners detect a large fleet on course to arrive at Coppelius in a few days. The safety of our community is of utmost importance to us.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"la_sirena_crew_ashaDahj_alive"</em> is set AND Country flag <em>"la_sirena_crew_ashaSoji_dead"</em> is set</li>
+</ul>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>Hello, my name is Altan Inigo Soong former chief of synthetic research within [romulan_nova_rescue_country.GetName]. I fled here with [admonition_scientist_exile_2.GetName] many years ago to continue developing our Android children. Our whole colony grieves for the loss of our beloved Soji, but at least you have returned Dahj to us. We will seek justice for Soji, but for now we have more pressing matters, as our scanners detect a large fleet on course to arrive at Coppelius in a few days. The safety of our community is of utmost importance to us.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"la_sirena_crew_ashaDahj_dead"</em> is set AND Country flag <em>"la_sirena_crew_ashaSoji_alive"</em> is set</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"romulan_star_empire"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Random Pool Leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"admonition_scientist"</em> is set</li></ul></li>
+  <li>Transfer ownership to: Target "coppelius council"</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_crew_ashaDahj_dead"</em> is set</li>
+  <li>Country flag <em>"la_sirena_crew_ashaSoji_alive"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"one_daughters_of_data"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Country flag <em>"la_sirena_crew_ashaDahj_alive"</em> is set</li>
+  <li>Country flag <em>"la_sirena_crew_ashaSoji_dead"</em> is set</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Set country flag <em>"one_daughters_of_data"</em></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>Tell us about yourselves.</li>
+<li>Tell us about the Androids.</li>
+<li>We called for backup, which should arrive shortly.</li>
+<li>How can we help?</li>
+<li>We will help you.</li>
+<li>You are on your own.</li>
+</ol>
+
+<h2>Option 1 of 6: Tell us about yourselves.</h2>
+
+<p>Button text key: <code>STH_synthetics.36.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Coppelius Station was founded by a pair of scientists a number of years ago to develop and give a fresh start to a new species of Androids, free from the scrutiny of the galaxy.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 6: Tell us about the Androids.</h2>
+
+<p>Button text key: <code>STH_synthetics.36.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> A half-century after the first androids were created, the duo of Altan Inigo Soong and [admonition_scientist_exile_2.GetName], working together in seclusion on Coppelius, created these androids via fractal neuronic cloning, using a positronic neuron from the original source. A consequence of the fractal neuronic cloning process was that these androids were created in identical pairs.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 6: We called for backup, which should arrive shortly.</h2>
+
+<p>Button text key: <code>STH_synthetics.36.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"la_sirena_crew_backup"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We regret that you have brought more people to our corner of the galaxy, but we can not dwell on that right now.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 4 of 6: How can we help?</h2>
+
+<p>Button text key: <code>STH_synthetics.36.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We have minimal defences here as we are a pacifist colony, please do not let our haven be destroyed.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 5 of 6: We will help you.</h2>
+
+<p>Button text key: <code>STH_synthetics.36.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.37.html">STH_synthetics.37</a> after 1 days</li>
+<li>Set country flag <em>"synthetics_help"</em></li>
+<li><strong>Pick a random owned fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The leader:</strong><ul>
+      <li>Leader flag <em>"la_sirena_crew_leader"</em> is set</li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.301.html">STH_synthetics.301</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.37.html">Et in Arcadia Ego</a> (<code>STH_synthetics.37</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.301.html"><code>STH_synthetics.301</code></a></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>synthetics_help</code></p>
+
+<h2>Option 6 of 6: You are on your own.</h2>
+
+<p>Button text key: <code>STH_synthetics.36.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.37.html">STH_synthetics.37</a> after 1 days</li>
+<li>Set country flag <em>"synthetics_reject"</em></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.37.html">Et in Arcadia Ego</a> (<code>STH_synthetics.37</code>)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>synthetics_reject</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.35.html">Broken Pieces</a> (<code>STH_synthetics.35</code>) - via option 1 "Contact command for backup.", option 2 "Maintain radio silence."</li>
+</ul>
+
+<h2>Triggers (2)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.37.html">Et in Arcadia Ego</a> (<code>STH_synthetics.37</code>) - from option 5, option 6</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.301.html"><code>STH_synthetics.301</code></a> - from option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 35 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>); this event is at depth 10.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.103.html">Solar flare causes system wide damage</a> (<code>STH_admonition.103</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.136.html">Romulan star goes Supernova</a> (<code>STH_admonition.136</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.122.html">Romulan Sun Supernova</a> (<code>STH_admonition.122</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.124.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.124</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.125.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.125</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.126.html">Children of [romulan_nova_rescue_planet.GetName]</a> (<code>STH_admonition.126</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.1.html"><code>STH_synthetics.1</code></a></li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.3.html">A mysterious contact</a> (<code>STH_synthetics.3</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.34.html">Broken Pieces</a> (<code>STH_synthetics.34</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.35.html">Broken Pieces</a> (<code>STH_synthetics.35</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_synthetics.36.html">Broken Pieces</a> (<code>STH_synthetics.36</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>one_daughters_of_data</code>, <code>synthetics_help</code>, <code>synthetics_reject</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

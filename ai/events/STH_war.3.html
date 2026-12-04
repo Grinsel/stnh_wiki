@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Strategic Target Identified - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_war.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Strategic Target Identified</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_war.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-war.html">Events &gt; STH_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_war&amp;selectedEvent=STH_war.3">https://www.stnewhorizons.org/events.html?namespace=STH_war&amp;selectedEvent=STH_war.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_war</code> (faction: generic, category: war, 79 events)</li>
+<li><strong>Title:</strong> Strategic Target Identified (text key <code>STH_war.3.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_fedshipDestroyed</code> (<a href="https://www.stnewhorizons.org/pictures/fedshipDestroyed.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Our forces have decrypted our enemies codes from the captured facility. We have successful identified the whereabouts of a number of their fleets - we should use this tactical information to press our advantage.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is at war with The root scope</li></ul></li>
+  <li>Set country flag <em>"war_target_2"</em></li>
+  <li>Remember this globally as target <em>"war_target_2_saved"</em></li>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: War Target Ship1</li>
+      <li><code>days = 500</code></li></ul></li>
+    <li>Remember this globally as target <em>"war_target_ship1_saved"</em></li></ul></li>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: War Target Ship2</li>
+      <li><code>days = 500</code></li></ul></li>
+    <li>Remember this globally as target <em>"war_target_ship2_saved"</em></li></ul></li>
+  <li><strong>Pick a random owned ship:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Ship class is <strong>Military Ship</strong></li></ul></li>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: War Target Ship3</li>
+      <li><code>days = 500</code></li></ul></li>
+    <li>Remember this globally as target <em>"war_target_ship3_saved"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Lock onto the targets.</li>
+</ol>
+
+<h2>Option 1 of 1: Lock onto the targets.</h2>
+
+<p>Button text key: <code>STH_war.3.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a point of interest:</strong><ul>
+  <li>Id: Sth War Scanned Ships 1</li>
+  <li>Name: Starship Target 1</li>
+  <li>Desc: Our military has selected this vessel as a target.</li>
+  <li>Event Chain: War Planetary Invasion Chain</li>
+  <li>Location: Event Target:War Target Ship1 Saved</li></ul></li>
+<li><strong>Create a point of interest:</strong><ul>
+  <li>Id: Sth War Scanned Ships 2</li>
+  <li>Name: Starship Target 2</li>
+  <li>Desc: Our military has selected this vessel as a target.</li>
+  <li>Event Chain: War Planetary Invasion Chain</li>
+  <li>Location: Event Target:War Target Ship2 Saved</li></ul></li>
+<li><strong>Create a point of interest:</strong><ul>
+  <li>Id: Sth War Scanned Ships 3</li>
+  <li>Name: Starship Target 3</li>
+  <li>Desc: Our military has selected this vessel as a target.</li>
+  <li>Event Chain: War Planetary Invasion Chain</li>
+  <li>Location: Event Target:War Target Ship3 Saved</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.4.html">STH_war.4</a> after 500 days</li></ul></li>
+<li>Colossal Fixed Energy Reward: <strong>yes</strong></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.4.html">Enemy Codes Changed</a> (<code>STH_war.4</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.2.html">Planet Invasion Successful</a> (<code>STH_war.2</code>) - via option 1 "OK."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.4.html">Enemy Codes Changed</a> (<code>STH_war.4</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_war.2.html">Planet Invasion Successful</a> (<code>STH_war.2</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_war.2.html">Planet Invasion Successful</a> (<code>STH_war.2</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war.3.html">Strategic Target Identified</a> (<code>STH_war.3</code>) &lt;- <strong>this event</strong></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_war.4.html">Enemy Codes Changed</a> (<code>STH_war.4</code>)</li>
+</ul>
+
+<h2>Situation log event chains</h2>
+
+<p>This event starts, advances, checks or ends these situation-log event chains (quest entries):</p>
+
+<h3><code>war_planetary_invasion_chain</code></h3>
+
+<ul>
+<li><strong>Title:</strong> none in the data</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_groundBattle1</code></li>
+<li><strong>Source file:</strong> <code>STH_generic_event_chains.txt</code></li>
+<li><strong>Other events referring to it (3):</strong> <a href="https://www.stnewhorizons.org/ai/events/STH_war.1.html">Incoming Tactical Information</a> (<code>STH_war.1</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_war.4.html">Enemy Codes Changed</a> (<code>STH_war.4</code>), <a href="https://www.stnewhorizons.org/ai/events/STH_war.998.html"><code>STH_war.998</code></a></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>war_target_2</code>, <code>war_target_ship1</code>, <code>war_target_ship2</code>, <code>war_target_ship3</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

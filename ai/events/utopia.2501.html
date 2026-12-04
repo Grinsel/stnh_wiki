@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A Cybernetic Revolution - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/utopia.2501.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A Cybernetic Revolution</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>utopia.2501</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/utopia.html">Events &gt; utopia</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=utopia&amp;selectedEvent=utopia.2501">https://www.stnewhorizons.org/events.html?namespace=utopia&amp;selectedEvent=utopia.2501</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>utopia</code> (faction: generic, category: misc, 102 events)</li>
+<li><strong>Title:</strong> A Cybernetic Revolution (text key <code>utopia.2501.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_cybernetics</code> (<a href="https://www.stnewhorizons.org/pictures/cybernetics.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>utopia_on_action_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The cybernetic conversion process has been completed! All of our citizens have now been equipped with neural implants and basic cybernetic suites. The infrastructure is also in place to gradually modify any new citizens that are born within our nation, so that they can experience all the benefits of technology from an early age.</p>
+
+<p>Henceforth, our species shall be known as the [Root.GetSpeciesNamePlural]!</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Any Owned Pop Group:</strong><ul>
+    <li>Is Exact Same Species: Root</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Weighted Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Exact Same Species: Root</li></ul></li>
+    <li>Create Cybernetic Species Mod: <strong>yes</strong></li>
+    <li><strong>The species:</strong><ul>
+      <li>Remember this as target <em>"new_main_species"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise:</strong><ul>
+  <li><strong>Weighted Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is the same species as The root scope</li></ul></li>
+    <li>Create Cybernetic Species Mod: <strong>yes</strong></li>
+    <li><strong>The species:</strong><ul>
+      <li>Remember this as target <em>"new_main_species"</em></li></ul></li></ul></li></ul></li>
+<li><strong>Change Dominant Species:</strong><ul>
+  <li>Species: Event Target:New Main Species</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Is not a Hive Mind</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Repeat while:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any Owned Pop Group:</strong><ul>
+        <li>Is sapient</li>
+        <li><strong>The species:</strong><ul>
+          <li><strong>None of these:</strong><ul>
+            <li>Has trait <strong>Cybernetic</strong></li>
+            <li>Has trait <strong>Mechanical</strong></li>
+            <li>Has trait <strong>Machine</strong></li>
+            <li>Has trait <strong>Hive-Minded</strong></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Weighted Random Owned Pop Group:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is sapient</li>
+        <li><strong>The species:</strong><ul>
+          <li><strong>None of these:</strong><ul>
+            <li>Has trait <strong>Cybernetic</strong></li>
+            <li>Has trait <strong>Mechanical</strong></li>
+            <li>Has trait <strong>Machine</strong></li>
+            <li>Has trait <strong>Hive-Minded</strong></li></ul></li></ul></li></ul></li>
+      <li>Create Cybernetic Species Mod: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Otherwise, if:</strong><ul>
+  <li>Is a Hive Mind</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Repeat while:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>Any Owned Pop Group:</strong><ul>
+        <li>Is sapient</li>
+        <li><strong>The species:</strong><ul>
+          <li>Has trait <strong>Hive-Minded</strong></li>
+          <li><strong>None of these:</strong><ul>
+            <li>Has trait <strong>Cybernetic</strong></li>
+            <li>Has trait <strong>Mechanical</strong></li>
+            <li>Has trait <strong>Machine</strong></li></ul></li></ul></li></ul></li></ul></li>
+    <li><strong>Weighted Random Owned Pop Group:</strong><ul>
+      <li><strong>Where:</strong><ul>
+        <li>Is sapient</li>
+        <li><strong>The species:</strong><ul>
+          <li>Has trait <strong>Hive-Minded</strong></li>
+          <li><strong>None of these:</strong><ul>
+            <li>Has trait <strong>Cybernetic</strong></li>
+            <li>Has trait <strong>Mechanical</strong></li>
+            <li>Has trait <strong>Machine</strong></li></ul></li></ul></li></ul></li>
+      <li>Create Cybernetic Species Mod: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>Repeat while:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>For any owned leader where:</strong><ul>
+      <li><strong>The species:</strong><ul>
+        <li><strong>None of these:</strong><ul>
+          <li>Has trait <strong>Cybernetic</strong></li>
+          <li>Has trait <strong>Mechanical</strong></li>
+          <li>Has trait <strong>Machine</strong></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The species:</strong><ul>
+        <li><strong>None of these:</strong><ul>
+          <li>Has trait <strong>Cybernetic</strong></li>
+          <li>Has trait <strong>Mechanical</strong></li>
+          <li>Has trait <strong>Machine</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>The root scope -&gt; The capital planet:</strong><ul>
+      <li><strong>Create Pop Group:</strong><ul>
+        <li>Species: Prev</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Remember this as target <em>"last_created_pop_group"</em></li></ul></li></ul></li>
+      <li><strong>Target "last created pop group":</strong><ul>
+        <li>Create Cybernetic Species Mod: <strong>yes</strong></li>
+        <li>Kill All Pop: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Repeat while:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any Pool Leader:</strong><ul>
+      <li><strong>The species:</strong><ul>
+        <li><strong>None of these:</strong><ul>
+          <li>Has trait <strong>Cybernetic</strong></li>
+          <li>Has trait <strong>Mechanical</strong></li>
+          <li>Has trait <strong>Machine</strong></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Random Pool Leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The species:</strong><ul>
+        <li><strong>None of these:</strong><ul>
+          <li>Has trait <strong>Cybernetic</strong></li>
+          <li>Has trait <strong>Mechanical</strong></li>
+          <li>Has trait <strong>Machine</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>The root scope -&gt; The capital planet:</strong><ul>
+      <li><strong>Create Pop Group:</strong><ul>
+        <li>Species: Prev</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Remember this as target <em>"last_created_pop_group"</em></li></ul></li></ul></li>
+      <li><strong>Target "last created pop group":</strong><ul>
+        <li>Create Cybernetic Species Mod: <strong>yes</strong></li>
+        <li>Kill All Pop: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Repeat while:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any Owned Army:</strong><ul>
+      <li>The species exists</li>
+      <li><strong>The species:</strong><ul>
+        <li><strong>None of these:</strong><ul>
+          <li>Has trait <strong>Cybernetic</strong></li>
+          <li>Has trait <strong>Mechanical</strong></li>
+          <li>Has trait <strong>Machine</strong></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Random Owned Army:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>The species exists</li>
+      <li><strong>The species:</strong><ul>
+        <li><strong>None of these:</strong><ul>
+          <li>Has trait <strong>Cybernetic</strong></li>
+          <li>Has trait <strong>Mechanical</strong></li>
+          <li>Has trait <strong>Machine</strong></li></ul></li></ul></li></ul></li>
+    <li><strong>The root scope -&gt; The capital planet:</strong><ul>
+      <li><strong>Create Pop Group:</strong><ul>
+        <li>Species: Prev.Species</li>
+        <li><strong>Effect:</strong><ul>
+          <li>Remember this as target <em>"last_created_pop_group"</em></li></ul></li></ul></li>
+      <li><strong>Target "last created pop group":</strong><ul>
+        <li>Create Cybernetic Species Mod: <strong>yes</strong></li>
+        <li>Kill All Pop: <strong>yes</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>Every Controlled Ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Colony Ship</strong></li>
+    <li><strong>The species:</strong><ul>
+      <li><strong>None of these:</strong><ul>
+        <li>Has trait <strong>Cybernetic</strong></li>
+        <li>Has trait <strong>Mechanical</strong></li>
+        <li>Has trait <strong>Machine</strong></li></ul></li></ul></li></ul></li>
+  <li><strong>The root scope -&gt; The capital planet:</strong><ul>
+    <li><strong>Create Pop Group:</strong><ul>
+      <li>Species: Prev</li>
+      <li><strong>Effect:</strong><ul>
+        <li>Remember this as target <em>"last_created_pop_group"</em></li></ul></li></ul></li>
+    <li><strong>Target "last created pop group":</strong><ul>
+      <li>Create Cybernetic Species Mod: <strong>yes</strong></li>
+      <li>Kill All Pop: <strong>yes</strong></li></ul></li></ul></li></ul></li>
+<li><strong>For every owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The species:</strong><ul>
+      <li>Has trait <strong>Cybernetic</strong></li></ul></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Has trait <strong>Cyborg</strong></li>
+      <li>Leader flag <em>"renowned_leader"</em> is set</li>
+      <li>Leader flag <em>"legendary_leader"</em> is set</li></ul></li></ul></li>
+  <li>Gain trait: <strong>Cyborg</strong></li></ul></li>
+<li><strong>Create Message:</strong><ul>
+  <li>Type: MESSAGE ALL GAINED TRAIT</li>
+  <li>Localization: All eligible Leaders gained the $TRAIT|Y$ trait.</li>
+  <li><code>days = 5</code></li>
+  <li><strong>Variable:</strong><ul>
+    <li>Type: Key</li>
+    <li>Value: Cyborg</li>
+    <li>Localization: TRAIT</li></ul></li>
+  <li><strong>Variable:</strong><ul>
+    <li>Key: TRAIT KEY</li>
+    <li>Value: Cyborg</li></ul></li>
+  <li><strong>Variable:</strong><ul>
+    <li>Key: Border</li>
+    <li>Value: GFX Invisible</li></ul></li></ul></li>
+<li><strong>Every Pool Leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The species:</strong><ul>
+      <li>Has trait <strong>Cybernetic</strong></li></ul></li>
+    <li><strong>Not:</strong> Has trait <strong>Cyborg</strong></li></ul></li>
+  <li>Gain trait: <strong>Cyborg</strong></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/observer.55.html">observer.55</a></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is player-controlled</li>
+    <li><strong>Not:</strong> Is the same as The root scope</li>
+    <li>Has communications with The root scope</li>
+    <li><strong>The root scope:</strong><ul>
+      <li>Is not primitive</li></ul></li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/utopia.2505.html">utopia.2505</a> after 5 days</li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>It is the dawn of a new era.</li>
+</ol>
+
+<h2>Option 1 of 1: It is the dawn of a new era.</h2>
+
+<p>Button text key: <code>utopia.2501.a</code></p>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/utopia.2505.html">[From.Capital.GetName] Embraces Cybernetics</a> (<code>utopia.2505</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/utopia.2501.html">A Cybernetic Revolution</a> (<code>utopia.2501</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/utopia.2501.html">A Cybernetic Revolution</a> (<code>utopia.2501</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/utopia.2505.html">[From.Capital.GetName] Embraces Cybernetics</a> (<code>utopia.2505</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

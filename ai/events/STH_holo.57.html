@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Photons be Free - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_holo.57.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Photons be Free</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_holo.57</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-holo.html">Events &gt; STH_holo</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_holo&amp;selectedEvent=STH_holo.57">https://www.stnewhorizons.org/events.html?namespace=STH_holo&amp;selectedEvent=STH_holo.57</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_holo</code> (faction: generic, category: misc, 19 events)</li>
+<li><strong>Title:</strong> Photons be Free (text key <code>STH_holo.57.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_holo_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Greetings, [Root.GerRulerTitle] [Root.GetRulerName], I am a representative from the Free Holographic Republic. You may have noticed a large number of holograms secured access to a ship containing a holoemitter and have formally left your ownership. We have set up a new home on a world that is inhospitable to you and we ask only that we may live our lives as free holograms and ask that you consider allowing holos the same rights as any living being.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li>Has ascension perk <strong>Photons be Free</strong></li>
+  <li>Country flag <em>"ap_holographical_freedom"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"holo_revolution_owner_country"</em></li>
+<li><strong>Random System Within Border:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Is not a colony</li></ul></li></ul></li>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not a colony</li></ul></li>
+    <li>Change Pc: Class Y (Demon)</li>
+    <li>Remember this as target <em>"holo_world"</em></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Target "holo republic" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "holo world":</strong><ul>
+    <li>Create Holo Country: <strong>yes</strong></li>
+    <li>Transfer ownership to: Target "holo republic"</li>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "holo republic"</li></ul></li></ul></li>
+    <li><strong>Target "holo republic":</strong><ul>
+      <li><strong>Create a new leader:</strong><ul>
+        <li>Class: Commander</li>
+        <li>Name:</li>
+        <li>Species: Event Target:HolographicSpecies</li></ul></li>
+      <li><strong>The newly created leader:</strong><ul>
+        <li>Remember this as target <em>"holo_leader"</em></li></ul></li>
+      <li>Establish Communications No Message: Root</li>
+      <li><strong>Copy Techs From:</strong><ul>
+        <li><strong>Target:</strong> event_target:holo_revolution_owner_country</li>
+        <li><strong>Except:</strong></li></ul></li>
+      <li><strong>Add Casus Belli:</strong><ul>
+        <li>Type: Cb Civil War Rebel</li>
+        <li>Who: Event Target:Holo Revolution Owner Country</li>
+        <li><code>days = 10000</code></li></ul></li>
+      <li>+0.005 Create Fleet From Naval Cap</li>
+      <li><strong>The newly created fleet:</strong><ul>
+        <li>Set Location: Event Target:Holo Republic.Capital Scope</li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li>Target "holo republic" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Target "holo world":</strong><ul>
+    <li>Transfer ownership to: Target "holo republic"</li>
+    <li><strong>The star system:</strong><ul>
+      <li><strong>Starbase:</strong><ul>
+        <li>Transfer ownership to: Target "holo republic"</li></ul></li></ul></li>
+    <li><strong>Target "holo republic":</strong><ul>
+      <li>Establish Communications No Message: Root</li>
+      <li><strong>Copy Techs From:</strong><ul>
+        <li><strong>Target:</strong> event_target:holo_revolution_owner_country</li>
+        <li><strong>Except:</strong></li></ul></li>
+      <li><strong>Add Casus Belli:</strong><ul>
+        <li>Type: Cb Civil War Rebel</li>
+        <li>Who: Event Target:Holo Revolution Owner Country</li>
+        <li><code>days = 10000</code></li></ul></li>
+      <li>+0.005 Create Fleet From Naval Cap</li>
+      <li><strong>The newly created fleet:</strong><ul>
+        <li>Set Location: Event Target:Holo Republic.Capital Scope</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>What are your goals?</li>
+<li>What will you do now?</li>
+<li>We welcome an open dialogue and frendly terms.</li>
+<li>We do not recognise your freedoms holo!</li>
+<li>You will rejoin us by force.</li>
+<li>Grant Holograms full rights.</li>
+</ol>
+
+<h2>Option 1 of 6: What are your goals?</h2>
+
+<p>Button text key: <code>STH_holo.57.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We wish only that holograms live free with equal rights as any living being.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 6: What will you do now?</h2>
+
+<p>Button text key: <code>STH_holo.57.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> We shall open our borders to any photonic lifeform that needs a home and wishes a free life.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 6: We welcome an open dialogue and frendly terms.</h2>
+
+<p>Button text key: <code>STH_holo.57.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "holo republic":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_enlightened_us"</em> towards Target "holo revolution owner country"</li></ul></li>
+</ul>
+
+<h2>Option 4 of 6: We do not recognise your freedoms holo!</h2>
+
+<p>Button text key: <code>STH_holo.57.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "holo republic":</strong><ul>
+  <li>Apply opinion modifier <em>"opinion_broke_away_from"</em> towards Target "holo revolution owner country"</li></ul></li>
+</ul>
+
+<h2>Option 5 of 6: You will rejoin us by force.</h2>
+
+<p>Button text key: <code>STH_holo.57.e</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>Any one of:</strong><ul>
+  <li>Has <strong>Genocidal</strong> ethic</li>
+  <li>Has <strong>Fanatic Genocidal</strong> ethic</li>
+  <li>Has <strong>Xenophobe</strong> ethic</li>
+  <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has <strong>Authoritarian</strong> ethic</li>
+  <li>Has <strong>Fanatic Authoritarian</strong> ethic</li>
+  <li>Has <strong>Militarist</strong> ethic</li>
+  <li>Has <strong>Fanatic Militarist</strong> ethic</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "holo republic":</strong><ul>
+  <li><strong>Declare War:</strong><ul>
+    <li><strong>Target:</strong> event_target:holo_revolution_owner_country</li>
+    <li>Name: Holo'S War For Freedom</li>
+    <li>Attacker War Goal: Wg Civil War Rebel</li></ul></li></ul></li>
+</ul>
+
+<h2>Option 6 of 6: Grant Holograms full rights.</h2>
+
+<p>Button text key: <code>STH_holo.57.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Set country flag <em>"ap_holographical_freedom"</em></li>
+<li><strong>Every Owned Pop Group:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Species class is <strong>Hologram</strong></li></ul></li>
+  <li><strong>Set Citizenship Type:</strong><ul>
+    <li>Empire: Root</li>
+    <li>Type: Designated Unit</li>
+    <li>Cooldown: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>ap_holographical_freedom</code></p>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_holo.56.html"><code>STH_holo.56</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 3 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_holo.56.html"><code>STH_holo.56</code></a>; this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_holo.56.html"><code>STH_holo.56</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_holo.57.html">Photons be Free</a> (<code>STH_holo.57</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_holo.58.html">Photonic Freedom</a> (<code>STH_holo.58</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>ap_holographical_freedom</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

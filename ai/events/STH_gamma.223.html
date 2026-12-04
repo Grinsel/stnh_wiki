@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>SOS Call Recieved - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_gamma.223.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>SOS Call Recieved</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_gamma.223</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-gamma.html">Events &gt; STH_gamma</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.223">https://www.stnewhorizons.org/events.html?namespace=STH_gamma&amp;selectedEvent=STH_gamma.223</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_gamma</code> (faction: generic, category: misc, 73 events)</li>
+<li><strong>Title:</strong> SOS Call Recieved (text key <code>STH_gamma.223.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_generic_ship</code> (<a href="https://www.stnewhorizons.org/pictures/generic.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_expedition_gamma_events.txt</code></li>
+</ul>
+
+<h2>Description (4 variants)</h2>
+
+<p>The event text has 4 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 4</h2>
+
+<p>As the [gamma_fleet_name.GetName] arrives at the scene of the distress call, it soon becomes apparent that what appeared to be weapons fire is in fact the testing of a new weapons system onboard a Nyberrite cruiser.</p>
+
+<p>The Nyberrite's are not pleased that we have placed ourselves on the scene of a secretive weapons test and order us to leave the vicinity immediately.</p>
+
+<h2>Description variant 2 of 4</h2>
+
+<p>As the [gamma_fleet_name.GetName] arrives at the scene of the distress call, the crew discover a small ship adrift in space, on attempting to rescue the crew [gamma_ship_name.GetName] is hailed by the Rakharian Free States accusing us of interfering with a right of passage ceremony for their adolescents.</p>
+
+<p>Their wardens rather crudely ask us to leave the area quickly.</p>
+
+<h2>Description variant 3 of 4</h2>
+
+<p>As the [gamma_fleet_name.GetName] arrives at the scene of the distress call, the crew discover a small cruiser suffering from a mass power relay overload, our engineering team believe they were attempting to increase their power output.</p>
+
+<p>Before we can offer help, the Argrathian Commonwealth contact us rudely asking us to leave, we are told quite simply that the Argrathian Commonwealth takes care of its own.</p>
+
+<h2>Description variant 4 of 4</h2>
+
+<p>As the [gamma_fleet_name.GetName] arrives at the scene of the distress call, the crew discover a small cruiser suffering from a hull breach, as our fleet approaches ready to attempt to help. The Skrreean Captain rudely tells us to mind our own business and leave them alone.</p>
+
+<p>You can't help everyone...</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>None of the following:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Country flag <em>"gamma_missions_recalled"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Randomly choose one of:</strong><ul>
+  <li><strong>25:</strong><ul>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: Gamma Sos Nyberite</li>
+      <li><code>days = 10</code></li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: Gamma Sos Rakhari</li>
+      <li><code>days = 10</code></li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: Gamma Sos Argathi</li>
+      <li><code>days = 10</code></li></ul></li></ul></li>
+  <li><strong>25:</strong><ul>
+    <li><strong>Set Timed Ship Flag:</strong><ul>
+      <li>Flag: Gamma Sos Skkreen</li>
+      <li><code>days = 10</code></li></ul></li></ul></li></ul></li>
+<li>Remember this as target <em>"gamma_ship_name"</em></li>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"gamma_leader_name"</em></li></ul></li>
+<li><strong>The fleet:</strong><ul>
+  <li>Remember this as target <em>"gamma_fleet_name"</em></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Remember this as target <em>"fleet_owner"</em></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>The Nyberrite Alliance are insulted.</li>
+<li>The Rakharian Free States are offended.</li>
+<li>The Argrathian Commonwealth are annoyed.</li>
+<li>The Skrreean Republic are insulted.</li>
+</ol>
+
+<h2>Option 1 of 4: The Nyberrite Alliance are insulted.</h2>
+
+<p>Button text key: <code>STH_gamma.223.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Ship flag <em>"gamma_sos_nyberite"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+50 Add Experience</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"nyberrite_alliance"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "fleet owner"</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_1"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 2: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_2"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 3: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_3"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">STH_gamma.400</a> after 360 days (random delay up to 30 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>)</li>
+</ul>
+
+<h2>Option 2 of 4: The Rakharian Free States are offended.</h2>
+
+<p>Button text key: <code>STH_gamma.223.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Ship flag <em>"gamma_sos_rakhari"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+100 Add Experience</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"rakharian_free_states"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "fleet owner"</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_1"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 2: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_2"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 3: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_3"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">STH_gamma.400</a> after 360 days (random delay up to 30 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>)</li>
+</ul>
+
+<h2>Option 3 of 4: The Argrathian Commonwealth are annoyed.</h2>
+
+<p>Button text key: <code>STH_gamma.223.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Ship flag <em>"gamma_sos_argathi"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+100 Add Experience</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"argrathian_commonwealth"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "fleet owner"</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_1"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 2: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_2"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 3: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_3"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">STH_gamma.400</a> after 360 days (random delay up to 30 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>)</li>
+</ul>
+
+<h2>Option 4 of 4: The Skrreean Republic are insulted.</h2>
+
+<p>Button text key: <code>STH_gamma.223.d</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li>Ship flag <em>"gamma_sos_skkreen"</em> is set</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>+100 Add Experience</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"skrreean_republic"</em> is set</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_insult"</em> towards Target "fleet owner"</li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_1"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 2: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_2"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Move Gamma Expo Year 3: <strong>yes</strong></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>The fleet:</strong><ul>
+    <li>Fleet flag <em>"gamma_mission_3"</em> is set</li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">STH_gamma.400</a> after 360 days (random delay up to 30 days)</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.221.html"><code>STH_gamma.221</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>) - from option 1, option 2, option 3, option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 66 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.4.html">Expedition to the Gamma Quadrant</a> (<code>STH_gamma.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.102.html"><code>STH_gamma.102</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.110.html">Gamma Quadrant... Intresting Planet on sensors</a> (<code>STH_gamma.110</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.400.html">Time to return home</a> (<code>STH_gamma.400</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_gamma.223.html">SOS Call Recieved</a> (<code>STH_gamma.223</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>gamma_sos_argathi</code>, <code>gamma_sos_nyberite</code>, <code>gamma_sos_rakhari</code>, <code>gamma_sos_skkreen</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

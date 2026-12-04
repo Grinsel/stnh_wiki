@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>La'an Noonien-Singh - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_hero_age.41.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>La'an Noonien-Singh</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_hero_age.41</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-hero-age.html">Events &gt; STH_hero_age</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_hero_age&amp;selectedEvent=STH_hero_age.41">https://www.stnewhorizons.org/events.html?namespace=STH_hero_age&amp;selectedEvent=STH_hero_age.41</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_hero_age</code> (faction: generic, category: misc, 38 events)</li>
+<li><strong>Title:</strong> La'an Noonien-Singh (text key <code>STH_hero_age.41.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_enterprise_snw</code> (<a href="https://www.stnewhorizons.org/pictures/enterprise_snw.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_hero_leader_age_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Following her rescue from her transport ship as a young girl, the young La'an Noonien-Singh was determined to repay Starfleet by joining the fleet and serving alongside Starfleet's finest.</p>
+
+<p>Is there a position within the fleet for Cadet Noonien-Singh?</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is Any Starfleet Empire: <strong>yes</strong></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Promote the Cadet.</li>
+<li>Remain amongst the rank and file.</li>
+</ol>
+
+<h2>Option 1 of 2: Promote the Cadet.</h2>
+
+<p>Button text key: <code>STH_hero_age.41.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Create a new leader:</strong><ul>
+  <li>Class: Commander</li>
+  <li>Species: Event Target:HumanSpecies</li>
+  <li>Name: La'An Noonien-Singh</li>
+  <li>Gender: Female</li>
+  <li>+23 Set Age</li>
+  <li>+2 Skill</li>
+  <li>Randomize Traits: <strong>no</strong></li>
+  <li>Custom Description: La'an Noonien-Singh was born December 8, 2228 on Alpha I. La'an and her family were descendants of Khan Noonien Singh.</li>
+  <li><strong>Traits:</strong><ul>
+    <li>Trait: Invader</li>
+    <li>Trait: Genetically Augmented</li>
+    <li>Trait: Security Chief</li></ul></li>
+  <li><strong>Effect:</strong><ul>
+    <li>Recruitable: <strong>yes</strong></li>
+    <li>Set leader flag <em>"fixPortrait"</em></li>
+    <li>Set leader flag <em>"laanNoonien"</em></li>
+    <li>Change Leader Portrait: Laan Noonien Singh</li>
+    <li>Hero Recruit Message: <strong>yes</strong></li>
+    <li>Change Background Job: Chief Tactical Officer</li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>fixPortrait</code>, <code>laanNoonien</code></p>
+
+<h2>Option 2 of 2: Remain amongst the rank and file.</h2>
+
+<p>Button text key: <code>STH_hero_age.41.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Medium Fixed Unity Reward: <strong>yes</strong></li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_pirate.6.html">Pirate raiders defeated in battle</a> (<code>STH_pirate.6</code>) - via option 3 "Ensure the survivors are treated with care."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 2 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.6.html">Pirate raiders defeated in battle</a> (<code>STH_pirate.6</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_pirate.6.html">Pirate raiders defeated in battle</a> (<code>STH_pirate.6</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_hero_age.41.html">La'an Noonien-Singh</a> (<code>STH_hero_age.41</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fixPortrait</code>, <code>laanNoonien</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

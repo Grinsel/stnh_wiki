@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>fallen_empires.3 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/fallen_empires.3.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>fallen_empires.3</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>fallen_empires.3</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/fallen-empires.html">Events &gt; fallen_empires</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=fallen_empires&amp;selectedEvent=fallen_empires.3">https://www.stnewhorizons.org/events.html?namespace=fallen_empires&amp;selectedEvent=fallen_empires.3</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Situation (<code>situation_event</code>)</li>
+<li><strong>Namespace:</strong> <code>fallen_empires</code> (faction: generic, category: misc, 12 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>fallen_empire_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Is a Fallen Empire</li>
+  <li>Is at peace</li>
+  <li><strong>Not:</strong> Country flag <em>"fallen_empire_lost_war"</em> is set</li>
+  <li><strong>Not:</strong> Country flag <em>"fallen_empire_sent_warning"</em> is set</li>
+  <li>Fleet power: more than 20000</li>
+  <li><strong>For any playable country where:</strong><ul>
+    <li>Country type is <strong>Fail text</strong></li>
+    <li>Has communications with The root scope -&gt; The owner</li>
+    <li><strong>The root scope -&gt; The owner:</strong><ul>
+      <li><strong>Opinion:</strong><ul>
+        <li>Who: Prev</li>
+        <li>Value: fewer than -99</li></ul></li></ul></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li><strong>Has Opinion Modifier:</strong><ul>
+          <li>Who: Prev</li>
+          <li>Modifier: Refused Demands</li></ul></li></ul></li></ul></li>
+    <li><strong>Not:</strong> Country flag <em>"fe_demand_made"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"fallen_empire_sent_warning"</em> (360 days)</li></ul></li>
+<li><strong>Random Playable Country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Fail text</strong></li>
+    <li>Has communications with The root scope -&gt; The owner</li>
+    <li><strong>The root scope -&gt; The owner:</strong><ul>
+      <li><strong>Opinion:</strong><ul>
+        <li>Who: Prev</li>
+        <li>Value: fewer than -99</li></ul></li></ul></li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li><strong>Has Opinion Modifier:</strong><ul>
+          <li>Who: Prev</li>
+          <li>Modifier: Refused Demands</li></ul></li></ul></li></ul></li>
+    <li><strong>Not:</strong> Country flag <em>"fe_demand_made"</em> is set</li></ul></li>
+  <li><strong>The root scope -&gt; The owner:</strong><ul>
+    <li>Set country flag <em>"fe_demand_made"</em></li></ul></li>
+  <li><strong>If the following is true:</strong><ul>
+    <li><strong>The root scope -&gt; The owner:</strong><ul>
+      <li>Has Ai Personality Behaviour: Holy Planets</li></ul></li>
+    <li>Is Valid Target Fe Cleanse Holy Worlds: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.4.html">fallen_empires.4</a></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>The root scope -&gt; The owner:</strong><ul>
+      <li>Has <strong>Fanatic Spiritualist</strong> ethic</li></ul></li>
+    <li>Is Valid Target Fe Stop Ai: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.5.html">fallen_empires.5</a></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>The root scope -&gt; The owner:</strong><ul>
+      <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+    <li>Is Valid Target Fe Stop Atrocities: <strong>yes</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.6.html">fallen_empires.6</a></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>The root scope -&gt; The owner:</strong><ul>
+      <li>Has Ai Personality Behaviour: Demands Clear Borders</li></ul></li>
+    <li><strong>For any system within borders where:</strong><ul>
+      <li><strong>The root scope -&gt; The owner:</strong><ul>
+        <li><strong>For any system within borders where:</strong><ul>
+          <li>Has Hyperlane To: Prevprev</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.7.html">fallen_empires.7</a></li></ul></li>
+  <li><strong>Otherwise, if:</strong><ul>
+    <li><strong>Not:</strong> Has active modifier <strong>Humiliated</strong></li></ul></li>
+  <li><strong>Then do:</strong><ul>
+    <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.8.html">fallen_empires.8</a></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggers (5)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/fallen_empires.4.html">Communication from [From.GetName]</a> (<code>fallen_empires.4</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/fallen_empires.5.html">Communication from [From.GetName]</a> (<code>fallen_empires.5</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/fallen_empires.6.html">Communication from [From.GetName]</a> (<code>fallen_empires.6</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/fallen_empires.7.html">Communication from [From.GetName]</a> (<code>fallen_empires.7</code>) - from the event's own effects (not a specific option)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/fallen_empires.8.html">Communication from [From.GetName]</a> (<code>fallen_empires.8</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 6 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.3.html"><code>fallen_empires.3</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.3.html"><code>fallen_empires.3</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.4.html">Communication from [From.GetName]</a> (<code>fallen_empires.4</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.5.html">Communication from [From.GetName]</a> (<code>fallen_empires.5</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.6.html">Communication from [From.GetName]</a> (<code>fallen_empires.6</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.7.html">Communication from [From.GetName]</a> (<code>fallen_empires.7</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/fallen_empires.8.html">Communication from [From.GetName]</a> (<code>fallen_empires.8</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>fallen_empire_sent_warning</code>, <code>fe_demand_made</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

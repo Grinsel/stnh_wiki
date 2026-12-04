@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Xindi-Avian Restoration - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_xindi_story.130.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Xindi-Avian Restoration</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_xindi_story.130</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-xindi-story.html">Events &gt; STH_xindi_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_xindi_story&amp;selectedEvent=STH_xindi_story.130">https://www.stnewhorizons.org/events.html?namespace=STH_xindi_story&amp;selectedEvent=STH_xindi_story.130</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_xindi_story</code> (faction: xindi, category: story, 15 events)</li>
+<li><strong>Title:</strong> Xindi-Avian Restoration (text key <code>STH_xindi_story.130.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_xindiCouncil1</code> (<a href="https://www.stnewhorizons.org/pictures/xindiCouncil1.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_xindi_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>A generation of Xindi-Avians have been raised to maturity, following the restoration of their race from a cache of frozen eggs found in the ruins of Xindus.</p>
+
+<p>While the other Xindi species have the advantage of preserving at least some of their culture following the exodus, the Avians did not have that luxury. Instead, they have been immersed in Xindi culture as a whole.</p>
+
+<p>Indeed, this new cohort demonstrates little of the factionality that pervades Xindi society.</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Settle on [Root.Capital.GetName].</li>
+<li>Settle on a colony world.</li>
+<li>Make space for the Xindi-Avians.</li>
+</ol>
+
+<h2>Option 1 of 3: Settle on [Root.Capital.GetName].</h2>
+
+<p>Button text key: <code>STH_xindi_story.130.a</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>The root scope -&gt; The capital planet:</strong><ul>
+  <li>Free housing: more than 0</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Ensure Xindi Avian Exist: <strong>yes</strong></li>
+    <li><strong>Create Pop Group:</strong><ul>
+      <li>Species: Event Target:Xindi Avian</li></ul></li></ul></li>
+  <li><strong>The root scope:</strong><ul>
+    <li>Ensure Xindi Council Species Rights: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 2 of 3: Settle on a colony world.</h2>
+
+<p>Button text key: <code>STH_xindi_story.130.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any owned planet where:</strong><ul>
+  <li>Is not the capital</li>
+  <li>Free housing: more than 0</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Ensure Xindi Avian Exist: <strong>yes</strong></li></ul></li>
+  <li><strong>Pick a random owned planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Free housing: more than 0</li></ul></li>
+    <li><strong>Create Pop Group:</strong><ul>
+      <li>Species: Event Target:Xindi Avian</li></ul></li></ul></li>
+  <li><strong>The root scope:</strong><ul>
+    <li>Ensure Xindi Council Species Rights: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: Make space for the Xindi-Avians.</h2>
+
+<p>Button text key: <code>STH_xindi_story.130.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Exclusive Trigger:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any owned planet where:</strong><ul>
+      <li>Free housing: more than 0</li></ul></li></ul></li></ul></li>
+<li>Add Research Option: Xindi Weapon Ship</li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>The capital planet:</strong><ul>
+    <li>Ensure Xindi Avian Exist: <strong>yes</strong></li></ul></li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>The root scope -&gt; The capital planet:</strong><ul>
+      <li>Ensure Xindi Avian Exist: <strong>yes</strong></li></ul></li>
+    <li>Change Species: Event Target:Xindi Avian</li></ul></li>
+  <li><strong>The root scope:</strong><ul>
+    <li>Ensure Xindi Council Species Rights: <strong>yes</strong></li></ul></li></ul></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

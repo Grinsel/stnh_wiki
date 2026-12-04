@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Select an Empire - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Select an Empire</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_relic_hunters.700</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.html">Events &gt; STH_relic_hunters</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.700">https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&amp;selectedEvent=STH_relic_hunters.700</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_relic_hunters</code> (faction: generic, category: misc, 146 events)</li>
+<li><strong>Title:</strong> Select an Empire (text key <code>STH_relic_hunters.700.title</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_smugglers_in_bar</code> (<a href="https://www.stnewhorizons.org/pictures/smugglers_in_bar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_relic_hunters_mechanics.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>If we want to plunder the wealth of the Galaxy, we must first select a target.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Is a normal country</li>
+    <li>Country flag <em>"orion_free_states"</em> is set OR Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remember this as target <em>"STH_relic_hunters_orion_syndicate_country"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Is a normal country</li>
+    <li>Country flag <em>"yridian_league"</em> is set OR Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remember this as target <em>"STH_relic_hunters_yridian_country"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"ferengi_alliance"</em> is set OR Country flag <em>"ferengi_cooperative"</em> is set OR Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remember this as target <em>"STH_relic_hunters_ferengi_country"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"karemman_foundation"</em> is set OR Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remember this as target <em>"STH_relic_hunters_karemman_country"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>For any country where:</strong><ul>
+    <li>Country flag <em>"norcadian_harmony"</em> is set OR Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li>Remember this as target <em>"STH_relic_hunters_norcadian_country"</em></li></ul></li>
+</ul>
+
+<h2>Options (6)</h2>
+
+<ol>
+<li>[STH_relic_hunters_mark_country_1.GetName].</li>
+<li>[STH_relic_hunters_mark_country_2.GetName].</li>
+<li>[STH_relic_hunters_mark_country_3.GetName].</li>
+<li>[STH_relic_hunters_mark_country_4.GetName].</li>
+<li>[STH_relic_hunters_mark_country_5.GetName].</li>
+<li>Perhaps another time...</li>
+</ol>
+
+<h2>Option 1 of 6: [STH_relic_hunters_mark_country_1.GetName].</h2>
+
+<p>Button text key: <code>STH_relic_hunters.700.STH_relic_hunters_mark_country_1</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "STH relic hunters mark country 1" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "STH relic hunters mark country 1":</strong><ul>
+  <li>Remember this as target <em>"STH_relic_hunters_mark_country"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">STH_relic_hunters.701</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">Select a group of specialists</a> (<code>STH_relic_hunters.701</code>)</li>
+</ul>
+
+<h2>Option 2 of 6: [STH_relic_hunters_mark_country_2.GetName].</h2>
+
+<p>Button text key: <code>STH_relic_hunters.700.STH_relic_hunters_mark_country_2</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "STH relic hunters mark country 2" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "STH relic hunters mark country 2":</strong><ul>
+  <li>Remember this as target <em>"STH_relic_hunters_mark_country"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">STH_relic_hunters.701</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">Select a group of specialists</a> (<code>STH_relic_hunters.701</code>)</li>
+</ul>
+
+<h2>Option 3 of 6: [STH_relic_hunters_mark_country_3.GetName].</h2>
+
+<p>Button text key: <code>STH_relic_hunters.700.STH_relic_hunters_mark_country_3</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "STH relic hunters mark country 3" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "STH relic hunters mark country 3":</strong><ul>
+  <li>Remember this as target <em>"STH_relic_hunters_mark_country"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">STH_relic_hunters.701</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">Select a group of specialists</a> (<code>STH_relic_hunters.701</code>)</li>
+</ul>
+
+<h2>Option 4 of 6: [STH_relic_hunters_mark_country_4.GetName].</h2>
+
+<p>Button text key: <code>STH_relic_hunters.700.STH_relic_hunters_mark_country_4</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "STH relic hunters mark country 4" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "STH relic hunters mark country 4":</strong><ul>
+  <li>Remember this as target <em>"STH_relic_hunters_mark_country"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">STH_relic_hunters.701</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">Select a group of specialists</a> (<code>STH_relic_hunters.701</code>)</li>
+</ul>
+
+<h2>Option 5 of 6: [STH_relic_hunters_mark_country_5.GetName].</h2>
+
+<p>Button text key: <code>STH_relic_hunters.700.STH_relic_hunters_mark_country_5</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Target "STH relic hunters mark country 5" exists</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Target "STH relic hunters mark country 5":</strong><ul>
+  <li>Remember this as target <em>"STH_relic_hunters_mark_country"</em></li></ul></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">STH_relic_hunters.701</a></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">Select a group of specialists</a> (<code>STH_relic_hunters.701</code>)</li>
+</ul>
+
+<h2>Option 6 of 6: Perhaps another time...</h2>
+
+<p>Button text key: <code>STH_relic_hunters.700.nope</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Gain Latinum +5</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">Select a group of specialists</a> (<code>STH_relic_hunters.701</code>) - from option 1, option 2, option 3, option 4, option 5</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 62 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.html">Select an Empire</a> (<code>STH_relic_hunters.700</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.html">Select an Empire</a> (<code>STH_relic_hunters.700</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.html">Select a group of specialists</a> (<code>STH_relic_hunters.701</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.html">Select an Amount of Support</a> (<code>STH_relic_hunters.702</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.html">They have set course for the [STH_relic_hunters_mark_country.GetName]...</a> (<code>STH_relic_hunters.703</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.704.html">Success!</a> (<code>STH_relic_hunters.704</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.705.html">They have arrived near the borders of the [STH_relic_hunters_mark_country.GetName]...</a> (<code>STH_relic_hunters.705</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.706.html">They have arrived near the borders of the [STH_relic_hunters_mark_country.GetName]...</a> (<code>STH_relic_hunters.706</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.707.html">They have arrived near the borders of the [STH_relic_hunters_mark_country.GetName]...</a> (<code>STH_relic_hunters.707</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.708.html">They have arrived near the borders of the [STH_relic_hunters_mark_country.GetName]...</a> (<code>STH_relic_hunters.708</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.719.html">Insertion Phase Successful!</a> (<code>STH_relic_hunters.719</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.711.html">Success!</a> (<code>STH_relic_hunters.711</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.712.html">Failure!</a> (<code>STH_relic_hunters.712</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.713.html">Success!</a> (<code>STH_relic_hunters.713</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.714.html">Failure!</a> (<code>STH_relic_hunters.714</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.715.html">Success!</a> (<code>STH_relic_hunters.715</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.716.html">Failure!</a> (<code>STH_relic_hunters.716</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.717.html">Success!</a> (<code>STH_relic_hunters.717</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.718.html">Failure!</a> (<code>STH_relic_hunters.718</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.720.html">They have landed on [STH_relic_hunters_mark_country.Capital.GetName]...</a> (<code>STH_relic_hunters.720</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.721.html">They have landed on [STH_relic_hunters_mark_country.Capital.GetName]...</a> (<code>STH_relic_hunters.721</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.722.html">They have landed on [STH_relic_hunters_mark_country.Capital.GetName]...</a> (<code>STH_relic_hunters.722</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.723.html">They have landed on [STH_relic_hunters_mark_country.Capital.GetName]...</a> (<code>STH_relic_hunters.723</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.724.html">They have landed on [STH_relic_hunters_mark_country.Capital.GetName]...</a> (<code>STH_relic_hunters.724</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.html">Attemted theft stopped!</a> (<code>STH_relic_hunters.7000</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.725.html">The local branch office was helpful!</a> (<code>STH_relic_hunters.725</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.726.html">Success!</a> (<code>STH_relic_hunters.726</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.727.html">Failure!</a> (<code>STH_relic_hunters.727</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.728.html">Success!</a> (<code>STH_relic_hunters.728</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.729.html">Failure!</a> (<code>STH_relic_hunters.729</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.730.html">Success!</a> (<code>STH_relic_hunters.730</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.731.html">Failure!</a> (<code>STH_relic_hunters.731</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.732.html">Success!</a> (<code>STH_relic_hunters.732</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.733.html">Failure!</a> (<code>STH_relic_hunters.733</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.734.html">Location Phase Successful!</a> (<code>STH_relic_hunters.734</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.735.html">The night before...</a> (<code>STH_relic_hunters.735</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.736.html">The night before...</a> (<code>STH_relic_hunters.736</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.737.html">The night before...</a> (<code>STH_relic_hunters.737</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.738.html">The night before...</a> (<code>STH_relic_hunters.738</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.739.html">The night before...</a> (<code>STH_relic_hunters.739</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.740.html">Success!</a> (<code>STH_relic_hunters.740</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.741.html">Failure!</a> (<code>STH_relic_hunters.741</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.742.html">Success!</a> (<code>STH_relic_hunters.742</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.743.html">Failure!</a> (<code>STH_relic_hunters.743</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.744.html">Success!</a> (<code>STH_relic_hunters.744</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.745.html">Failure!</a> (<code>STH_relic_hunters.745</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.746.html">Success!</a> (<code>STH_relic_hunters.746</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.747.html">Failure!</a> (<code>STH_relic_hunters.747</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.748.html">Success!</a> (<code>STH_relic_hunters.748</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.749.html">Failure!</a> (<code>STH_relic_hunters.749</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.750.html">Execution Phase Successful!</a> (<code>STH_relic_hunters.750</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.751.html">It's a fake!</a> (<code>STH_relic_hunters.751</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.752.html">It's a fake!</a> (<code>STH_relic_hunters.752</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.753.html">They are tracking us!</a> (<code>STH_relic_hunters.753</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.754.html">Escape!</a> (<code>STH_relic_hunters.754</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.755.html">Escape!</a> (<code>STH_relic_hunters.755</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.756.html">Failure!</a> (<code>STH_relic_hunters.756</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.html">A Successful Heist!</a> (<code>STH_relic_hunters.759</code>)</li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.757.html">Escape!</a> (<code>STH_relic_hunters.757</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.758.html">Failure!</a> (<code>STH_relic_hunters.758</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7001.html">One of our cultural treasures was stolen!</a> (<code>STH_relic_hunters.7001</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7002.html">One of our cultural treasures was stolen!</a> (<code>STH_relic_hunters.7002</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7003.html">We have discovered the thieves!</a> (<code>STH_relic_hunters.7003</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

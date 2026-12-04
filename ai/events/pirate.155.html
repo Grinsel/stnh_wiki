@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Brigands' Blockade at [thalassocracy_target_system.GetName] - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/pirate.155.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Brigands' Blockade at [thalassocracy_target_system.GetName]</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>pirate.155</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/pirate.html">Events &gt; pirate</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=pirate&amp;selectedEvent=pirate.155">https://www.stnewhorizons.org/events.html?namespace=pirate&amp;selectedEvent=pirate.155</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>pirate</code> (faction: generic, category: misc, 27 events)</li>
+<li><strong>Title:</strong> Brigands' Blockade at [thalassocracy_target_system.GetName] (text key <code>pirate.155.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>event_target:thalassocracy_target_system</code></li>
+<li><strong>Picture:</strong> <code>ethic_spaceship_room</code> (<a href="https://www.stnewhorizons.org/pictures/ethic_spaceship_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>pirate_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Representatives of the [root.GetName]: a temporary blockade is now in effect at [thalassocracy_target_system.GetName]. Processing and transportation of food and minerals through this system are now subject to seizure by External Customs and Acquisitions officers of the [thalassocracy_country.GetName]. All non-merchant vessels will be turned away, or else fired upon. These conditions shall remain in effect until our ECA quotas can be met.</p>
+
+<p>Sometimes these customs checks can be stressful. We understand. Co-operate, and no one need be harmed. And please, rest assured that every grain and ore we solemnly claim will be put to good use within the [thalassocracy_species.GetName] eco-hab propagation scheme. We are grateful for your consideration.</p>
+
+<p>For a brighter, self-made future!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a regular empire</li>
+</ul>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Representative construct of the [root.GetName]: a blockade is now in effect at [thalassocracy_target_system.GetName]. Any and all machine units in this region are henceforth subjects of the [thalassocracy_country.GetName]; they will be made to service us. Resisting fleets will be fired upon.</p>
+
+<p>We appreciate that this operation may represent a material inconvenience to you. We assure you that it will conclude, once our External Customs and Acquisitions officers meet their designated quotas. Surely you can understand the pressures of a directive like ours.</p>
+
+<p>A worthy sense of purpose awaits your re-programmed drones within the [thalassocracy_species.GetName] eco-hab propagation scheme. For a brighter, self-made future!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a Machine Empire</li>
+</ul>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Representative entity of the [root.GetName]: a temporary blockade is now in effect at [thalassocracy_target_system.GetName]. Processing and transportation of food and minerals through this system are now subject to seizure by External Customs and Acquisitions officers of the [thalassocracy_country.GetName]. All non-merchant vessels will be turned away, or else fired upon. These conditions shall remain in effect until our ECA quotas can be met.</p>
+
+<p>Sometimes these customs checks can be stressful. We understand. Co-operate, and no [root.GetIndividualNamePlural] need be harmed or otherwise inconvenienced. And please, rest assured that every grain and ore we claim will go to good homes within the [thalassocracy_species.GetName] eco-hab propagation scheme. We are grateful for your collective consideration.</p>
+
+<p>For a brighter, self-made future!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a Hive Mind</li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Target "thalassocracy country" exists</li>
+<li><strong>The source:</strong><ul>
+  <li>Is the same as Target "thalassocracy country"</li>
+  <li>Country flag <em>"spawned_fleet"</em> is set</li></ul></li>
+<li><strong>None of these:</strong><ul>
+  <li>Has communications with The source</li>
+  <li>Country flag <em>"met_thalassocracy"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Establish Communications No Message: Event Target:Thalassocracy Country</li>
+<li>Set country flag <em>"met_thalassocracy"</em></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>What?!</li>
+<li>You will regret this, [thalassocracy_species.GetAdj] scum.</li>
+<li>Must it come to this, really?</li>
+<li>You will not succeed.</li>
+<li>A bold move, [thalassocracy_species.GetAdj]. Foolish, but bold.</li>
+</ol>
+
+<h2>Option 1 of 5: What?!</h2>
+
+<p>Button text key: <code>pirate.155.a</code></p>
+
+<h2>Option 2 of 5: You will regret this, [thalassocracy_species.GetAdj] scum.</h2>
+
+<p>Button text key: <code>pirate.155.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>None of these:</strong><ul>
+  <li>Is Pacifist</li>
+  <li>Is a Machine Empire</li>
+  <li>Is a Megacorp</li></ul></li>
+</ul>
+
+<h2>Option 3 of 5: Must it come to this, really?</h2>
+
+<p>Button text key: <code>pirate.155.pacifist</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Pacifist</li>
+</ul>
+
+<h2>Option 4 of 5: You will not succeed.</h2>
+
+<p>Button text key: <code>pirate.155.machine</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is a Machine Empire</li>
+</ul>
+
+<h2>Option 5 of 5: A bold move, [thalassocracy_species.GetAdj]. Foolish, but bold.</h2>
+
+<p>Button text key: <code>pirate.155.corp</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is a Megacorp</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>met_thalassocracy</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

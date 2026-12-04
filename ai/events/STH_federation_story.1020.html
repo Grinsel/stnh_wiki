@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Demand Compensation - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1020.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Demand Compensation</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_federation_story.1020</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.html">Events &gt; STH_federation_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1020">https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&amp;selectedEvent=STH_federation_story.1020</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_federation_story</code> (faction: federation, category: story, 217 events)</li>
+<li><strong>Title:</strong> Demand Compensation (text key <code>STH_federation_story.1020.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_klingonTMPEra</code> (<a href="https://www.stnewhorizons.org/pictures/klingonTMPEra.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_federation_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>These acts by the Federation cannot be allowed to remain unchallenged they dishonour our warriors and all those who fight for the Empire. The shouts of fury ring loud across Qo'nos demanding retribution.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Country flag <em>"vi_demanded_compensation"</em> is set</li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>Starfleet has dared to defy our demands for compensation for the acts of their vessel and crew against our envoy vessel. This act of dishonour insults all Klingons and it cannot be allowed to remain unchallenged for all powers will see the Klingon Empire as weak and pathetic.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Country flag <em>"vi_demanded_compensation"</em> is set</li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Add Casus Belli:</strong><ul>
+  <li>Type: Cb Honour Revenge</li>
+  <li>Who: Event Target:United Federation Of Planets</li>
+  <li><code>days = 600</code></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>No War.</li>
+<li>Declare War.</li>
+</ol>
+
+<h2>Option 1 of 2: No War.</h2>
+
+<p>Button text key: <code>STH_federation_story.1020.a</code></p>
+
+<h2>Option 2 of 2: Declare War.</h2>
+
+<p>Button text key: <code>STH_federation_story.1020.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Tiny Fixed Unity Cost: <strong>yes</strong></li>
+<li><strong>Declare War:</strong><ul>
+  <li><strong>Target:</strong> event_target:united_federation_of_planets</li>
+  <li>Attacker War Goal: Wg Honour Revenge</li></ul></li>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Has communications with Target "united federation of planets"</li>
+    <li><strong>Not:</strong> Is the same as Target "klingon empire"</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1021.html">STH_federation_story.1021</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1021.html">Klingon Empire &amp; UFP go to War</a> (<code>STH_federation_story.1021</code>)</li>
+</ul>
+
+<h2>Triggered By (2)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1018.html">[klingon_killed_leader.GetName] dies</a> (<code>STH_federation_story.1018</code>) - via option 2 "Refuse to surrender the Admiral."</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1023.html">Tribute Demanded</a> (<code>STH_federation_story.1023</code>) - via option 2 "Pay and apologise."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1021.html">Klingon Empire &amp; UFP go to War</a> (<code>STH_federation_story.1021</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 49 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a>; this event is at depth 12.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.html"><code>STH_federation_story.1000</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.html">A new beginning for the Empire</a> (<code>STH_federation_story.1001</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.html">General Chang</a> (<code>STH_federation_story.1002</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1003.html">A Brave New World</a> (<code>STH_federation_story.1003</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1010.html">The Undiscovered Country</a> (<code>STH_federation_story.1010</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1011.html">Guess who's coming to dinner?</a> (<code>STH_federation_story.1011</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.html">Federation Hospitality</a> (<code>STH_federation_story.1012</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1013.html">The Undiscovered Country</a> (<code>STH_federation_story.1013</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.html"><code>STH_federation_story.1014</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1025.html">Assassination attempt prevented</a> (<code>STH_federation_story.1025</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1022.html">Demand Tribute</a> (<code>STH_federation_story.1022</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1023.html">Tribute Demanded</a> (<code>STH_federation_story.1023</code>)</li>
+<li>depth 12: <a href="https://www.stnewhorizons.org/ai/events/STH_federation_story.1020.html">Demand Compensation</a> (<code>STH_federation_story.1020</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

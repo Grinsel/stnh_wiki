@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>What you leave behind - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.376.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>What you leave behind</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.376</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.376">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.376</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> What you leave behind (text key <code>STH_dominion_story.376.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>cardassian_room</code> (<a href="https://www.stnewhorizons.org/pictures/cardassian_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The quadrant has been left in ruins following the Dominion War, with millions dead and whole worlds left in ruin. The Liberation Front proved to be a valuable ally, to you during the war, we now ask for your support to take back control of the Cardassian Union and ensure that all vestiges of the Dominion are removed from my homeworld and our quadrant.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_rebellion"</em> is set</li></ul></li>
+  <li><strong>Pick a random owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li><strong>The species:</strong><ul>
+        <li>Species class is <strong>Humanoid</strong></li></ul></li></ul></li>
+    <li>Remember this as target <em>"cardassian_rebellion_leader"</em></li></ul></li></ul></li>
+<li><strong>Random Galaxy Fleet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Fleet flag <em>"deep_space_nine_fleet"</em> is set</li></ul></li>
+  <li>Transfer ownership to: Target "united federation of planets"</li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Support Cardassian Freedom.</li>
+<li>We do not need them.</li>
+</ol>
+
+<h2>Option 1 of 2: Support Cardassian Freedom.</h2>
+
+<p>Button text key: <code>STH_dominion_story.376.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Apply opinion modifier <em>"opinion_we_liberated"</em> towards Target "cardassian union"</li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_union"</em> is set</li></ul></li>
+  <li><strong>Set Subject Of:</strong><ul>
+    <li>Who: None</li></ul></li>
+  <li>Apply modifier <strong>"Demilitarisation Penalty"</strong> for 3600 days</li>
+  <li>Apply opinion modifier <em>"opinion_genocidal_our_species"</em> towards Target "the dominion"</li>
+  <li>Apply opinion modifier <em>"opinion_aided_us_in_battle"</em> towards Target "quadrant invasion target"</li>
+  <li>Apply opinion modifier <em>"opinion_trust"</em> towards Target "quadrant invasion target"</li>
+  <li>Apply opinion modifier <em>"opinion_apocalypse_saviors"</em> towards Target "quadrant invasion target"</li></ul></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country flag <em>"cardassian_rebellion"</em> is set</li></ul></li>
+  <li><strong>Every Owned Starbase:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has Starbase Flag: Former Cardassian Union Station</li></ul></li>
+    <li>Transfer ownership to: Target "cardassian union"</li></ul></li>
+  <li><strong>For every owned leader:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Species: Event Target:CardassianSpecies</li></ul></li>
+    <li>Transfer ownership to: Target "cardassian union"</li></ul></li>
+  <li><strong>For every owned fleet:</strong><ul>
+    <li>Transfer ownership to: Target "cardassian union"</li></ul></li>
+  <li>Destroy country: yes</li></ul></li>
+<li><strong>For every system:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Star flag <em>"former_cardassian_union_system"</em> is set OR Star flag <em>"former_cardassian_union_system"</em> is set</li>
+    <li><strong>Not:</strong> Is owned by Target "cardassian union"</li></ul></li>
+  <li><strong>Starbase:</strong><ul>
+    <li>Transfer ownership to: Target "cardassian union"</li></ul></li></ul></li>
+</ul>
+
+<h3>AI weight</h3>
+
+<p>How likely an AI empire is to pick this option (ai_chance; factors multiply, factor 0 = never):</p>
+
+<ul>
+<li><code>factor = 2</code></li>
+<li><strong>More likely (x100)</strong> if Global flag <em>"galactic_war_YES"</em> is set</li>
+</ul>
+
+<h2>Option 2 of 2: We do not need them.</h2>
+
+<p>Button text key: <code>STH_dominion_story.372.b</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

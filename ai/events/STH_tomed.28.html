@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Treaty of Algeron - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_tomed.28.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Treaty of Algeron</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_tomed.28</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-tomed.html">Events &gt; STH_tomed</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_tomed&amp;selectedEvent=STH_tomed.28">https://www.stnewhorizons.org/events.html?namespace=STH_tomed&amp;selectedEvent=STH_tomed.28</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_tomed</code> (faction: romulan, category: misc, 45 events)</li>
+<li><strong>Title:</strong> The Treaty of Algeron (text key <code>STH_tomed.28.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> Yes</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_romulanStarfleet</code> (<a href="https://www.stnewhorizons.org/pictures/romulan_starfleet_standoff.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_tomed_incident_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>We have received word from the Romulan Praetor, it appears they are willing to talk and have named [treaty_of_algeron_planet.GetName] as a suitable location to host this critical conference.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li><strong>The planet:</strong><ul>
+        <li>Planet flag <em>"planet_algeron"</em> is set</li></ul></li>
+      <li>Is not the capital</li>
+      <li><strong>The star system:</strong><ul>
+        <li><strong>Any Neighbor System:</strong><ul>
+          <li>Is owned by Target "romulan star empire"</li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Weights:</strong><ul>
+    <li><code>base = 1</code></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 1000</code></li>
+      <li><strong>The planet:</strong><ul>
+        <li>Planet flag <em>"planet_algeron"</em> is set</li></ul></li></ul></li>
+    <li><strong>Modifier:</strong><ul>
+      <li><code>add = 10</code></li>
+      <li><strong>The star system:</strong><ul>
+        <li><strong>Any Neighbor System:</strong><ul>
+          <li>Is owned by Target "romulan star empire"</li></ul></li></ul></li></ul></li></ul></li>
+  <li>Remember this as target <em>"treaty_of_algeron_planet"</em></li>
+  <li><strong>The planet:</strong><ul>
+    <li>Set planet flag <em>"treaty_of_algeron_planet"</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (4)</h2>
+
+<ol>
+<li>Send a leader.</li>
+<li>Send the Science Flagship.</li>
+<li>Send the Military Flagship.</li>
+<li>Send the Military Flagship.</li>
+</ol>
+
+<h2>Option 1 of 4: Send a leader.</h2>
+
+<p>Button text key: <code>STH_tomed.28.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Treaty of Algeron</li>
+  <li>Location: Event Target:Treaty Of Algeron Planet</li></ul></li>
+</ul>
+
+<h2>Option 2 of 4: Send the Science Flagship.</h2>
+
+<p>Button text key: <code>STH_tomed.28.b</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any owned ship where:</strong><ul>
+  <li>Ship flag <em>"science_ship_enterprise"</em> is set</li></ul></li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader Class: Scientist</li>
+  <li>Is Heroic Leader: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Treaty of Algeron</li>
+  <li>Location: Event Target:Treaty Of Algeron Planet</li></ul></li>
+</ul>
+
+<h2>Option 3 of 4: Send the Military Flagship.</h2>
+
+<p>Button text key: <code>STH_tomed.28.c</code></p>
+
+<h3>Requires</h3>
+
+<p>The option can only be picked if:</p>
+
+<ul>
+<li><strong>For any owned ship where:</strong><ul>
+  <li>Ship flag <em>"military_ship_enterprise"</em> is set OR Ship flag <em>"hero_ship_enterprise"</em> is set OR Ship flag <em>"hero_ship_enterpriseB"</em> is set</li></ul></li>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Stnh Commander: <strong>yes</strong></li>
+  <li>Is Heroic Leader: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is player-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Treaty of Algeron</li>
+  <li>Location: Event Target:Treaty Of Algeron Planet</li></ul></li>
+</ul>
+
+<h2>Option 4 of 4: Send the Military Flagship.</h2>
+
+<p>Button text key: <code>STH_tomed.28.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is AI-controlled</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Pick a random owned ship:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Ship class is <strong>Military Ship</strong></li>
+    <li>The leader exists</li></ul></li>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.29.html">STH_tomed.29</a> after 30 days</li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.29.html">The Treaty of Algeron</a> (<code>STH_tomed.29</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.25.html">Incoming Message from Starfleet</a> (<code>STH_tomed.25</code>) - via option 1 "Agree to the talks."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_tomed.29.html">The Treaty of Algeron</a> (<code>STH_tomed.29</code>) - from option 4</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 1,079 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a>; this event is at depth 11.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.6.html"><code>STH_tng.6</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.1.html"><code>STH_tng.1</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/sth_start.1005.html">Galaxy Creation - Minor Empires</a> (<code>sth_start.1005</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_tng.11.html"><code>STH_tng.11</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.2.html">Tal Shiar Report</a> (<code>STH_tomed.2</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.3.html">Starfleet Security Report</a> (<code>STH_tomed.3</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.11.html">Federation provocation</a> (<code>STH_tomed.11</code>)</li>
+<li>depth 7: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.16.html">The Tomed Incident</a> (<code>STH_tomed.16</code>)</li>
+<li>depth 8: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.20.html"><code>STH_tomed.20</code></a></li>
+<li>depth 9: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.23.html">Starfleet Security Meeting</a> (<code>STH_tomed.23</code>)</li>
+<li>depth 10: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.25.html">Incoming Message from Starfleet</a> (<code>STH_tomed.25</code>)</li>
+<li>depth 11: <a href="https://www.stnewhorizons.org/ai/events/STH_tomed.28.html">The Treaty of Algeron</a> (<code>STH_tomed.28</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>treaty_of_algeron_planet</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Inbound Transmission from Enemy station - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_war.40.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Inbound Transmission from Enemy station</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_war.40</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-war.html">Events &gt; STH_war</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_war&amp;selectedEvent=STH_war.40">https://www.stnewhorizons.org/events.html?namespace=STH_war&amp;selectedEvent=STH_war.40</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_war</code> (faction: generic, category: war, 79 events)</li>
+<li><strong>Title:</strong> Inbound Transmission from Enemy station (text key <code>STH_war.40.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_spaceBattle2</code> (<a href="https://www.stnewhorizons.org/pictures/spaceBattle2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_war_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[Root.GetRulerTitle] [Root.GetRulerName] we have received a coded transmission from within enemy space. One of their top scientists claim they want to defect to us, they claim to have top military information, but they will only give it to us once we have extracted them.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Not:</strong> Country flag <em>"sth_war_defector_abandoned"</em> is set</li>
+  <li>Country flag <em>"sth_war_defector_ongoing"</em> is set</li>
+  <li>Country flag <em>"sth_war_defector_completed"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"sth_war_defector_ongoing"</em></li>
+<li><strong>Pick a random country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is at war with The root scope</li></ul></li>
+  <li>Set country flag <em>"sth_war_defector_country"</em> (600 days)</li>
+  <li>Remember this globally as target <em>"war_country_defector"</em></li>
+  <li><strong>Random Owned Pop Group:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Species: Owner Species</li></ul></li>
+    <li><strong>The species:</strong><ul>
+      <li>Remember this globally as target <em>"defector_species"</em></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Send the Flagship.</li>
+<li>Send an extraction team.</li>
+<li>It is not worth the risk.</li>
+</ol>
+
+<h2>Option 1 of 3: Send the Flagship.</h2>
+
+<p>Button text key: <code>STH_war.10.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Is Heroic Leader: <strong>yes</strong></li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.42.html">STH_war.42</a> after 3 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.42.html">Defector located, send the fleet</a> (<code>STH_war.42</code>)</li>
+</ul>
+
+<h2>Option 2 of 3: Send an extraction team.</h2>
+
+<p>Button text key: <code>STH_war.40.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.43.html">STH_war.43</a> after 3 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.43.html">Defector located, send the fleet</a> (<code>STH_war.43</code>)</li>
+</ul>
+
+<h2>Option 3 of 3: It is not worth the risk.</h2>
+
+<p>Button text key: <code>STH_war.40.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_war.41.html">STH_war.41</a> after 4 days</li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.41.html">Inbound Transmission from Enemy station</a> (<code>STH_war.41</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.0.html"><code>STH_war.0</code></a> - via its own effects (not a specific option)</li>
+</ul>
+
+<h2>Triggers (3)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.41.html">Inbound Transmission from Enemy station</a> (<code>STH_war.41</code>) - from option 3</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.42.html">Defector located, send the fleet</a> (<code>STH_war.42</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_war.43.html">Defector located, send the fleet</a> (<code>STH_war.43</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 13 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_war.1.html">Incoming Tactical Information</a> (<code>STH_war.1</code>); this event is at depth 2.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_war.1.html">Incoming Tactical Information</a> (<code>STH_war.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_war.0.html"><code>STH_war.0</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_war.40.html">Inbound Transmission from Enemy station</a> (<code>STH_war.40</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_war_defector_country</code>, <code>sth_war_defector_ongoing</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

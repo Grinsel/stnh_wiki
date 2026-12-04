@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Activity Near [borg_target_invasion.GetName] Border - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_borg_story.116.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Activity Near [borg_target_invasion.GetName] Border</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_borg_story.116</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.html">Events &gt; STH_borg_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.116">https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&amp;selectedEvent=STH_borg_story.116</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_borg_story</code> (faction: borg, category: story, 102 events)</li>
+<li><strong>Title:</strong> Activity Near [borg_target_invasion.GetName] Border (text key <code>STH_borg_story.116.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_borg_scoop</code> (<a href="https://www.stnewhorizons.org/pictures/borg_scoop.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_borg_story_events.txt</code></li>
+</ul>
+
+<h2>Description (3 variants)</h2>
+
+<p>The event text has 3 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 3</h2>
+
+<p>Our Assimilation Cube reports that it has arrived at the [borg_target_invasion.GetName] border, and has begun probing [borg_target_invasion.owner_species.GetName] defenses. It has already assimilated a number of starships and colonies, and has amassed a significant stockpile of raw materials and drones. It will not be long before it has enough resources to commence the invasion of [borg_planet_target.GetName].</p>
+
+<h2>Description variant 2 of 3</h2>
+
+<p>Reports are coming in from independent colonies at the far reaches of our territory that transports, passenger ships, and even whole outposts have gone silent. There are vague rumors of a colossal cuboid ship that is slowly making its way towards our core systems, gathering resources as it progresses.</p>
+
+<p>This could be the start of an attack. Our top military leaders are recommending we begin preparing our defences around [Root.capital_scope.GetName]. If our suspicions are correct, we could be in grave danger.</p>
+
+<h2>Description variant 3 of 3</h2>
+
+<p>Reports are coming in from our intelligence network that transports, passenger ships, and even whole outposts on the [borg_target_invasion.GetName] border have gone silent. There are vague rumors of a colossal cuboid ship that is allegedly responsible for these incidents.</p>
+
+<p>This could be the start of an attack on the [borg_target_invasion.GetName]. Our top military leaders are recommending we begin preparing our own forces, in the event that this danger spreads to other parts of the quadrant.</p>
+
+<h2>Options (3)</h2>
+
+<ol>
+<li>Their culture will adapt to service ours.</li>
+<li>We should investigate this at once.</li>
+<li>What could this mean?</li>
+</ol>
+
+<h2>Option 1 of 3: Their culture will adapt to service ours.</h2>
+
+<p>Button text key: <code>STH_borg_story.116.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Country flag <em>"the_borg_collective"</em> is set</li>
+</ul>
+
+<h2>Option 2 of 3: We should investigate this at once.</h2>
+
+<p>Button text key: <code>STH_borg_story.116.b</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is the same as Target "borg target invasion"</li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Random Galaxy Planet:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is Within Borders Of: Event Target:Borg Target Invasion</li>
+    <li>Is not a colony</li>
+    <li>Is not the capital</li>
+    <li><strong>Distance:</strong><ul>
+      <li>Source: Event Target:Borg Target Invasion Destination</li>
+      <li>+1 Min Jumps</li>
+      <li>+2 Max Jumps</li></ul></li>
+    <li><strong>Distance:</strong><ul>
+      <li>Source: Event Target:Borg Planet Target</li>
+      <li>+3 Min Jumps</li></ul></li></ul></li>
+  <li>Remember this as target <em>"borg_target_investigation_location"</em></li></ul></li>
+<li><strong>If the following is true:</strong><ul>
+  <li><strong>Not:</strong> Target "borg target investigation location" exists</li></ul></li>
+<li><strong>Then do:</strong><ul>
+  <li><strong>Random Galaxy Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is not the capital</li>
+      <li><strong>Distance:</strong><ul>
+        <li>Source: Event Target:Borg Planet Target</li>
+        <li>+3 Min Jumps</li></ul></li></ul></li>
+    <li>Remember this as target <em>"borg_target_investigation_location"</em></li></ul></li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: Investigate Mysterious Disappearances</li>
+  <li>Location: Event Target:Borg Target Investigation Location</li></ul></li>
+</ul>
+
+<h2>Option 3 of 3: What could this mean?</h2>
+
+<p>Button text key: <code>STH_borg_story.116.c</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li>Is Neighbor Of: Event Target:Borg Target Invasion</li>
+<li><strong>Not:</strong> Country flag <em>"the_borg_collective"</em> is set</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.56.html">Assimilation Cube Ready</a> (<code>STH_borg_story.56</code>) - via option 1 "Return to primary operations."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 24 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1022.html"><code>STH_borg.1022</code></a>; this event is at depth 6.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1022.html"><code>STH_borg.1022</code></a></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_borg.1023.html"><code>STH_borg.1023</code></a></li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.50.html">Assimilation Target Identified</a> (<code>STH_borg_story.50</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.51.html"><code>STH_borg_story.51</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.52.html">Construct Assimilation Cube</a> (<code>STH_borg_story.52</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.56.html">Assimilation Cube Ready</a> (<code>STH_borg_story.56</code>)</li>
+<li>depth 6: <a href="https://www.stnewhorizons.org/ai/events/STH_borg_story.116.html">Activity Near [borg_target_invasion.GetName] Border</a> (<code>STH_borg_story.116</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

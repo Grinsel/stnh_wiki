@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Of Pirates Current - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.3114.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Of Pirates Current</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.3114</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3114">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3114</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Fleet (<code>fleet_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Of Pirates Current (text key <code>anomaly.3114.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_mining_station</code> (<a href="https://www.stnewhorizons.org/pictures/mining_station.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Upon arriving in the [From.GetName] system, it becomes clear that the [Root.GetName] is too late.</p>
+
+<p>A pirate fleet of unknown origin discovered the straying battlefield some time ago, and cannibalized it to build a base on a nearby asteroid.</p>
+
+<p>Our search ends, as a violent confrontation seems unavoidable.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li><strong>The source:</strong><ul>
+  <li>Star flag <em>"wrecked_fleet_system"</em> is set</li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li>Event chain <em>"wrecked_fleet_chain"</em> is active</li>
+  <li>Country flag <em>"wrecker_pirates"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Remember this as target <em>"owner_species"</em></li>
+  <li>Remove Point Of Interest: Wrecked Fleet Poi</li>
+  <li><strong>Add Event Chain Counter:</strong><ul>
+    <li>Event Chain: Wrecked Fleet Chain</li>
+    <li>Counter: Battlefield Investigated</li>
+    <li><code>amount = 1</code></li></ul></li></ul></li>
+<li><strong>The source:</strong><ul>
+  <li>Remove star flag <em>"wrecked_fleet_system"</em></li>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Is Asteroid: <strong>yes</strong></li></ul></li>
+    <li>Remember this as target <em>"wrecker_asteroid"</em></li></ul></li></ul></li>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Create a new country:</strong><ul>
+    <li>Name: NAME Wreckers</li>
+    <li>Type: Faction</li>
+    <li>Name List: PRT1</li>
+    <li>Auto Delete: <strong>no</strong></li>
+    <li><strong>Flag:</strong><ul>
+      <li><strong>Icon:</strong><ul>
+        <li>Category: Pirate</li>
+        <li>File: Flag Pirate 7.Dds</li></ul></li>
+      <li><strong>Background:</strong><ul>
+        <li>Category: Backgrounds</li>
+        <li>File: 00 Solid.Dds</li></ul></li>
+      <li><strong>Colors:</strong><ul>
+        <li>red</li>
+        <li>red</li>
+        <li>null</li>
+        <li>null</li></ul></li></ul></li>
+    <li>Day Zero Contact: <strong>no</strong></li></ul></li></ul></li>
+<li><strong>The newly created country:</strong><ul>
+  <li>Establish Communications No Message: Root.Owner</li>
+  <li>Remember this as target <em>"wreckers"</em></li>
+  <li>Set country flag <em>"wreckers_flag"</em></li>
+  <li><strong>Set Relation Flag:</strong><ul>
+    <li>Who: Event Target:Owner Species</li>
+    <li>Flag: Wrecker Relation</li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: NAME Wrecker Base</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "wreckers"</li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name: NAME Patchwork Paradise</li>
+        <li>Design: NAME Pirate Nest</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li>Set Location: Event Target:Wrecker Asteroid</li>
+      <li>Set fleet flag <em>"wrecker_base_flag"</em></li></ul></li></ul></li>
+  <li><strong>Create a new leader:</strong><ul>
+    <li>Class: Commander</li>
+    <li>Species: Event Target:Owner Species</li>
+    <li>Name:</li>
+    <li>+2 Skill</li></ul></li>
+  <li><strong>Create a new fleet:</strong><ul>
+    <li>Name: NAME Wreckers</li>
+    <li><strong>Effect:</strong><ul>
+      <li>Transfer ownership to: Target "wreckers"</li>
+      <li><strong>Create Ship Design:</strong><ul>
+        <li>Design: Yridian Destroyer</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Last Created Design</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Last Created Design</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Last Created Design</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Last Created Design</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Last Created Design</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Last Created Design</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create Ship Design:</strong><ul>
+        <li>Design: Yridian Destroyer</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Last Created Design</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li><strong>Create Ship Design:</strong><ul>
+        <li>Design: Amarie Cruiser</li></ul></li>
+      <li><strong>Create a new ship:</strong><ul>
+        <li>Name:</li>
+        <li>Design: Last Created Design</li>
+        <li>Graphical Culture: Pirate 01</li></ul></li>
+      <li>Assign leader: last_created_leader</li>
+      <li>Set Location: Event Target:Wrecker Asteroid</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Battlestations!</li>
+</ol>
+
+<h2>Option 1 of 1: Battlestations!</h2>
+
+<p>Button text key: <code>BATTLESTATIONS</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>End event chain: <em>"wrecked_fleet_chain"</em></li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Target "wreckers":</strong><ul>
+    <li><strong>Set Faction Hostility:</strong><ul>
+      <li>Become hostile towards yes</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Triggered by On-Actions</h2>
+
+<p>The game fires this event from these on_action hooks (game situations such as game start, monthly pulse or war declared):</p>
+
+<ul>
+<li><code>on_entering_system_fleet</code></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>wrecker_base_flag</code>, <code>wreckers_flag</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

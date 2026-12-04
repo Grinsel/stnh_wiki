@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Space Seed - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.72.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Space Seed</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_space_seed_event.72</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-space-seed-event.html">Events &gt; STH_space_seed_event</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&amp;selectedEvent=STH_space_seed_event.72">https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&amp;selectedEvent=STH_space_seed_event.72</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Ship (<code>ship_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_space_seed_event</code> (faction: generic, category: anomaly, 39 events)</li>
+<li><strong>Title:</strong> Space Seed (text key <code>STH_space_seed_event.72.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>Root</code></li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_space_seed_3</code> (<a href="https://www.stnewhorizons.org/pictures/spaceSeed3.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_anomaly_spaceSeed.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>The next morning Captain [Root.GetLeaderName], the First Officer, the Chief Medical Officer and the Chief Engineer all sit in the briefing room and discuss the events that have transpired thus far. The First Officer pulls up a data file that shows Khan as we have seen and a separate file from 1992 that shows the same man, named Khan Noonien Singh. Ruler of a quarter of Earth; from Asia through the Middle East. The Chief Engineer quips in that he always had a sneaking admiration for Khan. A deep discussion ensues about the merits of Khan and his rule on Earth. Finally, Captain [Root.GetLeaderName] has enough and intervenes in the discussion and remarks while they might admire him and be against him at the same time. The First Officer replies, 'Illogical.' Captain [Root.GetLeaderName] orders security to place Khan under lockdown and then heads to confront Khan.</p>
+
+<p>Khan sits dressed in a red uniform and talks to the Captain. Khan remarks,</p>
+
+<p>'I'm sorry Captain. I was lost in thought. My door. Locked from outside, a guard posted.'</p>
+
+<p>Captain [Root.GetLeaderName] replies,</p>
+
+<p>'Unusual treatment for Khan Noonien Singh.'</p>
+
+<p>The Captain and Khan exchange words and after Khan gives an answer that Captain [Root.GetLeaderName] was looking for, [leader.GetSheHe] leaves.</p>
+
+<p>Khan, upset at this turn of events, begins his unfurl his plan and goes to see Lieutenant McGivers. With her help he takes control of Engineering and cuts power to the life support and locks down the turbolifts to the bridge.</p>
+
+<p>Khan contacts the bridge and demands the Captain surrenders [leader.GetHerHis] ship to Khan.</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The leader:</strong><ul>
+  <li>Remember this as target <em>"shipCaptain"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>I surrender the bridge.</li>
+</ol>
+
+<h2>Option 1 of 1: I surrender the bridge.</h2>
+
+<p>Button text key: <code>STH_space_seed_event.72.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.73.html">STH_space_seed_event.73</a></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.73.html">Space Seed</a> (<code>STH_space_seed_event.73</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.71.html">Space Seed</a> (<code>STH_space_seed_event.71</code>) - via option 1 "Troublesome."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.73.html">Space Seed</a> (<code>STH_space_seed_event.73</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 32 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1.html">Unknown Vessel</a> (<code>STH_space_seed_event.1</code>); this event is at depth 5.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1.html">Unknown Vessel</a> (<code>STH_space_seed_event.1</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3.html">Space Seed</a> (<code>STH_space_seed_event.3</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.5.html">Space Seed</a> (<code>STH_space_seed_event.5</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.7.html">Space Seed</a> (<code>STH_space_seed_event.7</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.71.html">Space Seed</a> (<code>STH_space_seed_event.71</code>)</li>
+<li>depth 5: <a href="https://www.stnewhorizons.org/ai/events/STH_space_seed_event.72.html">Space Seed</a> (<code>STH_space_seed_event.72</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

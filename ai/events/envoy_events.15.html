@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>A Strange Creature - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/envoy_events.15.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>A Strange Creature</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>envoy_events.15</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/envoy-events.html">Events &gt; envoy_events</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.15">https://www.stnewhorizons.org/events.html?namespace=envoy_events&amp;selectedEvent=envoy_events.15</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>envoy_events</code> (faction: generic, category: misc, 21 events)</li>
+<li><strong>Title:</strong> A Strange Creature (text key <code>envoy_events.15.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>GFX_evt_galactic_community</code> (<a href="https://www.stnewhorizons.org/pictures/galactic_community.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>envoy_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>[event_envoy.GetName], our emissary to the Galactic Community, has been spending a disturbing amount of time tending to a strange, small mammalian creature that began following [event_envoy.GetHerHim] around. Presumably a domestic pet that escaped from one of the other delegations, it is undeniably cute but shows no sign of sapient thought. Although it is highly carnivorous and exhibits sharp teeth and claws, it is generally affectionate and desires plentiful physical contact in the form of petting - though its mood swings can be sudden and violent!</p>
+
+<p>Although the creature has proved a distraction for [event_envoy.GetName]'s more serious tasks, other delegates have commented on the endearing nature of the softer, more sentimental side of the [Root.GetSpeciesName] psyche that has been revealed.</p>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Country type is <strong>Fail text</strong></li>
+<li><strong>Not:</strong> Country flag <em>"recent_envoy_event"</em> is set</li>
+<li>Is a Galactic Community member</li>
+<li>Is not a Gestalt Consciousness</li>
+<li><strong>None of these:</strong><ul>
+  <li>Species Portrait: Human</li>
+  <li>Country flag <em>"human_1"</em> is set</li>
+  <li>Country flag <em>"human_2"</em> is set</li></ul></li>
+<li><strong>For any country where:</strong><ul>
+  <li>Is a Galactic Community member</li>
+  <li><strong>Not:</strong> Is In Federation With: Root</li>
+  <li><strong>Not:</strong> Is Overlord To: Root</li>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>The root scope:</strong><ul>
+      <li>Is Overlord To: Prev</li></ul></li></ul></li>
+  <li>Country flag <em>"human_1"</em> is set OR Country flag <em>"human_2"</em> is set</li></ul></li>
+<li><strong>For any envoy where:</strong><ul>
+  <li>Is the same species as The root scope</li>
+  <li><strong>Has Envoy Task:</strong><ul>
+    <li>Task: Galactic Community</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Set country flag <em>"recent_envoy_event"</em> (5400 days)</li>
+<li><strong>Pick a random envoy:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Is the same species as The root scope</li>
+    <li><strong>Has Envoy Task:</strong><ul>
+      <li>Task: Galactic Community</li></ul></li></ul></li>
+  <li>Remember this as target <em>"event_envoy"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Perfect.</li>
+</ol>
+
+<h2>Option 1 of 1: Perfect.</h2>
+
+<p>Button text key: <code>envoy_events.15.A</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>For every country:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Country type is <strong>Fail text</strong></li>
+    <li>Country flag <em>"human_1"</em> is set OR Country flag <em>"human_2"</em> is set OR Is Xenophile</li>
+    <li>Is a Galactic Community member</li></ul></li>
+  <li>Apply opinion modifier <em>"opinion_feline_affection"</em> towards The root scope</li></ul></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>recent_envoy_event</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

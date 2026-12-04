@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>The Changeling - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.114.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>The Changeling</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_dominion_story.114</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.html">Events &gt; STH_dominion_story</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.114">https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&amp;selectedEvent=STH_dominion_story.114</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_dominion_story</code> (faction: dominion, category: story, 153 events)</li>
+<li><strong>Title:</strong> The Changeling (text key <code>STH_dominion_story.114.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_the_hundred_2</code> (<a href="https://www.stnewhorizons.org/pictures/theHundred2.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_dominion_story_events.txt</code></li>
+</ul>
+
+<h2>Description (2 variants)</h2>
+
+<p>The event text has 2 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 2</h2>
+
+<p>The lead xenoanthropologist assigned to the changeling - a term coined by the spouse of the project lead - has successfully taught the being to communicate verbally. Having formed itself into crude representation of a [Root.GetSpeciesName], it has begun to question its position in [Root.GetSpeciesAdj] society.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>None of the following:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Is Changeling Empire: <strong>yes</strong></li>
+      <li>Has communications with The root scope -&gt; The owner</li></ul></li></ul></li>
+  <li><strong>Not:</strong> Country flag <em>"found_changeling"</em> is set</li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 2</h2>
+
+<p>The lead xenoanthropologist assigned to the changeling has successfully taught the being to communicate verbally. Having formed itself into crude representation of a [Root.GetSpeciesName], it has begun to question its position in [Root.GetSpeciesAdj] society.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>For any country where:</strong><ul>
+      <li>Is Changeling Empire: <strong>yes</strong></li>
+      <li>Has communications with The root scope -&gt; The owner</li></ul></li>
+    <li>Country flag <em>"found_changeling"</em> is set</li></ul></li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>The owner:</strong><ul>
+  <li>Set country flag <em>"found_changeling"</em></li></ul></li>
+</ul>
+
+<h2>Options (1)</h2>
+
+<ol>
+<li>Understood.</li>
+</ol>
+
+<h2>Option 1 of 1: Understood.</h2>
+
+<p>Button text key: <code>STH_dominion_story.114.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.5</code></li>
+        <li>Set variable <em>"changeling_research"</em> = [object Object]</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 1.75</code></li>
+        <li>Set variable <em>"changeling_research"</em> = [object Object]</li></ul></li>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 2</code></li>
+        <li>Set variable <em>"changeling_research"</em> = [object Object]</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.150.html">STH_dominion_story.150</a> after 7 days (random delay up to 2 days)</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li><strong>Modifier:</strong><ul>
+        <li><code>factor = 0.75</code></li>
+        <li>Set variable <em>"changeling_research"</em> = [object Object]</li></ul></li>
+      <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.151.html">STH_dominion_story.151</a> after 7 days (random delay up to 2 days)</li></ul></li>
+    <li><strong>20:</strong><ul>
+      <li><strong>If the following is true:</strong><ul>
+        <li><strong>None of the following:</strong><ul>
+          <li><strong>For any country where:</strong><ul>
+            <li>Is Changeling Empire: <strong>yes</strong></li>
+            <li>Has communications with The root scope -&gt; The owner</li></ul></li></ul></li></ul></li>
+      <li><strong>Then do:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.152.html">STH_dominion_story.152</a> after 7 days (random delay up to 2 days)</li></ul></li>
+      <li><strong>Otherwise:</strong><ul>
+        <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.153.html">STH_dominion_story.153</a> after 7 days (random delay up to 2 days)</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<p>Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):</p>
+
+<pre><code>hidden_effect = {
+    random_list = {
+        60 = {
+            modifier = {
+                factor = 1.5
+                check_variable = {
+                    which = changeling_research
+                    value &gt; 15
+                }
+            }
+            modifier = {
+                factor = 1.75
+                check_variable = {
+                    which = changeling_research
+                    value &gt; 30
+                }
+            }
+            modifier = {
+                factor = 2
+                check_variable = {
+                    which = changeling_research
+                    value &gt; 50
+                }
+            }
+            country_event = {
+                id = STH_dominion_story.150
+                days = 7
+                random = 2
+            }
+        }
+        20 = {
+            modifier = {
+                factor = 0.75
+                check_variable = {
+                    which = changeling_research
+                    value &gt; 15
+                }
+            }
+            country_event = {
+                id = STH_dominion_story.151
+                days = 7
+                random = 2
+            }
+        }
+        20 = {
+            if = {
+                limit = {
+                    NOT = {
+                        any_country = {
+                            is_changeling_empire = yes
+                            has_communications = root.owner
+                        }
+                    }
+                }
+                country_event = {
+                    id = STH_dominion_story.152
+                    days = 7
+                    random = 2
+                }
+            }
+            else = {
+                country_event = {
+                    id = STH_dominion_story.153
+                    days = 7
+                    random = 2
+                }
+            }
+        }
+    }
+}</code></pre>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.150.html">The Changeling</a> (<code>STH_dominion_story.150</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.151.html">The Changeling</a> (<code>STH_dominion_story.151</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.152.html">The Changeling</a> (<code>STH_dominion_story.152</code>)</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.153.html">The Changeling</a> (<code>STH_dominion_story.153</code>)</li>
+</ul>
+
+<h2>Triggers (4)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.150.html">The Changeling</a> (<code>STH_dominion_story.150</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.151.html">The Changeling</a> (<code>STH_dominion_story.151</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.152.html">The Changeling</a> (<code>STH_dominion_story.152</code>) - from option 1</li>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.153.html">The Changeling</a> (<code>STH_dominion_story.153</code>) - from option 1</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 7 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.114.html">The Changeling</a> (<code>STH_dominion_story.114</code>) (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.114.html">The Changeling</a> (<code>STH_dominion_story.114</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.150.html">The Changeling</a> (<code>STH_dominion_story.150</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.151.html">The Changeling</a> (<code>STH_dominion_story.151</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.152.html">The Changeling</a> (<code>STH_dominion_story.152</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.153.html">The Changeling</a> (<code>STH_dominion_story.153</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.160.html">[From.GetName]</a> (<code>STH_dominion_story.160</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_dominion_story.154.html">The Changeling</a> (<code>STH_dominion_story.154</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>found_changeling</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

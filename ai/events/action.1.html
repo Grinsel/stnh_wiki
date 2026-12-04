@@ -1,0 +1,1024 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>First Contact - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/action.1.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>First Contact</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>action.1</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/action.html">Events &gt; action</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.1">https://www.stnewhorizons.org/events.html?namespace=action&amp;selectedEvent=action.1</a></li>
+</ul>
+
+<p>This entry is split into 3 parts. Parts: <a href="https://www.stnewhorizons.org/ai/events/action.1.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/action.1.part-2.html">2</a> | <a href="https://www.stnewhorizons.org/ai/events/action.1.part-3.html">3</a></p>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>action</code> (faction: generic, category: misc, 78 events)</li>
+<li><strong>Title:</strong> First Contact (text key <code>action.1.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Location scope:</strong> <code>event_target:contact_empire.capital_scope</code></li>
+<li><strong>Picture:</strong> <code>earth_room</code> (<a href="https://www.stnewhorizons.org/pictures/earth_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>on_action_events.txt</code></li>
+</ul>
+
+<h2>Description (154 variants)</h2>
+
+<p>The event text has 154 variants; a variant with a condition is only used when its condition is met.</p>
+
+<h2>Description variant 1 of 154</h2>
+
+<p>You hacked into us, and now you call us friend? Bah! The [contact_empire.GetName] will remain vigilant towards your kind.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is not homicidal</li>
+  <li>Is not a Gestalt Consciousness</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Caught Hacking</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 2 of 154</h2>
+
+<p>Our processors record unauthorized intrusion attempts from your networks. We have upgraded our firewalls to increase our security against any future threats. The [contact_empire.GetGovernmentName] will remain vigilant towards the organized entity designation "[Root.GetName]".</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is not homicidal</li>
+  <li>Is a Machine Empire</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Caught Hacking</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 3 of 154</h2>
+
+<p>Do not believe your attempt to steal our data went unnoticed, [Root.GetSpeciesName] - the [contact_empire.GetGovernmentName] sees all! We have dedicated a portion of our consciousness to watching for your future misdeeds.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is not homicidal</li>
+  <li>Is a Hive Mind</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Caught Hacking</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 4 of 154</h2>
+
+<p>Your show of hostility is very concerning, [Root.GetSpeciesName]. Our [contact_empire.GetRulerTitle] wishes to let it be known that we will not bow to your threats or intimidation.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is not Pacifist</li>
+  <li>Is not Xenophile</li>
+  <li>Is not Xenophobe OR Is the same species as The root scope</li>
+  <li>Is not a Gestalt Consciousness</li>
+  <li>Is not homicidal</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Hostile First Contact</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 5 of 154</h2>
+
+<p>Why such hostility, [Root.GetSpeciesName]? We mean you no harm!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is Pacifist OR Is Xenophile</li>
+  <li>Is not homicidal</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Hostile First Contact</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 6 of 154</h2>
+
+<p>Hostile sapient Class-3 civilization detected, designation "[Root.GetName]".</p>
+
+<p>Defensive protocols enabled; naval drones scrambled. Desist from your hostility, before it is too late. Failing a change of course, we will have to schedule your elimination...</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a Machine Empire</li>
+  <li>Is not homicidal</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Hostile First Contact</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 7 of 154</h2>
+
+<p>We are the [contact_empire.GetName] and we speak as one. The Hive Mind has noted the hostility of your past actions. We have therefore designated you as a threat. Should you not cease to act as our enemy, we will have to eliminate you from our calculations...</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a Hive Mind</li>
+  <li>Is not homicidal</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Hostile First Contact</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 8 of 154</h2>
+
+<p>Your show of hostility is very concerning, [Root.GetSpeciesName]. We can only assume that you are crazed [Root.GetSpeciesNamePluralInsult] in need of being put down by the superior [contact_empire.GetSpeciesName].</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is Xenophobe</li>
+  <li>Is not homicidal</li>
+  <li>Is not Pacifist</li>
+  <li><strong>Not:</strong> Is the same species as The root scope</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Hostile First Contact</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 9 of 154</h2>
+
+<p>We consider your species a grave menace to our kind, [Root.GetSpeciesName]. Unless you can demonstrate that you are no threat to us, our past attacks will be just the start of hostilities between our civilization.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is not a Gestalt Consciousness</li></ul></li>
+<li><strong>Has Opinion Modifier:</strong><ul>
+  <li>Who: Event Target:Contact Empire</li>
+  <li>Modifier: Vivisections</li></ul></li>
+</ul>
+
+<h2>Description variant 10 of 154</h2>
+
+<p>Our threat detection algorithms have calculated the risk of your civilization causing harm to the [Root.GetName] to be intolerable. If the threat you pose cannot be otherwise mitigated, we will have to eliminate you.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a Machine Empire</li></ul></li>
+<li><strong>Has Opinion Modifier:</strong><ul>
+  <li>Who: Event Target:Contact Empire</li>
+  <li>Modifier: Vivisections</li></ul></li>
+</ul>
+
+<h2>Description variant 11 of 154</h2>
+
+<p>Your kind represents a grave threat to the [contact_empire.GetGestaltEntityName], [Root.GetSpeciesName]. We have already begun forming contingencies to mitigate the risk you pose. Should this prove insufficient, further action will be necessary.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a Hive Mind</li></ul></li>
+<li><strong>Has Opinion Modifier:</strong><ul>
+  <li>Who: Event Target:Contact Empire</li>
+  <li>Modifier: Vivisections</li></ul></li>
+</ul>
+
+<h2>Description variant 12 of 154</h2>
+
+<p>We will not rest until we have avenged the [contact_empire.GetSpeciesNamePlural] who found their deaths on your operating table, [Root.GetSpeciesName]!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is not Pacifist</li>
+  <li>Is not a Machine Empire</li>
+  <li>Is not a Hive Mind</li>
+  <li>Is not homicidal</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Vivisections</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 13 of 154</h2>
+
+<p>We wish you no harm, [Root.GetSpeciesNamePlural], but know that we do not look kindly upon our kind being subjected to unspeakable atrocities on your operating tables. You have already earned our eternal displeasure - do not push us further!</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is Pacifist</li>
+  <li>Is not a Machine Empire</li>
+  <li>Is not a Hive Mind</li>
+  <li>Is not homicidal</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Vivisections</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 14 of 154</h2>
+
+<p>Why do you dismantle us, [Root.GetSpeciesNamePlural]? Our units were not defective.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a Machine Empire</li>
+  <li>Is not a Hive Mind</li>
+  <li>Is not homicidal</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Vivisections</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 15 of 154</h2>
+
+<p>The loss of our drones is no great loss to the [contact_empire.GetName], but the readiness of your species to resort to violence has been noted. We will not tolerate any further actions of this kind.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a Hive Mind</li>
+  <li>Is not homicidal</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Vivisections</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 16 of 154</h2>
+
+<p>We have gathered considerable data on the inner workings of your anatomy, [Root.GetSpeciesNamePlural]. One might even say we know you... inside-out.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Any Mechanical Empire: <strong>no</strong></li>
+<li><strong>Has Opinion Modifier:</strong><ul>
+  <li>Who: Event Target:Contact Empire</li>
+  <li>Modifier: Vivisections</li></ul></li>
+</ul>
+
+<h2>Description variant 17 of 154</h2>
+
+<p>We have gathered considerable data on the inner workings of your circuitry and processors, [Root.GetSpeciesNamePlural]. One might even say we know you... inside-out.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Any Mechanical Empire: <strong>yes</strong></li>
+<li><strong>Has Opinion Modifier:</strong><ul>
+  <li>Who: Event Target:Contact Empire</li>
+  <li>Modifier: Vivisections</li></ul></li>
+</ul>
+
+<h2>Description variant 18 of 154</h2>
+
+<p>We are not your food, [Root.GetSpeciesNamePlural]. As a representative of the [contact_empire.GetName], I am authorized to warn you that any future transgressions will be met by the full force of our arms.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is not Pacifist</li>
+  <li>Is Lithoid: <strong>no</strong></li>
+  <li>Is not a Machine Empire</li>
+  <li>Is not a Hive Mind</li>
+  <li>Is not homicidal</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Plunging the Depths of Depravity</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 19 of 154</h2>
+
+<p>We are not your food, [Root.GetSpeciesNamePlural]. We [contact_empire.GetSpeciesNamePlural] lead a peaceful way of life, but we will not hesitate to defend ourselves should it become necessary.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is Pacifist</li>
+  <li>Is Lithoid: <strong>no</strong></li>
+  <li>Is not a Hive Mind</li>
+  <li>Is not homicidal</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Plunging the Depths of Depravity</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 20 of 154</h2>
+
+<p>Why do you dismantle us, [Root.GetSpeciesNamePlural]? Our units were not defective.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a Machine Empire</li>
+  <li>Is Lithoid: <strong>no</strong></li>
+  <li>Is not a Hive Mind</li>
+  <li>Is not homicidal</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Plunging the Depths of Depravity</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 21 of 154</h2>
+
+<p>We hope you broke your [Root.GetSpeciesToothNamePlural] in your vain attempt to eat us, [Root.GetSpeciesName]! Know that we [contact_empire.GetSpeciesNamePlural] remain unbowed and will resist your kind to the last pebble.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is Lithoid: <strong>yes</strong></li>
+  <li>Is not a Hive Mind</li>
+  <li>Is not homicidal</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Plunging the Depths of Depravity</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 22 of 154</h2>
+
+<p>It is a waste to eat our drones, [Root.GetSpeciesNamePlural]. They were not made for that purpose, and we must firmly request that you desist.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a Hive Mind</li>
+  <li>Is not homicidal</li>
+  <li><strong>Has Opinion Modifier:</strong><ul>
+    <li>Who: Root</li>
+    <li>Modifier: Plunging the Depths of Depravity</li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 23 of 154</h2>
+
+<p>You were delicious, [Root.GetSpeciesNamePlural]. Soon, you will become part of our drones' staple diet.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Any Mechanical Empire: <strong>no</strong></li>
+<li><strong>Has Opinion Modifier:</strong><ul>
+  <li>Who: Event Target:Contact Empire</li>
+  <li>Modifier: Plunging the Depths of Depravity</li></ul></li>
+</ul>
+
+<h2>Description variant 24 of 154</h2>
+
+<p>The raw materials we melted your drones down to were most valuable. We anticipate that our forges will soon be filled with [Root.GetAdj] scrap metal.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is Any Mechanical Empire: <strong>yes</strong></li>
+<li><strong>Has Opinion Modifier:</strong><ul>
+  <li>Who: Event Target:Contact Empire</li>
+  <li>Modifier: Plunging the Depths of Depravity</li></ul></li>
+</ul>
+
+<h2>Description variant 25 of 154</h2>
+
+<p>Your hostility is just one more reason why your kind need to be removed from the face of the galaxy, xeno scum.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Plunging the Depths of Depravity</li></ul></li>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Vivisections</li></ul></li>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Hostile First Contact</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 26 of 154</h2>
+
+<p>Hostile organic vermin detected.</p>
+
+<p>TargetList.SwapToTailAndRemoveFromGalaxy( "[Root.GetName]" );</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is not a Machine Empire</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Has valid civic: <strong>Determined Exterminator</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Plunging the Depths of Depravity</li></ul></li>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Vivisections</li></ul></li>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Hostile First Contact</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 27 of 154</h2>
+
+<p>Why do you attack us, designation "[Root.GetName]"? You are not on the target list.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is a Machine Empire</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Has valid civic: <strong>Determined Exterminator</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Plunging the Depths of Depravity</li></ul></li>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Vivisections</li></ul></li>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Hostile First Contact</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 28 of 154</h2>
+
+<p>You are right to attack us, [Root.GetSpeciesNamePlural], but that will not save you: you are still our prey.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Plunging the Depths of Depravity</li></ul></li>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Vivisections</li></ul></li>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Hostile First Contact</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 29 of 154</h2>
+
+<p>Your hostility is unfortunate. We had considered sparing you, being fellow [Root.GetSpeciesNamePlural] as you are, but it seems you will need to be... re-educated, at the very least.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Any one of:</strong><ul>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Plunging the Depths of Depravity</li></ul></li>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Vivisections</li></ul></li>
+    <li><strong>Has Opinion Modifier:</strong><ul>
+      <li>Who: Root</li>
+      <li>Modifier: Hostile First Contact</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 30 of 154</h2>
+
+<p>I bring greetings from [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], the undisputed ruler of the [contact_empire.GetName]. Respect our borders and keep out of our affairs, and perhaps our mighty fleets will refrain from visiting your worlds.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Star Empire OR Has Government: Military Dictatorship OR Has Government: Martial Empire OR Has Government: Martial Dictatorship</li></ul></li>
+</ul>
+
+<h2>Description variant 31 of 154</h2>
+
+<p>Well met. I represent the [contact_empire.GetName], led by the illustrious [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. We rule our region of space under a divine mandate, and so long as you do not interfere in our spiritual affairs, our relations may remain cordial.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Theocratic Monarchy OR Has Government: Theocratic Dictatorship OR Has Government: Divine Empire</li></ul></li>
+</ul>
+
+<h2>Description variant 32 of 154</h2>
+
+<p>We are the [contact_empire.GetName], minions of the wise [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. Our aim is to improve ourselves through the use of technology, and whether you agree with these goals or not, we trust you will remain amicable neighbors.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Despotic Hegemony OR Has Government: Totalitarian Regime OR Has Government: Illuminated Autocracy OR Has Government: Technocratic Dictatorship</li></ul></li>
+</ul>
+
+<h2>Description variant 33 of 154</h2>
+
+<p>Greetings from the [contact_empire.GetName]. We are a peaceful nation, justly ruled by our beloved [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. Whatever grievances might arise between our people in the future, we hope they can be settled through dialogue rather than violence.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Irenic Monarchy OR Has Government: Irenic Dictatorship OR Has Government: Celestial Empire</li></ul></li>
+</ul>
+
+<h2>Description variant 34 of 154</h2>
+
+<p>I speak on behalf of the [contact_empire.GetName], and I have been authorized to bring you greetings. As long as you stay out of our internal affairs and treat our great leader [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] with reverence, I see no reason for our diplomatic relations to sour.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic OR Has <strong>Xenophile</strong> ethic OR Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Despotic Empire OR Has Government: Feudal Empire OR Has Government: Constitutional Dictatorship OR Has Government: Enlightened Monarchy OR Has Government: Elective Monarchy</li></ul></li>
+</ul>
+
+<h2>Description variant 35 of 154</h2>
+
+<p>[contact_empire.GetRulerTitle] [contact_empire.GetRulerName] sends regards from the ruling council of the [contact_empire.GetName]. We hope for a productive relationship with your people, but be warned that our military will respond to any transgressions near our space with maximum force.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Military Junta OR Has Government: War Council OR Has Government: Citizen Stratocracy</li></ul></li>
+</ul>
+
+<h2>Description variant 36 of 154</h2>
+
+<p>[contact_empire.GetRulerTitle] [contact_empire.GetRulerName] and the rest of the religious council bids you greetings. We provide spiritual guidance to the [contact_empire.GetName] and our stated goal is to lead this great nation on a path to salvation. Do not cross this path and we may live in friendship.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Theocratic Oligarchy OR Has Government: Holy Tribunal</li></ul></li>
+</ul>
+
+<h2>Description variant 37 of 154</h2>
+
+<p>Greetings. I have been chosen by [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] to represent the [contact_empire.GetName] in all diplomatic dealings with your people. We strive to unlock the full potential of technology, and you would do well not to interfere with our pursuit of knowledge.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Executive Committee OR Has Government: Science Directorate</li></ul></li>
+</ul>
+
+<h2>Description variant 38 of 154</h2>
+
+<p>I am authorized to offer you cordial greetings from the [contact_empire.GetName]. We have built a peaceful system of government that operates under the supervision of a council led by [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. May our two nations know nothing but peace.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li>
+    <li>Target "ratling country" exists AND Is the same as Target "ratling country"</li></ul></li>
+  <li>Has Government: Irenic Bureaucracy</li></ul></li>
+</ul>
+
+<h2>Description variant 39 of 154</h2>
+
+<p>Greetings. I speak for [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] and the wealthy elite of the [contact_empire.GetName]. We are always looking for new trading partners, and hopefully we can come to some sort of accommodation that will benefit the commerce of both our nations.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Megacorporation OR Has Government: Plutocratic Oligarchy</li></ul></li>
+</ul>
+
+<h2>Description variant 40 of 154</h2>
+
+<p>I represent the [contact_empire.GetName]. Our elected leader [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] hopes for peaceful relations with your people, but know that we are more than capable of defending our way of life.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Military Commissariat OR Has Government: Assembly of Clans OR Has Government: Citizen Republic</li></ul></li>
+</ul>
+
+<h2>Description variant 41 of 154</h2>
+
+<p>I bring greetings from [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], the elected leader of the [contact_empire.GetName]. We believe in the right of all sapient beings to fulfill their individual spiritual needs, and we hope you share in this sentiment.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Theocratic Republic</li></ul></li>
+</ul>
+
+<h2>Description variant 42 of 154</h2>
+
+<p>Greetings from the [contact_empire.GetName]. [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] is our elected representative, but in truth all citizens have a voice in our government. We strive to better ourselves through technology, a desire we hope you will respect.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Direct Democracy OR Has Government: Rational Consensus</li></ul></li>
+</ul>
+
+<h2>Description variant 43 of 154</h2>
+
+<p>Well met, friends. We are the [contact_empire.GetName], a nation built on the principles of peaceful coexistence and individual freedoms. [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], the current head of our government, has expressed a sincere hope for a lasting friendship between our two peoples.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Moral Democracy</li></ul></li>
+</ul>
+
+<h2>Description variant 44 of 154</h2>
+
+<p>Greetings from the [contact_empire.GetName]. We are a democratic nation committed to upholding the individual freedoms of our citizens. Our elected leader, [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], hopes for a long and productive relationship with your people.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li>
+    <li>Has <strong>Xenophobe</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophobe</strong> ethic</li>
+    <li>Has <strong>Xenophile</strong> ethic</li>
+    <li>Has <strong>Fanatic Xenophile</strong> ethic</li></ul></li>
+  <li>Has Government: Representative Democracy</li></ul></li>
+</ul>
+
+<h2>Description variant 45 of 154</h2>
+
+<p>Alien beings, I speak on behalf of [contact_empire.GetRulerTitle] [contact_empire.GetRulerName], the undisputed ruler of the [contact_empire.GetName]. Respect our borders and keep out of [contact_empire.GetSpeciesName] affairs, and perhaps our mighty fleets will refrain from visiting your wretched worlds.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Star Empire OR Has Government: Military Dictatorship OR Has Government: Martial Empire OR Has Government: Martial Dictatorship OR Has Government: Band of Blood</li>
+  <li><strong>None of these:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li>
+    <li>Has valid civic: <strong>Fanatic Purifiers</strong></li>
+    <li>Has valid civic: <strong>Devouring Swarm</strong></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 46 of 154</h2>
+
+<p>Heed this message, aliens. I represent the [contact_empire.GetName], led by the illustrious [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. We rule our region of space under a divine mandate, and so long as you do not mock our faith in what passes for your culture, there may be peace between us.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Theocratic Monarchy OR Has Government: Theocratic Dictatorship OR Has Government: Divine Empire OR Has Government: Sacrificial Megachurch OR Has Government: Mortal Empire</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 47 of 154</h2>
+
+<p>We are the [contact_empire.GetName], minions of the wise [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. Our aim is to improve ourselves through the use of technology. Whether you agree with these goals or not, do not think to challenge us, alien.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Despotic Hegemony OR Has Government: Totalitarian Regime OR Has Government: Illuminated Autocracy OR Has Government: Technocratic Dictatorship</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 48 of 154</h2>
+
+<p>We are the [contact_empire.GetName], a peaceful nation ruled justly by our beloved [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. I do not know what barbarity your bizarre species is capable of, but we hope future grievances can be settled through dialogue rather than violence.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Irenic Monarchy OR Has Government: Irenic Dictatorship OR Has Government: Celestial Empire</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 49 of 154</h2>
+
+<p>I speak on behalf of the [contact_empire.GetName], and I come with a message for your depraved species. As long as you stay out of our internal affairs and treat our great leader [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] with reverence, there may yet be peace between our nations.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Despotic Empire OR Has Government: Feudal Empire OR Has Government: Constitutional Dictatorship OR Has Government: Enlightened Monarchy OR Has Government: Elective Monarchy</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 50 of 154</h2>
+
+<p>[contact_empire.GetRulerTitle] [contact_empire.GetRulerName] and the ruling council of the [contact_empire.GetName] have instructed me to bring you this warning. Keep your ridiculous looking alien ships well away from our space, and know that our military will respond to any transgressions with maximum force.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Military Junta OR Has Government: War Council OR Has Government: Citizen Stratocracy</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 51 of 154</h2>
+
+<p>[contact_empire.GetRulerTitle] [contact_empire.GetRulerName] and the rest of the religious council demands your attention, heathen creatures. We provide spiritual guidance to the [contact_empire.GetName] and our intention is to lead this great nation on a path to salvation. Do not defile this path with your presence, alien.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Theocratic Oligarchy OR Has Government: Holy Tribunal</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 52 of 154</h2>
+
+<p>Attention, alien creatures. Unfortunately, I was chosen by [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] to represent the [contact_empire.GetName] in all diplomatic dealings with your primitive civilization. We intend to unlock technologies you cannot comprehend - do not interfere.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Executive Committee OR Has Government: Science Directorate</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 53 of 154</h2>
+
+<p>After much deliberation, I have been authorized to speak with you on behalf of the [contact_empire.GetName]. We have built a peaceful system of government that operates under the supervision of a council led by [contact_empire.GetRulerTitle] [contact_empire.GetRulerName]. Your alien influence is not welcome here, and we would prefer if you kept your distance.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Irenic Bureaucracy</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<h2>Description variant 54 of 154</h2>
+
+<p>I speak for [contact_empire.GetRulerTitle] [contact_empire.GetRulerName] and the wealthy elite of the [contact_empire.GetName]. Your alien ways are objectionable to us, but perhaps we can still engage in limited trade - assuming your inferior civilization produces anything of value.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>First Contact Custom Greeting: <strong>no</strong></li>
+<li><strong>Not:</strong> Is the same species as Target "contact empire"</li>
+<li><strong>Target "contact empire":</strong><ul>
+  <li>Is a normal country</li>
+  <li>Has <strong>Xenophobe</strong> ethic OR Has <strong>Fanatic Xenophobe</strong> ethic</li>
+  <li>Has Government: Megacorporation OR Has Government: Plutocratic Oligarchy</li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Fanatic Purifiers</strong></li>
+  <li><strong>Not:</strong> Has valid civic: <strong>Devouring Swarm</strong></li>
+  <li><strong>None of the following:</strong><ul>
+    <li>Country flag <em>"special_intro_for"</em> is set</li>
+    <li><em>@root = true</em></li></ul></li></ul></li>
+</ul>
+
+<p>Parts: <a href="https://www.stnewhorizons.org/ai/events/action.1.html">1</a> | <a href="https://www.stnewhorizons.org/ai/events/action.1.part-2.html">2</a> | <a href="https://www.stnewhorizons.org/ai/events/action.1.part-3.html">3</a></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

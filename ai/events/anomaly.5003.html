@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Gas Giant Transmission - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.5003.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Gas Giant Transmission</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.5003</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.5003">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.5003</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Gas Giant Transmission (text key <code>anomaly.5003.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Diplomatic:</strong> Yes (diplomatic event window)</li>
+<li><strong>Picture:</strong> <code>no_video_feed_room</code> (<a href="https://www.stnewhorizons.org/pictures/no_video_feed_room.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_2.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Finally! Well met, spacefarer! We are the Dathnak, and the planet you are orbiting is Tollok Rong - our ancestral home. It is always riveting to meet a solid, even if our last encounter with your kind was somewhat... problematic.</p>
+
+<p>You have no doubt detected the radiation surges coming from our atmosphere. Tollok Rong is dying, and our species will perish unless we find a new home. We have identified a planet that would suit our physiology, but we have no means to get there. Sadly, our non-corporeal nature means we don't have much in the way of industry or technology. Will you help us?</p>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li>Remember this as target <em>"MyCountry"</em></li>
+</ul>
+
+<h2>Options (5)</h2>
+
+<ol>
+<li>If you have no technology, how are we speaking?</li>
+<li>What happened to your planet?</li>
+<li>You want us to transport your entire species to another planet?</li>
+<li>We will help you relocate.</li>
+<li>Sorry. It would be too much of a hassle.</li>
+</ol>
+
+<h2>Option 1 of 5: If you have no technology, how are we speaking?</h2>
+
+<p>Button text key: <code>anomaly.5003.a</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Ah, but you are not the first solid to pay us a visit! Another spacefarer graciously donated a small subspace transmitter and a scanner array to us 2.9 million solar cycles ago. They had been designed to be compatible with our physiology. One of the more positive encounters we've had with your kind.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 2 of 5: What happened to your planet?</h2>
+
+<p>Button text key: <code>anomaly.5003.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Well, the last time solids visited us a few thousand cycles ago, things didn't go very well. They wanted us to embrace their religion, we refused and this triggered some kind of genocidal reaction. Completely unwarranted! Before we knew what was happening, they maneuvered their fleet into orbit and unleashed a massive bombardment.</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 3 of 5: You want us to transport your entire species to another planet?</h2>
+
+<p>Button text key: <code>anomaly.5003.c</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Yes! And hopefully soon! Don't worry, there aren't too many of us. Most Dathnak died when our planet was bombarded, and those who survived retreated deeper into the atmosphere. Communication with the surface is difficult here, and the radiation is spreading. We don't have much time!</li>
+<li><em>Dialog only - no gameplay effects</em></li>
+</ul>
+
+<h2>Option 4 of 5: We will help you relocate.</h2>
+
+<p>Button text key: <code>anomaly.5003.d</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> Excellent! I knew we could count on you. The coordinates of our new home have been forwarded. You must promise not to let your own colonists claim this alluring world before we get there, no matter how strong the temptation!</li>
+<li><strong>Closest System:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>Any one of:</strong><ul>
+      <li>Has no owner</li>
+      <li><strong>The owner:</strong><ul>
+        <li>Is the same as The root scope</li></ul></li></ul></li>
+    <li><strong>Any System Planet:</strong><ul>
+      <li>Planet class is <strong>Class J (Gas Giant)</strong></li></ul></li></ul></li>
+  <li>+1 Min Steps</li>
+  <li><strong>Random System Planet:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Planet class is <strong>Class J (Gas Giant)</strong></li></ul></li>
+    <li><em><strong>Behind the scenes:</strong></em><ul>
+      <li>Set Carrier Flag: Baldarak</li>
+      <li>Remember this as target <em>"baldarak_planet"</em></li>
+      <li>Clear Deposits: <strong>yes</strong></li></ul></li>
+    <li><strong>Enable special project:</strong><ul>
+      <li>Name: Dathnak Relocation</li>
+      <li>Location: This</li>
+      <li>Owner: Root</li></ul></li></ul></li></ul></li>
+</ul>
+
+<h2>Option 5 of 5: Sorry. It would be too much of a hassle.</h2>
+
+<p>Button text key: <code>anomaly.5003.e</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Response text:</strong> I knew it! I warned the others that solids are incapable of feeling compassion, but they insisted on making this humiliating plea. I know you for what you are - a plague on this galaxy! One day it will be inherited by beings such as us, and there shall be a reckoning. Mark my words. The age of solids will be over! The time of the gaseous life form shall come!</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/anomaly.5001.html">Special Project Completed</a> (<code>anomaly.5001</code>) - via option 1 "On screen."</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 9 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/anomaly.5001.html">Special Project Completed</a> (<code>anomaly.5001</code>); this event is at depth 1.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/anomaly.5001.html">Special Project Completed</a> (<code>anomaly.5001</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/anomaly.5003.html">Gas Giant Transmission</a> (<code>anomaly.5003</code>) &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/story.6.html">Contact Report: [GetPreFTLUpperPlural]</a> (<code>story.6</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/action.5.html">[primitive_civ.GetName] Encountered</a> (<code>action.5</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/action.6.html">[primitive_civ.GetName] Encountered</a> (<code>action.6</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/action.12.html"><code>action.12</code></a></li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/galactic_features.101.html">Alien Proto-Civilization Encountered</a> (<code>galactic_features.101</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/galactic_features.102.html">Alien Proto-Civilization Encountered</a> (<code>galactic_features.102</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/galactic_features.103.html">Alien Proto-Civilization Encountered</a> (<code>galactic_features.103</code>)</li>
+</ul>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

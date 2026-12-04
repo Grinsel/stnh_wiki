@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Zhat Vash recruitment candidate - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/STH_admonition.1006.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Zhat Vash recruitment candidate</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>STH_admonition.1006</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/sth-admonition.html">Events &gt; STH_admonition</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.1006">https://www.stnewhorizons.org/events.html?namespace=STH_admonition&amp;selectedEvent=STH_admonition.1006</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>STH_admonition</code> (faction: generic, category: misc, 98 events)</li>
+<li><strong>Title:</strong> Zhat Vash recruitment candidate (text key <code>STH_admonition.1006.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Picture:</strong> <code>sth_GFX_evt_talShiar</code> (<a href="https://www.stnewhorizons.org/pictures/talShiar.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>STH_admonition_events.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Leader [zhat_vash_recruit_1.GetName] has come to our attention as a potential new recruit for the Zhat Vash. They would first need to prove themselves via the Admonition, which has claimed the lives of many who have faced it previously, if they are ready to delve deeper into the mysteries of the universe then they should arrive at the coordinates provided and undertake the mysterious Admonition, but be warned few survive the process.</p>
+
+<p><strong>Condition</strong> (this text is used if):</p>
+
+<ul>
+<li>Has Tal Shiar: <strong>yes</strong></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Has Espionage Mechanics: <strong>yes</strong></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader Class: Scientist OR Is Stnh Commander:</li>
+    <li><strong>None of the following:</strong><ul>
+      <li><strong>The owner:</strong><ul>
+        <li>Country flag <em>"sth_romulan_esp_recruit_2"</em> is set</li></ul></li></ul></li>
+    <li><strong>None of these:</strong><ul>
+      <li>Has trait <strong>Tal Shiar Operative</strong></li>
+      <li>Has trait <strong>Zhat Vash Operative</strong></li>
+      <li>Has trait <strong>Candidate to join the Zhat Vash</strong></li></ul></li>
+    <li>Has Total Skill: at least 4</li></ul></li>
+  <li>Gain trait: <strong>Candidate to join the Zhat Vash</strong></li>
+  <li>Set leader flag <em>"zhat_vash_recruit_1"</em></li>
+  <li>Remember this as target <em>"zhat_vash_recruit_1"</em></li></ul></li>
+</ul>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li>Begin the Admonition.</li>
+<li>Back.</li>
+</ol>
+
+<h2>Option 1 of 2: Begin the Admonition.</h2>
+
+<p>Button text key: <code>STH_admonition.1006.a</code></p>
+
+<h3>Shows if</h3>
+
+<p>The option is only shown if:</p>
+
+<ul>
+<li><strong>For any owned leader where:</strong><ul>
+  <li>Leader flag <em>"zhat_vash_recruit_1"</em> is set</li></ul></li>
+</ul>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The Admonition</li>
+  <li>Location: Event Target:Admonition Aia Planet</li></ul></li>
+<li><strong>Enable special project:</strong><ul>
+  <li>Name: The Admonition</li>
+  <li>Location: Event Target:Admonition Aia Planet</li></ul></li>
+<li>Set country flag <em>"sth_romulan_esp_recruit_2"</em> (3000 days)</li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>sth_romulan_esp_recruit_2</code></p>
+
+<h2>Option 2 of 2: Back.</h2>
+
+<p>Button text key: <code>STH_espionage_mechanic.3.f</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">STH_espionage_mechanic.2</a></li></ul></li>
+<li><strong>Pick a random owned leader:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li>Leader flag <em>"zhat_vash_recruit_1"</em> is set</li></ul></li>
+  <li>Remove leader flag <em>"zhat_vash_recruit_1"</em></li>
+  <li>Lose trait: <strong>Candidate to join the Zhat Vash</strong></li></ul></li>
+</ul>
+
+<h3>Triggers events</h3>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.2</code>)</li>
+</ul>
+
+<h2>Triggered By (1)</h2>
+
+<p>Events that fire this event:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1002.html">Intelligence Oversight Committee</a> (<code>STH_admonition.1002</code>) - via option 2 "Recruit for the Zhat Vash."</li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.2</code>) - from option 2</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 41 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1902.html">Intelligence Oversight Committee</a> (<code>STH_operation.1902</code>); this event is at depth 4.</p>
+
+<p>Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/STH_operation.1902.html">Intelligence Oversight Committee</a> (<code>STH_operation.1902</code>)</li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.10.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.10</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.9</code>)</li>
+<li>depth 3: <a href="https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.html">Intelligence Oversight Committee</a> (<code>STH_espionage_mechanic.2</code>)</li>
+<li>depth 4: <a href="https://www.stnewhorizons.org/ai/events/STH_admonition.1006.html">Zhat Vash recruitment candidate</a> (<code>STH_admonition.1006</code>) &lt;- <strong>this event</strong></li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>sth_romulan_esp_recruit_2</code>, <code>zhat_vash_recruit_1</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

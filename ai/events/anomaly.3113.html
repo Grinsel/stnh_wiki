@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>Of Transmissions Decoded - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/anomaly.3113.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>Of Transmissions Decoded</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>anomaly.3113</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/anomaly.part-1.html">Events &gt; anomaly (part 1 of 2)</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3113">https://www.stnewhorizons.org/events.html?namespace=anomaly&amp;selectedEvent=anomaly.3113</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>anomaly</code> (faction: generic, category: anomaly, 273 events)</li>
+<li><strong>Title:</strong> Of Transmissions Decoded (text key <code>anomaly.3113.name</code>)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> No (shows an event window)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Location scope:</strong> <code>fromfrom</code></li>
+<li><strong>Picture:</strong> <code>GFX_evt_alien_ruins</code> (<a href="https://www.stnewhorizons.org/pictures/alien_ruins.webp">image</a>)</li>
+<li><strong>Source file:</strong> <code>anomaly_events_4.txt</code></li>
+</ul>
+
+<h2>Description</h2>
+
+<p>Science Officer [From.GetLeaderName] reports that the signal broadcast by the transmission beacon on [From.From.GetName] has been decoded.</p>
+
+<p>It is a memorial message, decrying the loss of hundreds of lives in a battle millennia past. A stalwart alliance apparently fell victim to treachery and deceit, and a massive fleet wiped itself out before the enemy had even arrived, as ally turned on ally.</p>
+
+<p>Apparently these desiccated hulks were left in place as floating grave-markers, the crews having been destroyed by surgical strikes to weak points in their ships' hulls.</p>
+
+<h2>Options (2)</h2>
+
+<ol>
+<li><code>anomaly.3113.a</code></li>
+<li>Calculate the wrecked fleet's trajectory and current position.</li>
+</ol>
+
+<p>An option name shown in code is the localisation key of the button text; that key has no text in the game's localisation files.</p>
+
+<h2>Option 1 of 2: <code>anomaly.3113.a</code></h2>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>The source's source:</strong><ul>
+  <li>Add deposit: <strong>Ancient Wreckage</strong></li></ul></li>
+</ul>
+
+<h2>Option 2 of 2: Calculate the wrecked fleet's trajectory and current position.</h2>
+
+<p>Button text key: <code>anomaly.3113.b</code></p>
+
+<h3>Effects</h3>
+
+<ul>
+<li><strong>Begin event chain:</strong><ul>
+  <li>Event Chain: Wrecked Fleet Chain</li>
+  <li><strong>Target:</strong> root</li></ul></li>
+<li><em><strong>Behind the scenes:</strong></em><ul>
+  <li><strong>Randomly choose one of:</strong><ul>
+    <li><strong>60:</strong><ul>
+      <li>Set country flag <em>"wrecked_fleet"</em></li></ul></li>
+    <li><strong>40:</strong><ul>
+      <li>Set country flag <em>"wrecker_pirates"</em></li></ul></li></ul></li>
+  <li><strong>Closest System:</strong><ul>
+    <li><strong>Where:</strong><ul>
+      <li>Has no owner</li>
+      <li><strong>The root scope:</strong><ul>
+        <li><strong>Intel Level:</strong><ul>
+          <li>Level: None</li>
+          <li>System: Prev</li></ul></li></ul></li>
+      <li><strong>Any System Planet:</strong><ul>
+        <li>Is Asteroid: <strong>yes</strong></li></ul></li>
+      <li><strong>Not:</strong> Star flag <em>"hostile_system"</em> is set</li></ul></li>
+    <li>+20 Min Steps</li>
+    <li>Set star flag <em>"wrecked_fleet_system"</em></li>
+    <li><strong>The root scope:</strong><ul>
+      <li><strong>Create a point of interest:</strong><ul>
+        <li>Id: Wrecked Fleet Poi</li>
+        <li>Name: Projected Location</li>
+        <li>Desc: We have calculated the drifting battlefield's current position to be somewhere in the indicated system. It would be prudent to investigate the site, given the opportunity.</li>
+        <li>Event Chain: Wrecked Fleet Chain</li>
+        <li>Location: Prev</li></ul></li></ul></li></ul></li></ul></li>
+</ul>
+
+<h3>Flags set</h3>
+
+<p><code>wrecked_fleet</code>, <code>wrecked_fleet_system</code>, <code>wrecker_pirates</code></p>
+
+<h2>Flags set by this event</h2>
+
+<p><code>wrecked_fleet</code>, <code>wrecked_fleet_system</code>, <code>wrecker_pirates</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>

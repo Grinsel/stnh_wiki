@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="update/ai/generate_ai_pages.mjs">
+<title>preftl_espionage.1150 - STNH Wiki (text mirror)</title>
+<link rel="canonical" href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1150.html">
+<style>body{font-family:system-ui,sans-serif;line-height:1.45;max-width:56rem;margin:1rem auto;padding:0 1rem}ul,ol{padding-left:1.4rem}pre{white-space:pre-wrap;background:#f3f3f3;padding:.5rem}</style>
+</head>
+<body>
+<main>
+<h1>preftl_espionage.1150</h1>
+
+<ul>
+<li><strong>Type:</strong> Event</li>
+<li><strong>ID:</strong> <code>preftl_espionage.1150</code></li>
+<li><strong>Listed in:</strong> <a href="https://www.stnewhorizons.org/ai/events/groups/preftl-espionage.html">Events &gt; preftl_espionage</a></li>
+<li><strong>Interactive wiki page:</strong> <a href="https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&amp;selectedEvent=preftl_espionage.1150">https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&amp;selectedEvent=preftl_espionage.1150</a></li>
+</ul>
+
+<h2>Properties</h2>
+
+<ul>
+<li><strong>Event type:</strong> Country (<code>country_event</code>)</li>
+<li><strong>Namespace:</strong> <code>preftl_espionage</code> (faction: generic, category: misc, 21 events)</li>
+<li><strong>Title:</strong> none (no event window title; named by its ID)</li>
+<li><strong>Triggered only:</strong> Yes (fires only when another event, effect or on_action calls it)</li>
+<li><strong>Hidden:</strong> Yes (no event window is shown to the player)</li>
+<li><strong>Fires only once:</strong> No</li>
+<li><strong>Source file:</strong> <code>first_contact_dlc_espionage_events.txt</code></li>
+</ul>
+
+<h2>Trigger Conditions</h2>
+
+<p>The event can only fire if:</p>
+
+<ul>
+<li>Is a regular empire</li>
+<li>Is player-controlled</li>
+<li>Has Spynetwork: <strong>yes</strong></li>
+<li><strong>Any Spynetwork:</strong><ul>
+  <li><strong>The owner:</strong><ul>
+    <li>Is the same as The root scope</li></ul></li>
+  <li>Is Spynetwork Level: more than 0</li>
+  <li><strong>Target:</strong><ul>
+    <li>Country type is <strong>Primitive</strong></li>
+    <li>Is Pre Industrial: <strong>yes</strong></li>
+    <li><strong>None of these:</strong><ul>
+      <li><strong>Is Broken Shackles Pre Ftl To Scope:</strong><ul>
+        <li>SCOPE: Root</li></ul></li>
+      <li>Has authority type <strong>Hive Mind</strong></li>
+      <li><strong>The capital planet:</strong><ul>
+        <li>Has building <strong>Great Pyramid</strong></li></ul></li></ul></li></ul></li></ul></li>
+<li><strong>None of these:</strong><ul>
+  <li>Country flag <em>"ongoing_preftl_espionage_chain"</em> is set</li>
+  <li>Country flag <em>"great_pyramid_chain"</em> is set</li></ul></li>
+</ul>
+
+<h2>Immediate Effects</h2>
+
+<p>Executed as soon as the event fires, before the player picks an option:</p>
+
+<ul>
+<li><strong>Pick a random spy network:</strong><ul>
+  <li><strong>Where:</strong><ul>
+    <li><strong>The owner:</strong><ul>
+      <li>Is the same as The root scope</li></ul></li>
+    <li>Is Spynetwork Level: more than 0</li>
+    <li><strong>Target:</strong><ul>
+      <li>Country type is <strong>Primitive</strong></li>
+      <li>Is Pre Industrial: <strong>yes</strong></li>
+      <li><strong>None of these:</strong><ul>
+        <li><strong>Is Broken Shackles Pre Ftl To Scope:</strong><ul>
+          <li>SCOPE: Root</li></ul></li>
+        <li>Has authority type <strong>Hive Mind</strong></li>
+        <li><strong>The capital planet:</strong><ul>
+          <li>Has building <strong>Great Pyramid</strong></li></ul></li></ul></li></ul></li></ul></li>
+  <li><strong>Target:</strong><ul>
+    <li><strong>The capital planet:</strong><ul>
+      <li>Build: <strong>Great Pyramid</strong></li>
+      <li>Remember this as target <em>"great_pyramid_planet"</em></li></ul></li>
+    <li>Remember this as target <em>"great_pyramid_country"</em></li></ul></li>
+  <li>Remember this as target <em>"great_pyramid_spynetwork"</em></li></ul></li>
+<li>Set country flag <em>"great_pyramid_chain"</em></li>
+<li>Trigger event <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1155.html">preftl_espionage.1155</a></li>
+</ul>
+
+<h2>Triggers (1)</h2>
+
+<p>Events this event fires:</p>
+
+<ul>
+<li><a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1155.html">The Great Pyramid</a> (<code>preftl_espionage.1155</code>) - from the event's own effects (not a specific option)</li>
+</ul>
+
+<h2>Event Chain</h2>
+
+<p>Part of a chain of 4 events linked by triggering. Chain start: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1150.html"><code>preftl_espionage.1150</code></a> (this event); this event is at depth 0.</p>
+
+<p>All members in chain order (start first, then along "triggers" links; depth = link steps from the start):</p>
+
+<ul>
+<li>depth 0: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1150.html"><code>preftl_espionage.1150</code></a> &lt;- <strong>this event</strong></li>
+<li>depth 1: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1155.html">The Great Pyramid</a> (<code>preftl_espionage.1155</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.html">The Great Pyramid</a> (<code>preftl_espionage.1160</code>)</li>
+<li>depth 2: <a href="https://www.stnewhorizons.org/ai/events/preftl_espionage.1165.html">The Great Pyramid</a> (<code>preftl_espionage.1165</code>)</li>
+</ul>
+
+<h2>Flags set by this event</h2>
+
+<p><code>great_pyramid_chain</code></p>
+
+<hr>
+
+<p><a href="https://www.stnewhorizons.org/ai/events/index.html">Events index</a> | <a href="https://www.stnewhorizons.org/ai/index.html">All areas</a></p>
+</main>
+</body>
+</html>
